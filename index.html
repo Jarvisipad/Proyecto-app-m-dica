@@ -399,4 +399,176 @@ renderIntegral();
  $('intsearch').oninput=()=>{selected54='';renderIntegral();};$('intarea').onchange=()=>{selected54='';renderIntegral();};
  const open54=showIntegral;showIntegral=function(r){tools52.forEach(x=>x.hidden=true);menu53.hidden=true;open54(r);const back=mk52('Volver a resultados',()=>{$('intdetail').replaceChildren();$('intresults').scrollIntoView({block:'start'});});$('intdetail').prepend(back);};
  renderIntegral();
+// 5.5: ficha única por patología. Reorganiza textos existentes sin modificar sus indicaciones.
+const style55=document.createElement('style');
+style55.textContent='#intdetail .ficha55{margin-top:14px;border-top:2px solid #b8d2c3;padding-top:14px}#intdetail .ficha55 h3{margin:10px 0 4px;font-size:1.35em}#intdetail .ficha55 .path55{color:#496e5e;margin:0 0 12px;font-size:.9em}#intdetail .ficha55 aside{margin:12px 0}#intdetail .ficha55 .step55{background:#fff;border:1px solid #b8d2c3;border-radius:12px;padding:13px;margin:9px 0}#intdetail .ficha55 .step55>summary{font-size:1.04em;line-height:1.4}#intdetail .ficha55 .step55 h4{margin:14px 0 5px}#intdetail .ficha55 .step55 p{margin:6px 0 12px;line-height:1.5}#intdetail .ficha55 .actions55{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:10px 0}#intdetail .ficha55 .actions55 button{margin:0}#intdetail .ficha55 .src55{overflow-wrap:anywhere}#intdetail .ficha55 .empty55{color:#536b61}#intdetail .ficha55 .archive55{background:#f4f7f5}#intdetail .ficha55 .step55 .route18{margin:10px 0}#intdetail .ficha55 button{min-height:44px}';
+document.head.append(style55);
+function el55(tag,text,parent,cls){
+ const node=document.createElement(tag);
+ if(text!==undefined)node.textContent=text;
+ if(cls)node.className=cls;
+ if(parent)parent.append(node);
+ return node;
+}
+function openTarget55(id,scale){
+ const target=$(id);
+ if(!target)return;
+ const section=target.matches('section')?target:target.closest('section');
+ if(!section||!tools52.includes(section))return;
+ tools52.forEach(x=>x.hidden=x!==section);
+ menu53.hidden=true;
+ if(scale&&scales[scale]){$('scale').value=scale;$('scale').onchange();}
+ let back=section.querySelector(':scope > .back55');
+ if(!back){back=mk52('Volver a la ficha',()=>{section.hidden=true;$('intdetail').scrollIntoView({block:'start'});});back.className='back55';section.prepend(back);}
+ back.hidden=!$('intdetail').querySelector('.ficha55');
+ section.scrollIntoView({block:'start'});
+}
+const relatedToolPairs55=r=>[...(protocolCatalog[r.draft]?.tools||[])];
+function openProtocol55(r){
+ if(!r.draft||!protocolCatalog[r.draft])return;
+ $('protocol').value=r.draft;
+ $('protocol').onchange();
+ openTarget55('protocolhub');
+}
+const originalProtocol55=$('protocol').onchange;
+$('protocol').onchange=()=>{
+ originalProtocol55();
+ const p=protocolCatalog[$('protocol').value];
+ if(!p)return;
+ const pairs=[...p.tools,['safety','Seguridad farmacológica'],['dose','Cálculo por peso'],['mix','Concentración y velocidad']];
+ for(const b of $('protocolbody').querySelectorAll('button')){
+  const match=pairs.find(x=>x[1]===b.textContent);
+  if(match)b.onclick=()=>openTarget55(match[0],match[2]);
+ }
+};
+function step55(container,title,open=false,cls=''){
+ const d=el55('details',undefined,container,'step55 '+cls);
+ el55('summary',title,d);d.open=open;
+ return d;
+}
+function item55(container,label,value){
+ if(value===undefined||value===null||!String(value).trim())return false;
+ if(label)el55('h4',label,container);
+ el55('p',String(value),container);
+ return true;
+}
+function source55(parent,label,url,seen){
+ if(!url||!/^https?:\/\//i.test(url))return;
+ if(seen.has(label+'|'+url))return;
+ seen.add(label+'|'+url);
+ const li=el55('li',undefined,parent,'src55');
+ const a=el55('a',label,li);a.href=url;a.target='_blank';a.rel='noopener noreferrer';
+}
+function stageOfCV55(title){
+ if(/fuente|referencia/i.test(title))return 5;
+ if(/disposici[oó]n|remisi[oó]n|monitoriz|seguimiento/i.test(title))return 3;
+ if(/tratamiento|dolor|alternativa|preparaci[oó]n|primera l[ií]nea/i.test(title))return 2;
+ if(/decisi[oó]n|ex[aá]men|prueba|diagn[oó]st/i.test(title))return 1;
+ return 0;
+}
+function renderFicha55(r,legacy){
+ const root=$('intdetail'), n=clinicalNotes[r.name], linkedCV=cvDrafts[r.draft], cv=linkedCV?.name===r.name?linkedCV:null, areaBatch=batch46[r.name], pharm=additions45[r.name], hh=/hiperosmolar/i.test(r.name);
+ const box=el55('div',undefined,null,'ficha55');
+ const back=mk52('Volver a resultados',()=>{tools52.forEach(x=>x.hidden=true);root.replaceChildren();($('intresults').hidden?home52:$('intresults')).scrollIntoView({block:'start'});});
+ box.append(back);
+ el55('h3',r.name,box);
+ el55('p',r.area+' · '+r.group,box,'path55');
+ el55('aside','Borrador educativo no validado. No usar para prescribir ni para tomar decisiones asistenciales. Las fuentes, indicaciones y dosis requieren revisión clínica y farmacológica.',box);
+ if(linkedCV&&!cv)el55('p','Existe un borrador cardiovascular vinculado para estudio; no equivale a un diagnóstico específico de esta ruta.',box,'empty55');
+ if(!n&&!cv&&!areaBatch&&!pharm&&!hh)el55('p','Esta ruta todavía no tiene una ficha clínica específica. No inferir diagnóstico ni tratamiento de los campos pendientes.',box,'empty55');
+ const actions=el55('div',undefined,box,'actions55');
+ const all=mk52('Expandir ficha',()=>steps.forEach(d=>d.open=true));
+ const fold=mk52('Plegar ficha',()=>steps.forEach(d=>d.open=false));
+ actions.append(all,fold);
+ const steps=[
+ step55(box,'1. Evaluación inicial y signos de alarma',true),
+ step55(box,'2. Paraclínicos y decisiones'),
+ step55(box,'3. Tratamiento, dosis y alternativas'),
+ step55(box,'4. Monitorización, seguimiento y remisión'),
+ step55(box,'Simulaciones y herramientas relacionadas'),
+ step55(box,'Fuentes y estado de revisión')
+ ];
+ if(n){
+  item55(steps[0],'Población y exclusiones',n.scope);
+  item55(steps[0],'Valoración',n.assessment);
+  item55(steps[1],'Decisiones y pruebas de la ficha',n.decision);
+  item55(steps[2],'Tratamiento de referencia existente',n.therapy);
+  item55(steps[3],'Seguridad y seguimiento',n.follow);
+ }
+ if(areaBatch){
+  item55(steps[0],'Alcance del borrador 4.6',areaBatch[0]);
+  item55(steps[0],'Evaluación (borrador 4.6)',areaBatch[1]);
+  item55(steps[1],'Decisión y remisión (borrador 4.6)',areaBatch[2]);
+  el55('p','Consultar también los criterios de decisión y remisión del borrador 4.6 en el apartado 2.',steps[3]);
+ }
+ if(cv)for(const [title,body] of cv.sections)item55(steps[stageOfCV55(title)],title+' · borrador cardiovascular',body);
+ if(pharm){
+  item55(steps[2],'Ampliación farmacológica 4.5 (no validada)',pharm[0]);
+  el55('aside','Revisar discrepancias con la ficha anterior, presentación INVIMA, contraindicaciones y dosis antes de aprobación. No sustituye el protocolo institucional.',steps[2]);
+ }
+ if(hh){
+  item55(steps[1],'Mapa de criterios y osmolalidad','Disponible en el simulador EHH existente.');
+  item55(steps[2],'Simulación terapéutica','Los ejercicios y sus bloqueos de seguridad se conservan en el módulo EHH.');
+  steps[4].append(mk52('Abrir simulación de hiperosmolaridad',()=>openTarget55('ehh15')));
+ }
+ if(areaBatch&&!n&&!cv&&!pharm)el55('p','Farmacología no incorporada en el borrador 4.6. Requiere revisión específica de indicación, dosis y seguridad.',steps[2],'empty55');
+ // Keep only specific interactive case panels in the primary view; historical duplicates remain archived.
+ for(const node of legacy){
+  if(node.matches('section.route18')&&node.querySelector('h3')&&!node.querySelector('h3').textContent.startsWith('Mapa clínico integrado')){
+   steps[4].append(node);
+  }
+ }
+ const toolBar=el55('div',undefined,steps[4],'actions55');
+ if(r.draft&&protocolCatalog[r.draft])toolBar.append(mk52('Abrir borrador de protocolo',()=>openProtocol55(r)));
+ for(const [id,label,scale] of relatedToolPairs55(r))toolBar.append(mk52(label,()=>openTarget55(id,scale)));
+ const related=(related44[r.name]||[]).map(name=>integralRows.find(x=>x.name===name&&x.area==='Urgencias')||integralRows.find(x=>x.name===name)).filter(Boolean);
+ if(related.length){
+  el55('h4','Rutas relacionadas para estudio',steps[4]);
+  const links=el55('div',undefined,steps[4],'actions55');
+  for(const item of related)links.append(mk52(item.name,()=>showIntegral(item)));
+ }
+ if(!toolBar.children.length)toolBar.remove();
+ for(let i=0;i<5;i++)if(steps[i].children.length===1)el55('p',i===4?'No hay herramienta específica vinculada.':'Contenido específico pendiente de revisión e incorporación.',steps[i],'empty55');
+ for(const node of legacy){
+  if(node.matches('aside')||node.matches('p')&&/^(Actualización 4\.1|4\.2:)/.test(node.textContent)||node.matches('section')&&/^(Control de seguridad|Control editorial)/.test(node.querySelector('h3')?.textContent||''))steps[5].append(node);
+ }
+ const refs=el55('ul',undefined,steps[5]);const seen=new Set();
+ for(const [label,url] of n?.sources||[])source55(refs,label,url,seen);
+ if(pharm)source55(refs,'Ampliación 4.5: fuente candidata no verificada en esta entrega',pharm[1],seen);
+ if(areaBatch)source55(refs,areaBatch[3]+' — fuente candidata no cotejada',areaBatch[4],seen);
+ if(cv&&r.draft==='sca')source55(refs,'Guía original de síndrome coronario agudo (referencia existente)','https://doi.org/10.1161/CIR.0000000000001309',seen);
+ if(cv&&['bradi','taqui','paro','fibr'].includes(r.draft)){
+  source55(refs,'Guía AHA de soporte vital avanzado (referencia existente)',ahaSource,seen);
+  source55(refs,'Correcciones de febrero de 2026 (referencia existente)',correction,seen);
+ }
+ source55(refs,'Buscar evidencia en PubMed (resultados no verificados)','https://pubmed.ncbi.nlm.nih.gov/?term='+encodeURIComponent(r.name+' guideline'),seen);
+ el55('p','Estado: no aprobado. La presencia de referencias o dosis no confirma que el protocolo esté completo, actualizado o validado.',steps[5]);
+ const archive=step55(box,'Borradores originales y control editorial',false,'archive55');
+ el55('p','Conservados para trazabilidad. Pueden existir duplicidades o discrepancias entre versiones; no deben interpretarse como recomendaciones adicionales.',archive);
+ for(const node of legacy){
+  if(node.parentElement===steps[4]||node.parentElement===steps[5])continue;
+  archive.append(node);
+ }
+ for(const b of archive.querySelectorAll('button')){
+  const label=b.textContent;
+  if(label==='Abrir borrador relacionado')b.onclick=()=>openProtocol55(r);
+  else if(label==='Abrir mapa y simulador terapéutico EHH')b.onclick=()=>openTarget55('ehh15');
+  else if(label.startsWith('Herramienta relacionada: ')){
+   const pair=relatedToolPairs55(r).find(x=>label==='Herramienta relacionada: '+x[1]);
+   if(pair)b.onclick=()=>openTarget55(pair[0],pair[2]);
+  }
+ }
+ for(const a of archive.querySelectorAll('a[href="#ehh15"]'))a.onclick=e=>{e.preventDefault();openTarget55('ehh15');};
+ root.replaceChildren(box);
+ root.scrollIntoView({block:'start'});
+}
+showIntegral=function(r){
+ tools52.forEach(x=>x.hidden=true);menu53.hidden=true;
+ before51(r);
+ const legacy=Array.from($('intdetail').children);
+ renderFicha55(r,legacy);
+};
+
+const homeBefore55=homeMode52;homeMode52=function(){homeBefore55();for(const x of tools52){const b=x.querySelector(':scope > .back55');if(b)b.hidden=true;}}; $('modeUrg').onclick=homeMode52;
+
 </script><script src="pwa.js"></script><script type="module" src="auth.js"></script></body></html>
