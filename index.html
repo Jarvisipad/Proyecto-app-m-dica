@@ -348,4 +348,11 @@ renderIntegral();
  expand.onclick=()=>buckets.forEach(d=>d.open=true);collapse.onclick=()=>buckets.forEach(d=>d.open=false);
  };
  renderIntegral();
+
+ // Navigation: keep the original clinical blocks and handlers.
+ const navStyle=document.createElement('style');navStyle.textContent='body{background:#eef5f0;color:#193c30}button{background:#17634b}#intresults{max-height:250px;overflow:auto}#intdetail details{margin:10px 0;border:1px solid #b8d2c3;border-radius:8px;padding:12px}#intdetail summary{font-weight:700;cursor:pointer}#intdetail section{padding:10px;margin:8px 0}#intdetail{scroll-margin-top:12px}';document.head.append(navStyle);
+ const auditBox=$('coverageAudit');if(auditBox){const d=document.createElement('details');const h=document.createElement('summary');h.textContent='Control editorial y filtros avanzados';auditBox.before(d);d.append(h,auditBox);}
+ const finalShow51=showIntegral;showIntegral=function(r){finalShow51(r);const root=$('intdetail');const groups=Array.from(root.querySelectorAll(':scope > details'));const names=['1. Evaluación y decisiones','2. Tratamiento y farmacología','4. Seguridad y revisión editorial','5. Referencias y rutas relacionadas','3. Información clínica complementaria'];groups.forEach((d,i)=>{if(names[i])d.querySelector('summary').textContent=names[i];});if(groups.length===5){for(const i of [0,1,4,2,3])root.append(groups[i]);}root.scrollIntoView({block:'start',behavior:'smooth'});};
+ const catalog=$('integral');const search=$('intsearch');if(catalog&&search){search.placeholder='Buscar patología, signo o síntoma';const label=search.closest('label');if(label)catalog.insertBefore(label,catalog.children[1]);}
+ renderIntegral();
 </script><script src="pwa.js"></script><script type="module" src="auth.js"></script></body></html>
