@@ -1,0 +1,2 @@
+Proyecto App Médica 4.7 — PWA educativa
+Publicar todos los archivos juntos en un alojamiento HTTPS (por ejemplo GitHub Pages). Abrir index.html desde la URL publicada. Probar instalación y modo avión en Safari iOS/iPadOS y Chrome Android después de confirmar copia local. No usar para pacientes reales. No incluye APK, IPA, sincronización clínica ni aprobación. Las búsquedas externas requieren internet.
