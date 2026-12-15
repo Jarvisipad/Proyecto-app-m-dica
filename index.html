@@ -382,4 +382,21 @@ renderIntegral();
  }
  const home53=homeMode52;homeMode52=function(){home53();menu53.hidden=true;};$('modeUrg').onclick=homeMode52;
  renderIntegral();homeMode52();
+
+ // Specialty navigation: use actual catalog groups, not a duplicate catalog.
+ const specialty54=document.createElement('div');specialty54.style.cssText='display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:8px;margin:12px 0';
+ const groupLabel54=document.createElement('p');groupLabel54.setAttribute('role','status');
+ $('intcount').before(specialty54,groupLabel54);
+ let selected54='';
+ const baseFilter54=filterIntegral;
+ filterIntegral=function(area,q){return baseFilter54(area,q).filter(r=>!selected54||r.group===selected54);};
+ const baseRender54=renderIntegral;
+ renderIntegral=function(){baseRender54();const area=$('intarea').value;const q=$('intsearch').value.trim();specialty54.replaceChildren();const rows=integralRows.filter(r=>!area||r.area===area);for(const group of [...new Set(rows.map(r=>r.group))].sort((a,b)=>a.localeCompare(b,'es'))){const b=mk52(group,()=>{selected54=selected54===group?'':group;$('intsearch').value='';renderIntegral();});b.setAttribute('aria-pressed',String(selected54===group));b.style.cssText='margin:0;padding:12px;text-align:left;'+(selected54===group?'outline:3px solid #83bfa1;':'');specialty54.append(b);}
+ groupLabel54.textContent=selected54?'Especialidad: '+selected54:q?'Resultados de búsqueda':'Seleccione una especialidad o escriba una patología.';
+ if(selected54||q){const reset=mk52('Ver todas las especialidades',()=>{selected54='';$('intsearch').value='';renderIntegral();});groupLabel54.append(document.createTextNode(' '),reset);}
+ $('intresults').hidden=!selected54&&!q;
+ };
+ $('intsearch').oninput=()=>{selected54='';renderIntegral();};$('intarea').onchange=()=>{selected54='';renderIntegral();};
+ const open54=showIntegral;showIntegral=function(r){tools52.forEach(x=>x.hidden=true);menu53.hidden=true;open54(r);const back=mk52('Volver a resultados',()=>{$('intdetail').replaceChildren();$('intresults').scrollIntoView({block:'start'});});$('intdetail').prepend(back);};
+ renderIntegral();
 </script><script src="pwa.js"></script><script type="module" src="auth.js"></script></body></html>
