@@ -355,4 +355,19 @@ renderIntegral();
  const finalShow51=showIntegral;showIntegral=function(r){finalShow51(r);const root=$('intdetail');const groups=Array.from(root.querySelectorAll(':scope > details'));const names=['1. Evaluación y decisiones','2. Tratamiento y farmacología','4. Seguridad y revisión editorial','5. Referencias y rutas relacionadas','3. Información clínica complementaria'];groups.forEach((d,i)=>{if(names[i])d.querySelector('summary').textContent=names[i];});if(groups.length===5){for(const i of [0,1,4,2,3])root.append(groups[i]);}root.scrollIntoView({block:'start',behavior:'smooth'});};
  const catalog=$('integral');const search=$('intsearch');if(catalog&&search){search.placeholder='Buscar patología, signo o síntoma';const label=search.closest('label');if(label)catalog.insertBefore(label,catalog.children[1]);}
  renderIntegral();
+
+ // Focused clinical landing; preserve direct section structure for role restrictions.
+ const home52=$('integral'), main52=$('clinicalApp');
+ const originalSections52=Array.from(main52.querySelectorAll(':scope > section'));
+ const tools52=originalSections52.filter(x=>!['integral','study15','evidence15'].includes(x.id)&&!x.querySelector('#authLogout,#pwaStatus'));
+ const nav52=document.createElement('div');nav52.style.cssText='display:flex;gap:8px;flex-wrap:wrap;margin:12px 0';
+ const mk52=(label,fn)=>{const b=document.createElement('button');b.type='button';b.textContent=label;b.onclick=fn;return b;};
+ function homeMode52(){mode15('urg');originalSections52.forEach(x=>x.hidden=x!==home52&&!x.querySelector('#authLogout'));home52.hidden=false;}
+ nav52.append(mk52('Catálogo clínico',homeMode52),mk52('Calculadoras y simulaciones',()=>{homeMode52();tools52.forEach(x=>x.hidden=false);tools52[0]?.scrollIntoView({block:'start'});}),mk52('Instalación y conexión',()=>{const x=originalSections52.find(x=>x.querySelector('#pwaStatus'));if(x){x.hidden=!x.hidden;if(!x.hidden)x.scrollIntoView({block:'start'});}}));
+ home52.prepend(nav52);home52.querySelector('h2').textContent='Buscar patología';
+ const intro52=home52.querySelector(':scope > p');if(intro52)intro52.textContent='Seleccione una ruta educativa. Ninguna está aprobada para atención de pacientes.';
+ $('modeUrg').onclick=homeMode52;
+ for(const id of ['modeStudy','modeEvidence']){const b=$(id);const old=b.onclick;b.onclick=()=>{old();const account=originalSections52.find(x=>x.querySelector('#authLogout'));if(account)account.hidden=false;};}
+ const open52=showIntegral;showIntegral=function(r){open52(r);const root=$('intdetail');for(const b of root.querySelectorAll('button')){if(b.textContent==='Abrir borrador relacionado'){const old=b.onclick;b.onclick=()=>{$('protocolhub').hidden=false;old();};}}if(/hiperosmolar/i.test(r.name)){root.prepend(mk52('Abrir simulación de hiperosmolaridad',()=>{$('ehh15').hidden=false;$('ehh15').scrollIntoView({block:'start'});}));}};
+ renderIntegral();homeMode52();
 </script><script src="pwa.js"></script><script type="module" src="auth.js"></script></body></html>
