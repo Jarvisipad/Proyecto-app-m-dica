@@ -15,10 +15,29 @@ try {
  const email=()=>el('authEmail').value.trim();
  const password=()=>el('authPassword').value;
  const persistence=()=>f.setPersistence(auth,el('authRemember').checked?f.browserLocalPersistence:f.browserSessionPersistence);
- function render(user,profile){lock();for(const id of ['authResend','authCheck','authExit'])el(id).hidden=!user;el('authForm').hidden=!!user;el('authReset').hidden=!!user; if(!user){status('Ingrese sus credenciales o cree una cuenta.');return;}if(!user.emailVerified){status('Verifique su correo mediante el enlace recibido. Después pulse Ya verifiqué mi correo.');return;}if(!navigator.onLine){status('Conéctese a internet para verificar el acceso.');return;}if(!profile){status('No se pudo verificar el perfil. Intente nuevamente.');return;}const roles={admin:'Administrador',doctor:'Médico',student:'Estudiante',reviewer:'Revisor',pending:'Pendiente'};el('authIdentity').textContent='Sesión: '+(user.email||'')+' | '+(profile.name||'Perfil sin nombre')+' | '+(profile.profession||'Profesión sin registrar')+' | Rol: '+(Object.hasOwn(roles,profile.role)?roles[profile.role]:'No reconocido');panel.hidden=true;clinical.hidden=false;}
+ let adminPanel=document.createElement('section');adminPanel.hidden=true;clinical.prepend(adminPanel);
+ const roles={admin:'Administrador',doctor:'Médico',student:'Estudiante',reviewer:'Revisor clínico',pending:'Pendiente',suspended:'Suspendido'};
+ let stopProfile=()=>{}, adminEpoch=0;
+ function clearAdmin(){adminEpoch++;adminPanel.hidden=true;adminPanel.replaceChildren();}
+ function showAdmin(user){
+ clearAdmin();adminPanel.hidden=false;
+ const heading=document.createElement('h2');heading.textContent='Administración de usuarios · 5.0';
+ const refresh=document.createElement('button');refresh.textContent='Actualizar usuarios';
+ const search=document.createElement('input');search.placeholder='Buscar nombre, profesión o UID';
+ const filter=document.createElement('select');filter.add(new Option('Todos los roles',''));for(const [k,v] of Object.entries(roles))filter.add(new Option(v,k));
+ const msg=document.createElement('p'), list=document.createElement('div');msg.setAttribute('role','status');adminPanel.append(heading,refresh,search,filter,msg,list);
+ let rows=[];const epoch=adminEpoch;
+ function draw(){list.replaceChildren();const q=search.value.toLowerCase();for(const row of rows){const p=row.data();if(filter.value&&p.role!==filter.value)continue;if(![p.name,p.profession,row.id].join(' ').toLowerCase().includes(q))continue;
+ const item=document.createElement('section'), label=document.createElement('p');label.textContent=(p.name||'Sin nombre')+' | '+(p.profession||'Sin profesión')+' | '+(roles[p.role]||'Rol desconocido')+' | '+row.id;item.append(label);
+ if(row.id!==user.uid&&p.role!=='admin'){const sel=document.createElement('select');for(const k of ['pending','student','doctor','reviewer','suspended'])sel.add(new Option(roles[k],k));sel.value=p.role;const save=document.createElement('button');save.textContent='Guardar rol';save.onclick=async()=>{if(epoch!==adminEpoch||auth.currentUser!==user||!sel.value||!confirm('¿Cambiar el rol a '+roles[sel.value]+'?'))return;save.disabled=true;try{await dbm.updateDoc(row.ref,{role:sel.value});await load();}catch{msg.textContent='No se pudo cambiar el rol. Revise permisos y conexión.';}finally{save.disabled=false;}};item.append(sel,save);}list.append(item);}}
+ async function load(){refresh.disabled=true;try{const snap=await dbm.getDocsFromServer(dbm.collection(db,'users'));if(epoch!==adminEpoch||auth.currentUser!==user)return;rows=snap.docs;msg.textContent=rows.length+' perfiles registrados';draw();}catch{if(epoch===adminEpoch)msg.textContent='No se pudo consultar usuarios. Revise permisos y conexión.';}finally{refresh.disabled=false;}}
+ refresh.onclick=load;search.oninput=filter.onchange=draw;load();
+ }
+ const accessStyle=document.createElement('style');accessStyle.textContent='#clinicalApp.student-only > section:not(#study15):not(:has(#authLogout)):not(:has(#pwaStatus)),#clinicalApp.student-only > nav,#clinicalApp.student-only > button{display:none!important}#clinicalApp.student-only #study15{display:block!important}';document.head.append(accessStyle);
+ function render(user,profile){lock();clearAdmin();clinical.classList.remove('student-only');for(const id of ['authResend','authCheck','authExit'])el(id).hidden=!user;el('authForm').hidden=!!user;el('authReset').hidden=!!user;if(!user){status('Ingrese sus credenciales o cree una cuenta.');return;}if(!user.emailVerified){status('Verifique su correo mediante el enlace recibido. Después pulse Ya verifiqué mi correo.');return;}if(!navigator.onLine||!profile){status('No se pudo verificar el perfil. Intente nuevamente con conexión.');return;}if(!['admin','doctor','student','reviewer'].includes(profile.role)){status(profile.role==='pending'?'Cuenta pendiente de aprobación.':profile.role==='suspended'?'Cuenta suspendida. Contacte al administrador.':'Rol no autorizado.');return;}el('authIdentity').textContent='Sesión: '+(user.email||'')+' | '+(profile.name||'Perfil sin nombre')+' | '+(profile.profession||'Profesión sin registrar')+' | Rol: '+roles[profile.role];if(profile.role==='student'){clinical.classList.add('student-only');el('modeStudy').click();}else{el('modeUrg').click();}panel.hidden=true;clinical.hidden=false;if(profile.role==='admin')showAdmin(user);}
  let verification=0;
  async function verify(user){
-  const attempt=++verification;lock();
+  const attempt=++verification;stopProfile();clearAdmin();lock();
   if(!user){render(null);return;}
   try{
    await f.reload(user);await f.getIdToken(user,true);
@@ -34,6 +53,7 @@ try {
    if(attempt!==verification||auth.currentUser!==user||!navigator.onLine)return;
    if(profile.uid!==user.uid)throw new Error('Perfil incompatible');
    render(user,profile);
+   stopProfile=dbm.onSnapshot(ref,{includeMetadataChanges:true},snap=>{if(attempt!==verification||auth.currentUser!==user)return;if(snap.metadata.fromCache){lock();clearAdmin();status('Verificando perfil en línea.');return;}const p=snap.data();render(user,p&&p.uid===user.uid?p:null);},()=>{if(attempt===verification){lock();clearAdmin();status('No se pudo verificar el perfil.');}});
   }catch{
    if(attempt!==verification)return;
    status('No fue posible verificar la sesión o el perfil. Conéctese a internet e intente nuevamente.');
@@ -46,7 +66,7 @@ try {
  el('authReset').onclick=()=>run(async()=>{if(!el('authEmail').reportValidity())return;try{await f.sendPasswordResetEmail(auth,email());}catch(e){if(e.code!=='auth/user-not-found')throw e;}status('Si existe una cuenta asociada, recibirá instrucciones para restablecer la contraseña.');});
  el('authResend').onclick=()=>run(async()=>{if(auth.currentUser){await f.sendEmailVerification(auth.currentUser);status('Solicitud de verificación enviada. Revise su correo.');}});
  el('authCheck').onclick=()=>run(()=>verify(auth.currentUser));
- el('authLogout').onclick=el('authExit').onclick=()=>run(async()=>{++verification;lock();await f.signOut(auth);});
- window.addEventListener('offline',()=>{++verification;lock();status('Sin conexión. El acceso requiere verificación en línea.');});window.addEventListener('online',()=>verify(auth.currentUser));
+ el('authLogout').onclick=el('authExit').onclick=()=>run(async()=>{++verification;stopProfile();clearAdmin();lock();await f.signOut(auth);});
+ window.addEventListener('offline',()=>{++verification;stopProfile();clearAdmin();lock();status('Sin conexión. El acceso requiere verificación en línea.');});window.addEventListener('online',()=>verify(auth.currentUser));
  f.onAuthStateChanged(auth,user=>verify(user));controls.forEach(id=>el(id).disabled=false);
 }catch{status('No se pudo cargar Firebase. Compruebe la conexión y recargue la página.');}
