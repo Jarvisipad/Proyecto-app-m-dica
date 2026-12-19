@@ -74,9 +74,10 @@
       const hasNote=!!localNote(row.name);
       if(hasNote)readable++;
       const item=document.createElement('div');
-      item.dataset.localTitle=row.name;item.setAttribute('role','listitem');
+      item.dataset.localTitle=row.name;item.dataset.localArea=row.area||'';item.setAttribute('role','listitem');
       item.style.cssText='display:flex;align-items:center;gap:.5rem;flex-wrap:wrap;padding:.35rem 0;border-bottom:1px solid #cbd5e1';
-      const title=document.createElement(hasNote?'button':'span');title.textContent=row.name;
+      const title=document.createElement(hasNote?'button':'span');
+      title.textContent=[row.name,row.area].filter(Boolean).join(' · ');
       const status=document.createElement('small');status.id='offlineResultStatus'+list.childElementCount;
       status.textContent=hasNote?'Ficha educativa disponible':'Sin ficha local';
       if(hasNote){
