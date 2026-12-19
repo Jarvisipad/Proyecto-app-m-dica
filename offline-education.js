@@ -103,7 +103,8 @@
   window.addEventListener('app-medica-cache-status',refresh);
   window.addEventListener('app-medica-offline-profile',onProfile);
   window.addEventListener('offline',()=>{currentApproved=false;refresh();});
-  window.addEventListener('online',close);
+  // A network hint does not mean the profile was validated; keep the note open.
+  window.addEventListener('online',refresh);
   window.addEventListener('storage',event=>{if(event.key===key){if(!valid()&&mode)close();else refresh();}});
   window.addEventListener('pageshow',()=>{if(mode&&!valid())close();else refresh();});
   window.addEventListener('focus',()=>{if(mode&&!valid())close();else refresh();});

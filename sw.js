@@ -1,7 +1,7 @@
 // Cache one complete educational release, never Firebase or authenticated requests.
 const PREFIX = 'appmedica-pwa:';
 const SCOPE_PREFIX = PREFIX + new URL(self.registration.scope).pathname + ':';
-const CACHE = SCOPE_PREFIX + '58-offline';
+const CACHE = SCOPE_PREFIX + '59-offline';
 const urls = ['./index.html','./manifest.webmanifest','./pwa.js','./auth.js','./offline-education.js','./icon-192.png','./icon-512.png']
   .map(path => new URL(path,self.registration.scope).href);
 const [entry] = urls;

@@ -12,7 +12,7 @@ const fixture={
  'firebase-app.js':'export const initializeApp=x=>x;',
  'firebase-auth.js':`
   const auth={currentUser:{uid:'fixture',email:'ejemplo@example.invalid',emailVerified:true}};
-  export const getAuth=()=>auth,reload=async()=>{},getIdToken=async()=>'fixture';
+  export const getAuth=()=>auth,reload=async()=>{if(window.fixtureBackendUnavailable)throw Object.assign(new Error('synthetic captive connection'),{code:'auth/network-request-failed'});},getIdToken=async()=>'fixture';
   export const onAuthStateChanged=(a,cb)=>{window.fixtureAuthChanged=cb;queueMicrotask(()=>cb(auth.currentUser));};
   export const signOut=async a=>{a.currentUser=null;window.fixtureAuthChanged(null);};
  `,
@@ -31,7 +31,7 @@ const fixture={
   const source=release===0?old:root;
   if(!Object.hasOwn(files,name)||(failAsset&&name==='offline-education.js')){res.writeHead(404).end('missing');return;}
   let body=fs.readFileSync(path.join(source,name));
-  if(release===2&&name==='sw.js')body=Buffer.from(body.toString().replace('58-offline','59-fixture'));
+  if(release===2&&name==='sw.js')body=Buffer.from(body.toString().replace('59-offline','60-fixture'));
   if(release===2&&name==='index.html')body=Buffer.from(body.toString().replace('<body>','<body data-fixture-release="2">'));
   res.writeHead(200,{'Content-Type':files[name],'Cache-Control':'no-store'}).end(body);
  });
@@ -51,7 +51,7 @@ const fixture={
   async function make(role){
    const ctx=await browser.newContext(), p=await ctx.newPage(),errs=[];
    p.on('pageerror',e=>errs.push(e.message));p.setDefaultTimeout(6500);
-   await ctx.addInitScript(role=>window.fixtureRole=role,role);
+   await ctx.addInitScript(role=>{window.fixtureRole=role;window.fixtureDocument=Math.random().toString(36);window.fixtureBackendUnavailable=sessionStorage.getItem('fixtureBackendUnavailable')==='yes';},role);
    await ctx.route('https://www.gstatic.com/firebasejs/**',r=>{
     const name=new URL(r.request().url()).pathname.split('/').at(-1);
     return r.fulfill({headers:{'access-control-allow-origin':'*'},contentType:'text/javascript',body:fixture[name]});
@@ -127,8 +127,21 @@ const fixture={
   assert.equal(await page.getByText('Administración de usuarios · 5.0').count(),0);
   assert.equal(await page.evaluate(async()=>{try{await fetch('/private');return true;}catch{return false;}}),false);
   assert.equal(privateGets,0);
+  // Start this transition on a cold offline page with an open educational note.
+  const doc=await page.evaluate(()=>window.fixtureDocument);
+  await page.evaluate(()=>{sessionStorage.setItem('fixtureBackendUnavailable','yes');window.fixtureBackendUnavailable=true;});
+  await ctx.setOffline(false);
+  await page.waitForFunction(()=>navigator.onLine);
+  await page.waitForFunction(()=>/No fue posible verificar/.test(document.getElementById('authStatus').textContent));
+  assert.equal(await page.evaluate(()=>window.fixtureDocument),doc,'a network hint must not reload the reader');
+  await page.locator('#offlineDetail').getByRole('heading',{name:'Bronquitis aguda'}).waitFor();
+  assert.equal(await page.locator('#clinicalApp').isVisible(),false);
+  assert.equal(await page.evaluate(k=>Boolean(localStorage.getItem(k)),key),true);
+  await ctx.setOffline(true);
+  await page.evaluate(()=>{sessionStorage.removeItem('fixtureBackendUnavailable');window.fixtureBackendUnavailable=false;});
   await ctx.setOffline(false);
   await page.getByText('Administración de usuarios · 5.0').waitFor();
+  assert.equal(await page.evaluate(()=>window.fixtureDocument),doc,'verified recovery also needs no reload');
   assert.equal(await page.locator('#offlineEducation').isVisible(),false);
   // Failed install leaves old, fully functional worker and cache; good install waits.
   release=2;failAsset=true;

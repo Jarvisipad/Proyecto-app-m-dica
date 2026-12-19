@@ -5,10 +5,17 @@ const controls=['authLogin','authRegister','authReset'];
 const localProfile=state=>window.dispatchEvent(new CustomEvent('app-medica-offline-profile',{detail:state}));
 const lock=()=>{clinical.hidden=true;panel.hidden=!el('offlineEducation').hidden;localProfile('unverified');};
 lock();
-let startedOnline=false;
-window.addEventListener('online',()=>{if(!startedOnline)location.reload();});
-try {
- if(!navigator.onLine)throw Error('offline');
+const notConnected='La cuenta requiere verificación en línea. Si habilitó el catálogo educativo, puede abrirlo por separado.';
+let started=false,starting=false,startFailed=false,hadUser=false;
+const retryAuth=document.createElement('button');
+retryAuth.type='button';retryAuth.hidden=true;retryAuth.textContent='Recargar para verificar la cuenta';
+retryAuth.onclick=()=>{if(navigator.onLine&&el('offlineEducation').hidden)location.reload();};
+panel.append(retryAuth);
+async function startAuth(){
+ if(!navigator.onLine||started||starting)return;
+ if(startFailed){retryAuth.hidden=false;return;}
+ starting=true;status('Verificando la conexión con la cuenta…');
+ try {
  const {initializeApp}=await import('https://www.gstatic.com/firebasejs/12.6.0/firebase-app.js');
  const f=await import('https://www.gstatic.com/firebasejs/12.6.0/firebase-auth.js');
  const app=initializeApp({apiKey:'AIzaSyAN6a2aR2b3n7cSqO_qJnzXlCdi9tFO588',authDomain:'proyecto-app-medica-4e5ac.firebaseapp.com',projectId:'proyecto-app-medica-4e5ac',storageBucket:'proyecto-app-medica-4e5ac.firebasestorage.app',messagingSenderId:'629784343650',appId:'1:629784343650:web:bc52b684e7d2ea3cb98d3b'});
@@ -38,7 +45,7 @@ try {
  refresh.onclick=load;search.oninput=filter.onchange=draw;load();
  }
  const accessStyle=document.createElement('style');accessStyle.textContent='#clinicalApp.student-only > section:not(#study15):not(:has(#authLogout)):not(:has(#pwaStatus)),#clinicalApp.student-only > nav,#clinicalApp.student-only > button{display:none!important}#clinicalApp.student-only #study15{display:block!important}';document.head.append(accessStyle);
- function render(user,profile){profileBox.hidden=true;lock();clearAdmin();clinical.classList.remove('student-only');for(const id of ['authResend','authCheck','authExit'])el(id).hidden=!user||(id==='authResend'&&user.emailVerified);el('authForm').hidden=!!user;el('authReset').hidden=!!user;if(!user){localProfile('locked');status('Ingrese sus credenciales o cree una cuenta.');return;}if(!user.emailVerified){localProfile('locked');status('Verifique su correo mediante el enlace recibido. Después pulse Ya verifiqué mi correo.');return;}if(!navigator.onLine||!profile){status('No se pudo verificar el perfil. Intente nuevamente con conexión.');return;}if(profile.role!=='suspended'&&(!profile.name?.trim()||!profile.profession?.trim())){localProfile('locked');profileBox.hidden=false;profileName.value=profile.name||'';profileProfession.value=profile.profession||'';status('Complete su perfil para continuar.');return;}if(!['admin','doctor','student','reviewer'].includes(profile.role)){localProfile('locked');status(profile.role==='pending'?'Cuenta pendiente de aprobación.':profile.role==='suspended'?'Cuenta suspendida. Contacte al administrador.':'Rol no autorizado.');return;}el('authIdentity').textContent='Sesión: '+(user.email||'')+' | '+(profile.name||'Perfil sin nombre')+' | '+(profile.profession||'Profesión sin registrar')+' | Rol: '+roles[profile.role];if(profile.role==='student'){clinical.classList.add('student-only');el('modeStudy').click();}else{el('modeUrg').click();}panel.hidden=true;clinical.hidden=false;localProfile(profile.role==='student'?'locked':'catalog');if(profile.role==='admin')showAdmin(user);}
+ function render(user,profile){profileBox.hidden=true;lock();clearAdmin();clinical.classList.remove('student-only');for(const id of ['authResend','authCheck','authExit'])el(id).hidden=!user||(id==='authResend'&&user.emailVerified);el('authForm').hidden=!!user;el('authReset').hidden=!!user;if(!user){status('Ingrese sus credenciales o cree una cuenta.');return;}if(!user.emailVerified){localProfile('locked');status('Verifique su correo mediante el enlace recibido. Después pulse Ya verifiqué mi correo.');return;}if(!navigator.onLine||!profile){status('No se pudo verificar el perfil. Intente nuevamente con conexión.');return;}if(profile.role!=='suspended'&&(!profile.name?.trim()||!profile.profession?.trim())){localProfile('locked');profileBox.hidden=false;profileName.value=profile.name||'';profileProfession.value=profile.profession||'';status('Complete su perfil para continuar.');return;}if(!['admin','doctor','student','reviewer'].includes(profile.role)){localProfile('locked');status(profile.role==='pending'?'Cuenta pendiente de aprobación.':profile.role==='suspended'?'Cuenta suspendida. Contacte al administrador.':'Rol no autorizado.');return;}el('authIdentity').textContent='Sesión: '+(user.email||'')+' | '+(profile.name||'Perfil sin nombre')+' | '+(profile.profession||'Profesión sin registrar')+' | Rol: '+roles[profile.role];if(profile.role==='student'){clinical.classList.add('student-only');el('modeStudy').click();}else{el('modeUrg').click();}panel.hidden=true;clinical.hidden=false;localProfile(profile.role==='student'?'locked':'catalog');if(profile.role==='admin')showAdmin(user);}
  const profileBox=document.createElement('form');profileBox.hidden=true;
  const profileName=document.createElement('input');profileName.placeholder='Nombre completo';profileName.setAttribute('aria-label','Nombre completo');profileName.required=true;profileName.maxLength=120;
  const profileProfession=document.createElement('input');profileProfession.placeholder='Profesión o carrera';profileProfession.setAttribute('aria-label','Profesión o carrera');profileProfession.required=true;profileProfession.maxLength=100;
@@ -47,6 +54,7 @@ try {
  let verification=0;
  async function verify(user){
   const attempt=++verification;stopProfile();clearAdmin();lock();
+  if(!navigator.onLine){status(notConnected);return;}
   if(!user){render(null);return;}
   try{
    await f.reload(user);await f.getIdToken(user,true);
@@ -78,5 +86,17 @@ try {
  el('authCheck').onclick=()=>run(()=>verify(auth.currentUser));
  el('authLogout').onclick=el('authExit').onclick=()=>run(async()=>{++verification;stopProfile();clearAdmin();lock();localProfile('locked');await f.signOut(auth);});
  window.addEventListener('offline',()=>{++verification;stopProfile();clearAdmin();lock();status('Sin conexión. La cuenta requiere verificación en línea. Si habilitó el catálogo educativo, puede abrirlo por separado.');});window.addEventListener('online',()=>verify(auth.currentUser));
- startedOnline=true;f.onAuthStateChanged(auth,user=>verify(user));controls.forEach(id=>el(id).disabled=false);
- }catch{status(navigator.onLine?'No se pudo cargar Firebase. Compruebe la conexión y recargue la página.':'Sin conexión. La cuenta requiere verificación en línea. Si habilitó el catálogo educativo, puede abrirlo por separado.');}
+ started=true;
+ f.onAuthStateChanged(auth,user=>{
+  if(!user&&hadUser)localProfile('locked');
+  hadUser=!!user;
+  void verify(user);
+ });
+ controls.forEach(id=>el(id).disabled=false);
+ }catch{
+  startFailed=true;retryAuth.hidden=!navigator.onLine;status(notConnected);
+ }finally{starting=false;}
+}
+window.addEventListener('online',()=>{if(!started)void startAuth();});
+window.addEventListener('offline',()=>{if(!started){retryAuth.hidden=true;status(notConnected);}});
+if(navigator.onLine)void startAuth();else status(notConnected);

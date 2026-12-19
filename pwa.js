@@ -3,7 +3,7 @@
   const flag=document.getElementById('offlineCacheStatus');
   let prompt=null, ready=false, registration=null, generation=0;
   function update(){
-    status.textContent=(navigator.onLine?'Con conexión. ':'Sin conexión: vigencia clínica no verificable. ')+
+    status.textContent=(navigator.onLine?'Red detectada; la cuenta se verifica por separado. ':'Sin conexión: vigencia clínica no verificable. ')+
       (ready?'Copia educativa local preparada.':'Copia local aún no confirmada.')+
       (registration?.waiting?' Hay una actualización lista. Cierre las ventanas de la app y vuelva a abrirla.':'');
     flag.dataset.ready=String(ready);
