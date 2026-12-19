@@ -44,12 +44,13 @@
     }catch{by('offlinePrepareStatus').textContent='El dispositivo no permitió guardar la preferencia.';}
     refresh();
   });
+  const localNote=name=>Object.hasOwn(clinicalNotes,name)?clinicalNotes[name]:null;
   function showRoute(row){
     // Use public in-memory material already in the bundled HTML, never a saved user record.
     const root=by('offlineDetail'); root.replaceChildren();
     const h=document.createElement('h3');h.textContent=row.name;h.tabIndex=-1;root.append(h);h.focus({preventScroll:true});root.scrollIntoView({block:'start'});
     const note=document.createElement('p');note.textContent=[row.area,row.group].filter(Boolean).join(' / ');root.append(note);
-    const record=clinicalNotes[row.name];
+    const record=localNote(row.name);
     if(!record){
       const p=document.createElement('p');p.textContent='Esta entrada no tiene una ficha específica disponible en esta vista local. Consulte los borradores vinculados al volver a conectarse.';root.append(p);return;
     }
@@ -64,15 +65,27 @@
   }
   function populate(){
     const query=by('offlineSearch').value;
-    const list=by('offlineList');list.replaceChildren();
+    const list=by('offlineList');list.replaceChildren();by('offlineDetail').replaceChildren();
     const matches=search44(integralRows,'',query);
     // Keep the existing ability to look up an entire area by its label.
     const rows=matches.length?matches:integralRows.filter(row=>normIntegral(row.area)===normIntegral(query.trim()));
-    by('offlineCount').textContent=rows.length+' temas del catálogo local.';
+    let readable=0;
     for(const row of rows){
-      const b=document.createElement('button');b.type='button';b.textContent=row.name;
-      b.addEventListener('click',()=>showRoute(row));list.append(b);
+      const hasNote=!!localNote(row.name);
+      if(hasNote)readable++;
+      const item=document.createElement('div');
+      item.dataset.localTitle=row.name;item.setAttribute('role','listitem');
+      item.style.cssText='display:flex;align-items:center;gap:.5rem;flex-wrap:wrap;padding:.35rem 0;border-bottom:1px solid #cbd5e1';
+      const title=document.createElement(hasNote?'button':'span');title.textContent=row.name;
+      const status=document.createElement('small');status.id='offlineResultStatus'+list.childElementCount;
+      status.textContent=hasNote?'Ficha educativa disponible':'Sin ficha local';
+      if(hasNote){
+        title.type='button';title.setAttribute('aria-describedby',status.id);
+        title.addEventListener('click',()=>showRoute(row));
+      }
+      item.append(title,status);list.append(item);
     }
+    by('offlineCount').textContent=rows.length+(rows.length===1?' resultado':' resultados')+' · '+readable+' con ficha educativa local.';
   }
   readOnly.addEventListener('click',()=>{
     if(!valid()||!ready()||!by('clinicalApp').hidden)return;
@@ -84,6 +97,7 @@
     by('offlineSearch').focus();
   });
   by('offlineClose').addEventListener('click',close);
+  by('offlineList').setAttribute('role','list');
   by('offlineSearch').placeholder='Ej.: ACV, IVU o dolor precordial';
   by('offlineSearch').addEventListener('input',populate);
   window.addEventListener('app-medica-cache-status',refresh);

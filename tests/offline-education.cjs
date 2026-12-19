@@ -31,7 +31,7 @@ const fixture={
   const source=release===0?old:root;
   if(!Object.hasOwn(files,name)||(failAsset&&name==='offline-education.js')){res.writeHead(404).end('missing');return;}
   let body=fs.readFileSync(path.join(source,name));
-  if(release===2&&name==='sw.js')body=Buffer.from(body.toString().replace('57-offline','58-fixture'));
+  if(release===2&&name==='sw.js')body=Buffer.from(body.toString().replace('58-offline','59-fixture'));
   if(release===2&&name==='index.html')body=Buffer.from(body.toString().replace('<body>','<body data-fixture-release="2">'));
   res.writeHead(200,{'Content-Type':files[name],'Cache-Control':'no-store'}).end(body);
  });
@@ -91,11 +91,21 @@ const fixture={
   await page.locator('#offlineOpen').click();
   await page.locator('#offlineEducation').waitFor();
   assert.equal(await page.locator('#clinicalApp').isVisible(),false);
+  await page.locator('#offlineSearch').fill('dolor precordial');
+  assert.equal(await page.locator('#offlineList').getByText('Sin ficha local',{exact:true}).count(),2);
+  assert.equal(await page.locator('#offlineList button').count(),0);
+  assert.match(await page.locator('#offlineCount').textContent(),/2 resultados.*0 con ficha/);
+  await page.locator('#offlineSearch').fill('ACV');
+  assert.equal(await page.locator('#offlineList').getByText('Ficha educativa disponible',{exact:true}).count(),1);
+  await page.locator('#offlineList').getByRole('button',{name:'Déficit neurológico agudo',exact:true}).click();
+  await page.locator('#offlineDetail').getByRole('heading',{name:'Déficit neurológico agudo',exact:true}).waitFor();
+  await page.locator('#offlineSearch').fill('dolor precordial');
+  assert.equal(await page.locator('#offlineDetail').getByRole('heading').count(),0);
   for(const [term,expected] of termCases){
     const online=await page.evaluate(term=>search44(integralRows,'',term).map(row=>row.name),term);
     assert.deepEqual([...online].sort(),[...expected].sort(),term+' online expected routes');
     await page.locator('#offlineSearch').fill(term);
-    assert.deepEqual((await page.locator('#offlineList button').allTextContents()).sort(),[...expected].sort(),term+' offline parity');
+    assert.deepEqual((await page.locator('#offlineList [data-local-title]').evaluateAll(nodes=>nodes.map(n=>n.dataset.localTitle))).sort(),[...expected].sort(),term+' offline parity');
   }
   await page.locator('#offlineSearch').fill('IVU');
   await page.locator('#offlineList').getByRole('button',{name:'Pielonefritis',exact:true}).click();
@@ -103,11 +113,12 @@ const fixture={
   // Exercise the absent-ficha case without changing any real catalogue content.
   await page.evaluate(()=>integralRows.push({name:'Ruta sintética sin ficha',area:'Pruebas',group:'Pruebas'}));
   await page.locator('#offlineSearch').fill('Ruta sintética sin ficha');
-  await page.locator('#offlineList').getByRole('button',{name:'Ruta sintética sin ficha',exact:true}).click();
-  await page.locator('#offlineDetail').getByText(/no tiene una ficha específica disponible/).waitFor();
+  assert.equal(await page.locator('#offlineList').getByText('Ruta sintética sin ficha',{exact:true}).count(),1);
+  assert.equal(await page.locator('#offlineList').getByRole('button').count(),0);
+  assert.equal(await page.locator('#offlineList').getByText('Sin ficha local',{exact:true}).count(),1);
   await page.evaluate(()=>integralRows.pop());
   await page.locator('#offlineSearch').fill('Consulta externa');
-  assert((await page.locator('#offlineList button').count())>0,'preserve whole-area searches');
+  assert((await page.locator('#offlineList [data-local-title]').count())>0,'preserve whole-area searches');
   await page.locator('#offlineSearch').fill('bronquitis aguda');
   await page.locator('#offlineList').getByRole('button',{name:'Bronquitis aguda',exact:true}).click();
   await page.locator('#offlineDetail').getByRole('heading',{name:'Bronquitis aguda'}).waitFor();
