@@ -31,7 +31,7 @@ const fixture={
   const source=release===0?old:root;
   if(!Object.hasOwn(files,name)||(failAsset&&name==='offline-education.js')){res.writeHead(404).end('missing');return;}
   let body=fs.readFileSync(path.join(source,name));
-  if(release===2&&name==='sw.js')body=Buffer.from(body.toString().replace('60-offline','61-fixture'));
+  if(release===2&&name==='sw.js')body=Buffer.from(body.toString().replace('61-offline','62-fixture'));
   if(release===2&&name==='index.html')body=Buffer.from(body.toString().replace('<body>','<body data-fixture-release="2">'));
   res.writeHead(200,{'Content-Type':files[name],'Cache-Control':'no-store'}).end(body);
  });
@@ -44,6 +44,15 @@ const fixture={
     ['ACV',['Déficit neurológico agudo']],
     ['IVU',['Cistitis aguda no complicada','Pielonefritis']],
     ['dolor precordial',['Dolor torácico','Síndrome coronario agudo']],
+    ['¿Me duele el pecho?',['Dolor torácico']],
+    ['dolor en el pecho',['Dolor torácico']],
+    ['dificultad respiratoria',['Disnea aguda']],
+    ['falta de aire',['Disnea aguda']],
+    ['dificultad respiratoria en niños',['Dificultad respiratoria en niños']],
+    ['Vómito con sangre',['Hemorragia digestiva','Sangrado digestivo alto']],
+    ['FA',['Fibrilación auricular']],
+    ['FA arritmia',['Fibrilación auricular']],
+    ['cefalea aguda',['Cefalea aguda']],
     ['INFARTO',['Dolor torácico','Síndrome coronario agudo']],
     ['bronquitis aguda',['Bronquitis aguda']],
     ['zzsincoincidenciasxzz',[]]
@@ -124,6 +133,12 @@ const fixture={
     assert.deepEqual([...online].sort(),[...expected].sort(),term+' online expected routes');
     await page.locator('#offlineSearch').fill(term);
     assert.deepEqual((await page.locator('#offlineList [data-local-title]').evaluateAll(nodes=>nodes.map(n=>n.dataset.localTitle))).sort(),[...expected].sort(),term+' offline parity');
+  }
+  assert.deepEqual(await page.evaluate(()=>search44(integralRows,'Salud territorial','falta de aire')),[],'symptom queries respect area filters');
+  for(const [term,expected] of [['dolor en el pecho',1],['vómito con sangre',2]]){
+   await page.locator('#offlineSearch').fill(term);
+   assert.equal(await page.locator('#offlineList').getByText('Sin ficha local',{exact:true}).count(),expected);
+   assert.equal(await page.locator('#offlineList button').count(),0);
   }
   await page.locator('#offlineSearch').fill('IVU');
   await page.locator('#offlineList').getByRole('button',{name:/^Pielonefritis · /}).click();

@@ -99,7 +99,7 @@
   });
   by('offlineClose').addEventListener('click',close);
   by('offlineList').setAttribute('role','list');
-  by('offlineSearch').placeholder='Ej.: ACV, IVU o dolor precordial';
+  by('offlineSearch').placeholder='Ej.: ACV, IVU o dolor en el pecho';
   by('offlineSearch').addEventListener('input',populate);
   window.addEventListener('app-medica-cache-status',refresh);
   window.addEventListener('app-medica-offline-profile',onProfile);
