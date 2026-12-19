@@ -31,7 +31,7 @@ const fixture={
   const source=release===0?old:root;
   if(!Object.hasOwn(files,name)||(failAsset&&name==='offline-education.js')){res.writeHead(404).end('missing');return;}
   let body=fs.readFileSync(path.join(source,name));
-  if(release===2&&name==='sw.js')body=Buffer.from(body.toString().replace('56-offline','57-fixture'));
+  if(release===2&&name==='sw.js')body=Buffer.from(body.toString().replace('57-offline','58-fixture'));
   if(release===2&&name==='index.html')body=Buffer.from(body.toString().replace('<body>','<body data-fixture-release="2">'));
   res.writeHead(200,{'Content-Type':files[name],'Cache-Control':'no-store'}).end(body);
  });
@@ -40,6 +40,14 @@ const fixture={
  const browser=await chromium.launch({executablePath:process.env.CHROME_HEADLESS_SHELL,args:['--no-sandbox']});
  try{
   const key='app-medica-copia-educativa-v1';
+  const termCases=[
+    ['ACV',['Déficit neurológico agudo']],
+    ['IVU',['Cistitis aguda no complicada','Pielonefritis']],
+    ['dolor precordial',['Dolor torácico','Síndrome coronario agudo']],
+    ['INFARTO',['Dolor torácico','Síndrome coronario agudo']],
+    ['bronquitis aguda',['Bronquitis aguda']],
+    ['zzsincoincidenciasxzz',[]]
+  ];
   async function make(role){
    const ctx=await browser.newContext(), p=await ctx.newPage(),errs=[];
    p.on('pageerror',e=>errs.push(e.message));p.setDefaultTimeout(6500);
@@ -54,6 +62,10 @@ const fixture={
   if(old){
    // Upgrade from the actual existing worker; ensure local readiness is not guessed.
    release=0;await p.goto(url);await p.waitForFunction(()=>!!navigator.serviceWorker.controller);
+   if(fs.existsSync(path.join(old,'offline-education.js'))){
+    await p.locator('#offlinePrepare').click();
+    assert.match(await p.locator('#offlinePrepareStatus').textContent(),/24 horas/);
+   }
    release=1;
    await p.evaluate(async()=>{const reg=await navigator.serviceWorker.ready;await reg.update();});
    await p.waitForFunction(async()=>!!(await navigator.serviceWorker.getRegistration()).waiting);
@@ -65,6 +77,7 @@ const fixture={
   const confirmCache=async pg=>pg.waitForFunction(()=>document.getElementById('offlineCacheStatus').dataset.ready==='true');
   await page.goto(url);await confirmCache(page);
   await page.getByText('Administración de usuarios · 5.0').waitFor();
+  if(old&&fs.existsSync(path.join(old,'offline-education.js')))assert.match(await page.locator('#offlinePrepare').textContent(),/Renovar/);
   await page.locator('#offlinePrepare').click();
   assert.match(await page.locator('#offlinePrepareStatus').textContent(),/24 horas/);
   assert.equal(await page.evaluate(k=>/^\d+$/.test(localStorage.getItem(k)),key),true);
@@ -78,6 +91,23 @@ const fixture={
   await page.locator('#offlineOpen').click();
   await page.locator('#offlineEducation').waitFor();
   assert.equal(await page.locator('#clinicalApp').isVisible(),false);
+  for(const [term,expected] of termCases){
+    const online=await page.evaluate(term=>search44(integralRows,'',term).map(row=>row.name),term);
+    assert.deepEqual([...online].sort(),[...expected].sort(),term+' online expected routes');
+    await page.locator('#offlineSearch').fill(term);
+    assert.deepEqual((await page.locator('#offlineList button').allTextContents()).sort(),[...expected].sort(),term+' offline parity');
+  }
+  await page.locator('#offlineSearch').fill('IVU');
+  await page.locator('#offlineList').getByRole('button',{name:'Pielonefritis',exact:true}).click();
+  await page.locator('#offlineDetail h3').getByText('Pielonefritis',{exact:true}).waitFor();
+  // Exercise the absent-ficha case without changing any real catalogue content.
+  await page.evaluate(()=>integralRows.push({name:'Ruta sintética sin ficha',area:'Pruebas',group:'Pruebas'}));
+  await page.locator('#offlineSearch').fill('Ruta sintética sin ficha');
+  await page.locator('#offlineList').getByRole('button',{name:'Ruta sintética sin ficha',exact:true}).click();
+  await page.locator('#offlineDetail').getByText(/no tiene una ficha específica disponible/).waitFor();
+  await page.evaluate(()=>integralRows.pop());
+  await page.locator('#offlineSearch').fill('Consulta externa');
+  assert((await page.locator('#offlineList button').count())>0,'preserve whole-area searches');
   await page.locator('#offlineSearch').fill('bronquitis aguda');
   await page.locator('#offlineList').getByRole('button',{name:'Bronquitis aguda',exact:true}).click();
   await page.locator('#offlineDetail').getByRole('heading',{name:'Bronquitis aguda'}).waitFor();
@@ -139,6 +169,6 @@ const fixture={
   assert.equal(await past.p.locator('#offlineOpen').isVisible(),false);
   assert.equal(await past.p.locator('#clinicalApp').isVisible(),false);
   await past.ctx.close();
-  console.log('PASS: instalación, actualización atómica y fallo de precarga; catálogo opt-in tras recargar sin red; aislamiento de cuenta y admin; reconexión, cierre, roles y caducidad.');
+  console.log('PASS: instalación, actualización atómica y fallo de precarga; catálogo opt-in y siglas tras recargar sin red; aislamiento de cuenta y admin; reconexión, cierre, roles y caducidad.');
  }finally{await browser.close();await new Promise(r=>server.close(r));}
 })().catch(error=>{console.error(error);process.exitCode=1;});

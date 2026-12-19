@@ -62,11 +62,12 @@
       title.textContent=label;body.textContent=value;block.open=k==='assessment';block.append(title,body);root.append(block);
     }
   }
-  const normalize=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim().toLowerCase();
   function populate(){
-    const query=normalize(by('offlineSearch').value);
+    const query=by('offlineSearch').value;
     const list=by('offlineList');list.replaceChildren();
-    const rows=integralRows.filter(row=>normalize(row.name+' '+row.area+' '+row.group).includes(query));
+    const matches=search44(integralRows,'',query);
+    // Keep the existing ability to look up an entire area by its label.
+    const rows=matches.length?matches:integralRows.filter(row=>normIntegral(row.area)===normIntegral(query.trim()));
     by('offlineCount').textContent=rows.length+' temas del catálogo local.';
     for(const row of rows){
       const b=document.createElement('button');b.type='button';b.textContent=row.name;
@@ -83,6 +84,7 @@
     by('offlineSearch').focus();
   });
   by('offlineClose').addEventListener('click',close);
+  by('offlineSearch').placeholder='Ej.: ACV, IVU o dolor precordial';
   by('offlineSearch').addEventListener('input',populate);
   window.addEventListener('app-medica-cache-status',refresh);
   window.addEventListener('app-medica-offline-profile',onProfile);
