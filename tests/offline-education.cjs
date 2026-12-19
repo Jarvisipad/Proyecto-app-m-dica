@@ -1,0 +1,144 @@
+const assert=require('node:assert/strict');
+const fs=require('node:fs');
+const path=require('node:path');
+const http=require('node:http');
+const {chromium}=require('playwright');
+const root=path.resolve(__dirname,'..'), old=process.env.APP_MEDICA_OLD;
+const files={
+ 'index.html':'text/html; charset=utf-8','sw.js':'application/javascript','auth.js':'application/javascript','pwa.js':'application/javascript','offline-education.js':'application/javascript','manifest.webmanifest':'application/manifest+json','icon-192.png':'image/png','icon-512.png':'image/png'
+};
+let release=1, failAsset=false, privateGets=0;
+const fixture={
+ 'firebase-app.js':'export const initializeApp=x=>x;',
+ 'firebase-auth.js':`
+  const auth={currentUser:{uid:'fixture',email:'ejemplo@example.invalid',emailVerified:true}};
+  export const getAuth=()=>auth,reload=async()=>{},getIdToken=async()=>'fixture';
+  export const onAuthStateChanged=(a,cb)=>{window.fixtureAuthChanged=cb;queueMicrotask(()=>cb(auth.currentUser));};
+  export const signOut=async a=>{a.currentUser=null;window.fixtureAuthChanged(null);};
+ `,
+ 'firebase-firestore.js':`
+  const profile=role=>({uid:'fixture',name:'Persona ficticia',profession:'Profesión ficticia',role});
+  export const getFirestore=()=>({}),doc=()=>({}),collection=()=>({}),getDocsFromServer=async()=>({docs:[]});
+  export const runTransaction=async(_,fn)=>fn({get:async()=>({exists:()=>true,data:()=>profile(window.fixtureRole)}),set(){}});
+  export const onSnapshot=(_,opts,success,error)=>{window.fixtureProfile=(role,fromCache=false)=>success({metadata:{fromCache},data:()=>profile(role)});return ()=>{delete window.fixtureProfile;};};
+ `
+};
+(async()=>{
+ const server=http.createServer((req,res)=>{
+  const url=new URL(req.url,'http://localhost');
+  if(url.pathname==='/private'){privateGets++;res.end('not a cached route');return;}
+  let name=url.pathname.replace(/^\/app\//,'')||'index.html';
+  const source=release===0?old:root;
+  if(!Object.hasOwn(files,name)||(failAsset&&name==='offline-education.js')){res.writeHead(404).end('missing');return;}
+  let body=fs.readFileSync(path.join(source,name));
+  if(release===2&&name==='sw.js')body=Buffer.from(body.toString().replace('56-offline','57-fixture'));
+  if(release===2&&name==='index.html')body=Buffer.from(body.toString().replace('<body>','<body data-fixture-release="2">'));
+  res.writeHead(200,{'Content-Type':files[name],'Cache-Control':'no-store'}).end(body);
+ });
+ await new Promise(r=>server.listen(0,'127.0.0.1',r));
+ const url='http://127.0.0.1:'+server.address().port+'/app/';
+ const browser=await chromium.launch({executablePath:process.env.CHROME_HEADLESS_SHELL,args:['--no-sandbox']});
+ try{
+  const key='app-medica-copia-educativa-v1';
+  async function make(role){
+   const ctx=await browser.newContext(), p=await ctx.newPage(),errs=[];
+   p.on('pageerror',e=>errs.push(e.message));p.setDefaultTimeout(6500);
+   await ctx.addInitScript(role=>window.fixtureRole=role,role);
+   await ctx.route('https://www.gstatic.com/firebasejs/**',r=>{
+    const name=new URL(r.request().url()).pathname.split('/').at(-1);
+    return r.fulfill({headers:{'access-control-allow-origin':'*'},contentType:'text/javascript',body:fixture[name]});
+   });
+   return {ctx,p,errs};
+  }
+  const {ctx,p,errs}=await make('admin');
+  if(old){
+   // Upgrade from the actual existing worker; ensure local readiness is not guessed.
+   release=0;await p.goto(url);await p.waitForFunction(()=>!!navigator.serviceWorker.controller);
+   release=1;
+   await p.evaluate(async()=>{const reg=await navigator.serviceWorker.ready;await reg.update();});
+   await p.waitForFunction(async()=>!!(await navigator.serviceWorker.getRegistration()).waiting);
+   await p.close();
+  }
+  const page=old?await ctx.newPage():p;
+  const errors=old?[]:errs;if(old)page.on('pageerror',e=>errors.push(e.message));
+  page.setDefaultTimeout(6500);
+  const confirmCache=async pg=>pg.waitForFunction(()=>document.getElementById('offlineCacheStatus').dataset.ready==='true');
+  await page.goto(url);await confirmCache(page);
+  await page.getByText('Administración de usuarios · 5.0').waitFor();
+  await page.locator('#offlinePrepare').click();
+  assert.match(await page.locator('#offlinePrepareStatus').textContent(),/24 horas/);
+  assert.equal(await page.evaluate(k=>/^\d+$/.test(localStorage.getItem(k)),key),true);
+  await page.evaluate(()=>window.fixtureProfile('admin',true));
+  await page.locator('#clinicalApp').waitFor({state:'hidden'});
+  await page.evaluate(()=>window.fixtureProfile('admin'));
+  await page.locator('#clinicalApp').waitFor();
+  await ctx.setOffline(true);
+  await page.locator('#clinicalApp').waitFor({state:'hidden'});
+  await page.reload();await confirmCache(page);
+  await page.locator('#offlineOpen').click();
+  await page.locator('#offlineEducation').waitFor();
+  assert.equal(await page.locator('#clinicalApp').isVisible(),false);
+  await page.locator('#offlineSearch').fill('bronquitis aguda');
+  await page.locator('#offlineList').getByRole('button',{name:'Bronquitis aguda',exact:true}).click();
+  await page.locator('#offlineDetail').getByRole('heading',{name:'Bronquitis aguda'}).waitFor();
+  await page.locator('#offlineDetail').getByText('Tratamiento · borrador',{exact:true}).waitFor();
+  assert.equal(await page.locator('#offlineEducation input,#offlineEducation textarea').count(),1);
+  assert.equal(await page.getByText('Administración de usuarios · 5.0').count(),0);
+  assert.equal(await page.evaluate(async()=>{try{await fetch('/private');return true;}catch{return false;}}),false);
+  assert.equal(privateGets,0);
+  await ctx.setOffline(false);
+  await page.getByText('Administración de usuarios · 5.0').waitFor();
+  assert.equal(await page.locator('#offlineEducation').isVisible(),false);
+  // Failed install leaves old, fully functional worker and cache; good install waits.
+  release=2;failAsset=true;
+  const nextState=()=>page.evaluate(async()=>{
+   const reg=await navigator.serviceWorker.ready;
+   const install=new Promise(resolve=>reg.addEventListener('updatefound',()=>{
+    const worker=reg.installing;
+    worker.addEventListener('statechange',()=>{if(['redundant','installed','activated'].includes(worker.state))resolve(worker.state);});
+   },{once:true}));
+   await reg.update();return install;
+  });
+  assert.equal(await nextState(),'redundant');
+  assert.equal(await page.locator('body').getAttribute('data-fixture-release'),null);
+  failAsset=false;assert.equal(await nextState(),'installed');
+  await page.reload();
+  assert.equal(await page.locator('body').getAttribute('data-fixture-release'),null);
+  await page.locator('#pwaStatus').evaluate(n=>n.closest('section').hidden=false);
+  await page.getByText(/Hay una actualización lista/).waitFor();
+  await page.close();
+  const updated=await ctx.newPage();updated.on('pageerror',e=>errors.push(e.message));
+  await updated.goto(url);await confirmCache(updated);
+  assert.equal(await updated.locator('body').getAttribute('data-fixture-release'),'2');
+  const ownCaches=await updated.evaluate(()=>caches.keys());
+  assert.equal(ownCaches.filter(x=>x.startsWith('appmedica-pwa:')).length,1);
+  await updated.evaluate(()=>window.fixtureProfile('suspended'));
+  assert.equal(await updated.evaluate(k=>localStorage.getItem(k),key),null);
+  await updated.evaluate(()=>window.fixtureProfile('admin'));
+  await updated.locator('#offlinePrepare').click();
+  assert.match(await updated.locator('#offlinePrepareStatus').textContent(),/24 horas/);
+  await updated.locator('#authLogout').click();
+  assert.equal(await updated.evaluate(k=>localStorage.getItem(k),key),null);
+  await ctx.setOffline(true);await updated.reload();await confirmCache(updated);
+  assert.equal(await updated.locator('#offlineOpen').isVisible(),false);
+  assert.equal(await updated.locator('#clinicalApp').isVisible(),false);
+  assert.deepEqual(errors,[]);await ctx.close();
+  for(const role of ['student','suspended','pending']){
+   const {ctx,p,errs}=await make(role);
+   await p.goto(url);await confirmCache(p);
+   await p.waitForFunction(()=>typeof window.fixtureAuthChanged==='function');
+   if(role==='student')await p.locator('#study15').waitFor();
+   else await p.locator('#authStatus').getByText(role==='pending'?/pendiente de aprobación/:/Cuenta suspendida/).waitFor();
+   assert.equal(await p.locator('#offlinePrepare').isVisible(),false);
+   assert.equal(await p.locator('#offlineEducation').isVisible(),false);
+   assert.deepEqual(errs,[]);await ctx.close();
+  }
+  const past=await make('doctor');await past.p.goto(url);await confirmCache(past.p);await past.p.locator('#offlinePrepare').click();
+  await past.p.evaluate(key=>localStorage.setItem(key,String(Date.now()-86400001)),key);
+  await past.ctx.setOffline(true);await past.p.reload();await confirmCache(past.p);
+  assert.equal(await past.p.locator('#offlineOpen').isVisible(),false);
+  assert.equal(await past.p.locator('#clinicalApp').isVisible(),false);
+  await past.ctx.close();
+  console.log('PASS: instalación, actualización atómica y fallo de precarga; catálogo opt-in tras recargar sin red; aislamiento de cuenta y admin; reconexión, cierre, roles y caducidad.');
+ }finally{await browser.close();await new Promise(r=>server.close(r));}
+})().catch(error=>{console.error(error);process.exitCode=1;});

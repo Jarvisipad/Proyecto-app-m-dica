@@ -1,0 +1,95 @@
+(()=>{
+  const by=id=>document.getElementById(id);
+  const LOGIN=by('authPanel'), OFFLINE=by('offlineEducation');
+  const readOnly=by('offlineOpen'), prepare=by('offlinePrepare'), cache=by('offlineCacheStatus');
+  const key='app-medica-copia-educativa-v1';
+  const day=24*60*60*1000;
+  let currentApproved=false;
+  let mode=false, expiry=null;
+  const ready=()=>cache.dataset.ready==='true';
+  function valid(){
+    try{
+      const saved=Number(localStorage.getItem(key)),age=Date.now()-saved;
+      return Number.isFinite(saved)&&saved>0&&age>=0&&age<day;
+    }catch{return false;}
+  }
+  function refresh(){
+    readOnly.hidden=!(valid()&&(ready()||mode));
+    prepare.hidden=!currentApproved;
+    prepare.disabled=!ready()||!navigator.onLine;
+    prepare.textContent=valid()?'Renovar copia educativa por 24 horas':'Habilitar catálogo sin conexión por 24 horas';
+  }
+  function close(){
+    clearTimeout(expiry);mode=false;OFFLINE.hidden=true;by('offlineDetail').replaceChildren();
+    if(by('clinicalApp').hidden)LOGIN.hidden=false;
+    refresh();
+  }
+  function revoke(){
+    currentApproved=false;
+    try{localStorage.removeItem(key);}catch{}
+    if(mode)close();else refresh();
+  }
+  // An offline selection is a local preference for public static material, not a role or token.
+  function onProfile(event){
+    const state=event.detail;
+    if(state==='locked'){revoke();return;}
+    currentApproved=state==='catalog';
+    if(currentApproved&&mode)close();else refresh();
+  }
+  prepare.addEventListener('click',()=>{
+    if(!currentApproved||!navigator.onLine||!ready())return;
+    try{
+      const at=Date.now();localStorage.setItem(key,String(at));
+      by('offlinePrepareStatus').textContent='Copia de simulación habilitada en este dispositivo por 24 horas. No guarda credenciales.';
+    }catch{by('offlinePrepareStatus').textContent='El dispositivo no permitió guardar la preferencia.';}
+    refresh();
+  });
+  function showRoute(row){
+    // Use public in-memory material already in the bundled HTML, never a saved user record.
+    const root=by('offlineDetail'); root.replaceChildren();
+    const h=document.createElement('h3');h.textContent=row.name;h.tabIndex=-1;root.append(h);h.focus({preventScroll:true});root.scrollIntoView({block:'start'});
+    const note=document.createElement('p');note.textContent=[row.area,row.group].filter(Boolean).join(' / ');root.append(note);
+    const record=clinicalNotes[row.name];
+    if(!record){
+      const p=document.createElement('p');p.textContent='Esta entrada no tiene una ficha específica disponible en esta vista local. Consulte los borradores vinculados al volver a conectarse.';root.append(p);return;
+    }
+    for(const [label,k] of [['Alcance','scope'],['Evaluación inicial','assessment'],['Decisión','decision'],['Tratamiento · borrador','therapy'],['Seguridad, seguimiento y remisión','follow'],['Referencias · sin verificar conexión','sources']]){
+      const raw=record[k];
+      if(!raw)continue;
+      const value=Array.isArray(raw)?raw.map(x=>Array.isArray(x)?x[0]:x).filter(x=>typeof x==='string').join(' · '):raw;
+      if(typeof value!=='string'||!value.trim())continue;
+      const block=document.createElement('details'), title=document.createElement('summary'), body=document.createElement('p');
+      title.textContent=label;body.textContent=value;block.open=k==='assessment';block.append(title,body);root.append(block);
+    }
+  }
+  const normalize=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim().toLowerCase();
+  function populate(){
+    const query=normalize(by('offlineSearch').value);
+    const list=by('offlineList');list.replaceChildren();
+    const rows=integralRows.filter(row=>normalize(row.name+' '+row.area+' '+row.group).includes(query));
+    by('offlineCount').textContent=rows.length+' temas del catálogo local.';
+    for(const row of rows){
+      const b=document.createElement('button');b.type='button';b.textContent=row.name;
+      b.addEventListener('click',()=>showRoute(row));list.append(b);
+    }
+  }
+  readOnly.addEventListener('click',()=>{
+    if(!valid()||!ready()||!by('clinicalApp').hidden)return;
+    mode=true;LOGIN.hidden=true;OFFLINE.hidden=false;populate();
+    try{
+      const remaining=Number(localStorage.getItem(key))+day-Date.now();
+      expiry=setTimeout(close,Math.max(0,remaining));
+    }catch{close();return;}
+    by('offlineSearch').focus();
+  });
+  by('offlineClose').addEventListener('click',close);
+  by('offlineSearch').addEventListener('input',populate);
+  window.addEventListener('app-medica-cache-status',refresh);
+  window.addEventListener('app-medica-offline-profile',onProfile);
+  window.addEventListener('offline',()=>{currentApproved=false;refresh();});
+  window.addEventListener('online',close);
+  window.addEventListener('storage',event=>{if(event.key===key){if(!valid()&&mode)close();else refresh();}});
+  window.addEventListener('pageshow',()=>{if(mode&&!valid())close();else refresh();});
+  window.addEventListener('focus',()=>{if(mode&&!valid())close();else refresh();});
+  refresh();
+})();
