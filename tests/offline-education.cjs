@@ -31,7 +31,7 @@ const fixture={
   const source=release===0?old:root;
   if(!Object.hasOwn(files,name)||(failAsset&&name==='offline-education.js')){res.writeHead(404).end('missing');return;}
   let body=fs.readFileSync(path.join(source,name));
-  if(release===2&&name==='sw.js')body=Buffer.from(body.toString().replace('61-offline','62-fixture'));
+  if(release===2&&name==='sw.js')body=Buffer.from(body.toString().replace('62-offline','63-fixture'));
   if(release===2&&name==='index.html')body=Buffer.from(body.toString().replace('<body>','<body data-fixture-release="2">'));
   res.writeHead(200,{'Content-Type':files[name],'Cache-Control':'no-store'}).end(body);
  });
@@ -86,6 +86,38 @@ const fixture={
   const confirmCache=async pg=>pg.waitForFunction(()=>document.getElementById('offlineCacheStatus').dataset.ready==='true');
   await page.goto(url);await confirmCache(page);
   await page.getByText('Administración de usuarios · 5.0').waitFor();
+  const realNow=new Date();
+  await page.clock.setFixedTime(new Date('2027-01-01T04:59:59Z'));
+  await page.evaluate(()=>{
+   window.open=(url)=>{window.fixturePubMed=new URL(url).searchParams.get('term');};
+  });
+  await page.locator('#modeEvidence').click();
+  const year=page.locator('#year15'), term=page.locator('#pub15 [name=term]');
+  const submit=()=>page.locator('#pub15').getByRole('button',{name:'Buscar en PubMed'}).click();
+  const query=()=>page.evaluate(()=>window.fixturePubMed);
+  await term.fill('upper gastrointestinal bleeding');
+  await page.locator('#type15').selectOption('guideline[pt]');
+  await year.focus();
+  assert.equal(await year.getAttribute('max'),'2026');
+  await submit();
+  assert.equal(await query(),'upper gastrointestinal bleeding AND guideline[pt] AND 2024/01/01:2026/12/31[dp]');
+  await page.locator('#save16').click();
+  await page.clock.setFixedTime(new Date('2027-01-01T05:00:00Z'));
+  await year.fill('2027');
+  assert.equal(await year.getAttribute('max'),'2027');
+  await submit();
+  assert.equal(await query(),'upper gastrointestinal bleeding AND guideline[pt] AND 2027/01/01:2027/01/01[dp]');
+  await year.fill('2028');await submit();
+  assert.equal(await query(),'upper gastrointestinal bleeding AND guideline[pt] AND 2027/01/01:2027/01/01[dp]','future start is rejected');
+  await year.clear();await submit();
+  assert.equal(await query(),'upper gastrointestinal bleeding AND guideline[pt]');
+  await page.locator('#saved16').getByRole('button',{name:'upper gastrointestinal bleeding · 2024'}).click();
+  await submit();
+  assert.equal(await query(),'upper gastrointestinal bleeding AND guideline[pt] AND 2024/01/01:2027/01/01[dp]');
+  await page.locator('#saved16').getByRole('button',{name:'Eliminar'}).click();
+  await page.locator('#modeUrg').click();
+  await page.clock.setFixedTime(realNow);
+
   if(old&&fs.existsSync(path.join(old,'offline-education.js')))assert.match(await page.locator('#offlinePrepare').textContent(),/Renovar/);
   await page.locator('#offlinePrepare').click();
   assert.match(await page.locator('#offlinePrepareStatus').textContent(),/24 horas/);
