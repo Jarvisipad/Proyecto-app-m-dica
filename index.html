@@ -108,6 +108,47 @@ const statusFilter=document.createElement('select');statusFilter.setAttribute('a
 for(const t of ['Todos','Ficha terapeutica parcial','Borrador cardiovascular','Estructura vinculada','Sin contenido especifico'])statusFilter.add(new Option(t,t));audit.append(statusFilter);
 const exportBtn=document.createElement('button');exportBtn.textContent='Exportar inventario de revision (CSV)';audit.append(exportBtn);
 exportBtn.onclick=()=>{const rows=[['Area','Grupo','Tema','Estado','Aprobacion'],...integralRows.map(r=>[r.area,r.group,r.name,coverage(r),'No aprobado'])];const csv=rows.map(r=>r.map(x=>'"'+x.replaceAll('"','""')+'"').join(',')).join('\r\n');const url=URL.createObjectURL(new Blob(['\ufeff',csv],{type:'text/csv;charset=utf-8'}));const a=document.createElement('a');a.href=url;a.download='inventario_revision_clinica.csv';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);};
+/* REVIEW_MATRIX_START */
+function reviewMatrixRows(routes,notes,classify){
+ const cols=['Area','Grupo','Tema','Estado','Aprobacion','Código de borrador','Origen de ficha específica','Campos basicos ausentes en ficha','URL HTTP(S) distintas en ficha','Referencias de ficha (no verificadas)','Revisor','Fecha revisión','Aplicabilidad y población','Evaluación / diagnóstico / paraclínicos','Decisión y manejo (incl. dosis y vía)','Contraindicaciones / monitorización / remisión','Fuentes vigentes y aplicabilidad Colombia','Dictamen','Observaciones'];
+ const required=[['scope','Alcance'],['assessment','Evaluación inicial'],['decision','Decisión'],['therapy','Tratamiento'],['follow','Seguimiento y remisión']];
+ const present=value=>typeof value==='string'&&value.trim().length>0;
+ const repeats=new Map();
+ for(const r of routes)repeats.set(r.name,(repeats.get(r.name)||0)+1);
+ return [cols,...routes.map(r=>{
+  const note=Object.hasOwn(notes,r.name)&&notes[r.name]&&typeof notes[r.name]==='object'?notes[r.name]:null;
+  const refs=[],urls=new Set();
+  if(note&&Array.isArray(note.sources))for(const item of note.sources){
+   const label=Array.isArray(item)?item[0]:item;
+   if(!present(label))continue;
+   let link='';
+   if(Array.isArray(item)&&present(item[1])){
+    try{
+     const candidate=item[1].trim(),parsed=new URL(candidate);
+     if(['https:','http:'].includes(parsed.protocol)&&!parsed.username&&!parsed.password){link=candidate;urls.add(parsed.href);}
+    }catch{}
+   }
+   refs.push(label.trim()+(link?' — '+link:' — URL no disponible o no válida'));
+  }
+  const missing=note?required.filter(([key])=>!present(note[key])).map(([,label])=>label):required.map(([,label])=>label);
+  if(!urls.size)missing.push('Referencias con URL');
+  const origin=note?(repeats.get(r.name)>1?'Compartida por nombre; revisar aplicabilidad en esta área':'Ficha específica del tema'):'Sin ficha específica; revisar estructura u otros borradores si existen';
+  return [r.area,r.group,r.name,classify(r),'No aprobado',r.draft||'',origin,missing.join(' | ')||'Ninguno por presencia; calidad pendiente',String(urls.size),refs.join('\n'),...Array(9).fill('')];
+ })];
+}
+function reviewMatrixCsv(rows){
+ const cell=value=>{let text=String(value??'');if(/^[\u0000-\u0020]*[=+\-@]|^[\t\r\n]/.test(text))text="'"+text;return '"'+text.replaceAll('"','""')+'"';};
+ return rows.map(row=>row.map(cell).join(',')).join('\r\n');
+}
+/* REVIEW_MATRIX_END */
+const reviewMatrixBtn=document.createElement('button');reviewMatrixBtn.type='button';reviewMatrixBtn.textContent='Exportar matriz para revisión clínica (CSV)';audit.append(reviewMatrixBtn);
+const reviewMatrixHint=document.createElement('p');reviewMatrixHint.textContent='Incluye todas las entradas por área y grupo, presencia de campos y referencias de la ficha específica, más columnas vacías para tu revisión. No comprueba la vigencia de las fuentes ni aprueba protocolos. No incluyas datos de pacientes.';audit.append(reviewMatrixHint);
+reviewMatrixBtn.onclick=()=>{
+ const csv=reviewMatrixCsv(reviewMatrixRows(integralRows,clinicalNotes,coverage));
+ const url=URL.createObjectURL(new Blob(['\ufeff',csv],{type:'text/csv;charset=utf-8'}));
+ const a=document.createElement('a');a.href=url;a.download='matriz_revision_clinica.csv';a.click();
+ setTimeout(()=>URL.revokeObjectURL(url),1000);
+};
 $('intresults').before(audit);
 const oldFilter=filterIntegral;
 filterIntegral=function(area,q){return oldFilter(area,q).filter(r=>statusFilter.value==='Todos'||coverage(r)===statusFilter.value);};

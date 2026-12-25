@@ -31,7 +31,7 @@ const fixture={
   const source=release===0?old:root;
   if(!Object.hasOwn(files,name)||(failAsset&&name==='offline-education.js')){res.writeHead(404).end('missing');return;}
   let body=fs.readFileSync(path.join(source,name));
-  if(release===2&&name==='sw.js')body=Buffer.from(body.toString().replace('64-evidencia-consenso','65-fixture'));
+  if(release===2&&name==='sw.js')body=Buffer.from(body.toString().replace('65-matriz-revision','66-fixture'));
   if(release===2&&name==='index.html')body=Buffer.from(body.toString().replace('<body>','<body data-fixture-release="2">'));
   res.writeHead(200,{'Content-Type':files[name],'Cache-Control':'no-store'}).end(body);
  });
@@ -129,6 +129,19 @@ const fixture={
   await page.locator('#saved16').getByRole('button',{name:'Eliminar'}).first().click();
   await page.locator('#saved16').getByRole('button',{name:'Eliminar'}).first().click();
   await page.locator('#modeUrg').click();
+  const auditSummary=page.getByText('Control editorial y filtros avanzados',{exact:true});
+  if(!await page.locator('#coverageAudit').isVisible())await auditSummary.click();
+  const matrix=await page.evaluate(()=>reviewMatrixRows(integralRows,clinicalNotes,coverage));
+  assert.equal(matrix.length,95,'one row per 94 catalogue entries plus header');
+  assert.equal(new Set(matrix.slice(1).map(r=>JSON.stringify(r.slice(0,3)))).size,94);
+  assert.equal(matrix.slice(1).filter(r=>r[2]==='Dengue').length,3);
+  assert(matrix.slice(1).every(r=>r[4]==='No aprobado'));
+  const csvExpected=await page.evaluate(()=>reviewMatrixCsv(reviewMatrixRows(integralRows,clinicalNotes,coverage)));
+  const downloadPromise=page.waitForEvent('download');
+  await page.getByRole('button',{name:'Exportar matriz para revisión clínica (CSV)',exact:true}).click();
+  const download=await downloadPromise;
+  assert.equal(download.suggestedFilename(),'matriz_revision_clinica.csv');
+  assert.equal(fs.readFileSync(await download.path(),'utf8'),'\ufeff'+csvExpected);
   await page.clock.setFixedTime(realNow);
 
   if(old&&fs.existsSync(path.join(old,'offline-education.js')))assert.match(await page.locator('#offlinePrepare').textContent(),/Renovar/);
