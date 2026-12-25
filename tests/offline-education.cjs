@@ -31,7 +31,7 @@ const fixture={
   const source=release===0?old:root;
   if(!Object.hasOwn(files,name)||(failAsset&&name==='offline-education.js')){res.writeHead(404).end('missing');return;}
   let body=fs.readFileSync(path.join(source,name));
-  if(release===2&&name==='sw.js')body=Buffer.from(body.toString().replace('63-offline-referencias','64-fixture'));
+  if(release===2&&name==='sw.js')body=Buffer.from(body.toString().replace('64-evidencia-consenso','65-fixture'));
   if(release===2&&name==='index.html')body=Buffer.from(body.toString().replace('<body>','<body data-fixture-release="2">'));
   res.writeHead(200,{'Content-Type':files[name],'Cache-Control':'no-store'}).end(body);
  });
@@ -111,10 +111,23 @@ const fixture={
   assert.equal(await query(),'upper gastrointestinal bleeding AND guideline[pt] AND 2027/01/01:2027/01/01[dp]','future start is rejected');
   await year.clear();await submit();
   assert.equal(await query(),'upper gastrointestinal bleeding AND guideline[pt]');
-  await page.locator('#saved16').getByRole('button',{name:'upper gastrointestinal bleeding · 2024'}).click();
+  await page.locator('#saved16').getByRole('button',{name:'upper gastrointestinal bleeding · 2024 · Guía'}).click();
   await submit();
   assert.equal(await query(),'upper gastrointestinal bleeding AND guideline[pt] AND 2024/01/01:2027/01/01[dp]');
   await page.locator('#saved16').getByRole('button',{name:'Eliminar'}).click();
+  await term.fill('hyperglycemic hyperosmolar state');
+  await page.locator('#type15').selectOption('consensus statement[pt]');
+  await year.fill('2024');await submit();
+  assert.equal(await query(),'hyperglycemic hyperosmolar state AND consensus statement[pt] AND 2024/01/01:2027/01/01[dp]');
+  await page.locator('#save16').click();
+  await page.locator('#type15').selectOption('guideline[pt]');
+  await page.locator('#save16').click();
+  await page.locator('#saved16').getByRole('button',{name:'hyperglycemic hyperosmolar state · 2024 · Consenso',exact:true}).click();
+  assert.equal(await page.locator('#type15').inputValue(),'consensus statement[pt]');
+  await submit();
+  assert.equal(await query(),'hyperglycemic hyperosmolar state AND consensus statement[pt] AND 2024/01/01:2027/01/01[dp]');
+  await page.locator('#saved16').getByRole('button',{name:'Eliminar'}).first().click();
+  await page.locator('#saved16').getByRole('button',{name:'Eliminar'}).first().click();
   await page.locator('#modeUrg').click();
   await page.clock.setFixedTime(realNow);
 
