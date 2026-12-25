@@ -45,6 +45,43 @@
     refresh();
   });
   const localNote=name=>Object.hasOwn(clinicalNotes,name)?clinicalNotes[name]:null;
+  // Reference metadata is already in the bundled, public educational records.
+  // Keep the original URLs readable offline, without fetching or implying validation.
+  function addReferences(root,raw){
+    const block=document.createElement('details'), title=document.createElement('summary');
+    title.textContent='Referencias · sin verificar conexión';
+    const list=document.createElement('ul'), status=document.createElement('p');
+    status.setAttribute('role','status');
+    for(const item of (Array.isArray(raw)?raw:[raw])){
+      const label=Array.isArray(item)?item[0]:item;
+      if(typeof label!=='string'||!label.trim())continue;
+      const li=document.createElement('li');
+      li.textContent=label;
+      if(Array.isArray(item)&&typeof item[1]==='string'){
+        const source=item[1].trim();
+        try{
+          const url=new URL(source);
+          if(['https:','http:'].includes(url.protocol)&&!url.username&&!url.password){
+            const link=document.createElement('a');
+            link.href=source;link.textContent=source;link.target='_blank';link.rel='noopener noreferrer';
+            link.style.display='block';link.style.overflowWrap='anywhere';
+            link.addEventListener('click',event=>{
+              if(!navigator.onLine){
+                event.preventDefault();
+                status.textContent='Sin conexión: conserve la referencia y ábrala cuando vuelva a tener internet.';
+              }else status.textContent='';
+            });
+            li.append(link);
+          }
+        }catch{/* Keep the citation text even for an invalid source URL. */}
+      }
+      list.append(li);
+    }
+    if(!list.childElementCount)return;
+    const note=document.createElement('p');
+    note.textContent='Puede leer y copiar las referencias sin conexión. Para abrir el documento original necesita internet; la disponibilidad y vigencia no se han comprobado en esta vista.';
+    block.append(title,note,list,status);root.append(block);
+  }
   function showRoute(row){
     // Use public in-memory material already in the bundled HTML, never a saved user record.
     const root=by('offlineDetail'); root.replaceChildren();
@@ -57,6 +94,7 @@
     for(const [label,k] of [['Alcance','scope'],['Evaluación inicial','assessment'],['Decisión','decision'],['Tratamiento · borrador','therapy'],['Seguridad, seguimiento y remisión','follow'],['Referencias · sin verificar conexión','sources']]){
       const raw=record[k];
       if(!raw)continue;
+      if(k==='sources'){addReferences(root,raw);continue;}
       const value=Array.isArray(raw)?raw.map(x=>Array.isArray(x)?x[0]:x).filter(x=>typeof x==='string').join(' · '):raw;
       if(typeof value!=='string'||!value.trim())continue;
       const block=document.createElement('details'), title=document.createElement('summary'), body=document.createElement('p');

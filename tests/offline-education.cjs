@@ -31,7 +31,7 @@ const fixture={
   const source=release===0?old:root;
   if(!Object.hasOwn(files,name)||(failAsset&&name==='offline-education.js')){res.writeHead(404).end('missing');return;}
   let body=fs.readFileSync(path.join(source,name));
-  if(release===2&&name==='sw.js')body=Buffer.from(body.toString().replace('62-offline','63-fixture'));
+  if(release===2&&name==='sw.js')body=Buffer.from(body.toString().replace('63-offline-referencias','64-fixture'));
   if(release===2&&name==='index.html')body=Buffer.from(body.toString().replace('<body>','<body data-fixture-release="2">'));
   res.writeHead(200,{'Content-Type':files[name],'Cache-Control':'no-store'}).end(body);
  });
@@ -188,6 +188,31 @@ const fixture={
   await page.locator('#offlineList').getByRole('button',{name:/^Bronquitis aguda · /}).click();
   await page.locator('#offlineDetail').getByRole('heading',{name:'Bronquitis aguda'}).waitFor();
   await page.locator('#offlineDetail').getByText('Tratamiento · borrador',{exact:true}).waitFor();
+  // Offline references must retain the exact, copyable source URL, without fetching it.
+  const references=page.locator('#offlineDetail details').filter({has:page.getByText('Referencias · sin verificar conexión',{exact:true})});
+  await references.locator('summary').click();
+  const cdc='https://www.cdc.gov/antibiotic-use/hcp/clinical-care/adult-outpatient.html';
+  assert.match(await references.textContent(),/CDC 2024/);
+  const link=references.getByRole('link',{name:cdc,exact:true});
+  assert.equal(await link.getAttribute('href'),cdc,'retain actual source URL in offline reader');
+  assert.equal(await link.getAttribute('target'),'_blank');
+  const pagesBefore=ctx.pages().length;
+  await link.click();
+  assert.equal(ctx.pages().length,pagesBefore,'offline selection must not open a failing page');
+  assert.match(await references.getByRole('status').textContent(),/conexión/);
+  // A malformed source URL must not become executable markup or an unsafe link.
+  await page.evaluate(()=>{clinicalNotes['Prueba sintética de referencias']={sources:[['Fuente ficticia','javascript:alert(1)'],['Otra fuente','https://example.invalid/reference'], 'Referencia textual']};integralRows.push({name:'Prueba sintética de referencias',area:'Pruebas',group:'Pruebas'});});
+  await page.locator('#offlineSearch').fill('Prueba sintética de referencias');
+  await page.locator('#offlineList').getByRole('button',{name:'Prueba sintética de referencias · Pruebas'}).click();
+  const fixtureRefs=page.locator('#offlineDetail details').filter({has:page.getByText('Referencias · sin verificar conexión',{exact:true})});
+  await fixtureRefs.locator('summary').click();
+  assert.match(await fixtureRefs.textContent(),/Fuente ficticia/);
+  assert.match(await fixtureRefs.textContent(),/Referencia textual/);
+  assert.equal(await fixtureRefs.getByRole('link').count(),1);
+  assert.equal(await fixtureRefs.getByRole('link').getAttribute('href'),'https://example.invalid/reference');
+  await page.evaluate(()=>{delete clinicalNotes['Prueba sintética de referencias'];integralRows.pop();});
+  await page.locator('#offlineSearch').fill('bronquitis aguda');
+  await page.locator('#offlineList').getByRole('button',{name:/^Bronquitis aguda · /}).click();
   assert.equal(await page.locator('#offlineEducation input,#offlineEducation textarea').count(),1);
   assert.equal(await page.getByText('Administración de usuarios · 5.0').count(),0);
   assert.equal(await page.evaluate(async()=>{try{await fetch('/private');return true;}catch{return false;}}),false);

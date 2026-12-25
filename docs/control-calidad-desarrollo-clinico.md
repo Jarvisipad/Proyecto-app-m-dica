@@ -27,3 +27,10 @@ Fecha de inicio: 2026-12-17. Rama: desarrollo-clinico.
 
 ## Proxima tarea tecnica
 Auditar el contenido terapeutico de las rutas actuales; priorizar las rutas de mayor riesgo. No completar dosis por inferencia ni presentar contenido pendiente como aprobado.
+
+## Lote técnico 2026-12-25: referencias de fichas sin conexión
+- Se corrigió la pérdida de URL de las referencias cuando se consulta una ficha educativa local. Se conserva la referencia textual y el enlace original visible y copiable; solo se habilitan enlaces HTTP(S) sin credenciales. La apertura es manual y no inicia una navegación cuando el dispositivo está sin conexión.
+- No se modificaron indicaciones clínicas, fuentes, fechas de revisión, permisos de usuario ni criterios de aprobación. Los enlaces no constituyen una verificación de vigencia o disponibilidad.
+- Se incrementó el identificador del paquete de caché a 63-offline-referencias para que la instalación futura mantenga la separación entre versiones.
+- Prueba ejecutada: node tests/offline-references.cjs. El código anterior falla (ningún enlace visible); el cambio pasa con DOM simulado, incluyendo enlaces inválidos, navegación manual tras reconectar y cierre del lector. También se verificó la sintaxis de los scripts.
+- Se ampliaron las pruebas de navegador tests/offline-education.cjs con la referencia de bronquitis y una ficha sintética. La ejecución integral queda pendiente: el entorno de prueba no tiene un ejecutable Chromium funcional. Tampoco se ha probado en el iPad ni se ha publicado el cambio.
