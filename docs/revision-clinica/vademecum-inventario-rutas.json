@@ -1,0 +1,2035 @@
+{
+  "version": 1,
+  "fecha": "2026-12-26",
+  "base_commit": "e8b3ddebaef9499a7ad360f04dbee695c317d315",
+  "archivo": "index.html",
+  "blob": "7e9645abbab81f4d82cde0b5db0bfe6bf32722a5",
+  "estado": "Borrador documental no aprobado",
+  "advertencia": "Mapeo de menciones literales en tres estructuras del índice vigente, no un inventario exhaustivo de tratamientos; sin mención no significa ausencia de indicación. No deduce dosis, uso ni disponibilidad. Los candidatos adicionales son ejemplos, no recomendaciones.",
+  "conteos": {
+    "entradas": 94,
+    "titulos": 85,
+    "medicamentos_preliminares": 29,
+    "entradas_con_menciones": 25,
+    "entradas_sin_menciones": 69,
+    "entradas_con_candidatos_adicionales": 13,
+    "productos_con_estado_registro_y_cum_documentados": 3,
+    "insertos_actuales_verificados": 0,
+    "esquemas_nuevos_verificados": 0,
+    "rutas_validadas": 0
+  },
+  "medicamentos": [
+    {
+      "id": "ppi",
+      "nombre": "Omeprazol",
+      "grupo": "Inhibidor de la bomba de protones",
+      "aliases": [
+        "Omeprazol"
+      ],
+      "estado_evidencia": "sin verificar en este lote",
+      "estado_inserto": "sin verificar",
+      "estado_validacion": "Pendiente"
+    },
+    {
+      "id": "oct",
+      "nombre": "Octreótido",
+      "grupo": "Análogo de somatostatina",
+      "aliases": [
+        "Octreótido"
+      ],
+      "estado_evidencia": "sin verificar en este lote",
+      "estado_inserto": "sin verificar",
+      "estado_validacion": "Pendiente"
+    },
+    {
+      "id": "cef",
+      "nombre": "Ceftriaxona",
+      "grupo": "Antibiótico cefalosporínico",
+      "aliases": [
+        "Ceftriaxona"
+      ],
+      "estado_evidencia": "sin verificar en este lote",
+      "estado_inserto": "sin verificar",
+      "estado_validacion": "Pendiente"
+    },
+    {
+      "id": "ph56_0",
+      "nombre": "Acetaminofén",
+      "grupo": "Analgésico y antipirético",
+      "aliases": [
+        "acetaminofén",
+        "paracetamol"
+      ],
+      "estado_evidencia": "sin verificar en este lote",
+      "estado_inserto": "sin verificar",
+      "estado_validacion": "Pendiente"
+    },
+    {
+      "id": "ph56_1",
+      "nombre": "Dipirona",
+      "grupo": "Analgésico y antipirético",
+      "aliases": [
+        "Dipirona"
+      ],
+      "estado_evidencia": "sin verificar en este lote",
+      "estado_inserto": "sin verificar",
+      "estado_validacion": "Pendiente"
+    },
+    {
+      "id": "ph56_2",
+      "nombre": "Morfina",
+      "grupo": "Opioide",
+      "aliases": [
+        "Morfina"
+      ],
+      "estado_evidencia": "sin verificar en este lote",
+      "estado_inserto": "sin verificar",
+      "estado_validacion": "Pendiente"
+    },
+    {
+      "id": "ph56_3",
+      "nombre": "Amoxicilina",
+      "grupo": "Penicilina",
+      "aliases": [
+        "Amoxicilina"
+      ],
+      "estado_evidencia": "sin verificar en este lote",
+      "estado_inserto": "sin verificar",
+      "estado_validacion": "Pendiente"
+    },
+    {
+      "id": "ph56_4",
+      "nombre": "Cefalexina",
+      "grupo": "Cefalosporina",
+      "aliases": [
+        "Cefalexina"
+      ],
+      "estado_evidencia": "sin verificar en este lote",
+      "estado_inserto": "sin verificar",
+      "estado_validacion": "Pendiente"
+    },
+    {
+      "id": "ph56_5",
+      "nombre": "Metronidazol",
+      "grupo": "Antimicrobiano",
+      "aliases": [
+        "Metronidazol"
+      ],
+      "estado_evidencia": "sin verificar en este lote",
+      "estado_inserto": "sin verificar",
+      "estado_validacion": "Pendiente"
+    },
+    {
+      "id": "ph56_6",
+      "nombre": "Adrenalina",
+      "grupo": "Agonista adrenérgico",
+      "aliases": [
+        "adrenalina",
+        "epinefrina"
+      ],
+      "estado_evidencia": "sin verificar en este lote",
+      "estado_inserto": "sin verificar",
+      "estado_validacion": "Pendiente"
+    },
+    {
+      "id": "ph56_7",
+      "nombre": "Atropina",
+      "grupo": "Antimuscarínico",
+      "aliases": [
+        "Atropina"
+      ],
+      "estado_evidencia": "sin verificar en este lote",
+      "estado_inserto": "sin verificar",
+      "estado_validacion": "Pendiente"
+    },
+    {
+      "id": "ph56_8",
+      "nombre": "Amiodarona",
+      "grupo": "Antiarrítmico",
+      "aliases": [
+        "Amiodarona"
+      ],
+      "estado_evidencia": "sin verificar en este lote",
+      "estado_inserto": "sin verificar",
+      "estado_validacion": "Pendiente"
+    },
+    {
+      "id": "ph56_9",
+      "nombre": "Nitroglicerina",
+      "grupo": "Nitrato",
+      "aliases": [
+        "Nitroglicerina"
+      ],
+      "estado_evidencia": "sin verificar en este lote",
+      "estado_inserto": "sin verificar",
+      "estado_validacion": "Pendiente"
+    },
+    {
+      "id": "ph56_10",
+      "nombre": "Noradrenalina",
+      "grupo": "Vasopresor",
+      "aliases": [
+        "noradrenalina",
+        "norepinefrina"
+      ],
+      "estado_evidencia": "parcial: ver expediente de identidad",
+      "estado_inserto": "sin verificar",
+      "estado_validacion": "Pendiente"
+    },
+    {
+      "id": "ph56_11",
+      "nombre": "Dopamina",
+      "grupo": "Agonista adrenérgico",
+      "aliases": [
+        "Dopamina"
+      ],
+      "estado_evidencia": "sin verificar en este lote",
+      "estado_inserto": "sin verificar",
+      "estado_validacion": "Pendiente"
+    },
+    {
+      "id": "ph56_12",
+      "nombre": "Salbutamol",
+      "grupo": "Agonista beta-2",
+      "aliases": [
+        "Salbutamol"
+      ],
+      "estado_evidencia": "sin verificar en este lote",
+      "estado_inserto": "sin verificar",
+      "estado_validacion": "Pendiente"
+    },
+    {
+      "id": "ph56_13",
+      "nombre": "Ipratropio",
+      "grupo": "Antimuscarínico inhalado",
+      "aliases": [
+        "Ipratropio"
+      ],
+      "estado_evidencia": "sin verificar en este lote",
+      "estado_inserto": "sin verificar",
+      "estado_validacion": "Pendiente"
+    },
+    {
+      "id": "ph56_14",
+      "nombre": "Prednisolona",
+      "grupo": "Glucocorticoide",
+      "aliases": [
+        "Prednisolona"
+      ],
+      "estado_evidencia": "sin verificar en este lote",
+      "estado_inserto": "sin verificar",
+      "estado_validacion": "Pendiente"
+    },
+    {
+      "id": "ph56_15",
+      "nombre": "Midazolam",
+      "grupo": "Benzodiacepina",
+      "aliases": [
+        "Midazolam"
+      ],
+      "estado_evidencia": "sin verificar en este lote",
+      "estado_inserto": "sin verificar",
+      "estado_validacion": "Pendiente"
+    },
+    {
+      "id": "ph56_16",
+      "nombre": "Diazepam",
+      "grupo": "Benzodiacepina",
+      "aliases": [
+        "Diazepam"
+      ],
+      "estado_evidencia": "sin verificar en este lote",
+      "estado_inserto": "sin verificar",
+      "estado_validacion": "Pendiente"
+    },
+    {
+      "id": "ph56_17",
+      "nombre": "Levetiracetam",
+      "grupo": "Anticonvulsivante",
+      "aliases": [
+        "Levetiracetam"
+      ],
+      "estado_evidencia": "sin verificar en este lote",
+      "estado_inserto": "sin verificar",
+      "estado_validacion": "Pendiente"
+    },
+    {
+      "id": "ph56_18",
+      "nombre": "Insulina regular",
+      "grupo": "Insulina",
+      "aliases": [
+        "insulina regular",
+        "insulina de acción corta"
+      ],
+      "estado_evidencia": "sin verificar en este lote",
+      "estado_inserto": "sin verificar",
+      "estado_validacion": "Pendiente"
+    },
+    {
+      "id": "ph56_19",
+      "nombre": "Glucagón",
+      "grupo": "Hormona hiperglucemiante",
+      "aliases": [
+        "Glucagón"
+      ],
+      "estado_evidencia": "sin verificar en este lote",
+      "estado_inserto": "sin verificar",
+      "estado_validacion": "Pendiente"
+    },
+    {
+      "id": "ph56_20",
+      "nombre": "Ondansetrón",
+      "grupo": "Antiemético",
+      "aliases": [
+        "Ondansetrón"
+      ],
+      "estado_evidencia": "sin verificar en este lote",
+      "estado_inserto": "sin verificar",
+      "estado_validacion": "Pendiente"
+    },
+    {
+      "id": "ph56_21",
+      "nombre": "Oxitocina",
+      "grupo": "Uterotónico",
+      "aliases": [
+        "Oxitocina"
+      ],
+      "estado_evidencia": "sin verificar en este lote",
+      "estado_inserto": "sin verificar",
+      "estado_validacion": "Pendiente"
+    },
+    {
+      "id": "ph56_22",
+      "nombre": "Sulfato de magnesio",
+      "grupo": "Anticonvulsivante obstétrico y electrolito",
+      "aliases": [
+        "Sulfato de magnesio"
+      ],
+      "estado_evidencia": "sin verificar en este lote",
+      "estado_inserto": "sin verificar",
+      "estado_validacion": "Pendiente"
+    },
+    {
+      "id": "ph56_23",
+      "nombre": "Misoprostol",
+      "grupo": "Análogo de prostaglandina",
+      "aliases": [
+        "Misoprostol"
+      ],
+      "estado_evidencia": "sin verificar en este lote",
+      "estado_inserto": "sin verificar",
+      "estado_validacion": "Pendiente"
+    },
+    {
+      "id": "ph56_24",
+      "nombre": "Solución salina 0,9 %",
+      "grupo": "Cristaloide",
+      "aliases": [
+        "solución salina",
+        "cloruro de sodio"
+      ],
+      "estado_evidencia": "sin verificar en este lote",
+      "estado_inserto": "sin verificar",
+      "estado_validacion": "Pendiente"
+    },
+    {
+      "id": "ph56_25",
+      "nombre": "Lactato de Ringer",
+      "grupo": "Cristaloide balanceado",
+      "aliases": [
+        "lactato de ringer",
+        "ringer lactato"
+      ],
+      "estado_evidencia": "sin verificar en este lote",
+      "estado_inserto": "sin verificar",
+      "estado_validacion": "Pendiente"
+    }
+  ],
+  "rutas": [
+    {
+      "area": "Urgencias",
+      "grupo": "Trauma",
+      "tema": "Politrauma y evaluación inicial",
+      "codigo_borrador": "",
+      "estado_revision": "sin verificar en este lote",
+      "fuente_ficha": true,
+      "fuente_ampliacion": false,
+      "fuente_cv_exacta": false,
+      "medicamentos_en_indice": [],
+      "candidatos_adicionales": [
+        {
+          "nombre": "Ácido tranexámico",
+          "menciones": [
+            {
+              "origen": "clinicalNotes.therapy",
+              "seccion": "Tratamiento de referencia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "area": "Urgencias",
+      "grupo": "Trauma",
+      "tema": "Cráneo y cara",
+      "codigo_borrador": "",
+      "estado_revision": "sin verificar en este lote",
+      "fuente_ficha": false,
+      "fuente_ampliacion": false,
+      "fuente_cv_exacta": false,
+      "medicamentos_en_indice": [],
+      "candidatos_adicionales": []
+    },
+    {
+      "area": "Urgencias",
+      "grupo": "Trauma",
+      "tema": "Cuello y columna",
+      "codigo_borrador": "",
+      "estado_revision": "sin verificar en este lote",
+      "fuente_ficha": false,
+      "fuente_ampliacion": false,
+      "fuente_cv_exacta": false,
+      "medicamentos_en_indice": [],
+      "candidatos_adicionales": []
+    },
+    {
+      "area": "Urgencias",
+      "grupo": "Trauma",
+      "tema": "Tórax",
+      "codigo_borrador": "",
+      "estado_revision": "sin verificar en este lote",
+      "fuente_ficha": false,
+      "fuente_ampliacion": false,
+      "fuente_cv_exacta": false,
+      "medicamentos_en_indice": [],
+      "candidatos_adicionales": []
+    },
+    {
+      "area": "Urgencias",
+      "grupo": "Trauma",
+      "tema": "Abdomen",
+      "codigo_borrador": "",
+      "estado_revision": "sin verificar en este lote",
+      "fuente_ficha": true,
+      "fuente_ampliacion": false,
+      "fuente_cv_exacta": false,
+      "medicamentos_en_indice": [],
+      "candidatos_adicionales": [
+        {
+          "nombre": "Ácido tranexámico",
+          "menciones": [
+            {
+              "origen": "clinicalNotes.therapy",
+              "seccion": "Tratamiento de referencia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "area": "Urgencias",
+      "grupo": "Trauma",
+      "tema": "Pelvis",
+      "codigo_borrador": "",
+      "estado_revision": "sin verificar en este lote",
+      "fuente_ficha": false,
+      "fuente_ampliacion": false,
+      "fuente_cv_exacta": false,
+      "medicamentos_en_indice": [],
+      "candidatos_adicionales": []
+    },
+    {
+      "area": "Urgencias",
+      "grupo": "Trauma",
+      "tema": "Miembros superiores",
+      "codigo_borrador": "",
+      "estado_revision": "sin verificar en este lote",
+      "fuente_ficha": false,
+      "fuente_ampliacion": false,
+      "fuente_cv_exacta": false,
+      "medicamentos_en_indice": [],
+      "candidatos_adicionales": []
+    },
+    {
+      "area": "Urgencias",
+      "grupo": "Trauma",
+      "tema": "Miembros inferiores",
+      "codigo_borrador": "",
+      "estado_revision": "sin verificar en este lote",
+      "fuente_ficha": false,
+      "fuente_ampliacion": false,
+      "fuente_cv_exacta": false,
+      "medicamentos_en_indice": [],
+      "candidatos_adicionales": []
+    },
+    {
+      "area": "Urgencias",
+      "grupo": "Trauma",
+      "tema": "Quemaduras",
+      "codigo_borrador": "",
+      "estado_revision": "sin verificar en este lote",
+      "fuente_ficha": true,
+      "fuente_ampliacion": false,
+      "fuente_cv_exacta": false,
+      "medicamentos_en_indice": [],
+      "candidatos_adicionales": []
+    },
+    {
+      "area": "Urgencias",
+      "grupo": "Cardiovascular",
+      "tema": "Dolor torácico",
+      "codigo_borrador": "sca",
+      "estado_revision": "sin verificar en este lote",
+      "fuente_ficha": false,
+      "fuente_ampliacion": false,
+      "fuente_cv_exacta": false,
+      "medicamentos_en_indice": [],
+      "candidatos_adicionales": []
+    },
+    {
+      "area": "Urgencias",
+      "grupo": "Cardiovascular",
+      "tema": "Síncope",
+      "codigo_borrador": "",
+      "estado_revision": "sin verificar en este lote",
+      "fuente_ficha": true,
+      "fuente_ampliacion": false,
+      "fuente_cv_exacta": false,
+      "medicamentos_en_indice": [],
+      "candidatos_adicionales": []
+    },
+    {
+      "area": "Urgencias",
+      "grupo": "Cardiovascular",
+      "tema": "Arritmias",
+      "codigo_borrador": "",
+      "estado_revision": "sin verificar en este lote",
+      "fuente_ficha": false,
+      "fuente_ampliacion": false,
+      "fuente_cv_exacta": false,
+      "medicamentos_en_indice": [],
+      "candidatos_adicionales": []
+    },
+    {
+      "area": "Urgencias",
+      "grupo": "Cardiovascular",
+      "tema": "Insuficiencia cardíaca aguda",
+      "codigo_borrador": "falla",
+      "estado_revision": "sin verificar en este lote",
+      "fuente_ficha": false,
+      "fuente_ampliacion": false,
+      "fuente_cv_exacta": true,
+      "medicamentos_en_indice": [],
+      "candidatos_adicionales": []
+    },
+    {
+      "area": "Urgencias",
+      "grupo": "Respiratorio",
+      "tema": "Disnea aguda",
+      "codigo_borrador": "",
+      "estado_revision": "sin verificar en este lote",
+      "fuente_ficha": true,
+      "fuente_ampliacion": false,
+      "fuente_cv_exacta": false,
+      "medicamentos_en_indice": [],
+      "candidatos_adicionales": []
+    },
+    {
+      "area": "Urgencias",
+      "grupo": "Respiratorio",
+      "tema": "Crisis asmática",
+      "codigo_borrador": "asma",
+      "estado_revision": "sin verificar en este lote",
+      "fuente_ficha": true,
+      "fuente_ampliacion": true,
+      "fuente_cv_exacta": false,
+      "medicamentos_en_indice": [
+        {
+          "id": "ph56_12",
+          "nombre": "Salbutamol",
+          "menciones": [
+            {
+              "origen": "clinicalNotes.therapy",
+              "seccion": "Tratamiento de referencia"
+            },
+            {
+              "origen": "additions45",
+              "seccion": "Ampliación farmacológica"
+            }
+          ]
+        },
+        {
+          "id": "ph56_13",
+          "nombre": "Ipratropio",
+          "menciones": [
+            {
+              "origen": "clinicalNotes.therapy",
+              "seccion": "Tratamiento de referencia"
+            },
+            {
+              "origen": "additions45",
+              "seccion": "Ampliación farmacológica"
+            }
+          ]
+        },
+        {
+          "id": "ph56_14",
+          "nombre": "Prednisolona",
+          "menciones": [
+            {
+              "origen": "clinicalNotes.therapy",
+              "seccion": "Tratamiento de referencia"
+            },
+            {
+              "origen": "additions45",
+              "seccion": "Ampliación farmacológica"
+            }
+          ]
+        }
+      ],
+      "candidatos_adicionales": []
+    },
+    {
+      "area": "Urgencias",
+      "grupo": "Respiratorio",
+      "tema": "Exacerbación de EPOC",
+      "codigo_borrador": "epoc",
+      "estado_revision": "sin verificar en este lote",
+      "fuente_ficha": true,
+      "fuente_ampliacion": true,
+      "fuente_cv_exacta": false,
+      "medicamentos_en_indice": [],
+      "candidatos_adicionales": []
+    },
+    {
+      "area": "Urgencias",
+      "grupo": "Neurológico",
+      "tema": "Déficit neurológico agudo",
+      "codigo_borrador": "",
+      "estado_revision": "sin verificar en este lote",
+      "fuente_ficha": true,
+      "fuente_ampliacion": false,
+      "fuente_cv_exacta": false,
+      "medicamentos_en_indice": [],
+      "candidatos_adicionales": []
+    },
+    {
+      "area": "Urgencias",
+      "grupo": "Neurológico",
+      "tema": "Convulsiones",
+      "codigo_borrador": "",
+      "estado_revision": "sin verificar en este lote",
+      "fuente_ficha": true,
+      "fuente_ampliacion": false,
+      "fuente_cv_exacta": false,
+      "medicamentos_en_indice": [
+        {
+          "id": "ph56_15",
+          "nombre": "Midazolam",
+          "menciones": [
+            {
+              "origen": "clinicalNotes.therapy",
+              "seccion": "Tratamiento de referencia"
+            }
+          ]
+        },
+        {
+          "id": "ph56_16",
+          "nombre": "Diazepam",
+          "menciones": [
+            {
+              "origen": "clinicalNotes.therapy",
+              "seccion": "Tratamiento de referencia"
+            }
+          ]
+        },
+        {
+          "id": "ph56_17",
+          "nombre": "Levetiracetam",
+          "menciones": [
+            {
+              "origen": "clinicalNotes.therapy",
+              "seccion": "Tratamiento de referencia"
+            }
+          ]
+        }
+      ],
+      "candidatos_adicionales": []
+    },
+    {
+      "area": "Urgencias",
+      "grupo": "Neurológico",
+      "tema": "Cefalea aguda",
+      "codigo_borrador": "",
+      "estado_revision": "sin verificar en este lote",
+      "fuente_ficha": true,
+      "fuente_ampliacion": false,
+      "fuente_cv_exacta": false,
+      "medicamentos_en_indice": [
+        {
+          "id": "ph56_0",
+          "nombre": "Acetaminofén",
+          "menciones": [
+            {
+              "origen": "clinicalNotes.therapy",
+              "seccion": "Tratamiento de referencia"
+            }
+          ]
+        }
+      ],
+      "candidatos_adicionales": []
+    },
+    {
+      "area": "Urgencias",
+      "grupo": "Endocrino y metabólico",
+      "tema": "Hipoglucemia",
+      "codigo_borrador": "",
+      "estado_revision": "sin verificar en este lote",
+      "fuente_ficha": true,
+      "fuente_ampliacion": true,
+      "fuente_cv_exacta": false,
+      "medicamentos_en_indice": [
+        {
+          "id": "ph56_19",
+          "nombre": "Glucagón",
+          "menciones": [
+            {
+              "origen": "clinicalNotes.therapy",
+              "seccion": "Tratamiento de referencia"
+            },
+            {
+              "origen": "additions45",
+              "seccion": "Ampliación farmacológica"
+            }
+          ]
+        }
+      ],
+      "candidatos_adicionales": []
+    },
+    {
+      "area": "Urgencias",
+      "grupo": "Endocrino y metabólico",
+      "tema": "Cetoacidosis diabética",
+      "codigo_borrador": "",
+      "estado_revision": "sin verificar en este lote",
+      "fuente_ficha": true,
+      "fuente_ampliacion": false,
+      "fuente_cv_exacta": false,
+      "medicamentos_en_indice": [
+        {
+          "id": "ph56_18",
+          "nombre": "Insulina regular",
+          "menciones": [
+            {
+              "origen": "clinicalNotes.therapy",
+              "seccion": "Tratamiento de referencia"
+            }
+          ]
+        }
+      ],
+      "candidatos_adicionales": []
+    },
+    {
+      "area": "Urgencias",
+      "grupo": "Endocrino y metabólico",
+      "tema": "Estado hiperglucémico hiperosmolar",
+      "codigo_borrador": "",
+      "estado_revision": "sin verificar en este lote",
+      "fuente_ficha": false,
+      "fuente_ampliacion": false,
+      "fuente_cv_exacta": false,
+      "medicamentos_en_indice": [],
+      "candidatos_adicionales": []
+    },
+    {
+      "area": "Urgencias",
+      "grupo": "Endocrino y metabólico",
+      "tema": "Alteraciones de electrolitos",
+      "codigo_borrador": "",
+      "estado_revision": "sin verificar en este lote",
+      "fuente_ficha": true,
+      "fuente_ampliacion": false,
+      "fuente_cv_exacta": false,
+      "medicamentos_en_indice": [],
+      "candidatos_adicionales": []
+    },
+    {
+      "area": "Urgencias",
+      "grupo": "Infecciones",
+      "tema": "Fiebre aguda",
+      "codigo_borrador": "",
+      "estado_revision": "sin verificar en este lote",
+      "fuente_ficha": true,
+      "fuente_ampliacion": false,
+      "fuente_cv_exacta": false,
+      "medicamentos_en_indice": [
+        {
+          "id": "ph56_0",
+          "nombre": "Acetaminofén",
+          "menciones": [
+            {
+              "origen": "clinicalNotes.therapy",
+              "seccion": "Tratamiento de referencia"
+            }
+          ]
+        }
+      ],
+      "candidatos_adicionales": []
+    },
+    {
+      "area": "Urgencias",
+      "grupo": "Infecciones",
+      "tema": "Sepsis",
+      "codigo_borrador": "sepsis",
+      "estado_revision": "sin verificar en este lote",
+      "fuente_ficha": true,
+      "fuente_ampliacion": false,
+      "fuente_cv_exacta": false,
+      "medicamentos_en_indice": [
+        {
+          "id": "ph56_10",
+          "nombre": "Noradrenalina",
+          "menciones": [
+            {
+              "origen": "clinicalNotes.therapy",
+              "seccion": "Tratamiento de referencia"
+            }
+          ]
+        }
+      ],
+      "candidatos_adicionales": []
+    },
+    {
+      "area": "Urgencias",
+      "grupo": "Infecciones",
+      "tema": "Dengue",
+      "codigo_borrador": "",
+      "estado_revision": "sin verificar en este lote",
+      "fuente_ficha": true,
+      "fuente_ampliacion": true,
+      "fuente_cv_exacta": false,
+      "medicamentos_en_indice": [
+        {
+          "id": "ph56_0",
+          "nombre": "Acetaminofén",
+          "menciones": [
+            {
+              "origen": "clinicalNotes.therapy",
+              "seccion": "Tratamiento de referencia"
+            },
+            {
+              "origen": "additions45",
+              "seccion": "Ampliación farmacológica"
+            }
+          ]
+        }
+      ],
+      "candidatos_adicionales": [
+        {
+          "nombre": "Ácido acetilsalicílico",
+          "menciones": [
+            {
+              "origen": "clinicalNotes.therapy",
+              "seccion": "Tratamiento de referencia"
+            },
+            {
+              "origen": "additions45",
+              "seccion": "Ampliación farmacológica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "area": "Urgencias",
+      "grupo": "Infecciones",
+      "tema": "Malaria",
+      "codigo_borrador": "",
+      "estado_revision": "sin verificar en este lote",
+      "fuente_ficha": true,
+      "fuente_ampliacion": false,
+      "fuente_cv_exacta": false,
+      "medicamentos_en_indice": [],
+      "candidatos_adicionales": []
+    },
+    {
+      "area": "Urgencias",
+      "grupo": "Digestivo y urinario",
+      "tema": "Dolor abdominal",
+      "codigo_borrador": "",
+      "estado_revision": "sin verificar en este lote",
+      "fuente_ficha": true,
+      "fuente_ampliacion": false,
+      "fuente_cv_exacta": false,
+      "medicamentos_en_indice": [],
+      "candidatos_adicionales": []
+    },
+    {
+      "area": "Urgencias",
+      "grupo": "Digestivo y urinario",
+      "tema": "Hemorragia digestiva",
+      "codigo_borrador": "sda",
+      "estado_revision": "sin verificar en este lote",
+      "fuente_ficha": false,
+      "fuente_ampliacion": false,
+      "fuente_cv_exacta": false,
+      "medicamentos_en_indice": [],
+      "candidatos_adicionales": []
+    },
+    {
+      "area": "Urgencias",
+      "grupo": "Digestivo y urinario",
+      "tema": "Cólico renal",
+      "codigo_borrador": "",
+      "estado_revision": "sin verificar en este lote",
+      "fuente_ficha": true,
+      "fuente_ampliacion": true,
+      "fuente_cv_exacta": false,
+      "medicamentos_en_indice": [
+        {
+          "id": "ph56_0",
+          "nombre": "Acetaminofén",
+          "menciones": [
+            {
+              "origen": "clinicalNotes.therapy",
+              "seccion": "Tratamiento de referencia"
+            },
+            {
+              "origen": "additions45",
+              "seccion": "Ampliación farmacológica"
+            }
+          ]
+        }
+      ],
+      "candidatos_adicionales": []
+    },
+    {
+      "area": "Urgencias",
+      "grupo": "Ginecoobstetricia",
+      "tema": "Sangrado durante el embarazo",
+      "codigo_borrador": "",
+      "estado_revision": "sin verificar en este lote",
+      "fuente_ficha": true,
+      "fuente_ampliacion": false,
+      "fuente_cv_exacta": false,
+      "medicamentos_en_indice": [],
+      "candidatos_adicionales": []
+    },
+    {
+      "area": "Urgencias",
+      "grupo": "Ginecoobstetricia",
+      "tema": "Trastornos hipertensivos del embarazo",
+      "codigo_borrador": "",
+      "estado_revision": "sin verificar en este lote",
+      "fuente_ficha": true,
+      "fuente_ampliacion": false,
+      "fuente_cv_exacta": false,
+      "medicamentos_en_indice": [
+        {
+          "id": "ph56_22",
+          "nombre": "Sulfato de magnesio",
+          "menciones": [
+            {
+              "origen": "clinicalNotes.therapy",
+              "seccion": "Tratamiento de referencia"
+            }
+          ]
+        }
+      ],
+      "candidatos_adicionales": []
+    },
+    {
+      "area": "Urgencias",
+      "grupo": "Ginecoobstetricia",
+      "tema": "Disminución de movimientos fetales",
+      "codigo_borrador": "",
+      "estado_revision": "sin verificar en este lote",
+      "fuente_ficha": true,
+      "fuente_ampliacion": false,
+      "fuente_cv_exacta": false,
+      "medicamentos_en_indice": [],
+      "candidatos_adicionales": []
+    },
+    {
+      "area": "Urgencias",
+      "grupo": "Ginecoobstetricia",
+      "tema": "Hemorragia posparto",
+      "codigo_borrador": "",
+      "estado_revision": "sin verificar en este lote",
+      "fuente_ficha": true,
+      "fuente_ampliacion": false,
+      "fuente_cv_exacta": false,
+      "medicamentos_en_indice": [
+        {
+          "id": "ph56_21",
+          "nombre": "Oxitocina",
+          "menciones": [
+            {
+              "origen": "clinicalNotes.therapy",
+              "seccion": "Tratamiento de referencia"
+            }
+          ]
+        },
+        {
+          "id": "ph56_23",
+          "nombre": "Misoprostol",
+          "menciones": [
+            {
+              "origen": "clinicalNotes.therapy",
+              "seccion": "Tratamiento de referencia"
+            }
+          ]
+        }
+      ],
+      "candidatos_adicionales": [
+        {
+          "nombre": "Ácido tranexámico",
+          "menciones": [
+            {
+              "origen": "clinicalNotes.therapy",
+              "seccion": "Tratamiento de referencia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "area": "Urgencias",
+      "grupo": "Pediatría",
+      "tema": "Fiebre en niños",
+      "codigo_borrador": "",
+      "estado_revision": "sin verificar en este lote",
+      "fuente_ficha": true,
+      "fuente_ampliacion": false,
+      "fuente_cv_exacta": false,
+      "medicamentos_en_indice": [
+        {
+          "id": "ph56_0",
+          "nombre": "Acetaminofén",
+          "menciones": [
+            {
+              "origen": "clinicalNotes.therapy",
+              "seccion": "Tratamiento de referencia"
+            }
+          ]
+        }
+      ],
+      "candidatos_adicionales": []
+    },
+    {
+      "area": "Urgencias",
+      "grupo": "Pediatría",
+      "tema": "Dificultad respiratoria en niños",
+      "codigo_borrador": "",
+      "estado_revision": "sin verificar en este lote",
+      "fuente_ficha": true,
+      "fuente_ampliacion": false,
+      "fuente_cv_exacta": false,
+      "medicamentos_en_indice": [
+        {
+          "id": "ph56_3",
+          "nombre": "Amoxicilina",
+          "menciones": [
+            {
+              "origen": "clinicalNotes.therapy",
+              "seccion": "Tratamiento de referencia"
+            }
+          ]
+        }
+      ],
+      "candidatos_adicionales": []
+    },
+    {
+      "area": "Urgencias",
+      "grupo": "Pediatría",
+      "tema": "Deshidratación pediátrica",
+      "codigo_borrador": "",
+      "estado_revision": "sin verificar en este lote",
+      "fuente_ficha": true,
+      "fuente_ampliacion": false,
+      "fuente_cv_exacta": false,
+      "medicamentos_en_indice": [
+        {
+          "id": "cef",
+          "nombre": "Ceftriaxona",
+          "menciones": [
+            {
+              "origen": "clinicalNotes.therapy",
+              "seccion": "Tratamiento de referencia"
+            }
+          ]
+        }
+      ],
+      "candidatos_adicionales": []
+    },
+    {
+      "area": "Urgencias",
+      "grupo": "Intoxicaciones y exposiciones",
+      "tema": "Intoxicación aguda",
+      "codigo_borrador": "",
+      "estado_revision": "sin verificar en este lote",
+      "fuente_ficha": true,
+      "fuente_ampliacion": true,
+      "fuente_cv_exacta": false,
+      "medicamentos_en_indice": [],
+      "candidatos_adicionales": []
+    },
+    {
+      "area": "Urgencias",
+      "grupo": "Intoxicaciones y exposiciones",
+      "tema": "Accidente ofídico",
+      "codigo_borrador": "",
+      "estado_revision": "sin verificar en este lote",
+      "fuente_ficha": true,
+      "fuente_ampliacion": false,
+      "fuente_cv_exacta": false,
+      "medicamentos_en_indice": [],
+      "candidatos_adicionales": []
+    },
+    {
+      "area": "Urgencias",
+      "grupo": "Salud mental",
+      "tema": "Crisis de salud mental",
+      "codigo_borrador": "",
+      "estado_revision": "sin verificar en este lote",
+      "fuente_ficha": true,
+      "fuente_ampliacion": false,
+      "fuente_cv_exacta": false,
+      "medicamentos_en_indice": [],
+      "candidatos_adicionales": []
+    },
+    {
+      "area": "Urgencias",
+      "grupo": "Salud mental",
+      "tema": "Agitación aguda",
+      "codigo_borrador": "",
+      "estado_revision": "sin verificar en este lote",
+      "fuente_ficha": true,
+      "fuente_ampliacion": false,
+      "fuente_cv_exacta": false,
+      "medicamentos_en_indice": [],
+      "candidatos_adicionales": []
+    },
+    {
+      "area": "Consulta externa",
+      "grupo": "Motivos frecuentes",
+      "tema": "Dolor abdominal",
+      "codigo_borrador": "",
+      "estado_revision": "sin verificar en este lote",
+      "fuente_ficha": true,
+      "fuente_ampliacion": false,
+      "fuente_cv_exacta": false,
+      "medicamentos_en_indice": [],
+      "candidatos_adicionales": []
+    },
+    {
+      "area": "Consulta externa",
+      "grupo": "Motivos frecuentes",
+      "tema": "Cefalea recurrente",
+      "codigo_borrador": "",
+      "estado_revision": "sin verificar en este lote",
+      "fuente_ficha": true,
+      "fuente_ampliacion": false,
+      "fuente_cv_exacta": false,
+      "medicamentos_en_indice": [
+        {
+          "id": "ph56_0",
+          "nombre": "Acetaminofén",
+          "menciones": [
+            {
+              "origen": "clinicalNotes.therapy",
+              "seccion": "Tratamiento de referencia"
+            }
+          ]
+        }
+      ],
+      "candidatos_adicionales": [
+        {
+          "nombre": "Ácido acetilsalicílico",
+          "menciones": [
+            {
+              "origen": "clinicalNotes.therapy",
+              "seccion": "Tratamiento de referencia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "area": "Consulta externa",
+      "grupo": "Motivos frecuentes",
+      "tema": "Tos persistente",
+      "codigo_borrador": "",
+      "estado_revision": "sin verificar en este lote",
+      "fuente_ficha": true,
+      "fuente_ampliacion": false,
+      "fuente_cv_exacta": false,
+      "medicamentos_en_indice": [],
+      "candidatos_adicionales": []
+    },
+    {
+      "area": "Consulta externa",
+      "grupo": "Motivos frecuentes",
+      "tema": "Dolor lumbar",
+      "codigo_borrador": "",
+      "estado_revision": "sin verificar en este lote",
+      "fuente_ficha": true,
+      "fuente_ampliacion": false,
+      "fuente_cv_exacta": false,
+      "medicamentos_en_indice": [],
+      "candidatos_adicionales": []
+    },
+    {
+      "area": "Consulta externa",
+      "grupo": "Motivos frecuentes",
+      "tema": "Síntomas urinarios",
+      "codigo_borrador": "",
+      "estado_revision": "sin verificar en este lote",
+      "fuente_ficha": true,
+      "fuente_ampliacion": false,
+      "fuente_cv_exacta": false,
+      "medicamentos_en_indice": [],
+      "candidatos_adicionales": []
+    },
+    {
+      "area": "Consulta externa",
+      "grupo": "Enfermedades crónicas",
+      "tema": "Hipertensión arterial",
+      "codigo_borrador": "",
+      "estado_revision": "sin verificar en este lote",
+      "fuente_ficha": true,
+      "fuente_ampliacion": false,
+      "fuente_cv_exacta": false,
+      "medicamentos_en_indice": [],
+      "candidatos_adicionales": []
+    },
+    {
+      "area": "Consulta externa",
+      "grupo": "Enfermedades crónicas",
+      "tema": "Diabetes tipo 2",
+      "codigo_borrador": "",
+      "estado_revision": "sin verificar en este lote",
+      "fuente_ficha": true,
+      "fuente_ampliacion": false,
+      "fuente_cv_exacta": false,
+      "medicamentos_en_indice": [],
+      "candidatos_adicionales": []
+    },
+    {
+      "area": "Consulta externa",
+      "grupo": "Enfermedades crónicas",
+      "tema": "Asma",
+      "codigo_borrador": "",
+      "estado_revision": "sin verificar en este lote",
+      "fuente_ficha": false,
+      "fuente_ampliacion": false,
+      "fuente_cv_exacta": false,
+      "medicamentos_en_indice": [],
+      "candidatos_adicionales": []
+    },
+    {
+      "area": "Consulta externa",
+      "grupo": "Enfermedades crónicas",
+      "tema": "EPOC",
+      "codigo_borrador": "",
+      "estado_revision": "sin verificar en este lote",
+      "fuente_ficha": false,
+      "fuente_ampliacion": false,
+      "fuente_cv_exacta": false,
+      "medicamentos_en_indice": [],
+      "candidatos_adicionales": []
+    },
+    {
+      "area": "Consulta externa",
+      "grupo": "Enfermedades crónicas",
+      "tema": "Enfermedad renal crónica",
+      "codigo_borrador": "",
+      "estado_revision": "sin verificar en este lote",
+      "fuente_ficha": true,
+      "fuente_ampliacion": false,
+      "fuente_cv_exacta": false,
+      "medicamentos_en_indice": [],
+      "candidatos_adicionales": []
+    },
+    {
+      "area": "Consulta externa",
+      "grupo": "Salud materna e infantil",
+      "tema": "Control prenatal",
+      "codigo_borrador": "",
+      "estado_revision": "sin verificar en este lote",
+      "fuente_ficha": false,
+      "fuente_ampliacion": false,
+      "fuente_cv_exacta": false,
+      "medicamentos_en_indice": [],
+      "candidatos_adicionales": []
+    },
+    {
+      "area": "Consulta externa",
+      "grupo": "Salud materna e infantil",
+      "tema": "Control del puerperio",
+      "codigo_borrador": "",
+      "estado_revision": "sin verificar en este lote",
+      "fuente_ficha": false,
+      "fuente_ampliacion": false,
+      "fuente_cv_exacta": false,
+      "medicamentos_en_indice": [],
+      "candidatos_adicionales": []
+    },
+    {
+      "area": "Consulta externa",
+      "grupo": "Salud materna e infantil",
+      "tema": "Crecimiento y desarrollo",
+      "codigo_borrador": "",
+      "estado_revision": "sin verificar en este lote",
+      "fuente_ficha": false,
+      "fuente_ampliacion": false,
+      "fuente_cv_exacta": false,
+      "medicamentos_en_indice": [],
+      "candidatos_adicionales": []
+    },
+    {
+      "area": "Consulta externa",
+      "grupo": "Salud mental",
+      "tema": "Ansiedad",
+      "codigo_borrador": "",
+      "estado_revision": "sin verificar en este lote",
+      "fuente_ficha": true,
+      "fuente_ampliacion": false,
+      "fuente_cv_exacta": false,
+      "medicamentos_en_indice": [],
+      "candidatos_adicionales": []
+    },
+    {
+      "area": "Consulta externa",
+      "grupo": "Salud mental",
+      "tema": "Depresión",
+      "codigo_borrador": "",
+      "estado_revision": "sin verificar en este lote",
+      "fuente_ficha": true,
+      "fuente_ampliacion": false,
+      "fuente_cv_exacta": false,
+      "medicamentos_en_indice": [],
+      "candidatos_adicionales": []
+    },
+    {
+      "area": "Consulta externa",
+      "grupo": "Prevención y seguimiento",
+      "tema": "Vacunación",
+      "codigo_borrador": "",
+      "estado_revision": "sin verificar en este lote",
+      "fuente_ficha": false,
+      "fuente_ampliacion": false,
+      "fuente_cv_exacta": false,
+      "medicamentos_en_indice": [],
+      "candidatos_adicionales": []
+    },
+    {
+      "area": "Consulta externa",
+      "grupo": "Prevención y seguimiento",
+      "tema": "Riesgo cardiovascular",
+      "codigo_borrador": "",
+      "estado_revision": "sin verificar en este lote",
+      "fuente_ficha": false,
+      "fuente_ampliacion": false,
+      "fuente_cv_exacta": false,
+      "medicamentos_en_indice": [],
+      "candidatos_adicionales": []
+    },
+    {
+      "area": "Consulta externa",
+      "grupo": "Prevención y seguimiento",
+      "tema": "Seguimiento posterior a remisión",
+      "codigo_borrador": "",
+      "estado_revision": "sin verificar en este lote",
+      "fuente_ficha": false,
+      "fuente_ampliacion": false,
+      "fuente_cv_exacta": false,
+      "medicamentos_en_indice": [],
+      "candidatos_adicionales": []
+    },
+    {
+      "area": "Consulta externa",
+      "grupo": "Infecciones y exposiciones",
+      "tema": "Dengue",
+      "codigo_borrador": "",
+      "estado_revision": "sin verificar en este lote",
+      "fuente_ficha": true,
+      "fuente_ampliacion": true,
+      "fuente_cv_exacta": false,
+      "medicamentos_en_indice": [
+        {
+          "id": "ph56_0",
+          "nombre": "Acetaminofén",
+          "menciones": [
+            {
+              "origen": "clinicalNotes.therapy",
+              "seccion": "Tratamiento de referencia"
+            },
+            {
+              "origen": "additions45",
+              "seccion": "Ampliación farmacológica"
+            }
+          ]
+        }
+      ],
+      "candidatos_adicionales": [
+        {
+          "nombre": "Ácido acetilsalicílico",
+          "menciones": [
+            {
+              "origen": "clinicalNotes.therapy",
+              "seccion": "Tratamiento de referencia"
+            },
+            {
+              "origen": "additions45",
+              "seccion": "Ampliación farmacológica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "area": "Consulta externa",
+      "grupo": "Infecciones y exposiciones",
+      "tema": "Malaria",
+      "codigo_borrador": "",
+      "estado_revision": "sin verificar en este lote",
+      "fuente_ficha": true,
+      "fuente_ampliacion": false,
+      "fuente_cv_exacta": false,
+      "medicamentos_en_indice": [],
+      "candidatos_adicionales": []
+    },
+    {
+      "area": "Consulta externa",
+      "grupo": "Infecciones y exposiciones",
+      "tema": "Tuberculosis",
+      "codigo_borrador": "",
+      "estado_revision": "sin verificar en este lote",
+      "fuente_ficha": true,
+      "fuente_ampliacion": false,
+      "fuente_cv_exacta": false,
+      "medicamentos_en_indice": [],
+      "candidatos_adicionales": []
+    },
+    {
+      "area": "Consulta externa",
+      "grupo": "Infecciones y exposiciones",
+      "tema": "Leishmaniasis",
+      "codigo_borrador": "",
+      "estado_revision": "sin verificar en este lote",
+      "fuente_ficha": true,
+      "fuente_ampliacion": false,
+      "fuente_cv_exacta": false,
+      "medicamentos_en_indice": [],
+      "candidatos_adicionales": []
+    },
+    {
+      "area": "Consulta externa",
+      "grupo": "Infecciones y exposiciones",
+      "tema": "Enfermedad de Chagas",
+      "codigo_borrador": "",
+      "estado_revision": "sin verificar en este lote",
+      "fuente_ficha": true,
+      "fuente_ampliacion": false,
+      "fuente_cv_exacta": false,
+      "medicamentos_en_indice": [],
+      "candidatos_adicionales": []
+    },
+    {
+      "area": "Salud territorial",
+      "grupo": "Vectores",
+      "tema": "Dengue",
+      "codigo_borrador": "",
+      "estado_revision": "sin verificar en este lote",
+      "fuente_ficha": true,
+      "fuente_ampliacion": true,
+      "fuente_cv_exacta": false,
+      "medicamentos_en_indice": [
+        {
+          "id": "ph56_0",
+          "nombre": "Acetaminofén",
+          "menciones": [
+            {
+              "origen": "clinicalNotes.therapy",
+              "seccion": "Tratamiento de referencia"
+            },
+            {
+              "origen": "additions45",
+              "seccion": "Ampliación farmacológica"
+            }
+          ]
+        }
+      ],
+      "candidatos_adicionales": [
+        {
+          "nombre": "Ácido acetilsalicílico",
+          "menciones": [
+            {
+              "origen": "clinicalNotes.therapy",
+              "seccion": "Tratamiento de referencia"
+            },
+            {
+              "origen": "additions45",
+              "seccion": "Ampliación farmacológica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "area": "Salud territorial",
+      "grupo": "Vectores",
+      "tema": "Malaria",
+      "codigo_borrador": "",
+      "estado_revision": "sin verificar en este lote",
+      "fuente_ficha": true,
+      "fuente_ampliacion": false,
+      "fuente_cv_exacta": false,
+      "medicamentos_en_indice": [],
+      "candidatos_adicionales": []
+    },
+    {
+      "area": "Salud territorial",
+      "grupo": "Vectores",
+      "tema": "Fiebre amarilla",
+      "codigo_borrador": "",
+      "estado_revision": "sin verificar en este lote",
+      "fuente_ficha": true,
+      "fuente_ampliacion": false,
+      "fuente_cv_exacta": false,
+      "medicamentos_en_indice": [],
+      "candidatos_adicionales": []
+    },
+    {
+      "area": "Salud territorial",
+      "grupo": "Vectores",
+      "tema": "Leishmaniasis",
+      "codigo_borrador": "",
+      "estado_revision": "sin verificar en este lote",
+      "fuente_ficha": true,
+      "fuente_ampliacion": false,
+      "fuente_cv_exacta": false,
+      "medicamentos_en_indice": [],
+      "candidatos_adicionales": []
+    },
+    {
+      "area": "Salud territorial",
+      "grupo": "Vectores",
+      "tema": "Enfermedad de Chagas",
+      "codigo_borrador": "",
+      "estado_revision": "sin verificar en este lote",
+      "fuente_ficha": true,
+      "fuente_ampliacion": false,
+      "fuente_cv_exacta": false,
+      "medicamentos_en_indice": [],
+      "candidatos_adicionales": []
+    },
+    {
+      "area": "Salud territorial",
+      "grupo": "Vectores",
+      "tema": "Chikunguña",
+      "codigo_borrador": "",
+      "estado_revision": "sin verificar en este lote",
+      "fuente_ficha": true,
+      "fuente_ampliacion": true,
+      "fuente_cv_exacta": false,
+      "medicamentos_en_indice": [
+        {
+          "id": "ph56_0",
+          "nombre": "Acetaminofén",
+          "menciones": [
+            {
+              "origen": "clinicalNotes.therapy",
+              "seccion": "Tratamiento de referencia"
+            },
+            {
+              "origen": "additions45",
+              "seccion": "Ampliación farmacológica"
+            }
+          ]
+        }
+      ],
+      "candidatos_adicionales": [
+        {
+          "nombre": "Ácido acetilsalicílico",
+          "menciones": [
+            {
+              "origen": "clinicalNotes.therapy",
+              "seccion": "Tratamiento de referencia"
+            },
+            {
+              "origen": "additions45",
+              "seccion": "Ampliación farmacológica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "area": "Salud territorial",
+      "grupo": "Vectores",
+      "tema": "Zika",
+      "codigo_borrador": "",
+      "estado_revision": "sin verificar en este lote",
+      "fuente_ficha": true,
+      "fuente_ampliacion": false,
+      "fuente_cv_exacta": false,
+      "medicamentos_en_indice": [],
+      "candidatos_adicionales": []
+    },
+    {
+      "area": "Salud territorial",
+      "grupo": "Zoonosis y exposiciones",
+      "tema": "Leptospirosis",
+      "codigo_borrador": "",
+      "estado_revision": "sin verificar en este lote",
+      "fuente_ficha": true,
+      "fuente_ampliacion": false,
+      "fuente_cv_exacta": false,
+      "medicamentos_en_indice": [
+        {
+          "id": "cef",
+          "nombre": "Ceftriaxona",
+          "menciones": [
+            {
+              "origen": "clinicalNotes.therapy",
+              "seccion": "Tratamiento de referencia"
+            }
+          ]
+        },
+        {
+          "id": "ph56_3",
+          "nombre": "Amoxicilina",
+          "menciones": [
+            {
+              "origen": "clinicalNotes.therapy",
+              "seccion": "Tratamiento de referencia"
+            }
+          ]
+        }
+      ],
+      "candidatos_adicionales": []
+    },
+    {
+      "area": "Salud territorial",
+      "grupo": "Zoonosis y exposiciones",
+      "tema": "Accidente ofídico",
+      "codigo_borrador": "",
+      "estado_revision": "sin verificar en este lote",
+      "fuente_ficha": true,
+      "fuente_ampliacion": false,
+      "fuente_cv_exacta": false,
+      "medicamentos_en_indice": [],
+      "candidatos_adicionales": []
+    },
+    {
+      "area": "Salud territorial",
+      "grupo": "Zoonosis y exposiciones",
+      "tema": "Exposición a rabia",
+      "codigo_borrador": "",
+      "estado_revision": "sin verificar en este lote",
+      "fuente_ficha": true,
+      "fuente_ampliacion": false,
+      "fuente_cv_exacta": false,
+      "medicamentos_en_indice": [],
+      "candidatos_adicionales": []
+    },
+    {
+      "area": "Salud territorial",
+      "grupo": "Otros eventos de vigilancia",
+      "tema": "Tuberculosis",
+      "codigo_borrador": "",
+      "estado_revision": "sin verificar en este lote",
+      "fuente_ficha": true,
+      "fuente_ampliacion": false,
+      "fuente_cv_exacta": false,
+      "medicamentos_en_indice": [],
+      "candidatos_adicionales": []
+    },
+    {
+      "area": "Salud territorial",
+      "grupo": "Otros eventos de vigilancia",
+      "tema": "Cólera",
+      "codigo_borrador": "",
+      "estado_revision": "sin verificar en este lote",
+      "fuente_ficha": true,
+      "fuente_ampliacion": false,
+      "fuente_cv_exacta": false,
+      "medicamentos_en_indice": [],
+      "candidatos_adicionales": []
+    },
+    {
+      "area": "Consulta externa",
+      "grupo": "Respiratorio",
+      "tema": "Bronquitis aguda",
+      "codigo_borrador": "bron",
+      "estado_revision": "sin verificar en este lote",
+      "fuente_ficha": true,
+      "fuente_ampliacion": false,
+      "fuente_cv_exacta": false,
+      "medicamentos_en_indice": [],
+      "candidatos_adicionales": []
+    },
+    {
+      "area": "Consulta externa",
+      "grupo": "Digestivo y urinario",
+      "tema": "Cistitis aguda no complicada",
+      "codigo_borrador": "ivu",
+      "estado_revision": "sin verificar en este lote",
+      "fuente_ficha": true,
+      "fuente_ampliacion": false,
+      "fuente_cv_exacta": false,
+      "medicamentos_en_indice": [],
+      "candidatos_adicionales": [
+        {
+          "nombre": "Nitrofurantoína",
+          "menciones": [
+            {
+              "origen": "clinicalNotes.therapy",
+              "seccion": "Tratamiento de referencia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "area": "Urgencias",
+      "grupo": "Respiratorio",
+      "tema": "Neumonía adquirida en la comunidad",
+      "codigo_borrador": "neum",
+      "estado_revision": "sin verificar en este lote",
+      "fuente_ficha": true,
+      "fuente_ampliacion": false,
+      "fuente_cv_exacta": false,
+      "medicamentos_en_indice": [
+        {
+          "id": "ph56_3",
+          "nombre": "Amoxicilina",
+          "menciones": [
+            {
+              "origen": "clinicalNotes.therapy",
+              "seccion": "Tratamiento de referencia"
+            }
+          ]
+        }
+      ],
+      "candidatos_adicionales": []
+    },
+    {
+      "area": "Urgencias",
+      "grupo": "Protocolos adicionales",
+      "tema": "Sangrado digestivo alto",
+      "codigo_borrador": "sda",
+      "estado_revision": "sin verificar en este lote",
+      "fuente_ficha": false,
+      "fuente_ampliacion": false,
+      "fuente_cv_exacta": false,
+      "medicamentos_en_indice": [],
+      "candidatos_adicionales": []
+    },
+    {
+      "area": "Urgencias",
+      "grupo": "Protocolos adicionales",
+      "tema": "Infección de vías urinarias",
+      "codigo_borrador": "ivu",
+      "estado_revision": "sin verificar en este lote",
+      "fuente_ficha": false,
+      "fuente_ampliacion": false,
+      "fuente_cv_exacta": false,
+      "medicamentos_en_indice": [],
+      "candidatos_adicionales": []
+    },
+    {
+      "area": "Urgencias",
+      "grupo": "Protocolos adicionales",
+      "tema": "Asma aguda",
+      "codigo_borrador": "asma",
+      "estado_revision": "sin verificar en este lote",
+      "fuente_ficha": false,
+      "fuente_ampliacion": false,
+      "fuente_cv_exacta": false,
+      "medicamentos_en_indice": [],
+      "candidatos_adicionales": []
+    },
+    {
+      "area": "Urgencias",
+      "grupo": "Protocolos adicionales",
+      "tema": "Exacerbación de enfermedad pulmonar obstructiva crónica",
+      "codigo_borrador": "epoc",
+      "estado_revision": "sin verificar en este lote",
+      "fuente_ficha": false,
+      "fuente_ampliacion": false,
+      "fuente_cv_exacta": false,
+      "medicamentos_en_indice": [],
+      "candidatos_adicionales": []
+    },
+    {
+      "area": "Urgencias",
+      "grupo": "Protocolos adicionales",
+      "tema": "Sepsis y choque",
+      "codigo_borrador": "sepsis",
+      "estado_revision": "sin verificar en este lote",
+      "fuente_ficha": false,
+      "fuente_ampliacion": false,
+      "fuente_cv_exacta": false,
+      "medicamentos_en_indice": [],
+      "candidatos_adicionales": []
+    },
+    {
+      "area": "Urgencias",
+      "grupo": "Cardiovascular",
+      "tema": "Síndrome coronario agudo",
+      "codigo_borrador": "sca",
+      "estado_revision": "sin verificar en este lote",
+      "fuente_ficha": false,
+      "fuente_ampliacion": false,
+      "fuente_cv_exacta": true,
+      "medicamentos_en_indice": [
+        {
+          "id": "ph56_9",
+          "nombre": "Nitroglicerina",
+          "menciones": [
+            {
+              "origen": "cvDrafts",
+              "seccion": "Control del dolor — borrador"
+            }
+          ]
+        }
+      ],
+      "candidatos_adicionales": [
+        {
+          "nombre": "Ácido acetilsalicílico",
+          "menciones": [
+            {
+              "origen": "cvDrafts",
+              "seccion": "Tratamiento inicial — borrador"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "area": "Urgencias",
+      "grupo": "Cardiovascular",
+      "tema": "Bradicardia sintomática",
+      "codigo_borrador": "bradi",
+      "estado_revision": "sin verificar en este lote",
+      "fuente_ficha": false,
+      "fuente_ampliacion": false,
+      "fuente_cv_exacta": true,
+      "medicamentos_en_indice": [
+        {
+          "id": "ph56_6",
+          "nombre": "Adrenalina",
+          "menciones": [
+            {
+              "origen": "cvDrafts",
+              "seccion": "Primera línea y alternativas"
+            }
+          ]
+        },
+        {
+          "id": "ph56_7",
+          "nombre": "Atropina",
+          "menciones": [
+            {
+              "origen": "cvDrafts",
+              "seccion": "Primera línea y alternativas"
+            }
+          ]
+        },
+        {
+          "id": "ph56_11",
+          "nombre": "Dopamina",
+          "menciones": [
+            {
+              "origen": "cvDrafts",
+              "seccion": "Primera línea y alternativas"
+            }
+          ]
+        }
+      ],
+      "candidatos_adicionales": []
+    },
+    {
+      "area": "Urgencias",
+      "grupo": "Cardiovascular",
+      "tema": "Taquicardia con pulso",
+      "codigo_borrador": "taqui",
+      "estado_revision": "sin verificar en este lote",
+      "fuente_ficha": false,
+      "fuente_ampliacion": false,
+      "fuente_cv_exacta": true,
+      "medicamentos_en_indice": [],
+      "candidatos_adicionales": [
+        {
+          "nombre": "Adenosina",
+          "menciones": [
+            {
+              "origen": "cvDrafts",
+              "seccion": "Tratamiento"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "area": "Urgencias",
+      "grupo": "Cardiovascular",
+      "tema": "Paro cardiorrespiratorio",
+      "codigo_borrador": "paro",
+      "estado_revision": "sin verificar en este lote",
+      "fuente_ficha": false,
+      "fuente_ampliacion": false,
+      "fuente_cv_exacta": true,
+      "medicamentos_en_indice": [
+        {
+          "id": "ph56_6",
+          "nombre": "Adrenalina",
+          "menciones": [
+            {
+              "origen": "cvDrafts",
+              "seccion": "Tratamiento"
+            }
+          ]
+        },
+        {
+          "id": "ph56_8",
+          "nombre": "Amiodarona",
+          "menciones": [
+            {
+              "origen": "cvDrafts",
+              "seccion": "Tratamiento"
+            }
+          ]
+        }
+      ],
+      "candidatos_adicionales": [
+        {
+          "nombre": "Lidocaína",
+          "menciones": [
+            {
+              "origen": "cvDrafts",
+              "seccion": "Tratamiento"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "area": "Urgencias",
+      "grupo": "Cardiovascular",
+      "tema": "Fibrilación auricular",
+      "codigo_borrador": "fibr",
+      "estado_revision": "sin verificar en este lote",
+      "fuente_ficha": false,
+      "fuente_ampliacion": false,
+      "fuente_cv_exacta": true,
+      "medicamentos_en_indice": [],
+      "candidatos_adicionales": []
+    },
+    {
+      "area": "Urgencias",
+      "grupo": "Cardiovascular",
+      "tema": "Emergencia hipertensiva",
+      "codigo_borrador": "hta",
+      "estado_revision": "sin verificar en este lote",
+      "fuente_ficha": false,
+      "fuente_ampliacion": false,
+      "fuente_cv_exacta": true,
+      "medicamentos_en_indice": [],
+      "candidatos_adicionales": []
+    },
+    {
+      "area": "Urgencias",
+      "grupo": "Cardiovascular",
+      "tema": "Choque cardiogénico",
+      "codigo_borrador": "choquec",
+      "estado_revision": "sin verificar en este lote",
+      "fuente_ficha": false,
+      "fuente_ampliacion": false,
+      "fuente_cv_exacta": true,
+      "medicamentos_en_indice": [],
+      "candidatos_adicionales": []
+    },
+    {
+      "area": "Urgencias",
+      "grupo": "Digestivo y urinario",
+      "tema": "Pielonefritis",
+      "codigo_borrador": "",
+      "estado_revision": "sin verificar en este lote",
+      "fuente_ficha": true,
+      "fuente_ampliacion": false,
+      "fuente_cv_exacta": false,
+      "medicamentos_en_indice": [
+        {
+          "id": "cef",
+          "nombre": "Ceftriaxona",
+          "menciones": [
+            {
+              "origen": "clinicalNotes.therapy",
+              "seccion": "Tratamiento de referencia"
+            }
+          ]
+        }
+      ],
+      "candidatos_adicionales": [
+        {
+          "nombre": "Nitrofurantoína",
+          "menciones": [
+            {
+              "origen": "clinicalNotes.therapy",
+              "seccion": "Tratamiento de referencia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "area": "Urgencias",
+      "grupo": "Endocrino y metabólico",
+      "tema": "Hipercalemia",
+      "codigo_borrador": "",
+      "estado_revision": "sin verificar en este lote",
+      "fuente_ficha": true,
+      "fuente_ampliacion": false,
+      "fuente_cv_exacta": false,
+      "medicamentos_en_indice": [
+        {
+          "id": "ph56_12",
+          "nombre": "Salbutamol",
+          "menciones": [
+            {
+              "origen": "clinicalNotes.therapy",
+              "seccion": "Tratamiento de referencia"
+            }
+          ]
+        },
+        {
+          "id": "ph56_18",
+          "nombre": "Insulina regular",
+          "menciones": [
+            {
+              "origen": "clinicalNotes.therapy",
+              "seccion": "Tratamiento de referencia"
+            }
+          ]
+        }
+      ],
+      "candidatos_adicionales": []
+    },
+    {
+      "area": "Urgencias",
+      "grupo": "Endocrino y metabólico",
+      "tema": "Hipocalemia",
+      "codigo_borrador": "",
+      "estado_revision": "sin verificar en este lote",
+      "fuente_ficha": true,
+      "fuente_ampliacion": false,
+      "fuente_cv_exacta": false,
+      "medicamentos_en_indice": [],
+      "candidatos_adicionales": []
+    }
+  ]
+}

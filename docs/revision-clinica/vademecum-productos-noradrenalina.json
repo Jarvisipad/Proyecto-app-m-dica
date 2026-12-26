@@ -1,0 +1,214 @@
+{
+  "version": 1,
+  "fecha_consulta": "2026-12-26",
+  "estado": "parcial, pendiente de validación clínica",
+  "medicamento": "Noradrenalina / norepinefrina",
+  "fuentes": {
+    "registro_cum": {
+      "url": "https://www.datos.gov.co/en/Salud-y-Protecci-n-Social/C-DIGO-NICO-DE-MEDICAMENTOS-VIGENTES/i7cb-raxc",
+      "endpoint": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+      "filtro": "expediente in (19940783,20056358,20273430)",
+      "actualizacion_datos": "2026-12-16T12:15:04Z",
+      "filas": 18,
+      "observacion": "Se deduplicó solo por expediente-consecutivo tras comprobar que los campos relevantes coinciden. El listado de registros vigentes incluye CUM inactivos; no confundir estados."
+    },
+    "acto_concesion": {
+      "url": "https://webservice.invima.gov.co/registros/202602.htm",
+      "localizador": "PRIDAM, expediente 20273430, resolución/documento 2026008979; vínculo PDF devuelve HTTP 404"
+    },
+    "acta_unificacion": {
+      "url": "https://www.invima.gov.co/biblioteca/download/144156#page=112",
+      "localizador": "Acta 12/2025 segunda parte §3.1.13.4 pp.112–119, expediente 20273430; recomendación de ajuste de inserto, no texto del inserto final."
+    },
+    "acta_vital": {
+      "url": "https://www.invima.gov.co/biblioteca/download/145673#page=38",
+      "localizador": "Acta 08/2026 segunda parte, sesión 10–11 agosto, §3.1.12.5 pp.36–46, registros p.38 y concepto pp.45–46"
+    },
+    "listado_vital": {
+      "url": "https://www.invima.gov.co/biblioteca/download/146189#page=15",
+      "localizador": "Listado MVND 12/11/2026, entrada 258: 4 mg/4 mL"
+    },
+    "abastecimiento": {
+      "url": "https://www.invima.gov.co/biblioteca/download/146334#page=1",
+      "localizador": "Listado noviembre 30/11/2026, tabla de no desabastecidos, entrada 260 C01CA03, revisión/cierre 30/09/2026",
+      "estado": "No desabastecido al cierre de seguimiento de septiembre, publicado en listado de noviembre; no prueba disponibilidad actual, local o eliminación de listado MVND."
+    }
+  },
+  "identidad_por_ampolla": {
+    "sal": "bitartrato de norepinefrina monohidrato",
+    "masa_sal_mg": 7.975,
+    "masa_base_mg": 4,
+    "contenido_ml": 4,
+    "concentracion_base_mg_ml": 1,
+    "fuente": "Acta 08/2026 página 38 y Acta 12/2025 §3.1.13.4; no usar masa de la sal como dosis base"
+  },
+  "productos": [
+    {
+      "expediente": "19940783",
+      "producto": "ADS-NOLTRON® SOLUCION INYECTABLE 4 MG/4 ML",
+      "titular": "ADS PHARMA S.A.S.",
+      "registrosanitario": "INVIMA 2014M-0003455-R1",
+      "estadoregistro": "Vigente",
+      "principioactivo": "7.975 MG DE NOREPINEFRINA BITARTRATO MONOHIDRATO. EQUIVALENTE A NOREPINEFRINA BASE",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "viaadministracion": "INTRAVENOSA",
+      "cantidad": "4",
+      "unidadreferencia": "AMPOLLA POR 4 ML",
+      "unidadmedida": "mg",
+      "cum": [
+        {
+          "codigo": "19940783-1",
+          "estado": "Activo",
+          "cantidad_reportada": "1",
+          "descripcion": "USO INSTITUCIONAL: CAJA CON 5 AMPOLLAS DE VIDRIO ÁMBAR TIPO I.SIN DATOPOR 4 ML DE SOLUCIÓN INYECTABLE C/U.",
+          "filas_origen": 2
+        },
+        {
+          "codigo": "19940783-2",
+          "estado": "Inactivo",
+          "cantidad_reportada": "1",
+          "descripcion": "CAJA POR 25 AMPOLLAS AMBAR EN VIDRIO TIPO I POR 5 ML. CADA UNA CON 4 ML DE SOLUCION.",
+          "filas_origen": 2
+        },
+        {
+          "codigo": "19940783-3",
+          "estado": "Inactivo",
+          "cantidad_reportada": "1",
+          "descripcion": "CAJA POR 100 AMPOLLAS AMBAR EN VIDRIO TIPO I POR 5 ML. CADA UNA CON 4 ML DE SOLUCION.",
+          "filas_origen": 2
+        }
+      ],
+      "estado_inserto": "sin verificar: no se recuperó inserto colombiano vigente específico; acta de unificación no lo sustituye",
+      "estado_stock_ips": "sin verificar",
+      "estado_terapeutico": "no aprobado",
+      "observacion": "Cantidad CUM reportada 1 vs descripción de caja x 5 para código activo; preservar ambos datos, no convertir a cantidad de ampollas por CUM sin verificar."
+    },
+    {
+      "expediente": "20056358",
+      "producto": "NOREPINEFRINA 4 MG/4ML",
+      "titular": "LABORATORIOS RYAN DE COLOMBIA S.A.S",
+      "registrosanitario": "INVIMA 2023M-0014411-R2",
+      "estadoregistro": "Vigente",
+      "principioactivo": "NOREPINEFRINABITARTRATO MONOHIDRATO (7.9750MG) EQUIVALENTE A NOREPINEFRINA BASE",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "viaadministracion": "INTRAVENOSA",
+      "cantidad": "4",
+      "unidadreferencia": "AMPOLLETA CON 4MLDE SOLUCIÓNINYECTABLE",
+      "unidadmedida": "mg",
+      "cum": [
+        {
+          "codigo": "20056358-1",
+          "estado": "Activo",
+          "cantidad_reportada": "5",
+          "descripcion": "CAJA DE CARTULINA X 5 AMPOLLETAS CON 4 ML DE SOLUCIÓN INYECTABLE. AMPOLLETA ÁMBAR DE VIDRIO TIPO I. CONSIN DATOPIROGRABADO AZUL Y AROS DE ROTURA AZUL Y NARANJA.",
+          "filas_origen": 1
+        },
+        {
+          "codigo": "20056358-2",
+          "estado": "Activo",
+          "cantidad_reportada": "10",
+          "descripcion": "CAJA DE CARTULINA X 10 AMPOLLETAS CON 4 ML DE SOLUCIÓN INYECTABLE. AMPOLLETA ÁMBAR DE VIDRIO TIPO I. CONSIN DATOPIROGRABADO AZUL Y AROS DE ROTURA AZUL Y NARANJA.",
+          "filas_origen": 1
+        },
+        {
+          "codigo": "20056358-3",
+          "estado": "Activo",
+          "cantidad_reportada": "25",
+          "descripcion": "CAJA DE CARTULINA X 25 AMPOLLETAS CON 4 ML DE SOLUCIÓN INYECTABLE. AMPOLLETA ÁMBAR DE VIDRIO TIPO I. CONSIN DATOPIROGRABADO AZUL Y AROS DE ROTURA AZUL Y NARANJA.",
+          "filas_origen": 1
+        },
+        {
+          "codigo": "20056358-4",
+          "estado": "Activo",
+          "cantidad_reportada": "50",
+          "descripcion": "CAJA DE CARTULINA X 50 AMPOLLETAS CON 4 ML DE SOLUCIÓN INYECTABLE. AMPOLLETA ÁMBAR DE VIDRIO TIPO I. CONSIN DATOPIROGRABADO AZUL Y AROS DE ROTURA AZUL Y NARANJA.",
+          "filas_origen": 1
+        },
+        {
+          "codigo": "20056358-5",
+          "estado": "Activo",
+          "cantidad_reportada": "100",
+          "descripcion": "CAJA DE CARTULINA X 100 AMPOLLETAS CON 4 ML DE SOLUCIÓN INYECTABLE. AMPOLLETA ÁMBAR DE VIDRIO TIPO I. CONSIN DATOPIROGRABADO AZUL Y AROS DE ROTURA AZUL Y NARANJA.",
+          "filas_origen": 1
+        },
+        {
+          "codigo": "20056358-6",
+          "estado": "Activo",
+          "cantidad_reportada": "5",
+          "descripcion": "CAJA DE CARTULINA X 5 AMPOLLETAS CON 4 ML DE SOLUCIÓN INYECTABLE. AMPOLLETA ÁMBAR DE VIDRIO TIPO I. CON ETIQUETA AUTOADHESIVA",
+          "filas_origen": 1
+        },
+        {
+          "codigo": "20056358-7",
+          "estado": "Activo",
+          "cantidad_reportada": "10",
+          "descripcion": "CAJA DE CARTULINA X 10 AMPOLLETAS CON 4 ML DE SOLUCIÓN INYECTABLE. AMPOLLETA ÁMBAR DE VIDRIO TIPO I. CON ETIQUETA AUTOADHESIVA.",
+          "filas_origen": 1
+        },
+        {
+          "codigo": "20056358-8",
+          "estado": "Activo",
+          "cantidad_reportada": "25",
+          "descripcion": "CAJA DE CARTULINA X 25 AMPOLLETAS CON 4 ML DE SOLUCIÓN INYECTABLE. AMPOLLETA ÁMBAR DE VIDRIO TIPO I. CON ETIQUETA AUTOADHESIVA",
+          "filas_origen": 1
+        },
+        {
+          "codigo": "20056358-9",
+          "estado": "Activo",
+          "cantidad_reportada": "50",
+          "descripcion": "-CAJA DE CARTULINA X 50 AMPOLLETAS CON 4 ML DE SOLUCIÓN INYECTABLE. AMPOLLETA ÁMBAR DE VIDRIO TIPO I. CON ETIQUETA AUTOADHESIVA.",
+          "filas_origen": 1
+        },
+        {
+          "codigo": "20056358-10",
+          "estado": "Activo",
+          "cantidad_reportada": "100",
+          "descripcion": "CAJA DE CARTULINA X 100 AMPOLLETAS CON 4 ML DE SOLUCIÓN INYECTABLE. AMPOLLETA ÁMBAR DE VIDRIO TIPO I. CON ETIQUETA AUTOADHESIVA.",
+          "filas_origen": 1
+        }
+      ],
+      "estado_inserto": "sin verificar: no se recuperó inserto colombiano vigente específico; acta de unificación no lo sustituye",
+      "estado_stock_ips": "sin verificar",
+      "estado_terapeutico": "no aprobado",
+      "observacion": null
+    },
+    {
+      "expediente": "20273430",
+      "producto": "PRIDAM® 4MG / 4ML SOLUCIÓN INYECTABLE",
+      "titular": "PISA FARMACÉUTICA DE COLOMBIA S.A.",
+      "registrosanitario": "INVIMA 2026M-0022625",
+      "estadoregistro": "Vigente",
+      "principioactivo": "NOREPINEFRINA BITARTRATO MONOHIDRATO 7.975 MG EQUIVALENTE A NOREPINEFRINA",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "viaadministracion": "INTRAVENOSA",
+      "cantidad": "4",
+      "unidadreferencia": "AMPOLLA POR 4 ML",
+      "unidadmedida": "mg",
+      "cum": [
+        {
+          "codigo": "20273430-1",
+          "estado": "Activo",
+          "cantidad_reportada": "10",
+          "descripcion": "CAJA DE CARTÓN CON 10 AMPOLLETAS DE VIDRIO TIPO I INCOLORO QUE CONTIENE 4 ML DE SOLUCIÓN INYECTABLE CADA UNA.",
+          "filas_origen": 2
+        }
+      ],
+      "estado_inserto": "sin verificar: no se recuperó inserto colombiano vigente específico; acta de unificación no lo sustituye",
+      "estado_stock_ips": "sin verificar",
+      "estado_terapeutico": "no aprobado",
+      "observacion": null
+    }
+  ],
+  "pendientes": [
+    "Obtener inserto final y versión por registro/titular; verificar texto aprobado y preparación, compatibilidad y estabilidad.",
+    "Verificar financiación por forma/uso.",
+    "Cerrar discrepancias y propuesta clínica de cada rama; véase sepsis-y-choque-septico.md. La decisión y disponibilidad IPS no reemplazan estas verificaciones."
+  ],
+  "conteos": {
+    "registros": 3,
+    "cum_unicos": 14,
+    "cum_activos": 12,
+    "cum_inactivos": 2,
+    "insertos_verificados": 0
+  }
+}
