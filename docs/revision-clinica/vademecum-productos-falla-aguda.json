@@ -1,0 +1,1907 @@
+{
+  "version": 1,
+  "fecha_consulta": "2026-12-26",
+  "base": "d06096fbcfc569dac6ae41fb9586e73c79c7ea11",
+  "estado": "Registro documental preliminar, no permite prescribir, no prueba existencia local ni finalización de ruta",
+  "fuentes": {
+    "col": "https://scc.org.co/wp-content/uploads/2015/01/agudawebcompleta.pdf",
+    "esc": "https://academic.oup.com/eurheartj/article/42/36/3599/6358045",
+    "escFig": "https://academic.oup.com/eurheartj/article-pdf/42/36/3599/40594787/ehab368.pdf#page=56",
+    "escUpdate": "https://academic.oup.com/eurheartj/article/44/37/3627/7246292",
+    "nice": "https://www.nice.org.uk/guidance/cg187/chapter/recommendations",
+    "acc": "https://www.acc.org/About-ACC/Press-Releases/2025/03/18/19/19/American-College-of-Cardiology-Issues-Concise-Clinical-Guidance-on-Evaluation-and-Management-of-Cardiogenic-Shock",
+    "cum": "https://www.datos.gov.co/en/Salud-y-Protecci-n-Social/C-DIGO-NICO-DE-MEDICAMENTOS-VIGENTES/i7cb-raxc",
+    "supply": "https://www.invima.gov.co/biblioteca/download/146334",
+    "mvnd": "https://www.invima.gov.co/biblioteca/download/146189",
+    "temp": "https://www.invima.gov.co/biblioteca/download/146368",
+    "furo": "https://cima.aemps.es/cima/dochtml/ft/69097/FichaTecnica_69097.html",
+    "ntg": "https://cima.aemps.es/cima/dochtml/ft/57127/FT_57127.html",
+    "dob": "https://cima.aemps.es/cima/dochtml/ft/85914/FT_85914.html",
+    "biosano": "https://biosano.cl/wp-content/uploads/2025/01/Portafolio-Biosano-PAG-WEB-Ene-2025.pdf#page=4",
+    "ntgFeb": "https://webservice.invima.gov.co/registros/202602.htm",
+    "ntgAug": "https://webservice.invima.gov.co/registros/202608.htm"
+  },
+  "metodo": "CUM C03CA01 o principio activo FUROSEMID; 130 filas tras expansión por 11 expedientes. C01DA02 o C01CA07 o texto NITROGLICERINA/DOBUTAMIN; 71 filas tras expansión por 12 expedientes. Agrupación por expediente y consecutivo con conservación de vías y componentes; campos de CUM concordantes. Sin truncamiento observado.",
+  "conteos": {
+    "furosemida": {
+      "expedientes": 11,
+      "cum": 80,
+      "activos": 57,
+      "inactivos": 23,
+      "muestras_activas": 3,
+      "unicos": 80
+    },
+    "nitroglicerina": {
+      "expedientes": 8,
+      "cum": 22,
+      "activos": 22,
+      "inactivos": 0,
+      "muestras_activas": 0,
+      "unicos": 22
+    },
+    "dobutamina": {
+      "expedientes": 4,
+      "cum": 26,
+      "activos": 20,
+      "inactivos": 6,
+      "muestras_activas": 0,
+      "unicos": 26
+    },
+    "total_expedientes": 23,
+    "total_cum": 128,
+    "total_activos": 99,
+    "total_muestras_activas": 3,
+    "insertos_finales_verificados": 0
+  },
+  "productos_furosemida": [
+    {
+      "producto": "FUROSEMIDA 40MG TABLETA RECUBIERTA",
+      "titular": "AMERICAN GENERICS S.A.S.",
+      "registrosanitario": "INVIMA 2016M-003543-R2",
+      "estadoregistro": "Vigente",
+      "formafarmaceutica": "TABLETA RECUBIERTA",
+      "cantidad": "40",
+      "unidadmedida": "mg",
+      "unidadreferencia": "TABLETA RECUBIERTA",
+      "expediente": "1981018",
+      "vias": [
+        "ORAL"
+      ],
+      "concentracion_mg_ml": null,
+      "estado_inserto_final": "sin verificar",
+      "cum": [
+        {
+          "consecutivocum": "1",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "10",
+          "descripcioncomercial": "CAJA POR 10 TABLETAS RECUBIERTAS EN BLISTER PVC/ALUMINIO POR 10 TABLETAS RECUBIERTAS",
+          "vias": [
+            "ORAL"
+          ]
+        },
+        {
+          "consecutivocum": "2",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "20",
+          "descripcioncomercial": "CAJA POR 20 TABLETAS RECUBIERTAS EN DOS BLISTER PVC/ALUMINIO POR 10 TABLETAS RECUBIERTAS .",
+          "vias": [
+            "ORAL"
+          ]
+        },
+        {
+          "consecutivocum": "3",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "30",
+          "descripcioncomercial": "CAJA POR 30 TABLETAS RECUBIERTASSIN DATOEN TRES BLISTER PVC/ALUMINIO POR 10 TABLETAS RECUBIERTAS .",
+          "vias": [
+            "ORAL"
+          ]
+        },
+        {
+          "consecutivocum": "4",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "50",
+          "descripcioncomercial": "CAJA POR 50 TABLETAS RECUBIERTASSIN DATOEN CINCO BLISTER PVC/ALUMINIO POR 10 TABLETAS RECUBIERTAS .",
+          "vias": [
+            "ORAL"
+          ]
+        },
+        {
+          "consecutivocum": "5",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "300",
+          "descripcioncomercial": "PRESENTACION INSTITUCIONAL CAJA POR 300 TABLETAS RECUBIERTASSIN DATOEN TREINTASIN DATOBLISTER PVC/ALUMINIO POR 10 TABLETAS RECUBIERTAS .",
+          "vias": [
+            "ORAL"
+          ]
+        },
+        {
+          "consecutivocum": "6",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "100",
+          "descripcioncomercial": "PRESENTACION INSTITUCIONAL CAJA POR 100 TABLETAS RECUBIERTAS EN DIEZ BLISTER PVC/ALUMINIO POR 10 TABLETAS RECUBIERTAS .",
+          "vias": [
+            "ORAL"
+          ]
+        }
+      ]
+    },
+    {
+      "producto": "FUROSEMIDA 40 MG TABLETA",
+      "titular": "PENTACOOP S.A.",
+      "registrosanitario": "INVIMA 2023M-0002343-R3",
+      "estadoregistro": "Vigente",
+      "formafarmaceutica": "TABLETA",
+      "cantidad": "40",
+      "unidadmedida": "mg",
+      "unidadreferencia": "TABLETA",
+      "expediente": "19935545",
+      "vias": [
+        "ORAL"
+      ],
+      "concentracion_mg_ml": null,
+      "estado_inserto_final": "sin verificar",
+      "cum": [
+        {
+          "consecutivocum": "1",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "100",
+          "descripcioncomercial": "CAJASIN DATOPLEGADIZA X 100 TABLETAS EN BLISTER PVC ÁMBAR - ALUMINIO.",
+          "vias": [
+            "ORAL"
+          ]
+        }
+      ]
+    },
+    {
+      "producto": "FUROSEMIDA 20MG/2ML SOLUCION INYECTABLE",
+      "titular": "LABORATORIO BIOSANO S.A.",
+      "registrosanitario": "INVIMA 2023M-0006132-R2",
+      "estadoregistro": "Vigente",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "cantidad": "20",
+      "unidadmedida": "mg",
+      "unidadreferencia": "AMPOLLA POR 2 ML",
+      "expediente": "19966226",
+      "vias": [
+        "INTRAVENOSA"
+      ],
+      "concentracion_mg_ml": 10,
+      "estado_inserto_final": "sin verificar",
+      "cum": [
+        {
+          "consecutivocum": "1",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "cantidadcum": "1",
+          "descripcioncomercial": "CAJA CON BLISTER POR 1 AMPOLLETAS DE VIDRIO AMBAR TIPO I POR 2ML",
+          "vias": [
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "consecutivocum": "2",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "cantidadcum": "5",
+          "descripcioncomercial": "CAJA CON BLISTER PORSIN DATO5SIN DATOAMPOLLETAS DE VIDRIO AMBAR TIPO I POR 2ML",
+          "vias": [
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "consecutivocum": "3",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "10",
+          "descripcioncomercial": "CAJA CON BLISTER PORSIN DATO10 AMPOLLETAS DE VIDRIO AMBAR TIPO I POR 2ML",
+          "vias": [
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "consecutivocum": "4",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "cantidadcum": "50",
+          "descripcioncomercial": "PRESENTACIÓN INSTITUCIONAL: CAJA CON BLISTER POR 50SIN DATOAMPOLLETAS DE VIDRIO AMBAR TIPO I POR 2ML.",
+          "vias": [
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "consecutivocum": "5",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "100",
+          "descripcioncomercial": "CAJA CON BLISTER POR 100 AMPOLLETAS DE VIDRIO AMBAR TIPO I POR 2ML.",
+          "vias": [
+            "INTRAVENOSA"
+          ]
+        }
+      ]
+    },
+    {
+      "producto": "FUROSEMIDATABLETAS 40 MG",
+      "titular": "LABORATORIO PROFESIONAL FARMACÉUTICO S.A.S. - LABORATORIOS LAPROFF S.A.S.",
+      "registrosanitario": "INVIMA 2022M-0006002-R2",
+      "estadoregistro": "Vigente",
+      "formafarmaceutica": "TABLETA",
+      "cantidad": "40",
+      "unidadmedida": "mg",
+      "unidadreferencia": "TABLETA",
+      "expediente": "19967634",
+      "vias": [
+        "ORAL"
+      ],
+      "concentracion_mg_ml": null,
+      "estado_inserto_final": "sin verificar",
+      "cum": [
+        {
+          "consecutivocum": "1",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "cantidadcum": "20",
+          "descripcioncomercial": "CAJA X 20 TABLETAS EN BLISTER PVC/ALU X 10 TABLETAS EN BOLSA INDIVIDUAL CADA BLISTER",
+          "vias": [
+            "ORAL"
+          ]
+        },
+        {
+          "consecutivocum": "2",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "cantidadcum": "30",
+          "descripcioncomercial": "CAJA X 30 TABLETAS EN BLISTER PVC/ALUSIN DATOX 10 TABLETAS EN BOLSA INDIVIDUAL CADA BLISTER",
+          "vias": [
+            "ORAL"
+          ]
+        },
+        {
+          "consecutivocum": "3",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "cantidadcum": "300",
+          "descripcioncomercial": "CAJA X 300 TABLETAS EN BLISTER PVC/ALU X 10 TABLETAS EN BOLSA INDIVIDUAL CADA BLISTER",
+          "vias": [
+            "ORAL"
+          ]
+        },
+        {
+          "consecutivocum": "4",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "20",
+          "descripcioncomercial": "CAJA X 20 TABLETAS EN BLISTER PVC CAMPARI ROJO/ALUMINIOSIN DATOX 10 CADASIN DATO UNO.",
+          "vias": [
+            "ORAL"
+          ]
+        },
+        {
+          "consecutivocum": "5",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "30",
+          "descripcioncomercial": "CAJA X 30 TABLETAS EN BLISTER PVC CAMPARI ROJO/ALUMINIOSIN DATOX 10 CADA UNO.",
+          "vias": [
+            "ORAL"
+          ]
+        },
+        {
+          "consecutivocum": "6",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "300",
+          "descripcioncomercial": "CAJA X 300 TABLETAS EN BLISTER PVC CAMPARI ROJO/ALUMINIO X 10 CADA UNO.",
+          "vias": [
+            "ORAL"
+          ]
+        },
+        {
+          "consecutivocum": "7",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "300",
+          "descripcioncomercial": "PRESENTACIÓN INSTITUCIONAL: CAJASIN DATOX 300 TABLETAS EN BLISTER PVCSIN DATOCAMPARI ROJO / ALUMINIOSIN DATOX 10 TABLETAS MULTIPACK.",
+          "vias": [
+            "ORAL"
+          ]
+        }
+      ]
+    },
+    {
+      "producto": "FUROSEMIDA 20MG/2ML SOLUCION INYECTABLE",
+      "titular": "LABORATORIO SANDERSON S.A.",
+      "registrosanitario": "INVIMA 2021M-0008611-R1",
+      "estadoregistro": "Vigente",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "cantidad": "20",
+      "unidadmedida": "mg",
+      "unidadreferencia": "AMPOLLA",
+      "expediente": "19996392",
+      "vias": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "concentracion_mg_ml": 10,
+      "estado_inserto_final": "sin verificar",
+      "cum": [
+        {
+          "consecutivocum": "1",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "100",
+          "descripcioncomercial": "CAJA DE CARTON CONTENIENDO 100 AMPOLLAS DE 2 ML",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        }
+      ]
+    },
+    {
+      "producto": "FUROSEMIDA 20 MG /2 ML SOLUCION INYECTABLE",
+      "titular": "VITALIS S.A.C.I.",
+      "registrosanitario": "INVIMA 2010M-0010753",
+      "estadoregistro": "Vigente",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "cantidad": "20",
+      "unidadmedida": "mg",
+      "unidadreferencia": "AMPOLLA DE 2 ML",
+      "expediente": "20011388",
+      "vias": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "concentracion_mg_ml": 10,
+      "estado_inserto_final": "sin verificar",
+      "cum": [
+        {
+          "consecutivocum": "1",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "1",
+          "descripcioncomercial": "CAJA POR 1 AMPOLLA DE VIDRIO TIPO I AMBAR POR 2 ML",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "consecutivocum": "2",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "2",
+          "descripcioncomercial": "CAJA POR 2 AMPOLLAS DE VIDRIO TIPO I AMBAR POR 2 ML",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "consecutivocum": "3",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "3",
+          "descripcioncomercial": "CAJA POR 3 AMPOLLAS DE VIDRIO TIPO I AMBAR POR 2 ML",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "consecutivocum": "4",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "5",
+          "descripcioncomercial": "CAJA POR 5 AMPOLLAS DE VIDRIO TIPO I AMBAR POR 2 ML",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "consecutivocum": "5",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "6",
+          "descripcioncomercial": "CAJA POR 6 AMPOLLAS DE VIDRIO TIPO I AMBAR POR 2 ML",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "consecutivocum": "6",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "10",
+          "descripcioncomercial": "CAJA POR 10 AMPOLLAS DE VIDRIO TIPO I AMBAR POR 2 ML",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "consecutivocum": "7",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "20",
+          "descripcioncomercial": "CAJA POR 20 AMPOLLAS DE VIDRIO TIPO I AMBAR POR 2 ML",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "consecutivocum": "8",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "50",
+          "descripcioncomercial": "CAJA POR 50 AMPOLLAS DE VIDRIO TIPO I AMBAR POR 2 ML",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "consecutivocum": "9",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "100",
+          "descripcioncomercial": "CAJA POR 100 AMPOLLAS DE VIDRIO TIPO I AMBAR POR 2 ML",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "consecutivocum": "10",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "1",
+          "descripcioncomercial": "USO INSTITUCIONAL CAJA POR 1 AMPOLLA DE VIDRIO TIPO I ÁMBAR POR 2 ML",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "consecutivocum": "11",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "10",
+          "descripcioncomercial": "USO INSTITUCIONAL CAJA POR 10 AMPOLLAS DE VIDRIO TIPO I ÁMBAR POR 2 ML",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "consecutivocum": "12",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "50",
+          "descripcioncomercial": "USO INSTITUCIONAL CAJA POR 50 AMPOLLAS DE VIDRIO TIPO I ÁMBAR POR 2 ML",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "consecutivocum": "13",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "100",
+          "descripcioncomercial": "USO INSTITUCIONAL CAJA POR 100 AMPOLLAS DE VIDRIO TIPO I ÁMBAR POR 2 ML",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        }
+      ]
+    },
+    {
+      "producto": "FUROSEMIDA 20MG/2ML SOLUCION INYECTABLE",
+      "titular": "BIO ESTERIL SAS",
+      "registrosanitario": "INVIMA 2021M-0015335-R1",
+      "estadoregistro": "Vigente",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "cantidad": "20",
+      "unidadmedida": "mg",
+      "unidadreferencia": "AMPOLLA X 2ML",
+      "expediente": "20067799",
+      "vias": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "concentracion_mg_ml": 10,
+      "estado_inserto_final": "sin verificar",
+      "cum": [
+        {
+          "consecutivocum": "1",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "10",
+          "descripcioncomercial": "CAJA POR 10 AMPOLLAS DE PEBD.",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "consecutivocum": "2",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "50",
+          "descripcioncomercial": "CAJA POR 50 AMPOLLAS DE PEBD.",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "consecutivocum": "3",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "1000",
+          "descripcioncomercial": "CAJA POR 1000 AMPOLLAS DE PEBD.",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        }
+      ]
+    },
+    {
+      "producto": "FUROSEMIDA INYECTABLE 20 MG / 2 ML",
+      "titular": "LABORATORIOS RYAN DE COLOMBIA S.A.S",
+      "registrosanitario": "INVIMA 2019M-011982-R2",
+      "estadoregistro": "Vigente",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "cantidad": "20",
+      "unidadmedida": "mg",
+      "unidadreferencia": "AMPOLLAX 2 ML",
+      "expediente": "230147",
+      "vias": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "concentracion_mg_ml": 10,
+      "estado_inserto_final": "sin verificar",
+      "cum": [
+        {
+          "consecutivocum": "1",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "cantidadcum": "10",
+          "descripcioncomercial": "CAJA PAPEL P.V.P POR 10 AMPOLLETAS DE VIDRIO AMBAR BOROSILICATO TIPO I POR 2 ML C/U",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "consecutivocum": "2",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "cantidadcum": "6",
+          "descripcioncomercial": "CAJA DE PAPEL P.V.P. POR 6 AMPOLLETAS DE VIDRIO AMBAR BOROSILICATO TIPO I POR 2 ML. C/U",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "consecutivocum": "3",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "cantidadcum": "50",
+          "descripcioncomercial": "CAJA DE PAPEL P.V.P. POR 50 AMPOLLETAS DE VIDRIO AMBAR BOROSILICATO TIPO I POR 2 ML C/U.",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "consecutivocum": "4",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "cantidadcum": "100",
+          "descripcioncomercial": "CAJA DE PAPEL P.V.P. POR 100 AMPOLLETAS DE VIDRIO AMBAR BOROSILICATO TIPO I POR 2 ML C/U.",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "consecutivocum": "5",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "cantidadcum": "25",
+          "descripcioncomercial": "CAJA DE PAPEL P.V.P. POR 25 AMPOLLETAS DE VIDRIO AMBAR BOROSILICATO TIPO I 2 ML C/U",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "consecutivocum": "6",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "cantidadcum": "10",
+          "descripcioncomercial": "CAJA PAPEL P.V.P POR 10 AMPOLLETAS DE VIDRIO ÁMBAR BOROSILICATO TIPO I. CON ETIQUETA PIROGRABADA O ETIQUETA ADHESIVA POR 2 ML C/U.",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "consecutivocum": "7",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "cantidadcum": "6",
+          "descripcioncomercial": "CAJA DE PAPEL P. V. P. POR 6 AMPOLLETAS DE VIDRIO ÁMBAR BOROSILICATO TIPO I CON ETIQUETA PIROGRABADA O ETIQUETA ADHESIVA POR 2 ML. C/U",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "consecutivocum": "8",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "cantidadcum": "50",
+          "descripcioncomercial": "CAJA DE PAPEL P. V. P. POR 50 AMPOLLETAS DE VIDRIO ÁMBAR BOROSILICATO TIPO I CON ETIQUETA PIROGRABADA O ETIQUETA ADHESIVA POR 2 ML C/U.",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "consecutivocum": "9",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "cantidadcum": "100",
+          "descripcioncomercial": "CAJA DE PAPEL P. V. P. POR 100 AMPOLLETAS DE VIDRIO ÁMBAR BOROSILICATO TIPO I CON ETIQUETA PIROGRABADA O ETIQUETA ADHESIVA POR 2 ML C/U.",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "consecutivocum": "10",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "cantidadcum": "25",
+          "descripcioncomercial": "CAJA DE PAPEL P. V. P. POR 25 AMPOLLETAS DE VIDRIO ÁMBAR BOROSILICATO TIPO I CON ETIQUETA PIROGRABADA O ETIQUETA ADHESIVA POR 2 ML C/U.",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "consecutivocum": "11",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "10",
+          "descripcioncomercial": "CAJA PLEGADIZA DE CARTULINA POR 10 AMPOLLETAS DE VIDRIO ÁMBAR BOROSILICATO TIPO I CON ETIQUETA PIROGRABADA O ETIQUETA ADHESIVA POR 2 ML C/U.",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "consecutivocum": "12",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "6",
+          "descripcioncomercial": "CAJA PLEGADIZA DE CARTULINA POR 6 AMPOLLETAS DE VIDRIO ÁMBAR BOROSILICATO TIPO I CON ETIQUETA PIROGRABADA O ETIQUETA ADHESIVA POR 2 ML C/U.",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "consecutivocum": "13",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "50",
+          "descripcioncomercial": "CAJA PLEGADIZA DE CARTULINA POR 50 AMPOLLETAS DE VIDRIO ÁMBAR BOROSILICATO TIPO I CON ETIQUETA PIROGRABADA O ETIQUETA ADHESIVA POR 2 ML C/U.",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "consecutivocum": "14",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "100",
+          "descripcioncomercial": "CAJA PLEGADIZA DE CARTULINA POR 100 AMPOLLETAS DE VIDRIO ÁMBAR BOROSILICATO TIPO I CON ETIQUETA PIROGRABADA O ETIQUETA ADHESIVA POR 2 ML C/U.",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "consecutivocum": "15",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "25",
+          "descripcioncomercial": "CAJA PLEGADIZA DE CARTULINA POR 25 AMPOLLETAS DE VIDRIO ÁMBAR BOROSILICATO TIPO I CON ETIQUETA PIROGRABADA O ETIQUETA ADHESIVA POR 2 ML C/U.",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        }
+      ]
+    },
+    {
+      "producto": "FUROSEMIDA 40 MG",
+      "titular": "TECNOQUIMICAS S.A.S.",
+      "registrosanitario": "INVIMA 2021M-007577-R4",
+      "estadoregistro": "Vigente",
+      "formafarmaceutica": "TABLETA",
+      "cantidad": "40",
+      "unidadmedida": "mg",
+      "unidadreferencia": "TABLETA",
+      "expediente": "23947",
+      "vias": [
+        "ORAL"
+      ],
+      "concentracion_mg_ml": null,
+      "estado_inserto_final": "sin verificar",
+      "cum": [
+        {
+          "consecutivocum": "1",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "cantidadcum": "20",
+          "descripcioncomercial": "CAJA PLEGADIZA POR 20 TABLETAS EN BLISTER PVC/ALUMINIO POR 10 TABLETAS CADA UNO.",
+          "vias": [
+            "ORAL"
+          ]
+        },
+        {
+          "consecutivocum": "2",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "cantidadcum": "252",
+          "descripcioncomercial": "CAJA PLEGADIZA POR 252 TABLETAS EN BLISTER PVC/ALUMINIO POR 21 TABLETAS CADA UNO.",
+          "vias": [
+            "ORAL"
+          ]
+        },
+        {
+          "consecutivocum": "3",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "cantidadcum": "300",
+          "descripcioncomercial": "CAJA PLEGADIZA POR 300 TABLETAS EN BLISTER PVC / ALUMINIO POR 30 TABLETAS C /U. EN SU PRESENTACION COMERCIAL.",
+          "vias": [
+            "ORAL"
+          ]
+        },
+        {
+          "consecutivocum": "4",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "cantidadcum": "300",
+          "descripcioncomercial": "CAJA PLEGADIZA POR 300 TABLETAS EN BLISTER PVC / ALUMINIO POR 30 TABLETAS EN SU PRESENTACION USO INSTITUCIONAL.",
+          "vias": [
+            "ORAL"
+          ]
+        },
+        {
+          "consecutivocum": "5",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "cantidadcum": "300",
+          "descripcioncomercial": "USO INSTITUCIONAL CAJA PLEGADIZA POR 300 TABLETAS EN BLISTER PVC/ALUMINIO POR 10 TABLETAS CADA UNO.",
+          "vias": [
+            "ORAL"
+          ]
+        },
+        {
+          "consecutivocum": "6",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "30",
+          "descripcioncomercial": "CAJA PLEGADIZA POR 30 TABLETAS EN BLISTER PVC / ALUMINIO POR 30 TABLETAS CADA BLISTER. PRESENTACION COMERCIAL.",
+          "vias": [
+            "ORAL"
+          ]
+        },
+        {
+          "consecutivocum": "7",
+          "estadocum": "Activo",
+          "muestramedica": "Si",
+          "cantidadcum": "30",
+          "descripcioncomercial": "MUESTRA MEDICA: CAJA PLEGADIZA POR 30 TABLETAS EN BLISTER PVC / ALUMINIO POR 30 TABLETAS CADA BLISTER.",
+          "vias": [
+            "ORAL"
+          ]
+        },
+        {
+          "consecutivocum": "8",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "300",
+          "descripcioncomercial": "CAJA PLEGADIZA POR 300 TABLETAS EN BLÍSTER PVC/ALUMINIO POR 30 TABLETAS CADA BLÍSTER.",
+          "vias": [
+            "ORAL"
+          ]
+        },
+        {
+          "consecutivocum": "9",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "cantidadcum": "300",
+          "descripcioncomercial": "USO INSTITUCIONAL: CAJA PLEGADIZA POR 300 TABLETAS EN BLÍSTER PVC/ALUMINIO POR 30 TABLETAS CADA BLÍSTER.",
+          "vias": [
+            "ORAL"
+          ]
+        },
+        {
+          "consecutivocum": "10",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "cantidadcum": "30",
+          "descripcioncomercial": "CAJA PLEGADIZA POR 30 TABLETAS EN BLÍSTER PVC/ALUMINIO POR 10 TABLETAS CADA BLÍSTER.",
+          "vias": [
+            "ORAL"
+          ]
+        }
+      ]
+    },
+    {
+      "producto": "LASIX® 40 MG TABLETAS",
+      "titular": "SANOFI-AVENTIS DE COLOMBIA S.A.",
+      "registrosanitario": "INVIMA 2021M-00181-R4",
+      "estadoregistro": "Vigente",
+      "formafarmaceutica": "TABLETA",
+      "cantidad": "40",
+      "unidadmedida": "mg",
+      "unidadreferencia": "TABLETA",
+      "expediente": "27407",
+      "vias": [
+        "ORAL"
+      ],
+      "concentracion_mg_ml": null,
+      "estado_inserto_final": "sin verificar",
+      "cum": [
+        {
+          "consecutivocum": "1",
+          "estadocum": "Activo",
+          "muestramedica": "Si",
+          "cantidadcum": "6",
+          "descripcioncomercial": "MUESTRA MÉDICA: CAJA POR 6 TABLETAS EN BLISTER PVC VERDE/ALUMINIO.",
+          "vias": [
+            "ORAL"
+          ]
+        },
+        {
+          "consecutivocum": "2",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "12",
+          "descripcioncomercial": "CAJA POR 12 TABLETAS EN BLISTER PVC VERDE/ALUMINIO.",
+          "vias": [
+            "ORAL"
+          ]
+        },
+        {
+          "consecutivocum": "3",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "20",
+          "descripcioncomercial": "CAJA POR 20 TABLETAS EN BLISTER PVC VERDE/ALUMINIO.",
+          "vias": [
+            "ORAL"
+          ]
+        },
+        {
+          "consecutivocum": "4",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "24",
+          "descripcioncomercial": "CAJA POR 24 TABLETAS EN BLISTER PVC VERDE/ALUMINIO.",
+          "vias": [
+            "ORAL"
+          ]
+        },
+        {
+          "consecutivocum": "5",
+          "estadocum": "Activo",
+          "muestramedica": "Si",
+          "cantidadcum": "2",
+          "descripcioncomercial": "MUESTRA MÉDICA: CAJA POR 2 TABLETAS EN BLISTER PVC VERDE/ALUMINIO",
+          "vias": [
+            "ORAL"
+          ]
+        },
+        {
+          "consecutivocum": "6",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "2",
+          "descripcioncomercial": "CAJA POR 2 TABLETAS EN BLISTER PVC VERDE/ALUMINIO",
+          "vias": [
+            "ORAL"
+          ]
+        }
+      ]
+    },
+    {
+      "producto": "FUROSEMIDA TABLETAS 40MG",
+      "titular": "GENFAR S.A.",
+      "registrosanitario": "INVIMA 2019M-004573-R4",
+      "estadoregistro": "Vigente",
+      "formafarmaceutica": "TABLETA",
+      "cantidad": "40",
+      "unidadmedida": "mg",
+      "unidadreferencia": "TABLETA.",
+      "expediente": "42216",
+      "vias": [
+        "ORAL"
+      ],
+      "concentracion_mg_ml": null,
+      "estado_inserto_final": "sin verificar",
+      "cum": [
+        {
+          "consecutivocum": "1",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "460",
+          "descripcioncomercial": "CAJA X 460 TABLETAS EN BLISTER DE PVC TRANSPARENTE/ALUMINIO X 10 TABLETAS CADA UNO.",
+          "vias": [
+            "ORAL"
+          ]
+        },
+        {
+          "consecutivocum": "2",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "100",
+          "descripcioncomercial": "CAJA X 100 TABLETAS EN BLISTER DE PVC TRANSPARENTE/ALUMINIO X 10 TABLETAS CADA UNO.",
+          "vias": [
+            "ORAL"
+          ]
+        },
+        {
+          "consecutivocum": "3",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "10",
+          "descripcioncomercial": "CAJA X 10 TABLETAS EN BLISTER DE PVC TRANSPARENTE/ALUMINIO X 10 TABLETAS CADA UNO",
+          "vias": [
+            "ORAL"
+          ]
+        },
+        {
+          "consecutivocum": "4",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "12",
+          "descripcioncomercial": "CAJA X 12 TABLETAS EN BLISTER DE PVCSIN DATOTRANSPARENTE/ ALUMINIO X 10 TABLETAS CADA UNO",
+          "vias": [
+            "ORAL"
+          ]
+        },
+        {
+          "consecutivocum": "5",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "20",
+          "descripcioncomercial": "CAJA X 20 TABLETAS EN BLISTER DE PVC TRANSPARENTE/ALUMINIO X 10 TABLETAS CADA UNO",
+          "vias": [
+            "ORAL"
+          ]
+        },
+        {
+          "consecutivocum": "6",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "24",
+          "descripcioncomercial": "CAJA X 24 TABLETAS EN BLISTER DE PVC TRANSPARENTE/ALUMINIO X 10 TABLETAS CADA UNO",
+          "vias": [
+            "ORAL"
+          ]
+        },
+        {
+          "consecutivocum": "7",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "30",
+          "descripcioncomercial": "CAJA X 30 TABLETAS EN BLISTER DE PVC TRANSPARENTE/ALUMINIO X 10 TABLETAS CADA UNO",
+          "vias": [
+            "ORAL"
+          ]
+        },
+        {
+          "consecutivocum": "8",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "40",
+          "descripcioncomercial": "CAJA X 40 TABLETAS EN BLISTER DE PVC TRANSPARENTE/ALUMINIO X 10 TABLETAS CADA UNO",
+          "vias": [
+            "ORAL"
+          ]
+        },
+        {
+          "consecutivocum": "9",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "200",
+          "descripcioncomercial": "CAJA X 200 TABLETAS EN BLISTER DE PVC TRANSPARENTE/ALUMINIO X 10 TABLETAS CADA UNO",
+          "vias": [
+            "ORAL"
+          ]
+        },
+        {
+          "consecutivocum": "10",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "300",
+          "descripcioncomercial": "CAJA X 300 TABLETAS EN BLISTER DE PVC TRANSPARENTE/ALUMINIO X 10 TABLETAS CADA UNO",
+          "vias": [
+            "ORAL"
+          ]
+        },
+        {
+          "consecutivocum": "11",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "600",
+          "descripcioncomercial": "CAJA X 600 TABLETAS EN BLISTER DE PVC TRANSPARENTE/ALUMINIO X 10 TABLETAS CADA UNO",
+          "vias": [
+            "ORAL"
+          ]
+        },
+        {
+          "consecutivocum": "12",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "900",
+          "descripcioncomercial": "CAJA X 900 TABLETAS EN BLISTER DE PVC TRANSPARENTE/ALUMINIO X 10 TABLETAS CADA UNO",
+          "vias": [
+            "ORAL"
+          ]
+        },
+        {
+          "consecutivocum": "13",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "300",
+          "descripcioncomercial": "CAJA X 300 TABLETAS EN BLISTER DE PVC TRANSPARENTE/ALUMINIO X 30 TABLETAS CADA UNO",
+          "vias": [
+            "ORAL"
+          ]
+        }
+      ]
+    }
+  ],
+  "productos_nitroglicerina_y_dobutamina": [
+    {
+      "producto": "DOBUTAMINA 250 MG/20 ML INYECTABLE",
+      "titular": "LABORATORIOS RYAN DE COLOMBIA S.A.S.",
+      "registrosanitario": "INVIMA 2020M-0003326-R2",
+      "estadoregistro": "Vigente",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "atc": "C01CA07",
+      "expediente": "19941379",
+      "vias": [
+        "INTRAVENOSA"
+      ],
+      "estado_inserto_final": "sin verificar",
+      "componentes": [
+        {
+          "principioactivo": "DOBUTAMINA CLORHIDRATO EQUIVALENTE A DOBUTAMINA",
+          "cantidad": "250",
+          "unidadmedida": "mg",
+          "unidadreferencia": "VIAL POR 20 ML"
+        }
+      ],
+      "cum": [
+        {
+          "consecutivocum": "1",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "1",
+          "descripcioncomercial": "CAJA POR 1 FRASCO VIAL BLANCO DE VIDRIO TIPO I CON PIROGRABADO MORADO. TAPÓN DE CAUCHO GRIS Y AGRAFE DE ALUMINIO ESTANDAR LACADO.",
+          "vias": [
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "consecutivocum": "2",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "4",
+          "descripcioncomercial": "CAJA POR 4 FRASCOS VIALES BLANCOS DE VIDRIO TIPO I CON PIROGRABADO MORADO. TAPÓN DE CAUCHO GRIS Y AGRAFE DE ALUMINIO ESTANDAR LACADO.",
+          "vias": [
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "consecutivocum": "3",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "10",
+          "descripcioncomercial": "CAJA POR 10 FRASCOS VIALES BLANCOS DE VIDRIO TIPO I CON PIROGRABADO MORADO. TAPÓN DE CAUCHO GRIS Y AGRAFE DE ALUMINIO ESTANDAR LACADO.",
+          "vias": [
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "consecutivocum": "4",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "25",
+          "descripcioncomercial": "CAJA POR 25 FRASCOS VIALES BLANCOS DE VIDRIO TIPO I CON PIROGRABADO MORADO. TAPÓN DE CAUCHO GRIS Y AGRAFE DE ALUMINIO ESTANDAR LACADO.",
+          "vias": [
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "consecutivocum": "5",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "50",
+          "descripcioncomercial": "CAJA POR 50 FRASCOS VIALES BLANCOS DE VIDRIO TIPO I CON PIROGRABADO MORADO. TAPÓN DE CAUCHO GRIS Y AGRAFE DE ALUMINIO ESTANDAR LACADO.",
+          "vias": [
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "consecutivocum": "6",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "100",
+          "descripcioncomercial": "CAJA POR 100 FRASCOS VIALES BLANCOS DE VIDRIO TIPO I CON PIROGRABADO MORADO. TAPÓN DE CAUCHO GRIS Y AGRAFE DE ALUMINIO ESTANDAR LACADO.",
+          "vias": [
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "consecutivocum": "7",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "1",
+          "descripcioncomercial": "CAJA POR 1 FRASCO VIAL DE VIDRIO BLANCO TIPO I CON ETIQUETA AUTOADHESIVA TAPÓN DE CAUCHO GRIS Y AGRAFE DE ALUMINIO.",
+          "vias": [
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "consecutivocum": "8",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "4",
+          "descripcioncomercial": "CAJA POR 4 FRASCOS VIALES DE VIDRIO BLANCO TIPO I CON ETIQUETA AUTOADHESIVA TAPÓN DE CAUCHO GRIS Y AGRAFE DE ALUMINIO.",
+          "vias": [
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "consecutivocum": "9",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "10",
+          "descripcioncomercial": "CAJA POR 10 FRASCOS VIALES DE VIDRIO BLANCO TIPO I CON ETIQUETA AUTOADHESIVA TAPÓN DE CAUCHO GRIS Y AGRAFE DE ALUMINIO.",
+          "vias": [
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "consecutivocum": "10",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "25",
+          "descripcioncomercial": "CAJA POR 25 FRASCOS VIALES DE VIDRIO BLANCO TIPO I CON ETIQUETA AUTOADHESIVA TAPÓN DE CAUCHO GRIS Y AGRAFE DE ALUMINIO.",
+          "vias": [
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "consecutivocum": "11",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "50",
+          "descripcioncomercial": "CAJA POR 50 FRASCOS VIALES DE VIDRIO BLANCO TIPO I CON ETIQUETA AUTOADHESIVA TAPÓN DE CAUCHO GRIS Y AGRAFE DE ALUMINIO.",
+          "vias": [
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "consecutivocum": "12",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "100",
+          "descripcioncomercial": "CAJA POR 100 FRASCOS VIALES DE VIDRIO BLANCO TIPO I CON ETIQUETA AUTOADHESIVA TAPÓN DE CAUCHO GRIS Y AGRAFE DE ALUMINIO.",
+          "vias": [
+            "INTRAVENOSA"
+          ]
+        }
+      ]
+    },
+    {
+      "producto": "DOBUTAMINA 250 MG / 5 ML SOLUCION INYECTABLE",
+      "titular": "LABORATORIO BIOSANO S.A.",
+      "registrosanitario": "INVIMA 2022M-0003960-R2",
+      "estadoregistro": "Vigente",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "atc": "C01CA07",
+      "expediente": "19942779",
+      "vias": [
+        "INTRAVENOSA"
+      ],
+      "estado_inserto_final": "sin verificar",
+      "componentes": [
+        {
+          "principioactivo": "DOBUTAMINA CLORHIDRATO 280 MG EQUIVALENTE A DOBUTAMINA",
+          "cantidad": "250",
+          "unidadmedida": "mg",
+          "unidadreferencia": "AMPOLLA X5 ML"
+        }
+      ],
+      "cum": [
+        {
+          "consecutivocum": "1",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "5",
+          "descripcioncomercial": "CAJA DE CARTÓN ETIQUETADA X 5 AMPOLLAS DE VIDRIO BOROSILICATO ÁMBAR TIPO 1. X 5 ML CONTENIDAS EN UN BLÍSTER PACK DE PAPEL/PVC.",
+          "vias": [
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "consecutivocum": "2",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "cantidadcum": "10",
+          "descripcioncomercial": "COMERCIAL: CAJA PLEGADIZA CARTULINA Ó CARTÓN X10 AMPOLLAS DE VIDRIO BOROSILICATO TIPO I COLOR ÁMBAR CON 5 ML DE PRODUCTO CADA UNA. BLISTERPACK DE PAPEL PVC O TERMOFORMADO CONTENIENDO LAS AMPOLLAS DENTRO DEL ESTUCHE.",
+          "vias": [
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "consecutivocum": "3",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "cantidadcum": "15",
+          "descripcioncomercial": "COMERCIAL: CAJA PLEGADIZA CARTULINA Ó CARTÓN X15 AMPOLLAS DE VIDRIO BOROSILICATO TIPO I COLOR ÁMBAR CON 5 ML DE PRODUCTO CADA UNA. BLISTERPACK DE PAPEL PVC O TERMOFORMADO CONTENIENDO LAS AMPOLLAS DENTRO DEL ESTUCHE.",
+          "vias": [
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "consecutivocum": "4",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "cantidadcum": "20",
+          "descripcioncomercial": "COMERCIAL: CAJA PLEGADIZA CARTULINA Ó CARTÓN X20 AMPOLLAS DE VIDRIO BOROSILICATO TIPO I COLOR ÁMBAR CON 5 ML DE PRODUCTO CADA UNA. BLISTERPACK DE PAPEL PVC O TERMOFORMADO CONTENIENDO LAS AMPOLLAS DENTRO DEL ESTUCHE.",
+          "vias": [
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "consecutivocum": "5",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "100",
+          "descripcioncomercial": "CAJA DE CARTÓN ETIQUETADA X 100 AMPOLLAS DE VIDRIO BOROSILICATO ÁMBAR TIPO 1. X 5 ML CONTENIDAS EN UN BLÍSTER PACK DE PAPEL/PVC Y/O TERMOFORMADO",
+          "vias": [
+            "INTRAVENOSA"
+          ]
+        }
+      ]
+    },
+    {
+      "producto": "NITROGLICERINA 50 MG / 10 ML SOLUCION INYECTABLE",
+      "titular": "LABORATORIOS RYAN DE COLOMBIA S.A.S",
+      "registrosanitario": "INVIMA 2021M-0005062-R2",
+      "estadoregistro": "Vigente",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "atc": "C01DA02",
+      "expediente": "19950159",
+      "vias": [
+        "INTRAVENOSA"
+      ],
+      "estado_inserto_final": "sin verificar",
+      "componentes": [
+        {
+          "principioactivo": "NITROGLICERINA",
+          "cantidad": "50",
+          "unidadmedida": "mg",
+          "unidadreferencia": "VIAL POR 10ML"
+        }
+      ],
+      "cum": [
+        {
+          "consecutivocum": "1",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "1",
+          "descripcioncomercial": "CAJA X 1 FRASCO VIAL VIDRIO AMBAR TIPO I POR 10 ML",
+          "vias": [
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "consecutivocum": "2",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "5",
+          "descripcioncomercial": "CAJA X 5 FRASCOS VIAL VIDRIO AMBAR TIPO I POR 10 ML",
+          "vias": [
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "consecutivocum": "3",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "10",
+          "descripcioncomercial": "CAJA X 10 FRASCOS VIAL VIDRIO AMBAR TIPO I POR 10 ML",
+          "vias": [
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "consecutivocum": "4",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "100",
+          "descripcioncomercial": "CAJA X 100 FRASCOS VIAL VIDRIO AMBAR TIPO I POR 10 ML",
+          "vias": [
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "consecutivocum": "5",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "50",
+          "descripcioncomercial": "CAJA X 50 FRASCO VIAL VIDRIO AMBAR TIPO I POR 10 ML",
+          "vias": [
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "consecutivocum": "6",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "25",
+          "descripcioncomercial": "CAJA X 25 FRASCO VIAL VIDRIO AMBAR TIPO I POR 10 ML",
+          "vias": [
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "consecutivocum": "7",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "1",
+          "descripcioncomercial": "CAJA X 1 FRASCO VIAL VIDRIO AMBAR TIPO I POR 10 ML CON ETIQUETA AUTOADHESIVA",
+          "vias": [
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "consecutivocum": "8",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "5",
+          "descripcioncomercial": "CAJA X 5 FRASCOS VIAL VIDRIO AMBAR TIPO I POR 10 ML CON ETIQUETA AUTOADHESIVA",
+          "vias": [
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "consecutivocum": "9",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "10",
+          "descripcioncomercial": "CAJA X 10 FRASCOS VIAL VIDRIO AMBAR TIPO I POR 10 ML CON ETIQUETA AUTOADHESIVA",
+          "vias": [
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "consecutivocum": "10",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "25",
+          "descripcioncomercial": "CAJA X 25 FRASCOS VIAL VIDRIO AMBAR TIPO I POR 10 ML CON ETIQUETA AUTOADHESIVA",
+          "vias": [
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "consecutivocum": "11",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "50",
+          "descripcioncomercial": "CAJA X 50 FRASCOS VIAL VIDRIO AMBAR TIPO I POR 10 ML CON ETIQUETA AUTOADHESIVA",
+          "vias": [
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "consecutivocum": "12",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "100",
+          "descripcioncomercial": "CAJA X 100 FRASCOS VIAL VIDRIO AMBAR TIPO I POR 10 ML CON ETIQUETA AUTOADHESIVA",
+          "vias": [
+            "INTRAVENOSA"
+          ]
+        }
+      ]
+    },
+    {
+      "producto": "AUTOBOD",
+      "titular": "LABORATORIO BLASKOV SAS",
+      "registrosanitario": "INVIMA 2021M-0015455-R1",
+      "estadoregistro": "Vigente",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "atc": "C01CA07",
+      "expediente": "20068276",
+      "vias": [
+        "INTRAVENOSA"
+      ],
+      "estado_inserto_final": "sin verificar",
+      "componentes": [
+        {
+          "principioactivo": "DOBUTAMINA CLORHIDRATO EQUIVALENTE A DOBUTAMINA",
+          "cantidad": "250",
+          "unidadmedida": "mg",
+          "unidadreferencia": "VIAL POR20ML"
+        }
+      ],
+      "cum": [
+        {
+          "consecutivocum": "3",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "1",
+          "descripcioncomercial": "CAJA POR 1 VIAL DE VIDRIO TIPO I TRANSPARENTE POR 20 ML (MARCA)",
+          "vias": [
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "consecutivocum": "4",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "1",
+          "descripcioncomercial": "CAJA POR 1 VIAL DE VIDRIO TIPO I TRANSPARENTE POR 20 ML (GENÉRICO)",
+          "vias": [
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "consecutivocum": "5",
+          "estadocum": "Inactivo",
+          "muestramedica": "Si",
+          "cantidadcum": "1",
+          "descripcioncomercial": "MUESTRA MEDICA: CAJA X1 VIAL DE VIDRIO TIPO I TRANSPARENTE X 20ML.SIN DATOCON NOMBRE DE MARCA.",
+          "vias": [
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "consecutivocum": "6",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "cantidadcum": "100",
+          "descripcioncomercial": "INTITUCIONAL:BANDEJA X 100 VIALES DE VIDRIO TIPO I TRANSPARENTE X 20ML. CON NOMBRE DE MARCA.",
+          "vias": [
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "consecutivocum": "7",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "cantidadcum": "100",
+          "descripcioncomercial": "INTITUCIONAL:BANDEJA X 100 VIALES DE VIDRIO TIPO I TRANSPARENTE X 20ML. CON NOMBRE GENERICO.",
+          "vias": [
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "consecutivocum": "8",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "100",
+          "descripcioncomercial": "CAJA POR 100 VIALES DE VIDRIO TIPO I TRANSPARENTE POR 20 ML (MARCA)",
+          "vias": [
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "consecutivocum": "9",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "100",
+          "descripcioncomercial": "CAJA POR 100 VIALES DE VIDRIO TIPO I TRANSPARENTE POR 20 ML (GENÉRICO)",
+          "vias": [
+            "INTRAVENOSA"
+          ]
+        }
+      ]
+    },
+    {
+      "producto": "NITROGLICERINA 0.2 MG/ ML X 250 ML EN DEXTROSAAL 5% SOLUCION INYECTABLE",
+      "titular": "ADS PHARMA S.A.S.",
+      "registrosanitario": "INVIMA 2015M-0016180",
+      "estadoregistro": "Vigente",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "atc": "C01DA02",
+      "expediente": "20087310",
+      "vias": [
+        "INTRAVENOSA"
+      ],
+      "estado_inserto_final": "sin verificar",
+      "componentes": [
+        {
+          "principioactivo": "NITROGLICERINAEN DEXTROSAAL 5%( COMO NITROGLICERINA DILUIDAUSP CON PROPILENGLICOL)",
+          "cantidad": "50",
+          "unidadmedida": "mg",
+          "unidadreferencia": "FRASCO VIAL CON250 ML DE SOLUCIÓN"
+        }
+      ],
+      "cum": [
+        {
+          "consecutivocum": "1",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "1",
+          "descripcioncomercial": "CAJA XSIN DATO1 VIAL DE VIDRIO TRANSPARENTE TIPO I CONSIN DATO250 MLSIN DATODE SOLUCIÓN . TAPÓN DE BROMOBUTILO. AGRAFE METÁLICOSIN DATOCONSIN DATOCUBIERTASIN DATOPLÁSTICASIN DATOTRANSPARENTE",
+          "vias": [
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "consecutivocum": "2",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "2",
+          "descripcioncomercial": "CAJA X 2 BOLSAS DE POLIPROPILENOSIN DATOCON 250 ML DE SOLUCIÓN. CON TAPÓN DE CAUCHO",
+          "vias": [
+            "INTRAVENOSA"
+          ]
+        }
+      ]
+    },
+    {
+      "producto": "NITROGLICERINA 0.1 MG/ML EN DEXTROSA 5% SOLUCION INYECTABLE",
+      "titular": "ADS PHARMA S.A.S.",
+      "registrosanitario": "INVIMA 2015M-0016339",
+      "estadoregistro": "Vigente",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "atc": "C01DA02",
+      "expediente": "20089372",
+      "vias": [
+        "INTRAVENOSA"
+      ],
+      "estado_inserto_final": "sin verificar",
+      "componentes": [
+        {
+          "principioactivo": "DEXTROSA AL 5%",
+          "cantidad": "8.518",
+          "unidadmedida": "g",
+          "unidadreferencia": "200 ML DE SOLUCIÓN INYECTABLE"
+        },
+        {
+          "principioactivo": "NITROGLICERINA EQUIVALENTE A NITROGLICERINA BASE",
+          "cantidad": "21.05",
+          "unidadmedida": "mg",
+          "unidadreferencia": "200 ML DE SOLUCIÓN INYECTABLE"
+        }
+      ],
+      "cum": [
+        {
+          "consecutivocum": "1",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "1",
+          "descripcioncomercial": "CAJA POR 1 FRASCO VIAL DE 200 ML CON TAPÓN DE CAUCHO Y AGRAFE METÁLICO",
+          "vias": [
+            "INTRAVENOSA"
+          ]
+        }
+      ]
+    },
+    {
+      "producto": "DOCARIP® 1 MG/ML",
+      "titular": "ADS PHARMA S.A.S.",
+      "registrosanitario": "INVIMA 2015M-0016444",
+      "estadoregistro": "Vigente",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "atc": "C01CA07",
+      "expediente": "20096467",
+      "vias": [
+        "INTRAVENOSA"
+      ],
+      "estado_inserto_final": "sin verificar",
+      "componentes": [
+        {
+          "principioactivo": "DEXTROSA MONOHIDRATO",
+          "cantidad": "50",
+          "unidadmedida": "mg",
+          "unidadreferencia": "1 ML DE SOLUCIÓN INYECTABLE"
+        },
+        {
+          "principioactivo": "DOBUTAMINA CLORHIDRATO 1.121 MG EQUIVALENTES A DOBUTAMINA BASE",
+          "cantidad": "1",
+          "unidadmedida": "mg",
+          "unidadreferencia": "1 ML DE SOLUCIÓN INYECTABLE"
+        }
+      ],
+      "cum": [
+        {
+          "consecutivocum": "1",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "1",
+          "descripcioncomercial": "CAJA X 1 BOLSAS DE PVC INCOLORO TRANSPARENTE X 250 ML DE SOLUCIÓN INYECTABLE. CADA BOLSA EMPACADA EN UNA BOLSA DE ALUMINIO.",
+          "vias": [
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "consecutivocum": "2",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "2",
+          "descripcioncomercial": "CAJA X 2 BOLSAS DE PVC INCOLORO TRANSPARENTE X 250 ML DE SOLUCIÓN INYECTABLE CADA UNA. CADA BOLSA EMPACADA EN UNA BOLSA DE ALUMINIO.",
+          "vias": [
+            "INTRAVENOSA"
+          ]
+        }
+      ]
+    },
+    {
+      "producto": "MYONIT 5MG/ML SOLUCION PARA INYECCION",
+      "titular": "TROIKAA PHARMACEUTICALS LIMITED",
+      "registrosanitario": "INVIMA 2025M-0022546",
+      "estadoregistro": "Vigente",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "atc": "C01DA02",
+      "expediente": "20228695",
+      "vias": [
+        "INTRAVENOSA"
+      ],
+      "estado_inserto_final": "sin verificar",
+      "componentes": [
+        {
+          "principioactivo": "NITROGLICERINA (EQUIVALENTE A NITROGLICERINA DILUIDA 1% EN PROPILENGLIOL 250MG Y NITROGLICERINA DILUIDA 1% EN ALCOHOL 0.250ML)",
+          "cantidad": "5",
+          "unidadmedida": "mg",
+          "unidadreferencia": ""
+        }
+      ],
+      "cum": [
+        {
+          "consecutivocum": "1",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "1",
+          "descripcioncomercial": "CAJA POR 1 AMPOLLA DE VIDRIO TIPO I TRANSPARENTE CON APERTURA OPC COLOR BLANCO POR 10ML CADA UNA",
+          "vias": [
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "consecutivocum": "2",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "5",
+          "descripcioncomercial": "CAJA POR 5 AMPOLLAS DE VIDRIO TIPO I TRANSPARENTE CON APERTURA OPC COLOR BLANCO POR 10ML CADA UNA",
+          "vias": [
+            "INTRAVENOSA"
+          ]
+        }
+      ]
+    },
+    {
+      "producto": "NITROGLICERINA50MG/10ML",
+      "titular": "ADS PHARMA S.A.S.",
+      "registrosanitario": "INVIMA 2023M-0021190",
+      "estadoregistro": "Vigente",
+      "formafarmaceutica": "SOLUCIÓN PARA INFUSIÓN",
+      "atc": "C01DA02",
+      "expediente": "20251733",
+      "vias": [
+        "INFUSIÓN INTRAVENOSA"
+      ],
+      "estado_inserto_final": "sin verificar",
+      "componentes": [
+        {
+          "principioactivo": "NITROGLICERINA AL 5% 1000 MG EQUIVALENTE A NITROGLICERINA",
+          "cantidad": "50",
+          "unidadmedida": "mg",
+          "unidadreferencia": "VIAL POR 10 ML DE SOLUCIÓN INYECTABLE"
+        }
+      ],
+      "cum": [
+        {
+          "consecutivocum": "1",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "10",
+          "descripcioncomercial": "CAJA POR 10 FRASCOS VIALES DE VIDRIO TRANSPARENTE TIPO I POR 10 ML. TAPÓN DE CAUCHO GRIS Y AGRAFE METÁLICO CON TAPA FLIP OFF.",
+          "vias": [
+            "INFUSIÓN INTRAVENOSA"
+          ]
+        }
+      ]
+    },
+    {
+      "producto": "GLICEFARCO SOLUCIÓN INYECTABLE 5MG/ML",
+      "titular": "REPRESENTACIONES FARMACEUTICAS DE COLOMBIA -REPREFARCO S.A.S",
+      "registrosanitario": "INVIMA 2026M-0022609",
+      "estadoregistro": "Vigente",
+      "formafarmaceutica": "SOLUCIÓN PARA INFUSIÓN",
+      "atc": "C01DA02",
+      "expediente": "20308699",
+      "vias": [
+        "INTRAVENOSA"
+      ],
+      "estado_inserto_final": "sin verificar",
+      "componentes": [
+        {
+          "principioactivo": "NITROGLICERINA DILUIDA USP 1% EQUIVALENTE A NITROGLICERINA",
+          "cantidad": "5",
+          "unidadmedida": "mg",
+          "unidadreferencia": "ML DE SOLUCIÓN INYECTABLE"
+        }
+      ],
+      "cum": [
+        {
+          "consecutivocum": "1",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "1",
+          "descripcioncomercial": "CAJA POR 1 VIAL DE VIDRIO ÁMBAR TIPO I CON TAPÓN DE CAUCHO EN BROMOBUTILO Y SELLO DE ALUMINIO FLIP-OFF",
+          "vias": [
+            "INTRAVENOSA"
+          ]
+        }
+      ]
+    },
+    {
+      "producto": "NITROGLICERINA 50 MG/10 ML SOLUCIÓN INYECTABLE PARA INFUSION",
+      "titular": "DISTRIBUIDORA SICMAFARMA S.A.S.",
+      "registrosanitario": "INVIMA 2026M-0022894",
+      "estadoregistro": "Vigente",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "atc": "C01DA02",
+      "expediente": "20325256",
+      "vias": [
+        "INTRAVENOSA"
+      ],
+      "estado_inserto_final": "sin verificar",
+      "componentes": [
+        {
+          "principioactivo": "NITROGLICERINA",
+          "cantidad": "5",
+          "unidadmedida": "g",
+          "unidadreferencia": "CADA VIAL"
+        }
+      ],
+      "cum": [
+        {
+          "consecutivocum": "1",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "1",
+          "descripcioncomercial": "CAJA PLEGADIZA DE CARTÓN X 1 VIAL DE VIDRIO TIPO I ÁMBAR DE 10 ML CON TAPÓN DE CAUCHOSIN DATOBUTÍLICO SELLADO CON AGRAFE TIPO FLIP OFF ROJO",
+          "vias": [
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "consecutivocum": "2",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "1",
+          "descripcioncomercial": "CAJA PLEGADIZA DE CARTÓN X 5 VIAL DE VIDRIO TIPO I ÁMBAR DE 10 ML CON TAPÓN DE CAUCHOSIN DATOBUTÍLICO SELLADO CON AGRAFE TIPO FLIP OFF ROJO",
+          "vias": [
+            "INTRAVENOSA"
+          ]
+        }
+      ]
+    },
+    {
+      "producto": "NITROGLICERINA EN DEXTROSA AL 5% 50MG/250ML",
+      "titular": "BAXTER HEALTHCARE CORPORATION",
+      "registrosanitario": "INVIMA 2022M-005317-R3",
+      "estadoregistro": "Vigente",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "atc": "C01DA02",
+      "expediente": "55012",
+      "vias": [
+        "INTRAVENOSA"
+      ],
+      "estado_inserto_final": "sin verificar",
+      "componentes": [
+        {
+          "principioactivo": "NITROGLICERINA (COMO NITROGLICERINA DILUIDAUSP CON PROPILENGLICOL)",
+          "cantidad": "20",
+          "unidadmedida": "mg",
+          "unidadreferencia": "100 ML"
+        }
+      ],
+      "cum": [
+        {
+          "consecutivocum": "1",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "250",
+          "descripcioncomercial": "FRASCO DE VIDRIO CLARO TIPO I DE 250 ML. TAPÓN DE CAUCHO Y SELLO DE ALUMINIO CON DISCO DE POLIPROPILENO",
+          "vias": [
+            "INTRAVENOSA"
+          ]
+        }
+      ]
+    }
+  ],
+  "alertas": [
+    {
+      "expediente": "19966226",
+      "detalle": "CUM producto BIOSANO colombiano 20 mg/2 mL, catálogo chileno 2025 p4 dice 20 mg/1 mL. No extrapolar; CUM 10 mg/mL es valor nominal, no sustituye rotulado."
+    },
+    {
+      "expediente": "20325256",
+      "detalle": "CUM nombre 50 mg/10 mL pero componente 5 g/vial: discrepancia factor 100. Campo concentración utilizable bloqueado. Concesión en índice agosto 2026, PDF 17001015_2026048949 devuelve 404."
+    },
+    {
+      "expediente": "20089372",
+      "detalle": "Nombre 0,1 mg/mL en dextrosa, componente 21,05 mg/200 mL (0,10525 mg/mL); no resolver por inferencia, faltan inserto y composición final."
+    },
+    {
+      "expediente": "20228695",
+      "detalle": "Nombre 5 mg/mL, cantidad 5 mg sin unidad de referencia; validar rotulado y presentación antes de cálculo."
+    },
+    {
+      "expediente": "20308699",
+      "detalle": "GLICEFARCO índice febrero 2026 resolución 2026007316, PDF 16916547_2026007316 devuelve 404."
+    }
+  ],
+  "no_comercializados": [
+    {
+      "exp": "46040",
+      "registro": "2018M-004862-R3",
+      "pagina": 4
+    },
+    {
+      "exp": "208477",
+      "registro": "2019M-012059-R2",
+      "pagina": 6
+    },
+    {
+      "exp": "19914227",
+      "registro": "2023M-0001113-R3",
+      "pagina": 9
+    },
+    {
+      "exp": "19973360",
+      "registro": "2018M-0007150-R1",
+      "pagina": 23
+    }
+  ],
+  "nota": "Los primeros tres expedientes temporalmente no comerciales se consultaron directamente sin filas CUM; el cuarto aparece en diciembre y no está en consulta expandida. No contar como activos. No usar las fichas europeas como insertos colombianos. Noradrenalina ya tiene dossier parcial independiente, no recontar."
+}

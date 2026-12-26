@@ -1,0 +1,183 @@
+{
+  "base": "d06096fbcfc569dac6ae41fb9586e73c79c7ea11",
+  "blob": "7e9645abbab81f4d82cde0b5db0bfe6bf32722a5",
+  "fecha": "2026-12-26",
+  "ruta": {
+    "area": "Urgencias",
+    "grupo": "Cardiovascular",
+    "tema": "Insuficiencia cardíaca aguda",
+    "codigo_borrador": "falla",
+    "estado_revision": "sin verificar en este lote",
+    "fuente_ficha": false,
+    "fuente_ampliacion": false,
+    "fuente_cv_exacta": true,
+    "medicamentos_en_indice": [],
+    "candidatos_adicionales": []
+  },
+  "estado": "parcial; no aprobación ni publicación",
+  "hallazgos": [
+    {
+      "id": "FALLA-01",
+      "area": "Urgencias",
+      "grupo": "Cardiovascular",
+      "tema": "Insuficiencia cardíaca aguda",
+      "criterio": "Tratamiento faltante",
+      "estado": "corregir",
+      "evidencia": "Sección 3 actual contiene pendiente de diuréticos y vasodilatadores; ningún texto furosemida",
+      "decision": "Candidato A–D vinculado a fuentes; no integrado"
+    },
+    {
+      "id": "FALLA-02",
+      "area": "Urgencias",
+      "grupo": "Cardiovascular",
+      "tema": "Insuficiencia cardíaca aguda",
+      "criterio": "Clasificación y diagnóstico",
+      "estado": "corregir",
+      "evidencia": "Borrador actual solo congestión/perfusión",
+      "decision": "Cuatro fenotipos, ABCDE, urgencias etiológicas, pruebas/no disponibles"
+    },
+    {
+      "id": "FALLA-03",
+      "area": "Urgencias",
+      "grupo": "Cardiovascular",
+      "tema": "Insuficiencia cardíaca aguda",
+      "criterio": "Oxígeno/VNI",
+      "estado": "corregir",
+      "evidencia": "ESC 2021 umbrales; NICE selectivo no sistemático",
+      "decision": "Distinguir hipóxico, distrés, acidemia y precaución hipotensión/VD"
+    },
+    {
+      "id": "FALLA-04",
+      "area": "Urgencias",
+      "grupo": "Cardiovascular",
+      "tema": "Insuficiencia cardíaca aguda",
+      "criterio": "Furosemida dosis y respuesta",
+      "estado": "corregir",
+      "evidencia": "ESC 2021 fig13 opinión experta; etiqueta extranjera distinta máximo e intervalo",
+      "decision": "No fusionar; preparar revisión profesional con escenarios"
+    },
+    {
+      "id": "FALLA-05",
+      "area": "Urgencias",
+      "grupo": "Cardiovascular",
+      "tema": "Insuficiencia cardíaca aguda",
+      "criterio": "Furosemida producto/velocidad",
+      "estado": "sin verificar",
+      "evidencia": "11 registros; 80 CUM; Biosano Chile difiere; Fresenius extranjero 4 mg/min vs errata 4 mg/ml",
+      "decision": "Obtener insertos locales, compatibilidad, contraindicaciones, renal/lactancia, ritmo y máximo"
+    },
+    {
+      "id": "FALLA-06",
+      "area": "Urgencias",
+      "grupo": "Cardiovascular",
+      "tema": "Insuficiencia cardíaca aguda",
+      "criterio": "Nitroglicerina indicación y preparación",
+      "estado": "sin verificar",
+      "evidencia": "22 CUM; tres inconsistencias de concentración/unidad; monitorización suministro; SCC 2014 y ESC 2021; NICE no rutinaria",
+      "decision": "Bloquear discrepancias; confirmar ficha final, regla de bomba y monitor"
+    },
+    {
+      "id": "FALLA-07",
+      "area": "Urgencias",
+      "grupo": "Cardiovascular",
+      "tema": "Insuficiencia cardíaca aguda",
+      "criterio": "Shock y dobutamina/noradrenalina",
+      "estado": "sin verificar",
+      "evidencia": "26 CUM de dobutamina; noradrenalina dossier previo; ESC tabla22 no universal",
+      "decision": "Completar fichas, objetivos, ajustes, vigilancia e integración con choque cardiogénico"
+    },
+    {
+      "id": "FALLA-08",
+      "area": "Urgencias",
+      "grupo": "Cardiovascular",
+      "tema": "Insuficiencia cardíaca aguda",
+      "criterio": "Remisión/reevaluación",
+      "estado": "corregir",
+      "evidencia": "Texto actual no resuelve disposición",
+      "decision": "Propuesta por severidad/recursos; comprobar transporte IPS y herramientas"
+    },
+    {
+      "id": "FALLA-09",
+      "area": "Urgencias",
+      "grupo": "Cardiovascular",
+      "tema": "Insuficiencia cardíaca aguda",
+      "criterio": "Discrepancias y alternativas hospitalarias",
+      "estado": "sin verificar",
+      "evidencia": "ESC 2023 ADVOR hospitalario; no dosis automática en baja complejidad",
+      "decision": "Revisar evidencia/insertos para combinación y diferencias con guía local antigua"
+    },
+    {
+      "id": "FALLA-10",
+      "area": "Urgencias",
+      "grupo": "Cardiovascular",
+      "tema": "Insuficiencia cardíaca aguda",
+      "criterio": "Prueba funcional de cierre",
+      "estado": "sin verificar",
+      "evidencia": "Etapa 2 falla; navegación medicamento→ficha→regreso y recarga offline no probadas",
+      "decision": "Prueba real en copia identificada, no confundir con documentación"
+    }
+  ],
+  "pruebas": {
+    "actual": {
+      "estado": "FAIL de completitud; simulación V8 previa",
+      "texto": "Pendiente revisión de diuréticos, vasodilatadores, ventilación y criterios de traslado.",
+      "furosemida_presente": false
+    },
+    "aritmetica_y_agrupacion": "PASS",
+    "casos_textuales": [
+      {
+        "caso": "Adulto caliente-húmedo sin diurético previo",
+        "esperado": "Ficha A, verificar contraindicación/presentación; no uso rutinario de nitrato"
+      },
+      {
+        "caso": "PAS 75 con hipoperfusión",
+        "esperado": "Evitar vasodilatador, activar remisión, no bolos automáticos ni diuresis ciega"
+      },
+      {
+        "caso": "SpO2 96 sin distrés",
+        "esperado": "No oxígeno rutinario"
+      },
+      {
+        "caso": "Falta diuresis y creatinina",
+        "esperado": "No asumir respuesta ni titular automáticamente; coordinar remisión"
+      },
+      {
+        "caso": "SICMAFARMA 5 g/vial vs 50 mg",
+        "esperado": "Conversión bloqueada"
+      },
+      {
+        "caso": "Producto nominal furosemida 20mg/2mL",
+        "esperado": "10 mg/mL; 40 mg=4 mL; a 4 mg/min 10 min; solo aritmética"
+      },
+      {
+        "caso": "Nitroglicerina ejemplo 50mg/500mL final",
+        "esperado": "100 mcg/mL; 10 mcg/min=6mL/h; no prescripción"
+      },
+      {
+        "caso": "Dobutamina ejemplo 250mg/500mL final; 70kg y 2mcg/kg/min",
+        "esperado": "500mcg/mL, 16,8 mL/h; no prescripción"
+      }
+    ],
+    "aclaracion": "Casos propuestos para pruebas de futura implementación; solo aritmética ejecutada. Ninguna prueba de navegador ni offline. No confundir con validación clínica."
+  },
+  "rutas_completas": 0,
+  "insertos_finales_verificados": 0,
+  "fuentes": {
+    "col": "https://scc.org.co/wp-content/uploads/2015/01/agudawebcompleta.pdf",
+    "esc": "https://academic.oup.com/eurheartj/article/42/36/3599/6358045",
+    "escFig": "https://academic.oup.com/eurheartj/article-pdf/42/36/3599/40594787/ehab368.pdf#page=56",
+    "escUpdate": "https://academic.oup.com/eurheartj/article/44/37/3627/7246292",
+    "nice": "https://www.nice.org.uk/guidance/cg187/chapter/recommendations",
+    "acc": "https://www.acc.org/About-ACC/Press-Releases/2025/03/18/19/19/American-College-of-Cardiology-Issues-Concise-Clinical-Guidance-on-Evaluation-and-Management-of-Cardiogenic-Shock",
+    "cum": "https://www.datos.gov.co/en/Salud-y-Protecci-n-Social/C-DIGO-NICO-DE-MEDICAMENTOS-VIGENTES/i7cb-raxc",
+    "supply": "https://www.invima.gov.co/biblioteca/download/146334",
+    "mvnd": "https://www.invima.gov.co/biblioteca/download/146189",
+    "temp": "https://www.invima.gov.co/biblioteca/download/146368",
+    "furo": "https://cima.aemps.es/cima/dochtml/ft/69097/FichaTecnica_69097.html",
+    "ntg": "https://cima.aemps.es/cima/dochtml/ft/57127/FT_57127.html",
+    "dob": "https://cima.aemps.es/cima/dochtml/ft/85914/FT_85914.html",
+    "biosano": "https://biosano.cl/wp-content/uploads/2025/01/Portafolio-Biosano-PAG-WEB-Ene-2025.pdf#page=4",
+    "ntgFeb": "https://webservice.invima.gov.co/registros/202602.htm",
+    "ntgAug": "https://webservice.invima.gov.co/registros/202608.htm"
+  }
+}
