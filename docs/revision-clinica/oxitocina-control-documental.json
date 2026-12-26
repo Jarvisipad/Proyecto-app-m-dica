@@ -1,0 +1,25 @@
+{
+  "fecha": "2026-12-26",
+  "base": "e748fd36486e8ba2e2609b658ed1b393dcfe61c8",
+  "alcance": "Documental; no modifica archivos ejecutables",
+  "pruebas": {
+    "filas": 50,
+    "unicos": 14,
+    "registros": 5,
+    "cum_activos": 14,
+    "concentracion_5": 2,
+    "concentracion_10": 12,
+    "via_setaa": [
+      "INTRAVENOSA"
+    ],
+    "marca_syntocinon_no_200_UI_ml": true,
+    "conteo_mencion_exacta": 1,
+    "conversion_10_UI_5_UI_ml": 2,
+    "conversion_10_UI_10_UI_ml": 1,
+    "concentracion_30_UI_500_ml": 0.06,
+    "volumen_500_ml_4_h": 125,
+    "unidades_por_hora_500_ml": 7.5,
+    "volumen_si_suma_3_ml": 503
+  },
+  "resultado": "PASS consistencia, agrupación y aritmética; sin verificación clínica ni navegador/iPad."
+}
