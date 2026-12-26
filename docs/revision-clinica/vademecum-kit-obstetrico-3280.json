@@ -1,0 +1,218 @@
+{
+  "version": 1,
+  "fecha_consulta": "2026-12-26",
+  "base": "762959259f0a66a4a1f2b87526e992290a4f3461",
+  "norma": {
+    "url": "https://www2.minsalud.gov.co/Normatividad_Nuevo/Resoluci%C3%B3n%20No.%203280%20de%2020183280.pdf#page=340",
+    "localizador": "Resolución 3280/2018, anexo técnico materno perinatal, anexo 7, p.340 de 348"
+  },
+  "compilacion": {
+    "url": "https://normograma.supersalud.gov.co/compilacion/docs/resolucion_minsaludps_3280_2018.htm",
+    "localizador": "4.9.2, 4.9.3, 4.9.4.2 y 4.9.5, anexo 7; con modificaciones consignadas de 276/2019 y 1575/2026"
+  },
+  "modificaciones": {
+    "url": "https://normograma.supersalud.gov.co/compilacion/docs/resolucion_minsaludps_1575_2026.htm",
+    "localizador": "art. 3 y anexo; modificación punto 4.2 IVE, no modificación de anexo 7 en ese acto"
+  },
+  "contexto": "Kit de emergencias obstétricas para instituciones de baja complejidad según Ruta Materno Perinatal; no inventario universal de toda farmacia. Articular alcance de servicios, oferta y recursos locales; no presupone existencias ni uso de todos los fármacos.",
+  "conteos": {
+    "renglones": 19,
+    "medicamentos": 11,
+    "soluciones_IV": 2,
+    "dispositivos": 6
+  },
+  "nota_antibiotico": "La selección del antibiótico de amplio espectro depende de las decisiones del comité institucional de infecciones; no asumir que una presentación nominal del anexo define un esquema o proporción de principios activos.",
+  "renglones": [
+    {
+      "id": "K01",
+      "descripcion": "Catéter venoso 16",
+      "unidad": "unidad",
+      "cantidad": 5,
+      "categoria": "dispositivo",
+      "estado_normativo": "Conforme a fuente documental; verificar aplicabilidad específica del servicio",
+      "estado_existencia_ips": "sin verificar",
+      "estado_producto": "sin verificar salvo expedientes documentados por separado"
+    },
+    {
+      "id": "K02",
+      "descripcion": "Catéter venoso 18",
+      "unidad": "unidad",
+      "cantidad": 5,
+      "categoria": "dispositivo",
+      "estado_normativo": "Conforme a fuente documental; verificar aplicabilidad específica del servicio",
+      "estado_existencia_ips": "sin verificar",
+      "estado_producto": "sin verificar salvo expedientes documentados por separado"
+    },
+    {
+      "id": "K03",
+      "descripcion": "Equipo de macrogoteo",
+      "unidad": "unidad",
+      "cantidad": 5,
+      "categoria": "dispositivo",
+      "estado_normativo": "Conforme a fuente documental; verificar aplicabilidad específica del servicio",
+      "estado_existencia_ips": "sin verificar",
+      "estado_producto": "sin verificar salvo expedientes documentados por separado"
+    },
+    {
+      "id": "K04",
+      "descripcion": "Equipo de microgoteo",
+      "unidad": "unidad",
+      "cantidad": 5,
+      "categoria": "dispositivo",
+      "estado_normativo": "Conforme a fuente documental; verificar aplicabilidad específica del servicio",
+      "estado_existencia_ips": "sin verificar",
+      "estado_producto": "sin verificar salvo expedientes documentados por separado"
+    },
+    {
+      "id": "K05",
+      "descripcion": "Solución Hartmann, 500 mL",
+      "unidad": "envase",
+      "cantidad": 10,
+      "categoria": "solución IV",
+      "estado_normativo": "Conforme a fuente documental; verificar aplicabilidad específica del servicio",
+      "estado_existencia_ips": "sin verificar",
+      "estado_producto": "sin verificar salvo expedientes documentados por separado"
+    },
+    {
+      "id": "K06",
+      "descripcion": "Solución salina normal, 500 mL",
+      "unidad": "envase",
+      "cantidad": 10,
+      "categoria": "solución IV",
+      "estado_normativo": "Conforme a fuente documental; verificar aplicabilidad específica del servicio",
+      "estado_existencia_ips": "sin verificar",
+      "estado_producto": "sin verificar salvo expedientes documentados por separado"
+    },
+    {
+      "id": "K07",
+      "descripcion": "Sulfato de magnesio, 2 g",
+      "unidad": "ampolla",
+      "cantidad": 20,
+      "categoria": "medicamento",
+      "estado_normativo": "Conforme a fuente documental; verificar aplicabilidad específica del servicio",
+      "estado_existencia_ips": "sin verificar",
+      "estado_producto": "sin verificar salvo expedientes documentados por separado"
+    },
+    {
+      "id": "K08",
+      "descripcion": "Labetalol, 100 mg",
+      "unidad": "frasco",
+      "cantidad": 1,
+      "categoria": "medicamento",
+      "estado_normativo": "Conforme a fuente documental; verificar aplicabilidad específica del servicio",
+      "estado_existencia_ips": "sin verificar",
+      "estado_producto": "sin verificar salvo expedientes documentados por separado"
+    },
+    {
+      "id": "K09",
+      "descripcion": "Hidralazina, 20 mg",
+      "unidad": "ampolla",
+      "cantidad": 1,
+      "categoria": "medicamento",
+      "estado_normativo": "Conforme a fuente documental; verificar aplicabilidad específica del servicio",
+      "estado_existencia_ips": "sin verificar",
+      "estado_producto": "sin verificar salvo expedientes documentados por separado"
+    },
+    {
+      "id": "K10",
+      "descripcion": "Nifedipino, tableta o cápsula, 10 mg",
+      "unidad": "caja",
+      "cantidad": 1,
+      "categoria": "medicamento",
+      "estado_normativo": "Conforme a fuente documental; verificar aplicabilidad específica del servicio",
+      "estado_existencia_ips": "sin verificar",
+      "estado_producto": "sin verificar salvo expedientes documentados por separado"
+    },
+    {
+      "id": "K11",
+      "descripcion": "Nifedipino, tableta o cápsula, 30 mg",
+      "unidad": "caja",
+      "cantidad": 1,
+      "categoria": "medicamento",
+      "estado_normativo": "Conforme a fuente documental; verificar aplicabilidad específica del servicio",
+      "estado_existencia_ips": "sin verificar",
+      "estado_producto": "sin verificar salvo expedientes documentados por separado"
+    },
+    {
+      "id": "K12",
+      "descripcion": "Oxitocina, 10 UI",
+      "unidad": "ampolla",
+      "cantidad": 20,
+      "categoria": "medicamento",
+      "estado_normativo": "Conforme a fuente documental; verificar aplicabilidad específica del servicio",
+      "estado_existencia_ips": "sin verificar",
+      "estado_producto": "sin verificar salvo expedientes documentados por separado"
+    },
+    {
+      "id": "K13",
+      "descripcion": "Metilergonovina, 0,2 mg",
+      "unidad": "ampolla",
+      "cantidad": 5,
+      "categoria": "medicamento",
+      "estado_normativo": "Conforme a fuente documental; verificar aplicabilidad específica del servicio",
+      "estado_existencia_ips": "sin verificar",
+      "estado_producto": "sin verificar salvo expedientes documentados por separado"
+    },
+    {
+      "id": "K14",
+      "descripcion": "Misoprostol, 200 mcg por tableta, 28 tabletas por frasco",
+      "unidad": "frasco",
+      "cantidad": 1,
+      "categoria": "medicamento",
+      "estado_normativo": "Conforme a fuente documental; verificar aplicabilidad específica del servicio",
+      "estado_existencia_ips": "sin verificar",
+      "estado_producto": "sin verificar salvo expedientes documentados por separado"
+    },
+    {
+      "id": "K15",
+      "descripcion": "Ampicilina/sulbactam, presentación nominal 1 g",
+      "unidad": "ampolla",
+      "cantidad": 4,
+      "categoria": "medicamento",
+      "estado_normativo": "Conforme a fuente documental; verificar aplicabilidad específica del servicio",
+      "estado_existencia_ips": "sin verificar",
+      "estado_producto": "sin verificar salvo expedientes documentados por separado"
+    },
+    {
+      "id": "K16",
+      "descripcion": "Betametasona, 4 mg",
+      "unidad": "ampolla",
+      "cantidad": 6,
+      "categoria": "medicamento",
+      "estado_normativo": "Conforme a fuente documental; verificar aplicabilidad específica del servicio",
+      "estado_existencia_ips": "sin verificar",
+      "estado_producto": "sin verificar salvo expedientes documentados por separado"
+    },
+    {
+      "id": "K17",
+      "descripcion": "Gluconato de calcio, 10%, 10 mL (1 g)",
+      "unidad": "ampolla",
+      "cantidad": 2,
+      "categoria": "medicamento",
+      "estado_normativo": "Conforme a fuente documental; verificar aplicabilidad específica del servicio",
+      "estado_existencia_ips": "sin verificar",
+      "estado_producto": "sin verificar salvo expedientes documentados por separado"
+    },
+    {
+      "id": "K18",
+      "descripcion": "Balón para hemorragia posparto (Bakri, Belfort Dildy, Guardian) o alternativa con condón, seda trenzada, sonda Nelaton 14 y equipo de venoclisis",
+      "unidad": "conjunto",
+      "cantidad": 1,
+      "categoria": "dispositivo",
+      "estado_normativo": "Conforme a fuente documental; verificar aplicabilidad específica del servicio",
+      "estado_existencia_ips": "sin verificar",
+      "estado_producto": "sin verificar salvo expedientes documentados por separado"
+    },
+    {
+      "id": "K19",
+      "descripcion": "Traje antichoque no neumático",
+      "unidad": "unidad",
+      "cantidad": 1,
+      "categoria": "dispositivo",
+      "estado_normativo": "Conforme a fuente documental; verificar aplicabilidad específica del servicio",
+      "estado_existencia_ips": "sin verificar",
+      "estado_producto": "sin verificar salvo expedientes documentados por separado"
+    }
+  ],
+  "estado": "Transcripción factual de cantidades de inventario, no dosis ni validación clínica; no publicado"
+}

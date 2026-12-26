@@ -1,0 +1,246 @@
+{
+  "version": 1,
+  "fecha": "2026-12-26",
+  "base": "762959259f0a66a4a1f2b87526e992290a4f3461",
+  "medicamento": "Sulfato de magnesio",
+  "estado": "parcial, no aprobado",
+  "fuentes": {
+    "kit": {
+      "url": "https://www2.minsalud.gov.co/Normatividad_Nuevo/Resoluci%C3%B3n%20No.%203280%20de%2020183280.pdf#page=340",
+      "localizador": "Resolución 3280/2018, anexo técnico materno perinatal, anexo 7, p.340 de 348"
+    },
+    "compilada": {
+      "url": "https://normograma.supersalud.gov.co/compilacion/docs/resolucion_minsaludps_3280_2018.htm",
+      "localizador": "4.9.2, 4.9.3, 4.9.4.2 y 4.9.5, anexo 7; con modificaciones consignadas de 276/2019 y 1575/2026"
+    },
+    "mod2026": {
+      "url": "https://normograma.supersalud.gov.co/compilacion/docs/resolucion_minsaludps_1575_2026.htm",
+      "localizador": "art. 3 y anexo; modificación punto 4.2 IVE, no modificación de anexo 7 en ese acto"
+    },
+    "circ2026": {
+      "url": "https://normograma.supersalud.gov.co/compilacion/docs/circular_minsaludps_0010_2026.htm",
+      "localizador": "directrices maternas y egreso seguro, referencia vigente a 3280 y normas modificatorias"
+    },
+    "gpc2013": {
+      "url": "https://minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/INEC/IETS/G.Corta.Embarazo.y.parto.Prof.Salud.2013%20%281%29.pdf#page=44",
+      "localizador": "Guía 2013 CINETS/IETS, sección 2 pregunta 11, p.44; histórica, no confirmar actualización independiente"
+    },
+    "oms2025": {
+      "url": "https://iris.who.int/bitstream/handle/10665/380666/9789240080591-eng.pdf#page=160",
+      "localizador": "OMS 2025 segunda edición, §2.2.1, p.152; ISBN 9789240080591"
+    },
+    "nice": {
+      "url": "https://www.nice.org.uk/guidance/ng133/chapter/Recommendations",
+      "localizador": "NG133 §1.8.1–1.8.5, 1.8.6–1.8.7"
+    },
+    "niceprematuro": {
+      "url": "https://www.nice.org.uk/guidance/ng25/chapter/recommendations",
+      "localizador": "NG25 §1.10: neuroprotección, otra indicación"
+    },
+    "cum": {
+      "url": "https://www.datos.gov.co/en/Salud-y-Protecci-n-Social/C-DIGO-NICO-DE-MEDICAMENTOS-VIGENTES/i7cb-raxc",
+      "endpoint": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+      "consulta": "upper(producto) like '%SULFATO%MAGNESIO%' or upper(principioactivo) like '%SULFATO DE MAGNESIO%'; solución inyectable, contraste independiente atc='B05XA05'",
+      "corte": "2026-12-16T12:15:04+00:00"
+    },
+    "atc": {
+      "url": "https://atcddd.fhi.no/atc_ddd_index/?code=B05XA",
+      "localizador": "WHO Collaborating Centre: B05XA05 magnesio; B05XA01 cloruro de potasio"
+    },
+    "ficha": {
+      "url": "https://www.ropsohn.com.co/wp-content/uploads/2024/10/Sulfato-de-magnesio-20-solucion-inyectable.pdf",
+      "localizador": "Ropsohn, ficha técnica AR 412 ANEXO 037 V00, registro INVIMA 2022M-0002365-R2, 2 g heptahidrato/10 mL; no inserto final; sin fecha de revisión explícita ni esquema de preparación"
+    },
+    "fabricante": {
+      "url": "https://www.ropsohn.com.co/productos/sulfato-de-magnesio/",
+      "localizador": "Página y enlace a ficha, presentación y titular concordantes"
+    },
+    "calidad": {
+      "url": "https://www.invima.gov.co/biblioteca/download/144297#page=17",
+      "localizador": "Programa DeMuestra La Calidad 2024, tabla 9, lotes 30339 y 30340; conformidad de muestras, no aprobación clínica"
+    },
+    "abastecimiento": {
+      "url": "https://www.invima.gov.co/biblioteca/download/146334#page=66",
+      "localizador": "30/11/2026, registro 414, 20%, monitorización, última revisión 30/09; código reportado B05XA01; entrada 323 p.87 de cierre 27/09/2023"
+    },
+    "mvnd": {
+      "url": "https://www.invima.gov.co/biblioteca/download/146189#page=18",
+      "localizador": "12/11/2026, entradas 327–329, 10%, 20%, 25%; también anexo exclusiones históricas p.35 números 280–282; verificar alcance original antes de concluir"
+    }
+  },
+  "conteos": {
+    "filas_busqueda_textual": 61,
+    "filas_solucion_inyectable": 14,
+    "filas_atc_B05XA05": 10,
+    "registros": 3,
+    "cum_unicos": 8,
+    "cum_activos": 6,
+    "cum_inactivos": 2,
+    "fichas_fabricante_localizadas": 1,
+    "insertos_finales_verificados": 0,
+    "rutas_completas": 0
+  },
+  "productos": [
+    {
+      "expediente": "33519",
+      "producto": "SULFATO DE MAGNESIO AL 20%",
+      "titular": "LABORATORIOS RYAN DE COLOMBIA S.A.S.",
+      "registrosanitario": "INVIMA 2019M-002203-R3",
+      "estadoregistro": "Vigente",
+      "principioactivo": "SULFATO DE MAGNESIO HEPTAHIDRATADO",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "cantidad": "2",
+      "unidadreferencia": "10ML DE SOLUCIÓN",
+      "unidadmedida": "g",
+      "atc": "A06AD04",
+      "cum": [
+        {
+          "codigo": "33519-1",
+          "estado": "Activo",
+          "cantidad_reportada": "2000",
+          "descripcion": "AMPOLLA X 10 ML EN CAJA X 200 AMPOLLAS",
+          "vias_reportadas": [
+            "INTRAVENOSA"
+          ],
+          "filas_origen": 1
+        },
+        {
+          "codigo": "33519-2",
+          "estado": "Activo",
+          "cantidad_reportada": "1000",
+          "descripcion": "AMPOLLA X 10 ML EN CAJA X 100 AMPOLLAS",
+          "vias_reportadas": [
+            "INTRAVENOSA"
+          ],
+          "filas_origen": 1
+        },
+        {
+          "codigo": "33519-3",
+          "estado": "Activo",
+          "cantidad_reportada": "2000",
+          "descripcion": "CAJA POR 200 AMPOLLAS DE VIDRIO TIPO I POR 10 ML CON ETIQUETA AUTOADHESIVA",
+          "vias_reportadas": [
+            "INTRAVENOSA"
+          ],
+          "filas_origen": 1
+        },
+        {
+          "codigo": "33519-4",
+          "estado": "Activo",
+          "cantidad_reportada": "1000",
+          "descripcion": "CAJA POR 100 AMPOLLAS DE VIDRIO TIPO I POR 10 ML CON ETIQUETA AUTOADHESIVA",
+          "vias_reportadas": [
+            "INTRAVENOSA"
+          ],
+          "filas_origen": 1
+        }
+      ],
+      "concentracion_documentada": "20%, 2 g/10 mL",
+      "estado_inserto": "sin verificar: no se obtuvo inserto final vigente íntegro asociado al registro",
+      "estado_ips": "sin verificar",
+      "observacion": "ATC A06AD04, no B05XA05; discrepancia cantidades CUM 2000/1000 vs cajas 200/100 ampollas en descripción. No inferir cantidad por caja a partir de cantidad CUM."
+    },
+    {
+      "expediente": "19910142",
+      "producto": "SULFATO DE MAGNESIO AL 20% SOLUCION INYECTABLE",
+      "titular": "LABORATORIO SANDERSON S.A.",
+      "registrosanitario": "INVIMA 2017M-0000060-R2",
+      "estadoregistro": "Vigente",
+      "principioactivo": "SULFATO DE MAGNESIO 7H20",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "cantidad": "2",
+      "unidadreferencia": "AMPOLLA POR 10 ML.",
+      "unidadmedida": "g",
+      "atc": "B05XA05",
+      "cum": [
+        {
+          "codigo": "19910142-1",
+          "estado": "Activo",
+          "cantidad_reportada": "100",
+          "descripcion": "AMPOLLA DE VIDRIO TIPO I X 10 ML EN CAJA DE CARTON X 1OO UNDS.",
+          "vias_reportadas": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas_origen": 4
+        },
+        {
+          "codigo": "19910142-2",
+          "estado": "Inactivo",
+          "cantidad_reportada": "50",
+          "descripcion": "AMPOLLA DE VIDRIO TIPO I X 10 ML EN CAJA DE CARTON X 50 UNDS.",
+          "vias_reportadas": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas_origen": 4
+        }
+      ],
+      "concentracion_documentada": "20%, 2 g/10 mL",
+      "estado_inserto": "sin verificar: no se obtuvo inserto final vigente íntegro asociado al registro",
+      "estado_ips": "sin verificar",
+      "observacion": "Vías IV/IM reportadas por CUM, no equivalen a recomendación de administración."
+    },
+    {
+      "expediente": "19935299",
+      "producto": "SULFATO DE MAGNESIO 20%",
+      "titular": "ROPSOHN THERAPEUTICS S.A.S.",
+      "registrosanitario": "INVIMA 2022M-0002365-R2",
+      "estadoregistro": "Vigente",
+      "principioactivo": "SULFATO DE MAGNESIO HEPTAHIDRATADO",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "cantidad": "2000",
+      "unidadreferencia": "AMPOLLA DE 10 ML DE SOLUCIÓN INYECTABLE",
+      "unidadmedida": "mg",
+      "atc": "B05XA05",
+      "cum": [
+        {
+          "codigo": "19935299-1",
+          "estado": "Activo",
+          "cantidad_reportada": "40",
+          "descripcion": "CAJA POR 40 AMPOULEPACK (POLIETILENO DE BAJA DENSIDAD) X10 ML",
+          "vias_reportadas": [
+            "INTRAVENOSA"
+          ],
+          "filas_origen": 1
+        },
+        {
+          "codigo": "19935299-2",
+          "estado": "Inactivo",
+          "cantidad_reportada": "40",
+          "descripcion": "MUESTRA MÉDICA:CAJA POR 40 AMPOULEPACK (POLIETILENO DE BAJA DENSIDAD) X10 ML",
+          "vias_reportadas": [
+            "INTRAVENOSA"
+          ],
+          "filas_origen": 1
+        }
+      ],
+      "concentracion_documentada": "20%, 2 g/10 mL",
+      "estado_inserto": "sin verificar: no se obtuvo inserto final vigente íntegro asociado al registro",
+      "estado_ips": "sin verificar",
+      "observacion": "Ficha fabricante AR 412 ANEXO 037 V00 recuperada, 2 g heptahidrato/10 mL, caja 40, IV; no incluye dilución ni pauta por indicación."
+    }
+  ],
+  "rutas_con_mencion": [
+    {
+      "area": "Urgencias",
+      "grupo": "Ginecoobstetricia",
+      "tema": "Trastornos hipertensivos del embarazo"
+    }
+  ],
+  "calculo_analitico": {
+    "contexto": "Comprobación de coherencia de cifras documentales, no instrucción de preparación",
+    "masa_g": 8,
+    "volumen_nominal_diluyente_ml": 500,
+    "volumen_aditivo_ml": 40,
+    "flujo_publicado_ml_h": 67,
+    "resultado_g_h_si_volumen_final_540": 0.9925925925925926,
+    "resultado_g_h_si_volumen_final_500": 1.072,
+    "resultado_g_h_goteo_60ml_h_y_540ml": 0.8888888888888888
+  },
+  "pendientes": [
+    "Confirmar inserto específico actual de los tres productos, dilución, estabilidad y compatibilidad; cotejar presentación, forma y financiación.",
+    "Resolver discrepancia normativa: volumen final frente a diluyente añadido y velocidad (bomba vs gotas). No automatizar preparación ni corregir dosis sin revisión profesional.",
+    "Separar profilaxis, eclampsia, recurrencia durante traslado y neuroprotección, indicaciones y población; monitorización y deterioro renal, antídoto y derivación."
+  ]
+}
