@@ -1,0 +1,862 @@
+{
+  "version": 1,
+  "fecha_consulta": "2026-12-26",
+  "base": "416baa830fc1fef30df3c7e964f2896eb2d09d77",
+  "estado": "Borrador documental; sin validación clínica; no publicado",
+  "fuentes": {
+    "cum": "https://www.datos.gov.co/en/Salud-y-Protecci-n-Social/C-DIGO-NICO-DE-MEDICAMENTOS-VIGENTES/i7cb-raxc",
+    "acta": "https://www.invima.gov.co/biblioteca/download/145673#page=35",
+    "suministro": "https://www.invima.gov.co/biblioteca/download/146334#page=74",
+    "temporal": "https://www.invima.gov.co/biblioteca/download/146368",
+    "mvnd": "https://www.invima.gov.co/biblioteca/download/146189",
+    "fichaIV": "https://www.ropsohn.com.co/wp-content/uploads/2024/10/Tranexam-ampollas.pdf",
+    "fichaPO": "https://www.ropsohn.com.co/wp-content/uploads/2024/10/Tranexam-tabletas.pdf",
+    "col": "https://normograma.supersalud.gov.co/compilacion/docs/resolucion_minsaludps_3280_2018.htm",
+    "oms": "https://www.ncbi.nlm.nih.gov/sites/books/NBK619233/table/ch3.tab31/?report=objectonly",
+    "omsPrev": "https://www.ncbi.nlm.nih.gov/books/NBK619233/?report=reader",
+    "quick": "https://cdn.who.int/media/docs/default-source/integrated-health-services-%28ihs%29/csy/pph-quick-card.pdf",
+    "trauma": "https://link.springer.com/article/10.1186/S13054-023-04327-7",
+    "crash": "https://pubmed.ncbi.nlm.nih.gov/20554319/",
+    "crashTime": "https://pubmed.ncbi.nlm.nih.gov/21439633/",
+    "woman": "https://pubmed.ncbi.nlm.nih.gov/28456509/",
+    "halt": "https://pubmed.ncbi.nlm.nih.gov/32563378/",
+    "esge": "https://pubmed.ncbi.nlm.nih.gov/42127996/",
+    "safety": "https://www.who.int/news/item/16-03-2022-risk-of-medication-errors-with-tranexamic-acid-injection-resulting-in-inadvertent-intrathecal-injection",
+    "lact": "https://www.ncbi.nlm.nih.gov/sites/books/NBK501734/"
+  },
+  "metodo": "Consulta CUM ATC B02AA02 o texto TRANEX en producto o principio activo, 142 filas; expansión por los 14 expedientes: 142 filas. Excluido SERTRANEX (20004907; 30 filas, principio activo sertralina, no TXA). 112 filas TXA deduplicadas por expediente/consecutivo; comprobación de campos concordantes. Sin truncamiento observado. Concentración calculada únicamente para presentaciones 500 mg/5 mL salvo discrepancia ZOCILED; no usar como autorización de administración.",
+  "conteos": {
+    "expedientes": 13,
+    "cum": 82,
+    "activos": 70,
+    "inactivos": 12,
+    "activos_muestra": 17,
+    "activos_no_muestra": 53,
+    "activos_IV": 25,
+    "activos_oral": 45,
+    "insertos_finales_verificados": 0,
+    "fichas_fabricante": 2
+  },
+  "productos": [
+    {
+      "producto": "TRANEXAM® 500 MG",
+      "titular": "ROPSOHN THERAPEUTICS S.A.S.",
+      "registrosanitario": "INVIMA 2021M-0007702-R1",
+      "estadoregistro": "Vigente",
+      "viaadministracion": "ORAL",
+      "formafarmaceutica": "TABLETA",
+      "cantidad": "500",
+      "unidadmedida": "mg",
+      "unidadreferencia": "TABLETA",
+      "expediente": "19983141",
+      "concentracion_mg_ml": null,
+      "estado_inserto_final": "sin verificar",
+      "cum": [
+        {
+          "consecutivocum": "1",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "cantidadcum": "10",
+          "descripcioncomercial": "CAJASIN DATOX 10 TABLETAS ENSIN DATOFOIL DE ALUMINIO IMPRESO"
+        },
+        {
+          "consecutivocum": "2",
+          "estadocum": "Inactivo",
+          "muestramedica": "Si",
+          "cantidadcum": "10",
+          "descripcioncomercial": "MUESTRA MEDICA: CAJASIN DATOX 10 TABLETAS ENSIN DATOFOIL DE ALUMINIO IMPRESO"
+        },
+        {
+          "consecutivocum": "3",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "cantidadcum": "10",
+          "descripcioncomercial": "USO INSTITUCIONAL CAJASIN DATOX 10 TABLETAS ENSIN DATOFOIL DE ALUMINIO IMPRESO"
+        },
+        {
+          "consecutivocum": "4",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "10",
+          "descripcioncomercial": "PRESENTACION COMERCIAL: FOIL DE LAMINADO PVC AMBAR / FOIL ALUMINIO / CAJA X 10 TABLETAS MAS INSERTO."
+        },
+        {
+          "consecutivocum": "5",
+          "estadocum": "Activo",
+          "muestramedica": "Si",
+          "cantidadcum": "10",
+          "descripcioncomercial": "PRESENTACION MUESTRA MEDICA: FOIL DE LAMINADO PVC AMBAR / FOIL ALUMINIO / CAJA X 10 TABLETAS MAS INSERTO."
+        }
+      ]
+    },
+    {
+      "producto": "ACIDO TRANEXAMICO 500 MG/5 ML SOLUCIONINYECTABLE",
+      "titular": "SALUSPHARMA LABS S.A.S",
+      "registrosanitario": "INVIMA 2020M-0015752-R1",
+      "estadoregistro": "Vigente",
+      "viaadministracion": "INTRAVENOSA",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "cantidad": "500",
+      "unidadmedida": "mg",
+      "unidadreferencia": "AMPOLLA POR 5 ML",
+      "expediente": "20072679",
+      "concentracion_mg_ml": 100,
+      "estado_inserto_final": "sin verificar",
+      "cum": [
+        {
+          "consecutivocum": "1",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "1",
+          "descripcioncomercial": "CAJA POR 8 AMPOLLAS DE VIDRIO TRANSPARENTE TIPO I. POR 5 ML DE SOLUCIÓN INYECTABLE."
+        },
+        {
+          "consecutivocum": "2",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "10",
+          "descripcioncomercial": "CAJA POR 10 AMPOLLAS DE VIDRIO TRANSPARENTE TIPO I. POR 5 ML DE SOLUCIÓN INYECTABLE."
+        },
+        {
+          "consecutivocum": "3",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "20",
+          "descripcioncomercial": "CAJA POR 20 AMPOLLAS DE VIDRIO TRANSPARENTE TIPO I. POR 5 ML DE SOLUCIÓN INYECTABLE."
+        }
+      ]
+    },
+    {
+      "producto": "TAREXA®",
+      "titular": "VITALIS S.A.C.I.",
+      "registrosanitario": "INVIMA 2022M-0016430-R1",
+      "estadoregistro": "Vigente",
+      "viaadministracion": "INTRAVENOSA",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "cantidad": "500",
+      "unidadmedida": "mg",
+      "unidadreferencia": "CADA AMPOLLA CONTIENE:",
+      "expediente": "20093424",
+      "concentracion_mg_ml": 100,
+      "estado_inserto_final": "sin verificar",
+      "cum": [
+        {
+          "consecutivocum": "1",
+          "estadocum": "Activo",
+          "muestramedica": "Si",
+          "cantidadcum": "1",
+          "descripcioncomercial": "MUESTRA MEDICA: CAJA POR 1 AMPOLLAS DE VIDRIO TIPO I INCOLORO POR 5 ML."
+        },
+        {
+          "consecutivocum": "2",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "1",
+          "descripcioncomercial": "CAJA POR 1 AMPOLLAS DE VIDRIO TIPO I INCOLORO POR 5 ML."
+        },
+        {
+          "consecutivocum": "3",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "10",
+          "descripcioncomercial": "CAJA POR 10 AMPOLLAS DE VIDRIO TIPO I INCOLORO POR 5 ML."
+        },
+        {
+          "consecutivocum": "4",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "50",
+          "descripcioncomercial": "CAJA POR 50 AMPOLLAS DE VIDRIO TIPO I INCOLORO POR 5 ML."
+        },
+        {
+          "consecutivocum": "5",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "100",
+          "descripcioncomercial": "CAJA POR 100 AMPOLLAS DE VIDRIO TIPO I INCOLORO POR 5 ML."
+        }
+      ]
+    },
+    {
+      "producto": "CLINTRANEX®",
+      "titular": "PROCLIN PHARMA S.A.",
+      "registrosanitario": "INVIMA 2023M-0017408-R1",
+      "estadoregistro": "Vigente",
+      "viaadministracion": "INTRAVENOSA",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "cantidad": "500",
+      "unidadmedida": "mg",
+      "unidadreferencia": "CADA 5 MLDE SOLUCION INYECTABLE",
+      "expediente": "20105871",
+      "concentracion_mg_ml": 100,
+      "estado_inserto_final": "sin verificar",
+      "cum": [
+        {
+          "consecutivocum": "1",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "10",
+          "descripcioncomercial": "IUM 1T1003441010100: ACIDO TRANEXAMICO 100.0000 MG OTRAS SOLUCIONES INTRAVENOSA (CLINTRANEX) AMPOLLA 5.0000ML / CAJA X 10. CAJA PLEGADIZA POR 10 AMPOLLAS DE VIDRIO TRANSPARENTE TIPO I. EN CUNA TERMOFORMADA PET BLANCO CALIBRE 15 POR 5 UNIDADES."
+        },
+        {
+          "consecutivocum": "2",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "50",
+          "descripcioncomercial": "IUM 1T1003441010102: ACIDO TRANEXAMICO 100.0000 MG OTRAS SOLUCIONES INTRAVENOSA (CLINTRANEX) AMPOLLA 5.0000ML / CAJA X 50. CAJA MICROCORRUGADA BLANCA POR 50 AMPOLLAS DE VIDRIO TRANSPARENTE TIPO I. EN CUNA TERMOFORMADA PET BLANCO CALIBRE 15 X 5 UNIDADES."
+        },
+        {
+          "consecutivocum": "3",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "100",
+          "descripcioncomercial": "IUM 1T1003441010103: ACIDO TRANEXAMICO 100.0000 MG OTRAS SOLUCIONES INTRAVENOSA (CLINTRANEX) AMPOLLA 5.0000ML / CAJA X 100. CAJA MICROCORRUGADA BLANCA X 100 AMPOLLAS DE VIDRIO TRANSPARENTE TIPO I. EN CUNA TERMOFORMADA PET BLANCO CALIBRE 15 X 5 UNIDADES."
+        }
+      ]
+    },
+    {
+      "producto": "ACIDO TRANEXAMICO INY 500 MG / 5 ML",
+      "titular": "SETAA PHARMA S.A.S.",
+      "registrosanitario": "INVIMA 2022M-0017493-R1",
+      "estadoregistro": "Vigente",
+      "viaadministracion": "INTRAVENOSA",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "cantidad": "500",
+      "unidadmedida": "mg",
+      "unidadreferencia": "AMPOLLA POR 5 ML",
+      "expediente": "20108229",
+      "concentracion_mg_ml": 100,
+      "estado_inserto_final": "sin verificar",
+      "cum": [
+        {
+          "consecutivocum": "1",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "5",
+          "descripcioncomercial": "CAJA PLEGADIZA CON 5 AMPOLLAS DE VIDRIO TIPO I POR 5 ML C/U."
+        },
+        {
+          "consecutivocum": "2",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "50",
+          "descripcioncomercial": "CAJA PLEGADIZA CON 50 AMPOLLAS DE VIDRIO TIPO I POR 5 ML C/U."
+        },
+        {
+          "consecutivocum": "3",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "100",
+          "descripcioncomercial": "CAJA PLEGADIZA CON 100 AMPOLLAS DE VIDRIO TIPO I POR 5 ML C/U."
+        }
+      ]
+    },
+    {
+      "producto": "ZOCILED® 500 MG / 5 ML SOLUCIÓN INYECTABLE",
+      "titular": "KNOVEL PHARMA S.A.S",
+      "registrosanitario": "INVIMA 2022M-0017961-R1",
+      "estadoregistro": "Vigente",
+      "viaadministracion": "INTRAVENOSA",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "cantidad": "100",
+      "unidadmedida": "mg",
+      "unidadreferencia": "CADA AMPOLLA POR 5 ML DE SOLUCIÓN INYECTABLE CONTIENE",
+      "expediente": "20119728",
+      "concentracion_mg_ml": null,
+      "estado_inserto_final": "sin verificar",
+      "cum": [
+        {
+          "consecutivocum": "1",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "5",
+          "descripcioncomercial": "1T1003441000 - CAJA PLEGADIZA POR 5 AMPOLLETAS EN VIDRIO INCOLORO TIPO I POR 5 ML DE SOLUCIÓN INYECTABLE CADA UNA (EN LA DENOMINACIÓN DE MARCA)."
+        },
+        {
+          "consecutivocum": "2",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "5",
+          "descripcioncomercial": "1T1003441000 - CAJA PLEGADIZA POR 5 AMPOLLETAS EN VIDRIO INCOLORO TIPO I POR 5 ML DE SOLUCIÓN INYECTABLE CADA UNA (EN LA DENOMINACIÓN GENERICA)."
+        },
+        {
+          "consecutivocum": "3",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "25",
+          "descripcioncomercial": "CAJA PLEGADIZA POR 25 AMPOLLETAS EN VIDRIO INCOLORO TIPO I POR 5 ML DE SOLUCIÓN INYECTABLE CADA UNA."
+        }
+      ]
+    },
+    {
+      "producto": "FIBRINEXAM®",
+      "titular": "SALUS PHARMA LABS S.A.S.",
+      "registrosanitario": "INVIMA 2018M-0018597",
+      "estadoregistro": "Vigente",
+      "viaadministracion": "ORAL",
+      "formafarmaceutica": "TABLETA RECUBIERTA",
+      "cantidad": "500",
+      "unidadmedida": "mg",
+      "unidadreferencia": "TABLETA",
+      "expediente": "20124854",
+      "concentracion_mg_ml": null,
+      "estado_inserto_final": "sin verificar",
+      "cum": [
+        {
+          "consecutivocum": "1",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "10",
+          "descripcioncomercial": "CAJA POR 10 TABLETAS EN UN (1) BLISTER PVC/PVDC/ALUMINIO COLOR BLANCO PORSIN DATO10 TABLETAS"
+        },
+        {
+          "consecutivocum": "2",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "30",
+          "descripcioncomercial": "CAJA POR 30 TABLETAS EN TRES (3) BLISTER PVC/PVDC/ALUMINIO COLOR BLANCO PORSIN DATO10 TABLETAS"
+        },
+        {
+          "consecutivocum": "3",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "50",
+          "descripcioncomercial": "CAJA POR 50 TABLETAS EN CINCOSIN DATO(5) BLISTER PVC/PVDC/ALUMINIO COLOR BLANCO PORSIN DATO10 TABLETAS"
+        },
+        {
+          "consecutivocum": "4",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "100",
+          "descripcioncomercial": "CAJA POR 100 TABLETAS EN DIEZSIN DATO(10) BLISTER PVC/PVDC/ALUMINIO COLOR BLANCO PORSIN DATO10 TABLETAS"
+        },
+        {
+          "consecutivocum": "5",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "150",
+          "descripcioncomercial": "CAJA POR 150 TABLETAS EN QUINCESIN DATO(15) BLISTER PVC/PVDC/ALUMINIO COLOR BLANCO PORSIN DATO10 TABLETAS"
+        }
+      ]
+    },
+    {
+      "producto": "AUROXAMIC®",
+      "titular": "EUGIA PHARMA SPECIALITIES LIMITED",
+      "registrosanitario": "INVIMA 2019M-0019419",
+      "estadoregistro": "Vigente",
+      "viaadministracion": "INTRAVENOSA",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "cantidad": "500",
+      "unidadmedida": "mg",
+      "unidadreferencia": "AMPOLLA POR 5 ML",
+      "expediente": "20131282",
+      "concentracion_mg_ml": 100,
+      "estado_inserto_final": "sin verificar",
+      "cum": [
+        {
+          "consecutivocum": "1",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "5",
+          "descripcioncomercial": "1T1003441006100 - CAJA PLEGADIZA POR 5 AMPOLLAS EN VIDRIO CLARO TIPO I POR 5 ML CADA AMPOLLA."
+        }
+      ]
+    },
+    {
+      "producto": "GOTRONAL® 500 MG TABLETA",
+      "titular": "CLOSTER PHARMA S.A.S.",
+      "registrosanitario": "INVIMA 2019M-0019279",
+      "estadoregistro": "Vigente",
+      "viaadministracion": "ORAL",
+      "formafarmaceutica": "TABLETA",
+      "cantidad": "500",
+      "unidadmedida": "mg",
+      "unidadreferencia": "TABLETA",
+      "expediente": "20145093",
+      "concentracion_mg_ml": null,
+      "estado_inserto_final": "sin verificar",
+      "cum": [
+        {
+          "consecutivocum": "1",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "10",
+          "descripcioncomercial": "CAJA X 10 TABLETAS EN BLISTER DE ALUMINIO- PE/PVC/PVDC X 10 TABLETAS"
+        },
+        {
+          "consecutivocum": "2",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "30",
+          "descripcioncomercial": "CAJA X 30 TABLETAS EN BLISTER DE ALUMINIO- PE/PVC/PVDC X 10 TABLETAS"
+        },
+        {
+          "consecutivocum": "3",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "50",
+          "descripcioncomercial": "CAJA X 50 TABLETAS EN BLISTER DE ALUMINIO- PE/PVC/PVDC X 10 TABLETAS"
+        },
+        {
+          "consecutivocum": "4",
+          "estadocum": "Activo",
+          "muestramedica": "Si",
+          "cantidadcum": "10",
+          "descripcioncomercial": "MUESTRA MEDICA CAJA X 10 TABLETAS EN BLISTER DE ALUMINIO- PE/PVC/PVDC X 10 TABLETAS"
+        }
+      ]
+    },
+    {
+      "producto": "FIBRILOK 500MG TABLETAS",
+      "titular": "HUMAX PHARMACEUTICAL S.A.",
+      "registrosanitario": "INVIMA 2019M-0019362",
+      "estadoregistro": "Vigente",
+      "viaadministracion": "ORAL",
+      "formafarmaceutica": "TABLETA",
+      "cantidad": "500",
+      "unidadmedida": "mg",
+      "unidadreferencia": "TABLETAS",
+      "expediente": "20162036",
+      "concentracion_mg_ml": null,
+      "estado_inserto_final": "sin verificar",
+      "cum": [
+        {
+          "consecutivocum": "1",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "20",
+          "descripcioncomercial": "1T1010741002101ÁCIDO TRANEXAMICO 500 MG TABLETAS DE LIBERACIÓN NO MODIFICADA ORAL (FIBRILOK) TABLETA 1 UNIDAD. CAJA CON 2 BLÍSTER EN PVC CAMARO (ANARANJADO) - ALUMINIO POR 10 TABLETAS EN CADA BLÍSTER. 20 TABLETAS."
+        },
+        {
+          "consecutivocum": "2",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "10",
+          "descripcioncomercial": "1T1010741002102ÁCIDO TRANEXAMICO 500 MG TABLETAS DE LIBERACIÓN NO MODIFICADA ORAL (FIBRILOK) TABLETA 1 UNIDAD. CAJA CON 1 BLÍSTER EN PVC CAMARO (ANARANJADO) - ALUMINIO POR 10 TABLETAS EN CADA BLÍSTER."
+        },
+        {
+          "consecutivocum": "3",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "30",
+          "descripcioncomercial": "1T1010741002103ÁCIDO TRANEXAMICO 500 MG TABLETAS DE LIBERACIÓN NO MODIFICADA ORAL (FIBRILOK) TABLETA 1 UNIDAD. CAJA CON 3 BLÍSTER EN PVC CAMARO (ANARANJADO) - ALUMINIO POR 10 TABLETAS EN CADA BLÍSTER. 30 TABLETAS"
+        },
+        {
+          "consecutivocum": "4",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "60",
+          "descripcioncomercial": "1T1010741002104ÁCIDO TRANEXAMICO 500 MG TABLETAS DE LIBERACIÓN NO MODIFICADA ORAL (FIBRILOK) TABLETA 1 UNIDAD. CAJA CON 6 BLÍSTER EN PVC CAMARO (ANARANJADO) - ALUMINIO POR 10 TABLETAS EN CADA BLÍSTER. 60 TABLETAS."
+        },
+        {
+          "consecutivocum": "5",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "100",
+          "descripcioncomercial": "1T1010741002105ÁCIDO TRANEXAMICO 500 MG TABLETAS DE LIBERACIÓN NO MODIFICADA ORAL (FIBRILOK) TABLETA 1 UNIDAD. CAJA CON 10 BLÍSTER EN PVC CAMARO (ANARANJADO) - ALUMINIO POR 10 TABLETAS EN CADA BLÍSTER. 100 TABLETAS."
+        },
+        {
+          "consecutivocum": "6",
+          "estadocum": "Activo",
+          "muestramedica": "Si",
+          "cantidadcum": "2",
+          "descripcioncomercial": "M. MÉDICA: 1T1010741002100 ACIDO TRANEXAMICO 500 MG TABLETAS DE LIBERACIÓN NO MODIFICADA ORAL (FIBRILOK) TABLETA 1 UNIDAD. CAJA CON 1 BLÍSTER EN PVC CAMARO (ANARANJADO) - ALUMINIO POR 2 TABLETAS"
+        },
+        {
+          "consecutivocum": "7",
+          "estadocum": "Activo",
+          "muestramedica": "Si",
+          "cantidadcum": "10",
+          "descripcioncomercial": "MUESTRA MÉDICA: 1T1010741002106 ACIDO TRANEXÁMICO 500 MG TABLETAS DE LIBERACIÓN NO MODIFICADA ORAL (FIBRILOK) TABLETA 1 UNIDAD. CAJA CON 1 BLÍSTER EN PVC CAMARO (ANARANJADO) - ALUMINIO POR 10 TABLETAS."
+        },
+        {
+          "consecutivocum": "8",
+          "estadocum": "Activo",
+          "muestramedica": "Si",
+          "cantidadcum": "20",
+          "descripcioncomercial": "MUESTRA MÉDICA: 1T1010741002107 ACIDO TRANEXÁMICO 500 MG TABLETAS DE LIBERACIÓN NO MODIFICADA ORAL (FIBRILOK) TABLETA 1 UNIDAD. CAJA CON 2 BLÍSTER EN PVC CAMARO (ANARANJADO) - ALUMINIO POR 10 TABLETAS EN CADA BLÍSTER. 20 TABLETAS"
+        },
+        {
+          "consecutivocum": "9",
+          "estadocum": "Activo",
+          "muestramedica": "Si",
+          "cantidadcum": "30",
+          "descripcioncomercial": "MUESTRA MÉDICA: 1T1010741002108 ACIDO TRANEXÁMICO 500 MG TABLETAS DE LIBERACIÓN NO MODIFICADA ORAL (FIBRILOK) TABLETA 1 UNIDAD. CAJA CON 3 BLÍSTER EN PVC CAMARO (ANARANJADO) - ALUMINIO POR 10 TABLETAS EN CADA BLÍSTER. 30 TABLETAS"
+        },
+        {
+          "consecutivocum": "10",
+          "estadocum": "Activo",
+          "muestramedica": "Si",
+          "cantidadcum": "60",
+          "descripcioncomercial": "MUESTRA MÉDICA: 1T1010741002109 ACIDO TRANEXÁMICO 500 MG TABLETAS DE LIBERACIÓN NO MODIFICADA ORAL (FIBRILOK) TABLETA 1 UNIDAD. CAJA CON 6 BLÍSTER EN PVC CAMARO (ANARANJADO) - ALUMINIO POR 10 TABLETAS EN CADA BLÍSTER. 60 TABLETAS"
+        },
+        {
+          "consecutivocum": "11",
+          "estadocum": "Activo",
+          "muestramedica": "Si",
+          "cantidadcum": "100",
+          "descripcioncomercial": "MUESTRA MÉDICA: 1T1010741002110 ACIDO TRANEXÁMICO 500 MG TABLETAS DE LIBERACIÓN NO MODIFICADA ORAL (FIBRILOK) TABLETA 1 UNIDAD. CAJA CON 10 BLÍSTER EN PVC CAMARO (ANARANJADO) - ALUMINIO POR 10 TABLETAS EN CADA BLÍSTER. 100 TABLETAS."
+        },
+        {
+          "consecutivocum": "12",
+          "estadocum": "Activo",
+          "muestramedica": "Si",
+          "cantidadcum": "5",
+          "descripcioncomercial": "MUESTRA MÉDICA: CAJA CON 1 BLISTER EN PVC CAMARO (ANARANJADO) - ALUMINIO POR 5 TABLETAS"
+        }
+      ]
+    },
+    {
+      "producto": "ACITRADELT®INYECCION 500MG/5ML",
+      "titular": "LABORATORIOS DELTA S.A.S.",
+      "registrosanitario": "INVIMA 2022M-0020635",
+      "estadoregistro": "Vigente",
+      "viaadministracion": "INTRAVENOSA",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "cantidad": "500",
+      "unidadmedida": "mg",
+      "unidadreferencia": "5ML. DE SOLUCION INYECTABLE",
+      "expediente": "20203819",
+      "concentracion_mg_ml": 100,
+      "estado_inserto_final": "sin verificar",
+      "cum": [
+        {
+          "consecutivocum": "1",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "1",
+          "descripcioncomercial": "1T1003441008100SIN DATOACIDO TRANEXAMICO 100.0000 MG OTRAS SOLUCIONES INTRAVENOSA (ACITRADELT) AMPOLLA 5.0000ML / CAJA X 10SIN DATOCAJA PLEGADIZA CON UNA BANDEJA POR 10 AMPOLLAS DE VIDRIO TRANSPARENTE TIPO I INCOLOROA/AMBAR Y CADA AMPOLLA DE VIDRIO TIPO I POR 5ML."
+        }
+      ]
+    },
+    {
+      "producto": "TRANEXMED®",
+      "titular": "NOVAMED S.A.S.",
+      "registrosanitario": "INVIMA 2025M-0021915",
+      "estadoregistro": "Vigente",
+      "viaadministracion": "ORAL",
+      "formafarmaceutica": "TABLETA RECUBIERTA",
+      "cantidad": "500",
+      "unidadmedida": "mg",
+      "unidadreferencia": "TABLETA RECUBIERTA",
+      "expediente": "20221421",
+      "concentracion_mg_ml": null,
+      "estado_inserto_final": "sin verificar",
+      "cum": [
+        {
+          "consecutivocum": "1",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "10",
+          "descripcioncomercial": "CAJA POR 10 TABLETAS RECUBIERTAS EN BLÍSTER DE PVCSIN DATOÁMBAR/FOIL ALUMINIO). 1 BLÍSTER POR 10 TABLETAS"
+        },
+        {
+          "consecutivocum": "2",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "20",
+          "descripcioncomercial": "CAJA POR 20 TABLETAS RECUBIERTAS EN BLÍSTER DE PVCSIN DATOÁMBAR/FOIL ALUMINIO). 2 BLÍSTER POR 10 TABLETAS C/U."
+        },
+        {
+          "consecutivocum": "3",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "30",
+          "descripcioncomercial": "CAJA POR 30 TABLETAS RECUBIERTAS EN BLÍSTER DE PVCSIN DATOÁMBAR/FOIL ALUMINIO). 3 BLÍSTER POR 10 TABLETAS C/U."
+        },
+        {
+          "consecutivocum": "4",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "60",
+          "descripcioncomercial": "CAJA POR 60 TABLETAS RECUBIERTAS EN BLÍSTER DE PVCSIN DATOÁMBAR/FOIL ALUMINIO). 6 BLÍSTER POR 10 TABLETAS C/U."
+        },
+        {
+          "consecutivocum": "5",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "100",
+          "descripcioncomercial": "CAJA POR 100 TABLETAS RECUBIERTAS EN BLÍSTER DE PVCSIN DATOÁMBAR/FOIL ALUMINIO). 10 BLÍSTER POR 10 TABLETAS C/U."
+        },
+        {
+          "consecutivocum": "6",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "250",
+          "descripcioncomercial": "CAJA POR 250 TABLETAS RECUBIERTAS EN BLÍSTER DE PVCSIN DATOÁMBAR/FOIL ALUMINIO). 25 BLÍSTER POR 10 TABLETAS C/U."
+        },
+        {
+          "consecutivocum": "7",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "300",
+          "descripcioncomercial": "CAJA POR 300 TABLETAS RECUBIERTAS EN BLÍSTER DE PVCSIN DATOÁMBAR/FOIL ALUMINIO). 3 0 BLÍSTER POR 10 TABLETAS C/U."
+        },
+        {
+          "consecutivocum": "8",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "10",
+          "descripcioncomercial": "GENÉRICO: CAJA POR 10 TABLETAS RECUBIERTAS EN BLÍSTER DE PVCSIN DATOÁMBAR-FOIL ALUMINIO). 1 BLÍSTER POR 10 TABLETAS"
+        },
+        {
+          "consecutivocum": "9",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "20",
+          "descripcioncomercial": "GENÉRICO: CAJA POR 20 TABLETAS RECUBIERTAS EN BLÍSTER DE PVCSIN DATOÁMBAR-FOIL ALUMINIO). 2 BLÍSTER POR 10 TABLETAS C/U."
+        },
+        {
+          "consecutivocum": "10",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "30",
+          "descripcioncomercial": "GENÉRICO: CAJA POR 30 TABLETAS RECUBIERTAS EN BLÍSTER DE PVCSIN DATOÁMBAR-FOIL ALUMINIO). 3 BLÍSTER POR 10 TABLETAS C/U."
+        },
+        {
+          "consecutivocum": "11",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "60",
+          "descripcioncomercial": "GENÉRICO: CAJA POR 60 TABLETAS RECUBIERTAS EN BLÍSTER DE PVCSIN DATOÁMBAR-FOIL ALUMINIO). 6 BLÍSTER POR 10 TABLETAS C/U."
+        },
+        {
+          "consecutivocum": "12",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "100",
+          "descripcioncomercial": "GENÉRICO: CAJA POR 100 TABLETAS RECUBIERTAS EN BLÍSTER DE PVCSIN DATOÁMBAR-FOIL ALUMINIO). 10 BLÍSTER POR 10 TABLETAS C/U"
+        },
+        {
+          "consecutivocum": "13",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "250",
+          "descripcioncomercial": "GENÉRICO: CAJA POR 250 TABLETAS RECUBIERTAS EN BLÍSTER DE PVCSIN DATOÁMBAR-FOIL ALUMINIO). 25 BLÍSTER POR 10 TABLETAS C/U."
+        },
+        {
+          "consecutivocum": "14",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "300",
+          "descripcioncomercial": "GENÉRICO: CAJA POR 300 TABLETAS RECUBIERTAS EN BLÍSTER DE PVCSIN DATOÁMBAR-FOIL ALUMINIO). 30 BLÍSTER POR 10 TABLETAS C/U."
+        },
+        {
+          "consecutivocum": "15",
+          "estadocum": "Activo",
+          "muestramedica": "Si",
+          "cantidadcum": "1",
+          "descripcioncomercial": "M. MÉDICA: CAJA POR 1 TABLETA RECUBIERTA EN BLÍSTER DE PVC ÁMBAR/FOIL ALUMINIO.1 BLÍSTER POR 1 TABLETA"
+        },
+        {
+          "consecutivocum": "16",
+          "estadocum": "Activo",
+          "muestramedica": "Si",
+          "cantidadcum": "2",
+          "descripcioncomercial": "M. MÉDICA: CAJA POR 2 TABLETAS RECUBIERTAS EN BLÍSTER DE PVC ÁMBAR/FOIL ALUMINIO. 1 BLÍSTER POR 2 TABLETAS"
+        },
+        {
+          "consecutivocum": "17",
+          "estadocum": "Activo",
+          "muestramedica": "Si",
+          "cantidadcum": "4",
+          "descripcioncomercial": "M. MÉDICA: CAJA POR 4 TABLETAS RECUBIERTAS EN BLÍSTER DE PVC ÁMBAR/FOIL ALUMINIO. 1 BLÍSTER POR 4 TABLETAS."
+        },
+        {
+          "consecutivocum": "18",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "200",
+          "descripcioncomercial": "CAJA POR 200 TABLETAS RECUBIERTAS EN BLÍSTER DE PVCSIN DATOÁMBAR-FOIL ALUMINIO). 20 BLÍSTER POR 10 TABLETAS C/U."
+        },
+        {
+          "consecutivocum": "19",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "200",
+          "descripcioncomercial": "GENÉRICO: CAJA POR 200 TABLETAS RECUBIERTAS EN BLÍSTER DE PVCSIN DATOÁMBAR-FOIL ALUMINIO). 20 BLÍSTER POR 10 TABLETAS C/U."
+        },
+        {
+          "consecutivocum": "20",
+          "estadocum": "Activo",
+          "muestramedica": "Si",
+          "cantidadcum": "1",
+          "descripcioncomercial": "GENÉRICO M. MÉDICA: CAJA POR 1 TABLETA RECUBIERTA EN BLÍSTER DE PVC ÁMBAR/FOIL ALUMINIO.1 BLÍSTER POR 1 TABLETA"
+        },
+        {
+          "consecutivocum": "21",
+          "estadocum": "Activo",
+          "muestramedica": "Si",
+          "cantidadcum": "2",
+          "descripcioncomercial": "GENÉRICO M. MÉDICA: CAJA POR 2 TABLETAS RECUBIERTAS EN BLÍSTER DE PVC ÁMBAR/FOIL ALUMINIO. 1 BLÍSTER POR 2 TABLETAS"
+        },
+        {
+          "consecutivocum": "22",
+          "estadocum": "Activo",
+          "muestramedica": "Si",
+          "cantidadcum": "4",
+          "descripcioncomercial": "GENÉRICO M. MÉDICA: CAJA POR 4 TABLETAS RECUBIERTAS EN BLÍSTER DE PVC ÁMBAR/FOIL ALUMINIO. 1 BLÍSTER POR 4 TABLETAS."
+        }
+      ]
+    },
+    {
+      "producto": "TRANEXAM® AMPOLLAS",
+      "titular": "ROPSOHN THERAPEUTICS S.A.S.",
+      "registrosanitario": "INVIMA 2022M-011537-R2",
+      "estadoregistro": "Vigente",
+      "viaadministracion": "INTRAVENOSA",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "cantidad": "500",
+      "unidadmedida": "mg",
+      "unidadreferencia": "AMPOLLA POR 5 ML.",
+      "expediente": "54615",
+      "concentracion_mg_ml": 100,
+      "estado_inserto_final": "sin verificar",
+      "cum": [
+        {
+          "consecutivocum": "1",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "cantidadcum": "30",
+          "descripcioncomercial": "CAJA POR 6 AMPOLLAS DE VIDRIO TIPO I. INCOLORO POR 5 ML"
+        },
+        {
+          "consecutivocum": "2",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "cantidadcum": "10",
+          "descripcioncomercial": "CAJA POR 2 AMPOLLAS DE VIDRIO TIPO I. INCOLORO POR 5 ML"
+        },
+        {
+          "consecutivocum": "3",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "8",
+          "descripcioncomercial": "CAJA PORSIN DATO8SIN DATOAMPOULEPACK DE POLIETILENO DE BAJA DENSIDAD"
+        },
+        {
+          "consecutivocum": "4",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "16",
+          "descripcioncomercial": "CAJA PORSIN DATO16 AMPOULEPACK DE POLIETILENO DE BAJA DENSIDAD"
+        },
+        {
+          "consecutivocum": "5",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "24",
+          "descripcioncomercial": "CAJA POR 24SIN DATOAMPOULEPACK DE POLIETILENO DE BAJA DENSIDAD"
+        },
+        {
+          "consecutivocum": "6",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "40",
+          "descripcioncomercial": "CAJA POR 40 AMPOULEPACK DE POLIETILENO DE BAJA DENSIDAD"
+        },
+        {
+          "consecutivocum": "7",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "2",
+          "descripcioncomercial": "CAJA PORSIN DATO2 AMPOULEPACK DE POLIETILENO DE BAJA DENSIDAD"
+        },
+        {
+          "consecutivocum": "8",
+          "estadocum": "Activo",
+          "muestramedica": "Si",
+          "cantidadcum": "2",
+          "descripcioncomercial": "MUESTRA MÉDICA: CAJA POR 2 AMPOULEPACK DE POLIETILENO DE BAJA DENSIDAD"
+        },
+        {
+          "consecutivocum": "9",
+          "estadocum": "Inactivo",
+          "muestramedica": "Si",
+          "cantidadcum": "2",
+          "descripcioncomercial": "MESTRA MÉDICA: ESTUCHE POR 2 AMPOULEPACK EN PEBD"
+        },
+        {
+          "consecutivocum": "10",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "cantidadcum": "2",
+          "descripcioncomercial": "ESTUCHE POR 2 AMPOULEPACK EN PEBD"
+        },
+        {
+          "consecutivocum": "11",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "cantidadcum": "8",
+          "descripcioncomercial": "ESTUCHE POR 8 AMPOULEPACK EN PEBD"
+        },
+        {
+          "consecutivocum": "12",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "cantidadcum": "16",
+          "descripcioncomercial": "ESTUCHE POR 16 AMPOULEPACK EN PEBD"
+        },
+        {
+          "consecutivocum": "13",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "cantidadcum": "24",
+          "descripcioncomercial": "ESTUCHE POR 24 AMPOULEPACK EN PEBD"
+        },
+        {
+          "consecutivocum": "14",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "cantidadcum": "40",
+          "descripcioncomercial": "ESTUCHE POR 40 AMPOULEPACK EN PEBD"
+        },
+        {
+          "consecutivocum": "15",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "cantidadcum": "8",
+          "descripcioncomercial": "USO INSTITUCIONAL: CAJA PORSIN DATO8SIN DATOAMPOULEPACK DE POLIETILENO DE BAJA DENSIDAD POR 5 ML"
+        }
+      ]
+    }
+  ],
+  "registros_temporal_no_comercial_sin_cum": [
+    {
+      "expediente": "20138452",
+      "registro": "2019M-0018929",
+      "producto": "VIE, inyectable 500 mg/5 mL",
+      "pagina": 72,
+      "estado": "Temporalmente no comercializado, vigente (listado diciembre); consulta directa CUM sin filas; no contar como CUM"
+    },
+    {
+      "expediente": "20138453",
+      "registro": "2019M-0019265",
+      "producto": "VIE, tabletas 500 mg",
+      "pagina": 72,
+      "estado": "Temporalmente no comercializado, vigente (listado diciembre); consulta directa CUM sin filas; no contar como CUM"
+    },
+    {
+      "expediente": "20187927",
+      "registro": "2022M-0020796",
+      "producto": "Megalabs inyectable",
+      "pagina": 87,
+      "estado": "Temporalmente no comercializado, vigente (listado diciembre); consulta directa CUM sin filas; no contar como CUM"
+    },
+    {
+      "expediente": "20198134",
+      "registro": "2021M-0020489",
+      "producto": "Clintranex tabletas 500 mg",
+      "pagina": 92,
+      "estado": "Temporalmente no comercializado, vigente (listado diciembre); consulta directa CUM sin filas; no contar como CUM"
+    },
+    {
+      "expediente": "20232276",
+      "registro": "2025M-0021955",
+      "producto": "Caplin inyectable 100 mg/mL",
+      "pagina": 102,
+      "estado": "Temporalmente no comercializado, vigente (listado diciembre); consulta directa CUM sin filas; no contar como CUM"
+    }
+  ],
+  "advertencia": "No demuestra stock ni indicaciones autorizadas. No se identificó ampolla 1 g/10 mL entre los CUM consultados; la dosis 1 g de guías no equivale a esa presentación. ZOCILED no conciliado. TRANEXMED concesión abril 2025 localizada en índice, enlace PDF devuelve 404; inserto no verificado."
+}

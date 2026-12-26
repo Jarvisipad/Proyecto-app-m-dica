@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "fecha": "2026-12-26",
+  "base": "416baa830fc1fef30df3c7e964f2896eb2d09d77",
+  "scope": "documental parcial",
+  "rutas": [
+    {
+      "area": "Urgencias",
+      "grupo": "Trauma",
+      "tema": "Politrauma y evaluación inicial",
+      "estado": "parcial",
+      "mencion": true
+    },
+    {
+      "area": "Urgencias",
+      "grupo": "Trauma",
+      "tema": "Abdomen",
+      "estado": "parcial",
+      "mencion": true
+    },
+    {
+      "area": "Urgencias",
+      "grupo": "Digestivo y urinario",
+      "tema": "Hemorragia digestiva",
+      "estado": "parcial",
+      "mencion": false
+    },
+    {
+      "area": "Urgencias",
+      "grupo": "Ginecoobstetricia",
+      "tema": "Hemorragia posparto",
+      "estado": "parcial",
+      "mencion": true
+    },
+    {
+      "area": "Urgencias",
+      "grupo": "Protocolos adicionales",
+      "tema": "Sangrado digestivo alto",
+      "estado": "parcial",
+      "mencion": false
+    }
+  ],
+  "pruebas": [
+    {
+      "prueba": "CUM",
+      "resultado": "82 llaves únicas; 70 activos,12 inactivos; 17 muestras activas; 25 IV y 45 oral activos",
+      "estado": "PASS documental"
+    },
+    {
+      "prueba": "falso positivo",
+      "resultado": "SERTRANEX excluido por principio activo sertralina",
+      "estado": "PASS documental"
+    },
+    {
+      "prueba": "concentración",
+      "resultado": "ZOCILED null; 500/5=100,1000/100=10; no cálculo de otros productos",
+      "estado": "PASS documental"
+    },
+    {
+      "prueba": "rutas",
+      "resultado": "Cinco tuplas distintas; 3 mención candidata y 2 contraste sin TXA; texto actual revisado",
+      "estado": "PASS documental"
+    },
+    {
+      "prueba": "edición",
+      "resultado": "Solo documentos, no tratamiento, publicación ni aprobación",
+      "estado": "PASS documental"
+    }
+  ],
+  "hallazgos": [
+    "TXA-01",
+    "TXA-02",
+    "TXA-03",
+    "TXA-04",
+    "TXA-05",
+    "TXA-06",
+    "TXA-07",
+    "TXA-08"
+  ],
+  "insertos_finales_verificados": 0,
+  "rutas_completas": 0
+}
