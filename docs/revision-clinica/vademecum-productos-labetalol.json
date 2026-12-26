@@ -1,0 +1,415 @@
+{
+  "version": 1,
+  "consulta": "2026-12-26",
+  "alcance": "Identidad y conciliación regulatoria documental, no disponibilidad IPS ni pauta aprobada",
+  "fuente_CUM": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+  "metodo": "ATC C07AG01 y búsqueda textual LABETAL, expansión por cinco expedientes; 19 filas, 15 CUM únicos",
+  "hash_raw_sha256": "383171497541dde6daeb1f99abf26a8726f667fa3e0cb2e52806a55921c1f2b9",
+  "fuente_registro": {
+    "url": "https://www.invima.gov.co/biblioteca/download/146366",
+    "periodo": "octubre 2026, generado 2026-11-03"
+  },
+  "listas_negativas": [
+    "https://www.invima.gov.co/biblioteca/download/146368",
+    "https://www.invima.gov.co/biblioteca/download/146371"
+  ],
+  "suministro": {
+    "url": "https://www.invima.gov.co/biblioteca/download/146334",
+    "pagina": 82,
+    "fila": 201,
+    "fecha_ultimo_estado": "2026-06-30",
+    "estado": "No desabastecido",
+    "limite": "No stock actual IPS"
+  },
+  "expedientes": [
+    {
+      "expediente": "20004699",
+      "producto": "TRANDATE® LABETALOL CLORHIDRATO 100 MG SOLUCION INYECTABLE",
+      "titular": "KERN PHARMA S.L",
+      "registro": "INVIMA 2019M-0009954-R1",
+      "estado_CUM": "Vigente",
+      "estado_listado_octubre": "Vigente",
+      "pagina_listado_octubre": 138,
+      "concentracion_nominal_mg_ml": 5,
+      "contenido_nominal_mg_vial": 100,
+      "volumen_nominal_ml": 20,
+      "insertos_colombianos_verificados": false,
+      "cum": [
+        {
+          "id": "20004699-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "descripcion": "CAJA CONTENIENDO 5 AMPOLLAS EN VIDRIO TIPO I CON 20 ML DE SOLUCION INYECTABLE C/U",
+          "cantidadcum": "5",
+          "componente": "LABETALOL CLORHIDRATO",
+          "cantidad": "100",
+          "unidad": "mg",
+          "referencia": "AMPOLLA 20 ML",
+          "via": "INTRAVENOSA",
+          "roles": [
+            [
+              "CALIER FARMACEUTICA DE COLOMBIA S.A",
+              "IMPORTADOR"
+            ],
+            [
+              "KERN PHARMA S.L",
+              "FABRICANTE"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "expediente": "20068280",
+      "producto": "PRESEQUIL",
+      "titular": "LABORATORIOS BLASKOV SAS",
+      "registro": "INVIMA 2014M-0015322",
+      "estado_CUM": "Vigente",
+      "estado_listado_octubre": "Vigente",
+      "pagina_listado_octubre": 203,
+      "concentracion_nominal_mg_ml": 5,
+      "contenido_nominal_mg_vial": 100,
+      "volumen_nominal_ml": 20,
+      "insertos_colombianos_verificados": false,
+      "cum": [
+        {
+          "id": "20068280-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "descripcion": "CAJA PLEGADIZA CON UN VIAL DE VIDRIO TRANSPARENTE TIPO I POR 20ML",
+          "cantidadcum": "1",
+          "componente": "LABETALOL CLORHIDRATO",
+          "cantidad": "5",
+          "unidad": "mg",
+          "referencia": "ML",
+          "via": "INTRAVENOSA",
+          "roles": [
+            [
+              "SANIGGI S.A.S.",
+              "FABRICANTE"
+            ]
+          ]
+        },
+        {
+          "id": "20068280-2",
+          "estado": "Activo",
+          "muestra": "Si",
+          "descripcion": "MUESTRA MÉDICA: CAJA PLEGADIZA CON UN VIAL DE VIDRIO TRANSPARENTE TIPO I POR 20ML",
+          "cantidadcum": "1",
+          "componente": "LABETALOL CLORHIDRATO",
+          "cantidad": "5",
+          "unidad": "mg",
+          "referencia": "ML",
+          "via": "INTRAVENOSA",
+          "roles": [
+            [
+              "SANIGGI S.A.S.",
+              "FABRICANTE"
+            ]
+          ]
+        },
+        {
+          "id": "20068280-3",
+          "estado": "Activo",
+          "muestra": "No",
+          "descripcion": "USO INSTITUCIONAL: CAJA PLEGADIZA CON UN VIAL DE VIDRIO TRANSPARENTE TIPO I POR 20ML",
+          "cantidadcum": "1",
+          "componente": "LABETALOL CLORHIDRATO",
+          "cantidad": "5",
+          "unidad": "mg",
+          "referencia": "ML",
+          "via": "INTRAVENOSA",
+          "roles": [
+            [
+              "SANIGGI S.A.S.",
+              "FABRICANTE"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "expediente": "20087030",
+      "producto": "LABETALOL CLORHIDRATO 100MG / 20MLSOLUCION INYECTABLE",
+      "titular": "LABORATORIOS RYAN DE COLOMBIA S.A.S",
+      "registro": "INVIMA 2021M-0016610-R1",
+      "estado_CUM": "Vigente",
+      "estado_listado_octubre": "Vigente",
+      "pagina_listado_octubre": 220,
+      "concentracion_nominal_mg_ml": 5,
+      "contenido_nominal_mg_vial": 100,
+      "volumen_nominal_ml": 20,
+      "insertos_colombianos_verificados": false,
+      "cum": [
+        {
+          "id": "20087030-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "descripcion": "CAJA POR 1 VIAL BLANCO DE VIDRIO TIPO I DE 20 ML PIROGRABADO EN ROJO CON FLIP OFF DE COLOR ROJO.",
+          "cantidadcum": "1",
+          "componente": "LABETALOL CLORHIDRATO",
+          "cantidad": "100",
+          "unidad": "mg",
+          "referencia": "20 ML DE SOLUCIÓN INYECTABLE.",
+          "via": "INTRAVENOSA",
+          "roles": [
+            [
+              "LABORATORIOS RYAN DE COLOMBIA S.A.S",
+              "FABRICANTE"
+            ]
+          ]
+        },
+        {
+          "id": "20087030-2",
+          "estado": "Activo",
+          "muestra": "No",
+          "descripcion": "CAJA POR 10 VIALES BLANCOS DE VIDRIO TIPO I DE 20 ML PIROGRABADO EN ROJO CON FLIP OFF DE COLOR ROJO.",
+          "cantidadcum": "10",
+          "componente": "LABETALOL CLORHIDRATO",
+          "cantidad": "100",
+          "unidad": "mg",
+          "referencia": "20 ML DE SOLUCIÓN INYECTABLE.",
+          "via": "INTRAVENOSA",
+          "roles": [
+            [
+              "LABORATORIOS RYAN DE COLOMBIA S.A.S",
+              "FABRICANTE"
+            ]
+          ]
+        },
+        {
+          "id": "20087030-3",
+          "estado": "Activo",
+          "muestra": "No",
+          "descripcion": "CAJA POR 25 VIALES BLANCOS DE VIDRIO TIPO I DE 20 ML PIROGRABADO EN ROJO CON FLIP OFF DE COLOR ROJO.",
+          "cantidadcum": "25",
+          "componente": "LABETALOL CLORHIDRATO",
+          "cantidad": "100",
+          "unidad": "mg",
+          "referencia": "20 ML DE SOLUCIÓN INYECTABLE.",
+          "via": "INTRAVENOSA",
+          "roles": [
+            [
+              "LABORATORIOS RYAN DE COLOMBIA S.A.S",
+              "FABRICANTE"
+            ]
+          ]
+        },
+        {
+          "id": "20087030-4",
+          "estado": "Activo",
+          "muestra": "No",
+          "descripcion": "CAJA POR 50 VIALES BLANCOS DE VIDRIO TIPO I DE 20 ML PIROGRABADO EN ROJO CON FLIP OFF DE COLOR ROJO.",
+          "cantidadcum": "50",
+          "componente": "LABETALOL CLORHIDRATO",
+          "cantidad": "100",
+          "unidad": "mg",
+          "referencia": "20 ML DE SOLUCIÓN INYECTABLE.",
+          "via": "INTRAVENOSA",
+          "roles": [
+            [
+              "LABORATORIOS RYAN DE COLOMBIA S.A.S",
+              "FABRICANTE"
+            ]
+          ]
+        },
+        {
+          "id": "20087030-5",
+          "estado": "Activo",
+          "muestra": "No",
+          "descripcion": "CAJA POR 1 VIAL DE VIDRIO TIPO I POR 20 ML CON ETIQUETA AUTOADHESIVA",
+          "cantidadcum": "1",
+          "componente": "LABETALOL CLORHIDRATO",
+          "cantidad": "100",
+          "unidad": "mg",
+          "referencia": "20 ML DE SOLUCIÓN INYECTABLE.",
+          "via": "INTRAVENOSA",
+          "roles": [
+            [
+              "LABORATORIOS RYAN DE COLOMBIA S.A.S",
+              "FABRICANTE"
+            ]
+          ]
+        },
+        {
+          "id": "20087030-6",
+          "estado": "Activo",
+          "muestra": "No",
+          "descripcion": "CAJA POR 10 VIALES DE VIDRIO TIPO I POR 20 ML CON ETIQUETA AUTOADHESIVA",
+          "cantidadcum": "10",
+          "componente": "LABETALOL CLORHIDRATO",
+          "cantidad": "100",
+          "unidad": "mg",
+          "referencia": "20 ML DE SOLUCIÓN INYECTABLE.",
+          "via": "INTRAVENOSA",
+          "roles": [
+            [
+              "LABORATORIOS RYAN DE COLOMBIA S.A.S",
+              "FABRICANTE"
+            ]
+          ]
+        },
+        {
+          "id": "20087030-7",
+          "estado": "Activo",
+          "muestra": "No",
+          "descripcion": "CAJA POR 25 VIALES DE VIDRIO TIPO I POR 20 ML CON ETIQUETA AUTOADHESIVA",
+          "cantidadcum": "25",
+          "componente": "LABETALOL CLORHIDRATO",
+          "cantidad": "100",
+          "unidad": "mg",
+          "referencia": "20 ML DE SOLUCIÓN INYECTABLE.",
+          "via": "INTRAVENOSA",
+          "roles": [
+            [
+              "LABORATORIOS RYAN DE COLOMBIA S.A.S",
+              "FABRICANTE"
+            ]
+          ]
+        },
+        {
+          "id": "20087030-8",
+          "estado": "Activo",
+          "muestra": "No",
+          "descripcion": "CAJA POR 50 VIALES DE VIDRIO TIPO I POR 20 ML CON ETIQUETA AUTOADHESIVA",
+          "cantidadcum": "50",
+          "componente": "LABETALOL CLORHIDRATO",
+          "cantidad": "100",
+          "unidad": "mg",
+          "referencia": "20 ML DE SOLUCIÓN INYECTABLE.",
+          "via": "INTRAVENOSA",
+          "roles": [
+            [
+              "LABORATORIOS RYAN DE COLOMBIA S.A.S",
+              "FABRICANTE"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "expediente": "20090031",
+      "producto": "DUOBLOQ 100 MG / 20 ML",
+      "titular": "LIMINAL THERAPEUTICS S.A.S.",
+      "registro": "INVIMA 2021M-0016765-R1",
+      "estado_CUM": "Vigente",
+      "estado_listado_octubre": "Vigente",
+      "pagina_listado_octubre": 223,
+      "concentracion_nominal_mg_ml": 5,
+      "contenido_nominal_mg_vial": 100,
+      "volumen_nominal_ml": 20,
+      "insertos_colombianos_verificados": false,
+      "cum": [
+        {
+          "id": "20090031-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "descripcion": "CAJA PLEGADIZA POR 4 VIALES EN VIDRIO TIPO I DE COLOR BLANCO POR 20 ML DE SOLUCIÓN INYECTABLE CADA UNO CON AGRAFE POR 20 MM. TAPÓN EN BROMOBUTILO. TAPA TIPO FLIPP OFF CON SELLO DE COLOR ROJO.",
+          "cantidadcum": "4",
+          "componente": "LABETALOL CLORHIDRATO (HCL)",
+          "cantidad": "5",
+          "unidad": "mg",
+          "referencia": "CADA ML DE SOLUCIÓN INYECTABLE",
+          "via": "INTRAVENOSA",
+          "roles": [
+            [
+              "ADS PHARMA S.A.S.",
+              "FABRICANTE"
+            ],
+            [
+              "VIDRIO TECNICO DE COLOMBIA S.A. VITECO S.A. VITECO",
+              "FABRICANTE"
+            ]
+          ]
+        },
+        {
+          "id": "20090031-2",
+          "estado": "Activo",
+          "muestra": "No",
+          "descripcion": "CAJA PLEGADIZA POR 8 VIALES EN VIDRIO TIPO I DE COLOR BLANCO POR 20 ML DE SOLUCIÓN INYECTABLE CADA UNO CON AGRAFE POR 20 MM. TAPÓN EN BROMOBUTILO. TAPA TIPO FLIPP OFF CON SELLO DE COLOR ROJO.",
+          "cantidadcum": "8",
+          "componente": "LABETALOL CLORHIDRATO (HCL)",
+          "cantidad": "5",
+          "unidad": "mg",
+          "referencia": "CADA ML DE SOLUCIÓN INYECTABLE",
+          "via": "INTRAVENOSA",
+          "roles": [
+            [
+              "ADS PHARMA S.A.S.",
+              "FABRICANTE"
+            ],
+            [
+              "VIDRIO TECNICO DE COLOMBIA S.A. VITECO S.A. VITECO",
+              "FABRICANTE"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "expediente": "20104881",
+      "producto": "DIBLOREC",
+      "titular": "MEDYSEH LTDA.",
+      "registro": "INVIMA 2016M-0017141",
+      "estado_CUM": "Vigente",
+      "estado_listado_octubre": "Vigente",
+      "pagina_listado_octubre": 241,
+      "concentracion_nominal_mg_ml": 5,
+      "contenido_nominal_mg_vial": 100,
+      "volumen_nominal_ml": 20,
+      "insertos_colombianos_verificados": false,
+      "cum": [
+        {
+          "id": "20104881-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "descripcion": "CAJA POR UN VIAL DE VIDRIO TIPO I TRANSPARENTE POR 20ML. CON TAPÓN DE CAUCHO DE BROMOBUTILO. AGRAFE DE ALUMINIO Y FLIP OFF VERDE",
+          "cantidadcum": "1",
+          "componente": "LABETALOL CLORHIDRATO",
+          "cantidad": "5",
+          "unidad": "mg",
+          "referencia": "1 ML",
+          "via": "INTRAVENOSA",
+          "roles": [
+            [
+              "ADS PHARMA S.A.S.",
+              "FABRICANTE"
+            ],
+            [
+              "LABORATORIOS RYAN DE COLOMBIA S.A.S",
+              "FABRICANTE"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "observaciones": {
+    "ADS_DIBLOREC": {
+      "url": "https://www.adspharma.co/productos/?id=diblorec",
+      "registro_catalogo": "INVIMA 2011M-0011837",
+      "registro_CUM_actual": "INVIMA 2016M-0017141",
+      "resultado_busqueda_registro_catalogo": "0 filas CUM, sin coincidencia en listados revisados; no prueba cancelación",
+      "discrepancia": "No atribuir ficha o catálogo antiguo a expediente vigente"
+    },
+    "TRANDATE_Espana": {
+      "url": "https://cima.aemps.es/cima/dochtml/ft/55318/FT_55318.html",
+      "registro_extranjero": "55318",
+      "titular": "Kern Pharma S.L.",
+      "limite": "Misma identidad nominal y titular; autorización extranjera, no inserto colombiano"
+    }
+  },
+  "control": {
+    "filas": 19,
+    "expedientes": 5,
+    "cum_unicos": 15,
+    "activos": 15,
+    "muestras_activas": 1,
+    "no_muestras_activas": 14,
+    "oral_en_CUM": 0,
+    "registros_concordantes": 5,
+    "insertos_colombianos_verificados": 0,
+    "rutas_cerradas": 0,
+    "pruebas": "agrupación, campos por CUM, concentración nominal, volumen aritmético y suma: PASS; no prueba en navegador o iPad"
+  }
+}
