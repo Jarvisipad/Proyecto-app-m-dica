@@ -109,10 +109,18 @@ for(const t of ['Todos','Ficha terapeutica parcial','Borrador cardiovascular','E
 const exportBtn=document.createElement('button');exportBtn.textContent='Exportar inventario de revision (CSV)';audit.append(exportBtn);
 exportBtn.onclick=()=>{const rows=[['Area','Grupo','Tema','Estado','Aprobacion'],...integralRows.map(r=>[r.area,r.group,r.name,coverage(r),'No aprobado'])];const csv=rows.map(r=>r.map(x=>'"'+x.replaceAll('"','""')+'"').join(',')).join('\r\n');const url=URL.createObjectURL(new Blob(['\ufeff',csv],{type:'text/csv;charset=utf-8'}));const a=document.createElement('a');a.href=url;a.download='inventario_revision_clinica.csv';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);};
 /* REVIEW_MATRIX_START */
-function reviewMatrixRows(routes,notes,classify){
- const cols=['Area','Grupo','Tema','Estado','Aprobacion','Código de borrador','Origen de ficha específica','Campos basicos ausentes en ficha','URL HTTP(S) distintas en ficha','Referencias de ficha (no verificadas)','Revisor','Fecha revisión','Aplicabilidad y población','Evaluación / diagnóstico / paraclínicos','Decisión y manejo (incl. dosis y vía)','Contraindicaciones / monitorización / remisión','Fuentes vigentes y aplicabilidad Colombia','Dictamen','Observaciones'];
+function reviewMatrixRows(routes,notes,classify,cardiovascularDrafts={}){
+ const cols=['Area','Grupo','Tema','Estado','Aprobacion','Código de borrador','Origen de ficha específica','Campos basicos ausentes en ficha','URL HTTP(S) distintas en ficha','Referencias de ficha (no verificadas)','Revisor','Fecha revisión','Aplicabilidad y población','Evaluación / diagnóstico / paraclínicos','Decisión y manejo (incl. dosis y vía)','Contraindicaciones / monitorización / remisión','Fuentes vigentes y aplicabilidad Colombia','Dictamen','Observaciones','Campos de ficha con señales de borrador','Secciones cardiovasculares con señales de borrador','Dependencias exclusivamente IPS (registro manual)','Control documental preliminar'];
  const required=[['scope','Alcance'],['assessment','Evaluación inicial'],['decision','Decisión'],['therapy','Tratamiento'],['follow','Seguimiento y remisión']];
  const present=value=>typeof value==='string'&&value.trim().length>0;
+ // Señales editoriales conservadoras; no interpretar resultados pendientes de un paciente como una carencia del algoritmo.
+ const unfinished=value=>{
+  if(!present(value))return false;
+  const s=value.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim();
+  return /^(?:pendientes?|por completar|por definir|sin verificar|sin contenido|no aplica|n\/a|tbd|todo|xxx|\.{3}|[-–—]+)\s*[:.!]?$/.test(s)||
+   /\bpendientes?\s+(?:de\s+)?(?:anexar|agregar|completar|definir|cotej(?:o|ar)|verific(?:acion|ar)|revis(?:ion|ar)|valid(?:acion|ar)|certific(?:acion|ar)|adaptacion|confirm(?:acion|ar)|comprobar|documentar|incorporar|actualizar|especificar|conciliar|correccion|evidencia|dosis)\b/.test(s)||
+   /\b(?:por (?:completar|cotejar|verificar|validar|definir|documentar)|no se ha(?:n)? (?:validado|verificado|cotejado|documentado)|sin (?:verificar|contenido especifico)|aun no (?:verificado|validado|documentado))\b/.test(s);
+ };
  const repeats=new Map();
  for(const r of routes)repeats.set(r.name,(repeats.get(r.name)||0)+1);
  return [cols,...routes.map(r=>{
@@ -132,8 +140,15 @@ function reviewMatrixRows(routes,notes,classify){
   }
   const missing=note?required.filter(([key])=>!present(note[key])).map(([,label])=>label):required.map(([,label])=>label);
   if(!urls.size)missing.push('Referencias con URL');
+  const flagged=note?required.filter(([key])=>unfinished(note[key])).map(([,label])=>label):[];
+  const cv=Object.hasOwn(cardiovascularDrafts,r.draft)?cardiovascularDrafts[r.draft]:null;
+  const cvExact=cv&&cv.name===r.name&&Array.isArray(cv.sections);
+  const cvFlags=cvExact?cv.sections.filter(s=>Array.isArray(s)&&unfinished(s[1])).map(s=>String(s[0])):[];
+  const preliminary=missing.length||flagged.length||cvFlags.length?'Incompleto: revisar faltantes y señales editoriales':
+   repeats.get(r.name)>1?'Sin cierre: ficha compartida, comprobar aplicabilidad por área':
+   'Sin cierre: revisar contenido, evidencia, medicamentos, navegación y validación clínica';
   const origin=note?(repeats.get(r.name)>1?'Compartida por nombre; revisar aplicabilidad en esta área':'Ficha específica del tema'):'Sin ficha específica; revisar estructura u otros borradores si existen';
-  return [r.area,r.group,r.name,classify(r),'No aprobado',r.draft||'',origin,missing.join(' | ')||'Ninguno por presencia; calidad pendiente',String(urls.size),refs.join('\n'),...Array(9).fill('')];
+  return [r.area,r.group,r.name,classify(r),'No aprobado',r.draft||'',origin,missing.join(' | ')||'Ninguno por presencia; calidad pendiente',String(urls.size),refs.join('\n'),...Array(9).fill(''),flagged.join(' | '),cvFlags.join(' | '),'',preliminary];
  })];
 }
 function reviewMatrixCsv(rows){
@@ -142,9 +157,9 @@ function reviewMatrixCsv(rows){
 }
 /* REVIEW_MATRIX_END */
 const reviewMatrixBtn=document.createElement('button');reviewMatrixBtn.type='button';reviewMatrixBtn.textContent='Exportar matriz para revisión clínica (CSV)';audit.append(reviewMatrixBtn);
-const reviewMatrixHint=document.createElement('p');reviewMatrixHint.textContent='Incluye todas las entradas por área y grupo, presencia de campos y referencias de la ficha específica, más columnas vacías para tu revisión. No comprueba la vigencia de las fuentes ni aprueba protocolos. No incluyas datos de pacientes.';audit.append(reviewMatrixHint);
+const reviewMatrixHint=document.createElement('p');reviewMatrixHint.textContent='Incluye todas las entradas por área y grupo, faltantes y señales textuales de contenido por completar en fichas y borradores cardiovasculares. Registra los pendientes exclusivamente de la IPS en su columna separada. Este control preliminar no verifica calidad, fuentes, medicamentos ni navegación, y nunca certifica un algoritmo completo o aprobado. No incluyas datos de pacientes.';audit.append(reviewMatrixHint);
 reviewMatrixBtn.onclick=()=>{
- const csv=reviewMatrixCsv(reviewMatrixRows(integralRows,clinicalNotes,coverage));
+ const csv=reviewMatrixCsv(reviewMatrixRows(integralRows,clinicalNotes,coverage,cvDrafts));
  const url=URL.createObjectURL(new Blob(['\ufeff',csv],{type:'text/csv;charset=utf-8'}));
  const a=document.createElement('a');a.href=url;a.download='matriz_revision_clinica.csv';a.click();
  setTimeout(()=>URL.revokeObjectURL(url),1000);
