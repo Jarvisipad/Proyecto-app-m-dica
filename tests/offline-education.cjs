@@ -31,7 +31,7 @@ const fixture={
   const source=release===0?old:root;
   if(!Object.hasOwn(files,name)||(failAsset&&name==='offline-education.js')){res.writeHead(404).end('missing');return;}
   let body=fs.readFileSync(path.join(source,name));
-  if(release===2&&name==='sw.js')body=Buffer.from(body.toString().replace('69-control-editorial-matriz','70-fixture'));
+  if(release===2&&name==='sw.js')body=Buffer.from(body.toString().replace('70-contexto-ruta','71-fixture'));
   if(release===2&&name==='index.html')body=Buffer.from(body.toString().replace('<body>','<body data-fixture-release="2">'));
   res.writeHead(200,{'Content-Type':files[name],'Cache-Control':'no-store'}).end(body);
  });
@@ -198,11 +198,12 @@ const fixture={
       assert.equal(await button.count(),1,'the care setting must be part of the accessible name');
       assert.equal(await button.textContent(),label,'same setting is visible before opening');
       const row=button.locator('..');
-      assert.equal(await row.getByText('Ficha educativa disponible',{exact:true}).count(),1);
-      if(condition==='Dengue'&&area==='Salud territorial'){
+      assert.equal(await row.getByText('Sin ficha asignada a este ámbito',{exact:true}).count(),1);
+      {
         await button.click();
-        await page.locator('#offlineDetail').getByRole('heading',{name:'Dengue',exact:true}).waitFor();
-        await page.locator('#offlineDetail').getByText(/^Salud territorial \/ /).waitFor();
+        await page.locator('#offlineDetail').getByRole('heading',{name:condition,exact:true}).waitFor();
+        await page.locator('#offlineDetail').getByText(new RegExp('^'+area+' / ')).waitFor();
+        assert.equal(await page.locator('#offlineDetail').getByText('Tratamiento · borrador',{exact:true}).count(),0);
       }
     }
   }

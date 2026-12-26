@@ -3,6 +3,8 @@ const fs=require('node:fs');
 const path=require('node:path');
 const vm=require('node:vm');
 const dir=path.join(__dirname,'..');
+const html=fs.readFileSync(path.join(dir,'index.html'),'utf8');
+const helpers=html.slice(html.indexOf('function sharedRoute57('),html.indexOf('function reviewMatrixRows('));
 class Element{
   constructor(tag){this.tagName=tag;this.children=[];this.dataset={};this.style={};this.events={};this.attrs={};this.hidden=true;this.value='';this.text='';}
   append(...items){this.children.push(...items);}
@@ -32,7 +34,7 @@ const context={document:{getElementById:by,createElement:tag=>new Element(tag)},
  setTimeout:()=>1,clearTimeout:()=>{},URL,clinicalNotes:records,integralRows:rows,
  search44:()=>rows,normIntegral:x=>x};
 by('offlineCacheStatus').dataset.ready='true';
-vm.runInNewContext(fs.readFileSync(path.join(dir,'offline-education.js'),'utf8'),context);
+vm.runInNewContext(helpers+fs.readFileSync(path.join(dir,'offline-education.js'),'utf8'),context);
 by('offlineOpen').fire('click');
 find(by('offlineList'),'button')[0].fire('click');
 const detail=by('offlineDetail');
@@ -50,6 +52,21 @@ assert.equal(links[0].fire('click'),true,'offline link must not navigate');
 assert.match(detail.textContent,/conexión/);
 navigator.onLine=true;
 assert.equal(links[0].fire('click'),false,'reconnected link can be opened manually');
+// Two routes with identical titles are exclusively an unassigned reference view.
+rows.push({name:'Ruta ficticia',area:'Otra área',group:'Pruebas'});
+records['Ruta ficticia'].therapy='TRATAMIENTO SINTÉTICO NO ASIGNADO';
+by('offlineSearch').fire('input');
+const duplicateButtons=find(by('offlineList'),'button');
+assert.equal(duplicateButtons.length,2);
+assert.match(by('offlineCount').textContent,/0 con ficha/);
+for(const b of duplicateButtons){
+ b.fire('click');
+ assert.match(detail.textContent,/Sin ficha asignada a este ámbito/);
+ assert.match(detail.textContent,/Referencias históricas por título/);
+ assert(!detail.textContent.includes('TRATAMIENTO SINTÉTICO NO ASIGNADO'));
+ assert(!detail.textContent.includes('Valoración ficticia'));
+ assert.equal(find(detail,'a').length,2);
+}
 by('offlineClose').fire('click');
 assert.equal(detail.children.length,0,'closing clears the detail');
 console.log('PASS: referencias visibles, URLs válidas, bloqueo sin conexión, apertura manual y cierre; DOM simulado.');

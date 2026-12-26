@@ -3,6 +3,7 @@ const fs=require('node:fs');
 const path=require('node:path');
 const vm=require('node:vm');
 const html=fs.readFileSync(path.join(__dirname,'../index.html'),'utf8');
+const helpers=html.slice(html.indexOf('function sharedRoute57('),html.indexOf('function reviewMatrixRows('));
 const noteStart=html.indexOf("Object.assign(clinicalNotes,{'Sepsis':");
 const noteEnd=html.indexOf('function sepsis21(',noteStart);
 const start=html.indexOf('const aliases56='),end=html.indexOf("pharmSelect56.addEventListener('change',drawPharmRefs56)",start);
@@ -26,7 +27,7 @@ const ctx={clinicalNotes:{},pharmRefs56:results,pharmSelect56:select,drugs:{
  source55:(root,label,url)=>mk('li',label+' — '+url,root),
  mk52:(label,callback)=>{const el=mk('button',label);el.callback=callback;return el;},showIntegral:row=>{ctx.opened=row;}
 };
-vm.runInNewContext(html.slice(noteStart,noteEnd)+html.slice(start,end),ctx);
+vm.runInNewContext(helpers+html.slice(noteStart,noteEnd)+html.slice(start,end),ctx);
 ctx.clinicalNotes['Prueba ficticia']={therapy:'Paracetamol; solución de cloruro de sodio. No se indica metformina. Ringer-lactato.',sources:[['Fuente ficticia','https://example.invalid/a']]};
 const cases=(id)=>{select.value=id;ctx.drawPharmRefs56();return results.children.filter(c=>c.tag==='details');};
 assert.deepEqual(cases('adr').map(c=>c.text),['Cardiovascular ficticio'],'Adrenalina must not include the norepinephrine-only Sepsis extract');
@@ -37,6 +38,11 @@ nor[0].children.find(c=>c.tag==='button').callback();assert.equal(ctx.opened.nam
 for(const id of ['par','ins','sal','ring','met'])assert.deepEqual(cases(id).map(c=>c.text),['Prueba ficticia'],id+' preserves literal aliases and mention context');
 assert.match(results.textContent,/No se indica metformina/);
 assert.match(results.textContent,/no prescripciones/i);
+ctx.integralRows.push({name:'Prueba ficticia',area:'Otro ámbito',group:'Pruebas',draft:'x'});
+assert.deepEqual(cases('par').map(c=>c.text),[],'omit unassigned legacy therapy');
+assert.deepEqual(cases('ins').map(c=>c.text),[],'omit unassigned 4.5 references from treatment index');
+assert.deepEqual(cases('nor').map(c=>c.text),['Sepsis'],'preserve unrelated unique note');
+ctx.integralRows.pop();
 const m=ctx.matchesPharm56;
 assert.equal(m('Noradrenalina y norepinefrina.','Adrenalina'),false);
 assert.equal(m('NORADRENALINA.','Noradrenalina'),true);

@@ -100,7 +100,7 @@ for(const [id,p] of Object.entries(protocolCatalog)){
  if(!integralRows.some(r=>r.name===p.name)) integralRows.push({area:'Urgencias',group:cvDrafts[id]?'Cardiovascular':'Protocolos adicionales',name:p.name,draft:id});
  else for(const r of integralRows.filter(r=>r.name===p.name)) if(!r.draft)r.draft=id;
 }
-function coverage(r){return clinicalNotes[r.name]?'Ficha terapeutica parcial':cvDrafts[r.draft]?'Borrador cardiovascular':r.draft?'Estructura vinculada':'Sin contenido especifico';}
+function coverage(r){if(sharedRoute57(integralRows,r))return 'Sin contenido especifico';return clinicalNotes[r.name]?'Ficha terapeutica parcial':cvDrafts[r.draft]?'Borrador cardiovascular':r.draft?'Estructura vinculada':'Sin contenido especifico';}
 const audit=document.createElement('section');audit.id='coverageAudit';
 const title=document.createElement('h3');title.textContent='Auditoria integral de contenidos';audit.append(title);
 const summary=document.createElement('p');audit.append(summary);
@@ -109,8 +109,16 @@ for(const t of ['Todos','Ficha terapeutica parcial','Borrador cardiovascular','E
 const exportBtn=document.createElement('button');exportBtn.textContent='Exportar inventario de revision (CSV)';audit.append(exportBtn);
 exportBtn.onclick=()=>{const rows=[['Area','Grupo','Tema','Estado','Aprobacion'],...integralRows.map(r=>[r.area,r.group,r.name,coverage(r),'No aprobado'])];const csv=rows.map(r=>r.map(x=>'"'+x.replaceAll('"','""')+'"').join(',')).join('\r\n');const url=URL.createObjectURL(new Blob(['\ufeff',csv],{type:'text/csv;charset=utf-8'}));const a=document.createElement('a');a.href=url;a.download='inventario_revision_clinica.csv';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);};
 /* REVIEW_MATRIX_START */
+// A legacy note keyed only by title is not evidence of applicability to any exact setting.
+// Keep the original data intact for editorial reconciliation; no inferred assignment.
+function sharedRoute57(routes,r){
+ return routes.some(other=>other.name===r.name&&(other.area!==r.area||other.group!==r.group));
+}
+function scopedNote57(routes,notes,r){
+ return !sharedRoute57(routes,r)&&Object.hasOwn(notes,r.name)&&notes[r.name]&&typeof notes[r.name]==='object'?notes[r.name]:null;
+}
 function reviewMatrixRows(routes,notes,classify,cardiovascularDrafts={}){
- const cols=['Area','Grupo','Tema','Estado','Aprobacion','Código de borrador','Origen de ficha específica','Campos basicos ausentes en ficha','URL HTTP(S) distintas en ficha','Referencias de ficha (no verificadas)','Revisor','Fecha revisión','Aplicabilidad y población','Evaluación / diagnóstico / paraclínicos','Decisión y manejo (incl. dosis y vía)','Contraindicaciones / monitorización / remisión','Fuentes vigentes y aplicabilidad Colombia','Dictamen','Observaciones','Campos de ficha con señales de borrador','Secciones cardiovasculares con señales de borrador','Dependencias exclusivamente IPS (registro manual)','Control documental preliminar'];
+ const cols=['Area','Grupo','Tema','Estado','Aprobacion','Código de borrador','Origen de ficha específica','Campos basicos ausentes en ficha','URL HTTP(S) distintas en ficha','Referencias de ficha (no verificadas)','Revisor','Fecha revisión','Aplicabilidad y población','Evaluación / diagnóstico / paraclínicos','Decisión y manejo (incl. dosis y vía)','Contraindicaciones / monitorización / remisión','Fuentes vigentes y aplicabilidad Colombia','Dictamen','Observaciones','Campos de ficha con señales de borrador','Secciones cardiovasculares con señales de borrador','Dependencias exclusivamente IPS (registro manual)','Control documental preliminar','Referencias históricas por título (sin asignar al ámbito)'];
  const required=[['scope','Alcance'],['assessment','Evaluación inicial'],['decision','Decisión'],['therapy','Tratamiento'],['follow','Seguimiento y remisión']];
  const present=value=>typeof value==='string'&&value.trim().length>0;
  // Señales editoriales conservadoras; no interpretar resultados pendientes de un paciente como una carencia del algoritmo.
@@ -121,12 +129,11 @@ function reviewMatrixRows(routes,notes,classify,cardiovascularDrafts={}){
    /\bpendientes?\s+(?:de\s+)?(?:anexar|agregar|completar|definir|cotej(?:o|ar)|verific(?:acion|ar)|revis(?:ion|ar)|valid(?:acion|ar)|certific(?:acion|ar)|adaptacion|confirm(?:acion|ar)|comprobar|documentar|incorporar|actualizar|especificar|conciliar|correccion|evidencia|dosis)\b/.test(s)||
    /\b(?:por (?:completar|cotejar|verificar|validar|definir|documentar)|no se ha(?:n)? (?:validado|verificado|cotejado|documentado)|sin (?:verificar|contenido especifico)|aun no (?:verificado|validado|documentado))\b/.test(s);
  };
- const repeats=new Map();
- for(const r of routes)repeats.set(r.name,(repeats.get(r.name)||0)+1);
  return [cols,...routes.map(r=>{
-  const note=Object.hasOwn(notes,r.name)&&notes[r.name]&&typeof notes[r.name]==='object'?notes[r.name]:null;
+  const shared=sharedRoute57(routes,r),note=scopedNote57(routes,notes,r);
+  const historical=shared&&Object.hasOwn(notes,r.name)?notes[r.name]:null;
   const refs=[],urls=new Set();
-  if(note&&Array.isArray(note.sources))for(const item of note.sources){
+  if(Array.isArray((note||historical)?.sources))for(const item of (note||historical).sources){
    const label=Array.isArray(item)?item[0]:item;
    if(!present(label))continue;
    let link='';
@@ -139,16 +146,15 @@ function reviewMatrixRows(routes,notes,classify,cardiovascularDrafts={}){
    refs.push(label.trim()+(link?' — '+link:' — URL no disponible o no válida'));
   }
   const missing=note?required.filter(([key])=>!present(note[key])).map(([,label])=>label):required.map(([,label])=>label);
-  if(!urls.size)missing.push('Referencias con URL');
+  if(shared||!urls.size)missing.push('Referencias con URL');
   const flagged=note?required.filter(([key])=>unfinished(note[key])).map(([,label])=>label):[];
   const cv=Object.hasOwn(cardiovascularDrafts,r.draft)?cardiovascularDrafts[r.draft]:null;
-  const cvExact=cv&&cv.name===r.name&&Array.isArray(cv.sections);
+  const cvExact=!shared&&cv&&cv.name===r.name&&Array.isArray(cv.sections);
   const cvFlags=cvExact?cv.sections.filter(s=>Array.isArray(s)&&unfinished(s[1])).map(s=>String(s[0])):[];
-  const preliminary=missing.length||flagged.length||cvFlags.length?'Incompleto: revisar faltantes y señales editoriales':
-   repeats.get(r.name)>1?'Sin cierre: ficha compartida, comprobar aplicabilidad por área':
+  const preliminary=shared?'Incompleto: contenido histórico sin asignación al ámbito exacto':missing.length||flagged.length||cvFlags.length?'Incompleto: revisar faltantes y señales editoriales':
    'Sin cierre: revisar contenido, evidencia, medicamentos, navegación y validación clínica';
-  const origin=note?(repeats.get(r.name)>1?'Compartida por nombre; revisar aplicabilidad en esta área':'Ficha específica del tema'):'Sin ficha específica; revisar estructura u otros borradores si existen';
-  return [r.area,r.group,r.name,classify(r),'No aprobado',r.draft||'',origin,missing.join(' | ')||'Ninguno por presencia; calidad pendiente',String(urls.size),refs.join('\n'),...Array(9).fill(''),flagged.join(' | '),cvFlags.join(' | '),'',preliminary];
+  const origin=shared?'Sin ficha específica asignada; título compartido por varios ámbitos':note?'Ficha específica del tema':'Sin ficha específica; revisar estructura u otros borradores si existen';
+  return [r.area,r.group,r.name,shared?'Sin contenido especifico':classify(r),'No aprobado',r.draft||'',origin,missing.join(' | ')||'Ninguno por presencia; calidad pendiente',String(shared?0:urls.size),shared?'':refs.join('\n'),...Array(9).fill(''),flagged.join(' | '),cvFlags.join(' | '),'',preliminary,shared?refs.join('\n'):''];
  })];
 }
 function reviewMatrixCsv(rows){
@@ -157,7 +163,7 @@ function reviewMatrixCsv(rows){
 }
 /* REVIEW_MATRIX_END */
 const reviewMatrixBtn=document.createElement('button');reviewMatrixBtn.type='button';reviewMatrixBtn.textContent='Exportar matriz para revisión clínica (CSV)';audit.append(reviewMatrixBtn);
-const reviewMatrixHint=document.createElement('p');reviewMatrixHint.textContent='Incluye todas las entradas por área y grupo, faltantes y señales textuales de contenido por completar en fichas y borradores cardiovasculares. Registra los pendientes exclusivamente de la IPS en su columna separada. Este control preliminar no verifica calidad, fuentes, medicamentos ni navegación, y nunca certifica un algoritmo completo o aprobado. No incluyas datos de pacientes.';audit.append(reviewMatrixHint);
+const reviewMatrixHint=document.createElement('p');reviewMatrixHint.textContent='Incluye todas las entradas por área y grupo, faltantes y señales textuales de contenido por completar en fichas y borradores cardiovasculares. Las referencias históricas de títulos compartidos se exportan aparte; no cuentan como ficha específica del ámbito. Registra los pendientes exclusivamente de la IPS en su columna separada. Este control preliminar no verifica calidad, fuentes, medicamentos ni navegación, y nunca certifica un algoritmo completo o aprobado. No incluyas datos de pacientes.';audit.append(reviewMatrixHint);
 reviewMatrixBtn.onclick=()=>{
  const csv=reviewMatrixCsv(reviewMatrixRows(integralRows,clinicalNotes,coverage,cvDrafts));
  const url=URL.createObjectURL(new Blob(['\ufeff',csv],{type:'text/csv;charset=utf-8'}));
@@ -579,7 +585,26 @@ function stageOfCV55(title){
  if(/decisi[oó]n|ex[aá]men|prueba|diagn[oó]st/i.test(title))return 1;
  return 0;
 }
+// Shared-title entries deliberately do not mount legacy clinical panels, simulations,
+ // protocol shortcuts or treatment; the underlying historical drafts remain in the source.
+function renderSharedRoute57(r){
+ const root=$('intdetail'),box=el55('div',undefined,null,'ficha55');
+ box.append(mk52('Volver a resultados',()=>{tools52.forEach(x=>x.hidden=true);root.replaceChildren();($('intresults').hidden?home52:$('intresults')).scrollIntoView({block:'start'});}));
+ el55('h3',r.name,box);el55('p',r.area+' · '+r.group,box,'path55');
+ el55('aside','Sin ficha asignada a este ámbito. El contenido histórico con el mismo título no demuestra que corresponda a esta ruta. No usar para prescribir ni inferir manejo.',box);
+ const refs=step55(box,'Referencias históricas por título — sin asignar al ámbito',false);
+ el55('p','Bibliografía para revisión editorial; no demuestra aplicabilidad clínica a esta área y grupo. Los borradores originales permanecen intactos.',refs);
+ const list=el55('ul',undefined,refs),seen=new Set();
+ const note=Object.hasOwn(clinicalNotes,r.name)?clinicalNotes[r.name]:null;
+ for(const item of Array.isArray(note?.sources)?note.sources:[])if(Array.isArray(item))source55(list,item[0],item[1],seen);
+ const pharm=additions45[r.name],batch=batch46[r.name];
+ if(pharm)source55(list,'Ampliación 4.5: referencia histórica no asignada',pharm[1],seen);
+ if(batch)source55(list,batch[3]+' — referencia histórica no asignada',batch[4],seen);
+ if(!list.children.length)el55('p','No hay referencias históricas con enlace en estos bloques.',refs);
+ root.replaceChildren(box);root.scrollIntoView({block:'start'});
+}
 function renderFicha55(r,legacy){
+ if(sharedRoute57(integralRows,r))return renderSharedRoute57(r);
  const root=$('intdetail'), n=clinicalNotes[r.name], linkedCV=cvDrafts[r.draft], cv=linkedCV?.name===r.name?linkedCV:null, areaBatch=batch46[r.name], pharm=additions45[r.name], hh=/hiperosmolar/i.test(r.name);
  const box=el55('div',undefined,null,'ficha55');
  const back=mk52('Volver a resultados',()=>{tools52.forEach(x=>x.hidden=true);root.replaceChildren();($('intresults').hidden?home52:$('intresults')).scrollIntoView({block:'start'});});
@@ -677,6 +702,7 @@ function renderFicha55(r,legacy){
 }
 showIntegral=function(r){
  tools52.forEach(x=>x.hidden=true);menu53.hidden=true;
+ if(sharedRoute57(integralRows,r))return renderSharedRoute57(r);
  before51(r);
  const legacy=Array.from($('intdetail').children);
  renderFicha55(r,legacy);
@@ -710,10 +736,12 @@ function drawPharmRefs56(){
  const d=drugs[pharmSelect56.value];if(!d)return;
  const matches=t=>matchesPharm56(t,d.name);
  el55('h3','Menciones en borradores por patología',pharmRefs56);
- el55('aside','Extractos completos de borradores existentes, no prescripciones. Pueden contener alternativas, exclusiones o menciones de otros fármacos. Revisar la ficha completa y sus fuentes.',pharmRefs56);
+ el55('aside','Extractos completos de borradores existentes, no prescripciones. Se excluyen los títulos compartidos sin asignación por ámbito. Pueden contener alternativas, exclusiones o menciones de otros fármacos. Revisar la ficha completa y sus fuentes.',pharmRefs56);
  let count=0;
  for(const name of new Set(integralRows.map(x=>x.name))){
-  const n=clinicalNotes[name], p=additions45[name], row=integralRows.find(x=>x.name===name), cv=cvDrafts[row?.draft];
+  const row=integralRows.find(x=>x.name===name);
+  if(sharedRoute57(integralRows,row))continue;
+  const n=clinicalNotes[name], p=additions45[name], cv=cvDrafts[row?.draft];
   const entries=[];
   if(n?.therapy&&matches(n.therapy))entries.push(['Tratamiento de referencia',n.therapy,n.sources||[]]);
   if(p?.[0]&&matches(p[0]))entries.push(['Ampliación farmacológica',p[0],[['Fuente candidata',p[1]]]]);

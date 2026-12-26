@@ -64,11 +64,12 @@ assert.equal(new Set(rows.map(r=>JSON.stringify(r.slice(0,3)))).size,rows.length
 const dengue=rows.filter(r=>r[2]==='Dengue');
 assert.equal(dengue.length,3);
 assert.deepEqual(new Set(dengue.map(r=>r[0])),new Set(['Urgencias','Consulta externa','Salud territorial']));
-assert(dengue.every(r=>r[col('URL HTTP(S) distintas en ficha')]==='1'));
+assert(dengue.every(r=>r[col('URL HTTP(S) distintas en ficha')]==='0'));
 assert(dengue.every(r=>r[col('Campos basicos ausentes en ficha')].includes('Tratamiento')));
-assert(dengue.every(r=>r[col('Referencias de ficha (no verificadas)')].includes('Guía "ficticia" — https://example.invalid/a')));
-assert(dengue.every(r=>!r[col('Referencias de ficha (no verificadas)')].includes('javascript:')));
-assert(dengue.every(r=>r[col('Origen de ficha específica')].includes('Compartida')));
+assert(dengue.every(r=>r[col('Referencias históricas por título (sin asignar al ámbito)')].includes('Guía "ficticia" — https://example.invalid/a')));
+assert(dengue.every(r=>!r[col('Referencias históricas por título (sin asignar al ámbito)')].includes('javascript:')&&r[col('Referencias de ficha (no verificadas)')]===''));
+assert(dengue.every(r=>r[col('Origen de ficha específica')].includes('título compartido')));
+assert(dengue.every(r=>r[3]==='Sin contenido especifico'&&r[col('Control documental preliminar')].startsWith('Incompleto')));
 assert.equal(rows.find(r=>r[2]==='Sangrado digestivo alto')[col('Origen de ficha específica')],'Sin ficha específica; revisar estructura u otros borradores si existen');
 assert.equal(rows.find(r=>r[2]==='__proto__')[col('Origen de ficha específica')],'Sin ficha específica; revisar estructura u otros borradores si existen');
 assert(rows.every(r=>r[col('Aprobacion')]==='No aprobado'));

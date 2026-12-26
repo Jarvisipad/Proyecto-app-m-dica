@@ -44,7 +44,7 @@
     }catch{by('offlinePrepareStatus').textContent='El dispositivo no permitió guardar la preferencia.';}
     refresh();
   });
-  const localNote=name=>Object.hasOwn(clinicalNotes,name)?clinicalNotes[name]:null;
+  const localNote=row=>scopedNote57(integralRows,clinicalNotes,row);
   // Reference metadata is already in the bundled, public educational records.
   // Keep the original URLs readable offline, without fetching or implying validation.
   function addReferences(root,raw){
@@ -87,7 +87,16 @@
     const root=by('offlineDetail'); root.replaceChildren();
     const h=document.createElement('h3');h.textContent=row.name;h.tabIndex=-1;root.append(h);h.focus({preventScroll:true});root.scrollIntoView({block:'start'});
     const note=document.createElement('p');note.textContent=[row.area,row.group].filter(Boolean).join(' / ');root.append(note);
-    const record=localNote(row.name);
+    const record=localNote(row);
+    if(sharedRoute57(integralRows,row)){
+      const p=document.createElement('p');p.textContent='Sin ficha asignada a este ámbito. No inferir tratamiento ni evaluación a partir de un título compartido.';root.append(p);
+      const historical=Object.hasOwn(clinicalNotes,row.name)?clinicalNotes[row.name]:null;
+      if(historical?.sources){
+        const h=document.createElement('p');h.textContent='Referencias históricas por título; sin asignar al ámbito exacto.';root.append(h);
+        addReferences(root,historical.sources);
+      }
+      return;
+    }
     if(!record){
       const p=document.createElement('p');p.textContent='Esta entrada no tiene una ficha específica disponible en esta vista local. Consulte los borradores vinculados al volver a conectarse.';root.append(p);return;
     }
@@ -109,16 +118,16 @@
     const rows=matches.length?matches:integralRows.filter(row=>normIntegral(row.area)===normIntegral(query.trim()));
     let readable=0;
     for(const row of rows){
-      const hasNote=!!localNote(row.name);
+      const shared=sharedRoute57(integralRows,row),hasNote=!!localNote(row);
       if(hasNote)readable++;
       const item=document.createElement('div');
       item.dataset.localTitle=row.name;item.dataset.localArea=row.area||'';item.setAttribute('role','listitem');
       item.style.cssText='display:flex;align-items:center;gap:.5rem;flex-wrap:wrap;padding:.35rem 0;border-bottom:1px solid #cbd5e1';
-      const title=document.createElement(hasNote?'button':'span');
+      const title=document.createElement(hasNote||shared?'button':'span');
       title.textContent=[row.name,row.area].filter(Boolean).join(' · ');
       const status=document.createElement('small');status.id='offlineResultStatus'+list.childElementCount;
-      status.textContent=hasNote?'Ficha educativa disponible':'Sin ficha local';
-      if(hasNote){
+      status.textContent=hasNote?'Ficha educativa disponible':shared?'Sin ficha asignada a este ámbito':'Sin ficha local';
+      if(hasNote||shared){
         title.type='button';title.setAttribute('aria-describedby',status.id);
         title.addEventListener('click',()=>showRoute(row));
       }
