@@ -1,0 +1,1940 @@
+{
+  "fecha_consulta": "2026-12-26",
+  "base": "c03276d3ba23129944208abfe1760829db66ab00",
+  "estado": "Inventario regulatorio nominal; no aprobación clínica.",
+  "fuente_cum": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+  "consulta": "ATC C03DA01/C03DA04/C03DA05 o texto ESPIRONOLACT/EPLERENON/FINERENON en producto/principio activo; reconsulta por todos los 23 expedientes; revisión adicional 20222234,20224013, marcas FIRIALTA/KERENDIA y ESPIRINOLACT en principio activo.",
+  "filas_iniciales": 315,
+  "filas_reconsulta": 315,
+  "filas_ampliacion_adicional": 24,
+  "expedientes": 23,
+  "cum_unicos": 203,
+  "activos_nominales": 133,
+  "inactivos": 70,
+  "muestras_activas": 44,
+  "por_atc": {
+    "C03DA01": {
+      "expedientes": 15,
+      "cum": 161,
+      "activos": 91,
+      "muestras_activas": 24
+    },
+    "C03DA04": {
+      "expedientes": 6,
+      "cum": 38,
+      "activos": 38,
+      "muestras_activas": 18
+    },
+    "C03DA05": {
+      "expedientes": 2,
+      "cum": 4,
+      "activos": 4,
+      "muestras_activas": 2
+    }
+  },
+  "productos": [
+    {
+      "expediente": "19933407",
+      "producto": "DOXICLAT® TABLETA.",
+      "titular": "PHARMADERM S.A.",
+      "registrosanitario": "INVIMA 2023M-0002093-R3",
+      "principioactivo": "ESPIRONOLACTONA",
+      "cantidad": "100",
+      "unidadmedida": "mg",
+      "viaadministracion": "ORAL",
+      "unidadreferencia": "TABLETA",
+      "formafarmaceutica": "TABLETA",
+      "atc": "C03DA01",
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=62",
+      "inserto_colombia_final_verificado": false,
+      "stock_confirmado": false,
+      "pauta_aprobada": false,
+      "bloqueo_identidad": null,
+      "cum": [
+        {
+          "consecutivocum": "1",
+          "cantidadcum": "2",
+          "descripcioncomercial": "CAJA X 2 TABLETAS. EN BLÍSTER PVC / ALUMINIO X 2 TABLETAS",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "2",
+          "cantidadcum": "5",
+          "descripcioncomercial": "CAJA X 5 TABLETAS. EN BLÍSTER PVC / ALUMINIO X 5 TABLETAS",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "3",
+          "cantidadcum": "10",
+          "descripcioncomercial": "CAJA X 10 TABLETAS. EN BLÍSTER PVC / ALUMINIO X 10 TABLETAS",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "4",
+          "cantidadcum": "20",
+          "descripcioncomercial": "CAJA X 20 TABLETAS. EN BLÍSTER PVC / ALUMINIO X 10 TABLETAS",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "5",
+          "cantidadcum": "30",
+          "descripcioncomercial": "CAJA X 30 TABLETAS. EN BLÍSTER PVC / ALUMINIO X 10 TABLETAS",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "6",
+          "cantidadcum": "2",
+          "descripcioncomercial": "MUESTRA MÉDICA: CAJA X 2 TABLETAS. EN BLÍSTER PVC / ALUMINIO X 2 TABLETAS",
+          "estadocum": "Activo",
+          "muestramedica": "Si"
+        }
+      ]
+    },
+    {
+      "expediente": "19942429",
+      "producto": "ESPIRONOLACTONA TABLETA RECUBIERTA 100 MG",
+      "titular": "HUMAX PHARMACEUTICAL S.A.",
+      "registrosanitario": "INVIMA 2019M-0003477-R2",
+      "principioactivo": "ESPIRONOLACTONA",
+      "cantidad": "100",
+      "unidadmedida": "mg",
+      "viaadministracion": "ORAL",
+      "unidadreferencia": "TABLETA RECUBIERTA",
+      "formafarmaceutica": "TABLETA RECUBIERTA",
+      "atc": "C03DA01",
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=71",
+      "inserto_colombia_final_verificado": false,
+      "stock_confirmado": false,
+      "pauta_aprobada": false,
+      "bloqueo_identidad": null,
+      "cum": [
+        {
+          "consecutivocum": "1",
+          "cantidadcum": "20",
+          "descripcioncomercial": "CAJA PLEGADIZA POR 20 TABLETAS RECUBIERTAS EN 2 BLÍSTER DE ALUMINIO / PVC TRANSPARENTE POR 10 TABLETAS RECUBIERTAS CADA BLÍSTER.",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "2",
+          "cantidadcum": "100",
+          "descripcioncomercial": "CAJA PLEGADIZA POR 100 TABLETAS RECUBIERTAS EN 10 BLÍSTER DE ALUMINIO / PVC TRANSPARENTE POR 10 TABLETAS RECUBIERTAS CADA BLÍSTER.",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "3",
+          "cantidadcum": "400",
+          "descripcioncomercial": "CAJA PLEGADIZA POR 400 TABLETAS RECUBIERTAS EN 40 BLÍSTER DE ALUMINIO / PVC TRANSPARENTE POR 10 TABLETAS RECUBIERTAS CADA BLÍSTER.",
+          "estadocum": "Inactivo",
+          "muestramedica": "No"
+        }
+      ]
+    },
+    {
+      "expediente": "19944004",
+      "producto": "ESPIRONOLACTONA TABLETAS 25 MG",
+      "titular": "ANGLOPHARMA S.A.",
+      "registrosanitario": "INVIMA 2020M-0003260-R2",
+      "principioactivo": "ESPIRONOLACTONA",
+      "cantidad": "25",
+      "unidadmedida": "mg",
+      "viaadministracion": "ORAL",
+      "unidadreferencia": "TABLETA",
+      "formafarmaceutica": "TABLETA",
+      "atc": "C03DA01",
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=74",
+      "inserto_colombia_final_verificado": false,
+      "stock_confirmado": false,
+      "pauta_aprobada": false,
+      "bloqueo_identidad": null,
+      "cum": [
+        {
+          "consecutivocum": "1",
+          "cantidadcum": "10",
+          "descripcioncomercial": "CAJA POR 10 TABLETAS EN BLISTER DE PVC/ALUMINIO POR 10 TABLETAS.",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "2",
+          "cantidadcum": "20",
+          "descripcioncomercial": "CAJA POR 20 TABLETAS EN BLISTER DE PVC/ALUMINIO POR 10 TABLETAS.",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "3",
+          "cantidadcum": "30",
+          "descripcioncomercial": "CAJA POR 30 TABLETAS EN BLISTER DE PVC/ALUMINIO POR 10 TABLETAS.",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "4",
+          "cantidadcum": "40",
+          "descripcioncomercial": "CAJA POR 40 TABLETAS EN BLISTER DE PVC/ALUMINIO POR 10 TABLETAS.",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "5",
+          "cantidadcum": "250",
+          "descripcioncomercial": "CAJA POR 250 TABLETAS EN BLISTER DE PVC/ALUMINIO POR 10 TABLETAS.",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        }
+      ]
+    },
+    {
+      "expediente": "19963165",
+      "producto": "ESPIROLAN 100 MG TABLETAS.",
+      "titular": "LABORATORIO INTERNACIONAL DE COLOMBIA S.A.S - LABINCO S.A.S",
+      "registrosanitario": "INVIMA 2017M-0006161-R1",
+      "principioactivo": "ESPIRONOLACTONA",
+      "cantidad": "100",
+      "unidadmedida": "mg",
+      "viaadministracion": "ORAL",
+      "unidadreferencia": "TABLETA",
+      "formafarmaceutica": "TABLETA",
+      "atc": "C03DA01",
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=92",
+      "inserto_colombia_final_verificado": false,
+      "stock_confirmado": false,
+      "pauta_aprobada": false,
+      "bloqueo_identidad": null,
+      "cum": [
+        {
+          "consecutivocum": "1",
+          "cantidadcum": "10",
+          "descripcioncomercial": "CAJA POR 10 TABLETAS EN BLISTER PVC / ALUMINIO",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "2",
+          "cantidadcum": "20",
+          "descripcioncomercial": "CAJA POR 20 TABLETAS EN BLISTER PVC / ALUMINIO",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "3",
+          "cantidadcum": "30",
+          "descripcioncomercial": "CAJA POR 30 TABLETAS EN BLISTER PVC / ALUMINIO",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "4",
+          "cantidadcum": "100",
+          "descripcioncomercial": "CAJA POR 100 TABLETAS EN BLISTER PVC / ALUMINIO",
+          "estadocum": "Inactivo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "5",
+          "cantidadcum": "10",
+          "descripcioncomercial": "CAJA POR 10 TABLETAS EN BLISTER PVC/ALUMINIO USO INSTITUCIONAL",
+          "estadocum": "Inactivo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "6",
+          "cantidadcum": "20",
+          "descripcioncomercial": "CAJA POR 20 TABLETAS EN BLISTER PVC/ALUMINIO USO INSTITUCIONAL",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "7",
+          "cantidadcum": "30",
+          "descripcioncomercial": "CAJA POR 30 TABLETAS EN BLISTER PVC/ALUMINIO USO INSTITUCIONAL",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "8",
+          "cantidadcum": "40",
+          "descripcioncomercial": "CAJA POR 40 TABLETAS EN BLISTER PVC/ALUMINIO USO INSTITUCIONAL",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "9",
+          "cantidadcum": "100",
+          "descripcioncomercial": "CAJA POR 100 TABLETAS EN BLISTER PVC/ALUMINIO USO INSTITUCIONAL",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "10",
+          "cantidadcum": "40",
+          "descripcioncomercial": "CAJA POR 40 TABLETAS EN BLISTER PVC / ALUMINIO",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        }
+      ]
+    },
+    {
+      "expediente": "19963166",
+      "producto": "ESPIROLAN 25 MG TABLETAS",
+      "titular": "LABORATORIO INTERNACIONAL DE COLOMBIA S.A.S - LABINCO S.A.S",
+      "registrosanitario": "INVIMA 2017M-0006113-R1",
+      "principioactivo": "ESPIRONOLACTONA",
+      "cantidad": "25",
+      "unidadmedida": "mg",
+      "viaadministracion": "ORAL",
+      "unidadreferencia": "TABLETA",
+      "formafarmaceutica": "TABLETA",
+      "atc": "C03DA01",
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=92",
+      "inserto_colombia_final_verificado": false,
+      "stock_confirmado": false,
+      "pauta_aprobada": false,
+      "bloqueo_identidad": null,
+      "cum": [
+        {
+          "consecutivocum": "1",
+          "cantidadcum": "20",
+          "descripcioncomercial": "CAJA POR 20 TABLETAS EN BLISTER PVC/ ALUMINIO",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "2",
+          "cantidadcum": "30",
+          "descripcioncomercial": "CAJA POR 30 TABLETAS EN BLISTER PVC/ ALUMINIO",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "3",
+          "cantidadcum": "40",
+          "descripcioncomercial": "CAJA POR 40 TABLETAS EN BLISTER PVC/ ALUMINIO",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "4",
+          "cantidadcum": "100",
+          "descripcioncomercial": "CAJA POR 100 TABLETAS EN BLISTER PVC/ ALUMINIO",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "5",
+          "cantidadcum": "20",
+          "descripcioncomercial": "CAJA POR 20 TABLETAS EN BLISTER PVC/ ALUMINIO USO INSTITUCIONAL",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "6",
+          "cantidadcum": "30",
+          "descripcioncomercial": "CAJA POR 30 TABLETAS EN BLISTER PVC/ ALUMINIO USO INSTITUCIONAL",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "7",
+          "cantidadcum": "40",
+          "descripcioncomercial": "CAJA POR 40 TABLETAS EN BLISTER PVC/ ALUMINIO USO INSTITUCIONAL",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "8",
+          "cantidadcum": "100",
+          "descripcioncomercial": "CAJA POR 100 TABLETAS EN BLISTER PVC/ ALUMINIO USO INSTITUCIONAL",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        }
+      ]
+    },
+    {
+      "expediente": "19973061",
+      "producto": "ESPIRONOLACTONA 25MG TABLETAS",
+      "titular": "GENFAR S.A.",
+      "registrosanitario": "INVIMA 2023M-0006839-R2",
+      "principioactivo": "ESPIRONOLACTONA MICRONIZADAUSP",
+      "cantidad": "25",
+      "unidadmedida": "mg",
+      "viaadministracion": "ORAL",
+      "unidadreferencia": "TABLETA",
+      "formafarmaceutica": "TABLETA",
+      "atc": "C03DA01",
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=102",
+      "inserto_colombia_final_verificado": false,
+      "stock_confirmado": false,
+      "pauta_aprobada": false,
+      "bloqueo_identidad": null,
+      "cum": [
+        {
+          "consecutivocum": "1",
+          "cantidadcum": "20",
+          "descripcioncomercial": "CAJA POR 20 TABLETAS EN BLISTER PVC/PVDC TRANSPARENTE / ALUMINIO POR 10SIN DATOTABLETAS C/U",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "2",
+          "cantidadcum": "20",
+          "descripcioncomercial": "CAJA POR 20 TABLETAS EN BLISTER PVC/PVDC TRANSPARENTE / ALUMINIO POR 20SIN DATOTABLETAS C/U",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "3",
+          "cantidadcum": "100",
+          "descripcioncomercial": "CAJA POR 100 TABLETAS EN BLISTER PVC/PVDC TRANSPARENTE / ALUMINIO POR 20SIN DATOTABLETAS C/U",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "4",
+          "cantidadcum": "300",
+          "descripcioncomercial": "CAJA POR 300 TABLETAS EN BLISTER PVC/PVDC TRANSPARENTE/ALUMINIO POR 20TABLETAS C/U",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "5",
+          "cantidadcum": "300",
+          "descripcioncomercial": "CAJA POR 300 TABLETAS EN BLISTER PVC/PVDC TRANSPARENTE/ALUMINIO POR 30 TABLETAS C/U",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        }
+      ]
+    },
+    {
+      "expediente": "19975836",
+      "producto": "ESPIRONOLACTONA100 MG TABLETAS.",
+      "titular": "GENFAR S.A",
+      "registrosanitario": "INVIMA 2022M-0007331-R2",
+      "principioactivo": "ESPIRONOLACTONA USP",
+      "cantidad": "100",
+      "unidadmedida": "mg",
+      "viaadministracion": "ORAL",
+      "unidadreferencia": "TABLETA",
+      "formafarmaceutica": "TABLETA",
+      "atc": "C03DA01",
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=105",
+      "inserto_colombia_final_verificado": false,
+      "stock_confirmado": false,
+      "pauta_aprobada": false,
+      "bloqueo_identidad": null,
+      "cum": [
+        {
+          "consecutivocum": "1",
+          "cantidadcum": "20",
+          "descripcioncomercial": "CAJA PLEGADIZA POR 20 TABLETAS. BLISTER EN PVDC/PVC/ALUMINIO POR 10 TABLETAS.",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        }
+      ]
+    },
+    {
+      "expediente": "20015631",
+      "producto": "ESPIRONOLACTONA TABLETAS 25 MG",
+      "titular": "LABORATORIO PROFESIONAL FARMACEUTICO S.A.S. - LABORATORIOS LAPROFF S.A.S.",
+      "registrosanitario": "INVIMA 2022M-0011315-R2",
+      "principioactivo": "ESPIRONOLACTONA",
+      "cantidad": "25",
+      "unidadmedida": "mg",
+      "viaadministracion": "ORAL",
+      "unidadreferencia": "TABLETA",
+      "formafarmaceutica": "TABLETA",
+      "atc": "C03DA01",
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=152",
+      "inserto_colombia_final_verificado": false,
+      "stock_confirmado": false,
+      "pauta_aprobada": false,
+      "bloqueo_identidad": null,
+      "cum": [
+        {
+          "consecutivocum": "1",
+          "cantidadcum": "20",
+          "descripcioncomercial": "CAJA POR 20 TABLETAS EN BLÍSTER PVC TRANSPARENTE - ALUMINIO POR 10 TABLETAS CON INSERTO.",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "2",
+          "cantidadcum": "100",
+          "descripcioncomercial": "CAJA POR 100 TABLETAS EN BLÍSTER PVC TRANSPARENTE - ALUMINIO POR 10 TABLETAS CON INSERTO.",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "3",
+          "cantidadcum": "300",
+          "descripcioncomercial": "CAJA POR 300 TABLETAS EN BLÍSTER PVC TRANSPARENTE - ALUMINIO POR 10 TABLETAS CON INSERTO.",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "4",
+          "cantidadcum": "30",
+          "descripcioncomercial": "CAJA POR 30SIN DATOTABLETAS EN BLISTER PVC TRANSPARENTE - ALUMINIO POR 10 TABLETAS.",
+          "estadocum": "Inactivo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "5",
+          "cantidadcum": "300",
+          "descripcioncomercial": "INSTITUCIONAL: CAJA PLEGADIZASIN DATOPOR 300 TABLETAS EN BLISTER PVC TRANSPARENTE - ALUMINIO POR 10 TABLETAS.",
+          "estadocum": "Inactivo",
+          "muestramedica": "No"
+        }
+      ]
+    },
+    {
+      "expediente": "20035401",
+      "producto": "INSPRA® 50 MG TABLETAS RECUBIERTAS",
+      "titular": "ASPEN COLOMBIANA S.A.S",
+      "registrosanitario": "INVIMA 2023M-0013733-R2",
+      "principioactivo": "EPLERENONA",
+      "cantidad": "50",
+      "unidadmedida": "mg",
+      "viaadministracion": "ORAL",
+      "unidadreferencia": "TABLETA RECUBIERTA",
+      "formafarmaceutica": "TABLETA RECUBIERTA",
+      "atc": "C03DA04",
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=170",
+      "inserto_colombia_final_verificado": false,
+      "stock_confirmado": false,
+      "pauta_aprobada": false,
+      "bloqueo_identidad": null,
+      "cum": [
+        {
+          "consecutivocum": "1",
+          "cantidadcum": "10",
+          "descripcioncomercial": "CAJA POR 10 TABLETAS RECUBIERTAS EN BLISTER PVC BLANCO OPACO/ALUMINIO",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "2",
+          "cantidadcum": "20",
+          "descripcioncomercial": "CAJA POR 20 TABLETAS RECUBIERTAS EN BLISTER PVC BLANCO OPACO/ALUMINIO",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "3",
+          "cantidadcum": "30",
+          "descripcioncomercial": "CAJA POR 30 TABLETAS RECUBIERTAS EN BLISTER PVC BLANCO OPACO/ALUMINIO",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "4",
+          "cantidadcum": "100",
+          "descripcioncomercial": "CAJA POR 100 TABLETAS RECUBIERTAS EN BLISTER PVC BLANCO OPACO/ALUMINIO",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "5",
+          "cantidadcum": "2",
+          "descripcioncomercial": "MUESTRA MEDICA: CAJA POR 2 TABLETAS RECUBIERTAS EN BLISTER PVC BLANCO OPACO/ALUMINIO",
+          "estadocum": "Activo",
+          "muestramedica": "Si"
+        },
+        {
+          "consecutivocum": "6",
+          "cantidadcum": "4",
+          "descripcioncomercial": "MUESTRA MEDICA: CAJA POR 4 TABLETAS RECUBIERTAS EN BLISTER PVC BLANCO OPACO/ALUMINIO",
+          "estadocum": "Activo",
+          "muestramedica": "Si"
+        },
+        {
+          "consecutivocum": "7",
+          "cantidadcum": "10",
+          "descripcioncomercial": "MUESTRA MEDICA: CAJA POR 10 TABLETAS RECUBIERTAS EN BLISTER PVC BLANCO OPACO/ALUMINIO",
+          "estadocum": "Activo",
+          "muestramedica": "Si"
+        },
+        {
+          "consecutivocum": "8",
+          "cantidadcum": "20",
+          "descripcioncomercial": "MUESTRA MEDICA: CAJA POR 20 TABLETAS RECUBIERTAS EN BLISTER PVCSIN DATOBLANCO OPACO/ALUMINIO",
+          "estadocum": "Activo",
+          "muestramedica": "Si"
+        },
+        {
+          "consecutivocum": "9",
+          "cantidadcum": "30",
+          "descripcioncomercial": "MUESTRA MEDICA: CAJA POR 30 TABLETAS RECUBIERTAS EN BLISTER PVCSIN DATOBLANCO OPACO/ALUMINIO",
+          "estadocum": "Activo",
+          "muestramedica": "Si"
+        }
+      ]
+    },
+    {
+      "expediente": "20047198",
+      "producto": "INSPRA® 25 MG TABLETAS RECUBIERTAS",
+      "titular": "ASPEN COLOMBIANA S.A.S",
+      "registrosanitario": "INVIMA 2023M-0013745-R2",
+      "principioactivo": "EPLERENONA",
+      "cantidad": "25",
+      "unidadmedida": "mg",
+      "viaadministracion": "ORAL",
+      "unidadreferencia": "TABLETA RECUBIERTA",
+      "formafarmaceutica": "TABLETA RECUBIERTA",
+      "atc": "C03DA04",
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=179",
+      "inserto_colombia_final_verificado": false,
+      "stock_confirmado": false,
+      "pauta_aprobada": false,
+      "bloqueo_identidad": null,
+      "cum": [
+        {
+          "consecutivocum": "1",
+          "cantidadcum": "10",
+          "descripcioncomercial": "CAJA X 10 TABLETAS RECUBIERTAS EN BLISTER PVC BLANCO OPACO/ALUMINIO",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "2",
+          "cantidadcum": "20",
+          "descripcioncomercial": "CAJA X 20 TABLETAS RECUBIERTAS EN BLISTER PVC BLANCO OPACO/ALUMINIO",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "3",
+          "cantidadcum": "30",
+          "descripcioncomercial": "CAJA X 30 TABLETAS RECUBIERTAS EN BLISTER PVC BLANCO OPACO/ALUMINIO",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "4",
+          "cantidadcum": "100",
+          "descripcioncomercial": "CAJA X 100 TABLETAS RECUBIERTAS EN BLISTER PVC BLANCO OPACO/ALUMINIO",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "5",
+          "cantidadcum": "2",
+          "descripcioncomercial": "MUESTRA MEDICA: CAJA XSIN DATO2 TABLETAS RECUBIERTAS EN BLISTER PVCSIN DATOBLANCO OPACO/ALUMINIO",
+          "estadocum": "Activo",
+          "muestramedica": "Si"
+        },
+        {
+          "consecutivocum": "6",
+          "cantidadcum": "4",
+          "descripcioncomercial": "MUESTRA MEDICA: CAJA X 4 TABLETAS RECUBIERTAS EN BLISTER PVCSIN DATOBLANCO OPACO/ALUMINIO",
+          "estadocum": "Activo",
+          "muestramedica": "Si"
+        },
+        {
+          "consecutivocum": "7",
+          "cantidadcum": "10",
+          "descripcioncomercial": "MUESTRA MEDICA: CAJA X 10 TABLETAS RECUBIERTAS EN BLISTER PVC BLANCO OPACO/ALUMINIO",
+          "estadocum": "Activo",
+          "muestramedica": "Si"
+        },
+        {
+          "consecutivocum": "8",
+          "cantidadcum": "20",
+          "descripcioncomercial": "MUESTRA MEDICA: CAJA X 20 TABLETAS RECUBIERTAS EN BLISTER PVC BLANCO OPACO/ALUMINIO",
+          "estadocum": "Activo",
+          "muestramedica": "Si"
+        },
+        {
+          "consecutivocum": "9",
+          "cantidadcum": "30",
+          "descripcioncomercial": "MUESTRA MEDICA: CAJA X 30 TABLETAS RECUBIERTAS EN BLISTER PVC BLANCO OPACO/ALUMINIO",
+          "estadocum": "Activo",
+          "muestramedica": "Si"
+        }
+      ]
+    },
+    {
+      "expediente": "20093384",
+      "producto": "ESPIRONOLACTONA 25 MG",
+      "titular": "LABORATORIOS MK S.A.S.",
+      "registrosanitario": "INVIMA 2021M-0016362-R1",
+      "principioactivo": "ESPIRONOLACTONA",
+      "cantidad": "25",
+      "unidadmedida": "mg",
+      "viaadministracion": "ORAL",
+      "unidadreferencia": "CADA TABLETA",
+      "formafarmaceutica": "TABLETA",
+      "atc": "C03DA01",
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=227",
+      "inserto_colombia_final_verificado": false,
+      "stock_confirmado": false,
+      "pauta_aprobada": false,
+      "bloqueo_identidad": null,
+      "cum": [
+        {
+          "consecutivocum": "1",
+          "cantidadcum": "5",
+          "descripcioncomercial": "CAJA PLEGADIZA POR 5 TABLETAS EN BLISTER PVC TRANSPARENTE/ALUMINIO POR 5 TABLETAS.",
+          "estadocum": "Inactivo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "2",
+          "cantidadcum": "10",
+          "descripcioncomercial": "CAJA PLEGADIZA POR 10 TABLETAS EN BLISTER PVC TRANSPARENTE/ALUMINIO POR 5 TABLETAS.",
+          "estadocum": "Inactivo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "3",
+          "cantidadcum": "15",
+          "descripcioncomercial": "CAJA PLEGADIZA POR 15 TABLETAS EN BLISTER PVC TRANSPARENTE/ALUMINIO POR 5 TABLETAS.",
+          "estadocum": "Inactivo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "4",
+          "cantidadcum": "20",
+          "descripcioncomercial": "CAJA PLEGADIZA POR 20 TABLETAS EN BLISTER PVC TRANSPARENTE/ALUMINIO POR 5 TABLETAS.",
+          "estadocum": "Inactivo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "5",
+          "cantidadcum": "30",
+          "descripcioncomercial": "CAJA PLEGADIZA POR 30 TABLETAS EN BLISTER PVC TRANSPARENTE/ALUMINIO POR 5 TABLETAS.",
+          "estadocum": "Inactivo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "6",
+          "cantidadcum": "60",
+          "descripcioncomercial": "CAJA PLEGADIZA POR 60 TABLETAS EN BLISTER PVC TRANSPARENTE/ALUMINIO POR 5 TABLETAS.",
+          "estadocum": "Inactivo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "7",
+          "cantidadcum": "90",
+          "descripcioncomercial": "CAJA PLEGADIZA POR 90 TABLETAS EN BLISTER PVC TRANSPARENTE/ALUMINIO POR 5 TABLETAS.",
+          "estadocum": "Inactivo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "8",
+          "cantidadcum": "100",
+          "descripcioncomercial": "CAJA PLEGADIZA POR 100 TABLETAS EN BLISTER PVC TRANSPARENTE/ALUMINIO POR 5 TABLETAS.",
+          "estadocum": "Inactivo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "9",
+          "cantidadcum": "200",
+          "descripcioncomercial": "CAJA PLEGADIZA POR 200 TABLETAS EN BLISTER PVC TRANSPARENTE/ALUMINIO POR 5 TABLETAS.",
+          "estadocum": "Inactivo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "10",
+          "cantidadcum": "300",
+          "descripcioncomercial": "CAJA PLEGADIZA POR 300 TABLETAS EN BLISTER PVC TRANSPARENTE/ALUMINIO POR 5 TABLETAS.",
+          "estadocum": "Inactivo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "11",
+          "cantidadcum": "10",
+          "descripcioncomercial": "CAJA PLEGADIZA POR 10 TABLETAS EN BLISTER PVC TRANSPARENTE/ALUMINIO POR 10 TABLETAS.",
+          "estadocum": "Inactivo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "12",
+          "cantidadcum": "20",
+          "descripcioncomercial": "CAJA PLEGADIZA POR 20 TABLETAS EN BLISTER PVC TRANSPARENTE/ALUMINIO POR 10 TABLETAS.",
+          "estadocum": "Inactivo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "13",
+          "cantidadcum": "30",
+          "descripcioncomercial": "CAJA PLEGADIZA POR 30 TABLETAS EN BLISTER PVC TRANSPARENTE/ALUMINIO POR 10 TABLETAS.",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "14",
+          "cantidadcum": "60",
+          "descripcioncomercial": "CAJA PLEGADIZA POR 60 TABLETAS EN BLISTER PVC TRANSPARENTE/ALUMINIO POR 10 TABLETAS.",
+          "estadocum": "Inactivo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "15",
+          "cantidadcum": "90",
+          "descripcioncomercial": "CAJA PLEGADIZA POR 90 TABLETAS EN BLISTER PVC TRANSPARENTE/ALUMINIO POR 10 TABLETAS.",
+          "estadocum": "Inactivo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "16",
+          "cantidadcum": "100",
+          "descripcioncomercial": "CAJA PLEGADIZA POR 100 TABLETAS EN BLISTER PVC TRANSPARENTE/ALUMINIO POR 10 TABLETAS.",
+          "estadocum": "Inactivo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "17",
+          "cantidadcum": "200",
+          "descripcioncomercial": "CAJA PLEGADIZA POR 200 TABLETAS EN BLISTER PVC TRANSPARENTE/ALUMINIO POR 10 TABLETAS.",
+          "estadocum": "Inactivo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "18",
+          "cantidadcum": "300",
+          "descripcioncomercial": "CAJA PLEGADIZA POR 300 TABLETAS EN BLISTER PVC TRANSPARENTE/ALUMINIO POR 10 TABLETAS.",
+          "estadocum": "Inactivo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "19",
+          "cantidadcum": "5",
+          "descripcioncomercial": "MUESTRA MÉDICA: CAJA PLEGADIZA POR 5 TABLETAS EN BLISTER PVC TRANSPARENTE/ALUMINIO POR 5 TABLETAS.",
+          "estadocum": "Inactivo",
+          "muestramedica": "Si"
+        },
+        {
+          "consecutivocum": "20",
+          "cantidadcum": "10",
+          "descripcioncomercial": "MUESTRA MÉDICA: CAJA PLEGADIZA POR 10 TABLETAS EN BLISTER PVC TRANSPARENTE/ALUMINIO POR 5 TABLETAS.",
+          "estadocum": "Inactivo",
+          "muestramedica": "Si"
+        },
+        {
+          "consecutivocum": "21",
+          "cantidadcum": "15",
+          "descripcioncomercial": "MUESTRA MÉDICA: CAJA PLEGADIZA POR 15 TABLETAS EN BLISTER PVC TRANSPARENTE/ALUMINIO POR 5 TABLETAS.",
+          "estadocum": "Inactivo",
+          "muestramedica": "Si"
+        },
+        {
+          "consecutivocum": "22",
+          "cantidadcum": "20",
+          "descripcioncomercial": "MUESTRA MÉDICA: CAJA PLEGADIZA POR 20 TABLETAS EN BLISTER PVC TRANSPARENTE/ALUMINIO POR 5 TABLETAS.",
+          "estadocum": "Inactivo",
+          "muestramedica": "Si"
+        },
+        {
+          "consecutivocum": "23",
+          "cantidadcum": "30",
+          "descripcioncomercial": "MUESTRA MÉDICA: CAJA PLEGADIZA POR 30 TABLETAS EN BLISTER PVC TRANSPARENTE/ALUMINIO POR 5 TABLETAS.",
+          "estadocum": "Inactivo",
+          "muestramedica": "Si"
+        },
+        {
+          "consecutivocum": "24",
+          "cantidadcum": "10",
+          "descripcioncomercial": "MUESTRA MÉDICA: CAJA PLEGADIZA POR 10 TABLETAS EN BLISTER PVC TRANSPARENTE/ALUMINIO POR 10 TABLETAS.",
+          "estadocum": "Activo",
+          "muestramedica": "Si"
+        },
+        {
+          "consecutivocum": "25",
+          "cantidadcum": "20",
+          "descripcioncomercial": "MUESTRA MÉDICA: CAJA PLEGADIZA POR 20 TABLETAS EN BLISTER PVC TRANSPARENTE/ALUMINIO POR 10 TABLETAS.",
+          "estadocum": "Inactivo",
+          "muestramedica": "Si"
+        },
+        {
+          "consecutivocum": "26",
+          "cantidadcum": "30",
+          "descripcioncomercial": "MUESTRA MÉDICA: CAJA PLEGADIZA POR 30 TABLETAS EN BLISTER PVC TRANSPARENTE/ALUMINIO POR 10 TABLETAS.",
+          "estadocum": "Activo",
+          "muestramedica": "Si"
+        },
+        {
+          "consecutivocum": "27",
+          "cantidadcum": "10",
+          "descripcioncomercial": "USO INSTITUCIONALES:CAJA PLEGADIZA POR 10 TABLETAS EN BLISTER PVC TRANSPARENTE/ALUMINIO POR 10 TABLETAS.",
+          "estadocum": "Inactivo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "28",
+          "cantidadcum": "20",
+          "descripcioncomercial": "USO INSTITUCIONALES:CAJA PLEGADIZA POR 20 TABLETAS EN BLISTER PVC TRANSPARENTE/ALUMINIO POR 10 TABLETAS.",
+          "estadocum": "Inactivo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "29",
+          "cantidadcum": "30",
+          "descripcioncomercial": "USO INSTITUCIONALES:CAJA PLEGADIZA POR 30 TABLETAS EN BLISTER PVC TRANSPARENTE/ALUMINIO POR 10 TABLETAS.",
+          "estadocum": "Inactivo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "30",
+          "cantidadcum": "60",
+          "descripcioncomercial": "USO INSTITUCIONALES:CAJA PLEGADIZA POR 60 TABLETAS EN BLISTER PVC TRANSPARENTE/ALUMINIO POR 10 TABLETAS.",
+          "estadocum": "Inactivo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "31",
+          "cantidadcum": "90",
+          "descripcioncomercial": "USO INSTITUCIONALES:CAJA PLEGADIZA POR 90 TABLETAS EN BLISTER PVC TRANSPARENTE/ALUMINIO POR 10 TABLETAS.",
+          "estadocum": "Inactivo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "32",
+          "cantidadcum": "100",
+          "descripcioncomercial": "USO INSTITUCIONALES:CAJA PLEGADIZA POR 100 TABLETAS EN BLISTER PVC TRANSPARENTE/ALUMINIO POR 10 TABLETAS.",
+          "estadocum": "Inactivo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "33",
+          "cantidadcum": "200",
+          "descripcioncomercial": "USO INSTITUCIONALES:CAJA PLEGADIZA POR 200 TABLETAS EN BLISTER PVC TRANSPARENTE/ALUMINIO POR 10 TABLETAS.",
+          "estadocum": "Inactivo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "34",
+          "cantidadcum": "300",
+          "descripcioncomercial": "USO INSTITUCIONALES:CAJA PLEGADIZA POR 300 TABLETAS EN BLISTER PVC TRANSPARENTE/ALUMINIO POR 10 TABLETAS.",
+          "estadocum": "Inactivo",
+          "muestramedica": "No"
+        }
+      ]
+    },
+    {
+      "expediente": "20098329",
+      "producto": "ESPIRONOLACTONA100 MG.",
+      "titular": "LABORATORIOS MK S.A.S.",
+      "registrosanitario": "INVIMA 2022M-0017254-R1",
+      "principioactivo": "ESPIRONOLACTONA",
+      "cantidad": "102",
+      "unidadmedida": "mg",
+      "viaadministracion": "ORAL",
+      "unidadreferencia": "TABLETA",
+      "formafarmaceutica": "TABLETA",
+      "atc": "C03DA01",
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=233",
+      "inserto_colombia_final_verificado": false,
+      "stock_confirmado": false,
+      "pauta_aprobada": false,
+      "bloqueo_identidad": "Nombre 100 mg vs cantidad CUM 102 mg; no inferir sobrellenado ni potencia.",
+      "cum": [
+        {
+          "consecutivocum": "1",
+          "cantidadcum": "5",
+          "descripcioncomercial": "CAJA PLEGADIZA POR 5 TABLETAS EN BLÍSTER PVC-PVDC TRANSPARENTE/ALUMINIO POR 5 TABLETAS",
+          "estadocum": "Inactivo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "2",
+          "cantidadcum": "10",
+          "descripcioncomercial": "CAJA PLEGADIZA POR 10 TABLETAS EN BLÍSTER PVC-PVDC TRANSPARENTE/ALUMINIO POR 5 TABLETAS",
+          "estadocum": "Inactivo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "3",
+          "cantidadcum": "15",
+          "descripcioncomercial": "CAJA PLEGADIZA POR 15 TABLETAS EN BLÍSTER PVC-PVDC TRANSPARENTE/ALUMINIO POR 5 TABLETAS",
+          "estadocum": "Inactivo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "4",
+          "cantidadcum": "20",
+          "descripcioncomercial": "CAJA PLEGADIZA POR 20 TABLETAS EN BLÍSTER PVC-PVDC TRANSPARENTE/ALUMINIO POR 5 TABLETAS",
+          "estadocum": "Inactivo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "5",
+          "cantidadcum": "30",
+          "descripcioncomercial": "CAJA PLEGADIZA POR 30 TABLETAS EN BLÍSTER PVC-PVDC TRANSPARENTE/ALUMINIO POR 5 TABLETAS",
+          "estadocum": "Inactivo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "6",
+          "cantidadcum": "60",
+          "descripcioncomercial": "CAJA PLEGADIZA POR 60 TABLETAS EN BLÍSTER PVC-PVDC TRANSPARENTE/ALUMINIO POR 5 TABLETAS",
+          "estadocum": "Inactivo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "7",
+          "cantidadcum": "90",
+          "descripcioncomercial": "CAJA PLEGADIZA POR 90 TABLETAS EN BLÍSTER PVC-PVDC TRANSPARENTE/ALUMINIO POR 5 TABLETAS",
+          "estadocum": "Inactivo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "8",
+          "cantidadcum": "100",
+          "descripcioncomercial": "CAJA PLEGADIZA POR 100 TABLETAS EN BLÍSTER PVC-PVDC TRANSPARENTE/ALUMINIO POR 5 TABLETAS",
+          "estadocum": "Inactivo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "9",
+          "cantidadcum": "200",
+          "descripcioncomercial": "CAJA PLEGADIZA POR 200 TABLETAS EN BLÍSTER PVC-PVDC TRANSPARENTE/ALUMINIO POR 5 TABLETAS",
+          "estadocum": "Inactivo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "10",
+          "cantidadcum": "300",
+          "descripcioncomercial": "CAJA PLEGADIZA POR 300 TABLETAS EN BLÍSTER PVC-PVDC TRANSPARENTE/ALUMINIO POR 5 TABLETAS",
+          "estadocum": "Inactivo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "11",
+          "cantidadcum": "10",
+          "descripcioncomercial": "CAJA PLEGADIZA POR 10 TABLETAS EN BLÍSTER PVC-PVDC TRANSPARENTE/ALUMINIO POR 10 TABLETAS.",
+          "estadocum": "Inactivo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "12",
+          "cantidadcum": "20",
+          "descripcioncomercial": "CAJA PLEGADIZA POR 20 TABLETAS EN BLÍSTER PVC-PVDC TRANSPARENTE/ALUMINIO POR 10 TABLETAS.",
+          "estadocum": "Inactivo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "13",
+          "cantidadcum": "30",
+          "descripcioncomercial": "CAJA PLEGADIZA POR 30 TABLETAS EN BLÍSTER PVC/PE-PVDC TRANSPARENTE/ALUMINIO POR 10 TABLETAS.",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "14",
+          "cantidadcum": "60",
+          "descripcioncomercial": "CAJA PLEGADIZA POR 60 TABLETAS EN BLÍSTER PVC-PVDC TRANSPARENTE/ALUMINIO POR 10 TABLETAS.",
+          "estadocum": "Inactivo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "15",
+          "cantidadcum": "90",
+          "descripcioncomercial": "CAJA PLEGADIZA POR 90 TABLETAS EN BLÍSTER PVC-PVDC TRANSPARENTE/ALUMINIO POR 10 TABLETAS.",
+          "estadocum": "Inactivo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "16",
+          "cantidadcum": "100",
+          "descripcioncomercial": "CAJA PLEGADIZA POR 100 TABLETAS EN BLÍSTER PVC-PVDC TRANSPARENTE/ALUMINIO POR 10 TABLETAS.",
+          "estadocum": "Inactivo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "17",
+          "cantidadcum": "200",
+          "descripcioncomercial": "CAJA PLEGADIZA POR 200 TABLETAS EN BLÍSTER PVC-PVDC TRANSPARENTE/ALUMINIO POR 10 TABLETAS.",
+          "estadocum": "Inactivo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "18",
+          "cantidadcum": "300",
+          "descripcioncomercial": "CAJA PLEGADIZA POR 300 TABLETAS EN BLÍSTER PVC-PVDC TRANSPARENTE/ALUMINIO POR 10 TABLETAS.",
+          "estadocum": "Inactivo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "19",
+          "cantidadcum": "5",
+          "descripcioncomercial": "MUESTRA MÉDICA: CAJA PLEGADIZA POR 5 TABLETAS EN BLÍSTER PVC-PVDC TRANSPARENTE/ALUMINIO POR 5 TABLETAS.",
+          "estadocum": "Inactivo",
+          "muestramedica": "Si"
+        },
+        {
+          "consecutivocum": "20",
+          "cantidadcum": "10",
+          "descripcioncomercial": "MUESTRA MÉDICA: CAJA PLEGADIZA POR 10 TABLETAS EN BLÍSTER PVC-PVDC TRANSPARENTE/ALUMINIO POR 5 TABLETAS.",
+          "estadocum": "Inactivo",
+          "muestramedica": "Si"
+        },
+        {
+          "consecutivocum": "21",
+          "cantidadcum": "15",
+          "descripcioncomercial": "MUESTRA MÉDICA: CAJA PLEGADIZA POR 15 TABLETAS EN BLÍSTER PVC-PVDC TRANSPARENTE/ALUMINIO POR 5 TABLETAS.",
+          "estadocum": "Inactivo",
+          "muestramedica": "Si"
+        },
+        {
+          "consecutivocum": "22",
+          "cantidadcum": "20",
+          "descripcioncomercial": "MUESTRA MÉDICA: CAJA PLEGADIZA POR 20 TABLETAS EN BLÍSTER PVC-PVDC TRANSPARENTE/ALUMINIO POR 5 TABLETAS.",
+          "estadocum": "Inactivo",
+          "muestramedica": "Si"
+        },
+        {
+          "consecutivocum": "23",
+          "cantidadcum": "30",
+          "descripcioncomercial": "MUESTRA MÉDICA: CAJA PLEGADIZA POR 30 TABLETAS EN BLÍSTER PVC-PVDC TRANSPARENTE/ALUMINIO POR 5 TABLETAS.",
+          "estadocum": "Inactivo",
+          "muestramedica": "Si"
+        },
+        {
+          "consecutivocum": "24",
+          "cantidadcum": "10",
+          "descripcioncomercial": "MUESTRA MÉDICA: CAJA PLEGADIZA POR 10 TABLETAS EN BLÍSTER PVC/PE/PVDC TRANSPARENTE/ALUMINIO POR 10 TABLETAS.",
+          "estadocum": "Activo",
+          "muestramedica": "Si"
+        },
+        {
+          "consecutivocum": "25",
+          "cantidadcum": "20",
+          "descripcioncomercial": "MUESTRA MÉDICA: CAJA PLEGADIZA POR 20 TABLETAS EN BLÍSTER PVC-PVDC TRANSPARENTE/ALUMINIO POR 10 TABLETAS.",
+          "estadocum": "Inactivo",
+          "muestramedica": "Si"
+        },
+        {
+          "consecutivocum": "26",
+          "cantidadcum": "30",
+          "descripcioncomercial": "MUESTRA MÉDICA: CAJA PLEGADIZA POR 30 TABLETAS EN BLÍSTER PVC/PE/PVDC TRANSPARENTE/ALUMINIO POR 10 TABLETAS.",
+          "estadocum": "Activo",
+          "muestramedica": "Si"
+        },
+        {
+          "consecutivocum": "27",
+          "cantidadcum": "10",
+          "descripcioncomercial": "USO INSTITUCIONAL: CAJA PLEGADIZA POR 10 TABLETAS EN BLÍSTER PVC-PVDC TRANSPARENTE/ALUMINIO POR 10 TABLETAS.",
+          "estadocum": "Inactivo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "28",
+          "cantidadcum": "20",
+          "descripcioncomercial": "USO INSTITUCIONAL: CAJA PLEGADIZA POR 20 TABLETAS EN BLÍSTER PVC-PVDC TRANSPARENTE/ALUMINIO POR 10 TABLETAS.",
+          "estadocum": "Inactivo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "29",
+          "cantidadcum": "30",
+          "descripcioncomercial": "USO INSTITUCIONAL: CAJA PLEGADIZA POR 30 TABLETAS EN BLÍSTER PVC/PE/PVDC TRANSPARENTE/ALUMINIO POR 10 TABLETAS.",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "30",
+          "cantidadcum": "60",
+          "descripcioncomercial": "USO INSTITUCIONAL: CAJA PLEGADIZA POR 60 TABLETAS EN BLÍSTER PVC-PVDC TRANSPARENTE/ALUMINIO POR 10 TABLETAS.",
+          "estadocum": "Inactivo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "31",
+          "cantidadcum": "90",
+          "descripcioncomercial": "USO INSTITUCIONAL: CAJA PLEGADIZA POR 90 TABLETAS EN BLÍSTER PVC-PVDC TRANSPARENTE/ALUMINIO POR 10 TABLETAS.",
+          "estadocum": "Inactivo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "32",
+          "cantidadcum": "100",
+          "descripcioncomercial": "USO INSTITUCIONAL: CAJA PLEGADIZA POR 100 TABLETAS EN BLÍSTER PVC-PVDC TRANSPARENTE/ALUMINIO POR 10 TABLETAS.",
+          "estadocum": "Inactivo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "33",
+          "cantidadcum": "200",
+          "descripcioncomercial": "USO INSTITUCIONAL: CAJA PLEGADIZA POR 200 TABLETAS EN BLÍSTER PVC-PVDC TRANSPARENTE/ALUMINIO POR 10 TABLETAS.",
+          "estadocum": "Inactivo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "34",
+          "cantidadcum": "300",
+          "descripcioncomercial": "USO INSTITUCIONAL: CAJA PLEGADIZA POR 300 TABLETAS EN BLÍSTER PVC-PVDC TRANSPARENTE/ALUMINIO POR 10 TABLETAS.",
+          "estadocum": "Inactivo",
+          "muestramedica": "No"
+        }
+      ]
+    },
+    {
+      "expediente": "20139404",
+      "producto": "EPNONE 25 MG TABLETA RECUBIERTA",
+      "titular": "MSN LABORATORIES PRIVATE LIMITED",
+      "registrosanitario": "INVIMA 2018M-0018583",
+      "principioactivo": "EPLERENONA",
+      "cantidad": "25",
+      "unidadmedida": "mg",
+      "viaadministracion": "ORAL",
+      "unidadreferencia": "POR CADA TABLETA",
+      "formafarmaceutica": "TABLETA RECUBIERTA",
+      "atc": "C03DA04",
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=274",
+      "inserto_colombia_final_verificado": false,
+      "stock_confirmado": false,
+      "pauta_aprobada": false,
+      "bloqueo_identidad": null,
+      "cum": [
+        {
+          "consecutivocum": "1",
+          "cantidadcum": "10",
+          "descripcioncomercial": "CAJA POR 10 TABLETAS. 1 BLISTER PVC-PVDC-ALUMINIO POR 10 TABLETAS (IUM 1E1023291000102 )",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "2",
+          "cantidadcum": "30",
+          "descripcioncomercial": "CAJA POR 30 TABLETAS. 3 BLISTER PVC-PVDC-ALUMINIO POR 10 TABLETAS CADA UNO (IUM 1E1023291000101)",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "3",
+          "cantidadcum": "10",
+          "descripcioncomercial": "M. MEDICA CAJA POR 10 TABLETAS. 1 BLISTER PVC-PVDC-ALUMINIO POR 10 TABLETAS (IUM IUM 1E1023291000103)",
+          "estadocum": "Activo",
+          "muestramedica": "Si"
+        },
+        {
+          "consecutivocum": "4",
+          "cantidadcum": "30",
+          "descripcioncomercial": "MUESTRA MEDICA. CAJA POR 30 TABLETAS. 3 BLISTER PVC-PVDC-ALUMINIO POR 10 TABLETAS CADA UNO (IUM 1E1023291000104)",
+          "estadocum": "Activo",
+          "muestramedica": "Si"
+        },
+        {
+          "consecutivocum": "5",
+          "cantidadcum": "10",
+          "descripcioncomercial": "GENERICO: CAJA PLEGADIZA POR 10 TABLETAS. BLISTER POR 10 TABLETAS",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "6",
+          "cantidadcum": "30",
+          "descripcioncomercial": "GENERICO: CAJA PLEADIZA POR 30 TABLETAS. 3 BLISTER POR 10 TABLETAS CADA UNO",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "7",
+          "cantidadcum": "10",
+          "descripcioncomercial": "GENERICO: MUESTRA MEDICA CAJA PLEGADIZA POR 10 TABLETAS. BLISTER POR 10 TABLETAS",
+          "estadocum": "Activo",
+          "muestramedica": "Si"
+        }
+      ]
+    },
+    {
+      "expediente": "20139405",
+      "producto": "EPNONE® 50 TABLETA RECUBIERTA",
+      "titular": "MSN LABORATORIES PRIVATE LIMITED",
+      "registrosanitario": "INVIMA 2018M-0018584",
+      "principioactivo": "EPLERENONA",
+      "cantidad": "50",
+      "unidadmedida": "mg",
+      "viaadministracion": "ORAL",
+      "unidadreferencia": "POR CADA TABLETA",
+      "formafarmaceutica": "TABLETA RECUBIERTA",
+      "atc": "C03DA04",
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=274",
+      "inserto_colombia_final_verificado": false,
+      "stock_confirmado": false,
+      "pauta_aprobada": false,
+      "bloqueo_identidad": null,
+      "cum": [
+        {
+          "consecutivocum": "1",
+          "cantidadcum": "10",
+          "descripcioncomercial": "CAJA POR 10 TABLETAS. 1 BLISTER PVC-PVDC-ALUMINIO POR 10 TABLETAS (IUM 1E1023281000102).",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "2",
+          "cantidadcum": "30",
+          "descripcioncomercial": "CAJA POR 30 TABLETAS. 3 BLISTER PVC-PVDC-ALUMINIO POR 10 TABLETAS. (IUM 1E1023281000101)",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "3",
+          "cantidadcum": "10",
+          "descripcioncomercial": "MUESTRA MEDICA CAJA POR 10 TABLETAS. 1 BLISTER PVC-PVDC-ALUMINIO POR 10 TABLETAS. (IUM 1E1023281000103).",
+          "estadocum": "Activo",
+          "muestramedica": "Si"
+        },
+        {
+          "consecutivocum": "4",
+          "cantidadcum": "30",
+          "descripcioncomercial": "MUESTRA MEDICA CAJA PLEGADIZA POR 30 TABLETAS. 3 BLISTER POR 10 TABLETAS CADA UNO (IUM 1E1023281000104).",
+          "estadocum": "Activo",
+          "muestramedica": "Si"
+        },
+        {
+          "consecutivocum": "5",
+          "cantidadcum": "10",
+          "descripcioncomercial": "GENÉRICO COMERCIAL: CAJA POR 10 TABLETAS. 1 BLISTER PVC-PVDC-ALUMINIO POR 10 TABLETAS",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "6",
+          "cantidadcum": "30",
+          "descripcioncomercial": "GENÉRICO COMERCIAL: CAJA POR 30 TABLETAS. 3 BLISTER PVC-PVDC-ALUMINIO POR 10 TABLETAS CADA UNO.",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "7",
+          "cantidadcum": "10",
+          "descripcioncomercial": "GENÉRICO MUESTRA MEDICA: CAJA POR 10 TABLETAS. 1 BLÍSTER PVC-PVDC-ALUMINIO POR 10 TABLETAS.",
+          "estadocum": "Activo",
+          "muestramedica": "Si"
+        }
+      ]
+    },
+    {
+      "expediente": "20202924",
+      "producto": "FIRIALTA® 20MG TABLETAS RECUBIERTAS",
+      "titular": "BAYER AG",
+      "registrosanitario": "INVIMA 2024M-0021607",
+      "principioactivo": "FINERENONA MICRONIZADO",
+      "cantidad": "20",
+      "unidadmedida": "mg",
+      "viaadministracion": "ORAL",
+      "unidadreferencia": "TABLETA RECUBIERTA",
+      "formafarmaceutica": "TABLETA RECUBIERTA",
+      "atc": "C03DA05",
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=331",
+      "inserto_colombia_final_verificado": false,
+      "stock_confirmado": false,
+      "pauta_aprobada": false,
+      "bloqueo_identidad": null,
+      "cum": [
+        {
+          "consecutivocum": "1",
+          "cantidadcum": "28",
+          "descripcioncomercial": "CAJA CON 28 TABLETAS RECUBIERTAS (2 BLÍSTER CON 14 TABLETAS C/U) EN BLÍSTER AL/PVC/PVDC",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "2",
+          "cantidadcum": "14",
+          "descripcioncomercial": "M. MÉDICA: CAJA CON 14 TABLETAS RECUBIERTAS (1 BLÍSTER CON 14 TABLETAS C/U) EN BLÍSTER AL/PVC/PVDC",
+          "estadocum": "Activo",
+          "muestramedica": "Si"
+        }
+      ]
+    },
+    {
+      "expediente": "20202931",
+      "producto": "FIRIALTA® 10 MG TABLETAS RECUBIERTAS",
+      "titular": "BAYER AG",
+      "registrosanitario": "INVIMA 2024M-0021588",
+      "principioactivo": "FINERENONA MICRONIZADA",
+      "cantidad": "10",
+      "unidadmedida": "mg",
+      "viaadministracion": "ORAL",
+      "unidadreferencia": "TABLETA RECUBIERTA",
+      "formafarmaceutica": "TABLETA RECUBIERTA",
+      "atc": "C03DA05",
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=331",
+      "inserto_colombia_final_verificado": false,
+      "stock_confirmado": false,
+      "pauta_aprobada": false,
+      "bloqueo_identidad": null,
+      "cum": [
+        {
+          "consecutivocum": "1",
+          "cantidadcum": "28",
+          "descripcioncomercial": "CAJA CON 28 TABLETAS RECUBIERTAS (2 BLÍSTER CON 14 TABLETAS C/U) EN BLÍSTER AL/PVC/PVDC",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "2",
+          "cantidadcum": "14",
+          "descripcioncomercial": "M. MÉDICA: CAJA CON 14 TABLETAS RECUBIERTAS(1 BLÍSTER CON 14 TABLETAS C/U) EN BLÍSTER AL/PVC/PVDC",
+          "estadocum": "Activo",
+          "muestramedica": "Si"
+        }
+      ]
+    },
+    {
+      "expediente": "20248216",
+      "producto": "ESPIRONOLACTONA 25 MG TABLETA RECUBIERTA",
+      "titular": "MOMENTA FARMACEUTICA S.A.S.",
+      "registrosanitario": "INVIMA 2024M-0021237",
+      "principioactivo": "ESPIRONOLACTONA",
+      "cantidad": "25",
+      "unidadmedida": "mg",
+      "viaadministracion": "ORAL",
+      "unidadreferencia": "TABLETA RECUBIERTA",
+      "formafarmaceutica": "TABLETA RECUBIERTA",
+      "atc": "C03DA01",
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=367",
+      "inserto_colombia_final_verificado": false,
+      "stock_confirmado": false,
+      "pauta_aprobada": false,
+      "bloqueo_identidad": null,
+      "cum": [
+        {
+          "consecutivocum": "1",
+          "cantidadcum": "20",
+          "descripcioncomercial": "CAJA PLEGADIZA CON 20 TABLETAS RECUBIERTAS EN BLISTER ALUMINIO + PVC /PVDC /AMBAR",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "2",
+          "cantidadcum": "100",
+          "descripcioncomercial": "CAJA PLEGADIZA CON 100 TABLETAS RECUBIERTAS EN BLISTER ALUMINIO + PVC /PVDC /AMBAR",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "3",
+          "cantidadcum": "20",
+          "descripcioncomercial": "MUESTRA MEDICA: CAJA PLEGADIZA CON 20 TABLETAS RECUBIERTAS EN BLISTER ALUMINIO + PVC /PVDC /AMBAR",
+          "estadocum": "Activo",
+          "muestramedica": "Si"
+        },
+        {
+          "consecutivocum": "4",
+          "cantidadcum": "100",
+          "descripcioncomercial": "MUESTRA MEDICA: CAJA PLEGADIZA CON 100 TABLETAS RECUBIERTAS EN BLISTER ALUMINIO + PVC /PVDC /AMBAR",
+          "estadocum": "Activo",
+          "muestramedica": "Si"
+        }
+      ]
+    },
+    {
+      "expediente": "20266485",
+      "producto": "ESPIRONOLACTONA 25 MG TABLETAS RECUBIERTAS",
+      "titular": "ANNORA PHARMA PRIVATE LIMITED",
+      "registrosanitario": "INVIMA 2025M-0022260",
+      "principioactivo": "ESPIRINOLACTONA",
+      "cantidad": "25",
+      "unidadmedida": "mg",
+      "viaadministracion": "ORAL",
+      "unidadreferencia": "CADA TABLETA RECUBIERTA",
+      "formafarmaceutica": "TABLETA RECUBIERTA",
+      "atc": "C03DA01",
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=383",
+      "inserto_colombia_final_verificado": false,
+      "stock_confirmado": false,
+      "pauta_aprobada": false,
+      "bloqueo_identidad": "Principio activo ESPIRINOLACTONA literal en registro/CUM; error aparente, verificar rótulo exacto.",
+      "cum": [
+        {
+          "consecutivocum": "1",
+          "cantidadcum": "10",
+          "descripcioncomercial": "CAJA PLEGADIZA X 1 BLÍSTER TRASPARENTE EN PVC/PVDC-ALU X 10 TABLETAS RECUBIERTAS (10 TABLETAS RECUBIERTAS)",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "2",
+          "cantidadcum": "20",
+          "descripcioncomercial": "CAJA PLEGADIZA X 2 BLÍSTER TRASPARENTE EN PVC/PVDC-ALU X 10 TABLETAS RECUBIERTAS (20 TABLETAS RECUBIERTAS)",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "3",
+          "cantidadcum": "30",
+          "descripcioncomercial": "CAJA PLEGADIZA X 3 BLÍSTER TRASPARENTE EN PVC/PVDC-ALU X 10 TABLETAS RECUBIERTAS (30 TABLETAS RECUBIERTAS)",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "4",
+          "cantidadcum": "60",
+          "descripcioncomercial": "CAJA PLEGADIZA X 6 BLÍSTER TRASPARENTE EN PVC/PVDC-ALU X 10 TABLETAS RECUBIERTAS (60 TABLETAS RECUBIERTAS)",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "5",
+          "cantidadcum": "100",
+          "descripcioncomercial": "CAJA PLEGADIZA X 10 BLÍSTER TRASPARENTE EN PVC/PVDC-ALU X 10 TABLETAS RECUBIERTAS (100 TABLETAS RECUBIERTAS)",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "6",
+          "cantidadcum": "200",
+          "descripcioncomercial": "CAJA PLEGADIZA X 20 BLÍSTER TRASPARENTE EN PVC/PVDC-ALU X 10 TABLETAS RECUBIERTAS (200 TABLETAS RECUBIERTAS)",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "7",
+          "cantidadcum": "10",
+          "descripcioncomercial": "MUESTRA MÉDICA CAJA PLEGADIZA X 1 BLÍSTER TRASPARENTE EN PVC/PVDC-ALU X 10 TABLETAS RECUBIERTAS (10 TABLETAS RECUBIERTAS)",
+          "estadocum": "Activo",
+          "muestramedica": "Si"
+        },
+        {
+          "consecutivocum": "8",
+          "cantidadcum": "30",
+          "descripcioncomercial": "MUESTRA MÉDICA CAJA PLEGADIZA X 3 BLÍSTERS TRASPARENTE EN PVC/PVDC-ALU X 10 TABLETAS RECUBIERTAS (30 TABLETAS RECUBIERTAS)",
+          "estadocum": "Activo",
+          "muestramedica": "Si"
+        }
+      ]
+    },
+    {
+      "expediente": "20266689",
+      "producto": "ESPIRONOLACTONA 100 MG TABLETAS RECUBIERTAS",
+      "titular": "ANNORA PHARMA PRIVATE LIMITED",
+      "registrosanitario": "INVIMA 2025M-0022179",
+      "principioactivo": "ESPIRONOLACTONA",
+      "cantidad": "100",
+      "unidadmedida": "mg",
+      "viaadministracion": "ORAL",
+      "unidadreferencia": "TABLETA RECUBIERTA",
+      "formafarmaceutica": "TABLETA RECUBIERTA",
+      "atc": "C03DA01",
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=383",
+      "inserto_colombia_final_verificado": false,
+      "stock_confirmado": false,
+      "pauta_aprobada": false,
+      "bloqueo_identidad": null,
+      "cum": [
+        {
+          "consecutivocum": "1",
+          "cantidadcum": "10",
+          "descripcioncomercial": "CAJA PLEGADIZA X 10 TABLETAS RECUBIERTAS EN BLÍSTER TRASPARENTE EN PVC/PVDC-ALU X 10 TABLETAS RECUBIERTAS",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "2",
+          "cantidadcum": "20",
+          "descripcioncomercial": "CAJA PLEGADIZA X 20 TABLETAS RECUBIERTAS EN BLÍSTER TRASPARENTE EN PVC/PVDC-ALU X 10 TABLETAS RECUBIERTAS",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "3",
+          "cantidadcum": "30",
+          "descripcioncomercial": "CAJA PLEGADIZA X 30 TABLETAS RECUBIERTAS EN BLÍSTER TRASPARENTE EN PVC/PVDC-ALU X 10 TABLETAS RECUBIERTAS",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "4",
+          "cantidadcum": "60",
+          "descripcioncomercial": "CAJA PLEGADIZA X 60 TABLETAS RECUBIERTAS EN BLÍSTER TRASPARENTE EN PVC/PVDC-ALU X 10 TABLETAS RECUBIERTAS",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "5",
+          "cantidadcum": "100",
+          "descripcioncomercial": "CAJA PLEGADIZA X 100 TABLETAS RECUBIERTAS EN BLÍSTER TRASPARENTE EN PVC/PVDC-ALU X 10 TABLETAS RECUBIERTAS",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "6",
+          "cantidadcum": "200",
+          "descripcioncomercial": "CAJA PLEGADIZA X 200 TABLETAS RECUBIERTAS EN BLÍSTER TRASPARENTE EN PVC/PVDC-ALU X 10 TABLETAS RECUBIERTAS",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "7",
+          "cantidadcum": "10",
+          "descripcioncomercial": "MUESTRA MÉDICA: CAJA PLEGADIZA X 10 TABLETAS RECUBIERTAS EN BLÍSTERS TRASPARENTE EN PVC/PVDC-ALU X 10 TABLETAS RECUBIERTAS",
+          "estadocum": "Activo",
+          "muestramedica": "Si"
+        },
+        {
+          "consecutivocum": "8",
+          "cantidadcum": "30",
+          "descripcioncomercial": "MUESTRA MÉDICA: CAJA PLEGADIZA X 30 TABLETAS RECUBIERTAS EN BLÍSTERS TRASPARENTE EN PVC/PVDC-ALU X 10 TABLETAS RECUBIERTAS",
+          "estadocum": "Activo",
+          "muestramedica": "Si"
+        }
+      ]
+    },
+    {
+      "expediente": "20275104",
+      "producto": "EPLERENONA 50 MG TABLETAS RECUBIERTAS",
+      "titular": "ANNORA PHARMA PRIVATE LIMITED",
+      "registrosanitario": "INVIMA 2026M-0022728",
+      "principioactivo": "EPLERENONA",
+      "cantidad": "50",
+      "unidadmedida": "mg",
+      "viaadministracion": "ORAL",
+      "unidadreferencia": "TABLETAS RECUBIERTAS",
+      "formafarmaceutica": "TABLETA RECUBIERTA",
+      "atc": "C03DA04",
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=390",
+      "inserto_colombia_final_verificado": false,
+      "stock_confirmado": false,
+      "pauta_aprobada": false,
+      "bloqueo_identidad": null,
+      "cum": [
+        {
+          "consecutivocum": "1",
+          "cantidadcum": "30",
+          "descripcioncomercial": "CAJA PLEGADIZA X 3 BLÍSTERS PVC/ALUMINIO BLANCO OPACO X 10 TABLETAS RECUBIERTAS (30 TABLETAS RECUBIERTAS)",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "2",
+          "cantidadcum": "100",
+          "descripcioncomercial": "CAJA PLEGADIZA X 10 BLÍSTERS PVC/ALUMINIO BLANCO OPACO X 10 TABLETAS RECUBIERTAS (100 TABLETAS RECUBIERTAS)",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "3",
+          "cantidadcum": "10",
+          "descripcioncomercial": "MUESTRA MEDICA: CAJA PLEGADIZA X 1 BLÍSTER PVC/ALUMINIO BLANCO OPACO X 10 TABLETAS RECUBIERTAS (10 TABLETAS RECUBIERTAS)",
+          "estadocum": "Activo",
+          "muestramedica": "Si"
+        }
+      ]
+    },
+    {
+      "expediente": "20275406",
+      "producto": "EPLERENONA 25 MG TABLETAS RECUBIERTAS",
+      "titular": "ANNORA PHARMA PRIVATE LIMITED",
+      "registrosanitario": "INVIMA 2026M-0022802",
+      "principioactivo": "EPLERENONA",
+      "cantidad": "25",
+      "unidadmedida": "mg",
+      "viaadministracion": "ORAL",
+      "unidadreferencia": "TABLETAS RECUBIERTAS",
+      "formafarmaceutica": "TABLETA RECUBIERTA",
+      "atc": "C03DA04",
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=390",
+      "inserto_colombia_final_verificado": false,
+      "stock_confirmado": false,
+      "pauta_aprobada": false,
+      "bloqueo_identidad": null,
+      "cum": [
+        {
+          "consecutivocum": "1",
+          "cantidadcum": "30",
+          "descripcioncomercial": "CAJA PLEGADIZA X 3 BLÍSTERS PVC/ALUMINIO BLANCO OPACO X 10 TABLETAS RECUBIERTAS (30 TABLETAS RECUBIERTAS)",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "2",
+          "cantidadcum": "100",
+          "descripcioncomercial": "CAJA PLEGADIZA X 10 BLÍSTERS PVC/ALUMINIO BLANCO OPACO X 10 TABLETAS RECUBIERTAS (100 TABLETAS RECUBIERTAS)",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "3",
+          "cantidadcum": "10",
+          "descripcioncomercial": "MUESTRA MÉDICA: CAJA PLEGADIZA X 1 BLÍSTER PVC/ALUMINIO BLANCO OPACO X 10 TABLETAS RECUBIERTAS (10 TABLETAS RECUBIERTAS)",
+          "estadocum": "Activo",
+          "muestramedica": "Si"
+        }
+      ]
+    },
+    {
+      "expediente": "29282",
+      "producto": "ALDACTONE 100MG TABLETAS",
+      "titular": "PFIZER S.A.S.",
+      "registrosanitario": "INVIMA 2023M-000517-R5",
+      "principioactivo": "ESPIRONOLACTONA",
+      "cantidad": "100",
+      "unidadmedida": "mg",
+      "viaadministracion": "ORAL",
+      "unidadreferencia": "TABLETA",
+      "formafarmaceutica": "TABLETA",
+      "atc": "C03DA01",
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=7",
+      "inserto_colombia_final_verificado": false,
+      "stock_confirmado": false,
+      "pauta_aprobada": false,
+      "bloqueo_identidad": null,
+      "cum": [
+        {
+          "consecutivocum": "1",
+          "cantidadcum": "20",
+          "descripcioncomercial": "CAJA POR 20 TABLETAS EN BLISTER PVC/ ALUMINIO.",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "2",
+          "cantidadcum": "1",
+          "descripcioncomercial": "MUESTRA MÉDICA: CAJA POR 1 TABLETAS EN BLISTER PVC/ ALUMINIO.",
+          "estadocum": "Inactivo",
+          "muestramedica": "Si"
+        },
+        {
+          "consecutivocum": "3",
+          "cantidadcum": "10",
+          "descripcioncomercial": "MUESTRA MÉDICA: CAJA POR 10 TABLETAS EN BLISTER PVC/ ALUMINIO.",
+          "estadocum": "Inactivo",
+          "muestramedica": "Si"
+        },
+        {
+          "consecutivocum": "4",
+          "cantidadcum": "2",
+          "descripcioncomercial": "MUESTRA MÉDICA: CAJA POR 2 TABLETAS EN BLISTER PVC/ ALUMINIO.",
+          "estadocum": "Inactivo",
+          "muestramedica": "Si"
+        },
+        {
+          "consecutivocum": "5",
+          "cantidadcum": "20",
+          "descripcioncomercial": "MUESTRA MÉDICA: CAJA POR 20 TABLETAS EN BLISTER PVC/ ALUMINIO.",
+          "estadocum": "Inactivo",
+          "muestramedica": "Si"
+        },
+        {
+          "consecutivocum": "6",
+          "cantidadcum": "1",
+          "descripcioncomercial": "CAJA POR 1 TABLETAS EN BLISTER PVC/ ALUMINIO.",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "7",
+          "cantidadcum": "2",
+          "descripcioncomercial": "CAJA POR 2 TABLETAS EN BLISTER PVC/ ALUMINIO.",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "8",
+          "cantidadcum": "10",
+          "descripcioncomercial": "CAJA POR 4 TABLETAS EN BLISTER PVC/ ALUMINIO.",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "9",
+          "cantidadcum": "20",
+          "descripcioncomercial": "CAJA POR 10 TABLETAS EN BLISTER PVC/ ALUMINIO.",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "10",
+          "cantidadcum": "30",
+          "descripcioncomercial": "CAJA POR 30 TABLETAS EN BLISTER PVC/ ALUMINIO.",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "11",
+          "cantidadcum": "1",
+          "descripcioncomercial": "MUESTRA MÉDICA: CAJA POR 1 TABLETAS EN BLISTER PVC/ ALUMINIO",
+          "estadocum": "Activo",
+          "muestramedica": "Si"
+        },
+        {
+          "consecutivocum": "12",
+          "cantidadcum": "2",
+          "descripcioncomercial": "MUESTRA MÉDICA: CAJA POR 2 TABLETAS EN BLISTER PVC/ ALUMINIO",
+          "estadocum": "Activo",
+          "muestramedica": "Si"
+        },
+        {
+          "consecutivocum": "13",
+          "cantidadcum": "4",
+          "descripcioncomercial": "MUESTRA MÉDICA: CAJA POR 4 TABLETAS EN BLISTER PVC/ ALUMINIO",
+          "estadocum": "Activo",
+          "muestramedica": "Si"
+        },
+        {
+          "consecutivocum": "14",
+          "cantidadcum": "10",
+          "descripcioncomercial": "MUESTRA MÉDICA: CAJA POR 10 TABLETAS EN BLISTER PVC/ ALUMINIO",
+          "estadocum": "Activo",
+          "muestramedica": "Si"
+        },
+        {
+          "consecutivocum": "16",
+          "cantidadcum": "20",
+          "descripcioncomercial": "MUESTRA MÉDICA: CAJA POR 20 TABLETAS EN BLISTER PVC/ ALUMINIO",
+          "estadocum": "Activo",
+          "muestramedica": "Si"
+        },
+        {
+          "consecutivocum": "17",
+          "cantidadcum": "30",
+          "descripcioncomercial": "MUESTRA MÉDICA: CAJA POR 30 TABLETAS EN BLISTER PVC/ ALUMINIO",
+          "estadocum": "Activo",
+          "muestramedica": "Si"
+        }
+      ]
+    },
+    {
+      "expediente": "49664",
+      "producto": "ALDACTONE® TABLETAS 25 MG",
+      "titular": "PFIZER S.A.S.",
+      "registrosanitario": "INVIMA 2023M-006221-R4",
+      "principioactivo": "ESPIRONOLACTONA",
+      "cantidad": "25",
+      "unidadmedida": "mg",
+      "viaadministracion": "ORAL",
+      "unidadreferencia": "TABLETA",
+      "formafarmaceutica": "TABLETA",
+      "atc": "C03DA01",
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=24",
+      "inserto_colombia_final_verificado": false,
+      "stock_confirmado": false,
+      "pauta_aprobada": false,
+      "bloqueo_identidad": null,
+      "cum": [
+        {
+          "consecutivocum": "1",
+          "cantidadcum": "10",
+          "descripcioncomercial": "CAJA POR 10 TABLETAS EN BLISTER PVC/ ALUMINIO",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "2",
+          "cantidadcum": "20",
+          "descripcioncomercial": "CAJA POR 20 TABLETAS EN BLISTER PVC/ ALUMINIO",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "3",
+          "cantidadcum": "2",
+          "descripcioncomercial": "CAJA POR 2 TABLETAS EN BLISTER PVC/ ALUMINIO",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "4",
+          "cantidadcum": "1",
+          "descripcioncomercial": "CAJA POR 1 TABLETAS EN BLISTER PVC/ ALUMINIO",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "5",
+          "cantidadcum": "4",
+          "descripcioncomercial": "CAJA POR 4 TABLETAS EN BLISTER PVC/ ALUMINIO",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "6",
+          "cantidadcum": "30",
+          "descripcioncomercial": "CAJA POR 30 TABLETAS EN BLISTER PVC/ ALUMINIO",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "7",
+          "cantidadcum": "10",
+          "descripcioncomercial": "MUESTRA MEDICA: CAJA POR 10 TABLETAS EN BLISTER PVC/ ALUMINIO",
+          "estadocum": "Activo",
+          "muestramedica": "Si"
+        },
+        {
+          "consecutivocum": "8",
+          "cantidadcum": "20",
+          "descripcioncomercial": "MUESTRA MEDICA: CAJA POR 20 TABLETAS EN BLISTER PVC/ ALUMINIO",
+          "estadocum": "Activo",
+          "muestramedica": "Si"
+        },
+        {
+          "consecutivocum": "9",
+          "cantidadcum": "2",
+          "descripcioncomercial": "MUESTRA MEDICA: CAJA POR 2 TABLETAS EN BLISTER PVC/ ALUMINIO",
+          "estadocum": "Activo",
+          "muestramedica": "Si"
+        },
+        {
+          "consecutivocum": "10",
+          "cantidadcum": "1",
+          "descripcioncomercial": "MUESTRA MEDICA: CAJA POR 1 TABLETAS EN BLISTER PVC/ ALUMINIO",
+          "estadocum": "Activo",
+          "muestramedica": "Si"
+        },
+        {
+          "consecutivocum": "11",
+          "cantidadcum": "4",
+          "descripcioncomercial": "MUESTRA MEDICA: CAJA POR 4 TABLETAS EN BLISTER PVC/ ALUMINIO",
+          "estadocum": "Activo",
+          "muestramedica": "Si"
+        },
+        {
+          "consecutivocum": "12",
+          "cantidadcum": "30",
+          "descripcioncomercial": "MUESTRA MEDICA: CAJA POR 30 TABLETAS EN BLISTER PVC/ ALUMINIO",
+          "estadocum": "Activo",
+          "muestramedica": "Si"
+        },
+        {
+          "consecutivocum": "13",
+          "cantidadcum": "15",
+          "descripcioncomercial": "MUESTRA MEDICA: CAJA POR 15 TABLETAS EN BLISTER PVC/ALUMINIO",
+          "estadocum": "Activo",
+          "muestramedica": "Si"
+        },
+        {
+          "consecutivocum": "14",
+          "cantidadcum": "15",
+          "descripcioncomercial": "CAJA POR 15 TABLETAS EN BLISTER PVC/ALUMINIO",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        }
+      ]
+    }
+  ],
+  "expedientes_sin_cum": [
+    {
+      "expediente": "20222234",
+      "nombre": "Firialta 20 mg",
+      "fuente": "https://www.invima.gov.co/biblioteca/download/123253#page=27",
+      "nota": "Concepto 20/2024 remite acta15; sin filas CUM y sin coincidencia en los tres listados octubre consultados; no contar como registro comercial."
+    },
+    {
+      "expediente": "20224013",
+      "nombre": "Firialta 10 mg",
+      "fuente": "https://www.invima.gov.co/biblioteca/download/123253#page=27",
+      "nota": "Concepto 20/2024; no CUM ni coincidencia en listado oct; no contar como registro comercial."
+    }
+  ],
+  "fuentes_producto": {
+    "aldactone_historico": "https://www.invima.gov.co/invima_website/static/attachments/medicamentos_sala_especializada_medicamentos_sintesis/Acta_20No._2025_20de_202014_20SEMPB.pdf#page=52",
+    "genfar_previo": "https://www.genfar.com/package-insert/colombia/CO_ESPIRONOLACTONA_TAB_25mg_PI_L_Clean.pdf",
+    "inspra_historico": "https://www.aspenlatam.com/wp-content/uploads/2024/11/IPP_Inspra-25mg_CDSv9.0_26May2015_v2.0_Aprob_17Jul2017.pdf",
+    "firialta_acta": "https://www.invima.gov.co/biblioteca/download/123360#page=32",
+    "abastecimiento": "https://www.invima.gov.co/biblioteca/download/146334#page=79"
+  },
+  "nota": "Sin ficha final para registros actuales. CUM cantidadcum corresponde a empaque, no dosis; no stock; no extrapolar dosificación de un fabricante a otro."
+}
