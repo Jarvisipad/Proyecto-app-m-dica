@@ -1,0 +1,3934 @@
+{
+  "fecha_consulta": "2026-12-26",
+  "estado": "borrador documental; no aprobado",
+  "fuente": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+  "consulta": "ATC B01AB05/B01AB01 o textos ENOXAPAR, HEPARINA SODICA/SÓDICA; reconsulta exacta de expedientes",
+  "filas": 2437,
+  "excluido": {
+    "expediente": "206903",
+    "producto": "LIOTON gel tópico",
+    "filas": 18,
+    "cum": 6,
+    "motivo": "Tópico no apto para profilaxis sistémica"
+  },
+  "registro": "https://www.invima.gov.co/biblioteca/download/146366 (octubre 2026)",
+  "temporales": {
+    "expedientes": [
+      "19960639",
+      "19960640",
+      "19960641",
+      "19960642",
+      "20158775",
+      "20222858"
+    ],
+    "fuente": "https://www.invima.gov.co/biblioteca/download/146368 pp20,80,100",
+    "CUM_exactos": 0
+  },
+  "nueva_evaluacion": {
+    "expediente": "20274482",
+    "fuente": "https://www.invima.gov.co/biblioteca/download/144037#page=123",
+    "observacion": "Concepto favorable Pharmayect; no CUM ni coincidencia en listados octubre consultados; no inferir registro o stock"
+  },
+  "columnas_presentaciones": [
+    "CUM",
+    "estado",
+    "muestra",
+    "cantidadcum",
+    "descripcion"
+  ],
+  "productos": [
+    {
+      "expediente": "19942878",
+      "producto": "HEPARINA SODICA 25.000 UI INYECTABLE",
+      "registro": "INVIMA 2021MB-0003679-R2",
+      "titular": "COMERCIAL MEDICA S.A.S.",
+      "estado_registro": "Vigente",
+      "atc": "B01AB01",
+      "principios": [
+        [
+          "HEPARINA SÓDICA",
+          "5000",
+          "IU",
+          "MILILITRO"
+        ]
+      ],
+      "vias": [
+        "INTRAVENOSA",
+        "SUBCUTANEA"
+      ],
+      "roles": [
+        [
+          "FABRICANTE",
+          "GLAND PHARMA LTD"
+        ],
+        [
+          "IMPORTADOR",
+          "COMERCIAL MEDICA S.A.S."
+        ],
+        [
+          "IMPORTADOR",
+          "NEXT PHARMA SOURCING S.A.S."
+        ]
+      ],
+      "vigentes_octubre_pagina": 72,
+      "filas": 6,
+      "presentaciones": [
+        [
+          "19942878-1",
+          "Activo",
+          "No",
+          "25",
+          "CAJA POR 25 VIALES DE VIDRIO TIPO I CON TAPON DE BROMOBUTILO Y CIERRE DE ALUMINIO TIPO FLIP OFF CADA UNO"
+        ]
+      ],
+      "documento_parcial": "sin inserto exacto verificado"
+    },
+    {
+      "expediente": "19950452",
+      "producto": "CLENOX ®",
+      "registro": "INVIMA 2024MB-0004412-R2",
+      "titular": "PROCAPS S.A.",
+      "estado_registro": "Vigente",
+      "atc": "B01AB05",
+      "principios": [
+        [
+          "ENOXAPARINA SODICA (DE ORIGEN PORCINO)",
+          "100",
+          "mg",
+          "POR ML EN JERINGA PRELLENADA X 0.2. 0.4. 0.6 Y 0.8 ML"
+        ]
+      ],
+      "vias": [
+        "INTRAVENOSA",
+        "SUBCUTANEA"
+      ],
+      "roles": [
+        [
+          "FABRICANTE",
+          "PHARMAYECT S.A."
+        ]
+      ],
+      "vigentes_octubre_pagina": 79,
+      "filas": 310,
+      "presentaciones": [
+        [
+          "19950452-1",
+          "Activo",
+          "No",
+          "1",
+          "CAJA CON 1 JERINGA PRELLENADASIN DATOEN BLISTER PVC/PROPALCOTE POR 0.2 ML"
+        ],
+        [
+          "19950452-2",
+          "Activo",
+          "No",
+          "2",
+          "CAJA CON 2 JERINGAS PRELLENADAS EN BLISTER PVC/PROPALCOTESIN DATOPOR 0.2 ML CADA UNA"
+        ],
+        [
+          "19950452-3",
+          "Activo",
+          "No",
+          "10",
+          "CAJA CON 10 JERINGAS PRELLENADAS EN BLISTER PCV/PROPALCOTE POR 0.2 ML CADA UNA"
+        ],
+        [
+          "19950452-4",
+          "Activo",
+          "No",
+          "45",
+          "CAJA CON 45 JERINGAS PRELLENADAS EN BLISTER PVC/PROPALCOTE POR 0.2 ML CADA UNA"
+        ],
+        [
+          "19950452-5",
+          "Activo",
+          "No",
+          "90",
+          "CAJA POR 90 JERINGAS PRELLENADAS EN BLISTER PVC/PROPALCOTE POR 0.2 ML CADA UNA"
+        ],
+        [
+          "19950452-6",
+          "Activo",
+          "No",
+          "100",
+          "CAJA POR 100 JERINGAS PRELLENADAS EN BLISTER PVC/PROPALCOTE POR 0.2 ML CADA UNA."
+        ],
+        [
+          "19950452-7",
+          "Activo",
+          "No",
+          "1",
+          "CAJA CON 1 JERINGAS PRELLENADAS EN BLISTER PVC/PROPALCOTE POR 0.2 ML CON BIOCLICK DE SEGURIDAD."
+        ],
+        [
+          "19950452-8",
+          "Activo",
+          "No",
+          "2",
+          "CAJA CON 2 JERINGAS PRELLENADAS EN BLISTER PVC/PROPALCOTE POR 0. 2 ML CADA UNA. CON BIOCLICK DE SEGURIDAD."
+        ],
+        [
+          "19950452-9",
+          "Activo",
+          "No",
+          "10",
+          "CAJA CON 10 JERINGAS PRELLENADAS EN BLISTER PVC/PROPALCOTE POR 0. 2 ML CADA UNA. CON BIOCLICK DE SEGURIDAD."
+        ],
+        [
+          "19950452-10",
+          "Activo",
+          "No",
+          "45",
+          "CAJA CON 45 JERINGAS PRELLENADAS EN BLISTER PVC/PROPALCOTE POR 0. 2 ML CADA UNA. CON BIOCLICK DE SEGURIDAD."
+        ],
+        [
+          "19950452-11",
+          "Activo",
+          "No",
+          "90",
+          "CAJA CON 90 JERINGAS PRELLENADAS EN BLISTER PVC/PROPALCOTE POR 0. 2 ML CADA UNA. CON BIOCLICK DE SEGURIDAD."
+        ],
+        [
+          "19950452-12",
+          "Activo",
+          "No",
+          "100",
+          "CAJA CON 100 JERINGAS PRELLENADAS EN BLISTER PVC/PROPALCOTE POR 0. 2 ML CADA UNA. CON BIOCLICK DE SEGURIDAD."
+        ],
+        [
+          "19950452-13",
+          "Activo",
+          "No",
+          "45",
+          "USO INSTITUCIONAL: CAJA CON 45 JERINGAS PRELLENADAS EN BLISTER PVC/PROPALCOTE POR 0.2 ML CADA UNA. CON BIOCLICK DE SEGURIDAD"
+        ],
+        [
+          "19950452-14",
+          "Activo",
+          "No",
+          "90",
+          "USO INSTITUCIONAL: CAJA CON 90 JERINGAS PRELLENADAS EN BLISTER PVC/PROPALCOTE POR 0.2 ML CADA UNA. CON BIOCLICK DE SEGURIDAD"
+        ],
+        [
+          "19950452-15",
+          "Activo",
+          "No",
+          "100",
+          "USO INSTITUCIONAL: CAJA CON 100 JERINGAS PRELLENADAS EN BLISTER PVC/PROPALCOTE POR 0.2 ML CADA UNA. CON BIOCLICK DE SEGURIDAD"
+        ],
+        [
+          "19950452-16",
+          "Activo",
+          "No",
+          "1",
+          "CAJA CON 1 JERINGA PRELLENADA EN BLISTER PVC/ALUMINIO POR 0.2 ML."
+        ],
+        [
+          "19950452-17",
+          "Activo",
+          "No",
+          "2",
+          "CAJA CON 2 JERINGAS PRELLENADAS EN BLISTER PVC/ALUMINIO POR 0.2 ML CADA UNA."
+        ],
+        [
+          "19950452-18",
+          "Activo",
+          "No",
+          "10",
+          "CAJA CON 10 JERINGAS PRELLENADAS EN BLISTER PVC/ALUMINIO POR 0.2 ML CADA UNA."
+        ],
+        [
+          "19950452-19",
+          "Activo",
+          "No",
+          "45",
+          "CAJA CON 45 JERINGAS PRELLENADAS EN BLISTER PVC/ALUMINIO POR 0.2 ML CADA UNA."
+        ],
+        [
+          "19950452-20",
+          "Activo",
+          "No",
+          "90",
+          "CAJA CON 90 JERINGAS PRELLENADAS EN BLISTER PVC/ALUMINIO POR 0.2 ML CADA UNA."
+        ],
+        [
+          "19950452-21",
+          "Activo",
+          "No",
+          "100",
+          "CAJA CON 100 JERINGAS PRELLENADAS EN BLISTER PVC/ALUMINIO POR 0.2 ML CADA UNA."
+        ],
+        [
+          "19950452-22",
+          "Activo",
+          "No",
+          "1",
+          "CAJA CON 1 JERINGASIN DATOPRELLENADA EN BLISTER PVC/ALUMINIO POR 0.2 ML. CON BIOCLICK DE SEGURIDAD"
+        ],
+        [
+          "19950452-23",
+          "Activo",
+          "No",
+          "2",
+          "CAJA CON 2 JERINGASSIN DATOPRELLENADAS EN BLISTER PVC/ALUMINIO POR 0.2 ML CADA UNA.SIN DATOCON BIOCLICK DE SEGURIDAD"
+        ],
+        [
+          "19950452-24",
+          "Activo",
+          "No",
+          "10",
+          "CAJA CON 10 JERINGASSIN DATOPRELLENADAS EN BLISTER PVC/ALUMINIO POR 0.2 ML CADA UNA.SIN DATOCON BIOCLICK DE SEGURIDAD"
+        ],
+        [
+          "19950452-25",
+          "Activo",
+          "No",
+          "45",
+          "CAJA CON 45 JERINGASSIN DATOPRELLENADAS EN BLISTER PVC/ALUMINIO POR 0.2 ML CADA UNA.SIN DATOCON BIOCLICK DE SEGURIDAD"
+        ],
+        [
+          "19950452-26",
+          "Activo",
+          "No",
+          "90",
+          "CAJA CON 90 JERINGASSIN DATOPRELLENADAS EN BLISTER PVC/ALUMINIO POR 0.2 ML CADA UNA.SIN DATOCON BIOCLICK DE SEGURIDAD"
+        ],
+        [
+          "19950452-27",
+          "Activo",
+          "No",
+          "100",
+          "CAJA CON 100 JERINGASSIN DATOPRELLENADAS EN BLISTER PVC/ALUMINIO POR 0.2 ML CADA UNA.SIN DATOCON BIOCLICK DE SEGURIDAD"
+        ],
+        [
+          "19950452-28",
+          "Activo",
+          "No",
+          "45",
+          "USO INSTITUCIONAL : CAJA DISPENSADORA CON 45 JERINGASSIN DATOPRELLENADAS EN BLISTER PVC/ALUMINIO POR 0.2 ML CADASIN DATOUNA.SIN DATOCON BIOCLICK DE SEGURIDAD"
+        ],
+        [
+          "19950452-29",
+          "Activo",
+          "No",
+          "90",
+          "USO INSTITUCIONAL : CAJA DISPENSADORA CON 90 JERINGASSIN DATOPRELLENADAS EN BLISTER PVC/ALUMINIO POR 0.2 ML CADASIN DATOUNA.SIN DATOCON BIOCLICK DE SEGURIDAD"
+        ],
+        [
+          "19950452-30",
+          "Activo",
+          "No",
+          "100",
+          "USO INSTITUCIONAL :CAJA DISPENSADORA CON 100 JERINGASSIN DATOPRELLENADAS EN BLISTER PVC/ALUMINIO POR 0.2 ML CADASIN DATOUNA.SIN DATOCON BIOCLICK DE SEGURIDAD"
+        ],
+        [
+          "19950452-31",
+          "Activo",
+          "No",
+          "45",
+          "USO INSTITUCIONAL: CAJA CON 45 JERINGAS PRELLENADAS EN BLISTER PVC/ PROPALCOTE POR 0.2 ML CADA UNA."
+        ],
+        [
+          "19950452-32",
+          "Activo",
+          "No",
+          "90",
+          "USO INSTITUCIONAL: CAJA CON 90 JERINGAS PRELLENADAS EN BLISTER PVC/ PROPALCOTE POR 0.2 ML CADA UNO."
+        ],
+        [
+          "19950452-33",
+          "Activo",
+          "No",
+          "100",
+          "USO INSTITUCIONAL: CAJA CON 100 JERINGAS PRELLENADAS EN BLISTER PVC/ PROPALCOTE POR 0.2 ML CADA UNA."
+        ],
+        [
+          "19950452-34",
+          "Activo",
+          "No",
+          "45",
+          "USO INSTITUCIONAL : CAJA CON 45 JERINGAS PRELLENADAS EN BLISTER PVC/ ALUMINIO POR 0.2 ML CADA UNA."
+        ],
+        [
+          "19950452-35",
+          "Activo",
+          "No",
+          "90",
+          "USO INSTITUCIONAL : CAJA POR 90 JERINGAS PRELLENADAS EN BLISTER PVC/ ALUMINIO POR 0.2 ML CADA UNA."
+        ],
+        [
+          "19950452-36",
+          "Activo",
+          "No",
+          "100",
+          "USO INSTITUCIONAL : CAJA POR 100 JERINGAS PRELLENADAS EN BLISTER PVC/ ALUMINIO POR 0.2 ML CADA UNA."
+        ],
+        [
+          "19950452-37",
+          "Activo",
+          "No",
+          "2",
+          "CAJA POR DOS JERINGASSIN DATOPRELLENADAS EN BLISTER PVC/PROPALCOTE POR 0. 8 ML C/U."
+        ],
+        [
+          "19950452-38",
+          "Activo",
+          "No",
+          "1",
+          "CAJA POR UNA JERINGA PRELLENADAS EN BLISTER PVC/PROPALCOTE POR 0. 8 ML C/U."
+        ],
+        [
+          "19950452-39",
+          "Activo",
+          "No",
+          "10",
+          "CAJA POR DIEZ JERINGAS PRELLENADAS EN BLISTER PVC/PROPALCOTE POR 0. 8 ML C/U."
+        ],
+        [
+          "19950452-40",
+          "Activo",
+          "No",
+          "45",
+          "CAJA POR 45 JERINGAS PRELLENADAS EN BLISTER PVC/PROPALCOTE X 0.8 ML C/U"
+        ],
+        [
+          "19950452-41",
+          "Activo",
+          "No",
+          "90",
+          "CAJA POR 90 JERINGAS PRELLENADAS EN BLISTER PVC/PROPALCOTE X 0.8 ML C/U"
+        ],
+        [
+          "19950452-42",
+          "Activo",
+          "No",
+          "100",
+          "CAJA POR 100 JERINGAS PRELLENADAS EN BLISTER PVC/PROPALCOTE X 0.8 ML C/U"
+        ],
+        [
+          "19950452-43",
+          "Activo",
+          "No",
+          "1",
+          "CAJA CON 1 JERINGAS PRELLENADAS EN BLISTER PVC/PROPALCOTE PORSIN DATO0.8ML CADA UNA CON BIOCLICK DE SEGURIDAD."
+        ],
+        [
+          "19950452-44",
+          "Activo",
+          "No",
+          "2",
+          "CAJA CONSIN DATO2 JERINGAS PRELLENADAS EN BLISTER PVC/PROPALCOTE PORSIN DATO0.8ML CADA UNA CON BIOCLICK DE SEGURIDAD."
+        ],
+        [
+          "19950452-45",
+          "Activo",
+          "No",
+          "10",
+          "CAJA DISPENSADORA CON 10SIN DATOJERINGAS PRELLENADAS EN BLISTER PVC/PROPALCOTE POR 0.8ML CADA UNA CON BIOCLICK DE SEGURIDAD."
+        ],
+        [
+          "19950452-46",
+          "Activo",
+          "No",
+          "45",
+          "CAJA DISPENSADORA CON 45SIN DATOJERINGAS PRELLENADAS EN BLISTER PVC/PROPALCOTE POR 0.8ML CADA UNA CON BIOCLICK DE SEGURIDAD."
+        ],
+        [
+          "19950452-47",
+          "Activo",
+          "No",
+          "90",
+          "CAJA DISPENSADORA CON 90SIN DATOJERINGAS PRELLENADAS EN BLISTER PVC/PROPALCOTE POR 0.8ML CADA UNA CON BIOCLICK DE SEGURIDAD."
+        ],
+        [
+          "19950452-48",
+          "Activo",
+          "No",
+          "100",
+          "CAJA DISPENSADORA CON 100 JERINGAS PRELLENADAS EN BLISTER PVC/PROPALCOTE POR 0.8ML CADA UNA CON BIOCLICK DE SEGURIDAD."
+        ],
+        [
+          "19950452-49",
+          "Activo",
+          "No",
+          "1",
+          "CAJA CON UNA JERINGA PRELLENADAS EN BLISTER PVC/ALUMINIO POR 0.8 ML C/U"
+        ],
+        [
+          "19950452-50",
+          "Activo",
+          "No",
+          "2",
+          "CAJA CON DOS JERINGAS PRELLENADAS EN BLISTER PVC/ALUMINIO POR 0.8 ML C/U"
+        ],
+        [
+          "19950452-51",
+          "Activo",
+          "No",
+          "10",
+          "CAJA DISPENSADORA POR 10 JERINGAS PRELLENADAS EN BLISTER PVC/ALUMINIO POR O.8 ML C/U"
+        ],
+        [
+          "19950452-52",
+          "Activo",
+          "No",
+          "45",
+          "UCAJA DISPENSADORA POR 45 JERINGAS PRELLENADAS EN BLISTER PVC/ALUMINIO POR O.8 ML C/U"
+        ],
+        [
+          "19950452-53",
+          "Activo",
+          "No",
+          "90",
+          "CAJA DISPENSADORA POR 90 JERINGAS PRELLENADAS EN BLISTER PVC/ALUMINIO POR O.8 ML C/U"
+        ],
+        [
+          "19950452-54",
+          "Activo",
+          "No",
+          "100",
+          "CAJA DISPENSADORA POR 100 JERINGAS PRELLENADAS EN BLISTER PVC/ALUMINIO POR O.8 ML C/U"
+        ],
+        [
+          "19950452-55",
+          "Activo",
+          "No",
+          "1",
+          "CAJA CON UNA JERINGA PRELLENADAS EN BLISTER PVC/ALUMINIO POR 0.8 ML C/U CON BIOCLICK DE SEGURIDAD"
+        ],
+        [
+          "19950452-56",
+          "Activo",
+          "No",
+          "2",
+          "CAJA CON DOS JERINGAS PRELLENADAS EN BLISTER PVC/ALUMINIO POR 0.8 ML C/U CON BIOCLICK DE SEGURIDAD"
+        ],
+        [
+          "19950452-57",
+          "Activo",
+          "No",
+          "10",
+          "CAJA CON 10 JERINGAS PRELLENADAS EN BLISTER PVC/ALUMINIO POR 0.8 ML C/U CON BIOCLICK DE SEGURIDAD"
+        ],
+        [
+          "19950452-58",
+          "Activo",
+          "No",
+          "45",
+          "DISPENSADOR POR 45 JERINGAS PRELLENADAS EN BLISTER PVC/ALUMINIO POR 0.8 ML C/U CON BIOCLICK DE SEGURIDAD"
+        ],
+        [
+          "19950452-59",
+          "Activo",
+          "No",
+          "90",
+          "DISPENSADOR POR 90 JERINGAS PRELLENADAS EN BLISTER PVC/ALUMINIO POR 0.8 ML C/U CON BIOCLICK DE SEGURIDAD"
+        ],
+        [
+          "19950452-60",
+          "Activo",
+          "No",
+          "100",
+          "DISPENSADOR POR 100 JERINGAS PRELLENADAS EN BLISTER PVC/ALUMINIO POR 0.8 ML C/U CON BIOCLICK DE SEGURIDAD"
+        ],
+        [
+          "19950452-61",
+          "Activo",
+          "No",
+          "45",
+          "USO INSTITUCIONAL :CAJA CON 45SIN DATOJERINGAS PRELLENADAS EN BLISTER PVC/PROPALCOTE POR 0.8 ML C/U CON BIOCLICK DE SEGURIDAD"
+        ],
+        [
+          "19950452-62",
+          "Activo",
+          "No",
+          "90",
+          "USO INSTITUCIONAL :CAJA CON 90 JERINGAS PRELLENADAS EN BLISTER PVC/PROPALCOTE POR 0.8 ML C/U CON BIOCLICK DE SEGURIDAD"
+        ],
+        [
+          "19950452-63",
+          "Activo",
+          "No",
+          "100",
+          "USO INSTITUCIONAL:CAJA CON 100 JERINGAS PRELLENADAS EN BLISTER PVC/PROPALCOTE POR 0.8 ML C/U CON BIOCLICK DE SEGURIDAD"
+        ],
+        [
+          "19950452-64",
+          "Activo",
+          "No",
+          "45",
+          "USO INSTITUCIONAL: CAJA CONSIN DATO45SIN DATOJERINGAS PRELLENADAS EN BLISTER PVC/ALUMINIO POR 0.8 ML C/U CON BIOCLICK DE SEGURIDAD"
+        ],
+        [
+          "19950452-65",
+          "Activo",
+          "No",
+          "90",
+          "USO INSTITUCIONAL: CAJA CONSIN DATO90 JERINGAS PRELLENADAS EN BLISTER PVC/ALUMINIO POR 0.8 ML C/U CON BIOCLICK DE SEGURIDAD"
+        ],
+        [
+          "19950452-66",
+          "Activo",
+          "No",
+          "100",
+          "USO INSTITUCIONAL: CAJA CONSIN DATO100 JERINGAS PRELLENADAS EN BLISTER PVC/ALUMINIO POR 0.8 ML C/U CON BIOCLICK DE SEGURIDAD"
+        ],
+        [
+          "19950452-67",
+          "Activo",
+          "No",
+          "45",
+          "USO INSTITUCIONAL: CAJA CON 45 JERINGAS PRELLENADAS EN BLISTER PVC/PROPALCOTE POR 0.8 ML C/U."
+        ],
+        [
+          "19950452-68",
+          "Activo",
+          "No",
+          "90",
+          "USO INSTITUCIONAL: CAJA CON 90 JERINGAS PRELLENADAS EN BLISTER PVC/PROPALCOTE POR 0.8 ML C/U."
+        ],
+        [
+          "19950452-69",
+          "Activo",
+          "No",
+          "100",
+          "USO INSTITUCIONAL: CAJA CON 100 JERINGAS PRELLENADAS EN BLISTER PVC/PROPALCOTE POR 0.8 ML C/U."
+        ],
+        [
+          "19950452-70",
+          "Activo",
+          "No",
+          "45",
+          "USO INSTITUCIONAL: CAJA CONSIN DATO45 JERINGAS PRELLENADAS EN BLISTER PVC/ALUMINIO POR 0.8 ML C/U."
+        ],
+        [
+          "19950452-71",
+          "Activo",
+          "No",
+          "90",
+          "USO INSTITUCIONAL: CAJA CONSIN DATO90 JERINGAS PRELLENADAS EN BLISTER PVC/ALUMINIO POR 0.8 ML C/U."
+        ],
+        [
+          "19950452-72",
+          "Activo",
+          "No",
+          "100",
+          "USO INSTITUCIONAL: CAJA CONSIN DATO100 JERINGAS PRELLENADAS EN BLISTER PVC/ALUMINIO POR 0.8 ML C/U."
+        ],
+        [
+          "19950452-73",
+          "Activo",
+          "No",
+          "1",
+          "CAJA CON 1 JERINGA PRELLENADA EN BLISTER PVC/PROPALCOTE X 0.6 ML C/U."
+        ],
+        [
+          "19950452-74",
+          "Activo",
+          "No",
+          "2",
+          "CAJA CON 2 JERINGAS PRELLENADAS EN BLISTER PVC/PROPALCOTE X 0.6 ML C/U."
+        ],
+        [
+          "19950452-75",
+          "Activo",
+          "No",
+          "10",
+          "CAJA DISPENSADORA CON 10 JERINGAS PRELLENADAS EN BLISTER PVC/PROPALCOTE X 0.6 ML C/U."
+        ],
+        [
+          "19950452-76",
+          "Activo",
+          "No",
+          "45",
+          "CAJA DISPENSADORA CON 45 JERINGAS PRELLENADAS EN BLISTER PVC/PROPALCOTE POR 0.6 ML C/U."
+        ],
+        [
+          "19950452-77",
+          "Activo",
+          "No",
+          "90",
+          "CAJA DISPENSADORA CON 90 JERINGAS PRELLENADAS EN BLISTER PVC/PROPALCOTE X 0.6 ML C/U."
+        ],
+        [
+          "19950452-78",
+          "Activo",
+          "No",
+          "100",
+          "CAJA DISPENSADORA CON 100 JERINGAS PRELLENADAS EN BLISTER PVC/PROPALCOTESIN DATOX 0.6 ML C/U."
+        ],
+        [
+          "19950452-79",
+          "Activo",
+          "No",
+          "1",
+          "CAJA CON 1 JERINGA PRELLENADA EN BLISTER PVC/PROPALCOTE X 0.6 ML CONSIN DATOBIOCLICK DE SEGURIDAD."
+        ],
+        [
+          "19950452-80",
+          "Activo",
+          "No",
+          "2",
+          "CAJA CON 2 JERINGAS PRELLENADAS EN BLISTER PVC/PROPALCOTE CON 0.6 MLSIN DATOC/USIN DATOCONSIN DATOBIOCLICK DE SEGURIDAD."
+        ],
+        [
+          "19950452-81",
+          "Activo",
+          "No",
+          "10",
+          "CAJA DISPENSADORA CON 10 JERINGAS PRELLENADAS EN BLISTER PVC/PROPALCOTE POR 0.6 ML C/U CONSIN DATOBIOCLICKSIN DATODE SEGURIDAD."
+        ],
+        [
+          "19950452-82",
+          "Activo",
+          "No",
+          "45",
+          "CAJA DISPENSADORA CON 45 JERINGAS PRELLENADAS EN BLISTER PVC/PROPALCOTESIN DATOPOR 0.6 ML C/U CONSIN DATOBIOCLICKSIN DATODE SEGURIDAD."
+        ],
+        [
+          "19950452-83",
+          "Activo",
+          "No",
+          "90",
+          "CAJA DISPENSADORA CON 90 JERINGAS PRELLENADAS EN BLISTER PVC/PROPALCOTESIN DATOPOR 0.6 ML C/U CONSIN DATOBIOCLICKSIN DATODE SEGURIDAD."
+        ],
+        [
+          "19950452-84",
+          "Activo",
+          "No",
+          "100",
+          "CAJA DISPENSADORA CON 100 JERINGAS PRELLENADAS EN BLISTER PVC/PROPALCOTE POR 0.6 ML CADA UNA CONSIN DATOBIOCLICKSIN DATODE SEGURIDAD."
+        ],
+        [
+          "19950452-85",
+          "Activo",
+          "No",
+          "45",
+          "USO INSTITUCIONAL: CAJA DISPENSADORA CON 45 JERINGAS PRELLENADAS EN BLISTER PVC/PROPALCOTE POR 0.6 ML CADA UNA CONSIN DATOBIOCLICKSIN DATODE SEGURIDAD."
+        ],
+        [
+          "19950452-86",
+          "Activo",
+          "No",
+          "90",
+          "USO INSTITUCIONAL: CAJA DISPENSADORA CON 90 JERINGAS PRELLENADAS EN BLISTER PVC/PROPALCOTE POR 0.6 ML CADA UNA CONSIN DATOBIOCLICKSIN DATODE SEGURIDAD."
+        ],
+        [
+          "19950452-87",
+          "Activo",
+          "No",
+          "100",
+          "USO INSTITUCIONAL: CAJA DISPENSADORA CON 100SIN DATOJERINGAS PRELLENADAS EN BLISTER PVC/PROPALCOTE POR 0.6 ML CADA UNA CONSIN DATOBIOCLICKSIN DATODE SEGURIDAD."
+        ],
+        [
+          "19950452-88",
+          "Activo",
+          "No",
+          "1",
+          "CAJA CON UNASIN DATOJERINGA PRELLENADA EN BLISTER PVC/ ALUMINIO POR 0.6 ML."
+        ],
+        [
+          "19950452-89",
+          "Activo",
+          "No",
+          "2",
+          "CAJA CON DOS JERINGAS PRELLENADAS EN BLISTER PVC/ ALUMINIO POR 0.6 ML. C/U"
+        ],
+        [
+          "19950452-90",
+          "Activo",
+          "No",
+          "10",
+          "CAJA DISPENSADORA CON 10 JERINGAS PRELLENADAS EN BLISTER PVC/ ALUMINIO POR 0.6 ML. C/U"
+        ],
+        [
+          "19950452-91",
+          "Activo",
+          "No",
+          "45",
+          "CAJA DISPENSADORA CON 45 JERINGAS PRELLENADAS EN BLISTER PVC/ ALUMINIO POR 0.6 ML. C/U"
+        ],
+        [
+          "19950452-92",
+          "Activo",
+          "No",
+          "90",
+          "CAJA DISPENSADORA CON 90 JERINGAS PRELLENADAS EN BLISTER PVC/ ALUMINIO POR 0.6 ML. C/U"
+        ],
+        [
+          "19950452-93",
+          "Activo",
+          "No",
+          "100",
+          "CAJA DISPENSADORA CONSIN DATO100SIN DATOJERINGAS PRELLENADAS EN BLISTER PVC/ ALUMINIO POR 0.6 ML. C/U"
+        ],
+        [
+          "19950452-94",
+          "Activo",
+          "No",
+          "1",
+          "CAJA CON UNA JERINGA PRELLENADA EN BLISTER PVC/ ALUMINIO POR 0.6 ML CON BIOCLICK DE SEGURIDAD."
+        ],
+        [
+          "19950452-95",
+          "Activo",
+          "No",
+          "2",
+          "CAJA CON UNA Y DOSSIN DATOJERINGAS PRELLENADAS EN BLISTER PVC/ ALUMINIO POR 0.6 ML CON BIOCLICK DE SEGURIDAD."
+        ],
+        [
+          "19950452-96",
+          "Activo",
+          "No",
+          "1",
+          "CAJA DISPENSADORA CONSIN DATO10 JERINGAS PRELLENADAS EN BLISTER PVC/ ALUMINIO POR 0.6 ML C/U CON BIOCLICK DE SEGURIDAD."
+        ],
+        [
+          "19950452-97",
+          "Activo",
+          "No",
+          "45",
+          "DISPENSADOR CONSIN DATO45 JERINGAS PRELLENADA EN BLISTER PVC/ ALUMINIO POR 0.6 ML C/U CON BIOCLICK DE SEGURIDAD."
+        ],
+        [
+          "19950452-98",
+          "Activo",
+          "No",
+          "90",
+          "DISPENSADOR CONSIN DATO90 JERINGAS PRELLENADA EN BLISTER PVC/ ALUMINIO POR 0.6 ML C/U CON BIOCLICK DE SEGURIDAD."
+        ],
+        [
+          "19950452-99",
+          "Activo",
+          "No",
+          "100",
+          "DISPENSADOR CONSIN DATO100SIN DATOJERINGAS PRELLENADA EN BLISTER PVC/ ALUMINIO POR 0.6 ML C/U CON BIOCLICK DE SEGURIDAD."
+        ],
+        [
+          "19950452-100",
+          "Activo",
+          "No",
+          "45",
+          "USO INSTITUCIONAL : CAJA CONSIN DATO45 JERINGAS PRELLENADAS EN BLISTER PVC/ ALUMINIO POR 0.6 ML C/U CON BIOCLICK DE SEGURIDAD."
+        ],
+        [
+          "19950452-101",
+          "Activo",
+          "No",
+          "90",
+          "USO INSTITUCIONAL : CAJA CONSIN DATO90 JERINGAS PRELLENADAS EN BLISTER PVC/ ALUMINIO POR 0.6 ML C/U CON BIOCLICK DE SEGURIDAD."
+        ],
+        [
+          "19950452-102",
+          "Activo",
+          "No",
+          "100",
+          "USO INSTITUCIONAL : CAJA CON 100 JERINGAS PRELLENADAS EN BLISTER PVC/ ALUMINIO POR 0.6 ML C/U CON BIOCLICK DE SEGURIDAD."
+        ],
+        [
+          "19950452-103",
+          "Activo",
+          "No",
+          "45",
+          "USO INSTITUCIONAL: CAJA CON 45 JERINGAS PRELLENADAS EN BLISTER PVC/ PROPALCOTE POR 0.6 ML C/U."
+        ],
+        [
+          "19950452-104",
+          "Activo",
+          "No",
+          "90",
+          "USO INSTITUCIONAL: CAJA CON 90SIN DATOJERINGAS PRELLENADAS EN BLISTER PVC/ PROPALCOTE POR 0.6 ML C/U."
+        ],
+        [
+          "19950452-105",
+          "Activo",
+          "No",
+          "100",
+          "USO INSTITUCIONAL: CAJA CON 100SIN DATOJERINGAS PRELLENADAS EN BLISTER PVC/ PROPALCOTE POR 0.6 ML C/U."
+        ],
+        [
+          "19950452-106",
+          "Activo",
+          "No",
+          "45",
+          "USO INSTITUCIONAL: CAJA CONSIN DATO45 JERINGAS PRELLENADAS EN BLISTER PVC/ ALUMINIO POR 0.6 ML C/U."
+        ],
+        [
+          "19950452-107",
+          "Activo",
+          "No",
+          "90",
+          "USO INSTITUCIONAL: CAJA CONSIN DATO90SIN DATOJERINGAS PRELLENADAS EN BLISTER PVC/ ALUMINIO POR 0.6 ML C/U."
+        ],
+        [
+          "19950452-108",
+          "Activo",
+          "No",
+          "100",
+          "USO INSTITUCIONAL: CAJA CONSIN DATO100SIN DATOJERINGAS PRELLENADAS EN BLISTER PVC/ ALUMINIO POR 0.6 ML C/U."
+        ],
+        [
+          "19950452-109",
+          "Activo",
+          "No",
+          "1",
+          "CAJA POR 1SIN DATOJERINGA PRELLENADA EN BLISTER PVC/PROPALCOTE POR 0. 4 ML C/U."
+        ],
+        [
+          "19950452-110",
+          "Activo",
+          "No",
+          "2",
+          "CAJA POR 2 JERINGAS PRELLENADAS EN BLISTER PVC/PROPALCOTE POR 0. 4 ML C/U."
+        ],
+        [
+          "19950452-111",
+          "Activo",
+          "No",
+          "10",
+          "CAJA DISPENSADORA POR 10 JERINGAS PRELLENADAS EN BLISTER PVC/PROPALCOTE POR 0.4 ML C/U."
+        ],
+        [
+          "19950452-112",
+          "Activo",
+          "No",
+          "45",
+          "CAJA DISPENSADORA POR 45SIN DATOJERINGAS PRELLENADAS EN BLISTER PVC/PROPALCOTE POR 0.4 ML C/U."
+        ],
+        [
+          "19950452-113",
+          "Activo",
+          "No",
+          "90",
+          "CAJA DISPENSADORA POR 90SIN DATOJERINGAS PRELLENADAS EN BLISTER PVC/PROPALCOTE POR 0.4 ML C/U."
+        ],
+        [
+          "19950452-114",
+          "Activo",
+          "No",
+          "100",
+          "CAJA DISPENSADORA POR 100SIN DATOJERINGAS PRELLENADAS EN BLISTER PVC/PROPALCOTE POR 0.4 ML C/U."
+        ],
+        [
+          "19950452-115",
+          "Activo",
+          "No",
+          "1",
+          "CAJA POR 1SIN DATOJERINGA PRELLENADA EN BLISTER PVC/PROPALCOTE POR 0. 4 ML C/U CON BIOCLICK DESIN DATOSEGURIDAD"
+        ],
+        [
+          "19950452-116",
+          "Activo",
+          "No",
+          "2",
+          "CAJA POR 2 JERINGAS PRELLENADAS EN BLISTER PVC/PROPALCOTE POR 0. 4 ML C/U CON BIOCLICK DESIN DATOSEGURIDAD"
+        ],
+        [
+          "19950452-117",
+          "Activo",
+          "No",
+          "10",
+          "CAJA DISPENSADORA POR 10 JERINGAS PRELLENADAS EN BLISTER PVC/PROPALCOTESIN DATOPOR 0.4 ML CADA UNA CONSIN DATOBIOCLICKSIN DATODE SEGURIDAD"
+        ],
+        [
+          "19950452-118",
+          "Activo",
+          "No",
+          "45",
+          "CAJA DISPENSADORA POR45 JERINGAS PRELLENADAS EN BLISTER PVC/PROPALCOTESIN DATOPOR 0.4 ML CADA UNA CONSIN DATOBIOCLICKSIN DATODE SEGURIDAD"
+        ],
+        [
+          "19950452-119",
+          "Activo",
+          "No",
+          "90",
+          "CAJA DISPENSADORA POR 90 JERINGAS PRELLENADAS EN BLISTER PVC/PROPALCOTESIN DATOPOR 0.4 ML CADA UNA CONSIN DATOBIOCLICKSIN DATODE SEGURIDAD"
+        ],
+        [
+          "19950452-120",
+          "Activo",
+          "No",
+          "100",
+          "CAJA DISPENSADORA POR 100 JERINGAS PRELLENADAS EN BLISTER PVC/PROPALCOTESIN DATOPOR 0.4 ML CADA UNA CONSIN DATOBIOCLICKSIN DATODE SEGURIDAD"
+        ],
+        [
+          "19950452-121",
+          "Activo",
+          "No",
+          "1",
+          "CAJA POR UNASIN DATO JERINGA PRELLENADA EN BLISTER PVC/ALUMINIO POR 0.4 ML. C/U"
+        ],
+        [
+          "19950452-122",
+          "Activo",
+          "No",
+          "2",
+          "CAJA POR DOSSIN DATOJERINGAS PRELLENADAS EN BLISTER PVC/ALUMINIO POR 0.4 ML. C/USIN DATO."
+        ],
+        [
+          "19950452-123",
+          "Activo",
+          "No",
+          "10",
+          "CAJA DISPENSADORA POR 10 JERINGAS PRELLENADAS EN BLISTER PVC/ALUMINIO POR 0.4 ML C/U"
+        ],
+        [
+          "19950452-124",
+          "Activo",
+          "No",
+          "90",
+          "CAJA DISPENSADORA POR 90 JERINGAS PRELLENADAS EN BLISTER PVC/ALUMINIO POR 0.4 ML C/U"
+        ],
+        [
+          "19950452-125",
+          "Activo",
+          "No",
+          "100",
+          "CAJA DISPENSADORA POR 100SIN DATOJERINGAS PRELLENADAS EN BLISTER PVC/ALUMINIO POR 0.4 ML C/U"
+        ],
+        [
+          "19950452-126",
+          "Activo",
+          "No",
+          "45",
+          "CAJA DISPENSADORA POR 45 JERINGAS PRELLENADAS EN BLISTER PVC/ALUMINIO POR 0.4 ML C/U"
+        ],
+        [
+          "19950452-127",
+          "Activo",
+          "No",
+          "45",
+          "CAJA DISPENSADORA POR 45 JERINGAS PRELLENADAS EN BLISTER PVC/ALUMINIO POR O.4 ML"
+        ],
+        [
+          "19950452-128",
+          "Activo",
+          "No",
+          "90",
+          "CAJA DISPENSADORA POR 90 JERINGAS PRELLENADAS EN BLISTER PVC/ALUMINIO POR O.4 ML"
+        ],
+        [
+          "19950452-129",
+          "Activo",
+          "No",
+          "100",
+          "CAJA DISPENSADORA POR 100SIN DATOJERINGAS PRELLENADAS EN BLISTER PVC/ALUMINIO POR O.4 ML"
+        ],
+        [
+          "19950452-130",
+          "Activo",
+          "No",
+          "1",
+          "CAJA POR UNA JERINGA PRELLENADA EN BLISTER PVC/ALUMINIO POR 0.4 ML. C/U CON BIOCLICK DE SEGURIDAD"
+        ],
+        [
+          "19950452-131",
+          "Activo",
+          "No",
+          "2",
+          "CAJA POR DOSSIN DATOJERINGAS PRELLENADAS EN BLISTER PVC/ALUMINIO POR 0.4 ML. C/U CON BIOCLICK DE SEGURIDAD"
+        ],
+        [
+          "19950452-132",
+          "Activo",
+          "No",
+          "10",
+          "CAJA DISPENSADORA POR 10SIN DATOJERINGAS PRELLENADAS EN BLISTER PVC/ALUMINIO POR 0.4 ML C/U CON BIOCLICK DE SEGURIDAD"
+        ],
+        [
+          "19950452-133",
+          "Activo",
+          "No",
+          "45",
+          "CAJA DISPENSADORA POR 45 JERINGAS PRELLENADAS EN BLISTER PVC/ALUMINIO POR 0.4 ML C/U CON BIOCLICK DE SEGURIDAD"
+        ],
+        [
+          "19950452-134",
+          "Activo",
+          "No",
+          "90",
+          "CAJA DISPENSADORA PORSIN DATO90 JERINGAS PRELLENADAS EN BLISTER PVC/ALUMINIO POR 0.4 ML C/U CON BIOCLICK DE SEGURIDAD"
+        ],
+        [
+          "19950452-135",
+          "Activo",
+          "No",
+          "100",
+          "CAJA DISPENSADORA PORSIN DATO100SIN DATOJERINGAS PRELLENADAS EN BLISTER PVC/ALUMINIO POR 0.4 ML C/U CON BIOCLICK DE SEGURIDAD"
+        ],
+        [
+          "19950452-136",
+          "Activo",
+          "No",
+          "45",
+          "USO INSTITUCIONAL: CAJA DISPENSADORASIN DATOCON 45 JERINGAS PRELLENADAS EN BLISTER PVC/PROPALCOTE POR 0.4ML C/U CON BIOCLICK DE SEGURIDAD"
+        ],
+        [
+          "19950452-137",
+          "Activo",
+          "No",
+          "90",
+          "USO INSTITUCIONAL: CAJA DISPENSADORASIN DATOCON 90 JERINGAS PRELLENADAS EN BLISTER PVC/PROPALCOTE POR 0.4ML C/U CON BIOCLICK DE SEGURIDAD"
+        ],
+        [
+          "19950452-138",
+          "Activo",
+          "No",
+          "100",
+          "USO INSTITUCIONAL :CAJA DISPENSADORASIN DATOCONSIN DATO100SIN DATOJERINGAS PRELLENADAS EN BLISTER PVC/PROPALCOTE POR 0.4ML C/U CON BIOCLICK DE SEGURIDAD"
+        ],
+        [
+          "19950452-139",
+          "Activo",
+          "No",
+          "45",
+          "USO INSTITUCIONAL: CAJA DISPENSADORA CON 45 JERINGAS PRELLENADAS EN BLISTER PVC /ALUMINIO POR 0.4 ML C/U CON BIOCLICK DE SEGURIDAD"
+        ],
+        [
+          "19950452-140",
+          "Activo",
+          "No",
+          "90",
+          "USO INSTITUCIONAL: CAJA DISPENSADORA CON 90SIN DATOJERINGAS PRELLENADAS EN BLISTER PVC /ALUMINIO POR 0.4 ML C/U CON BIOCLICK DE SEGURIDAD"
+        ],
+        [
+          "19950452-141",
+          "Activo",
+          "No",
+          "100",
+          "USO INSTITUCIONAL: CAJA DISPENSADORA CON 100 JERINGAS PRELLENADAS EN BLISTER PVC /ALUMINIO POR 0.4 ML C/U CON BIOCLICK DE SEGURIDAD"
+        ],
+        [
+          "19950452-142",
+          "Activo",
+          "No",
+          "45",
+          "USO INSTITUCIONAL: CAJASIN DATOCON 45 JERINGAS PRELLENADAS EN BLISTER PVC/PROPALCOTE POR 0.4ML C/U"
+        ],
+        [
+          "19950452-143",
+          "Activo",
+          "No",
+          "90",
+          "USO INSTITUCIONAL: CAJASIN DATOCON 90SIN DATOJERINGAS PRELLENADAS EN BLISTER PVC/PROPALCOTE POR 0.4ML C/U"
+        ],
+        [
+          "19950452-144",
+          "Activo",
+          "No",
+          "100",
+          "USO INSTITUCIONAL: CAJASIN DATOCON 100SIN DATOJERINGAS PRELLENADAS EN BLISTER PVC/PROPALCOTE POR 0.4ML C/U"
+        ],
+        [
+          "19950452-145",
+          "Activo",
+          "No",
+          "45",
+          "USO INSTITUCIONAL: CAJA DISPENSADORA CON 45 JERINGAS PRELLENADAS EN BLISTER PVC /ALUMINIO POR 0.4 ML C/U."
+        ],
+        [
+          "19950452-146",
+          "Activo",
+          "No",
+          "90",
+          "USO INSTITUCIONAL: CAJA DISPENSADORA CON 90 JERINGAS PRELLENADAS EN BLISTER PVC /ALUMINIO POR 0.4 ML C/U."
+        ],
+        [
+          "19950452-147",
+          "Activo",
+          "No",
+          "100",
+          "USO INSTITUCIONAL: CAJA DISPENSADORA CON 100 JERINGAS PRELLENADAS EN BLISTER PVC /ALUMINIO POR 0.4 ML C/U."
+        ],
+        [
+          "19950452-148",
+          "Activo",
+          "No",
+          "10",
+          "CAJA POR 10 JERINGAS PRELLENADAS DE VIDRIO TIPO I SIN BLÍSTER POR 0.2ML CADA UNA. SIN BIOCLICK DE SEGURIDAD."
+        ],
+        [
+          "19950452-149",
+          "Activo",
+          "No",
+          "10",
+          "CAJA POR 10 JERINGAS PRELLENADAS DE VIDRIO TIPO I SIN BLÍSTER POR 0.4ML CADA UNA. SIN BIOCLICK DE SEGURIDAD."
+        ],
+        [
+          "19950452-150",
+          "Activo",
+          "No",
+          "10",
+          "CAJA POR 10 JERINGAS PRELLENADAS DE VIDRIO TIPO I SIN BLÍSTER POR 0.6ML CADA UNA. SIN BIOCLICK DE SEGURIDAD."
+        ],
+        [
+          "19950452-151",
+          "Activo",
+          "No",
+          "10",
+          "CAJA POR 10 JERINGAS PRELLENADAS DE VIDRIO TIPO I SIN BLÍSTER POR 0.8ML CADA UNA. SIN BIOCLICK DE SEGURIDAD."
+        ],
+        [
+          "19950452-152",
+          "Activo",
+          "No",
+          "10",
+          "CAJA POR 10 JERINGAS PRELLENADAS DE VIDRIO TIPO I SIN BLÍSTER POR 0.2ML CADA UNA. CON BIOCLICK DE SEGURIDAD."
+        ],
+        [
+          "19950452-153",
+          "Activo",
+          "No",
+          "10",
+          "CAJA POR 10 JERINGAS PRELLENADAS DE VIDRIO TIPO I SIN BLÍSTER POR 0.4ML CADA UNA. CON BIOCLICK DE SEGURIDAD."
+        ],
+        [
+          "19950452-154",
+          "Activo",
+          "No",
+          "10",
+          "CAJA POR 10 JERINGAS PRELLENADAS DE VIDRIO TIPO I SIN BLÍSTER POR 0.6ML CADA UNA. CON BIOCLICK DE SEGURIDAD."
+        ],
+        [
+          "19950452-155",
+          "Activo",
+          "No",
+          "10",
+          "CAJA POR 10 JERINGAS PRELLENADAS DE VIDRIO TIPO I SIN BLÍSTER POR 0.8ML CADA UNA. CON BIOCLICK DE SEGURIDAD"
+        ]
+      ],
+      "documento_parcial": "sin inserto exacto verificado"
+    },
+    {
+      "expediente": "19970942",
+      "producto": "HEPARINA SODICA INYECTABLE5.000U.I. / ML",
+      "registro": "INVIMA 2018MB-0006668-R1",
+      "titular": "B.BRAUN MELSUNGEN AG",
+      "estado_registro": "Vigente",
+      "atc": "B01AB01",
+      "principios": [
+        [
+          "HEPARINA SODICA",
+          "5000",
+          "UI",
+          "ML DE SOLUCIÓN"
+        ]
+      ],
+      "vias": [
+        "INTRAVENOSA",
+        "SUBCUTANEA"
+      ],
+      "roles": [
+        [
+          "FABRICANTE",
+          "B. BRAUN MEDICAL. S.A."
+        ],
+        [
+          "IMPORTADOR",
+          "B. BRAUN MEDICAL S.A."
+        ]
+      ],
+      "vigentes_octubre_pagina": 101,
+      "filas": 4,
+      "presentaciones": [
+        [
+          "19970942-1",
+          "Activo",
+          "No",
+          "10",
+          "CAJA POR 10 FRASCOS VIALES DE VIDRIO TIPO II INCOLORO POR 5 ML DE SOLUCIÓN C/U"
+        ]
+      ],
+      "documento_parcial": "INVIMA acta16/2024 §3.6.10 pp76–86; contraindicación insuficiencia renal grave"
+    },
+    {
+      "expediente": "19995297",
+      "producto": "HEPARINA SODICA 5000 UI/ML",
+      "registro": "INVIMA 2020MB-0009288-R1",
+      "titular": "LABORATORIO SANDERSON S.A.",
+      "estado_registro": "Vigente",
+      "atc": "B01AB01",
+      "principios": [
+        [
+          "HEPARINA SÓDICA*",
+          "25000",
+          "UI",
+          "VIAL DE 5ML"
+        ]
+      ],
+      "vias": [
+        "INTRAVENOSA",
+        "SUBCUTANEA"
+      ],
+      "roles": [
+        [
+          "FABRICANTE",
+          "LABORATORIO SANDERSON S.A."
+        ],
+        [
+          "IMPORTADOR",
+          "LABORATORIOS MEDIFARMA S.A.S"
+        ]
+      ],
+      "vigentes_octubre_pagina": 127,
+      "filas": 4,
+      "presentaciones": [
+        [
+          "19995297-1",
+          "Activo",
+          "No",
+          "50",
+          "CAJA DE CARTÓN CON 50 VIALES (FRASCO AMPOLLA) DE VIDRIO TIPO I INCOLORO DE BOROSILICATO DE 5 ML. CON TAPÓN DE BROMOBUTILO Y SELLO DE ALUMINIO."
+        ]
+      ],
+      "documento_parcial": "sin inserto exacto verificado"
+    },
+    {
+      "expediente": "20007986",
+      "producto": "ENOXALOW®",
+      "registro": "INVIMA 2018MB-0012165-R1",
+      "titular": "BLAU FARMACEUTICA S.A.",
+      "estado_registro": "Vigente",
+      "atc": "B01AB05",
+      "principios": [
+        [
+          "ENOXAPARINA SODICA",
+          "100",
+          "mg",
+          "CADA JERINGA PRELLENADA PORML"
+        ]
+      ],
+      "vias": [
+        "INTRAVENOSA",
+        "SUBCUTANEA"
+      ],
+      "roles": [
+        [
+          "FABRICANTE",
+          "BLAU FARMACEUTICA S.A."
+        ],
+        [
+          "IMPORTADOR",
+          "BLAU FARMACÉUTICA COLOMBIA S.A.S."
+        ]
+      ],
+      "vigentes_octubre_pagina": 142,
+      "filas": 100,
+      "presentaciones": [
+        [
+          "20007986-1",
+          "Activo",
+          "No",
+          "1",
+          "CAJA PLEGADIZA CON 1 JERINGA PRELLENADA DE CAPACIDAD 1ML EN VIDRIO TIPO I INCOLORO (VOLUMEN DE LLENADO 0.4 ML)"
+        ],
+        [
+          "20007986-2",
+          "Activo",
+          "No",
+          "1",
+          "CAJA PLEGADIZA CON 1 JERINGA PRELLENADA DE CAPACIDAD 1ML EN VIDRIO TIPO I INCOLORO (VOLUMEN DE LLENADO 0.2 ML)"
+        ],
+        [
+          "20007986-3",
+          "Activo",
+          "No",
+          "1",
+          "CAJA PLEGADIZA CON 1 JERINGA PRELLENADA DE CAPACIDAD 1ML EN VIDRIO TIPO I INCOLORO (VOLUMEN DE LLENADO 0.6 ML)"
+        ],
+        [
+          "20007986-4",
+          "Activo",
+          "No",
+          "1",
+          "CAJA PLEGADIZA CON 1 JERINGA PRELLENADA DE CAPACIDAD 1ML EN VIDRIO TIPO I INCOLORO (VOLUMEN DE LLENADO 0.8 ML)"
+        ],
+        [
+          "20007986-5",
+          "Activo",
+          "No",
+          "1",
+          "CAJA PLEGADIZA CON 1 JERINGA PRELLENADA DE CAPACIDAD 1ML EN VIDRIO TIPO I INCOLORO (VOLUMEN DE LLENADO 1 ML)"
+        ],
+        [
+          "20007986-6",
+          "Activo",
+          "No",
+          "10",
+          "CAJA CON 10 JERINGAS PRELLENADAS EN VIDRIO TIPO I POR 0.2ML"
+        ],
+        [
+          "20007986-7",
+          "Activo",
+          "No",
+          "20",
+          "CAJA CON 20 JERINGAS PRELLENADAS EN VIDRIO TIPO I POR 0.2ML"
+        ],
+        [
+          "20007986-8",
+          "Activo",
+          "No",
+          "50",
+          "CAJA CON 50 JERINGAS PRELLENADAS EN VIDRIO TIPO I POR 0.2ML"
+        ],
+        [
+          "20007986-9",
+          "Activo",
+          "No",
+          "100",
+          "CAJA CON 100 JERINGAS PRELLENADAS EN VIDRIO TIPO I POR 0.2ML"
+        ],
+        [
+          "20007986-10",
+          "Activo",
+          "No",
+          "10",
+          "CAJA CON 10 JERINGAS PRELLENADAS EN VIDRIO TIPO I POR 0.4ML"
+        ],
+        [
+          "20007986-11",
+          "Activo",
+          "No",
+          "20",
+          "CAJA CON 20 JERINGAS PRELLENADAS EN VIDRIO TIPO I POR 0.4ML"
+        ],
+        [
+          "20007986-12",
+          "Activo",
+          "No",
+          "50",
+          "CAJA CON 50 JERINGAS PRELLENADAS EN VIDRIO TIPO I POR 0.4ML"
+        ],
+        [
+          "20007986-13",
+          "Activo",
+          "No",
+          "100",
+          "CAJA CON 100 JERINGAS PRELLENADAS EN VIDRIO TIPO I POR 0.4ML"
+        ],
+        [
+          "20007986-14",
+          "Activo",
+          "No",
+          "10",
+          "CAJA CON 10 JERINGAS PRELLENADAS EN VIDRIO TIPO I POR 0.6ML"
+        ],
+        [
+          "20007986-15",
+          "Activo",
+          "No",
+          "20",
+          "CAJA CON 20 JERINGAS PRELLENADAS EN VIDRIO TIPO I POR 0.6ML"
+        ],
+        [
+          "20007986-16",
+          "Activo",
+          "No",
+          "50",
+          "CAJA CON 50 JERINGAS PRELLENADAS EN VIDRIO TIPO I POR 0.6ML"
+        ],
+        [
+          "20007986-17",
+          "Activo",
+          "No",
+          "100",
+          "CAJA CON 100 JERINGAS PRELLENADAS EN VIDRIO TIPO I POR 0.6ML"
+        ],
+        [
+          "20007986-18",
+          "Activo",
+          "No",
+          "10",
+          "CAJA CON 10 JERINGAS PRELLENADAS EN VIDRIO TIPO I POR 0.8ML"
+        ],
+        [
+          "20007986-19",
+          "Activo",
+          "No",
+          "20",
+          "CAJA CON 20 JERINGAS PRELLENADAS EN VIDRIO TIPO I POR 0.8ML"
+        ],
+        [
+          "20007986-20",
+          "Activo",
+          "No",
+          "50",
+          "CAJA CON 50 JERINGAS PRELLENADAS EN VIDRIO TIPO I POR 0.8ML"
+        ],
+        [
+          "20007986-21",
+          "Activo",
+          "No",
+          "100",
+          "CAJA CON 100 JERINGAS PRELLENADAS EN VIDRIO TIPO I POR 0.8ML"
+        ],
+        [
+          "20007986-22",
+          "Activo",
+          "No",
+          "10",
+          "CAJA CON 10 JERINGAS PRELLENADAS EN VIDRIO TIPO I POR 1.0ML"
+        ],
+        [
+          "20007986-23",
+          "Activo",
+          "No",
+          "20",
+          "CAJA CON 20 JERINGAS PRELLENADAS EN VIDRIO TIPO I POR 1.0ML"
+        ],
+        [
+          "20007986-24",
+          "Activo",
+          "No",
+          "50",
+          "CAJA CON 50 JERINGAS PRELLENADAS EN VIDRIO TIPO I POR 1.0ML"
+        ],
+        [
+          "20007986-25",
+          "Activo",
+          "No",
+          "100",
+          "CAJA CON 100 JERINGAS PRELLENADAS EN VIDRIO TIPO I POR 1.0ML"
+        ]
+      ],
+      "documento_parcial": "sin inserto exacto verificado"
+    },
+    {
+      "expediente": "20029707",
+      "producto": "SUMIMED HEPAMAX-S ®",
+      "registro": "INVIMA 2018MB-0012073-R1",
+      "titular": "BLAU FARMACEUTICA S.A.",
+      "estado_registro": "Vigente",
+      "atc": "B01AB01",
+      "principios": [
+        [
+          "HEPARINA SODICA",
+          "5000",
+          "UI",
+          "1ML DE SOLUCIÓN INYECTABLE"
+        ]
+      ],
+      "vias": [
+        "INTRAVENOSA",
+        "SUBCUTANEA"
+      ],
+      "roles": [
+        [
+          "FABRICANTE",
+          "BLAU FARMACEUTICA S.A."
+        ],
+        [
+          "IMPORTADOR",
+          "BLAU FARMACÉUTICA COLOMBIA S.A.S."
+        ]
+      ],
+      "vigentes_octubre_pagina": 165,
+      "filas": 24,
+      "presentaciones": [
+        [
+          "20029707-1",
+          "Activo",
+          "No",
+          "1",
+          "CAJA POR 1 FRASCO VIAL DE VIDRIO TIPO I INCOLORO POR 5 ML"
+        ],
+        [
+          "20029707-2",
+          "Activo",
+          "No",
+          "10",
+          "CAJA POR 10 FRASCOS VIAL DE VIDRIO TIPO I INCOLORO POR 5 ML"
+        ],
+        [
+          "20029707-3",
+          "Activo",
+          "No",
+          "25",
+          "CAJA POR 25 FRASCOS VIAL DE VIDRIO TIPO I INCOLORO POR 5 ML"
+        ],
+        [
+          "20029707-4",
+          "Activo",
+          "No",
+          "100",
+          "CAJA POR 100 FRASCOS VIAL DE VIDRIO TIPO I INCOLORO POR 5 ML"
+        ],
+        [
+          "20029707-5",
+          "Activo",
+          "No",
+          "1",
+          "CAJA POR 1 FRASCO VIAL DE VIDRIO TIPO I INCOLORO POR 10ML"
+        ],
+        [
+          "20029707-6",
+          "Activo",
+          "No",
+          "25",
+          "CAJA POR 25 FRASCOS VIAL DE VIDRIO TIPO I INCOLORO POR 10ML"
+        ]
+      ],
+      "documento_parcial": "sin inserto exacto verificado"
+    },
+    {
+      "expediente": "20084685",
+      "producto": "ENOXAPARINA SODICA 40 MG JERINGAS PRELLENADAS",
+      "registro": "INVIMA 2021MB-0016079-R1",
+      "titular": "LABORATORIOS DELTA S.A.S.",
+      "estado_registro": "Vigente",
+      "atc": "B01AB05",
+      "principios": [
+        [
+          "ENOXAPARINA SODICA 40 MG/0.4 ML",
+          "40",
+          "mg",
+          "JERINGAS PRELLENADAS."
+        ]
+      ],
+      "vias": [
+        "INTRA-ARTERIAL",
+        "INTRAVENOSA",
+        "SUBCUTANEA"
+      ],
+      "roles": [
+        [
+          "FABRICANTE",
+          "SHENZHEN TECHDOW PHARMACEUTICAL CO. LTD."
+        ],
+        [
+          "IMPORTADOR",
+          "LABORATORIOS DELTA S.A.S."
+        ]
+      ],
+      "vigentes_octubre_pagina": 217,
+      "filas": 360,
+      "presentaciones": [
+        [
+          "20084685-1",
+          "Activo",
+          "No",
+          "1",
+          "CAJA PLEGADIZA POR 1 JERINGA PRELLENADA DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.4 ML CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 40 MG) DE CADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084685-2",
+          "Activo",
+          "No",
+          "2",
+          "CAJA PLEGADIZA POR 2 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.4 ML CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 40 MG) DE CADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084685-3",
+          "Activo",
+          "No",
+          "3",
+          "CAJA PLEGADIZA POR 3 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.4 ML CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 40 MG) DE CADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084685-4",
+          "Activo",
+          "No",
+          "5",
+          "CAJA PLEGADIZA POR 5 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.4 ML CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 40 MG) DE CADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084685-5",
+          "Activo",
+          "No",
+          "7",
+          "CAJA PLEGADIZA POR 7 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.4 ML CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 40 MG) DE CADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084685-6",
+          "Activo",
+          "No",
+          "10",
+          "CAJA PLEGADIZA POR 10 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.4 ML CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 40 MG) DE CADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084685-7",
+          "Activo",
+          "No",
+          "14",
+          "CAJA PLEGADIZA POR 14 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.4 ML CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 40 MG) DE CADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084685-8",
+          "Activo",
+          "No",
+          "15",
+          "CAJA PLEGADIZA POR 15 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.4 ML CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 40 MG) DE CADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084685-9",
+          "Activo",
+          "No",
+          "20",
+          "CAJA PLEGADIZA POR 20 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.4 ML CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 40 MG) DE CADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084685-10",
+          "Activo",
+          "No",
+          "30",
+          "CAJA PLEGADIZA POR 30 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.4 ML CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 40 MG) DE CADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084685-11",
+          "Activo",
+          "No",
+          "50",
+          "CAJA PLEGADIZA POR 50 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.4 ML CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 40 MG) DE CADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084685-12",
+          "Activo",
+          "No",
+          "100",
+          "CAJA PLEGADIZA POR 100 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.4 ML CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 40 MG) DE CADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084685-13",
+          "Activo",
+          "No",
+          "200",
+          "CAJA PLEGADIZA POR 200 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.4 ML CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 40 MG) DE CADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084685-14",
+          "Activo",
+          "No",
+          "300",
+          "CAJA PLEGADIZA POR 300 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.4 ML CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 40 MG) DE CADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084685-15",
+          "Activo",
+          "No",
+          "400",
+          "CAJA PLEGADIZA POR 400 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.4 ML CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 40 MG) DE CADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084685-16",
+          "Activo",
+          "No",
+          "500",
+          "CAJA PLEGADIZA POR 500 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.4 ML CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 40 MG) DE CADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084685-17",
+          "Inactivo",
+          "No",
+          "1",
+          "USO INSTITUCIONAL: CAJA PLEGADIZA POR UNA JERINGA PRELLENADA DE 0.4 ML"
+        ],
+        [
+          "20084685-18",
+          "Inactivo",
+          "No",
+          "2",
+          "USO INSTITUCIONAL: CAJA PLEGADIZA POR 2 JERINGAS PRELLENADAS DE 0.4 ML"
+        ],
+        [
+          "20084685-19",
+          "Inactivo",
+          "No",
+          "3",
+          "USO INSTITUCIONAL: CAJA PLEGADIZA POR 3 JERINGAS PRELLENADAS DE 0.4 ML"
+        ],
+        [
+          "20084685-20",
+          "Inactivo",
+          "No",
+          "5",
+          "USO INSTITUCIONAL: CAJA PLEGADIZA POR 5 JERINGAS PRELLENADAS DE 0.4 ML"
+        ],
+        [
+          "20084685-21",
+          "Inactivo",
+          "No",
+          "7",
+          "USO INSTITUCIONAL: CAJA PLEGADIZA POR 7 JERINGAS PRELLENADAS DE 0.4 ML"
+        ],
+        [
+          "20084685-22",
+          "Inactivo",
+          "No",
+          "10",
+          "USO INSTITUCIONAL: CAJA PLEGADIZA POR 10 JERINGAS PRELLENADAS DE 0.4 ML"
+        ],
+        [
+          "20084685-23",
+          "Inactivo",
+          "No",
+          "14",
+          "USO INSTITUCIONAL: CAJA PLEGADIZA POR 14 JERINGAS PRELLENADAS DE 0.4 ML"
+        ],
+        [
+          "20084685-24",
+          "Inactivo",
+          "No",
+          "15",
+          "USO INSTITUCIONAL: CAJA PLEGADIZA POR 15 JERINGAS PRELLENADAS DE 0.4 ML"
+        ],
+        [
+          "20084685-25",
+          "Inactivo",
+          "No",
+          "20",
+          "USO INSTITUCIONAL: CAJA PLEGADIZA POR 20 JERINGAS PRELLENADAS DE 0.4 ML"
+        ],
+        [
+          "20084685-26",
+          "Inactivo",
+          "No",
+          "30",
+          "USO INSTITUCIONAL: CAJA PLEGADIZA POR 30 JERINGAS PRELLENADAS DE 0.4 ML"
+        ],
+        [
+          "20084685-27",
+          "Inactivo",
+          "No",
+          "50",
+          "USO INSTITUCIONAL: CAJA PLEGADIZA POR 50 JERINGAS PRELLENADAS DE 0.4 ML"
+        ],
+        [
+          "20084685-28",
+          "Inactivo",
+          "No",
+          "100",
+          "USO INSTITUCIONAL: CAJA PLEGADIZA POR 100 JERINGAS PRELLENADAS DE 0.4 ML"
+        ],
+        [
+          "20084685-29",
+          "Inactivo",
+          "No",
+          "200",
+          "USO INSTITUCIONAL: CAJA PLEGADIZA POR 200 JERINGAS PRELLENADAS DE 0.4 ML"
+        ],
+        [
+          "20084685-30",
+          "Inactivo",
+          "No",
+          "300",
+          "USO INSTITUCIONAL: CAJA PLEGADIZA POR 300 JERINGAS PRELLENADAS DE 0.4 ML"
+        ],
+        [
+          "20084685-31",
+          "Inactivo",
+          "No",
+          "400",
+          "USO INSTITUCIONAL: CAJA PLEGADIZA POR 400 JERINGAS PRELLENADAS DE 0.4 ML"
+        ],
+        [
+          "20084685-32",
+          "Inactivo",
+          "No",
+          "500",
+          "USO INSTITUCIONAL: CAJA PLEGADIZA POR 500 JERINGAS PRELLENADAS DE 0.4 ML"
+        ],
+        [
+          "20084685-33",
+          "Activo",
+          "Si",
+          "1",
+          "MUESTRA MÉDICA: CAJA PLEGADIZA POR 1 JERINGA PRELLENADA DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.4 ML CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 40 MG) DE CADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084685-34",
+          "Activo",
+          "Si",
+          "2",
+          "MUESTRA MÉDICA: CAJA PLEGADIZA POR 2 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.4 ML CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 40 MG) DE CADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084685-35",
+          "Activo",
+          "Si",
+          "3",
+          "MUESTRA MÉDICA: CAJA PLEGADIZA POR 3 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.4 ML CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 40 MG) DE CADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084685-36",
+          "Activo",
+          "Si",
+          "5",
+          "MUESTRA MÉDICA: CAJA PLEGADIZA POR 5 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.4 ML CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 40 MG) DE CADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084685-37",
+          "Activo",
+          "Si",
+          "7",
+          "MUESTRA MÉDICA: CAJA PLEGADIZA POR 7 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.4 ML CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 40 MG) DE CADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084685-38",
+          "Activo",
+          "Si",
+          "10",
+          "MUESTRA MÉDICA: CAJA PLEGADIZA POR 10 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.4 ML CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 40 MG) DE CADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084685-39",
+          "Activo",
+          "No",
+          "1",
+          "CAJA PLEGADIZA POR 1 JERINGA PRELLENADA DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.4 ML CON DISPOSITIVO DE SEGURIDAD. CON UN PROTECTOR DE AGUJA PREVENTIS DE BECTON DICKSON.SIN DATOCON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 40 MG) DESIN DATOCADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084685-40",
+          "Activo",
+          "No",
+          "2",
+          "CAJA PLEGADIZA POR 2 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.4 ML CON DISPOSITIVO DE SEGURIDAD. CON UN PROTECTOR DE AGUJA PREVENTIS DE BECTON DICKSON. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 40 MG) DESIN DATOCADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084685-41",
+          "Activo",
+          "No",
+          "3",
+          "CAJA PLEGADIZA POR 3 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.4 ML CON DISPOSITIVO DE SEGURIDAD. CON UN PROTECTOR DE AGUJA PREVENTIS DE BECTON DICKSON. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 40 MG) DESIN DATOCADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084685-42",
+          "Activo",
+          "No",
+          "5",
+          "CAJA PLEGADIZA POR 5 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.4 ML CON DISPOSITIVO DE SEGURIDAD. CON UN PROTECTOR DE AGUJA PREVENTIS DE BECTON DICKSON. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 40 MG) DESIN DATOCADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084685-43",
+          "Activo",
+          "No",
+          "7",
+          "CAJA PLEGADIZA POR 7 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.4 ML CON DISPOSITIVO DE SEGURIDAD. CON UN PROTECTOR DE AGUJA PREVENTIS DE BECTON DICKSON. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 40 MG) DESIN DATOCADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084685-44",
+          "Activo",
+          "No",
+          "10",
+          "CAJA PLEGADIZA POR 10 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.4 ML CON DISPOSITIVO DE SEGURIDAD. CON UN PROTECTOR DE AGUJA PREVENTIS DE BECTON DICKSON. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 40 MG) DESIN DATOCADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084685-45",
+          "Activo",
+          "No",
+          "14",
+          "CAJA PLEGADIZA POR 14 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.4 ML CON DISPOSITIVO DE SEGURIDAD. CON UN PROTECTOR DE AGUJA PREVENTIS DE BECTON DICKSON. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 40 MG) DESIN DATOCADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084685-46",
+          "Activo",
+          "No",
+          "15",
+          "CAJA PLEGADIZA POR 15 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.4 ML CON DISPOSITIVO DE SEGURIDAD. CON UN PROTECTOR DE AGUJA PREVENTIS DE BECTON DICKSON. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 40 MG) DESIN DATOCADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084685-47",
+          "Activo",
+          "No",
+          "20",
+          "CAJA PLEGADIZA POR 20 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.4 ML CON DISPOSITIVO DE SEGURIDAD. CON UN PROTECTOR DE AGUJA PREVENTIS DE BECTON DICKSON.SIN DATOCON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 40 MG) DESIN DATOCADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084685-48",
+          "Activo",
+          "No",
+          "30",
+          "CAJA PLEGADIZA POR 30 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.4 ML CON DISPOSITIVO DE SEGURIDAD. CON UN PROTECTOR DE AGUJA PREVENTIS DE BECTON DICKSON. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 40 MG) DESIN DATOCADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084685-49",
+          "Activo",
+          "No",
+          "50",
+          "CAJA PLEGADIZA POR 50 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.4 ML CON DISPOSITIVO DE SEGURIDAD. CON UN PROTECTOR DE AGUJA PREVENTIS DE BECTON DICKSON.SIN DATOCON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 40 MG) DESIN DATOCADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084685-50",
+          "Activo",
+          "No",
+          "100",
+          "CAJA PLEGADIZA POR 100 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.4 ML CON DISPOSITIVO DE SEGURIDAD. CON UN PROTECTOR DE AGUJA PREVENTIS DE BECTON DICKSON. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 40 MG) DESIN DATOCADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084685-51",
+          "Activo",
+          "No",
+          "200",
+          "CAJA PLEGADIZA POR 200 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.4 ML CON DISPOSITIVO DE SEGURIDAD. CON UN PROTECTOR DE AGUJA PREVENTIS DE BECTON DICKSON. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 40 MG) DESIN DATOCADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084685-52",
+          "Activo",
+          "No",
+          "300",
+          "CAJA PLEGADIZA POR 300 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.4 ML CON DISPOSITIVO DE SEGURIDAD. CON UN PROTECTOR DE AGUJA PREVENTIS DE BECTON DICKSON. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 40 MG) DESIN DATOCADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084685-53",
+          "Activo",
+          "No",
+          "400",
+          "CAJA PLEGADIZA POR 400 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.4 ML CON DISPOSITIVO DE SEGURIDAD. CON UN PROTECTOR DE AGUJA PREVENTIS DE BECTON DICKSON.SIN DATOCON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 40 MG) DESIN DATOCADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084685-54",
+          "Activo",
+          "No",
+          "500",
+          "CAJA PLEGADIZA POR 500 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.4 ML CON DISPOSITIVO DE SEGURIDAD. CON UN PROTECTOR DE AGUJA PREVENTIS DE BECTON DICKSON. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 40 MG) DESIN DATOCADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084685-55",
+          "Activo",
+          "Si",
+          "1",
+          "MUESTRA MÉDICA: CAJA PLEGADIZA POR 1 JERINGA PRELLENADA DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.4 ML CON DISPOSITIVO DE SEGURIDAD. CON UN PROTECTOR DE AGUJA PREVENTIS DE BECTON DICKSON. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 40 MG) DESIN DATOCADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084685-56",
+          "Activo",
+          "Si",
+          "2",
+          "MUESTRA MÉDICA: CAJA PLEGADIZA POR 2 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.4 ML CON DISPOSITIVO DE SEGURIDAD. CON UN PROTECTOR DE AGUJA PREVENTIS DE BECTON DICKSON. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 40 MG) DESIN DATOCADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084685-57",
+          "Activo",
+          "Si",
+          "3",
+          "MUESTRA MÉDICA: CAJA PLEGADIZA POR 3 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.4 ML CON DISPOSITIVO DE SEGURIDAD. CON UN PROTECTOR DE AGUJA PREVENTIS DE BECTON DICKSON. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 40 MG) DESIN DATOCADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084685-58",
+          "Activo",
+          "Si",
+          "5",
+          "MUESTRA MÉDICA: CAJA PLEGADIZA POR 5 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.4 ML CON DISPOSITIVO DE SEGURIDAD. CON UN PROTECTOR DE AGUJA PREVENTIS DE BECTON DICKSON. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 40 MG) DESIN DATOCADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084685-59",
+          "Activo",
+          "Si",
+          "7",
+          "MUESTRA MÉDICA: CAJA PLEGADIZA POR 7 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.4 ML CON DISPOSITIVO DE SEGURIDAD. CON UN PROTECTOR DE AGUJA PREVENTIS DE BECTON DICKSON. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 40 MG) DESIN DATOCADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084685-60",
+          "Activo",
+          "Si",
+          "10",
+          "MUESTRA MÉDICA: CAJA PLEGADIZA POR 10 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.4 ML CON DISPOSITIVO DE SEGURIDAD. CON UN PROTECTOR DE AGUJA PREVENTIS DE BECTON DICKSON. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 40 MG) DESIN DATOCADA JERINGA PRELLENADA."
+        ]
+      ],
+      "documento_parcial": "sin inserto exacto verificado"
+    },
+    {
+      "expediente": "20084686",
+      "producto": "ENOXAPARINA SODICA JERINGAS PRELLENADAS 20 MG/0.2ML",
+      "registro": "INVIMA 2021MB-0016475-R1",
+      "titular": "LABORATORIOS DELTA S.A.S.",
+      "estado_registro": "Vigente",
+      "atc": "B01AB05",
+      "principios": [
+        [
+          "ENOXAPARINA SODICA 20 MG/0.2 ML",
+          "20",
+          "mg",
+          "JERINGA PRELLENADA"
+        ]
+      ],
+      "vias": [
+        "INTRA-ARTERIAL",
+        "INTRAVENOSA",
+        "SUBCUTANEA"
+      ],
+      "roles": [
+        [
+          "FABRICANTE",
+          "SHENZHEN TECHDOW PHARMACEUTICAL CO. LTD."
+        ],
+        [
+          "IMPORTADOR",
+          "LABORATORIOS DELTA S.A.S."
+        ]
+      ],
+      "vigentes_octubre_pagina": 217,
+      "filas": 456,
+      "presentaciones": [
+        [
+          "20084686-1",
+          "Activo",
+          "No",
+          "1",
+          "CAJA POR 1 JERINGA PRELLENADA DE VIDRIO TIPO I CON UN AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.2 ML CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 20MG) DE CADA JERINGA PRELLENADA"
+        ],
+        [
+          "20084686-2",
+          "Activo",
+          "No",
+          "2",
+          "CAJA POR 2 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON UNA AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILOSIN DATODE 0.2 ML CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 20MG) DE CADA JERINGA PRELLENADA"
+        ],
+        [
+          "20084686-3",
+          "Activo",
+          "No",
+          "3",
+          "CAJA POR 3 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON UNA AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILOSIN DATODE 0.2 ML CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 20MG) DE CADA JERINGA PRELLENADA"
+        ],
+        [
+          "20084686-4",
+          "Activo",
+          "No",
+          "5",
+          "CAJA POR 5 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON UNA AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILOSIN DATODE 0.2 ML CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 20MG) DE CADA JERINGA PRELLENADA"
+        ],
+        [
+          "20084686-5",
+          "Activo",
+          "No",
+          "7",
+          "CAJA POR 7 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON UNA AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILOSIN DATODE 0.2 ML CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 20MG) DE CADA JERINGA PRELLENADA"
+        ],
+        [
+          "20084686-6",
+          "Activo",
+          "No",
+          "10",
+          "CAJA POR 10 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON UNA AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.2 ML CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 20MG) DE CADA JERINGA PRELLENADA"
+        ],
+        [
+          "20084686-7",
+          "Activo",
+          "No",
+          "14",
+          "CAJA POR 14 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON UNA AGUJA FIJA Y TAPÓN DE CAUCHO DESIN DATOCLOROBUTILO DE 0.2 ML CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 20MG) DE CADA JERINGA PRELLENADA"
+        ],
+        [
+          "20084686-8",
+          "Activo",
+          "No",
+          "15",
+          "CAJA POR 15 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILOSIN DATODE 0.2 ML CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 20MG) DE CADA JERINGA PRELLENADA"
+        ],
+        [
+          "20084686-9",
+          "Activo",
+          "No",
+          "20",
+          "CAJA POR 20 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILOSIN DATODE 0.2 ML CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 20MG) DE CADA JERINGA PRELLENADA"
+        ],
+        [
+          "20084686-10",
+          "Activo",
+          "No",
+          "30",
+          "CAJA POR 30 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILOSIN DATODE 0.2 ML CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 20MG) DE CADA JERINGA PRELLENADA"
+        ],
+        [
+          "20084686-11",
+          "Activo",
+          "No",
+          "50",
+          "CAJA POR 50 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA Y TAPÓN DE CAUCHOSIN DATODESIN DATOCLOROBUTILO DE 0.2 ML CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 20MG) DE CADA JERINGA PRELLENADA"
+        ],
+        [
+          "20084686-12",
+          "Activo",
+          "No",
+          "100",
+          "CAJA POR 100 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILO DESIN DATO0.2 ML"
+        ],
+        [
+          "20084686-13",
+          "Activo",
+          "No",
+          "200",
+          "CAJA POR 200 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.2 ML CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 20MG) DE CADA JERINGA PRELLENADA"
+        ],
+        [
+          "20084686-14",
+          "Activo",
+          "No",
+          "300",
+          "CAJA POR 300 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILOSIN DATO0.2 ML CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 20MG) DE CADA JERINGA PRELLENADA"
+        ],
+        [
+          "20084686-15",
+          "Activo",
+          "No",
+          "400",
+          "CAJA POR 400 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILOSIN DATODE 0.2 ML CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 20MG) DE CADA JERINGA PRELLENADA"
+        ],
+        [
+          "20084686-16",
+          "Activo",
+          "No",
+          "500",
+          "CAJA POR 500 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILOSIN DATODE 0.2 ML CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 20MG) DE CADA JERINGA PRELLENADA"
+        ],
+        [
+          "20084686-17",
+          "Inactivo",
+          "No",
+          "1",
+          "USO INSTITUCIONAL: CAJA POR 1 JERINGA PRELLENADA DE VIDRIO TIPO I CON AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILO DESIN DATO0.2 ML CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 20MG) DE CADA JERINGA PRELLENADA"
+        ],
+        [
+          "20084686-18",
+          "Inactivo",
+          "No",
+          "2",
+          "USO INSTITUCIONAL: CAJA POR 2 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.2 ML"
+        ],
+        [
+          "20084686-19",
+          "Inactivo",
+          "No",
+          "3",
+          "USO INSTITUCIONAL: CAJA POR 3 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.2 ML CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 20MG) DE CADA JERINGA PRELLENADA"
+        ],
+        [
+          "20084686-20",
+          "Inactivo",
+          "No",
+          "5",
+          "USO INSTITUCIONAL: CAJA POR 5 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILO DESIN DATO0.2 ML CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 20MG) DE CADA JERINGA PRELLENADA"
+        ],
+        [
+          "20084686-21",
+          "Inactivo",
+          "No",
+          "7",
+          "USO INSTITUCIONAL: CAJA POR 7 JERINGAS PRELLENADAS VIDRIO TIPO I CON AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILO DESIN DATODE 0.2 ML CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 20MG) DE CADA JERINGA PRELLENADA"
+        ],
+        [
+          "20084686-22",
+          "Inactivo",
+          "No",
+          "10",
+          "USO INSTITUCIONAL: CAJA POR 10 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILO DESIN DATO0.2 ML CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 20MG) DE CADA JERINGA PRELLENADA"
+        ],
+        [
+          "20084686-23",
+          "Inactivo",
+          "No",
+          "14",
+          "USO INSTITUCIONAL: CAJA POR 14 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILO DESIN DATO0.2 ML CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 20MG) DE CADA JERINGA PRELLENADA"
+        ],
+        [
+          "20084686-24",
+          "Inactivo",
+          "No",
+          "15",
+          "USO INSTITUCIONAL: CAJA POR 15 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.2 ML CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 20MG) DE CADA JERINGA PRELLENADA"
+        ],
+        [
+          "20084686-25",
+          "Inactivo",
+          "No",
+          "20",
+          "USO INSTITUCIONAL: CAJA POR 20 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILO DESIN DATO0.2 ML CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 20MG) DE CADA JERINGA PRELLENADA"
+        ],
+        [
+          "20084686-26",
+          "Inactivo",
+          "No",
+          "30",
+          "USO INSTITUCIONAL: CAJA POR 30 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILO DESIN DATO0.2 ML CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 20MG) DE CADA JERINGA PRELLENADA"
+        ],
+        [
+          "20084686-27",
+          "Inactivo",
+          "No",
+          "50",
+          "USO INSTITUCIONAL: CAJA POR 50 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILO DESIN DATO0.2 ML"
+        ],
+        [
+          "20084686-28",
+          "Inactivo",
+          "No",
+          "100",
+          "USO INSTITUCIONAL: CAJA POR 100 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.2 ML CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 20MG) DE CADA JERINGA PRELLENADA"
+        ],
+        [
+          "20084686-29",
+          "Inactivo",
+          "No",
+          "200",
+          "USO INSTITUCIONAL: CAJA POR 200 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA YSIN DATOTAPÓN DE CAUCHO DE CLOROBUTILO DE 0.2 ML CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 20MG) DE CADA JERINGA PRELLENADA"
+        ],
+        [
+          "20084686-30",
+          "Inactivo",
+          "No",
+          "300",
+          "USO INSTITUCIONAL: CAJA POR 300 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILO DESIN DATO0.2 ML CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 20MG) DE CADA JERINGA PRELLENADA"
+        ],
+        [
+          "20084686-31",
+          "Inactivo",
+          "No",
+          "400",
+          "USO INSTITUCIONAL: CAJA POR 400 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.2 ML CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 20MG) DE CADA JERINGA PRELLENADA"
+        ],
+        [
+          "20084686-32",
+          "Inactivo",
+          "No",
+          "500",
+          "USO INSTITUCIONAL: CAJA POR 500 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILO DESIN DATO0.2 ML CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 20MG) DE CADA JERINGA PRELLENADA"
+        ],
+        [
+          "20084686-33",
+          "Activo",
+          "Si",
+          "1",
+          "MUESTRA MÉDICA: CAJA POR 1 JERINGA PRELLENADA DE VIDRIO TIPO I CON AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.2 ML CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 20MG) DE CADA JERINGA PRELLENADA"
+        ],
+        [
+          "20084686-34",
+          "Activo",
+          "Si",
+          "2",
+          "MUESTRA MÉDICA: CAJA POR 2 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILO DESIN DATO0.2 ML CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 20MG) DE CADA JERINGA PRELLENADA"
+        ],
+        [
+          "20084686-35",
+          "Activo",
+          "Si",
+          "3",
+          "MUESTRA MÉDICA: CAJA POR 3 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILO DESIN DATO0.2 ML CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 20MG) DE CADA JERINGA PRELLENADA"
+        ],
+        [
+          "20084686-36",
+          "Activo",
+          "Si",
+          "5",
+          "MUESTRA MÉDICA: CAJA POR 5 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILOSIN DATODE 0.2 ML CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 20MG) DE CADA JERINGA PRELLENADA"
+        ],
+        [
+          "20084686-37",
+          "Activo",
+          "Si",
+          "7",
+          "MUESTRA MÉDICA: CAJA POR 7 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.2 ML CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 20MG) DE CADA JERINGA PRELLENADA"
+        ],
+        [
+          "20084686-38",
+          "Activo",
+          "Si",
+          "10",
+          "MUESTRA MÉDICA: CAJA POR 10 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.2 ML CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 20MG) DE CADA JERINGA PRELLENADA"
+        ],
+        [
+          "20084686-39",
+          "Activo",
+          "No",
+          "1",
+          "CAJA POR 1 JERINGA PRELLENADA DE VIDRIO TIPO I CON UNA AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILO 0.2ML CON UN DISPOSITIVO DE SEGURIDAD. CON UN PROTECTOR DE AGUJA PREVENTIS DE BECTON DICKSON. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 20MG) DE CADA JERINGA PRELLENADA"
+        ],
+        [
+          "20084686-40",
+          "Activo",
+          "No",
+          "2",
+          "CAJA POR 2 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON UNA AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILO 0.2ML CON UN DISPOSITIVO DE SEGURIDAD. CON UN PROTECTOR DE AGUJA PREVENTIS DE BECTON DICKSON.SIN DATOCON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 20MG) DE CADA JERINGA PRELLENADA"
+        ],
+        [
+          "20084686-41",
+          "Activo",
+          "No",
+          "3",
+          "CAJA POR 3JERINGAS PRELLENADAS DE VIDRIO TIPO I CON UNA AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILO 0.2ML CON UN DISPOSITIVO DE SEGURIDAD. CON UN PROTECTOR DE AGUJA PREVENTIS DE BECTON DICKSON.SIN DATOCON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 20MG) DE CADA JERINGA PRELLENADA"
+        ],
+        [
+          "20084686-42",
+          "Activo",
+          "No",
+          "5",
+          "CAJA POR 5 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON UNA AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILO 0.2ML CON UN DISPOSITIVO DE SEGURIDAD. CON UN PROTECTOR DE AGUJA PREVENTIS DE BECTON DICKSON.SIN DATOCON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 20MG) DE CADA JERINGA PRELLENADA"
+        ],
+        [
+          "20084686-43",
+          "Activo",
+          "No",
+          "7",
+          "CAJA POR 7 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON UNA AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILO 0.2ML CON UN DISPOSITIVO DE SEGURIDAD. CON UN PROTECTOR DE AGUJA PREVENTIS DE BECTON DICKSON.SIN DATOCON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 20MG) DE CADA JERINGA PRELLENADA"
+        ],
+        [
+          "20084686-44",
+          "Activo",
+          "No",
+          "10",
+          "CAJA POR 10 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON UNA AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILO 0.2ML CON UN DISPOSITIVO DE SEGURIDAD. CON UN PROTECTOR DE AGUJA PREVENTIS DE BECTON DICKSON. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 20MG) DE CADA JERINGA PRELLENADA"
+        ],
+        [
+          "20084686-45",
+          "Activo",
+          "No",
+          "14",
+          "CAJA POR 14 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON UNA AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILO 0.2ML CON UN DISPOSITIVO DE SEGURIDAD. CON UN PROTECTOR DE AGUJA PREVENTIS DE BECTON DICKSON.SIN DATOCON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 20MG) DE CADA JERINGA PRELLENADA"
+        ],
+        [
+          "20084686-46",
+          "Activo",
+          "No",
+          "15",
+          "CAJA POR 15 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON UNA AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILO 0.2ML CON UN DISPOSITIVO DE SEGURIDAD. CON UN PROTECTOR DE AGUJA PREVENTIS DE BECTON DICKSON.SIN DATOCON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 20MG) DE CADA JERINGA PRELLENADA"
+        ],
+        [
+          "20084686-47",
+          "Activo",
+          "No",
+          "20",
+          "CAJA POR 20 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON UNA AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILO 0.2ML CON UN DISPOSITIVO DE SEGURIDAD CON UN PROTECTOR DE AGUJA PREVENTIS DE BECTON DICKSON.SIN DATOCON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 20MG) DE CADA JERINGA PRELLENADA"
+        ],
+        [
+          "20084686-48",
+          "Activo",
+          "No",
+          "30",
+          "CAJA POR 30 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON UNA AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILO 0.2ML CON UN DISPOSITIVO DE SEGURIDAD. CON UN PROTECTOR DE AGUJA PREVENTIS DE BECTON DICKSON.SIN DATOCON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 20MG) DE CADA JERINGA PRELLENADA"
+        ],
+        [
+          "20084686-49",
+          "Activo",
+          "No",
+          "50",
+          "CAJA POR 50 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON UNA AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILO 0.2ML CON UN DISPOSITIVO DE SEGURIDAD. CON UN PROTECTOR DE AGUJA PREVENTIS DE BECTON DICKSON. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 20MG) DE CADA JERINGA PRELLENADA"
+        ],
+        [
+          "20084686-50",
+          "Activo",
+          "No",
+          "100",
+          "CAJA POR 100 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON UNA AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILO 0.2ML CON UN DISPOSITIVO DE SEGURIDAD. CON UN PROTECTOR DE AGUJA PREVENTIS DE BECTON DICKSON.SIN DATOCON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 20MG) DE CADA JERINGA PRELLENADA"
+        ],
+        [
+          "20084686-51",
+          "Activo",
+          "No",
+          "200",
+          "CAJA POR 200 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON UNA AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILO 0.2ML CON UN DISPOSITIVO DE SEGURIDAD. CON UN PROTECTOR DE AGUJA PREVENTIS DE BECTON DICKSON.SIN DATOCON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 20MG) DE CADA JERINGA PRELLENADA"
+        ],
+        [
+          "20084686-52",
+          "Activo",
+          "No",
+          "300",
+          "CAJA POR 300 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON UNA AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILO 0.2ML CON UN DISPOSITIVO DE SEGURIDAD. CON UN PROTECTOR DE AGUJA PREVENTIS DE BECTON DICKSON. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 20MG) DE CADA JERINGA PRELLENADA"
+        ],
+        [
+          "20084686-53",
+          "Activo",
+          "No",
+          "400",
+          "CAJA POR 400 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON UNA AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILO 0.2ML CON UN DISPOSITIVO DE SEGURIDAD.SIN DATOCON UN PROTECTOR DE AGUJA PREVENTIS DE BECTON DICKSON.SIN DATOCON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 20MG) DE CADA JERINGA PRELLENADA"
+        ],
+        [
+          "20084686-54",
+          "Activo",
+          "No",
+          "500",
+          "CAJA POR 500 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON UNA AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILO 0.2ML CON UN DISPOSITIVO DE SEGURIDAD. CON UN PROTECTOR DE AGUJA PREVENTIS DE BECTON DICKSON.SIN DATOCON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 20MG) DE CADA JERINGA PRELLENADA"
+        ],
+        [
+          "20084686-55",
+          "Inactivo",
+          "No",
+          "1",
+          "USO INSTITUCIONAL: CAJA POR 1 JERINGA PRELLENADA DE VIDRIO TIPO I CON UNA AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILO 0.2ML CON UN DISPOSITIVO DE SEGURIDAD. INSERTO E INSTRUCTIVO DE USO. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 20MG) DE CADA JERINGA PRELLENADA"
+        ],
+        [
+          "20084686-56",
+          "Inactivo",
+          "No",
+          "2",
+          "USO INSTITUCIONAL: CAJA POR 2 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON UNA AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILO 0.2ML CON UN DISPOSITIVO DE SEGURIDAD. INSERTO E INSTRUCTIVO DE USO. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 20MG) DE CADA JERINGA PRELLENADA"
+        ],
+        [
+          "20084686-57",
+          "Inactivo",
+          "No",
+          "3",
+          "USO INSTITUCIONAL: CAJA POR 3 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON UNA AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILO 0.2ML CON UN DISPOSITIVO DE SEGURIDAD. INSERTO E INSTRUCTIVO DE USO. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 20MG) DE CADA JERINGA PRELLENADA"
+        ],
+        [
+          "20084686-58",
+          "Inactivo",
+          "No",
+          "5",
+          "USO INSTITUCIONAL: CAJA POR 5 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON UNA AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILO 0.2ML CON UN DISPOSITIVO DE SEGURIDAD. INSERTO E INSTRUCTIVO DE USO. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 20MG) DE CADA JERINGA PRELLENADA"
+        ],
+        [
+          "20084686-59",
+          "Inactivo",
+          "No",
+          "7",
+          "USO INSTITUCIONAL: CAJA POR 7 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON UNA AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILO 0.2ML CON UN DISPOSITIVO DE SEGURIDAD. INSERTO E INSTRUCTIVO DE USO. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 20MG) DE CADA JERINGA PRELLENADA"
+        ],
+        [
+          "20084686-60",
+          "Inactivo",
+          "No",
+          "10",
+          "USO INSTITUCIONAL: CAJA POR 10 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON UNA AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILO 0.2ML CON UN DISPOSITIVO DE SEGURIDAD. INSERTO E INSTRUCTIVO DE USO. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 20MG) DE CADA JERINGA PRELLENADA"
+        ],
+        [
+          "20084686-61",
+          "Inactivo",
+          "No",
+          "14",
+          "USO INSTITUCIONAL: CAJA POR 14 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON UNA AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILO 0.2ML CON UN DISPOSITIVO DE SEGURIDAD. INSERTO E INSTRUCTIVO DE USO. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 20MG) DE CADA JERINGA PRELLENADA"
+        ],
+        [
+          "20084686-62",
+          "Inactivo",
+          "No",
+          "15",
+          "USO INSTITUCIONAL: CAJA POR 15 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON UNA AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILO 0.2ML CON UN DISPOSITIVO DE SEGURIDAD. INSERTO E INSTRUCTIVO DE USO. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 20MG) DE CADA JERINGA PRELLENADA"
+        ],
+        [
+          "20084686-63",
+          "Inactivo",
+          "No",
+          "20",
+          "USO INSTITUCIONAL: CAJA POR 20 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON UNA AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILO 0.2ML CON UN DISPOSITIVO DE SEGURIDAD. INSERTO E INSTRUCTIVO DE USO. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 20MG) DE CADA JERINGA PRELLENADA"
+        ],
+        [
+          "20084686-64",
+          "Inactivo",
+          "No",
+          "30",
+          "USO INSTITUCIONAL: CAJA POR 30 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON UNA AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILO 0.2ML CON UN DISPOSITIVO DE SEGURIDAD. INSERTO E INSTRUCTIVO DE USO. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 20MG) DE CADA JERINGA PRELLENADA"
+        ],
+        [
+          "20084686-65",
+          "Inactivo",
+          "No",
+          "50",
+          "USO INSTITUCIONAL: CAJA POR 50 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON UNA AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILO 0.2ML CON UN DISPOSITIVO DE SEGURIDAD. INSERTO E INSTRUCTIVO DE USO. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 20MG) DE CADA JERINGA PRELLENADA"
+        ],
+        [
+          "20084686-66",
+          "Inactivo",
+          "No",
+          "100",
+          "USO INSTITUCIONAL: CAJA POR 100 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON UNA AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILO 0.2ML CON UN DISPOSITIVO DE SEGURIDAD.SIN DATOCON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 20MG) DE CADA JERINGA PRELLENADA"
+        ],
+        [
+          "20084686-67",
+          "Inactivo",
+          "No",
+          "200",
+          "USO INSTITUCIONAL: CAJA POR 200 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON UNA AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILO 0.2ML CON UN DISPOSITIVO DE SEGURIDAD.SIN DATOCON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 20MG) DE CADA JERINGA PRELLENADA"
+        ],
+        [
+          "20084686-68",
+          "Inactivo",
+          "No",
+          "300",
+          "USO INSTITUCIONAL: CAJA POR 300 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON UNA AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILO 0.2ML CON UN DISPOSITIVO DE SEGURIDAD.SIN DATOCON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 20MG) DE CADA JERINGA PRELLENADA"
+        ],
+        [
+          "20084686-69",
+          "Inactivo",
+          "No",
+          "400",
+          "USO INSTITUCIONAL: CAJA POR 400 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON UNA AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILO 0.2ML CON UN DISPOSITIVO DE SEGURIDAD.SIN DATOCON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 20MG) DE CADA JERINGA PRELLENADA"
+        ],
+        [
+          "20084686-70",
+          "Inactivo",
+          "No",
+          "500",
+          "USO INSTITUCIONAL: CAJA POR 500 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON UNA AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILO 0.2ML CON UN DISPOSITIVO DE SEGURIDAD.SIN DATOCON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 20MG) DE CADA JERINGA PRELLENADA"
+        ],
+        [
+          "20084686-71",
+          "Activo",
+          "Si",
+          "1",
+          "MUESTRA MÉDICA: CAJA POR 1 JERINGA PRELLENADA DE VIDRIO TIPO I CON UNA AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILO 0.2ML CON UN DISPOSITIVO DE SEGURIDAD. CON UN PROTECTOR DE AGUJA PREVENTIS DE BECTON DICKSON.SIN DATOCON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 20MG) DE CADA JERINGA PRELLENADA"
+        ],
+        [
+          "20084686-72",
+          "Activo",
+          "Si",
+          "2",
+          "MUESTRA MÉDICA: CAJA POR 2 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON UNA AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILO 0.2ML CON UN DISPOSITIVO DE SEGURIDAD. CON UN PROTECTOR DE AGUJA PREVENTIS DE BECTON DICKSON. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 20MG) DE CADA JERINGA PRELLENADA"
+        ],
+        [
+          "20084686-73",
+          "Activo",
+          "Si",
+          "3",
+          "MUESTRA MÉDICA: CAJA POR 3 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON UNA AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILO 0.2ML CON UN DISPOSITIVO DE SEGURIDAD. CON UN PROTECTOR DE AGUJA PREVENTIS DE BECTON DICKSON. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 20MG) DE CADA JERINGA PRELLENADA"
+        ],
+        [
+          "20084686-74",
+          "Activo",
+          "Si",
+          "5",
+          "MUESTRA MÉDICA: CAJA POR 5 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON UNA AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILO 0.2ML CON UN DISPOSITIVO DE SEGURIDAD. CON UN PROTECTOR DE AGUJA PREVENTIS DE BECTON DICKSON. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 20MG) DE CADA JERINGA PRELLENADA"
+        ],
+        [
+          "20084686-75",
+          "Activo",
+          "Si",
+          "7",
+          "MUESTRA MÉDICA: CAJA POR 7 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON UNA AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILO 0.2ML CON UN DISPOSITIVO DE SEGURIDAD. CON UN PROTECTOR DE AGUJA PREVENTIS DE BECTON DICKSON. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 20MG) DE CADA JERINGA PRELLENADA"
+        ],
+        [
+          "20084686-76",
+          "Activo",
+          "Si",
+          "10",
+          "MUESTRA MÉDICA: CAJA POR 10 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON UNA AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILO 0.2ML CON UN DISPOSITIVO DE SEGURIDAD. CON UN PROTECTOR DE AGUJA PREVENTIS DE BECTON DICKSON. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 20MG) DE CADA JERINGA PRELLENADA"
+        ]
+      ],
+      "documento_parcial": "sin inserto exacto verificado"
+    },
+    {
+      "expediente": "20084687",
+      "producto": "ENOXAPARINA SODICA JERINGAS PRELLENADAS 60 MG/ 0.6 ML",
+      "registro": "INVIMA 2021MB-0016080-R1",
+      "titular": "LABORATORIOS DELTA S.A.S.",
+      "estado_registro": "Vigente",
+      "atc": "B01AB05",
+      "principios": [
+        [
+          "ENOXOPARINA SODICA",
+          "60",
+          "mg",
+          "JERINGA PRELLENADA"
+        ]
+      ],
+      "vias": [
+        "INTRA-ARTERIAL",
+        "INTRAVENOSA",
+        "SUBCUTANEA"
+      ],
+      "roles": [
+        [
+          "FABRICANTE",
+          "SHENZHEN TECHDOW PHARMACEUTICAL CO. LTD."
+        ],
+        [
+          "IMPORTADOR",
+          "LABORATORIOS DELTA S.A.S."
+        ],
+        [
+          "IMPORTADOR",
+          "PHARMA LAW COLOMBIA S.A.S"
+        ]
+      ],
+      "vigentes_octubre_pagina": 217,
+      "filas": 540,
+      "presentaciones": [
+        [
+          "20084687-1",
+          "Activo",
+          "No",
+          "1",
+          "CAJA PLEGADIZA POR 1 JERINGA PRELLENADA DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.6 ML CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 60 MG) DE CADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084687-2",
+          "Activo",
+          "No",
+          "2",
+          "CAJA PLEGADIZA POR 2 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.6 ML CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 60 MG) DE CADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084687-3",
+          "Activo",
+          "No",
+          "3",
+          "CAJA PLEGADIZA POR 3 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.6 ML CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 60 MG) DE CADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084687-4",
+          "Activo",
+          "No",
+          "5",
+          "CAJA PLEGADIZA POR 5 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.6 ML CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 60 MG) DE CADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084687-5",
+          "Activo",
+          "No",
+          "7",
+          "CAJA PLEGADIZA POR 7 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.6 ML CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 60 MG) DE CADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084687-6",
+          "Activo",
+          "No",
+          "10",
+          "CAJA PLEGADIZA POR 10 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.6 ML CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 60 MG) DE CADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084687-7",
+          "Activo",
+          "No",
+          "14",
+          "CAJA PLEGADIZA POR 14 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.6 ML CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 60 MG) DE CADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084687-8",
+          "Activo",
+          "No",
+          "15",
+          "CAJA PLEGADIZA POR 15 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.6 ML CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 60 MG) DE CADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084687-9",
+          "Activo",
+          "No",
+          "20",
+          "CAJA PLEGADIZA POR 20 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.6 ML CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 60 MG) DE CADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084687-10",
+          "Activo",
+          "No",
+          "30",
+          "CAJA PLEGADIZA POR 30 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.6 ML CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 60 MG) DE CADA JERINGA PRELLENADA"
+        ],
+        [
+          "20084687-11",
+          "Activo",
+          "No",
+          "50",
+          "CAJA PLEGADIZA POR 50 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.6 ML CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 60 MG) DE CADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084687-12",
+          "Activo",
+          "No",
+          "100",
+          "CAJA PLEGADIZA POR 100 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.6 ML CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 60 MG) DE CADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084687-13",
+          "Activo",
+          "No",
+          "200",
+          "CAJA PLEGADIZA POR 200 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.6 ML CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 60 MG) DE CADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084687-14",
+          "Activo",
+          "No",
+          "300",
+          "CAJA PLEGADIZA POR 300 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.6 ML CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 60 MG) DE CADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084687-15",
+          "Activo",
+          "No",
+          "400",
+          "CAJA PLEGADIZA POR 400 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.6 ML CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 60 MG) DE CADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084687-16",
+          "Activo",
+          "No",
+          "500",
+          "CAJA PLEGADIZA POR 500 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.6 ML CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 60 MG) DE CADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084687-17",
+          "Inactivo",
+          "No",
+          "1",
+          "USO INSTITUCIONAL: CAJA PLEGADIZA POR UNA JERINGA PRELLENADA DE 0.6 ML"
+        ],
+        [
+          "20084687-18",
+          "Inactivo",
+          "No",
+          "2",
+          "USO INSTITUCIONAL: CAJA PLEGADIZA POR 2 JERINGAS PRELLENADAS DE 0.6 ML"
+        ],
+        [
+          "20084687-19",
+          "Inactivo",
+          "No",
+          "3",
+          "USO INSTITUCIONAL: CAJA PLEGADIZA POR 3 JERINGAS PRELLENADAS DE 0.6 ML"
+        ],
+        [
+          "20084687-20",
+          "Inactivo",
+          "No",
+          "5",
+          "USO INSTITUCIONAL: CAJA PLEGADIZA POR 5 JERINGAS PRELLENADAS DE 0.6 ML"
+        ],
+        [
+          "20084687-21",
+          "Inactivo",
+          "No",
+          "7",
+          "USO INSTITUCIONAL: CAJA PLEGADIZA POR 7 JERINGAS PRELLENADAS DE 0.6 ML"
+        ],
+        [
+          "20084687-22",
+          "Inactivo",
+          "No",
+          "10",
+          "USO INSTITUCIONAL: CAJA PLEGADIZA POR 10 JERINGAS PRELLENADAS DE 0.6 ML"
+        ],
+        [
+          "20084687-23",
+          "Inactivo",
+          "No",
+          "14",
+          "USO INSTITUCIONAL: CAJA PLEGADIZA POR 14 JERINGAS PRELLENADAS DE 0.6 ML"
+        ],
+        [
+          "20084687-24",
+          "Inactivo",
+          "No",
+          "15",
+          "USO INSTITUCIONAL: CAJA PLEGADIZA POR 15 JERINGAS PRELLENADAS DE 0.6 ML"
+        ],
+        [
+          "20084687-25",
+          "Inactivo",
+          "No",
+          "20",
+          "USO INSTITUCIONAL: CAJA PLEGADIZA POR 20 JERINGAS PRELLENADAS DE 0.6 ML"
+        ],
+        [
+          "20084687-26",
+          "Inactivo",
+          "No",
+          "30",
+          "USO INSTITUCIONAL: CAJA PLEGADIZA POR 30 JERINGAS PRELLENADAS DE 0.6 ML"
+        ],
+        [
+          "20084687-27",
+          "Inactivo",
+          "No",
+          "50",
+          "USO INSTITUCIONAL: CAJA PLEGADIZA POR 50 JERINGAS PRELLENADAS DE 0.6 ML"
+        ],
+        [
+          "20084687-28",
+          "Inactivo",
+          "No",
+          "100",
+          "USO INSTITUCIONAL: CAJA PLEGADIZA POR 100 JERINGAS PRELLENADAS DE 0.6 ML"
+        ],
+        [
+          "20084687-29",
+          "Inactivo",
+          "No",
+          "200",
+          "USO INSTITUCIONAL: CAJA PLEGADIZA POR 200 JERINGAS PRELLENADAS DE 0.6 ML"
+        ],
+        [
+          "20084687-30",
+          "Inactivo",
+          "No",
+          "300",
+          "USO INSTITUCIONAL: CAJA PLEGADIZA POR 300 JERINGAS PRELLENADAS DE 0.6 ML"
+        ],
+        [
+          "20084687-31",
+          "Inactivo",
+          "No",
+          "400",
+          "USO INSTITUCIONAL: CAJA PLEGADIZA POR 400 JERINGAS PRELLENADAS DE 0.6 ML"
+        ],
+        [
+          "20084687-32",
+          "Inactivo",
+          "No",
+          "500",
+          "USO INSTITUCIONAL: CAJA PLEGADIZA POR 500 JERINGAS PRELLENADAS DE 0.6 ML"
+        ],
+        [
+          "20084687-33",
+          "Activo",
+          "Si",
+          "1",
+          "MUESTRA MÉDICA: CAJA PLEGADIZA POR 1 JERINGA PRELLENADA DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.6 ML CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 60 MG) DE CADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084687-34",
+          "Activo",
+          "Si",
+          "2",
+          "MUESTRA MÉDICA: CAJA PLEGADIZA POR 2 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.6 ML CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 60 MG) DE CADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084687-35",
+          "Activo",
+          "Si",
+          "3",
+          "MUESTRA MÉDICA: CAJA PLEGADIZA POR 3 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.6 ML CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 60 MG) DE CADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084687-36",
+          "Activo",
+          "Si",
+          "5",
+          "MUESTRA MÉDICA: CAJA PLEGADIZA POR 5 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.6 ML CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 60 MG) DE CADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084687-37",
+          "Activo",
+          "Si",
+          "7",
+          "MUESTRA MÉDICA: CAJA PLEGADIZA POR 7 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.6 ML CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 60 MG) DE CADA JERINGA PRELLENADA"
+        ],
+        [
+          "20084687-38",
+          "Activo",
+          "Si",
+          "10",
+          "MUESTRA MÉDICA: CAJA PLEGADIZA POR 10 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.6 ML CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 60 MG) DE CADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084687-39",
+          "Activo",
+          "No",
+          "1",
+          "CAJA PLEGADIZA POR 1 JERINGA PRELLENADA DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.6 ML CON DISPOSITIVO DE SEGURIDAD. CON UN PROTECTOR DE AGUJA PREVENTIS DE BECTON DICKSON. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 60 MG) DESIN DATOCADA JERINGA PRELLENADA"
+        ],
+        [
+          "20084687-40",
+          "Activo",
+          "No",
+          "2",
+          "CAJA PLEGADIZA POR 2 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.6 ML CON DISPOSITIVO DE SEGURIDAD. CON UN PROTECTOR DE AGUJA PREVENTIS DE BECTON DICKSON.SIN DATOCON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 60 MG) DESIN DATOCADA JERINGA PRELLENADA"
+        ],
+        [
+          "20084687-41",
+          "Activo",
+          "No",
+          "3",
+          "CAJA PLEGADIZA POR 3 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.6 ML CON DISPOSITIVO DE SEGURIDAD. CON UN PROTECTOR DE AGUJA PREVENTIS DE BECTON DICKSON. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 60 MG) DESIN DATOCADA JERINGA PRELLENADA"
+        ],
+        [
+          "20084687-42",
+          "Activo",
+          "No",
+          "5",
+          "CAJA PLEGADIZA POR 5 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.6 ML CON DISPOSITIVO DE SEGURIDAD. CON UN PROTECTOR DE AGUJA PREVENTIS DE BECTON DICKSON. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 60 MG) DESIN DATOCADA JERINGA PRELLENADA"
+        ],
+        [
+          "20084687-43",
+          "Activo",
+          "No",
+          "7",
+          "CAJA PLEGADIZA POR 7 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.6 ML CON DISPOSITIVO DE SEGURIDAD. CON UN PROTECTOR DE AGUJA PREVENTIS DE BECTON DICKSON.SIN DATOCON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 60 MG) DESIN DATOCADA JERINGA PRELLENADA"
+        ],
+        [
+          "20084687-44",
+          "Activo",
+          "No",
+          "10",
+          "CAJA PLEGADIZA POR 10 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.6 ML CON DISPOSITIVO DE SEGURIDAD. CON UN PROTECTOR DE AGUJA PREVENTIS DE BECTON DICKSON. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 60 MG) DESIN DATOCADA JERINGA PRELLENADA"
+        ],
+        [
+          "20084687-45",
+          "Activo",
+          "No",
+          "14",
+          "CAJA PLEGADIZA POR 14 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.6 ML CON DISPOSITIVO DE SEGURIDAD. CON UN PROTECTOR DE AGUJA PREVENTIS DE BECTON DICKSON. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 60 MG) DESIN DATOCADA JERINGA PRELLENADA"
+        ],
+        [
+          "20084687-46",
+          "Activo",
+          "No",
+          "15",
+          "CAJA PLEGADIZA POR 15 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.6 ML CON DISPOSITIVO DE SEGURIDAD. CON UN PROTECTOR DE AGUJA PREVENTIS DE BECTON DICKSON.SIN DATOCON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 60 MG) DESIN DATOCADA JERINGA PRELLENADA"
+        ],
+        [
+          "20084687-47",
+          "Activo",
+          "No",
+          "20",
+          "CAJA PLEGADIZA POR 20 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.6 ML CON DISPOSITIVO DE SEGURIDAD. CON UN PROTECTOR DE AGUJA PREVENTIS DE BECTON DICKSON. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 60 MG) DESIN DATOCADA JERINGA PRELLENADA"
+        ],
+        [
+          "20084687-48",
+          "Activo",
+          "No",
+          "30",
+          "CAJA PLEGADIZA POR 30 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.6 ML CON DISPOSITIVO DE SEGURIDAD. CON UN PROTECTOR DE AGUJA PREVENTIS DE BECTON DICKSON. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 60 MG) DESIN DATOCADA JERINGA PRELLENADA"
+        ],
+        [
+          "20084687-49",
+          "Activo",
+          "No",
+          "50",
+          "CAJA PLEGADIZA POR 50 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.6 ML CON DISPOSITIVO DE SEGURIDAD. CON UN PROTECTOR DE AGUJA PREVENTIS DE BECTON DICKSON. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 60 MG) DESIN DATOCADA JERINGA PRELLENADA"
+        ],
+        [
+          "20084687-50",
+          "Activo",
+          "No",
+          "100",
+          "CAJA PLEGADIZA POR 100 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.6 ML CON DISPOSITIVO DE SEGURIDAD. CON UN PROTECTOR DE AGUJA PREVENTIS DE BECTON DICKSON. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 60 MG) DESIN DATOCADA JERINGA PRELLENADA"
+        ],
+        [
+          "20084687-51",
+          "Activo",
+          "No",
+          "200",
+          "CAJA PLEGADIZA POR 200 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.6 ML CON DISPOSITIVO DE SEGURIDAD. CON UN PROTECTOR DE AGUJA PREVENTIS DE BECTON DICKSON. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 60 MG) DESIN DATOCADA JERINGA PRELLENADA"
+        ],
+        [
+          "20084687-52",
+          "Activo",
+          "No",
+          "300",
+          "CAJA PLEGADIZA POR 300 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.6 ML CON DISPOSITIVO DE SEGURIDAD. CON UN PROTECTOR DE AGUJA PREVENTIS DE BECTON DICKSON. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 60 MG) DESIN DATOCADA JERINGA PRELLENADA"
+        ],
+        [
+          "20084687-53",
+          "Activo",
+          "No",
+          "400",
+          "CAJA PLEGADIZA POR 400 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.6 ML CON DISPOSITIVO DE SEGURIDAD. CON UN PROTECTOR DE AGUJA PREVENTIS DE BECTON DICKSON. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 60 MG) DESIN DATOCADA JERINGA PRELLENADA"
+        ],
+        [
+          "20084687-54",
+          "Activo",
+          "No",
+          "500",
+          "CAJA PLEGADIZA POR 500 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.6 ML CON DISPOSITIVO DE SEGURIDAD. CON UN PROTECTOR DE AGUJA PREVENTIS DE BECTON DICKSON. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 60 MG) DESIN DATOCADA JERINGA PRELLENADAJERINGA PRELLENADA."
+        ],
+        [
+          "20084687-55",
+          "Activo",
+          "Si",
+          "1",
+          "MUESTRA MÉDICA: CAJA PLEGADIZA POR 1 JERINGA PRELLENADA DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.6 ML CON DISPOSITIVO DE SEGURIDAD. CON UN PROTECTOR DE AGUJA PREVENTIS DE BECTON DICKSON. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 60 MG) DESIN DATOCADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084687-56",
+          "Activo",
+          "Si",
+          "2",
+          "MUESTRA MÉDICA: CAJA PLEGADIZA POR 2 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.6 ML CON DISPOSITIVO DE SEGURIDAD. CON UN PROTECTOR DE AGUJA PREVENTIS DE BECTON DICKSON. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 60 MG) DESIN DATOCADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084687-57",
+          "Activo",
+          "Si",
+          "3",
+          "MUESTRA MÉDICA: CAJA PLEGADIZA POR 3 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.6 ML CON DISPOSITIVO DE SEGURIDAD. CON UN PROTECTOR DE AGUJA PREVENTIS DE BECTON DICKSON. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 60 MG) DESIN DATOCADA JERINGA PRELLENADA"
+        ],
+        [
+          "20084687-58",
+          "Activo",
+          "Si",
+          "5",
+          "MUESTRA MÉDICA: CAJA PLEGADIZA POR 5 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.6 ML CON DISPOSITIVO DE SEGURIDAD. CON UN PROTECTOR DE AGUJA PREVENTIS DE BECTON DICKSON. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 60 MG) DESIN DATOCADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084687-59",
+          "Activo",
+          "Si",
+          "7",
+          "MUESTRA MÉDICA: CAJA PLEGADIZA POR 7 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.6 ML CON DISPOSITIVO DE SEGURIDAD. CON UN PROTECTOR DE AGUJA PREVENTIS DE BECTON DICKSON. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 60 MG) DESIN DATOCADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084687-60",
+          "Activo",
+          "Si",
+          "10",
+          "MUESTRA MÉDICA: CAJA PLEGADIZA POR 10 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.6 ML CON DISPOSITIVO DE SEGURIDAD. CON UN PROTECTOR DE AGUJA PREVENTIS DE BECTON DICKSON. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 60 MG) DESIN DATOCADA JERINGA PRELLENADA."
+        ]
+      ],
+      "documento_parcial": "sin inserto exacto verificado"
+    },
+    {
+      "expediente": "20084690",
+      "producto": "ENOXAPARINASODICA JERINGAS PRELLENADAS 80 MG/0.8 ML",
+      "registro": "INVIMA 2021MB-0016141-R1",
+      "titular": "LABORATORIOS DELTA S.A.S.",
+      "estado_registro": "Vigente",
+      "atc": "B01AB05",
+      "principios": [
+        [
+          "ENOXOPARINA SODICA 80 MG/0.8 ML",
+          "80",
+          "mg",
+          "JERINGA PRELLENADA"
+        ]
+      ],
+      "vias": [
+        "INTRA-ARTERIAL",
+        "INTRAVENOSA",
+        "SUBCUTANEA"
+      ],
+      "roles": [
+        [
+          "FABRICANTE",
+          "SHENZHEN TECHDOW PHARMACEUTICAL CO. LTD."
+        ],
+        [
+          "IMPORTADOR",
+          "LABORATORIOS DELTA S.A.S."
+        ]
+      ],
+      "vigentes_octubre_pagina": 218,
+      "filas": 360,
+      "presentaciones": [
+        [
+          "20084690-1",
+          "Activo",
+          "No",
+          "1",
+          "CAJA PLEGADIZA POR 1 JERINGA PRELLENADA DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.8 ML. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 80 MG) DE CADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084690-2",
+          "Activo",
+          "No",
+          "2",
+          "CAJA PLEGADIZA POR 2 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.8 ML. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 80 MG) DE CADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084690-3",
+          "Activo",
+          "No",
+          "3",
+          "CAJA PLEGADIZA POR 3 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.8 ML. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 80 MG) DE CADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084690-4",
+          "Activo",
+          "No",
+          "5",
+          "CAJA PLEGADIZA POR 5 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.8 ML. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 80 MG) DE CADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084690-5",
+          "Activo",
+          "No",
+          "7",
+          "CAJA PLEGADIZA POR 7 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.8 ML. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 80 MG) DE CADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084690-6",
+          "Activo",
+          "No",
+          "10",
+          "CAJA PLEGADIZA POR 10 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.8 ML. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 80 MG) DE CADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084690-7",
+          "Activo",
+          "No",
+          "14",
+          "CAJA PLEGADIZA POR 14 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.8 ML. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 80 MG) DE CADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084690-8",
+          "Activo",
+          "No",
+          "15",
+          "CAJA PLEGADIZA POR 15 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.8 ML. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 80 MG) DE CADA JERINGA PRELLENADA"
+        ],
+        [
+          "20084690-9",
+          "Activo",
+          "No",
+          "20",
+          "CAJA PLEGADIZA POR 20 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.8 ML. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 80 MG) DE CADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084690-10",
+          "Activo",
+          "No",
+          "30",
+          "CAJA PLEGADIZA POR 30 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.8 ML. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 80 MG) DE CADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084690-11",
+          "Activo",
+          "No",
+          "50",
+          "CAJA PLEGADIZA POR 50 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.8 ML. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 80 MG) DE CADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084690-12",
+          "Activo",
+          "No",
+          "100",
+          "CAJA PLEGADIZA POR 100 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.8 ML. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 80 MG) DE CADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084690-13",
+          "Activo",
+          "No",
+          "200",
+          "CAJA PLEGADIZA POR 200 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.8 ML. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 80 MG) DE CADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084690-14",
+          "Activo",
+          "No",
+          "300",
+          "CAJA PLEGADIZA POR 300 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.8 ML. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 80 MG) DE CADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084690-15",
+          "Activo",
+          "No",
+          "400",
+          "CAJA PLEGADIZA POR 400 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.8 ML. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 80 MG) DE CADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084690-16",
+          "Activo",
+          "No",
+          "500",
+          "CAJA PLEGADIZA POR 500 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.8 ML. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 80 MG) DE CADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084690-17",
+          "Inactivo",
+          "No",
+          "1",
+          "USO INSTITUCIONAL: CAJA PLEGADIZA POR UNA JERINGA PRELLENADA DE VIDRIO TIPO I CON TAPÓN DE CAUCHO DE CLOROBUTILO CON 0.8 ML DE SOLUCIÓN INYECTABLE"
+        ],
+        [
+          "20084690-18",
+          "Inactivo",
+          "No",
+          "2",
+          "USO INSTITUCIONAL: CAJA PLEGADIZA POR 2 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILO CONSIN DATO0.8 ML DE SOLUCIÓN INYECTABLE"
+        ],
+        [
+          "20084690-19",
+          "Inactivo",
+          "No",
+          "3",
+          "USO INSTITUCIONAL: CAJA PLEGADIZA POR 3 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILO CON 0.8 ML DE SOLUCIÓN INYECTABLE"
+        ],
+        [
+          "20084690-20",
+          "Inactivo",
+          "No",
+          "5",
+          "USO INSTITUCIONAL: CAJA PLEGADIZA POR 5 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FUJA Y TAPÓN DE CAUCHO DE CLOROBUTILO CON 0.8 ML DE SOLUCIÓN INYECTABLE"
+        ],
+        [
+          "20084690-21",
+          "Inactivo",
+          "No",
+          "7",
+          "USO INSTITUCIONAL: CAJA PLEGADIZA POR 7 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON A AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILO CONSIN DATO0.8 ML DE SOLUCIÓN INYECTABLE"
+        ],
+        [
+          "20084690-22",
+          "Inactivo",
+          "No",
+          "10",
+          "USO INSTITUCIONAL: CAJA PLEGADIZA POR 10 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILO CON 0.8 ML DE SOLUCIÓN INYECTABLE"
+        ],
+        [
+          "20084690-23",
+          "Inactivo",
+          "No",
+          "14",
+          "USO INSTITUCIONAL: CAJA PLEGADIZA POR 14 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILO CON 0.8 ML DE SOLUCIÓN INYECTABLE"
+        ],
+        [
+          "20084690-24",
+          "Inactivo",
+          "No",
+          "15",
+          "USO INSTITUCIONAL: CAJA PLEGADIZA POR 15 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILO CON 0.8 ML DE SOLUCIÓN INYECTABLE"
+        ],
+        [
+          "20084690-25",
+          "Inactivo",
+          "No",
+          "20",
+          "USO INSTITUCIONAL: CAJA PLEGADIZA POR 20 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILO CON 0.8 ML DE SOLUCIÓN INYECTABLE"
+        ],
+        [
+          "20084690-26",
+          "Inactivo",
+          "No",
+          "30",
+          "USO INSTITUCIONAL: CAJA PLEGADIZA POR 30 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILO CON 0.8 ML DE SOLUCIÓN INYECTABLE"
+        ],
+        [
+          "20084690-27",
+          "Inactivo",
+          "No",
+          "50",
+          "USO INSTITUCIONAL: CAJA PLEGADIZA POR 50 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILO CON 0.8 ML DE SOLUCIÓNSIN DATOINYECTABLE"
+        ],
+        [
+          "20084690-28",
+          "Inactivo",
+          "No",
+          "100",
+          "USO INSTITUCIONAL: CAJA PLEGADIZA POR 100 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILO CON 0.8 ML DE SOLUCIÓN INYECTABLE"
+        ],
+        [
+          "20084690-29",
+          "Inactivo",
+          "No",
+          "200",
+          "USO INSTITUCIONAL: CAJA PLEGADIZA POR 200 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILO CONSIN DATO0.8 ML DE SOLUCIÓN INYECTABLE"
+        ],
+        [
+          "20084690-30",
+          "Inactivo",
+          "No",
+          "300",
+          "USO INSTITUCIONAL: CAJA PLEGADIZA POR 300 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILOSIN DATOCON 0.8 ML DE SOLUCIÓN INYECTABLE"
+        ],
+        [
+          "20084690-31",
+          "Inactivo",
+          "No",
+          "400",
+          "USO INSTITUCIONAL: CAJA PLEGADIZA POR 400 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILO CON 0.8 ML DE SOLUCIÓN INYECTABLE"
+        ],
+        [
+          "20084690-32",
+          "Inactivo",
+          "No",
+          "500",
+          "USO INSTITUCIONAL: CAJA PLEGADIZA POR 500 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA TAPÓN DE CAUCHO DE CLOROBUTILO CON 0.8 ML DE SOLUCIÓN INYECTABLE"
+        ],
+        [
+          "20084690-33",
+          "Activo",
+          "Si",
+          "1",
+          "MUESTRA MÉDICA: CAJA PLEGADIZA POR 1 JERINGA PRELLENADA DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.8 ML. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 80 MG) DE CADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084690-34",
+          "Activo",
+          "Si",
+          "2",
+          "MUESTRA MÉDICA: CAJA PLEGADIZA POR 2 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.8 ML. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 80 MG) DE CADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084690-35",
+          "Activo",
+          "Si",
+          "3",
+          "MUESTRA MÉDICA: CAJA PLEGADIZA POR 3 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.8 ML. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 80 MG) DE CADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084690-36",
+          "Activo",
+          "Si",
+          "5",
+          "MUESTRA MÉDICA: CAJA PLEGADIZA POR 5 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.8 ML. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 80 MG) DE CADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084690-37",
+          "Activo",
+          "Si",
+          "7",
+          "MMUESTRA MÉDICA: CAJA PLEGADIZA POR 7 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.8 ML. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 80 MG) DE CADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084690-38",
+          "Activo",
+          "Si",
+          "10",
+          "MUESTRA MÉDICA: CAJA PLEGADIZA POR 10 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.8 ML. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 80 MG) DE CADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084690-39",
+          "Activo",
+          "No",
+          "1",
+          "CAJA PLEGADIZA POR 1 JERINGA PRELLENADA DE VIDRIO TIPO I CON AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.8 ML CON DISPOSITIVO DE SEGURIDAD. CON UN PROTECTOR DE AGUJA PREVENTIS DE BECTON DICKSON. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 80 MG) DESIN DATOCADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084690-40",
+          "Activo",
+          "No",
+          "2",
+          "CAJA PLEGADIZA POR 2 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.8 ML CON DISPOSITIVO DE SEGURIDAD. CON UN PROTECTOR DE AGUJA PREVENTIS DE BECTON DICKSON. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 80 MG) DESIN DATOCADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084690-41",
+          "Activo",
+          "No",
+          "3",
+          "CAJA PLEGADIZA POR 3 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.8 ML CON DISPOSITIVO DE SEGURIDAD. CON UN PROTECTOR DE AGUJA PREVENTIS DE BECTON DICKSON. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 80 MG) DESIN DATOCADA JERINGA PRELLENADA"
+        ],
+        [
+          "20084690-42",
+          "Activo",
+          "No",
+          "5",
+          "CAJA PLEGADIZA POR 5 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.8 ML CON DISPOSITIVO DE SEGURIDAD. CON UN PROTECTOR DE AGUJA PREVENTIS DE BECTON DICKSON. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 80 MG) DESIN DATOCADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084690-43",
+          "Activo",
+          "No",
+          "7",
+          "CAJA PLEGADIZA POR 7 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.8 ML CON DISPOSITIVO DE SEGURIDAD. CON UN PROTECTOR DE AGUJA PREVENTIS DE BECTON DICKSON. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 80 MG) DESIN DATOCADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084690-44",
+          "Activo",
+          "No",
+          "10",
+          "CAJA PLEGADIZA POR 10 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.8 ML CON DISPOSITIVO DE SEGURIDAD. CON UN PROTECTOR DE AGUJA PREVENTIS DE BECTON DICKSON. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 80 MG) DESIN DATOCADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084690-45",
+          "Activo",
+          "No",
+          "14",
+          "CAJA PLEGADIZA POR 14 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.8 ML CON DISPOSITIVO DE SEGURIDAD. CON UN PROTECTOR DE AGUJA PREVENTIS DE BECTON DICKSON. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 80 MG) DESIN DATOCADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084690-46",
+          "Activo",
+          "No",
+          "15",
+          "CAJA PLEGADIZA POR 15 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.8 ML CON DISPOSITIVO DE SEGURIDAD. CON UN PROTECTOR DE AGUJA PREVENTIS DE BECTON DICKSON. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 80 MG) DESIN DATOCADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084690-47",
+          "Activo",
+          "No",
+          "20",
+          "CAJA PLEGADIZA POR 20 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.8 ML CON DISPOSITIVO DE SEGURIDAD. CON UN PROTECTOR DE AGUJA PREVENTIS DE BECTON DICKSON. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 80 MG) DESIN DATOCADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084690-48",
+          "Activo",
+          "No",
+          "30",
+          "CAJA PLEGADIZA POR 30 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.8 ML CON DISPOSITIVO DE SEGURIDAD. CON UN PROTECTOR DE AGUJA PREVENTIS DE BECTON DICKSON. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 80 MG) DESIN DATOCADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084690-49",
+          "Activo",
+          "No",
+          "50",
+          "CAJA PLEGADIZA POR 50 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.8 ML CON DISPOSITIVO DE SEGURIDAD. CON UN PROTECTOR DE AGUJA PREVENTIS DE BECTON DICKSON. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 80 MG) DESIN DATOCADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084690-50",
+          "Activo",
+          "No",
+          "100",
+          "CAJA PLEGADIZA POR 100 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.8 ML CON DISPOSITIVO DE SEGURIDAD. CON UN PROTECTOR DE AGUJA PREVENTIS DE BECTON DICKSON. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 80 MG) DESIN DATOCADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084690-51",
+          "Activo",
+          "No",
+          "200",
+          "CAJA PLEGADIZA POR 200 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.8 ML CON DISPOSITIVO DE SEGURIDAD. CON UN PROTECTOR DE AGUJA PREVENTIS DE BECTON DICKSON. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 80 MG) DESIN DATOCADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084690-52",
+          "Activo",
+          "No",
+          "300",
+          "CAJA PLEGADIZA POR 300 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.8 ML CON DISPOSITIVO DE SEGURIDAD. CON UN PROTECTOR DE AGUJA PREVENTIS DE BECTON DICKSON. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 80 MG) DESIN DATOCADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084690-53",
+          "Activo",
+          "No",
+          "400",
+          "CAJA PLEGADIZA POR 400 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.8 ML CON DISPOSITIVO DE SEGURIDAD. CON UN PROTECTOR DE AGUJA PREVENTIS DE BECTON DICKSON. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 80 MG) DESIN DATOCADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084690-54",
+          "Activo",
+          "No",
+          "500",
+          "CAJA PLEGADIZA POR 500 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.8 ML CON DISPOSITIVO DE SEGURIDAD. CON UN PROTECTOR DE AGUJA PREVENTIS DE BECTON DICKSON. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 80 MG) DESIN DATOCADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084690-55",
+          "Activo",
+          "Si",
+          "1",
+          "MUESTRA MÉDICA: CAJA PLEGADIZA POR 1 JERINGA PRELLENADA DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.8 ML CON DISPOSITIVO DE SEGURIDAD. CON UN PROTECTOR DE AGUJA PREVENTIS DE BECTON DICKSON. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 80 MG) DE CADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084690-56",
+          "Activo",
+          "Si",
+          "2",
+          "MUESTRA MÉDICA: CAJA PLEGADIZA POR 2 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.8 ML CON DISPOSITIVO DE SEGURIDAD. CON UN PROTECTOR DE AGUJA PREVENTIS DE BECTON DICKSON. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 80 MG) DE CADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084690-57",
+          "Activo",
+          "Si",
+          "3",
+          "MUESTRA MÉDICA: CAJA PLEGADIZA POR 3 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.8 ML CON DISPOSITIVO DE SEGURIDAD. CON UN PROTECTOR DE AGUJA PREVENTIS DE BECTON DICKSON. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 80 MG) DE CADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084690-58",
+          "Activo",
+          "Si",
+          "5",
+          "MUESTRA MÉDICA: CAJA PLEGADIZA POR 5 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.8 ML CON DISPOSITIVO DE SEGURIDAD. CON UN PROTECTOR DE AGUJA PREVENTIS DE BECTON DICKSON. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 80 MG) DE CADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084690-59",
+          "Activo",
+          "Si",
+          "7",
+          "MUESTRA MÉDICA: CAJA PLEGADIZA POR 7 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.8 ML CON DISPOSITIVO DE SEGURIDAD. CON UN PROTECTOR DE AGUJA PREVENTIS DE BECTON DICKSON. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 80 MG) DE CADA JERINGA PRELLENADA."
+        ],
+        [
+          "20084690-60",
+          "Activo",
+          "Si",
+          "10",
+          "MUESTRA MÉDICA: CAJA PLEGADIZA POR 10 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA FIJA EN ACERO INOXIDABLE Y TAPÓN DE CAUCHO DE CLOROBUTILO DE 0.8 ML CON DISPOSITIVO DE SEGURIDAD. CON UN PROTECTOR DE AGUJA PREVENTIS DE BECTON DICKSON. CON Y SIN MARCACIÓN EN BLÍSTER (ENOXAPARINA 80 MG) DE CADA JERINGA PRELLENADA."
+        ]
+      ],
+      "documento_parcial": "sin inserto exacto verificado"
+    },
+    {
+      "expediente": "20270894",
+      "producto": "ENOXAPARINA SÓDICA",
+      "registro": "INVIMA 2026MB-0000177",
+      "titular": "ANTIBIOTICOS DA COLOMBIA S.A.S.",
+      "estado_registro": "Vigente",
+      "atc": "B01AB05",
+      "principios": [
+        [
+          "ENOXAPARINA SÓDICA",
+          "100",
+          "mg",
+          "CADA ML DE SOLUCIÓN INYECTABLE"
+        ]
+      ],
+      "vias": [
+        "INTRA-ARTERIAL",
+        "INTRAVENOSA",
+        "SUBCUTANEA"
+      ],
+      "roles": [
+        [
+          "FABRICANTE",
+          "SHENZHEN TECHDOW PHARMACEUTICAL CO. LTD."
+        ],
+        [
+          "IMPORTADOR",
+          "ANTIBIOTICOS DA COLOMBIA S.A.S."
+        ]
+      ],
+      "vigentes_octubre_pagina": 388,
+      "filas": 48,
+      "presentaciones": [
+        [
+          "20270894-12",
+          "Activo",
+          "No",
+          "2",
+          "ENOXAPARINA SÓDICA 2.000 UI (20 MG)/ 0.2 ML. CAJA CON 2 JERINGAS PRELLENADAS DE VIDRIO TIPO I"
+        ],
+        [
+          "20270894-13",
+          "Activo",
+          "No",
+          "10",
+          "ENOXAPARINA SÓDICA 2.000 UI (20 MG)/ 0.2 ML. CAJA CON 10 JERINGAS PRELLENADAS DE VIDRIO TIPO I"
+        ],
+        [
+          "20270894-14",
+          "Activo",
+          "No",
+          "2",
+          "ENOXAPARINA SÓDICA 4.000 UI (40 MG)/ 0.4ML. CAJA CON 2 JERINGAS PRELLENADAS DE VIDRIO TIPO I"
+        ],
+        [
+          "20270894-15",
+          "Activo",
+          "No",
+          "10",
+          "ENOXAPARINA SÓDICA 4.000 UI (40 MG)/ 0.4 ML. CAJA CON 10 JERINGAS PRELLENADAS DE VIDRIO TIPO I"
+        ],
+        [
+          "20270894-16",
+          "Activo",
+          "No",
+          "2",
+          "ENOXAPARINA SÓDICA 6.000 UI (60 MG)/ 0.6 ML. CAJA CON 2 JERINGAS PRELLENADAS DE VIDRIO TIPO I"
+        ],
+        [
+          "20270894-17",
+          "Activo",
+          "No",
+          "10",
+          "ENOXAPARINA SÓDICA 6.000 UI (60 MG)/ 0.6 ML. CAJA CON 10 JERINGAS PRELLENADAS DE VIDRIO TIPO I"
+        ],
+        [
+          "20270894-18",
+          "Activo",
+          "No",
+          "2",
+          "ENOXAPARINA SÓDICA 8.000 UI (80 MG)/ 0.8 ML. CAJA CON 2 JERINGAS PRELLENADAS DE VIDRIO TIPO I"
+        ],
+        [
+          "20270894-19",
+          "Activo",
+          "No",
+          "10",
+          "ENOXAPARINA SÓDICA 8.000 UI (80 MG)/ 0.8 ML. CAJA CON 10 JERINGAS PRELLENADAS DE VIDRIO TIPO I"
+        ]
+      ],
+      "documento_parcial": "sin inserto exacto verificado"
+    },
+    {
+      "expediente": "36240",
+      "producto": "CLEXANE INYECTABLE 20 MG / 0.2 ML.",
+      "registro": "INVIMA 2021MB-011485-R4",
+      "titular": "SANOFI-AVENTIS DE COLOMBIA S.A.",
+      "estado_registro": "Vigente",
+      "atc": "B01AB05",
+      "principios": [
+        [
+          "ENOXAPARINA SODICA",
+          "20",
+          "mg",
+          "JERINGA PRELLENADA CON 0.2 ML."
+        ]
+      ],
+      "vias": [
+        "INTRA-ARTERIAL",
+        "INTRAVENOSA",
+        "SUBCUTANEA"
+      ],
+      "roles": [
+        [
+          "FABRICANTE",
+          "CHINOIN ZRT"
+        ],
+        [
+          "FABRICANTE",
+          "SANOFI WINTHROP INDUSTRIE"
+        ],
+        [
+          "IMPORTADOR",
+          "SANOFI-AVENTIS DE COLOMBIA S.A."
+        ]
+      ],
+      "vigentes_octubre_pagina": 14,
+      "filas": 54,
+      "presentaciones": [
+        [
+          "36240-1",
+          "Activo",
+          "No",
+          "1",
+          "ESTUCHE POR 2 JERINGAS PRELLENADAS"
+        ],
+        [
+          "36240-2",
+          "Activo",
+          "No",
+          "1",
+          "ESTUCHE PORSIN DATO2 JERINGAS PRELLENADAS CON SISTEMA DE SEGURIDAD"
+        ],
+        [
+          "36240-3",
+          "Activo",
+          "No",
+          "1",
+          "ESTUCHE POR 10 JERINGAS PRELLENADAS CON SITEMA DE SEGURIDAD"
+        ],
+        [
+          "36240-4",
+          "Activo",
+          "No",
+          "1",
+          "ESTUCHE POR 10 JERINGAS PRELLENADAS."
+        ],
+        [
+          "36240-5",
+          "Inactivo",
+          "No",
+          "1",
+          "ESTUCHE X 7 CARTUCHOS (CADA UNO CONTENIENDO UNA JERINGA BERMUDA PRELLENADA) + INYECTOR."
+        ],
+        [
+          "36240-6",
+          "Inactivo",
+          "No",
+          "1",
+          "ESTUCHE X 2 JERINGAS PRELLENADAS."
+        ]
+      ],
+      "documento_parcial": "INVIMA acta07/2021 §3.6.7 p88ss"
+    },
+    {
+      "expediente": "36241",
+      "producto": "CLEXANE 40 MG/ 0.4 ML INYECTABLE.",
+      "registro": "INVIMA 2021MB-011547-R4",
+      "titular": "SANOFI-AVENTIS DE COLOMBIA S.A.",
+      "estado_registro": "Vigente",
+      "atc": "B01AB05",
+      "principios": [
+        [
+          "ENOXAPARINA SODICA",
+          "40",
+          "mg",
+          "0.4 ML"
+        ]
+      ],
+      "vias": [
+        "INTRA-ARTERIAL",
+        "INTRAVENOSA",
+        "SUBCUTANEA"
+      ],
+      "roles": [
+        [
+          "FABRICANTE",
+          "CHINOIN ZRT"
+        ],
+        [
+          "FABRICANTE",
+          "SANOFI WINTHROP INDUSTRIE"
+        ],
+        [
+          "IMPORTADOR",
+          "SANOFI-AVENTIS DE COLOMBIA S.A."
+        ]
+      ],
+      "vigentes_octubre_pagina": 14,
+      "filas": 63,
+      "presentaciones": [
+        [
+          "36241-1",
+          "Inactivo",
+          "No",
+          "10",
+          "ESTUCHESIN DATOX 10 CARTUCHOS (CADA UNO CONTENIENDO UNA JERINGA BERMUDA PRELLENADA) + INYECTOR."
+        ],
+        [
+          "36241-2",
+          "Activo",
+          "No",
+          "2",
+          "CAJASIN DATOX 2 JERINGAS PRELLENADAS."
+        ],
+        [
+          "36241-3",
+          "Activo",
+          "No",
+          "10",
+          "CAJASIN DATOX 10 JERINGAS PRELLENADAS."
+        ],
+        [
+          "36241-4",
+          "Inactivo",
+          "No",
+          "2",
+          "ESTUCHE X 2 CARTUCHOS (CADA UNO CONTENIENDO UNA JERINGA BERMUDA PRELLENADA) + INYECTOR."
+        ],
+        [
+          "36241-5",
+          "Inactivo",
+          "No",
+          "7",
+          "ESTUCHESIN DATOX 7 CARTUCHOS (CADA UNO CONTENIENDO UNA JERINGA BERMUDA PRELLENADA) + INYECTOR."
+        ],
+        [
+          "36241-6",
+          "Activo",
+          "No",
+          "2",
+          "CAJA POR DOS JERINGAS PRELLENADAS CON SISTEMA DE SEGURIDAD (2 PRE-FILLED SYRINGES WITH SAFETY LOCK)"
+        ],
+        [
+          "36241-7",
+          "Activo",
+          "No",
+          "10",
+          "CAJA POR 10 JERINGAS PRELLENADAS CON SISTEMA DE SEGURIDAD (2 PRE-FILLED SYRINGES WITH SAFETY LOCK)"
+        ]
+      ],
+      "documento_parcial": "INVIMA acta11/2021 §3.6.1 pp16–39"
+    },
+    {
+      "expediente": "56400",
+      "producto": "CLEXANE INYECTABLE 60MG / 0.6ML",
+      "registro": "INVIMA 2021MB-001193-R3",
+      "titular": "SANOFI AVENTIS DE COLOMBIA S.A",
+      "estado_registro": "Vigente",
+      "atc": "B01AB05",
+      "principios": [
+        [
+          "ENOXAPARINA DE SODIO",
+          "60",
+          "mg",
+          "JERINGA PRELLENADA CON 0.6 ML"
+        ]
+      ],
+      "vias": [
+        "INTRA-ARTERIAL",
+        "INTRAVENOSA",
+        "SUBCUTANEA"
+      ],
+      "roles": [
+        [
+          "FABRICANTE",
+          "CHINOIN ZRT"
+        ],
+        [
+          "FABRICANTE",
+          "SANOFI WINTHROP INDUSTRIE"
+        ],
+        [
+          "IMPORTADOR",
+          "SANOFI AVENTIS DE COLOMBIA S.A"
+        ]
+      ],
+      "vigentes_octubre_pagina": 29,
+      "filas": 54,
+      "presentaciones": [
+        [
+          "56400-1",
+          "Activo",
+          "No",
+          "1",
+          "CAJASIN DATOPOR 2 JERINGAS PRELLENADAS CON SISTEMA DE SEGURIDAD."
+        ],
+        [
+          "56400-2",
+          "Activo",
+          "No",
+          "1",
+          "CAJA POR 10 JERINGAS PRELLENADAS CON SISTEMA DE SEGURIDAD."
+        ],
+        [
+          "56400-3",
+          "Inactivo",
+          "No",
+          "1",
+          "CAJA X 2 JERINGAS PRELLENADAS CON SIST. DE SEGURIDAD"
+        ],
+        [
+          "56400-4",
+          "Inactivo",
+          "No",
+          "1",
+          "CAJA X 10 JERINGAS PRELLENADAS CON SIST.DE SEGURIDAD"
+        ],
+        [
+          "56400-5",
+          "Activo",
+          "No",
+          "1",
+          "CAJASIN DATOPOR 2 JERINGAS PRELLENADAS"
+        ],
+        [
+          "56400-6",
+          "Activo",
+          "No",
+          "1",
+          "CAJA POR 10 JERINGAS PRELLENADAS"
+        ]
+      ],
+      "documento_parcial": "INVIMA acta07/2021 §3.6.1 p1ss"
+    },
+    {
+      "expediente": "56401",
+      "producto": "CLEXANE 80MG/ 0.8 ML",
+      "registro": "INVIMA 2021MB-000606-R3",
+      "titular": "SANOFI AVENTIS DE COLOMBIA S.A",
+      "estado_registro": "Vigente",
+      "atc": "B01AB05",
+      "principios": [
+        [
+          "ENOXAPARINASODICA",
+          "80",
+          "mg",
+          "JERINGA PRELLENADA CON0.8ML"
+        ]
+      ],
+      "vias": [
+        "INTRA-ARTERIAL",
+        "INTRAVENOSA",
+        "SUBCUTANEA"
+      ],
+      "roles": [
+        [
+          "FABRICANTE",
+          "CHINOIN ZRT"
+        ],
+        [
+          "FABRICANTE",
+          "SANOFI WINTHROP INDUSTRIE"
+        ],
+        [
+          "IMPORTADOR",
+          "SANOFI AVENTIS DE COLOMBIA S.A"
+        ]
+      ],
+      "vigentes_octubre_pagina": 29,
+      "filas": 36,
+      "presentaciones": [
+        [
+          "56401-1",
+          "Activo",
+          "No",
+          "1",
+          "CAJA PLEGADIZA CON 2 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON UNA AGUJA DE ACERO INOXIDABLESIN DATOY TAPÓN DE CAUCHO CONTENIENDO 80MG DE ENOXAPARINA SODICA."
+        ],
+        [
+          "56401-2",
+          "Activo",
+          "No",
+          "1",
+          "CAJA PLEGADIZA CON 10 JERINGASSIN DATOPRELLENADAS DE VIDRIO TIPO I CON UNA AGUJA DE ACERO INOXIDABLE Y TAPÓN DE CAUCHO CONTENIENDO 80 MG DE ENOXAPARINA SODICA."
+        ],
+        [
+          "56401-3",
+          "Activo",
+          "No",
+          "1",
+          "CAJA PLEGADIZA CON 2 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA DE ACERO INOXIDABLE Y TAPÓN DE CAUCHO CONTENIENDO 80MG DE ENOXAPARINA SODICA CON SISTEMA DE SEGURIDAD."
+        ],
+        [
+          "56401-4",
+          "Activo",
+          "No",
+          "1",
+          "CAJA PLEGADIZA CON 10 JERINGAS PRELLENADAS DE VIDRIO TIPO I CON AGUJA DE ACERO INOXIDABLE Y TAPÓN DE CAUCHO CONTENIENDO 80MG DE ENOXAPARINA SODICASIN DATOCON SISTEMA DE SEGURIDAD."
+        ]
+      ],
+      "documento_parcial": "INVIMA acta07/2021 §3.6.2 p25ss"
+    }
+  ],
+  "totales": {
+    "expedientes": 15,
+    "CUM": 476,
+    "activos": 389,
+    "muestras_activas": 48
+  },
+  "limitacion": "CUM no es stock ni indica pauta. No intercambiar UI HNF por UI anti-Xa de HBPM, ni traducir vía CUM a indicación; profilaxis médica SC. No asumir volumen de envase de cantidadcum, comprobar etiqueta."
+}
