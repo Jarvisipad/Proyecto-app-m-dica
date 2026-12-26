@@ -1,0 +1,637 @@
+{
+  "version": 1,
+  "fecha_consulta": "2026-12-26",
+  "base": "5c1ea7f32b3fedf31b7bbe884554686428c799e3",
+  "medicamento": "Adrenalina / epinefrina",
+  "alcance": "C01CA24 en dataset de registros vigentes; no descarta otros ATC, otros estados o importaciones excepcionales",
+  "estado": "parcial, no aprobado",
+  "fuentes": {
+    "cum": {
+      "url": "https://www.datos.gov.co/en/Salud-y-Protecci-n-Social/C-DIGO-NICO-DE-MEDICAMENTOS-VIGENTES/i7cb-raxc",
+      "endpoint": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+      "filtro": "atc='C01CA24'",
+      "$limit": 500,
+      "corte_actualizacion": "2026-12-16T12:15:04+00:00",
+      "entidad": "Instituto Nacional de Vigilancia de Medicamentos y Alimentos - INVIMA, Bogotá D.C."
+    },
+    "unificacion": {
+      "url": "https://www.invima.gov.co/biblioteca/download/124104#page=11",
+      "localizador": "Acta 16/2020 SEM, sesión 14/09/2020, §3.1.13.1, exp. 42849; 1 mg/1 mL"
+    },
+    "ryan": {
+      "url": "https://www.invima.gov.co/biblioteca/download/124561#page=7",
+      "localizador": "Acta 11/2021 SEMNNIMB, sesión 16/06/2021, §3.4.1.1, exp. 20036851, rad. 20211069602; concepto de modificación e inserto 01 (recomendación de aprobación)"
+    },
+    "ecar": {
+      "url": "https://www.ecar.com.co/producto/medicamentos-bajo-formula-medica/adrenalina",
+      "localizador": "Registro Colombia 2021M-014499-R3; identidad y presentación; ficha pública fabricante, no inserto fechado completo"
+    },
+    "abastecimiento": {
+      "url": "https://www.invima.gov.co/biblioteca/download/146334",
+      "localizador": "Listado 30/11/2026; tabla no desabastecidos, entradas 10 (adrenalina 1 mg/mL, cierre 30/09) y 127 (epinefrina 1 mg/mL, cierre 30/06), ATC C01CA24"
+    },
+    "mvnd": {
+      "url": "https://www.invima.gov.co/biblioteca/download/146189#page=6",
+      "localizador": "Listado 12/11/2026, entrada 103, 1 mg/1 mL, Acta 13/2018; también otras concentraciones y autoinyectores separados"
+    },
+    "aha": {
+      "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support/",
+      "localizador": "AHA 2025 parte 9, §§9–11, 19, figuras 2 y 8"
+    },
+    "paro": {
+      "url": "https://www.heart.org/-/media/CPR-Files/CPR-Guidelines-Files/2025-Algorithms/Algorithm-ACLS-CA-250527.pdf#page=1",
+      "localizador": "Algoritmo adulto 2025, farmacoterapia y ramas de ritmo"
+    },
+    "bradi": {
+      "url": "https://cpr.heart.org/-/media/CPR-Files/CPR-Guidelines-Files/2025-Algorithms/Algorithm-ACLS-Bradycardia-250514.pdf?sc_lang=en",
+      "localizador": "Algoritmo adulto con pulso 2025, cuadro de dosis"
+    },
+    "ilcor": {
+      "url": "https://www.ahajournals.org/doi/pdf/10.1161/CIR.0000000000001473#page=24",
+      "localizador": "CoSTR publicado 2026 (doi 10.1161/CIR.0000000000001473), ALS 3212, recomendación y justificación, evidencia muy baja; no usar borrador web como final"
+    },
+    "rcuk": {
+      "url": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/special-circumstances-guidelines",
+      "localizador": "27/10/2025, sección anafilaxia, población adulta"
+    },
+    "wao": {
+      "url": "https://www.worldallergyorganizationjournal.org/article/S1939455120303756/pdf#page=11",
+      "localizador": "WAO 2020 figura 4, PMID 33204386, doi 10.1016/j.waojou.2020.100472"
+    },
+    "gina": {
+      "url": "https://ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf#page=188",
+      "localizador": "2026, sección 9, epinefrina para anafilaxia"
+    }
+  },
+  "conteos": {
+    "filas_origen": 143,
+    "registros": 5,
+    "cum_unicos": 30,
+    "cum_activos": 23,
+    "cum_inactivos": 7,
+    "insertos_finales_verificados": 0,
+    "rutas_completas": 0
+  },
+  "productos": [
+    {
+      "expediente": "42849",
+      "producto": "ADRENALINAINYECTABLE 1MG/ML",
+      "titular": "LABORATORIOS ECAR S.A.",
+      "registrosanitario": "INVIMA 2021M-014499-R3",
+      "estadoregistro": "Vigente",
+      "principioactivo": "EPINIEFRINA BITARTRATO 1.819 MG EQUIVALENTE A EPINEFRINA BASE)",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "cantidad": "1",
+      "unidadreferencia": "AMPOLLA DE 1 ML",
+      "unidadmedida": "mg",
+      "cum": [
+        {
+          "codigo": "42849-1",
+          "estado": "Activo",
+          "cantidad_reportada": "25",
+          "descripcion": "CAJA X 25 AMPOLLAS DE VIDRIO AMBAR TIPO I X 1ML",
+          "vias_reportadas": [
+            "INTRA-CARDIAC",
+            "INTRAMUSCULAR",
+            "INTRAVENOSA",
+            "SUBCUTANEA"
+          ],
+          "filas_origen": 4
+        },
+        {
+          "codigo": "42849-2",
+          "estado": "Activo",
+          "cantidad_reportada": "1",
+          "descripcion": "CAJA X 1 AMPOLLA DE VIDRIO AMBAR TIPO I X 1ML..",
+          "vias_reportadas": [
+            "INTRA-CARDIAC",
+            "INTRAMUSCULAR",
+            "INTRAVENOSA",
+            "SUBCUTANEA"
+          ],
+          "filas_origen": 4
+        },
+        {
+          "codigo": "42849-3",
+          "estado": "Activo",
+          "cantidad_reportada": "5",
+          "descripcion": "CAJA X 5 AMPOLLAS DE VIDRIO AMBAR TIPO I X 1ML.",
+          "vias_reportadas": [
+            "INTRA-CARDIAC",
+            "INTRAMUSCULAR",
+            "INTRAVENOSA",
+            "SUBCUTANEA"
+          ],
+          "filas_origen": 4
+        },
+        {
+          "codigo": "42849-4",
+          "estado": "Activo",
+          "cantidad_reportada": "10",
+          "descripcion": "CAJA X 10 AMPOLLAS DE VIDRIO AMBAR TIPO I X 1ML.",
+          "vias_reportadas": [
+            "INTRA-CARDIAC",
+            "INTRAMUSCULAR",
+            "INTRAVENOSA",
+            "SUBCUTANEA"
+          ],
+          "filas_origen": 4
+        },
+        {
+          "codigo": "42849-5",
+          "estado": "Activo",
+          "cantidad_reportada": "50",
+          "descripcion": "CAJA X 50 AMPOLLAS DE VIDRIO AMBAR TIPO I X 1ML.",
+          "vias_reportadas": [
+            "INTRA-CARDIAC",
+            "INTRAMUSCULAR",
+            "INTRAVENOSA",
+            "SUBCUTANEA"
+          ],
+          "filas_origen": 4
+        },
+        {
+          "codigo": "42849-6",
+          "estado": "Activo",
+          "cantidad_reportada": "100",
+          "descripcion": "CAJA X 100 AMPOLLAS DE VIDRIO AMBAR TIPO I X 1ML.",
+          "vias_reportadas": [
+            "INTRA-CARDIAC",
+            "INTRAMUSCULAR",
+            "INTRAVENOSA",
+            "SUBCUTANEA"
+          ],
+          "filas_origen": 4
+        },
+        {
+          "codigo": "42849-7",
+          "estado": "Activo",
+          "cantidad_reportada": "200",
+          "descripcion": "CAJA X 200 AMPOLLAS DE VIDRIO AMBAR TIPO I X 1ML.",
+          "vias_reportadas": [
+            "INTRA-CARDIAC",
+            "INTRAMUSCULAR",
+            "INTRAVENOSA",
+            "SUBCUTANEA"
+          ],
+          "filas_origen": 4
+        },
+        {
+          "codigo": "42849-8",
+          "estado": "Activo",
+          "cantidad_reportada": "300",
+          "descripcion": "CAJA X 300 AMPOLLAS DE VIDRIO AMBAR TIPO I X 1ML.",
+          "vias_reportadas": [
+            "INTRA-CARDIAC",
+            "INTRAMUSCULAR",
+            "INTRAVENOSA",
+            "SUBCUTANEA"
+          ],
+          "filas_origen": 4
+        },
+        {
+          "codigo": "42849-9",
+          "estado": "Activo",
+          "cantidad_reportada": "400",
+          "descripcion": "CAJA X 400 AMPOLLAS DE VIDRIO AMBAR TIPO I X 1ML.",
+          "vias_reportadas": [
+            "INTRA-CARDIAC",
+            "INTRAMUSCULAR",
+            "INTRAVENOSA",
+            "SUBCUTANEA"
+          ],
+          "filas_origen": 4
+        },
+        {
+          "codigo": "42849-10",
+          "estado": "Activo",
+          "cantidad_reportada": "500",
+          "descripcion": "CAJA X 500 AMPOLLAS DE VIDRIO AMBAR TIPO I X 1ML.",
+          "vias_reportadas": [
+            "INTRA-CARDIAC",
+            "INTRAMUSCULAR",
+            "INTRAVENOSA",
+            "SUBCUTANEA"
+          ],
+          "filas_origen": 4
+        },
+        {
+          "codigo": "42849-11",
+          "estado": "Activo",
+          "cantidad_reportada": "1000",
+          "descripcion": "CAJA X 1000 AMPOLLAS DE VIDRIO AMBAR TIPO I X 1ML",
+          "vias_reportadas": [
+            "INTRA-CARDIAC",
+            "INTRAMUSCULAR",
+            "INTRAVENOSA",
+            "SUBCUTANEA"
+          ],
+          "filas_origen": 4
+        },
+        {
+          "codigo": "42849-12",
+          "estado": "Inactivo",
+          "cantidad_reportada": "1",
+          "descripcion": "CAJA X 1 AMPOLLA DE VIDRIO AMBAR TIPO I CON PUNTO DE RANURA X 1ML",
+          "vias_reportadas": [
+            "INTRA-CARDIAC",
+            "INTRAMUSCULAR",
+            "INTRAVENOSA",
+            "SUBCUTANEA"
+          ],
+          "filas_origen": 4
+        },
+        {
+          "codigo": "42849-13",
+          "estado": "Activo",
+          "cantidad_reportada": "30",
+          "descripcion": "CAJA X 30 AMPOLLAS DE VIDRIO AMBAR TIPO I X 1ML",
+          "vias_reportadas": [
+            "INTRA-CARDIAC",
+            "INTRAMUSCULAR",
+            "INTRAVENOSA",
+            "SUBCUTANEA"
+          ],
+          "filas_origen": 4
+        },
+        {
+          "codigo": "42849-14",
+          "estado": "Activo",
+          "cantidad_reportada": "60",
+          "descripcion": "CAJA X 60 AMPOLLAS DE VIDRIO AMBAR TIPO I X 1ML",
+          "vias_reportadas": [
+            "INTRA-CARDIAC",
+            "INTRAMUSCULAR",
+            "INTRAVENOSA",
+            "SUBCUTANEA"
+          ],
+          "filas_origen": 4
+        }
+      ],
+      "concentracion_documentada": "1 mg/mL, solución inyectable",
+      "estado_inserto": "sin verificar: no se recuperó documento final íntegro vigente y fechado asociado al registro",
+      "estado_ips": "sin verificar",
+      "observacion": "CUM enumera incluso intracardíaca; no significa vía clínica recomendada. Fabricante ficha parcial con registro concordante, no inserto completo."
+    },
+    {
+      "expediente": "19930286",
+      "producto": "EPINEFRINA (ADRENALINA) 1 MG /1MLSOLUCION INYECTABLE",
+      "titular": "LABORATORIOS SANDERSON S.A.",
+      "registrosanitario": "INVIMA 2020M-0001678-R2",
+      "estadoregistro": "Vigente",
+      "principioactivo": "EPINEFRINA (ADRENALINA)",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "cantidad": "1",
+      "unidadreferencia": "AMPOLLA DE 1 ML",
+      "unidadmedida": "mg",
+      "cum": [
+        {
+          "codigo": "19930286-1",
+          "estado": "Inactivo",
+          "cantidad_reportada": "100",
+          "descripcion": "AMPOLLA DE VIDRIO TIPO I ÁMBAR X 1 ML. CONTENIDA EN BLISTER-PACK (FLEXPACK) Y ESTÁ A SUS VEZ CONTENIDA EN CAJA DE CARTÓN ROTULADA POR 100 AMPOLLAS",
+          "vias_reportadas": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA",
+            "SUBCUTANEA"
+          ],
+          "filas_origen": 6
+        },
+        {
+          "codigo": "19930286-2",
+          "estado": "Activo",
+          "cantidad_reportada": "100",
+          "descripcion": "AMPOLLA DE VIDRIO TIPO I COLOR ÁMBAR X 1 ML EN CAJA DE CARTÓN ROTULADA POR 100 AMPOLLAS.",
+          "vias_reportadas": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA",
+            "SUBCUTANEA"
+          ],
+          "filas_origen": 6
+        },
+        {
+          "codigo": "19930286-3",
+          "estado": "Inactivo",
+          "cantidad_reportada": "100",
+          "descripcion": "MUESTRA MÉDICA: AMPOLLA DE VIDRIO TIPO I ÁMBAR X 1 ML. CONTENIDA EN BLISTER-PACK (FLEXPACK) Y ESTÁ A SUS VEZ CONTENIDA EN CAJA DE CARTÓN ROTULADA POR 100 AMPOLLAS",
+          "vias_reportadas": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA",
+            "SUBCUTANEA"
+          ],
+          "filas_origen": 6
+        },
+        {
+          "codigo": "19930286-4",
+          "estado": "Inactivo",
+          "cantidad_reportada": "100",
+          "descripcion": "MUESTRA MÉDICA: AMPOLLA DE VIDRIO TIPO I COLOR ÁMBAR X 1 ML EN CAJA DE CARTÓN ROTULADA POR 100 AMPOLLAS.",
+          "vias_reportadas": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA",
+            "SUBCUTANEA"
+          ],
+          "filas_origen": 6
+        }
+      ],
+      "concentracion_documentada": "1 mg/mL, solución inyectable",
+      "estado_inserto": "sin verificar: no se recuperó documento final íntegro vigente y fechado asociado al registro",
+      "estado_ips": "sin verificar",
+      "observacion": null
+    },
+    {
+      "expediente": "20032463",
+      "producto": "EPINEFRINA SOLUCION INYECTABLE 1 MG /1ML",
+      "titular": "LABORATORIO BIOSANO S.A.",
+      "registrosanitario": "INVIMA 2023M-0012719-R2",
+      "estadoregistro": "Vigente",
+      "principioactivo": "ADRENALINA (EPINEFRINA)",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "cantidad": "1",
+      "unidadreferencia": "AMPOLLA POR 1ML",
+      "unidadmedida": "mg",
+      "cum": [
+        {
+          "codigo": "20032463-1",
+          "estado": "Activo",
+          "cantidad_reportada": "10",
+          "descripcion": "CAJA DE CARTÓN ETIQUETADA O IMPRESA X 10SIN DATOAMPOLLAS DE VIDRIO BOROSILICATO ÁMBAR TIPO 1. ROTULADA. CONTENIENDO 1 ML DE SOLUCIÓN INYECTABLE. DENTRO O NO DE UN BLISTERPACK DE PAPEL PVC O TERMOFORMADO.",
+          "vias_reportadas": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA",
+            "SUBCUTANEA"
+          ],
+          "filas_origen": 9
+        },
+        {
+          "codigo": "20032463-2",
+          "estado": "Inactivo",
+          "cantidad_reportada": "20",
+          "descripcion": "ESTUCHE DE CARTULINA BLANCO QUE CONTIENESIN DATO20 AMPOLLAS DE VIDRIO ÁMBAR EN BLISTER PACK DE PAPEL PVC TRANSPARENTE.",
+          "vias_reportadas": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA",
+            "SUBCUTANEA"
+          ],
+          "filas_origen": 9
+        },
+        {
+          "codigo": "20032463-3",
+          "estado": "Activo",
+          "cantidad_reportada": "100",
+          "descripcion": "CAJA DE CARTÓN ETIQUETADA O IMPRESA X 100 AMPOLLAS DE VIDRIO BOROSILICATO ÁMBAR TIPO 1. ROTULADA. CONTENIENDO 1 ML DE SOLUCIÓN INYECTABLE. DENTRO O NO DE UN BLISTERPACK DE PAPEL PVC O TERMOFORMADO.",
+          "vias_reportadas": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA",
+            "SUBCUTANEA"
+          ],
+          "filas_origen": 9
+        },
+        {
+          "codigo": "20032463-4",
+          "estado": "Inactivo",
+          "cantidad_reportada": "100",
+          "descripcion": "CAJA DE CARTÓN CORRUGADO QUE CONTIENE 100 AMPOLLAS DE VIDRIO EN BLISTER PACK DE PAPEL PVC TRANSPARENTE (USO INSTITUCIONAL).",
+          "vias_reportadas": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA",
+            "SUBCUTANEA"
+          ],
+          "filas_origen": 9
+        },
+        {
+          "codigo": "20032463-5",
+          "estado": "Inactivo",
+          "cantidad_reportada": "100",
+          "descripcion": "CAJA DE CARTÓN CORRUGADO QUE CONTIENE 100 AMPOLLAS DE VIDRIO (USO INSTITUCIONAL).",
+          "vias_reportadas": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA",
+            "SUBCUTANEA"
+          ],
+          "filas_origen": 9
+        }
+      ],
+      "concentracion_documentada": "1 mg/mL, solución inyectable",
+      "estado_inserto": "sin verificar: no se recuperó documento final íntegro vigente y fechado asociado al registro",
+      "estado_ips": "sin verificar",
+      "observacion": null
+    },
+    {
+      "expediente": "20036851",
+      "producto": "ADRENALINA 1 MG / ML SOLUCION INYECTABLE",
+      "titular": "LABORATORIOS RYAN DE COLOMBIA S.A.S",
+      "registrosanitario": "INVIMA 2023M-0012930-R2",
+      "estadoregistro": "Vigente",
+      "principioactivo": "ADRENALINA",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "cantidad": "1",
+      "unidadreferencia": "AMPOLLETAPOR 1 ML",
+      "unidadmedida": "mg",
+      "cum": [
+        {
+          "codigo": "20036851-1",
+          "estado": "Activo",
+          "cantidad_reportada": "25",
+          "descripcion": "CAJA DE CARTULINA POR 25 AMPOLLETAS EN VIDRIO ÁMBAR TIPO I POR 1 MLSIN DATOPIROGRABADA EN COLOR BLANCO.",
+          "vias_reportadas": [
+            "INTRAVENOSA",
+            "SUBCUTANEA"
+          ],
+          "filas_origen": 2
+        },
+        {
+          "codigo": "20036851-2",
+          "estado": "Activo",
+          "cantidad_reportada": "100",
+          "descripcion": "CAJA DE CARTULINA PORSIN DATO100 AMPOLLETAS EN VIDRIO ÁMBAR TIPO I POR 1 MLSIN DATOPIROGRABADA EN COLOR BLANCO.",
+          "vias_reportadas": [
+            "INTRAVENOSA",
+            "SUBCUTANEA"
+          ],
+          "filas_origen": 2
+        },
+        {
+          "codigo": "20036851-3",
+          "estado": "Activo",
+          "cantidad_reportada": "10",
+          "descripcion": "CAJA DE CARTULINA PORSIN DATO10 AMPOLLETAS EN VIDRIO ÁMBAR TIPO I POR 1 MLSIN DATOPIROGRABADA EN COLOR BLANCO.",
+          "vias_reportadas": [
+            "INTRAVENOSA",
+            "SUBCUTANEA"
+          ],
+          "filas_origen": 2
+        },
+        {
+          "codigo": "20036851-4",
+          "estado": "Activo",
+          "cantidad_reportada": "10",
+          "descripcion": "CAJA POR 10 AMPOLLAS DE VIDRIO ÁMBAR TIPO I POR 1 ML C/U. CON ETIQUETA AUTOADHESIVA",
+          "vias_reportadas": [
+            "INTRAVENOSA",
+            "SUBCUTANEA"
+          ],
+          "filas_origen": 2
+        },
+        {
+          "codigo": "20036851-5",
+          "estado": "Activo",
+          "cantidad_reportada": "25",
+          "descripcion": "CAJA POR 25 AMPOLLAS DE VIDRIO ÁMBAR TIPO I POR 1 ML C/U. CON ETIQUETA AUTOADHESIVA",
+          "vias_reportadas": [
+            "INTRAVENOSA",
+            "SUBCUTANEA"
+          ],
+          "filas_origen": 2
+        },
+        {
+          "codigo": "20036851-6",
+          "estado": "Activo",
+          "cantidad_reportada": "100",
+          "descripcion": "CAJA POR 100 AMPOLLAS DE VIDRIO ÁMBAR TIPO I POR 1 ML C/U. CON ETIQUETA AUTOADHESIVA",
+          "vias_reportadas": [
+            "INTRAVENOSA",
+            "SUBCUTANEA"
+          ],
+          "filas_origen": 2
+        }
+      ],
+      "concentracion_documentada": "1 mg/mL, solución inyectable",
+      "estado_inserto": "sin verificar: no se recuperó documento final íntegro vigente y fechado asociado al registro",
+      "estado_ips": "sin verificar",
+      "observacion": "DISCREPANCIA: CUM reporta IV y SC, acta 11/2021 recomienda IM y otras vías. No adjudicar ni negar IM por inferencia; obtener acto/inserto final."
+    },
+    {
+      "expediente": "20309019",
+      "producto": "ADRIFARCYN SOLUCIÓN INYECTABLE 1MG/ML",
+      "titular": "REPRESENTACIONES FARMACEUTICAS DE COLOMBIA -REPREFARCO S.A.S",
+      "registrosanitario": "INVIMA 2025M-0022529",
+      "estadoregistro": "Vigente",
+      "principioactivo": "ADRENALINA",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "cantidad": "1",
+      "unidadreferencia": "SOLUCIÓN INYECTABLE",
+      "unidadmedida": "mL",
+      "cum": [
+        {
+          "codigo": "20309019-1",
+          "estado": "Activo",
+          "cantidad_reportada": "10",
+          "descripcion": "CAJA POR 10 AMPOLLAS DE VIDRIO ÁMBAR TIPO 1 POR 1 ML CONTENIDAS EN BANDEJA PLÁSTICA POR 10 AMPOLLAS CADA UNA",
+          "vias_reportadas": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA",
+            "SUBCUTANEA"
+          ],
+          "filas_origen": 6
+        }
+      ],
+      "concentracion_documentada": "1 mg/mL, solución inyectable",
+      "estado_inserto": "sin verificar: no se recuperó documento final íntegro vigente y fechado asociado al registro",
+      "estado_ips": "sin verificar",
+      "observacion": null
+    }
+  ],
+  "rutas_con_mencion": [
+    {
+      "area": "Urgencias",
+      "grupo": "Cardiovascular",
+      "tema": "Bradicardia sintomática",
+      "codigo": "bradi"
+    },
+    {
+      "area": "Urgencias",
+      "grupo": "Cardiovascular",
+      "tema": "Paro cardiorrespiratorio",
+      "codigo": "paro"
+    }
+  ],
+  "advertencia": "Las vías CUM son metadatos documentales por expediente/presentación; no son órdenes de administración. La existencia de un registro, CUM activo y listado MVND o abastecimiento no prueba stock.",
+  "hallazgos": [
+    {
+      "id": "ADR-01",
+      "riesgo": "crítico",
+      "tema": "Identidad y vías de Ryan",
+      "fuentes": [
+        "cum",
+        "ryan"
+      ],
+      "estado": "sin verificar",
+      "pendiente": "Conciliar metadatos IV/SC con concepto de IM; obtener etiqueta/inserto vigente y acto de modificación. No trasladar a IPS la evidencia faltante."
+    },
+    {
+      "id": "ADR-02",
+      "riesgo": "crítico",
+      "tema": "Paro adulto",
+      "fuentes": [
+        "ryan",
+        "unificacion",
+        "aha",
+        "paro",
+        "ilcor"
+      ],
+      "estado": "corregir en propuesta",
+      "pendiente": "Separar vía IV de IO de rescate y no convertir intracardíaca, SC o IM en opciones rutinarias. Cotejar presentación final, dilución y vía autorizada. Decisión profesional por uso."
+    },
+    {
+      "id": "ADR-03",
+      "riesgo": "alto",
+      "tema": "Bradicardia con pulso",
+      "fuentes": [
+        "aha",
+        "bradi",
+        "ryan"
+      ],
+      "estado": "corregir en propuesta",
+      "pendiente": "Infusión titulada tras atropina ineficaz como opción, no bolo de paro. La indicación no está explícita en las actas consultadas; revisar autorización, mezcla y monitorización específicas."
+    },
+    {
+      "id": "ADR-04",
+      "riesgo": "crítico",
+      "tema": "Anafilaxia",
+      "fuentes": [
+        "rcuk",
+        "wao",
+        "ryan",
+        "unificacion"
+      ],
+      "estado": "corregir en propuesta",
+      "pendiente": "No copiar SC ni intervalo prolongado de acta en algoritmo de anafilaxia. Validar vía IM/intervalo y preparación con fuentes clínicas y producto; diferenciar refractaria y pediatría."
+    },
+    {
+      "id": "ADR-05",
+      "riesgo": "alto",
+      "tema": "Vacío de catálogo y crisis asmática",
+      "fuentes": [
+        "gina",
+        "rcuk"
+      ],
+      "estado": "corregir en propuesta",
+      "pendiente": "No hay título Anafilaxia en 94 tuplas y la ficha Crisis asmática excluye anafilaxia. Proponer ruta diferenciada; no incorporarla sin validación."
+    },
+    {
+      "id": "ADR-06",
+      "riesgo": "alto",
+      "tema": "Precauciones/interacciones",
+      "fuentes": [
+        "ecar",
+        "ryan",
+        "wao"
+      ],
+      "estado": "sin verificar",
+      "pendiente": "Separar contraindicaciones generales del contexto de emergencia vital; revisar excipientes, HTA, arritmias, hipertiroidismo, interacciones y gestación producto por producto."
+    },
+    {
+      "id": "ADR-07",
+      "riesgo": "alto",
+      "tema": "Oferta y abastecimiento",
+      "fuentes": [
+        "cum",
+        "abastecimiento",
+        "mvnd"
+      ],
+      "estado": "conforme a fuente",
+      "pendiente": "Cortes históricos concordantes como hechos documentales, no asumir actual disponibilidad; revisar financiación y stock IPS aparte."
+    }
+  ]
+}
