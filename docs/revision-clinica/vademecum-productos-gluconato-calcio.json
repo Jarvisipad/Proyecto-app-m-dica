@@ -1,0 +1,562 @@
+{
+  "version": 1,
+  "fecha_consulta": "2026-12-26",
+  "base_commit": "992d5aee81457f88b940dd41ba316bf9d0fc4564",
+  "estado": "Borrador documental no aprobado",
+  "fuente": {
+    "url": "https://www.datos.gov.co/en/Salud-y-Protecci-n-Social/C-DIGO-NICO-DE-MEDICAMENTOS-VIGENTES/i7cb-raxc",
+    "endpoint": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+    "where_identificacion": "atc='A12AA03' or upper(producto) like '%GLUCONATO%CALCIO%' or upper(principioactivo) like '%GLUCONATO%CALCIO%' or upper(principioactivo) like '%CALCIO%GLUCONATO%'",
+    "where_componentes": "expediente in (19900905,20002038,20039073,19997831)",
+    "limit": 2000
+  },
+  "metodo": "Identificar expedientes por ATC y texto, luego recuperar todas las filas de cada expediente (incluidos componentes adicionales). Agrupar conservando componente, hidrato, unidad, referencia, vía, muestra médica, estado de registro y CUM; no sumar miligramos de diferentes sales como calcio elemental.",
+  "conteos": {
+    "filas_identificacion": 26,
+    "filas_ampliadas": 28,
+    "expedientes": 4,
+    "cum_unicos": 14,
+    "activos": 13,
+    "inactivos": 1,
+    "muestra_medica_activa": 1,
+    "activos_no_muestra": 12,
+    "productos_con_ficha_fabricante_local": 1,
+    "insertos_finales_colombianos_verificados": 0
+  },
+  "presentaciones": [
+    {
+      "expediente": "19900905",
+      "producto": "GLUCONATO DE CALCIO AL 10% SOLUCION INYECTABLE",
+      "titular": "LABORATORIOS SANDERSON S.A.",
+      "registrosanitario": "INVIMA 2022M-012647-R2",
+      "estadoregistro": "Vigente",
+      "consecutivocum": "1",
+      "cantidadcum": "100",
+      "descripcioncomercial": "CAJA POR 100 AMPOLLAS DE VIDRIO INCOLORO TIPO I POR 10 ML DE SOLUCIÓN CON FOTOPOLÍMERO.",
+      "estadocum": "Activo",
+      "muestramedica": "No",
+      "atc": "A12AA03",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "componentes": [
+        {
+          "principioactivo": "GLUCONATO DE CALCIO MONOHIDRATO.9898 GEQUIVALENTE A DE GLUCONATO DE CALCIO ANHIDRO)",
+          "cantidad": "0.95",
+          "unidadmedida": "g",
+          "unidadreferencia": "CADA AMPOLLA POR 10 ML"
+        }
+      ],
+      "vias": [
+        "INTRAVENOSA"
+      ],
+      "calcio_elemental_mg_por_ampolla": null,
+      "calcio_elemental_mmol_por_ampolla": null,
+      "calcio_elemental_mEq_por_ampolla": null,
+      "volumen_ampolla_ml": 10,
+      "inserto_colombiano_final": "sin verificar",
+      "stock_ips": "sin verificar",
+      "ficha_fabricante": null,
+      "nota": "Texto de principio activo ambiguo (monohidrato/anhidro); preservar literalmente."
+    },
+    {
+      "expediente": "19900905",
+      "producto": "GLUCONATO DE CALCIO AL 10% SOLUCION INYECTABLE",
+      "titular": "LABORATORIOS SANDERSON S.A.",
+      "registrosanitario": "INVIMA 2022M-012647-R2",
+      "estadoregistro": "Vigente",
+      "consecutivocum": "2",
+      "cantidadcum": "5",
+      "descripcioncomercial": "CAJA DE CARTÓN CORRUGADO POR 5 AMPOLLAS DE VIDRIO INCOLORO TIPO I POR 10 ML DE SOLUCIÓN.",
+      "estadocum": "Activo",
+      "muestramedica": "No",
+      "atc": "A12AA03",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "componentes": [
+        {
+          "principioactivo": "GLUCONATO DE CALCIO MONOHIDRATO.9898 GEQUIVALENTE A DE GLUCONATO DE CALCIO ANHIDRO)",
+          "cantidad": "0.95",
+          "unidadmedida": "g",
+          "unidadreferencia": "CADA AMPOLLA POR 10 ML"
+        }
+      ],
+      "vias": [
+        "INTRAVENOSA"
+      ],
+      "calcio_elemental_mg_por_ampolla": null,
+      "calcio_elemental_mmol_por_ampolla": null,
+      "calcio_elemental_mEq_por_ampolla": null,
+      "volumen_ampolla_ml": 10,
+      "inserto_colombiano_final": "sin verificar",
+      "stock_ips": "sin verificar",
+      "ficha_fabricante": null,
+      "nota": "Texto de principio activo ambiguo (monohidrato/anhidro); preservar literalmente."
+    },
+    {
+      "expediente": "19900905",
+      "producto": "GLUCONATO DE CALCIO AL 10% SOLUCION INYECTABLE",
+      "titular": "LABORATORIOS SANDERSON S.A.",
+      "registrosanitario": "INVIMA 2022M-012647-R2",
+      "estadoregistro": "Vigente",
+      "consecutivocum": "3",
+      "cantidadcum": "10",
+      "descripcioncomercial": "CAJA DE CARTÓN CORRUGADO POR 10 AMPOLLAS DE VIDRIO INCOLORO TIPO I POR 10 ML DE SOLUCIÓN CON FOTOPOLÍMERO.",
+      "estadocum": "Activo",
+      "muestramedica": "No",
+      "atc": "A12AA03",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "componentes": [
+        {
+          "principioactivo": "GLUCONATO DE CALCIO MONOHIDRATO.9898 GEQUIVALENTE A DE GLUCONATO DE CALCIO ANHIDRO)",
+          "cantidad": "0.95",
+          "unidadmedida": "g",
+          "unidadreferencia": "CADA AMPOLLA POR 10 ML"
+        }
+      ],
+      "vias": [
+        "INTRAVENOSA"
+      ],
+      "calcio_elemental_mg_por_ampolla": null,
+      "calcio_elemental_mmol_por_ampolla": null,
+      "calcio_elemental_mEq_por_ampolla": null,
+      "volumen_ampolla_ml": 10,
+      "inserto_colombiano_final": "sin verificar",
+      "stock_ips": "sin verificar",
+      "ficha_fabricante": null,
+      "nota": "Texto de principio activo ambiguo (monohidrato/anhidro); preservar literalmente."
+    },
+    {
+      "expediente": "19900905",
+      "producto": "GLUCONATO DE CALCIO AL 10% SOLUCION INYECTABLE",
+      "titular": "LABORATORIOS SANDERSON S.A.",
+      "registrosanitario": "INVIMA 2022M-012647-R2",
+      "estadoregistro": "Vigente",
+      "consecutivocum": "4",
+      "cantidadcum": "10",
+      "descripcioncomercial": "CAJA DE CARTON CORRUGADO POR 10 AMPOLLAS DE POLIETILENO DE BAJA DENSIDAD (PEBD) POR 10ML DE SOLUCION CADA UNA.",
+      "estadocum": "Inactivo",
+      "muestramedica": "No",
+      "atc": "A12AA03",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "componentes": [
+        {
+          "principioactivo": "GLUCONATO DE CALCIO MONOHIDRATO.9898 GEQUIVALENTE A DE GLUCONATO DE CALCIO ANHIDRO)",
+          "cantidad": "0.95",
+          "unidadmedida": "g",
+          "unidadreferencia": "CADA AMPOLLA POR 10 ML"
+        }
+      ],
+      "vias": [
+        "INTRAVENOSA"
+      ],
+      "calcio_elemental_mg_por_ampolla": null,
+      "calcio_elemental_mmol_por_ampolla": null,
+      "calcio_elemental_mEq_por_ampolla": null,
+      "volumen_ampolla_ml": 10,
+      "inserto_colombiano_final": "sin verificar",
+      "stock_ips": "sin verificar",
+      "ficha_fabricante": null,
+      "nota": "Texto de principio activo ambiguo (monohidrato/anhidro); preservar literalmente."
+    },
+    {
+      "expediente": "19900905",
+      "producto": "GLUCONATO DE CALCIO AL 10% SOLUCION INYECTABLE",
+      "titular": "LABORATORIOS SANDERSON S.A.",
+      "registrosanitario": "INVIMA 2022M-012647-R2",
+      "estadoregistro": "Vigente",
+      "consecutivocum": "5",
+      "cantidadcum": "100",
+      "descripcioncomercial": "CAJA POR 100 AMPOLLAS DE VIDRIO INCOLORO TIPO I POR 10 ML DE SOLUCIÓN SIN FOTOPOLÍMERO.",
+      "estadocum": "Activo",
+      "muestramedica": "No",
+      "atc": "A12AA03",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "componentes": [
+        {
+          "principioactivo": "GLUCONATO DE CALCIO MONOHIDRATO.9898 GEQUIVALENTE A DE GLUCONATO DE CALCIO ANHIDRO)",
+          "cantidad": "0.95",
+          "unidadmedida": "g",
+          "unidadreferencia": "CADA AMPOLLA POR 10 ML"
+        }
+      ],
+      "vias": [
+        "INTRAVENOSA"
+      ],
+      "calcio_elemental_mg_por_ampolla": null,
+      "calcio_elemental_mmol_por_ampolla": null,
+      "calcio_elemental_mEq_por_ampolla": null,
+      "volumen_ampolla_ml": 10,
+      "inserto_colombiano_final": "sin verificar",
+      "stock_ips": "sin verificar",
+      "ficha_fabricante": null,
+      "nota": "Texto de principio activo ambiguo (monohidrato/anhidro); preservar literalmente."
+    },
+    {
+      "expediente": "19997831",
+      "producto": "CALCIO AL 10% AMPOLLAS",
+      "titular": "LABORATORIOS RYAN DE COLOMBIA S.A.S.",
+      "registrosanitario": "INVIMA 2018M-0008773-R1",
+      "estadoregistro": "Vigente",
+      "consecutivocum": "1",
+      "cantidadcum": "200",
+      "descripcioncomercial": "CAJA CARTON POR 200 AMPOLLAS BLANCAS DE VIDRIO TIPO I CADA UNO X 10 ML",
+      "estadocum": "Activo",
+      "muestramedica": "No",
+      "atc": "A12AA20",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "componentes": [
+        {
+          "principioactivo": "LEVULINATO DE CALCIO DIHIDRATADO USP",
+          "cantidad": "400",
+          "unidadmedida": "mg",
+          "unidadreferencia": "AMPOLLAPOR 10 ML"
+        },
+        {
+          "principioactivo": "GLUCONATO DE CALCIO ANHIDRO",
+          "cantidad": "600",
+          "unidadmedida": "mg",
+          "unidadreferencia": "AMPOLLA POR 10 ML"
+        }
+      ],
+      "vias": [
+        "INTRAVENOSA"
+      ],
+      "calcio_elemental_mg_por_ampolla": null,
+      "calcio_elemental_mmol_por_ampolla": null,
+      "calcio_elemental_mEq_por_ampolla": null,
+      "volumen_ampolla_ml": 10,
+      "inserto_colombiano_final": "sin verificar",
+      "stock_ips": "sin verificar",
+      "ficha_fabricante": null,
+      "nota": "La consulta por texto omitió levulinato; recuperado al consultar expediente completo."
+    },
+    {
+      "expediente": "19997831",
+      "producto": "CALCIO AL 10% AMPOLLAS",
+      "titular": "LABORATORIOS RYAN DE COLOMBIA S.A.S.",
+      "registrosanitario": "INVIMA 2018M-0008773-R1",
+      "estadoregistro": "Vigente",
+      "consecutivocum": "2",
+      "cantidadcum": "200",
+      "descripcioncomercial": "CAJA POR 200 AMPOLLAS DE VIDRIO TIPO I POR 10 ML C/U. CON ETIQUETA AUTOADHESIVA",
+      "estadocum": "Activo",
+      "muestramedica": "No",
+      "atc": "A12AA20",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "componentes": [
+        {
+          "principioactivo": "LEVULINATO DE CALCIO DIHIDRATADO USP",
+          "cantidad": "400",
+          "unidadmedida": "mg",
+          "unidadreferencia": "AMPOLLAPOR 10 ML"
+        },
+        {
+          "principioactivo": "GLUCONATO DE CALCIO ANHIDRO",
+          "cantidad": "600",
+          "unidadmedida": "mg",
+          "unidadreferencia": "AMPOLLA POR 10 ML"
+        }
+      ],
+      "vias": [
+        "INTRAVENOSA"
+      ],
+      "calcio_elemental_mg_por_ampolla": null,
+      "calcio_elemental_mmol_por_ampolla": null,
+      "calcio_elemental_mEq_por_ampolla": null,
+      "volumen_ampolla_ml": 10,
+      "inserto_colombiano_final": "sin verificar",
+      "stock_ips": "sin verificar",
+      "ficha_fabricante": null,
+      "nota": "La consulta por texto omitió levulinato; recuperado al consultar expediente completo."
+    },
+    {
+      "expediente": "20002038",
+      "producto": "GLUCONATO DE CALCIO 10 % SOLUCION INYECTABLE",
+      "titular": "ROPSOHN THERAPEUTICS S.A.S",
+      "registrosanitario": "INVIMA 2009M-0009497",
+      "estadoregistro": "Vigente",
+      "consecutivocum": "1",
+      "cantidadcum": "24",
+      "descripcioncomercial": "CAJA X 24 AMPOULEPACK X 10 ML .",
+      "estadocum": "Activo",
+      "muestramedica": "No",
+      "atc": "A12AA20",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "componentes": [
+        {
+          "principioactivo": "LEVULINATO DE CALCIO DIHIDRATO",
+          "cantidad": "355.5",
+          "unidadmedida": "mg",
+          "unidadreferencia": "AMPOULEPACK X 10 ML"
+        },
+        {
+          "principioactivo": "GLUCONATO DE CALCIO MONOHIDRATO",
+          "cantidad": "520",
+          "unidadmedida": "mg",
+          "unidadreferencia": "AMPOULEPACK X 10 ML"
+        }
+      ],
+      "vias": [
+        "INTRAVENOSA"
+      ],
+      "calcio_elemental_mg_por_ampolla": null,
+      "calcio_elemental_mmol_por_ampolla": null,
+      "calcio_elemental_mEq_por_ampolla": null,
+      "volumen_ampolla_ml": 10,
+      "inserto_colombiano_final": "sin verificar",
+      "stock_ips": "sin verificar",
+      "ficha_fabricante": "https://www.ropsohn.com.co/wp-content/uploads/2024/10/Gluconato-de-calcio.pdf",
+      "nota": null
+    },
+    {
+      "expediente": "20002038",
+      "producto": "GLUCONATO DE CALCIO 10 % SOLUCION INYECTABLE",
+      "titular": "ROPSOHN THERAPEUTICS S.A.S",
+      "registrosanitario": "INVIMA 2009M-0009497",
+      "estadoregistro": "Vigente",
+      "consecutivocum": "2",
+      "cantidadcum": "40",
+      "descripcioncomercial": "CAJA X 40 AMPOULEPACK X 10 ML .",
+      "estadocum": "Activo",
+      "muestramedica": "No",
+      "atc": "A12AA20",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "componentes": [
+        {
+          "principioactivo": "GLUCONATO DE CALCIO MONOHIDRATO",
+          "cantidad": "520",
+          "unidadmedida": "mg",
+          "unidadreferencia": "AMPOULEPACK X 10 ML"
+        },
+        {
+          "principioactivo": "LEVULINATO DE CALCIO DIHIDRATO",
+          "cantidad": "355.5",
+          "unidadmedida": "mg",
+          "unidadreferencia": "AMPOULEPACK X 10 ML"
+        }
+      ],
+      "vias": [
+        "INTRAVENOSA"
+      ],
+      "calcio_elemental_mg_por_ampolla": null,
+      "calcio_elemental_mmol_por_ampolla": null,
+      "calcio_elemental_mEq_por_ampolla": null,
+      "volumen_ampolla_ml": 10,
+      "inserto_colombiano_final": "sin verificar",
+      "stock_ips": "sin verificar",
+      "ficha_fabricante": "https://www.ropsohn.com.co/wp-content/uploads/2024/10/Gluconato-de-calcio.pdf",
+      "nota": null
+    },
+    {
+      "expediente": "20002038",
+      "producto": "GLUCONATO DE CALCIO 10 % SOLUCION INYECTABLE",
+      "titular": "ROPSOHN THERAPEUTICS S.A.S",
+      "registrosanitario": "INVIMA 2009M-0009497",
+      "estadoregistro": "Vigente",
+      "consecutivocum": "3",
+      "cantidadcum": "2",
+      "descripcioncomercial": "MUESTRA MEDICA CAJA POR 2 AMPOULEPACK DE PEBD X 10ML",
+      "estadocum": "Activo",
+      "muestramedica": "Si",
+      "atc": "A12AA20",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "componentes": [
+        {
+          "principioactivo": "GLUCONATO DE CALCIO MONOHIDRATO",
+          "cantidad": "520",
+          "unidadmedida": "mg",
+          "unidadreferencia": "AMPOULEPACK X 10 ML"
+        },
+        {
+          "principioactivo": "LEVULINATO DE CALCIO DIHIDRATO",
+          "cantidad": "355.5",
+          "unidadmedida": "mg",
+          "unidadreferencia": "AMPOULEPACK X 10 ML"
+        }
+      ],
+      "vias": [
+        "INTRAVENOSA"
+      ],
+      "calcio_elemental_mg_por_ampolla": null,
+      "calcio_elemental_mmol_por_ampolla": null,
+      "calcio_elemental_mEq_por_ampolla": null,
+      "volumen_ampolla_ml": 10,
+      "inserto_colombiano_final": "sin verificar",
+      "stock_ips": "sin verificar",
+      "ficha_fabricante": "https://www.ropsohn.com.co/wp-content/uploads/2024/10/Gluconato-de-calcio.pdf",
+      "nota": null
+    },
+    {
+      "expediente": "20002038",
+      "producto": "GLUCONATO DE CALCIO 10 % SOLUCION INYECTABLE",
+      "titular": "ROPSOHN THERAPEUTICS S.A.S",
+      "registrosanitario": "INVIMA 2009M-0009497",
+      "estadoregistro": "Vigente",
+      "consecutivocum": "4",
+      "cantidadcum": "2",
+      "descripcioncomercial": "CAJA POR 2 AMPOULEPACK DE PEBD X 10ML",
+      "estadocum": "Activo",
+      "muestramedica": "No",
+      "atc": "A12AA20",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "componentes": [
+        {
+          "principioactivo": "GLUCONATO DE CALCIO MONOHIDRATO",
+          "cantidad": "520",
+          "unidadmedida": "mg",
+          "unidadreferencia": "AMPOULEPACK X 10 ML"
+        },
+        {
+          "principioactivo": "LEVULINATO DE CALCIO DIHIDRATO",
+          "cantidad": "355.5",
+          "unidadmedida": "mg",
+          "unidadreferencia": "AMPOULEPACK X 10 ML"
+        }
+      ],
+      "vias": [
+        "INTRAVENOSA"
+      ],
+      "calcio_elemental_mg_por_ampolla": null,
+      "calcio_elemental_mmol_por_ampolla": null,
+      "calcio_elemental_mEq_por_ampolla": null,
+      "volumen_ampolla_ml": 10,
+      "inserto_colombiano_final": "sin verificar",
+      "stock_ips": "sin verificar",
+      "ficha_fabricante": "https://www.ropsohn.com.co/wp-content/uploads/2024/10/Gluconato-de-calcio.pdf",
+      "nota": null
+    },
+    {
+      "expediente": "20002038",
+      "producto": "GLUCONATO DE CALCIO 10 % SOLUCION INYECTABLE",
+      "titular": "ROPSOHN THERAPEUTICS S.A.S",
+      "registrosanitario": "INVIMA 2009M-0009497",
+      "estadoregistro": "Vigente",
+      "consecutivocum": "5",
+      "cantidadcum": "8",
+      "descripcioncomercial": "CAJA POR 8 AMPOULEPACK DE PEBD X 10ML",
+      "estadocum": "Activo",
+      "muestramedica": "No",
+      "atc": "A12AA20",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "componentes": [
+        {
+          "principioactivo": "GLUCONATO DE CALCIO MONOHIDRATO",
+          "cantidad": "520",
+          "unidadmedida": "mg",
+          "unidadreferencia": "AMPOULEPACK X 10 ML"
+        },
+        {
+          "principioactivo": "LEVULINATO DE CALCIO DIHIDRATO",
+          "cantidad": "355.5",
+          "unidadmedida": "mg",
+          "unidadreferencia": "AMPOULEPACK X 10 ML"
+        }
+      ],
+      "vias": [
+        "INTRAVENOSA"
+      ],
+      "calcio_elemental_mg_por_ampolla": null,
+      "calcio_elemental_mmol_por_ampolla": null,
+      "calcio_elemental_mEq_por_ampolla": null,
+      "volumen_ampolla_ml": 10,
+      "inserto_colombiano_final": "sin verificar",
+      "stock_ips": "sin verificar",
+      "ficha_fabricante": "https://www.ropsohn.com.co/wp-content/uploads/2024/10/Gluconato-de-calcio.pdf",
+      "nota": null
+    },
+    {
+      "expediente": "20002038",
+      "producto": "GLUCONATO DE CALCIO 10 % SOLUCION INYECTABLE",
+      "titular": "ROPSOHN THERAPEUTICS S.A.S",
+      "registrosanitario": "INVIMA 2009M-0009497",
+      "estadoregistro": "Vigente",
+      "consecutivocum": "6",
+      "cantidadcum": "16",
+      "descripcioncomercial": "CAJA POR 16 AMPOULEPACK DE PEBD X 10ML",
+      "estadocum": "Activo",
+      "muestramedica": "No",
+      "atc": "A12AA20",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "componentes": [
+        {
+          "principioactivo": "GLUCONATO DE CALCIO MONOHIDRATO",
+          "cantidad": "520",
+          "unidadmedida": "mg",
+          "unidadreferencia": "AMPOULEPACK X 10 ML"
+        },
+        {
+          "principioactivo": "LEVULINATO DE CALCIO DIHIDRATO",
+          "cantidad": "355.5",
+          "unidadmedida": "mg",
+          "unidadreferencia": "AMPOULEPACK X 10 ML"
+        }
+      ],
+      "vias": [
+        "INTRAVENOSA"
+      ],
+      "calcio_elemental_mg_por_ampolla": null,
+      "calcio_elemental_mmol_por_ampolla": null,
+      "calcio_elemental_mEq_por_ampolla": null,
+      "volumen_ampolla_ml": 10,
+      "inserto_colombiano_final": "sin verificar",
+      "stock_ips": "sin verificar",
+      "ficha_fabricante": "https://www.ropsohn.com.co/wp-content/uploads/2024/10/Gluconato-de-calcio.pdf",
+      "nota": null
+    },
+    {
+      "expediente": "20039073",
+      "producto": "GLUCONATO DE CALCIO10 % SOLUCION INYECTABLE",
+      "titular": "B. BRAUN MELSUNGEN A.G.",
+      "registrosanitario": "INVIMA 2022M-0013294-R2",
+      "estadoregistro": "Vigente",
+      "consecutivocum": "1",
+      "cantidadcum": "20",
+      "descripcioncomercial": "CAJA X 20 AMPOLLAS EN PEBD X 10 ML C/U",
+      "estadocum": "Activo",
+      "muestramedica": "No",
+      "atc": "A12AA03",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "componentes": [
+        {
+          "principioactivo": "GLUCONATO DE CALCIOX H2O",
+          "cantidad": "940",
+          "unidadmedida": "mg",
+          "unidadreferencia": "AMPOLLA PEBD"
+        }
+      ],
+      "vias": [
+        "INTRAVENOSA"
+      ],
+      "calcio_elemental_mg_por_ampolla": null,
+      "calcio_elemental_mmol_por_ampolla": null,
+      "calcio_elemental_mEq_por_ampolla": null,
+      "volumen_ampolla_ml": 10,
+      "inserto_colombiano_final": "sin verificar",
+      "stock_ips": "sin verificar",
+      "ficha_fabricante": null,
+      "nota": "Ficha AEMPS Suplecal es extranjera; no copiar valores elementales o excipientes del registro español al colombiano."
+    }
+  ],
+  "fuentes_abastecimiento": [
+    {
+      "url": "https://www.invima.gov.co/biblioteca/download/146334#page=80",
+      "informe": "2026-11-30",
+      "entrada": 165,
+      "ultimo_seguimiento": "2026-02-27",
+      "clasificacion": "No desabastecido",
+      "concentracion_literal": "940 mg /100 mL",
+      "nota": "CUM presenta ampolla PEBD de 10 mL, no asumir que el denominador del informe sea correcto. Declaración B. Braun del 26/02 no prueba stock actual."
+    },
+    {
+      "url": "https://www.invima.gov.co/biblioteca/download/146189#page=8",
+      "informe": "2026-11-12",
+      "entradas": [
+        136,
+        137,
+        138,
+        139,
+        140
+      ],
+      "estado": "Listado MVND histórico vigente consultado: 600 mg, 520 mg, 940 mg, 0,95 g, 0,94 g, acta 21/2021; separado del informe de abastecimiento"
+    }
+  ],
+  "advertencia": "No derivar una cantidad de calcio elemental a partir del nombre 10%, no equiparar gluconato y cloruro ni muestras con disponibilidad comercial; no autoriza dosificación."
+}

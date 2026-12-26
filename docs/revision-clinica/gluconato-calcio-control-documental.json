@@ -1,0 +1,29 @@
+{
+  "fecha": "2026-12-26",
+  "base": "992d5aee81457f88b940dd41ba316bf9d0fc4564",
+  "alcance": "Documental, no clínico",
+  "pruebas": {
+    "filas_iniciales": 26,
+    "filas_expedientes": 28,
+    "registros": 4,
+    "cum": 14,
+    "activos": 13,
+    "inactivos": 1,
+    "muestra_medica": 1,
+    "activos_no_muestra": 12,
+    "componentes_ryan_recuperados": 2,
+    "componentes_ropsohn": 2,
+    "todas_vias_IV": true,
+    "rutas_exactas": [
+      "Trastornos hipertensivos del embarazo",
+      "Hipercalemia",
+      "Alteraciones de electrolitos",
+      "Paro cardiorrespiratorio"
+    ],
+    "mmol_extranjero_3_ampollas": 6.75,
+    "mEq_extranjero_3_ampollas": 13.5,
+    "conversion_mg_2_25_mmol": 90.1755,
+    "elemental_local_null": true
+  },
+  "resultado": "PASS agrupación y consistencia aritmética; no prueba clínica, navegador ni iPad."
+}
