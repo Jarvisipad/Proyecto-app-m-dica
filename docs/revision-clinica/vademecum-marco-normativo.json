@@ -1,0 +1,258 @@
+{
+  "version": 1,
+  "fecha_consulta": "2026-12-25",
+  "base": "160dacd8f12c5da662cdc78393f42b0116574f7a",
+  "alcance": "Marco transversal de revisión documental para 94 entradas (85 títulos distintos); no equivale a revisar cada ruta.",
+  "estado_clinico": "Pendiente de validación clínica por Emiro",
+  "publicacion_autorizada": false,
+  "fuentes": {
+    "R2080": {
+      "titulo": "Resolución 2080 de 2026",
+      "entidad": "MinSalud / Normograma Supersalud",
+      "url": "https://normograma.supersalud.gov.co/compilacion/docs/resolucion_minsaludps_2080_2026.htm",
+      "fecha": "2026-09-08",
+      "referencia": "Diario Oficial 53.619; considerandos y arts. 1–2"
+    },
+    "R3100": {
+      "titulo": "Resolución 3100 de 2019, texto compilado",
+      "entidad": "MinSalud / Normograma Supersalud",
+      "url": "https://normograma.supersalud.gov.co/compilacion/docs/resolucion_minsaludps_3100_2019.htm",
+      "fecha": "2019-11-25",
+      "referencia": "Manual numerales 11.1.4, 11.2.1, 11.3.2, 11.6.1; arts. 5, 17"
+    },
+    "R2313": {
+      "titulo": "Resolución 2313 de 2026",
+      "entidad": "MinSalud / Normograma Supersalud",
+      "url": "https://normograma.supersalud.gov.co/compilacion/docs/resolucion_minsaludps_2313_2026.htm",
+      "fecha": "2026-10-05",
+      "referencia": "Diario Oficial 53.651 (2026-10-07); arts. 1–3"
+    },
+    "R1403": {
+      "titulo": "Resolución 1403 de 2007, texto compilado",
+      "entidad": "Ministerio de la Protección Social / Normograma Supersalud",
+      "url": "https://normograma.supersalud.gov.co/compilacion/docs/resolucion_minproteccion_1403_2007.htm",
+      "fecha": "2007-05-14",
+      "referencia": "Art. 7; Manual título II, cap. II, numerales 1, 2 y 5.4.2; anotaciones 4026 y 2955 de 2007"
+    },
+    "D780": {
+      "titulo": "Decreto 780 de 2016, texto compilado",
+      "entidad": "MinSalud / Normograma Supersalud",
+      "url": "https://normograma.supersalud.gov.co/compilacion/docs/decreto_0780_2016.htm",
+      "fecha": "2016-05-06",
+      "referencia": "Marco general SOGCS y servicio farmacéutico; consultar disposiciones específicas al aplicar"
+    },
+    "R2765": {
+      "titulo": "Resolución 2765 de 2025",
+      "entidad": "MinSalud",
+      "url": "https://www.minsalud.gov.co/Normatividad_Nuevo/Resoluci%C3%B3n%20No%202765%20de%202025.pdf#page=15",
+      "fecha": "2025-12-30",
+      "referencia": "Art. 35, anexo 1 y condiciones de financiación UPC 2026; actualizar por vigencia"
+    },
+    "INVREG": {
+      "titulo": "Consulta de registros sanitarios",
+      "entidad": "INVIMA",
+      "url": "https://www.invima.gov.co/consulta-registros-sanitarios",
+      "fecha": null,
+      "referencia": "Consulta de validez y estado por producto"
+    },
+    "INVAB": {
+      "titulo": "Desabastecimientos de medicamentos y productos biológicos",
+      "entidad": "INVIMA",
+      "url": "https://www.invima.gov.co/productos-vigilados/medicamentos-y-productos-biologicos/desabastecimientos",
+      "fecha": null,
+      "referencia": "Listados por periodo y pasos para comprobar disponibilidad"
+    }
+  },
+  "criterios": [
+    {
+      "id": "NOR-01",
+      "tema": "Vigencia de habilitación",
+      "fuente": "R2080",
+      "localizador": "Arts. 1–2 y considerandos",
+      "criterio": "La 1732/2026 no adquirió eficacia externa y fue revocada. Continúa el régimen 3100/2019 y sus modificaciones.",
+      "control": "No usar los tomos 1732 como norma vigente.",
+      "estado": "conforme a fuente",
+      "consulta": "2026-12-25"
+    },
+    {
+      "id": "NOR-02",
+      "tema": "Plazos 2027",
+      "fuente": "R2313",
+      "localizador": "Arts. 1–3",
+      "criterio": "En los departamentos incluidos, entre ellos Valle del Cauca y Sucre, modifica plazos de autoevaluación y visitas, sin relevar el mantenimiento de condiciones.",
+      "control": "No interpretar prórroga de trámites como reducción del estándar asistencial.",
+      "estado": "conforme a fuente",
+      "consulta": "2026-12-25"
+    },
+    {
+      "id": "NOR-03",
+      "tema": "Identidad de producto",
+      "fuente": "R3100",
+      "localizador": "Manual 11.1.4 criterio 1",
+      "criterio": "Registro institucional de los fármacos requeridos para los servicios ofrecidos: identidad farmacológica, forma, concentración, presentación, unidad, autorización sanitaria, lote y vencimiento.",
+      "control": "Separar datos generales de producto y trazabilidad local por lote. No deducir obligación universal de un principio activo o presentación.",
+      "estado": "conforme a fuente",
+      "consulta": "2026-12-25"
+    },
+    {
+      "id": "NOR-04",
+      "tema": "Carro de paro",
+      "fuente": "R3100",
+      "localizador": "Manual 11.1.4 criterios 11–12",
+      "criterio": "El prestador determina el contenido adicional al equipamiento reglamentario atendiendo a riesgos, morbilidad y procedimiento de reanimación; responde por su conservación y control.",
+      "control": "No convertir lista clínica de candidatos en lista legal uniforme; comprobar composición y existencias institucionales.",
+      "estado": "conforme a fuente",
+      "consulta": "2026-12-25"
+    },
+    {
+      "id": "NOR-05",
+      "tema": "Urgencias intramural",
+      "fuente": "R3100",
+      "localizador": "Manual 11.6.1 criterios 34, 36, 40–41",
+      "criterio": "El estándar incorpora oxígeno medicinal y kits específicos de violencia sexual remitidos a norma especializada. Exige procesos asistenciales documentados y acceso a servicios interdependientes, con excepción de imágenes en áreas especiales de dispersión geográfica.",
+      "control": "Separar requisito de servicio, condición de modalidad, inventario y oportunidad efectiva. Verificar norma especializada vigente antes de completar kits; no inferir fármacos específicos.",
+      "estado": "conforme a fuente",
+      "consulta": "2026-12-25"
+    },
+    {
+      "id": "NOR-06",
+      "tema": "Selección y reservas",
+      "fuente": "R1403",
+      "localizador": "Art. 7; Manual título II cap. II 1, 2 y 5.4.2",
+      "criterio": "Selección institucional multidisciplinaria y programación de necesidades según epidemiología, consumo y servicios; control local de reservas.",
+      "control": "La canasta técnica propuesta requiere decisión institucional; lotes, vencimiento y cantidades reales son locales.",
+      "estado": "conforme a fuente",
+      "consulta": "2026-12-25"
+    },
+    {
+      "id": "NOR-07",
+      "tema": "Procesos farmacéuticos especiales",
+      "fuente": "R1403",
+      "localizador": "Art. 7 y parágrafo; Manual título II cap. III",
+      "criterio": "La baja complejidad no implica autorización automática para procesos de mayor complejidad.",
+      "control": "Verificar requisitos de elaboración o adecuación de dosis aplicables; no confundir administración/reconstitución conforme a inserto con autorización general de elaboración.",
+      "estado": "conforme a fuente",
+      "consulta": "2026-12-25"
+    },
+    {
+      "id": "NOR-08",
+      "tema": "Financiación 2026",
+      "fuente": "R2765",
+      "localizador": "Art. 35, anexo 1",
+      "criterio": "Financiación con UPC se analiza por principio activo, presentación/forma, concentración y uso según norma y anexos.",
+      "control": "No convertir la financiación en prueba de registro específico, stock o obligación de farmacia; cotejar cada producto y vigencia.",
+      "estado": "conforme a fuente",
+      "consulta": "2026-12-25"
+    },
+    {
+      "id": "NOR-09",
+      "tema": "Registro sanitario",
+      "fuente": "INVREG",
+      "localizador": "Página de consulta oficial",
+      "criterio": "El estado se verifica por producto o expediente; el portal general no acredita un producto concreto.",
+      "control": "Exigir número, titular, estado, forma, concentración y documento del producto cuando se complete la ficha.",
+      "estado": "conforme a fuente",
+      "consulta": "2026-12-25"
+    },
+    {
+      "id": "NOR-10",
+      "tema": "Abastecimiento",
+      "fuente": "INVAB",
+      "localizador": "Listados periódicos y pasos de comprobación",
+      "criterio": "La vigilancia nacional y la confirmación del titular son distintas de la existencia en una IPS.",
+      "control": "Registrar periodo y categoría exacta; si no se encontró evidencia no concluir disponibilidad ni ausencia.",
+      "estado": "conforme a fuente",
+      "consulta": "2026-12-25"
+    }
+  ],
+  "pendientes": [
+    "Cotejar cambios posteriores y norma especial del kit de violencia sexual antes de verificar su composición.",
+    "Consulta específica de registros e insertos por producto, fuentes clínicas y esquemas para cada rama.",
+    "Completar información nacional antes de derivar a IPS únicamente condiciones institucionales verificables."
+  ],
+  "conteos": {
+    "criterios_documentales": 10,
+    "rutas_revisadas_en_este_lote": 0,
+    "productos_verificados_en_este_lote": 0,
+    "rutas_validadas": 0
+  },
+  "contrato_campos": {
+    "identidad": [
+      "id_producto",
+      "principio_activo_y_sal",
+      "forma",
+      "concentracion_valor",
+      "concentracion_unidad",
+      "contenido_por_envase",
+      "presentacion",
+      "unidad_medida",
+      "titular",
+      "registro_o_permiso",
+      "estado_registro",
+      "fecha_consulta_registro",
+      "fuente_registro",
+      "inserto_version_fecha",
+      "inserto_url",
+      "inserto_seccion"
+    ],
+    "esquema": [
+      "area",
+      "grupo",
+      "tema",
+      "rama",
+      "poblacion",
+      "indicacion",
+      "linea_y_criterio_de_cambio",
+      "dosis_valor_y_unidad",
+      "base_peso_si_aplica",
+      "dosis_maxima",
+      "via",
+      "intervalo",
+      "duracion",
+      "reconstitucion",
+      "diluyente",
+      "volumen_final",
+      "concentracion_final",
+      "velocidad",
+      "estabilidad_compatibilidad",
+      "contraindicaciones",
+      "alergias_interacciones",
+      "ajuste_renal_hepatico",
+      "edad_embarazo_lactancia",
+      "monitorizacion",
+      "alternativa_y_cuando",
+      "fuente_clinica_version_seccion",
+      "fuente_preparacion_version_seccion",
+      "discrepancia",
+      "resultado_revision"
+    ],
+    "nacional": [
+      "fecha_consulta_abastecimiento",
+      "fuente_abastecimiento_periodo",
+      "estado_nacional_documentado",
+      "financiacion_vigencia_condiciones",
+      "alerta_seguridad_fuente_fecha"
+    ],
+    "ips": [
+      "servicio_modalidad_complejidad",
+      "habilitacion_REPS",
+      "incluido_formulario_local",
+      "presentacion_real",
+      "cantidad_lote_vencimiento",
+      "disponibilidad_equipo_personal",
+      "preparacion_autorizada",
+      "transporte_y_referencia",
+      "fecha_comprobacion",
+      "responsable"
+    ],
+    "control": [
+      "estado_literatura",
+      "estado_producto",
+      "estado_nacional",
+      "estado_ips",
+      "decision_profesional",
+      "version_validada",
+      "fecha_validacion"
+    ]
+  }
+}
