@@ -1,0 +1,697 @@
+{
+  "version": 1,
+  "fecha_consulta": "2026-12-26",
+  "base_commit": "86ddd73ce453ab7d5bf4cc876cc463605b4ebf9c",
+  "estado": "Borrador documental no aprobado",
+  "fuente": {
+    "url": "https://www.datos.gov.co/en/Salud-y-Protecci-n-Social/C-DIGO-NICO-DE-MEDICAMENTOS-VIGENTES/i7cb-raxc",
+    "endpoint": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+    "where_identificacion": "atc in ('G02AD06','A02BB01') or upper(producto) like '%MISOPROSTOL%' or upper(principioactivo) like '%MISOPROSTOL%'",
+    "where_ampliado": "expediente in (20012577,20010043,19914260,20189624,20156906)",
+    "limit": 2000
+  },
+  "metodo": "Se identifican todos los expedientes coincidentes y se incluye en consulta ampliada el expediente ACME hallado en listado temporal no comercializado. Agrupación por expediente y consecutivo CUM solo con campos concordantes; conservar vías y componentes de cada expediente. No inferir indicaciones de ATC ni de vía en CUM.",
+  "conteos": {
+    "filas": 207,
+    "productos_cum": 4,
+    "cum": 73,
+    "activos": 37,
+    "inactivos": 36,
+    "activos_200_mcg": 24,
+    "activos_50_mcg": 13,
+    "activos_muestra_medica": 0,
+    "registro_adicional_sin_cum": 1,
+    "insertos_finales_verificados": 0,
+    "resoluciones_concesion_especificas_verificadas": 1
+  },
+  "productos": [
+    {
+      "expediente": "19914260",
+      "producto": "CYTIL® 200 MCG",
+      "titular": "TECNOQUIMICAS S.A.",
+      "registrosanitario": "INVIMA 2022M-015026-R3",
+      "estadoregistro": "Vigente",
+      "atc": "A02BB01",
+      "formafarmaceutica": "TABLETA",
+      "componentes": [
+        {
+          "principioactivo": "MISOPROSTOL 1% (DISPERSION 1:100 EN HIDROXIPROPILMETILCELULOSA) EQUIVALENTE A MISOPROSTOL (EXCESO 3%)",
+          "cantidad": "200",
+          "unidadmedida": "mcg",
+          "unidadreferencia": "TABLETA"
+        }
+      ],
+      "vias": [
+        "ORAL"
+      ],
+      "cum": [
+        {
+          "consecutivocum": "1",
+          "cantidadcum": "7",
+          "descripcioncomercial": "CAJA PLEGADIZA PORSIN DATOPOR 7 TABLETAS EN FRASCO DE POLIETILENO DE ALTA DENSIDAD (PEAD) COLOR BLANCO. CON ALGODÓN Y BOLSA DE SILICA GEL EN SU INTERIOR.",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "2",
+          "cantidadcum": "14",
+          "descripcioncomercial": "CAJA PLEGADIZA PORSIN DATOPOR 14 TABLETAS EN FRASCO DE POLIETILENO DE ALTA DENSIDAD (PEAD) COLOR BLANCO. CON ALGODÓN Y BOLSA DE SILICA GEL EN SU INTERIOR.",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "3",
+          "cantidadcum": "28",
+          "descripcioncomercial": "CAJA PLEGADIZA PORSIN DATOPOR 28 TABLETAS EN FRASCO DE POLIETILENO DE ALTA DENSIDAD (PEAD) COLOR BLANCO. CON ALGODÓN Y BOLSA DE SILICA GEL EN SU INTERIOR.",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "4",
+          "cantidadcum": "7",
+          "descripcioncomercial": "MUESTRA MÉDICA: CAJA PLEGADIZA PORSIN DATOX 7 TABLETAS EN FRASCO PLASTICO DE PEAD COLOR BLANCO.",
+          "estadocum": "Inactivo",
+          "muestramedica": "Si"
+        }
+      ],
+      "inserto_final": "sin verificar",
+      "stock_ips": "sin verificar",
+      "evidencia_regulatoria": null
+    },
+    {
+      "expediente": "20010043",
+      "producto": "CYTIL® V 200 MCG",
+      "titular": "TECNOFAR TQ S.A.S.",
+      "registrosanitario": "INVIMA 2023M-0011559-R2",
+      "estadoregistro": "Vigente",
+      "atc": "G02AD06",
+      "formafarmaceutica": "TABLETA VAGINAL",
+      "componentes": [
+        {
+          "principioactivo": "MISOPROSTOL 1%EQUIVALENTE A MISOPROSTOL",
+          "cantidad": "200",
+          "unidadmedida": "mcg",
+          "unidadreferencia": "TABLETA VAGINAL"
+        }
+      ],
+      "vias": [
+        "ORAL",
+        "SUBLINGUAL",
+        "VAGINAL"
+      ],
+      "cum": [
+        {
+          "consecutivocum": "1",
+          "cantidadcum": "2",
+          "descripcioncomercial": "CAJA PLEGADIZA POR 2 TABLETAS VAGINALES EN BLÍSTER PVC / PE / PVDC /ALUMINIO POR 2 TABLETAS.",
+          "estadocum": "Inactivo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "2",
+          "cantidadcum": "4",
+          "descripcioncomercial": "CAJA PLEGADIZA POR 4 TABLETAS VAGINALES EN BLÍSTER PVC / PE / PVDC /ALUMINIO POR 4 TABLETAS.",
+          "estadocum": "Inactivo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "3",
+          "cantidadcum": "8",
+          "descripcioncomercial": "CAJA PLEGADIZA POR 8 TABLETAS VAGINALES EN BLÍSTER PVC / PE / PVDC /ALUMINIO POR 4 TABLETAS CADA UNO.",
+          "estadocum": "Inactivo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "4",
+          "cantidadcum": "16",
+          "descripcioncomercial": "CAJA PLEGADIZA POR 16 TABLETAS VAGINALES EN BLÍSTER PVC / PE / PVDC /ALUMINIO POR 4 TABLETAS CADA UNO.",
+          "estadocum": "Inactivo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "5",
+          "cantidadcum": "20",
+          "descripcioncomercial": "USO HOSPITALARIO CAJA POR 20 TABLETAS EN BLISTER ALUMINIO/ALUMINIO Y PVC/PE/PVDC/AL",
+          "estadocum": "Inactivo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "6",
+          "cantidadcum": "50",
+          "descripcioncomercial": "USO HOSPITALARIO CAJA POR 50 TABLETAS EN BLISTER ALUMINIO/ALUMINIO Y PVC/PE/PVDC/AL",
+          "estadocum": "Inactivo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "7",
+          "cantidadcum": "100",
+          "descripcioncomercial": "USO HOSPITALARIO CAJA POR 100 TABLETAS EN BLISTER ALUMINIO/ALUMINIO Y PVC/PE/PVDC/AL",
+          "estadocum": "Inactivo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "8",
+          "cantidadcum": "200",
+          "descripcioncomercial": "USO HOSPITALARIO CAJA POR 200 TABLETAS EN BLISTER ALUMINIO/ALUMINIO Y PVC/PE/PVDC/AL",
+          "estadocum": "Inactivo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "9",
+          "cantidadcum": "12",
+          "descripcioncomercial": "CAJA POR 12 TABLETAS EN BLISTER ALUMINIO/ALUMINIO Y PVC/PE/PVDC/AL",
+          "estadocum": "Inactivo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "10",
+          "cantidadcum": "12",
+          "descripcioncomercial": "CAJA PLEGADIZA POR 12 TABLETAS VAGINALES EN BLÍSTER PVC / PE / PVDC /ALUMINIO POR 4 TABLETAS CADA UNO.",
+          "estadocum": "Inactivo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "11",
+          "cantidadcum": "4",
+          "descripcioncomercial": "CAJA PLEGADIZA POR 4 TABLETAS VAGINALES EN BLÍSTER PVC / PE / PVDC /ALUMINIO POR 2 TABLETAS CADA UNO.",
+          "estadocum": "Inactivo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "12",
+          "cantidadcum": "8",
+          "descripcioncomercial": "CAJA PLEGADIZA POR 8 TABLETAS VAGINALES EN BLÍSTER PVC / PE / PVDC /ALUMINIO POR 2 TABLETAS CADA UNO",
+          "estadocum": "Inactivo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "13",
+          "cantidadcum": "12",
+          "descripcioncomercial": "CAJA PLEGADIZA POR 12 TABLETAS VAGINALES EN BLÍSTER PVC / PE / PVDC /ALUMINIO POR 2 TABLETAS CADA UNO",
+          "estadocum": "Inactivo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "14",
+          "cantidadcum": "16",
+          "descripcioncomercial": "CAJA PLEGADIZA POR 16 TABLETAS VAGINALES EN BLÍSTER PVC / PE / PVDC /ALUMINIO POR 2 TABLETAS CADA UNO",
+          "estadocum": "Inactivo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "15",
+          "cantidadcum": "20",
+          "descripcioncomercial": "CAJA PLEGADIZA POR 20 TABLETAS VAGINALES EN BLÍSTER PVC / PE / PVDC / ALUMINIO POR 10 TABLETAS CADA UNO",
+          "estadocum": "Inactivo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "16",
+          "cantidadcum": "50",
+          "descripcioncomercial": "CAJA PLEGADIZA POR 50 TABLETAS VAGINALES EN BLÍSTER PVC / PE / PVDC / ALUMINIO POR 10 TABLETAS CADA UNO",
+          "estadocum": "Inactivo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "17",
+          "cantidadcum": "100",
+          "descripcioncomercial": "CAJA PLEGADIZA POR 100 TABLETAS VAGINALES EN BLÍSTER PVC / PE / PVDC / ALUMINIO POR 10 TABLETAS CADA UNO",
+          "estadocum": "Inactivo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "18",
+          "cantidadcum": "200",
+          "descripcioncomercial": "CAJA PLEGADIZA POR 200 TABLETAS VAGINALES EN BLÍSTER PVC / PE / PVDC / ALUMINIO POR 10 TABLETAS CADA UNO",
+          "estadocum": "Inactivo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "19",
+          "cantidadcum": "8",
+          "descripcioncomercial": "CAJA PLEGADIZA POR 8 TABLETAS VAGINALES EN BLISTER PVC/PE/PVDC/ALUMINIO POR 8 TABLETAS",
+          "estadocum": "Inactivo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "20",
+          "cantidadcum": "24",
+          "descripcioncomercial": "CAJA PLEGADIZA POR 24 TABLETAS VAGINALES EN BLISTER PVC/PE/PVDC/ALUMINIO POR 8 TABLETAS C/U",
+          "estadocum": "Inactivo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "21",
+          "cantidadcum": "2",
+          "descripcioncomercial": "CAJA X 2. CAJA PLEGADIZA POR 2 TABLETAS VAGINALES EN BLISTER COLDFORM OPA/ALU/PVC - ALUMINIO X 2.",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "22",
+          "cantidadcum": "4",
+          "descripcioncomercial": "CAJA X 4. CAJA PLEGADIZA POR 4 TABLETAS VAGINALES EN BLISTER COLDFORM OPA/ALU/PVC - ALUMINIO X 2 TABLETAS.",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "23",
+          "cantidadcum": "8",
+          "descripcioncomercial": "CAJA X 8. CAJA PLEGADIZA POR 8 TABLETAS VAGINALES EN BLISTER COLDFORM OPA/ALU/PVC - ALUMINIO X 2 TABLETAS.",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "24",
+          "cantidadcum": "12",
+          "descripcioncomercial": "CAJA X 12. CAJA PLEGADIZA POR 12 TABLETAS VAGINALES EN BLISTER COLDFORM OPA/ALU/PVC - ALUMINIO 2 TABLETAS.",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "25",
+          "cantidadcum": "16",
+          "descripcioncomercial": "CAJA X 16. CAJA PLEGADIZA POR 16 TABLETAS VAGINALES EN BLISTER COLDFORM OPA/ALU/PVC - ALUMINIO 2 TABLETAS.",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "26",
+          "cantidadcum": "20",
+          "descripcioncomercial": "CAJA X 20. CAJA PLEGADIZA POR 20 TABLETAS VAGINALES EN BLISTER COLDFORM OPA/ALU/PVC - ALUMINIO X 10.",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "27",
+          "cantidadcum": "50",
+          "descripcioncomercial": "CAJA X 50. CAJA PLEGADIZA POR 50 TABLETAS VAGINALES EN BLISTER COLDFORM OPA/ALU/PVC - ALUMINIO X 10.",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "28",
+          "cantidadcum": "100",
+          "descripcioncomercial": "CAJA X 100. CAJA PLEGADIZA POR 100 TABLETAS VAGINALES EN BLISTER COLDFORM OPA/ALU/PVC - ALUMINIO X 10.",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "29",
+          "cantidadcum": "200",
+          "descripcioncomercial": "CAJA X 200. CAJA PLEGADIZA POR 200 TABLETAS VAGINALES EN BLISTER COLDFORM OPA/ALU/PVC - ALUMINIO X 10.",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "30",
+          "cantidadcum": "8",
+          "descripcioncomercial": "CAJA X 8. CAJA PLEGADIZA POR 8 TABLETAS VAGINALES EN BLISTER COLDFORM OPA/ALU/PVC - ALUMINIO X 8 TABLETAS.",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "31",
+          "cantidadcum": "24",
+          "descripcioncomercial": "CAJA X 24. CAJA PLEGADIZA POR 24 TABLETAS VAGINALES EN BLISTER COLDFORM OPA/ALU/PVC - ALUMINIO X 8 TABLETAS.",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "32",
+          "cantidadcum": "4",
+          "descripcioncomercial": "CAJA X 4. CAJA PLEGADIZA POR 4 TABLETAS VAGINALES EN BLISTER COLDFORM OPA/ALU/PVC - ALUMINIO X 4 TABLETAS.",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "33",
+          "cantidadcum": "8",
+          "descripcioncomercial": "CAJA X 8. CAJA PLEGADIZA POR 8 TABLETAS VAGINALES EN BLISTER COLDFORM OPA/ALU/PVC - ALUMINIO X 4 TABLETAS.",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "34",
+          "cantidadcum": "12",
+          "descripcioncomercial": "CAJA X 12. CAJA PLEGADIZA POR 12 TABLETAS VAGINALES EN BLISTER COLDFORM OPA/ALU/PVC - ALUMINIO 4 TABLETAS.",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "35",
+          "cantidadcum": "16",
+          "descripcioncomercial": "CAJA X 16. CAJA PLEGADIZA POR 16 TABLETAS VAGINALES EN BLISTER COLDFORM OPA/ALU/PVC - ALUMINIO 4 TABLETAS.",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "36",
+          "cantidadcum": "100",
+          "descripcioncomercial": "CAJA PLEGADIZA X 100 TABLETAS VAGINALES EN BLÍSTER ALU/ALU (OPA/ALU/PVC ALUMINIO BLÍSTER).SIN DATO",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "37",
+          "cantidadcum": "8",
+          "descripcioncomercial": "CAJA PLEGADIZA X 8 TABLETAS VAGINALES EN BLÍSTER ALU/ALU (OPA/ALU/PVC ALUMINIO BLÍSTER).",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        }
+      ],
+      "inserto_final": "sin verificar",
+      "stock_ips": "sin verificar",
+      "evidencia_regulatoria": {
+        "tipo": "Acta recomendación de cambio, no acto definitivo",
+        "url": "https://www.invima.gov.co/biblioteca/download/145671#page=50",
+        "seccion": "3.4.1.6",
+        "radicado": "20241337435",
+        "incluye_HPP": "recomendación de aprobación y ajuste de inserto, resolución final sin verificar"
+      }
+    },
+    {
+      "expediente": "20012577",
+      "producto": "CYTIL V 50 MCG",
+      "titular": "TECNOQUIMICAS S.A.",
+      "registrosanitario": "INVIMA 2019M-0011274-R1",
+      "estadoregistro": "Vigente",
+      "atc": "G02AD06",
+      "formafarmaceutica": "TABLETA VAGINAL",
+      "componentes": [
+        {
+          "principioactivo": "MISOPROSTOL 1% EQUIVALENTE AMISOPROSTOL",
+          "cantidad": "50",
+          "unidadmedida": "mcg",
+          "unidadreferencia": "TABLETA VAGINAL"
+        }
+      ],
+      "vias": [
+        "ORAL",
+        "SUBLINGUAL",
+        "VAGINAL"
+      ],
+      "cum": [
+        {
+          "consecutivocum": "1",
+          "cantidadcum": "2",
+          "descripcioncomercial": "CAJA POR 2 TABLETAS VAGINALES EN BLÍSTER PVC-PE-PVDC BLANCO/ALUMINIO",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "2",
+          "cantidadcum": "4",
+          "descripcioncomercial": "CAJA POR 4 TABLETAS VAGINALES EN BLÍSTER PVC-PE-PVDC BLANCO/ALUMINIO",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "3",
+          "cantidadcum": "8",
+          "descripcioncomercial": "CAJA POR 8 TABLETAS VAGINALES EN BLÍSTER PVC-PE-PVDC BLANCO/ALUMINIO",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "4",
+          "cantidadcum": "12",
+          "descripcioncomercial": "CAJA POR 12 TABLETAS VAGINALES EN BLÍSTER PVC-PE-PVDC BLANCO/ALUMINIO",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "5",
+          "cantidadcum": "16",
+          "descripcioncomercial": "CAJA POR 16 TABLETAS VAGINALES EN BLÍSTER PVC-PE-PVDC BLANCO/ALUMINIO",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "6",
+          "cantidadcum": "20",
+          "descripcioncomercial": "HOSPITALARIA: CAJA POR 20 TABLETAS VAGINALES EN BLISTER PVC/PE/PVDC BLANCO/ALUMINIO",
+          "estadocum": "Inactivo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "7",
+          "cantidadcum": "50",
+          "descripcioncomercial": "HOSPITALARIA: CAJA POR 50 TABLETAS VAGINALES EN BLISTER PVC/PE/PVDC/ALUMINIO",
+          "estadocum": "Inactivo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "8",
+          "cantidadcum": "100",
+          "descripcioncomercial": "HOSPITALARIA: CAJA POR 100 TABLETAS VAGINALES EN BLISTER PVC/PE/PVDC/ALUMINIO",
+          "estadocum": "Inactivo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "9",
+          "cantidadcum": "200",
+          "descripcioncomercial": "HOSPITALARIA: CAJA POR 200 TABLETAS VAGINALES EN BLISTER PVC/PE/PVDC/ALUMINIO",
+          "estadocum": "Inactivo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "10",
+          "cantidadcum": "20",
+          "descripcioncomercial": "HOSPITALARIA: CAJA POR 20 TABLETAS VAGINALES EN BLISTER ALU - ALU",
+          "estadocum": "Inactivo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "11",
+          "cantidadcum": "2",
+          "descripcioncomercial": "CAJA POR 2 TABLETAS EN BLISTER ALU - ALU",
+          "estadocum": "Inactivo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "12",
+          "cantidadcum": "50",
+          "descripcioncomercial": "HOSPITALARIA: CAJA POR 50 TABLETAS EN BLISTER ALU - ALU",
+          "estadocum": "Inactivo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "13",
+          "cantidadcum": "2",
+          "descripcioncomercial": "CAJA POR 2 TABLETAS EN BLISTER PVC/PE/PVDC - ALUMINIO",
+          "estadocum": "Inactivo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "14",
+          "cantidadcum": "50",
+          "descripcioncomercial": "HOSPITALARIA: CAJA POR 50 TABLETAS ENSIN DATOBLISTER ALU - ALU",
+          "estadocum": "Inactivo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "15",
+          "cantidadcum": "100",
+          "descripcioncomercial": "HOSPITALARIA: CAJA POR 100 TABLETAS EN BLISTER ALU - ALU",
+          "estadocum": "Inactivo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "16",
+          "cantidadcum": "200",
+          "descripcioncomercial": "HOSPITALARIA: CAJA POR 200 TABLETAS EN BLISTER ALU - ALU",
+          "estadocum": "Inactivo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "17",
+          "cantidadcum": "100",
+          "descripcioncomercial": "HOSPITALARIA: CAJA POR 100 TABLETAS EN BLISTER PVC/PE/PVDC - ALUMINIO",
+          "estadocum": "Inactivo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "18",
+          "cantidadcum": "200",
+          "descripcioncomercial": "HOSPITALARIA: CAJA POR 200 TABLETAS EN BLISTER PVC/PE/PVDC - ALUMINIO",
+          "estadocum": "Inactivo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "19",
+          "cantidadcum": "2",
+          "descripcioncomercial": "CAJA POR 2 TABLETAS VAGINALES EN BLÍSTER OPA/ALU/PVC-ALUMINIO",
+          "estadocum": "Inactivo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "20",
+          "cantidadcum": "4",
+          "descripcioncomercial": "CAJA POR 4 TABLETAS VAGINALES EN BLÍSTERSIN DATOOPA/ALU/PVC-ALUMINIO",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "21",
+          "cantidadcum": "8",
+          "descripcioncomercial": "CAJA POR 8 TABLETAS VAGINALES EN BLÍSTER OPA/ALU/PVC-ALUMINIOSIN DATOSIN DATOSIN DATOSIN DATOSIN DATO",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "22",
+          "cantidadcum": "12",
+          "descripcioncomercial": "CAJA POR 12 TABLETAS VAGINALES EN BLÍSTER OPA/ALU/PVC-ALUMINIOSIN DATO",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "23",
+          "cantidadcum": "16",
+          "descripcioncomercial": "CAJA POR 16 TABLETAS VAGINALES EN BLÍSTER OPA/ALU/PVC-ALUMINIO",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "24",
+          "cantidadcum": "20",
+          "descripcioncomercial": "CAJA POR 20 TABLETAS VAGINALES EN BLÍSTER OPA/ALU/PVC-ALUMINIO",
+          "estadocum": "Inactivo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "25",
+          "cantidadcum": "50",
+          "descripcioncomercial": "CAJA POR 50 TABLETAS VAGINALES EN BLÍSTER OPA/ALU/PVC-ALUMINIO",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "26",
+          "cantidadcum": "100",
+          "descripcioncomercial": "CAJA POR 100 TABLETAS VAGINALES EN BLÍSTER OPA/ALU/PVC-ALUMINIO",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "27",
+          "cantidadcum": "20",
+          "descripcioncomercial": "CAJA POR 20 TABLETAS VAGINALES EN BLÍSTER PVC-PE-PVDC BLANCO/ALUMINIO",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "28",
+          "cantidadcum": "200",
+          "descripcioncomercial": "CAJA POR 200 TABLETAS VAGINALES EN BLÍSTER PVC-PE-PVDC BLANCO/ALUMINIO",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        }
+      ],
+      "inserto_final": "sin verificar",
+      "stock_ips": "sin verificar",
+      "evidencia_regulatoria": {
+        "tipo": "Acta recomendación de cambios, no acto definitivo",
+        "url": "https://www.invima.gov.co/biblioteca/download/145313#page=4",
+        "seccion": "3.1.9.1",
+        "radicado": "20241277742 / 20251144384",
+        "incluye_HPP": "no hallada en sección de este producto"
+      }
+    },
+    {
+      "expediente": "20189624",
+      "producto": "MISO-CARE200 MCG TABLETA",
+      "titular": "DKT COLOMBIA S.A.S.",
+      "registrosanitario": "INVIMA 2024M-0021408",
+      "estadoregistro": "Vigente",
+      "atc": "A02BB01",
+      "formafarmaceutica": "TABLETA",
+      "componentes": [
+        {
+          "principioactivo": "MISOPROSTOL",
+          "cantidad": "200",
+          "unidadmedida": "mcg",
+          "unidadreferencia": "TABLETA"
+        }
+      ],
+      "vias": [
+        "ORAL"
+      ],
+      "cum": [
+        {
+          "consecutivocum": "1",
+          "cantidadcum": "4",
+          "descripcioncomercial": "CAJA PLEGADIZA POR 4 TABLETAS EN 1 BLÍSTER ALUMINIO - ALUMINIO POR 4 TABLETAS.",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "2",
+          "cantidadcum": "12",
+          "descripcioncomercial": "CAJA PLEGADIZA POR 12 TABLETAS EN 3 BLÍSTER ALUMINIO - ALUMINIO POR 4 TABLETAS C/U.",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "3",
+          "cantidadcum": "40",
+          "descripcioncomercial": "DISPLAY POR 40 TABLETAS. DISTRIBUIDAS EN 10 CAJAS PLEGADIZAS POR 4 TABLETAS C/U. CADA CAJA PLEGADIZA CON 1 BLÍSTER ALUMINIO - ALUMINIO POR 4 TABLETAS.",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "consecutivocum": "4",
+          "cantidadcum": "72",
+          "descripcioncomercial": "DISPLAY POR 72 TABLETAS. DISTRIBUIDAS EN 6 CAJAS PLEGADIZAS POR 12 TABLETAS C/U. CADA CAJA PLEGADIZA CON 3 BLÍSTER ALUMINIO - ALUMINIO POR 4 TABLETAS C/U.",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        }
+      ],
+      "inserto_final": "sin verificar",
+      "stock_ips": "sin verificar",
+      "evidencia_regulatoria": {
+        "tipo": "Resolución de concesión; inserto adjunto no disponible",
+        "url": "https://webservice.invima.gov.co/registros/pdf/16524598_2024012385.pdf",
+        "numero": "2024012385, 19/03/2024",
+        "via_autorizada_resolucion": "oral",
+        "hpp_en_indicaciones_resolucion": false,
+        "vida_util_meses": 30,
+        "conservacion": "Inferior a 30 °C en envase y empaque original",
+        "modificaciones_posteriores": "sin verificar"
+      }
+    }
+  ],
+  "otros_registros": [
+    {
+      "expediente": "20156906",
+      "registro": "INVIMA 2024M-0021422",
+      "titular": "ACME FORMULATION PVT. LTD.",
+      "estado": "Temp. no comerc - Vigente según lista oficial diciembre 2026",
+      "fuente": "https://www.invima.gov.co/biblioteca/download/146368#page=79",
+      "filas_cum_recuperadas": 0,
+      "nota": "Registro adicional no forma parte de los cuatro con filas CUM; no asumir stock, vía o indicación"
+    }
+  ],
+  "abastecimiento": [
+    {
+      "fuente": "https://www.invima.gov.co/biblioteca/download/146334#page=47",
+      "entrada": 321,
+      "fecha": "2026-11-30",
+      "producto": "Tableta vaginal 50 y 200 mcg G02AD06",
+      "estado": "En monitorización, sin respuesta de titulares a solicitud 20/11"
+    },
+    {
+      "fuente": "https://www.invima.gov.co/biblioteca/download/146334#page=84",
+      "entrada": 250,
+      "fecha_ultimo_seguimiento": "2025-03-31",
+      "producto": "Tableta 200 mcg A02BB01",
+      "estado": "No desabastecido en ese seguimiento"
+    }
+  ],
+  "alerta": {
+    "marca": "CYTOTEC 200 mcg",
+    "fuente": "https://www.invima.gov.co/alertas-sanitarias/cytotec-tableta-200-mcg",
+    "nota": "Alerta de producto fraudulento sin registro en Colombia; no equiparar a Cytil ni a otras marcas actuales; no usar importación informal."
+  }
+}

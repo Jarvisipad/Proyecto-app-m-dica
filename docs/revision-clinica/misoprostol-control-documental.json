@@ -1,0 +1,24 @@
+{
+  "fecha": "2026-12-26",
+  "base": "86ddd73ce453ab7d5bf4cc876cc463605b4ebf9c",
+  "alcance": "Documental no clínico",
+  "pruebas": {
+    "filas": 207,
+    "registros": 4,
+    "cum": 73,
+    "activos": 37,
+    "activos_200": 24,
+    "activos_50": 13,
+    "inactivos": 36,
+    "muestras_activas": 0,
+    "registro_sin_cum": 1,
+    "via_misocare": "ORAL",
+    "hipotesis_600_div_200": 3,
+    "hipotesis_800_div_200": 4,
+    "acta_200mcg_dos_tabletas": 400,
+    "no_equivale_a_100": true,
+    "relacion_200_50": 4,
+    "una_mencion_literal": true
+  },
+  "resultado": "PASS agrupación, vías y aritmética. Sin validación clínica, navegador o iPad."
+}
