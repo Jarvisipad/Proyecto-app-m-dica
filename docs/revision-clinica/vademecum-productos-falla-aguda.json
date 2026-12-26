@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "fecha_consulta": "2026-12-26",
   "base": "d06096fbcfc569dac6ae41fb9586e73c79c7ea11",
   "estado": "Registro documental preliminar, no permite prescribir, no prueba existencia local ni finalización de ruta",
@@ -130,7 +130,14 @@
             "ORAL"
           ]
         }
-      ]
+      ],
+      "contraste_listado_invima": {
+        "estado": "Vigente",
+        "periodo": "octubre 2026",
+        "generacion": "2026-11-03",
+        "fuente": "https://www.invima.gov.co/biblioteca/download/146366#page=43",
+        "interpretacion": "Concordancia documental de registro, no prueba de stock ni indicación aprobada."
+      }
     },
     {
       "producto": "FUROSEMIDA 40 MG TABLETA",
@@ -158,7 +165,14 @@
             "ORAL"
           ]
         }
-      ]
+      ],
+      "contraste_listado_invima": {
+        "estado": "Vigente",
+        "periodo": "octubre 2026",
+        "generacion": "2026-11-03",
+        "fuente": "https://www.invima.gov.co/biblioteca/download/146366#page=64",
+        "interpretacion": "Concordancia documental de registro, no prueba de stock ni indicación aprobada."
+      }
     },
     {
       "producto": "FUROSEMIDA 20MG/2ML SOLUCION INYECTABLE",
@@ -226,7 +240,14 @@
             "INTRAVENOSA"
           ]
         }
-      ]
+      ],
+      "contraste_listado_invima": {
+        "estado": "Vigente",
+        "periodo": "octubre 2026",
+        "generacion": "2026-11-03",
+        "fuente": "https://www.invima.gov.co/biblioteca/download/146366#page=96",
+        "interpretacion": "Concordancia documental de registro, no prueba de stock ni indicación aprobada."
+      }
     },
     {
       "producto": "FUROSEMIDATABLETAS 40 MG",
@@ -314,7 +335,14 @@
             "ORAL"
           ]
         }
-      ]
+      ],
+      "contraste_listado_invima": {
+        "estado": "Vigente",
+        "periodo": "octubre 2026",
+        "generacion": "2026-11-03",
+        "fuente": "https://www.invima.gov.co/biblioteca/download/146366#page=97",
+        "interpretacion": "Concordancia documental de registro, no prueba de stock ni indicación aprobada."
+      }
     },
     {
       "producto": "FUROSEMIDA 20MG/2ML SOLUCION INYECTABLE",
@@ -344,7 +372,14 @@
             "INTRAVENOSA"
           ]
         }
-      ]
+      ],
+      "contraste_listado_invima": {
+        "estado": "Vigente",
+        "periodo": "octubre 2026",
+        "generacion": "2026-11-03",
+        "fuente": "https://www.invima.gov.co/biblioteca/download/146366#page=128",
+        "interpretacion": "Concordancia documental de registro, no prueba de stock ni indicación aprobada."
+      }
     },
     {
       "producto": "FUROSEMIDA 20 MG /2 ML SOLUCION INYECTABLE",
@@ -506,7 +541,14 @@
             "INTRAVENOSA"
           ]
         }
-      ]
+      ],
+      "contraste_listado_invima": {
+        "estado": "Vigente",
+        "periodo": "octubre 2026",
+        "generacion": "2026-11-03",
+        "fuente": "https://www.invima.gov.co/biblioteca/download/146366#page=147",
+        "interpretacion": "Concordancia documental de registro, no prueba de stock ni indicación aprobada."
+      }
     },
     {
       "producto": "FUROSEMIDA 20MG/2ML SOLUCION INYECTABLE",
@@ -558,7 +600,14 @@
             "INTRAVENOSA"
           ]
         }
-      ]
+      ],
+      "contraste_listado_invima": {
+        "estado": "Vigente",
+        "periodo": "octubre 2026",
+        "generacion": "2026-11-03",
+        "fuente": "https://www.invima.gov.co/biblioteca/download/146366#page=202",
+        "interpretacion": "Concordancia documental de registro, no prueba de stock ni indicación aprobada."
+      }
     },
     {
       "producto": "FUROSEMIDA INYECTABLE 20 MG / 2 ML",
@@ -742,7 +791,14 @@
             "INTRAVENOSA"
           ]
         }
-      ]
+      ],
+      "contraste_listado_invima": {
+        "estado": "Vigente",
+        "periodo": "octubre 2026",
+        "generacion": "2026-11-03",
+        "fuente": "https://www.invima.gov.co/biblioteca/download/146366#page=41",
+        "interpretacion": "Concordancia documental de registro, no prueba de stock ni indicación aprobada."
+      }
     },
     {
       "producto": "FUROSEMIDA 40 MG",
@@ -860,7 +916,14 @@
             "ORAL"
           ]
         }
-      ]
+      ],
+      "contraste_listado_invima": {
+        "estado": "Vigente",
+        "periodo": "octubre 2026",
+        "generacion": "2026-11-03",
+        "fuente": "https://www.invima.gov.co/biblioteca/download/146366#page=4",
+        "interpretacion": "Concordancia documental de registro, no prueba de stock ni indicación aprobada."
+      }
     },
     {
       "producto": "LASIX® 40 MG TABLETAS",
@@ -938,7 +1001,15 @@
             "ORAL"
           ]
         }
-      ]
+      ],
+      "contraste_listado_invima": {
+        "estado": "En trámite renovación",
+        "periodo": "octubre 2026",
+        "generacion": "2026-11-03",
+        "fuente": "https://www.invima.gov.co/biblioteca/download/146371#page=1",
+        "interpretacion": "Conflicto de estados entre CUM diciembre y listado octubre; no inferir cancelación ni vigencia definitiva. Verificar acto actualizado."
+      },
+      "estado_regulatorio_conciliado": "sin verificar: discrepancia CUM/listado de renovación"
     },
     {
       "producto": "FUROSEMIDA TABLETAS 40MG",
@@ -1086,7 +1157,14 @@
             "ORAL"
           ]
         }
-      ]
+      ],
+      "contraste_listado_invima": {
+        "estado": "Vigente",
+        "periodo": "octubre 2026",
+        "generacion": "2026-11-03",
+        "fuente": "https://www.invima.gov.co/biblioteca/download/146366#page=20",
+        "interpretacion": "Concordancia documental de registro, no prueba de stock ni indicación aprobada."
+      }
     }
   ],
   "productos_nitroglicerina_y_dobutamina": [
@@ -1231,7 +1309,14 @@
             "INTRAVENOSA"
           ]
         }
-      ]
+      ],
+      "contraste_listado_invima": {
+        "estado": "Vigente",
+        "periodo": "octubre 2026",
+        "generacion": "2026-11-03",
+        "fuente": "https://www.invima.gov.co/biblioteca/download/146366#page=70",
+        "interpretacion": "Concordancia documental de registro, no prueba de stock ni indicación aprobada."
+      }
     },
     {
       "producto": "DOBUTAMINA 250 MG / 5 ML SOLUCION INYECTABLE",
@@ -1304,7 +1389,14 @@
             "INTRAVENOSA"
           ]
         }
-      ]
+      ],
+      "contraste_listado_invima": {
+        "estado": "Vigente",
+        "periodo": "octubre 2026",
+        "generacion": "2026-11-03",
+        "fuente": "https://www.invima.gov.co/biblioteca/download/146366#page=72",
+        "interpretacion": "Concordancia documental de registro, no prueba de stock ni indicación aprobada."
+      }
     },
     {
       "producto": "NITROGLICERINA 50 MG / 10 ML SOLUCION INYECTABLE",
@@ -1447,7 +1539,14 @@
             "INTRAVENOSA"
           ]
         }
-      ]
+      ],
+      "contraste_listado_invima": {
+        "estado": "Vigente",
+        "periodo": "octubre 2026",
+        "generacion": "2026-11-03",
+        "fuente": "https://www.invima.gov.co/biblioteca/download/146366#page=79",
+        "interpretacion": "Concordancia documental de registro, no prueba de stock ni indicación aprobada."
+      }
     },
     {
       "producto": "AUTOBOD",
@@ -1540,7 +1639,14 @@
             "INTRAVENOSA"
           ]
         }
-      ]
+      ],
+      "contraste_listado_invima": {
+        "estado": "Vigente",
+        "periodo": "octubre 2026",
+        "generacion": "2026-11-03",
+        "fuente": "https://www.invima.gov.co/biblioteca/download/146366#page=203",
+        "interpretacion": "Concordancia documental de registro, no prueba de stock ni indicación aprobada."
+      }
     },
     {
       "producto": "NITROGLICERINA 0.2 MG/ ML X 250 ML EN DEXTROSAAL 5% SOLUCION INYECTABLE",
@@ -1583,7 +1689,14 @@
             "INTRAVENOSA"
           ]
         }
-      ]
+      ],
+      "contraste_listado_invima": {
+        "estado": "Vigente",
+        "periodo": "octubre 2026",
+        "generacion": "2026-11-03",
+        "fuente": "https://www.invima.gov.co/biblioteca/download/146366#page=220",
+        "interpretacion": "Concordancia documental de registro, no prueba de stock ni indicación aprobada."
+      }
     },
     {
       "producto": "NITROGLICERINA 0.1 MG/ML EN DEXTROSA 5% SOLUCION INYECTABLE",
@@ -1622,7 +1735,15 @@
             "INTRAVENOSA"
           ]
         }
-      ]
+      ],
+      "contraste_listado_invima": {
+        "estado": "Vigente",
+        "periodo": "octubre 2026",
+        "generacion": "2026-11-03",
+        "fuente": "https://www.invima.gov.co/biblioteca/download/146366#page=223",
+        "interpretacion": "Concordancia documental de registro, no prueba de stock ni indicación aprobada."
+      },
+      "concentracion_operativa_mg_ml": null
     },
     {
       "producto": "DOCARIP® 1 MG/ML",
@@ -1671,7 +1792,14 @@
             "INTRAVENOSA"
           ]
         }
-      ]
+      ],
+      "contraste_listado_invima": {
+        "estado": "Vigente",
+        "periodo": "octubre 2026",
+        "generacion": "2026-11-03",
+        "fuente": "https://www.invima.gov.co/biblioteca/download/146366#page=230",
+        "interpretacion": "Concordancia documental de registro, no prueba de stock ni indicación aprobada."
+      }
     },
     {
       "producto": "MYONIT 5MG/ML SOLUCION PARA INYECCION",
@@ -1714,7 +1842,15 @@
             "INTRAVENOSA"
           ]
         }
-      ]
+      ],
+      "contraste_listado_invima": {
+        "estado": "Vigente",
+        "periodo": "octubre 2026",
+        "generacion": "2026-11-03",
+        "fuente": "https://www.invima.gov.co/biblioteca/download/146366#page=351",
+        "interpretacion": "Concordancia documental de registro, no prueba de stock ni indicación aprobada."
+      },
+      "concentracion_operativa_mg_ml": null
     },
     {
       "producto": "NITROGLICERINA50MG/10ML",
@@ -1747,7 +1883,14 @@
             "INFUSIÓN INTRAVENOSA"
           ]
         }
-      ]
+      ],
+      "contraste_listado_invima": {
+        "estado": "Vigente",
+        "periodo": "octubre 2026",
+        "generacion": "2026-11-03",
+        "fuente": "https://www.invima.gov.co/biblioteca/download/146366#page=370",
+        "interpretacion": "Concordancia documental de registro, no prueba de stock ni indicación aprobada."
+      }
     },
     {
       "producto": "GLICEFARCO SOLUCIÓN INYECTABLE 5MG/ML",
@@ -1780,7 +1923,14 @@
             "INTRAVENOSA"
           ]
         }
-      ]
+      ],
+      "contraste_listado_invima": {
+        "estado": "Vigente",
+        "periodo": "octubre 2026",
+        "generacion": "2026-11-03",
+        "fuente": "https://www.invima.gov.co/biblioteca/download/146366#page=396",
+        "interpretacion": "Concordancia documental de registro, no prueba de stock ni indicación aprobada."
+      }
     },
     {
       "producto": "NITROGLICERINA 50 MG/10 ML SOLUCIÓN INYECTABLE PARA INFUSION",
@@ -1823,7 +1973,15 @@
             "INTRAVENOSA"
           ]
         }
-      ]
+      ],
+      "contraste_listado_invima": {
+        "estado": "Vigente",
+        "periodo": "octubre 2026",
+        "generacion": "2026-11-03",
+        "fuente": "https://www.invima.gov.co/biblioteca/download/146366#page=397",
+        "interpretacion": "Concordancia documental de registro, no prueba de stock ni indicación aprobada."
+      },
+      "concentracion_operativa_mg_ml": null
     },
     {
       "producto": "NITROGLICERINA EN DEXTROSA AL 5% 50MG/250ML",
@@ -1856,7 +2014,14 @@
             "INTRAVENOSA"
           ]
         }
-      ]
+      ],
+      "contraste_listado_invima": {
+        "estado": "Vigente",
+        "periodo": "octubre 2026",
+        "generacion": "2026-11-03",
+        "fuente": "https://www.invima.gov.co/biblioteca/download/146366#page=28",
+        "interpretacion": "Concordancia documental de registro, no prueba de stock ni indicación aprobada."
+      }
     }
   ],
   "alertas": [
@@ -1903,5 +2068,7 @@
       "pagina": 23
     }
   ],
-  "nota": "Los primeros tres expedientes temporalmente no comerciales se consultaron directamente sin filas CUM; el cuarto aparece en diciembre y no está en consulta expandida. No contar como activos. No usar las fichas europeas como insertos colombianos. Noradrenalina ya tiene dossier parcial independiente, no recontar."
+  "nota": "Los primeros tres expedientes temporalmente no comerciales se consultaron directamente sin filas CUM; el cuarto aparece en diciembre y no está en consulta expandida. No contar como activos. No usar las fichas europeas como insertos colombianos. Noradrenalina ya tiene dossier parcial independiente, no recontar.",
+  "conciliacion_documental": "falla-aguda-conciliacion-regulatoria-20261226.json",
+  "nota_fecha_listados": "Los PDF vigentes, renovación y temporales consultados en diciembre corresponden a octubre 2026, generados 03/11/2026. Se preservan los campos CUM como reportados, no se certifica estado actual del registro, stock ni inserto."
 }

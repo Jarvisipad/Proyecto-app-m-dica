@@ -1,0 +1,445 @@
+{
+  "version": 1,
+  "fecha_consulta": "2026-12-26",
+  "base": "716bc93e5f431da17849ce27827406388ef956f0",
+  "alcance": "Ruta insuficiencia cardíaca aguda: 23 expedientes de furosemida, nitroglicerina y dobutamina más 3 de noradrenalina previamente documentados",
+  "estado": "Conciliación documental parcial; pendiente validación clínica; no publicar",
+  "fuente_indice": "https://www.invima.gov.co/productos-vigilados/medicamentos-y-productos-biologicos/autorizacion-de-comercializacion-registros",
+  "registros": [
+    {
+      "expediente": "1981018",
+      "registro": "INVIMA 2016M-003543-R2",
+      "estado_cum": "Vigente",
+      "cum_activos": 6,
+      "estado_listado": "Vigente",
+      "pagina": 43,
+      "fuente": "https://www.invima.gov.co/biblioteca/download/146366#page=43",
+      "fecha_generacion": "2026-11-03",
+      "mes_reporte": "octubre 2026",
+      "interpretacion": "Concordancia documental de registro, no prueba de stock ni indicación aprobada."
+    },
+    {
+      "expediente": "19935545",
+      "registro": "INVIMA 2023M-0002343-R3",
+      "estado_cum": "Vigente",
+      "cum_activos": 1,
+      "estado_listado": "Vigente",
+      "pagina": 64,
+      "fuente": "https://www.invima.gov.co/biblioteca/download/146366#page=64",
+      "fecha_generacion": "2026-11-03",
+      "mes_reporte": "octubre 2026",
+      "interpretacion": "Concordancia documental de registro, no prueba de stock ni indicación aprobada."
+    },
+    {
+      "expediente": "19966226",
+      "registro": "INVIMA 2023M-0006132-R2",
+      "estado_cum": "Vigente",
+      "cum_activos": 2,
+      "estado_listado": "Vigente",
+      "pagina": 96,
+      "fuente": "https://www.invima.gov.co/biblioteca/download/146366#page=96",
+      "fecha_generacion": "2026-11-03",
+      "mes_reporte": "octubre 2026",
+      "interpretacion": "Concordancia documental de registro, no prueba de stock ni indicación aprobada."
+    },
+    {
+      "expediente": "19967634",
+      "registro": "INVIMA 2022M-0006002-R2",
+      "estado_cum": "Vigente",
+      "cum_activos": 4,
+      "estado_listado": "Vigente",
+      "pagina": 97,
+      "fuente": "https://www.invima.gov.co/biblioteca/download/146366#page=97",
+      "fecha_generacion": "2026-11-03",
+      "mes_reporte": "octubre 2026",
+      "interpretacion": "Concordancia documental de registro, no prueba de stock ni indicación aprobada."
+    },
+    {
+      "expediente": "19996392",
+      "registro": "INVIMA 2021M-0008611-R1",
+      "estado_cum": "Vigente",
+      "cum_activos": 1,
+      "estado_listado": "Vigente",
+      "pagina": 128,
+      "fuente": "https://www.invima.gov.co/biblioteca/download/146366#page=128",
+      "fecha_generacion": "2026-11-03",
+      "mes_reporte": "octubre 2026",
+      "interpretacion": "Concordancia documental de registro, no prueba de stock ni indicación aprobada."
+    },
+    {
+      "expediente": "20011388",
+      "registro": "INVIMA 2010M-0010753",
+      "estado_cum": "Vigente",
+      "cum_activos": 13,
+      "estado_listado": "Vigente",
+      "pagina": 147,
+      "fuente": "https://www.invima.gov.co/biblioteca/download/146366#page=147",
+      "fecha_generacion": "2026-11-03",
+      "mes_reporte": "octubre 2026",
+      "interpretacion": "Concordancia documental de registro, no prueba de stock ni indicación aprobada."
+    },
+    {
+      "expediente": "20067799",
+      "registro": "INVIMA 2021M-0015335-R1",
+      "estado_cum": "Vigente",
+      "cum_activos": 3,
+      "estado_listado": "Vigente",
+      "pagina": 202,
+      "fuente": "https://www.invima.gov.co/biblioteca/download/146366#page=202",
+      "fecha_generacion": "2026-11-03",
+      "mes_reporte": "octubre 2026",
+      "interpretacion": "Concordancia documental de registro, no prueba de stock ni indicación aprobada."
+    },
+    {
+      "expediente": "230147",
+      "registro": "INVIMA 2019M-011982-R2",
+      "estado_cum": "Vigente",
+      "cum_activos": 5,
+      "estado_listado": "Vigente",
+      "pagina": 41,
+      "fuente": "https://www.invima.gov.co/biblioteca/download/146366#page=41",
+      "fecha_generacion": "2026-11-03",
+      "mes_reporte": "octubre 2026",
+      "interpretacion": "Concordancia documental de registro, no prueba de stock ni indicación aprobada."
+    },
+    {
+      "expediente": "23947",
+      "registro": "INVIMA 2021M-007577-R4",
+      "estado_cum": "Vigente",
+      "cum_activos": 3,
+      "estado_listado": "Vigente",
+      "pagina": 4,
+      "fuente": "https://www.invima.gov.co/biblioteca/download/146366#page=4",
+      "fecha_generacion": "2026-11-03",
+      "mes_reporte": "octubre 2026",
+      "interpretacion": "Concordancia documental de registro, no prueba de stock ni indicación aprobada."
+    },
+    {
+      "expediente": "27407",
+      "registro": "INVIMA 2021M-00181-R4",
+      "estado_cum": "Vigente",
+      "cum_activos": 6,
+      "estado_listado": "En trámite renovación",
+      "pagina": 1,
+      "fuente": "https://www.invima.gov.co/biblioteca/download/146371#page=1",
+      "fecha_generacion": "2026-11-03",
+      "mes_reporte": "octubre 2026",
+      "interpretacion": "Conflicto de estados entre CUM diciembre y listado octubre; no inferir cancelación ni vigencia definitiva. Verificar acto actualizado."
+    },
+    {
+      "expediente": "42216",
+      "registro": "INVIMA 2019M-004573-R4",
+      "estado_cum": "Vigente",
+      "cum_activos": 13,
+      "estado_listado": "Vigente",
+      "pagina": 20,
+      "fuente": "https://www.invima.gov.co/biblioteca/download/146366#page=20",
+      "fecha_generacion": "2026-11-03",
+      "mes_reporte": "octubre 2026",
+      "interpretacion": "Concordancia documental de registro, no prueba de stock ni indicación aprobada."
+    },
+    {
+      "expediente": "19941379",
+      "registro": "INVIMA 2020M-0003326-R2",
+      "estado_cum": "Vigente",
+      "cum_activos": 12,
+      "estado_listado": "Vigente",
+      "pagina": 70,
+      "fuente": "https://www.invima.gov.co/biblioteca/download/146366#page=70",
+      "fecha_generacion": "2026-11-03",
+      "mes_reporte": "octubre 2026",
+      "interpretacion": "Concordancia documental de registro, no prueba de stock ni indicación aprobada."
+    },
+    {
+      "expediente": "19942779",
+      "registro": "INVIMA 2022M-0003960-R2",
+      "estado_cum": "Vigente",
+      "cum_activos": 2,
+      "estado_listado": "Vigente",
+      "pagina": 72,
+      "fuente": "https://www.invima.gov.co/biblioteca/download/146366#page=72",
+      "fecha_generacion": "2026-11-03",
+      "mes_reporte": "octubre 2026",
+      "interpretacion": "Concordancia documental de registro, no prueba de stock ni indicación aprobada."
+    },
+    {
+      "expediente": "19950159",
+      "registro": "INVIMA 2021M-0005062-R2",
+      "estado_cum": "Vigente",
+      "cum_activos": 12,
+      "estado_listado": "Vigente",
+      "pagina": 79,
+      "fuente": "https://www.invima.gov.co/biblioteca/download/146366#page=79",
+      "fecha_generacion": "2026-11-03",
+      "mes_reporte": "octubre 2026",
+      "interpretacion": "Concordancia documental de registro, no prueba de stock ni indicación aprobada."
+    },
+    {
+      "expediente": "20068276",
+      "registro": "INVIMA 2021M-0015455-R1",
+      "estado_cum": "Vigente",
+      "cum_activos": 4,
+      "estado_listado": "Vigente",
+      "pagina": 203,
+      "fuente": "https://www.invima.gov.co/biblioteca/download/146366#page=203",
+      "fecha_generacion": "2026-11-03",
+      "mes_reporte": "octubre 2026",
+      "interpretacion": "Concordancia documental de registro, no prueba de stock ni indicación aprobada."
+    },
+    {
+      "expediente": "20087310",
+      "registro": "INVIMA 2015M-0016180",
+      "estado_cum": "Vigente",
+      "cum_activos": 2,
+      "estado_listado": "Vigente",
+      "pagina": 220,
+      "fuente": "https://www.invima.gov.co/biblioteca/download/146366#page=220",
+      "fecha_generacion": "2026-11-03",
+      "mes_reporte": "octubre 2026",
+      "interpretacion": "Concordancia documental de registro, no prueba de stock ni indicación aprobada."
+    },
+    {
+      "expediente": "20089372",
+      "registro": "INVIMA 2015M-0016339",
+      "estado_cum": "Vigente",
+      "cum_activos": 1,
+      "estado_listado": "Vigente",
+      "pagina": 223,
+      "fuente": "https://www.invima.gov.co/biblioteca/download/146366#page=223",
+      "fecha_generacion": "2026-11-03",
+      "mes_reporte": "octubre 2026",
+      "interpretacion": "Concordancia documental de registro, no prueba de stock ni indicación aprobada."
+    },
+    {
+      "expediente": "20096467",
+      "registro": "INVIMA 2015M-0016444",
+      "estado_cum": "Vigente",
+      "cum_activos": 2,
+      "estado_listado": "Vigente",
+      "pagina": 230,
+      "fuente": "https://www.invima.gov.co/biblioteca/download/146366#page=230",
+      "fecha_generacion": "2026-11-03",
+      "mes_reporte": "octubre 2026",
+      "interpretacion": "Concordancia documental de registro, no prueba de stock ni indicación aprobada."
+    },
+    {
+      "expediente": "20228695",
+      "registro": "INVIMA 2025M-0022546",
+      "estado_cum": "Vigente",
+      "cum_activos": 2,
+      "estado_listado": "Vigente",
+      "pagina": 351,
+      "fuente": "https://www.invima.gov.co/biblioteca/download/146366#page=351",
+      "fecha_generacion": "2026-11-03",
+      "mes_reporte": "octubre 2026",
+      "interpretacion": "Concordancia documental de registro, no prueba de stock ni indicación aprobada."
+    },
+    {
+      "expediente": "20251733",
+      "registro": "INVIMA 2023M-0021190",
+      "estado_cum": "Vigente",
+      "cum_activos": 1,
+      "estado_listado": "Vigente",
+      "pagina": 370,
+      "fuente": "https://www.invima.gov.co/biblioteca/download/146366#page=370",
+      "fecha_generacion": "2026-11-03",
+      "mes_reporte": "octubre 2026",
+      "interpretacion": "Concordancia documental de registro, no prueba de stock ni indicación aprobada."
+    },
+    {
+      "expediente": "20308699",
+      "registro": "INVIMA 2026M-0022609",
+      "estado_cum": "Vigente",
+      "cum_activos": 1,
+      "estado_listado": "Vigente",
+      "pagina": 396,
+      "fuente": "https://www.invima.gov.co/biblioteca/download/146366#page=396",
+      "fecha_generacion": "2026-11-03",
+      "mes_reporte": "octubre 2026",
+      "interpretacion": "Concordancia documental de registro, no prueba de stock ni indicación aprobada."
+    },
+    {
+      "expediente": "20325256",
+      "registro": "INVIMA 2026M-0022894",
+      "estado_cum": "Vigente",
+      "cum_activos": 2,
+      "estado_listado": "Vigente",
+      "pagina": 397,
+      "fuente": "https://www.invima.gov.co/biblioteca/download/146366#page=397",
+      "fecha_generacion": "2026-11-03",
+      "mes_reporte": "octubre 2026",
+      "interpretacion": "Concordancia documental de registro, no prueba de stock ni indicación aprobada."
+    },
+    {
+      "expediente": "55012",
+      "registro": "INVIMA 2022M-005317-R3",
+      "estado_cum": "Vigente",
+      "cum_activos": 1,
+      "estado_listado": "Vigente",
+      "pagina": 28,
+      "fuente": "https://www.invima.gov.co/biblioteca/download/146366#page=28",
+      "fecha_generacion": "2026-11-03",
+      "mes_reporte": "octubre 2026",
+      "interpretacion": "Concordancia documental de registro, no prueba de stock ni indicación aprobada."
+    },
+    {
+      "expediente": "19940783",
+      "registro": "INVIMA 2014M-0003455-R1",
+      "estado_cum": "Vigente (dossier anterior)",
+      "estado_listado": "Vigente",
+      "pagina": 69,
+      "fuente": "https://www.invima.gov.co/biblioteca/download/146366#page=69",
+      "fecha_generacion": "2026-11-03",
+      "mes_reporte": "octubre 2026",
+      "interpretacion": "No recontar medicamentos del dossier noradrenalina."
+    },
+    {
+      "expediente": "20056358",
+      "registro": "INVIMA 2023M-0014411-R2",
+      "estado_cum": "Vigente (dossier anterior)",
+      "estado_listado": "Vigente",
+      "pagina": 189,
+      "fuente": "https://www.invima.gov.co/biblioteca/download/146366#page=189",
+      "fecha_generacion": "2026-11-03",
+      "mes_reporte": "octubre 2026",
+      "interpretacion": "No recontar medicamentos del dossier noradrenalina."
+    },
+    {
+      "expediente": "20273430",
+      "registro": "INVIMA 2026M-0022625",
+      "estado_cum": "Vigente (dossier anterior)",
+      "estado_listado": "Vigente",
+      "pagina": 389,
+      "fuente": "https://www.invima.gov.co/biblioteca/download/146366#page=389",
+      "fecha_generacion": "2026-11-03",
+      "mes_reporte": "octubre 2026",
+      "interpretacion": "No recontar medicamentos del dossier noradrenalina."
+    }
+  ],
+  "observaciones_producto": [
+    {
+      "expediente": "20067799",
+      "tipo": "página fabricante con registro exacto",
+      "url": "https://bioesteril.co/producto/furosemida/",
+      "registro": "2021M-0015335-R1",
+      "constatado": "20 mg/2 mL, solución inyectable IV/IM",
+      "limite": "No inserto, no velocidad/dilución"
+    },
+    {
+      "expediente": "230147",
+      "tipo": "rotulado frontal fotográfico del fabricante",
+      "url": "https://www.laboratoriosryan.com/services-9",
+      "imagen": "https://static.wixstatic.com/media/48aa88_5365d33da3d54c33b3eac6b2f95f8832~mv2.jpeg",
+      "sha256": "795f827c717d43f013bdd0772741419c18fd69414ea7921c1eb2b8f85e81d5e7",
+      "constatado": "20 mg/2 mL, coincide nombre y fabricante",
+      "limite": "Número de registro no visible, no inserto vigente"
+    },
+    {
+      "expediente": "19941379",
+      "tipo": "rotulado frontal fotográfico del fabricante",
+      "url": "https://www.laboratoriosryan.com/services-9",
+      "imagen": "https://static.wixstatic.com/media/48aa88_e2a28f41059f42cb8f0cf604166fc54e~mv2.jpg",
+      "sha256": "efc665f01b5e12907992ceee34bba8209a3d7d11678f6e8ebc7a0a0c75a87613",
+      "constatado": "250 mg/20 mL IV; foto despeja errata 250mq 20/mL en texto web",
+      "limite": "Número de registro no visible, no inserto vigente"
+    },
+    {
+      "expediente": "19950159",
+      "tipo": "rotulado frontal fotográfico del fabricante",
+      "url": "https://www.laboratoriosryan.com/services-9",
+      "imagen": "https://static.wixstatic.com/media/48aa88_f5d35162c5cb40deb48810367228bb78~mv2.jpeg",
+      "sha256": "2661f01af953336150721a5c18ee003c6e04ffdadcd1a5b2081d79d29cf31305",
+      "constatado": "50 mg/10 mL IV",
+      "limite": "Número de registro no visible, no inserto vigente"
+    },
+    {
+      "expediente": "20056358",
+      "tipo": "rotulado frontal fotográfico del fabricante",
+      "url": "https://www.laboratoriosryan.com/services-9",
+      "imagen": "https://static.wixstatic.com/media/48aa88_ac4b9ee2bfc444888c771945813d1533~mv2.jpeg",
+      "sha256": "9dc5924dcf9e6b25b92d356be287b079493217c8aef543e50dc09c85873e716d",
+      "constatado": "4 mg/4 mL, IV previa dilución; se aprecia 8 mg bitartrato equivalente a 4 mg norepinefrina; CUM lista 7,975 mg monohidrato. No sustituir precisión del registro",
+      "limite": "Rotulado frontal no permite certificar registro o formulación final; no inferir diferencias de potencia"
+    },
+    {
+      "expediente": "20096467",
+      "tipo": "catálogo público fabricante con registro",
+      "url": "https://www.adspharma.co/productos/?id=docarip",
+      "registro": "2015M-0016444",
+      "constatado": "Solución premezclada, dobutamina 1 mg/mL × 250 mL nominal; CUM distingue 1,121 mg clorhidrato eq. 1 mg base/mL",
+      "limite": "Ficha clínica detallada requiere sesión profesional; no insertar información no verificada ni volver a diluir por analogía"
+    },
+    {
+      "expediente": "20087310",
+      "tipo": "catálogo público fabricante con registro",
+      "url": "https://www.adspharma.co/productos/?id=nitroglicerina",
+      "registro": "2015M-0016180",
+      "constatado": "Premezcla 0,2 mg/mL × 250 mL en D5%; CUM 50 mg/250 mL",
+      "limite": "Ficha clínica detallada requiere sesión; etiqueta específica y compatibilidad no verificadas"
+    },
+    {
+      "expediente": "20089372",
+      "tipo": "catálogo público fabricante con registro",
+      "url": "https://www.adspharma.co/productos/?id=nitroglicerina",
+      "registro": "2015M-0016339",
+      "constatado": "Premezcla 0,1 mg/mL × 200 mL en D5%; CUM declara 21,05 mg de base/200 mL (0,10525 mg/mL) y 8,518 g de dextrosa/200 mL, no concilia cantidades",
+      "limite": "Bloquear conversión hasta inserto/rotulado final; no inferir equivalencia por sobrellenado/sal"
+    },
+    {
+      "expediente": "19940783",
+      "tipo": "catálogo público fabricante con registro",
+      "url": "https://www.adspharma.co/productos/?id=noltron",
+      "registro": "2014M-0003455-R1",
+      "constatado": "4 mg/4 mL, bitartrato, coincide nombre; CUM base 4 mg, sal monohidrato 7,975 mg",
+      "limite": "No interpretar nombre del fabricante como masa base/sal sin verificar; ficha reservada"
+    },
+    {
+      "expediente": "20228695",
+      "tipo": "catálogo internacional del fabricante, 2020, ítem69",
+      "url": "https://www.troikaa.com/wp-content/uploads/2020/10/Common-Product-List.pdf",
+      "constatado": "5 mg/mL, ampollas 5 y 10 mL. CUM colombiano solo ampolla 10 mL, unidad de referencia ausente",
+      "limite": "No afirmar que la ficha extranjera autoriza presentación 5mL en Colombia; concentración de referencia nominal, no habilitar cálculo sin rotulado y acto"
+    }
+  ],
+  "accesos": {
+    "invima": "Consulta ligera muestra reCAPTCHA; no se intentó eludir. Lista pública y registros por mes consultados directamente.",
+    "ADS": "Datos públicos exactos de producto incluidos en catálogo; sección dosis/contraindicaciones/disolución requiere inicio de sesión profesional. No se abrió endpoint restringido ni se creó cuenta.",
+    "Vitalis": "https://vitalislaboratorio.com/product-category/inyectables/ solicita inicio de sesión/registro para catálogo. No se creó cuenta.",
+    "PLM": "Monografía Ryan 30/08/2011, 2008M-011982-R1 distinta del registro vigente 2019M-011982-R2, marcada no actualizada y contenido completo reservado; excluida como evidencia vigente."
+  },
+  "actos": [
+    {
+      "expediente": "20228695",
+      "indice": "https://webservice.invima.gov.co/registros/202512.htm",
+      "documento": "2025067714",
+      "url": "https://webservice.invima.gov.co/registros/pdf/16904171_2025067714.pdf",
+      "resultado": "404"
+    },
+    {
+      "expediente": "20308699",
+      "indice": "https://webservice.invima.gov.co/registros/202602.htm",
+      "documento": "2026007316",
+      "url": "https://webservice.invima.gov.co/registros/pdf/16916547_2026007316.pdf",
+      "resultado": "404 previo"
+    },
+    {
+      "expediente": "20325256",
+      "indice": "https://webservice.invima.gov.co/registros/202608.htm",
+      "documento": "2026048949",
+      "url": "https://webservice.invima.gov.co/registros/pdf/17001015_2026048949.pdf",
+      "resultado": "404 previo"
+    }
+  ],
+  "conteos": {
+    "expedientes_contrastados": 26,
+    "concordantes_estado_vigente": 25,
+    "discrepancia_estado": 1,
+    "evidencias_fabricante_parciales": 10,
+    "insertos_finales_nuevos": 0,
+    "rutas_completas": 0
+  },
+  "pruebas": {
+    "estructura": "PASS, 26 expedientes distintos; 23 del lote previo + 3 NE sin doble conteo",
+    "aritmetica": "PASS 21.05/200=0.10525; 5g=5000mg, 5000/50=100; 8.518/200*100=4.259 g/100mL. Estos son cálculos documentales no pautas."
+  }
+}
