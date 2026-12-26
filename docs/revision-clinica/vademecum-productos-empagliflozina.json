@@ -1,0 +1,495 @@
+{
+  "fecha_consulta": "2026-12-26",
+  "estado": "borrador documental sin aprobación clínica",
+  "fuente_CUM": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+  "consulta_inicial": "ATC A10BK03 o EMPAGLIFLOZ en producto o principioactivo; 137 filas, 11 expedientes",
+  "reevaluacion": "todos los ingredientes/roles de los 11 expedientes; 188 filas, 86 monocomponente, 102 combinaciones",
+  "registro_vigentes": "https://www.invima.gov.co/biblioteca/download/146366 (octubre 2026)",
+  "registro_noviembre": "https://webservice.invima.gov.co/registros/202611.htm (20299906; resolución enlazada 17053851_2026077377.pdf no accesible 404)",
+  "acta_local": "https://invima.gov.co/biblioteca/download/124489#page=97",
+  "productos": [
+    {
+      "expediente": "20061998",
+      "producto": "JARDIANCE® 25 MG",
+      "registro": "INVIMA 2020M-0015993-R1",
+      "titular": "BOEHRINGER INGELHEIM INTERNATIONAL GMBH",
+      "estado_registro_cum": "Vigente",
+      "fecha_expedicion_cum": "07/01/2015",
+      "atc": "A10BK03",
+      "mg_tableta": 25,
+      "via": "ORAL",
+      "forma": "TABLETA RECUBIERTA",
+      "referencia": "TABLETA RECUBIERTA",
+      "vigentes_octubre_pagina": 196,
+      "verificacion_documental": "Acta 10/2025 SEMPB segunda parte 3.8.2 pp97-110; indicación IC sólo 10 mg; inserto final sin verificar",
+      "filas": 21,
+      "roles": [
+        [
+          "FABRICANTE",
+          "BOEHRINGER INGELHEIM PHARMA GMBH & CO. KG"
+        ],
+        [
+          "FABRICANTE",
+          "BOEHRINGER INGELHEIM PROMECO S.A. DE C.V."
+        ],
+        [
+          "IMPORTADOR",
+          "BOEHRINGER INGELHEIM S.A."
+        ]
+      ],
+      "presentaciones": [
+        {
+          "cum": "20061998-1",
+          "estado": "Inactivo",
+          "muestra": false,
+          "cantidadcum": "10",
+          "descripcion": "CAJA EN BLISTER ALU/PVC X 10SIN DATOCOMPRIMIDOS RECUBIERTOS"
+        },
+        {
+          "cum": "20061998-2",
+          "estado": "Inactivo",
+          "muestra": false,
+          "cantidadcum": "20",
+          "descripcion": "CAJA EN BLISTER ALU/PVC X 20 COMPRIMIDOS RECUBIERTOS"
+        },
+        {
+          "cum": "20061998-3",
+          "estado": "Activo",
+          "muestra": false,
+          "cantidadcum": "30",
+          "descripcion": "CAJA EN BLISTER ALU/PVC X 30 COMPRIMIDOS RECUBIERTOS"
+        },
+        {
+          "cum": "20061998-4",
+          "estado": "Inactivo",
+          "muestra": false,
+          "cantidadcum": "40",
+          "descripcion": "CAJA EN BLISTER ALU/PVC X 40SIN DATOCOMPRIMIDOS RECUBIERTOS"
+        },
+        {
+          "cum": "20061998-5",
+          "estado": "Inactivo",
+          "muestra": false,
+          "cantidadcum": "50",
+          "descripcion": "CAJA EN BLISTER ALU/PVC X 50SIN DATOCOMPRIMIDOS RECUBIERTOS"
+        },
+        {
+          "cum": "20061998-6",
+          "estado": "Inactivo",
+          "muestra": false,
+          "cantidadcum": "60",
+          "descripcion": "CAJA EN BLISTER ALU/PVC XSIN DATO60 COMPRIMIDOS RECUBIERTOS"
+        },
+        {
+          "cum": "20061998-7",
+          "estado": "Activo",
+          "muestra": true,
+          "cantidadcum": "3",
+          "descripcion": "MUESTRA MÉDICA CAJA EN BLISTER ALU/PVC POR 3 COMPRIMIDOS RECUBIERTOS"
+        }
+      ]
+    },
+    {
+      "expediente": "20073367",
+      "producto": "JARDIANCE 10 MG",
+      "registro": "INVIMA 2020M-0016002-R1",
+      "titular": "BOEHRINGER INGELHEIM INTERNACIONALGMBH",
+      "estado_registro_cum": "Vigente",
+      "fecha_expedicion_cum": "07/02/2015",
+      "atc": "A10BK03",
+      "mg_tableta": 10,
+      "via": "ORAL",
+      "forma": "TABLETA RECUBIERTA",
+      "referencia": "TABLETA RECUBIERTA",
+      "vigentes_octubre_pagina": 208,
+      "verificacion_documental": "Acta 10/2025 SEMPB segunda parte 3.8.2 pp97-110; indicación IC sólo 10 mg; inserto final sin verificar",
+      "filas": 39,
+      "roles": [
+        [
+          "FABRICANTE",
+          "BOEHRINGER INGELHEIM PHARMA GMBH & CO. KG."
+        ],
+        [
+          "FABRICANTE",
+          "BOEHRINGER INGELHEIM PROMECO S.A. DE C.V."
+        ],
+        [
+          "IMPORTADOR",
+          "BOEHRINGER INGELHEIM S A"
+        ]
+      ],
+      "presentaciones": [
+        {
+          "cum": "20073367-1",
+          "estado": "Inactivo",
+          "muestra": false,
+          "cantidadcum": "10",
+          "descripcion": "PRESENTACION COMERCIAL: CAJA CON BLISTER X10"
+        },
+        {
+          "cum": "20073367-2",
+          "estado": "Inactivo",
+          "muestra": false,
+          "cantidadcum": "20",
+          "descripcion": "PRESENTACION COMERCIAL: CAJA CON BLISTER X 20"
+        },
+        {
+          "cum": "20073367-3",
+          "estado": "Activo",
+          "muestra": false,
+          "cantidadcum": "30",
+          "descripcion": "CAJA CON BLISTERSIN DATODE PVC/ALUMINIOSIN DATOPOR 30 TABLETAS RECUBIERTAS"
+        },
+        {
+          "cum": "20073367-4",
+          "estado": "Inactivo",
+          "muestra": false,
+          "cantidadcum": "40",
+          "descripcion": "PRESENTACION COMERCIAL: CAJA CON BLISTER X 40"
+        },
+        {
+          "cum": "20073367-5",
+          "estado": "Inactivo",
+          "muestra": false,
+          "cantidadcum": "50",
+          "descripcion": "PRESENTACION COMERCIAL: CAJA CON BLISTER X 50"
+        },
+        {
+          "cum": "20073367-6",
+          "estado": "Inactivo",
+          "muestra": false,
+          "cantidadcum": "60",
+          "descripcion": "PRESENTACION COMERCIAL: CAJA CON BLISTER X 60"
+        },
+        {
+          "cum": "20073367-7",
+          "estado": "Activo",
+          "muestra": true,
+          "cantidadcum": "3",
+          "descripcion": "MUESTRA MEDICA: CAJA CON BLISTER DE PVC/ALUMINIO POR 3 TABLETAS RECUBIERTAS"
+        },
+        {
+          "cum": "20073367-8",
+          "estado": "Inactivo",
+          "muestra": false,
+          "cantidadcum": "10",
+          "descripcion": "PRESENTACION INSTITUCIONAL: CAJA CON BLISTERSIN DATOX 10"
+        },
+        {
+          "cum": "20073367-9",
+          "estado": "Inactivo",
+          "muestra": false,
+          "cantidadcum": "20",
+          "descripcion": "PRESENTACION INSTITUCIONAL: CAJA CON BLISTERSIN DATOX 20"
+        },
+        {
+          "cum": "20073367-10",
+          "estado": "Inactivo",
+          "muestra": false,
+          "cantidadcum": "30",
+          "descripcion": "PRESENTACION INSTITUCIONAL: CAJA CON BLISTERSIN DATOX 30"
+        },
+        {
+          "cum": "20073367-11",
+          "estado": "Inactivo",
+          "muestra": false,
+          "cantidadcum": "40",
+          "descripcion": "PRESENTACION INSTITUCIONAL: CAJA CONSIN DATOBLISTER X 40"
+        },
+        {
+          "cum": "20073367-12",
+          "estado": "Inactivo",
+          "muestra": false,
+          "cantidadcum": "50",
+          "descripcion": "PRESENTACION INSTITUCIONAL: CAJA CON BLISTERSIN DATOX 50"
+        },
+        {
+          "cum": "20073367-13",
+          "estado": "Inactivo",
+          "muestra": false,
+          "cantidadcum": "60",
+          "descripcion": "PRESENTACION INSTITUCIONAL: CAJA CON BLISTERSIN DATOX 60"
+        }
+      ]
+    },
+    {
+      "expediente": "20254199",
+      "producto": "FIGMOZIN® 25 MG TABLETAS RECUBIERTAS",
+      "registro": "INVIMA 2026M-0022654",
+      "titular": "DR. REDDY´S LABORATORIES LIMITED",
+      "estado_registro_cum": "Vigente",
+      "fecha_expedicion_cum": "03/18/2026",
+      "atc": "A10BX12",
+      "mg_tableta": 25,
+      "via": "ORAL",
+      "forma": "TABLETA RECUBIERTA",
+      "referencia": "TABLETA RECUBIERTA",
+      "vigentes_octubre_pagina": 372,
+      "verificacion_documental": "Inserto e indicación específica sin verificar",
+      "filas": 8,
+      "roles": [
+        [
+          "FABRICANTE",
+          "DR. REDDY’S LABORATORIES LTD - FTO 2"
+        ],
+        [
+          "IMPORTADOR",
+          "DR. REDDY´S LABORATORIES SAS"
+        ]
+      ],
+      "presentaciones": [
+        {
+          "cum": "20254199-1",
+          "estado": "Activo",
+          "muestra": false,
+          "cantidadcum": "30",
+          "descripcion": "NOMBRE DE MARCA. COMERCIAL: CAJA POR 30 TABLETAS RECUBIERTAS EN 3 BLÍSTER PVC TRANSPARENTE/ALU DE 10 TABLETAS RECUBIERTAS CADA UNO.SIN DATO"
+        },
+        {
+          "cum": "20254199-2",
+          "estado": "Activo",
+          "muestra": true,
+          "cantidadcum": "30",
+          "descripcion": "NOMBRE DE MARCA. MUESTRA MÉDICA: CAJA POR 30 TABLETAS RECUBIERTAS EN 3 BLÍSTER PVC TRANSPARENTE/ALU DE 10 TABLETAS RECUBIERTAS CADA UNO.SIN DATO"
+        },
+        {
+          "cum": "20254199-3",
+          "estado": "Activo",
+          "muestra": false,
+          "cantidadcum": "30",
+          "descripcion": "NOMBRE GENÉRICO. COMERCIAL: CAJA POR 30 TABLETAS RECUBIERTAS EN 3 BLÍSTER PVC TRANSPARENTE/ALU DE 10 TABLETAS RECUBIERTAS CADA UNO.SIN DATO"
+        },
+        {
+          "cum": "20254199-4",
+          "estado": "Activo",
+          "muestra": true,
+          "cantidadcum": "30",
+          "descripcion": "NOMBRE GENÉRICO. MUESTRA MÉDICA: CAJA POR 30 TABLETAS RECUBIERTAS EN 3 BLÍSTER PVC TRANSPARENTE/ALU DE 10 TABLETAS RECUBIERTAS CADA UNO.SIN DATO"
+        }
+      ]
+    },
+    {
+      "expediente": "20254544",
+      "producto": "FIGMOZIN® 10 MG TABLETAS RECUBIERTAS",
+      "registro": "INVIMA 2026M-0022658",
+      "titular": "DR. REDDY´S LABORATORIES LIMITED",
+      "estado_registro_cum": "Vigente",
+      "fecha_expedicion_cum": "03/20/2026",
+      "atc": "A10BX12",
+      "mg_tableta": 10,
+      "via": "ORAL",
+      "forma": "TABLETA RECUBIERTA",
+      "referencia": "TABLETA RECUBIERTA",
+      "vigentes_octubre_pagina": 373,
+      "verificacion_documental": "Inserto e indicación específica sin verificar",
+      "filas": 8,
+      "roles": [
+        [
+          "FABRICANTE",
+          "DR. REDDY’S LABORATORIES LTD - FTO 2"
+        ],
+        [
+          "IMPORTADOR",
+          "DR. REDDY´S LABORATORIES SAS"
+        ]
+      ],
+      "presentaciones": [
+        {
+          "cum": "20254544-1",
+          "estado": "Activo",
+          "muestra": false,
+          "cantidadcum": "30",
+          "descripcion": "NOMBRE DE MARCA. COMERCIAL: CAJA POR 30 TABLETAS RECUBIERTAS EN 3 BLÍSTER PVC TRANSPARENTE/ALU DE 10 TABLETAS RECUBIERTAS CADA UNO"
+        },
+        {
+          "cum": "20254544-2",
+          "estado": "Activo",
+          "muestra": true,
+          "cantidadcum": "30",
+          "descripcion": "NOMBRE DE MARCA. MUESTRA MÉDICA: CAJA POR 30 TABLETAS RECUBIERTAS EN 3 BLÍSTER PVC TRANSPARENTE/ALU DE 10 TABLETAS RECUBIERTAS CADA UNO"
+        },
+        {
+          "cum": "20254544-3",
+          "estado": "Activo",
+          "muestra": false,
+          "cantidadcum": "30",
+          "descripcion": "NOMBRE GENÉRICO. COMERCIAL: CAJA POR 30 TABLETAS RECUBIERTAS EN 3 BLÍSTER PVC TRANSPARENTE/ALU DE 10 TABLETAS RECUBIERTAS CADA UNO.SIN DATO"
+        },
+        {
+          "cum": "20254544-4",
+          "estado": "Activo",
+          "muestra": true,
+          "cantidadcum": "30",
+          "descripcion": "NOMBRE GENÉRICO. MUESTRA MÉDICA: CAJA POR 30 TABLETAS RECUBIERTAS EN 3 BLÍSTER PVC TRANSPARENTE/ALU DE 10 TABLETAS RECUBIERTAS CADA UNO.SIN DATO"
+        }
+      ]
+    },
+    {
+      "expediente": "20269227",
+      "producto": "EMPALUCA® 25 MG TABLETAS RECUBIERTAS",
+      "registro": "INVIMA 2025M-0022353",
+      "titular": "ANNORA PHARMA PRIVATE LIMITED",
+      "estado_registro_cum": "Vigente",
+      "fecha_expedicion_cum": "10/02/2025",
+      "atc": "A10BK03",
+      "mg_tableta": 25,
+      "via": "ORAL",
+      "forma": "TABLETA RECUBIERTA",
+      "referencia": "TABLETAS RECUBIERTAS",
+      "vigentes_octubre_pagina": 386,
+      "verificacion_documental": "Inserto e indicación específica sin verificar",
+      "filas": 8,
+      "roles": [
+        [
+          "FABRICANTE",
+          "ANNORA PHARMA PRIVATE LIMITED"
+        ],
+        [
+          "IMPORTADOR",
+          "SEVEN PHARMA COLOMBIA S.A.S."
+        ]
+      ],
+      "presentaciones": [
+        {
+          "cum": "20269227-1",
+          "estado": "Activo",
+          "muestra": false,
+          "cantidadcum": "30",
+          "descripcion": "CAJA PLEGADIZA X 3 BLISTER TRANSPARENTE DE PVC-ALU X 10 TABLETAS (30 TABLETAS)"
+        },
+        {
+          "cum": "20269227-2",
+          "estado": "Activo",
+          "muestra": false,
+          "cantidadcum": "50",
+          "descripcion": "CAJA PLEGADIZA X 5 BLISTER TRANSPARENTE DE PVC-ALU X 10 TABLETAS (50 TABLETAS)"
+        },
+        {
+          "cum": "20269227-3",
+          "estado": "Activo",
+          "muestra": false,
+          "cantidadcum": "100",
+          "descripcion": "CAJA PLEGADIZA X 10 BLISTER TRANSPARENTE DE PVC-ALU X 10 TABLETAS (100 TABLETAS)"
+        },
+        {
+          "cum": "20269227-4",
+          "estado": "Activo",
+          "muestra": true,
+          "cantidadcum": "10",
+          "descripcion": "CAJA PLEGADIZA X 1 BLISTER TRANSPARENTE DE PVC-ALU X 10 TABLETAS (10 TABLETAS)"
+        }
+      ]
+    },
+    {
+      "expediente": "20299901",
+      "producto": "EMPAGLIFLOZINA 10MG TABLETAS RECUBIERTAS",
+      "registro": "INVIMA 2026M-0022882",
+      "titular": "GENFAR S.A",
+      "estado_registro_cum": "Vigente",
+      "fecha_expedicion_cum": "08/21/2026",
+      "atc": "A10BX12",
+      "mg_tableta": 10,
+      "via": "ORAL",
+      "forma": "TABLETA RECUBIERTA",
+      "referencia": "TABLETA RECUBIERTA",
+      "vigentes_octubre_pagina": 396,
+      "verificacion_documental": "Inserto e indicación específica sin verificar",
+      "filas": 1,
+      "roles": [
+        [
+          "FABRICANTE",
+          "GENFAR DESARROLLO Y MANUFACTURA S.A."
+        ]
+      ],
+      "presentaciones": [
+        {
+          "cum": "20299901-1",
+          "estado": "Activo",
+          "muestra": false,
+          "cantidadcum": "30",
+          "descripcion": "CAJA X 30 TABLETAS. CONTIENE 1 BLÍSTER X 30 TABLETAS MÁS INSERTO. CADA BLÍSTER CONFORMADO POR ALUMINIO BLÍSTER + PVC/PVDC TRANSPARENTE"
+        }
+      ]
+    },
+    {
+      "expediente": "20299906",
+      "producto": "EMPAGLIFLOZINA 25MG TABLETAS RECUBIERTAS",
+      "registro": "INVIMA 2026M-0023058",
+      "titular": "GENFAR S.A.",
+      "estado_registro_cum": "Vigente",
+      "fecha_expedicion_cum": "11/25/2026",
+      "atc": "A10BX12",
+      "mg_tableta": 25,
+      "via": "ORAL",
+      "forma": "TABLETA RECUBIERTA",
+      "referencia": "TABLETA RECUBIERTA",
+      "vigentes_octubre_pagina": null,
+      "verificacion_documental": "Inserto e indicación específica sin verificar",
+      "filas": 1,
+      "roles": [
+        [
+          "FABRICANTE",
+          "GENFAR DESARROLLO Y MANUFACTURA S.A."
+        ]
+      ],
+      "presentaciones": [
+        {
+          "cum": "20299906-1",
+          "estado": "Activo",
+          "muestra": false,
+          "cantidadcum": "30",
+          "descripcion": "CAJA X 30 TABLETAS. CONTIENE 3 BLÍSTER X 10 TABLETAS MÁS INSERTO. CADA BLÍSTER CONFORMADO POR ALUMINIO BLÍSTER + PVC/PVDC.SIN DATO."
+        }
+      ]
+    }
+  ],
+  "combinaciones_excluidas": [
+    {
+      "expediente": "20101182",
+      "producto": "JARDIANCE DUO® 12.5 MG / 1000 MG",
+      "ingredientes": [
+        "CLORHIDRATO DE METFORMINA",
+        "EMPAGLIFLOZINA"
+      ],
+      "filas": 42,
+      "cum": 7
+    },
+    {
+      "expediente": "20101206",
+      "producto": "JARDIANCE DUO® 12.5MG/850MG",
+      "ingredientes": [
+        "EMPAGLIFLOZINA",
+        "METFORMINA"
+      ],
+      "filas": 42,
+      "cum": 7
+    },
+    {
+      "expediente": "20108712",
+      "producto": "GLYXAMBI® 25 MG/ 5 MG",
+      "ingredientes": [
+        "EMPAGLIFLOZINA",
+        "LINAGLIPTINA"
+      ],
+      "filas": 12,
+      "cum": 2
+    },
+    {
+      "expediente": "20126285",
+      "producto": "GLYXAMBI® 10 MG/ 5 MG",
+      "ingredientes": [
+        "EMPAGLIFLOZINA",
+        "LINAGLIPTINA"
+      ],
+      "filas": 6,
+      "cum": 1
+    }
+  ],
+  "totales": {
+    "expedientes": 7,
+    "cum": 34,
+    "activos": 18,
+    "muestras_activas": 7
+  },
+  "limitacion": "CUM activo no prueba indicación, comercialización o inventario. No extrapolar acta Jardiance a otros titulares ni presentación 25 mg a IC. No sustituir con combinaciones."
+}
