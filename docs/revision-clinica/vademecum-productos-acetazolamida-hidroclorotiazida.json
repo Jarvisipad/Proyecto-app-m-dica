@@ -1,0 +1,1207 @@
+{
+  "version": 1,
+  "fecha_consulta": "2026-12-26",
+  "fuente_CUM": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+  "fuente_registros_octubre": "https://www.invima.gov.co/biblioteca/download/146366",
+  "renovaciones": "https://www.invima.gov.co/biblioteca/download/146371",
+  "no_comercializacion_temporal": "https://www.invima.gov.co/biblioteca/download/146368",
+  "suministro": "https://www.invima.gov.co/biblioteca/download/146334",
+  "metodo": "Acetazolamida S01EC01 + texto; HCTZ C03AA03 + texto (excluir combinaciones); expansión exacta por expediente. 9 exp con CUM, 1 adicional sin CUM; periodo listas octubre 2026 generado 03/11.",
+  "hash_sha256_expansion": "dcb65361132b2c2a35e726c00171c60bcd71b360e5152094670fdbfae0434279",
+  "expedientes": [
+    {
+      "expediente": "19957313",
+      "producto": "HIDROCLOROTIAZIDA 25 MG TABLETAS",
+      "principio": "HIDROCLOROTIAZIDA",
+      "titular": "PENTACOOP S.A.",
+      "registro": "INVIMA 2017M-0005496-R1",
+      "estado_CUM": "Vigente",
+      "estado_listado_octubre": "Vigente",
+      "listado_pagina": 87,
+      "concentracion_mg_tableta": 25,
+      "via": "ORAL",
+      "cum": [
+        {
+          "cum": "19957313-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidadcum": "240",
+          "empaque": "CAJAS POR 240 TABLETAS"
+        },
+        {
+          "cum": "19957313-2",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidadcum": "250",
+          "empaque": "CAJAS POR 250 TABLETAS"
+        }
+      ],
+      "roles": [
+        [
+          "COASPHARMA S.A.S.",
+          "FABRICANTE"
+        ]
+      ],
+      "inserto_vigente_especifico_confirmado": false
+    },
+    {
+      "expediente": "19961676",
+      "producto": "GLAUCOMED® TABLETAS",
+      "principio": "ACETAZOLAMIDA",
+      "titular": "MEGALABS COLOMBIA S.A.S",
+      "registro": "INVIMA 2021M-0005172-R3",
+      "estado_CUM": "Vigente",
+      "estado_listado_octubre": "En trámite renovación",
+      "listado_pagina": 2,
+      "concentracion_mg_tableta": 250,
+      "via": "ORAL",
+      "cum": [
+        {
+          "cum": "19961676-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidadcum": "10",
+          "empaque": "PLEGADIZA EN CARTULINA POR 10 TABLETAS EN 1 BLISTER DE PVC/ALUMINIO POR 10 TABLETAS"
+        },
+        {
+          "cum": "19961676-2",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidadcum": "20",
+          "empaque": "PLEGADIZA EN CARTULINA POR 20 TABLETAS EN 2 BLISTER DE PVC/ALUMINIO POR 10 TABLETAS"
+        },
+        {
+          "cum": "19961676-3",
+          "estado": "Activo",
+          "muestra": "Si",
+          "cantidadcum": "2",
+          "empaque": "MUESTRA MÉDICA: CAJA PLEGADIZA EN CARTULINA POR 2 TABLETAS EN 1 BLÍSTER DE PVC/ALUMINIO POR 2 TABLETAS."
+        },
+        {
+          "cum": "19961676-4",
+          "estado": "Activo",
+          "muestra": "Si",
+          "cantidadcum": "10",
+          "empaque": "MUESTRA MÉDICA: PLEGADIZA EN CARTULINA POR 10 TABLETAS EN 1 BLÍSTER DE PVC/ALUMINIO POR 10 TABLETAS."
+        },
+        {
+          "cum": "19961676-5",
+          "estado": "Activo",
+          "muestra": "Si",
+          "cantidadcum": "20",
+          "empaque": "MUESTRA MÉDICA: PLEGADIZA EN CARTULINA POR 20 TABLETAS EN 2 BLÍSTER DE PVC/ALUMINIO POR 10 TABLETAS"
+        },
+        {
+          "cum": "19961676-6",
+          "estado": "Activo",
+          "muestra": "Si",
+          "cantidadcum": "4",
+          "empaque": "MUESTRA MÉDICA: PLEGADIZA POR 4 TABLETAS EN 1 BLÍSTER DE PVC/ALUMINIO POR 4 TABLETAS."
+        }
+      ],
+      "roles": [
+        [
+          "BLISTECO S.A.S.",
+          "FABRICANTE"
+        ],
+        [
+          "CLARIPACK S.A.",
+          "FABRICANTE"
+        ]
+      ],
+      "inserto_vigente_especifico_confirmado": false
+    },
+    {
+      "expediente": "20037309",
+      "producto": "HIDROCLOROTIAZIDA 25 MG TABLETAS",
+      "principio": "HIDROCLOROTIAZIDA",
+      "titular": "COOPERATIVA NACIONAL DE DROGUISTAS DETALLISTAS - COOPIDROGAS",
+      "registro": "INVIMA 2020M-0014001-R1",
+      "estado_CUM": "Vigente",
+      "estado_listado_octubre": "Vigente",
+      "listado_pagina": 171,
+      "concentracion_mg_tableta": 25,
+      "via": "ORAL",
+      "cum": [
+        {
+          "cum": "20037309-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidadcum": "30",
+          "empaque": "CAJA X 30 TABLETAS EN BLISTER DE PVC TRANSPARENTE - ALUMINIO"
+        }
+      ],
+      "roles": [
+        [
+          "LABORATORIOS LA SANTÉ S.A.",
+          "FABRICANTE"
+        ]
+      ],
+      "inserto_vigente_especifico_confirmado": false
+    },
+    {
+      "expediente": "20062635",
+      "producto": "HIDROCLOROTIAZIDA 12.5 MG",
+      "principio": "HIDROCLOROTIAZIDA",
+      "titular": "TECNOQUIMICAS S.A.",
+      "registro": "INVIMA 2023M-0014850-R1",
+      "estado_CUM": "Vigente",
+      "estado_listado_octubre": "Vigente",
+      "listado_pagina": 196,
+      "concentracion_mg_tableta": 12.5,
+      "via": "ORAL",
+      "cum": [
+        {
+          "cum": "20062635-1",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidadcum": "5",
+          "empaque": "CAJA POR 5 TABLETAS EN BLISTER DE PVC TRANSPARENTE - ALUMINIO POR 5 TABLETAS C/U."
+        },
+        {
+          "cum": "20062635-2",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidadcum": "10",
+          "empaque": "CAJA POR 10 TABLETAS EN BLISTER DE PVC TRANSPARENTE - ALUMINIO POR 5 TABLETAS C/U."
+        },
+        {
+          "cum": "20062635-3",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidadcum": "15",
+          "empaque": "CAJA POR 15 TABLETAS EN BLISTER DE PVC TRANSPARENTE - ALUMINIO POR 5 TABLETAS C/U."
+        },
+        {
+          "cum": "20062635-4",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidadcum": "20",
+          "empaque": "CAJA POR 20 TABLETAS EN BLISTER DE PVC TRANSPARENTE - ALUMINIO POR 5 TABLETAS C/U."
+        },
+        {
+          "cum": "20062635-5",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidadcum": "25",
+          "empaque": "CAJA POR 25 TABLETAS EN BLISTER DE PVC TRANSPARENTE - ALUMINIO POR 5 TABLETAS C/U."
+        },
+        {
+          "cum": "20062635-6",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidadcum": "30",
+          "empaque": "CAJA POR 30 TABLETAS EN BLISTER DE PVC TRANSPARENTE - ALUMINIO POR 5 TABLETAS C/U."
+        },
+        {
+          "cum": "20062635-7",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidadcum": "40",
+          "empaque": "CAJA POR 40 TABLETAS EN BLISTER DE PVC TRANSPARENTE - ALUMINIO POR 5 TABLETAS C/U."
+        },
+        {
+          "cum": "20062635-8",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidadcum": "50",
+          "empaque": "CAJA POR 50 TABLETAS EN BLISTER DE PVC TRANSPARENTE - ALUMINIO POR 5 TABLETAS C/U."
+        },
+        {
+          "cum": "20062635-9",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidadcum": "60",
+          "empaque": "CAJA POR 60 TABLETAS EN BLISTER DE PVC TRANSPARENTE - ALUMINIO POR 5 TABLETAS C/U."
+        },
+        {
+          "cum": "20062635-10",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidadcum": "10",
+          "empaque": "CAJA POR 10 TABLETAS EN BLISTER DE PVC TRANSPARENTE - ALUMINIO POR 10 TABLETAS C/U."
+        },
+        {
+          "cum": "20062635-11",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidadcum": "20",
+          "empaque": "CAJA POR 20 TABLETAS EN BLISTER DE PVC TRANSPARENTE - ALUMINIO POR 10 TABLETAS C/U."
+        },
+        {
+          "cum": "20062635-12",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidadcum": "30",
+          "empaque": "CAJA POR 30 TABLETAS EN BLISTER DE PVC TRANSPARENTE - ALUMINIO POR 10 TABLETAS C/U."
+        },
+        {
+          "cum": "20062635-13",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidadcum": "40",
+          "empaque": "CAJA POR 40 TABLETAS EN BLISTER DE PVC TRANSPARENTE - ALUMINIO POR 10 TABLETAS C/U."
+        },
+        {
+          "cum": "20062635-14",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidadcum": "50",
+          "empaque": "CAJA POR 50 TABLETAS EN BLISTER DE PVC TRANSPARENTE - ALUMINIO POR 10 TABLETAS C/U."
+        },
+        {
+          "cum": "20062635-15",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidadcum": "60",
+          "empaque": "CAJA POR 60 TABLETAS EN BLISTER DE PVC TRANSPARENTE - ALUMINIO POR 10 TABLETAS C/U."
+        },
+        {
+          "cum": "20062635-16",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidadcum": "7",
+          "empaque": "CAJA POR 7 TABLETAS EN BLISTER DE PVC TRANSPARENTE - ALUMINIO POR 7 TABLETAS C/U."
+        },
+        {
+          "cum": "20062635-17",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidadcum": "14",
+          "empaque": "CAJA POR 14 TABLETAS EN BLISTER DE PVC TRANSPARENTE - ALUMINIO POR 7 TABLETAS C/U."
+        },
+        {
+          "cum": "20062635-18",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidadcum": "21",
+          "empaque": "CAJA POR 21 TABLETAS EN BLISTER DE PVC TRANSPARENTE - ALUMINIO POR 7 TABLETAS C/U."
+        },
+        {
+          "cum": "20062635-19",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidadcum": "28",
+          "empaque": "CAJA POR 28 TABLETAS EN BLISTER DE PVC TRANSPARENTE - ALUMINIO POR 7 TABLETAS C/U."
+        },
+        {
+          "cum": "20062635-20",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidadcum": "252",
+          "empaque": "CAJA POR 252 TABLETAS EN BLISTER DE PVC TRANSPARENTE - ALUMINIO POR 7 TABLETAS C/U."
+        },
+        {
+          "cum": "20062635-21",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidadcum": "14",
+          "empaque": "CAJA POR 14 TABLETAS EN BLISTER DE PVC TRANSPARENTE - ALUMINIO POR 14 TABLETAS C/U."
+        },
+        {
+          "cum": "20062635-22",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidadcum": "28",
+          "empaque": "CAJA POR 28 TABLETAS EN BLISTER DE PVC TRANSPARENTE - ALUMINIO POR 14 TABLETAS C/U."
+        },
+        {
+          "cum": "20062635-23",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidadcum": "252",
+          "empaque": "CAJA POR 252 TABLETAS EN BLISTER DE PVC TRANSPARENTE - ALUMINIO POR 14 TABLETAS C/U."
+        },
+        {
+          "cum": "20062635-24",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidadcum": "21",
+          "empaque": "CAJA POR 21 TABLETAS EN BLISTER DE PVC TRANSPARENTE - ALUMINIO POR 21 TABLETAS C/U."
+        },
+        {
+          "cum": "20062635-25",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidadcum": "252",
+          "empaque": "CAJA POR 252 TABLETAS EN BLISTER DE PVC TRANSPARENTE - ALUMINIO POR 21 TABLETAS C/U."
+        },
+        {
+          "cum": "20062635-26",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidadcum": "5",
+          "empaque": "PRESENTACIÓN INSTITUCIONAL: CAJA POR 5 TABLETAS EN BLISTER DE PVC TRANSPARENTE - ALUMINIO POR 5 TABLETAS C/U."
+        },
+        {
+          "cum": "20062635-27",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidadcum": "10",
+          "empaque": "PRESENTACIÓN INSTITUCIONAL: CAJA POR 10 TABLETAS EN BLISTER DE PVC TRANSPARENTE - ALUMINIO POR 5 TABLETAS C/U."
+        },
+        {
+          "cum": "20062635-28",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidadcum": "15",
+          "empaque": "PRESENTACIÓN INSTITUCIONAL: CAJA POR 15 TABLETAS EN BLISTER DE PVC TRANSPARENTE - ALUMINIO POR 5 TABLETAS C/U."
+        },
+        {
+          "cum": "20062635-29",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidadcum": "20",
+          "empaque": "PRESENTACIÓN INSTITUCIONAL: CAJA POR 20 TABLETAS EN BLISTER DE PVC TRANSPARENTE - ALUMINIO POR 5 TABLETAS C/U."
+        },
+        {
+          "cum": "20062635-30",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidadcum": "25",
+          "empaque": "PRESENTACIÓN INSTITUCIONAL: CAJA POR 25 TABLETAS EN BLISTER DE PVC TRANSPARENTE - ALUMINIO POR 5 TABLETAS C/U."
+        },
+        {
+          "cum": "20062635-31",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidadcum": "30",
+          "empaque": "PRESENTACIÓN INSTITUCIONAL: CAJA POR 30 TABLETAS EN BLISTER DE PVC TRANSPARENTE - ALUMINIO POR 5 TABLETAS C/U."
+        },
+        {
+          "cum": "20062635-32",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidadcum": "40",
+          "empaque": "PRESENTACIÓN INSTITUCIONAL: CAJA POR 40 TABLETAS EN BLISTER DE PVC TRANSPARENTE - ALUMINIO POR 5 TABLETAS C/U."
+        },
+        {
+          "cum": "20062635-33",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidadcum": "50",
+          "empaque": "PRESENTACIÓN INSTITUCIONAL: CAJA POR 50 TABLETAS EN BLISTER DE PVC TRANSPARENTE - ALUMINIO POR 5 TABLETAS C/U."
+        },
+        {
+          "cum": "20062635-34",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidadcum": "60",
+          "empaque": "PRESENTACIÓN INSTITUCIONAL: CAJA POR 60 TABLETAS EN BLISTER DE PVC TRANSPARENTE - ALUMINIO POR 5 TABLETAS C/U."
+        },
+        {
+          "cum": "20062635-35",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidadcum": "10",
+          "empaque": "PRESENTACIÓN INSTITUCIONAL: CAJA POR 10 TABLETAS EN BLISTER DE PVC TRANSPARENTE - ALUMINIO POR 10 TABLETAS C/U."
+        },
+        {
+          "cum": "20062635-36",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidadcum": "20",
+          "empaque": "PRESENTACIÓN INSTITUCIONAL: CAJA POR 20 TABLETAS EN BLISTER DE PVC TRANSPARENTE - ALUMINIO POR 10 TABLETAS C/U."
+        },
+        {
+          "cum": "20062635-37",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidadcum": "30",
+          "empaque": "PRESENTACIÓN INSTITUCIONAL: CAJA POR 30 TABLETAS EN BLISTER DE PVC TRANSPARENTE - ALUMINIO POR 10 TABLETAS C/U."
+        },
+        {
+          "cum": "20062635-38",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidadcum": "40",
+          "empaque": "PRESENTACIÓN INSTITUCIONAL: CAJA POR 40 TABLETAS EN BLISTER DE PVC TRANSPARENTE - ALUMINIO POR 10 TABLETAS C/U."
+        },
+        {
+          "cum": "20062635-39",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidadcum": "50",
+          "empaque": "PRESENTACIÓN INSTITUCIONAL: CAJA POR 50 TABLETAS EN BLISTER DE PVC TRANSPARENTE - ALUMINIO POR 10 TABLETAS C/U."
+        },
+        {
+          "cum": "20062635-40",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidadcum": "60",
+          "empaque": "PRESENTACIÓN INSTITUCIONAL: CAJA POR 60 TABLETAS EN BLISTER DE PVC TRANSPARENTE - ALUMINIO POR 10 TABLETAS C/U."
+        },
+        {
+          "cum": "20062635-41",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidadcum": "7",
+          "empaque": "PRESENTACIÓN INSTITUCIONAL: CAJA POR 7 TABLETAS EN BLISTER DE PVC TRANSPARENTE - ALUMINIO POR 7 TABLETAS C/U."
+        },
+        {
+          "cum": "20062635-42",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidadcum": "14",
+          "empaque": "PRESENTACIÓN INSTITUCIONAL: CAJA POR 14 TABLETAS EN BLISTER DE PVC TRANSPARENTE - ALUMINIO POR 7 TABLETAS C/U."
+        },
+        {
+          "cum": "20062635-43",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidadcum": "21",
+          "empaque": "PRESENTACIÓN INSTITUCIONAL: CAJA POR 21 TABLETAS EN BLISTER DE PVC TRANSPARENTE - ALUMINIO POR 7 TABLETAS C/U."
+        },
+        {
+          "cum": "20062635-44",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidadcum": "28",
+          "empaque": "PRESENTACIÓNSIN DATOINSTITUCIONAL: CAJA POR 28 TABLETAS EN BLISTER DE PVC TRANSPARENTE - ALUMINIO POR 7 TABLETAS C/U."
+        },
+        {
+          "cum": "20062635-45",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidadcum": "252",
+          "empaque": "PRESENTACIÓN INSTITUCIONAL: CAJA POR 252 TABLETAS EN BLISTER DE PVC TRANSPARENTE - ALUMINIO POR 7 TABLETAS C/U."
+        },
+        {
+          "cum": "20062635-47",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidadcum": "14",
+          "empaque": "PRESENTACIÓN INSTITUCIONAL: CAJA POR 14 TABLETAS EN BLISTER DE PVC TRANSPARENTE - ALUMINIO POR 14 TABLETAS C/U."
+        },
+        {
+          "cum": "20062635-48",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidadcum": "28",
+          "empaque": "PRESENTACIÓN INSTITUCIONAL: CAJA POR 28 TABLETAS EN BLISTER DE PVC TRANSPARENTE - ALUMINIO POR 14 TABLETAS C/U."
+        },
+        {
+          "cum": "20062635-49",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidadcum": "252",
+          "empaque": "PRESENTACIÓN INSTITUCIONAL: CAJA POR 252 TABLETAS EN BLISTER DE PVC TRANSPARENTE - ALUMINIO POR 14 TABLETAS C/U."
+        },
+        {
+          "cum": "20062635-50",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidadcum": "21",
+          "empaque": "PRESENTACIÓN INSTITUCIONAL: CAJA POR 21 TABLETAS EN BLISTER DE PVC TRANSPARENTE - ALUMINIO POR 21 TABLETAS C/U."
+        },
+        {
+          "cum": "20062635-51",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidadcum": "252",
+          "empaque": "PRESENTACIÓN INSTITUCIONAL: CAJA POR 252 TABLETAS EN BLISTER DE PVC TRANSPARENTE - ALUMINIO POR 21 TABLETAS C/U."
+        },
+        {
+          "cum": "20062635-52",
+          "estado": "Inactivo",
+          "muestra": "Si",
+          "cantidadcum": "5",
+          "empaque": "MUESTRA MEDICA: CAJA POR 5 TABLETAS EN BLISTER DE PVC TRANSPARENTE - ALUMINIO POR 5 TABLETAS C/U."
+        },
+        {
+          "cum": "20062635-53",
+          "estado": "Inactivo",
+          "muestra": "Si",
+          "cantidadcum": "10",
+          "empaque": "MUESTRA MEDICA: CAJA POR 10 TABLETAS EN BLISTER DE PVC TRANSPARENTE - ALUMINIO POR 5 TABLETAS C/U."
+        },
+        {
+          "cum": "20062635-54",
+          "estado": "Inactivo",
+          "muestra": "Si",
+          "cantidadcum": "15",
+          "empaque": "MUESTRA MEDICA: CAJA POR 15 TABLETAS EN BLISTER DE PVC TRANSPARENTE - ALUMINIO POR 5 TABLETAS C/U."
+        },
+        {
+          "cum": "20062635-55",
+          "estado": "Inactivo",
+          "muestra": "Si",
+          "cantidadcum": "20",
+          "empaque": "MUESTRA MEDICA: CAJA POR 20 TABLETAS EN BLISTER DE PVC TRANSPARENTE - ALUMINIO POR 5 TABLETAS C/U."
+        },
+        {
+          "cum": "20062635-56",
+          "estado": "Inactivo",
+          "muestra": "Si",
+          "cantidadcum": "25",
+          "empaque": "MUESTRA MEDICA: CAJA POR 25 TABLETAS EN BLISTER DE PVC TRANSPARENTE - ALUMINIO POR 5 TABLETAS C/U."
+        },
+        {
+          "cum": "20062635-57",
+          "estado": "Inactivo",
+          "muestra": "Si",
+          "cantidadcum": "30",
+          "empaque": "MUESTRA MEDICA: CAJA POR 30 TABLETAS EN BLISTER DE PVC TRANSPARENTE - ALUMINIO POR 5 TABLETAS C/U."
+        },
+        {
+          "cum": "20062635-58",
+          "estado": "Inactivo",
+          "muestra": "Si",
+          "cantidadcum": "40",
+          "empaque": "MUESTRA MEDICA: CAJA POR 40 TABLETAS EN BLISTER DE PVC TRANSPARENTE - ALUMINIO POR 5 TABLETAS C/U."
+        },
+        {
+          "cum": "20062635-59",
+          "estado": "Inactivo",
+          "muestra": "Si",
+          "cantidadcum": "50",
+          "empaque": "MUESTRA MEDICA: CAJA POR 50 TABLETAS EN BLISTER DE PVC TRANSPARENTE - ALUMINIO POR 5 TABLETAS C/U."
+        },
+        {
+          "cum": "20062635-60",
+          "estado": "Inactivo",
+          "muestra": "Si",
+          "cantidadcum": "60",
+          "empaque": "MUESTRA MEDICA: CAJA POR 60 TABLETAS EN BLISTER DE PVC TRANSPARENTE - ALUMINIO POR 5 TABLETAS C/U."
+        },
+        {
+          "cum": "20062635-61",
+          "estado": "Inactivo",
+          "muestra": "Si",
+          "cantidadcum": "10",
+          "empaque": "MUESTRA MEDICA: CAJA POR 10 TABLETAS EN BLISTER DE PVC TRANSPARENTE - ALUMINIO POR 10 TABLETAS C/U."
+        },
+        {
+          "cum": "20062635-62",
+          "estado": "Inactivo",
+          "muestra": "Si",
+          "cantidadcum": "20",
+          "empaque": "MUESTRA MEDICA: CAJA POR 20 TABLETAS EN BLISTER DE PVC TRANSPARENTE - ALUMINIO POR 10 TABLETAS C/U."
+        },
+        {
+          "cum": "20062635-63",
+          "estado": "Inactivo",
+          "muestra": "Si",
+          "cantidadcum": "30",
+          "empaque": "MUESTRA MEDICA: CAJA POR 30 TABLETAS EN BLISTER DE PVC TRANSPARENTE - ALUMINIO POR 10 TABLETAS C/U."
+        },
+        {
+          "cum": "20062635-64",
+          "estado": "Inactivo",
+          "muestra": "Si",
+          "cantidadcum": "40",
+          "empaque": "MUESTRA MEDICA: CAJA POR 40 TABLETAS EN BLISTER DE PVC TRANSPARENTE - ALUMINIO POR 10 TABLETAS C/U."
+        },
+        {
+          "cum": "20062635-65",
+          "estado": "Inactivo",
+          "muestra": "Si",
+          "cantidadcum": "50",
+          "empaque": "MUESTRA MEDICA: CAJA POR 50 TABLETAS EN BLISTER DE PVC TRANSPARENTE - ALUMINIO POR 10 TABLETAS C/U."
+        },
+        {
+          "cum": "20062635-66",
+          "estado": "Inactivo",
+          "muestra": "Si",
+          "cantidadcum": "60",
+          "empaque": "MUESTRA MEDICA: CAJA POR 60 TABLETAS EN BLISTER DE PVC TRANSPARENTE - ALUMINIO POR 10 TABLETAS C/U."
+        },
+        {
+          "cum": "20062635-67",
+          "estado": "Inactivo",
+          "muestra": "Si",
+          "cantidadcum": "7",
+          "empaque": "MUESTRA MEDICA: CAJA POR 7 TABLETAS EN BLISTER DE PVC TRANSPARENTE - ALUMINIO POR 7 TABLETAS C/U."
+        },
+        {
+          "cum": "20062635-68",
+          "estado": "Inactivo",
+          "muestra": "Si",
+          "cantidadcum": "14",
+          "empaque": "MUESTRA MEDICA: CAJA POR 14 TABLETAS EN BLISTER DE PVC TRANSPARENTE - ALUMINIO POR 7 TABLETAS C/U."
+        },
+        {
+          "cum": "20062635-69",
+          "estado": "Inactivo",
+          "muestra": "Si",
+          "cantidadcum": "21",
+          "empaque": "MUESTRA MEDICA: CAJA POR 21 TABLETAS EN BLISTER DE PVC TRANSPARENTE - ALUMINIO POR 7 TABLETAS C/U."
+        },
+        {
+          "cum": "20062635-70",
+          "estado": "Inactivo",
+          "muestra": "Si",
+          "cantidadcum": "28",
+          "empaque": "MUESTRA MEDICA: CAJA POR 28 TABLETAS EN BLISTER DE PVC TRANSPARENTE - ALUMINIO POR 7 TABLETAS C/U."
+        },
+        {
+          "cum": "20062635-71",
+          "estado": "Inactivo",
+          "muestra": "Si",
+          "cantidadcum": "252",
+          "empaque": "MUESTRA MEDICA: CAJA POR 252 TABLETAS EN BLISTER DE PVC TRANSPARENTE - ALUMINIO POR 7 TABLETAS C/U."
+        },
+        {
+          "cum": "20062635-72",
+          "estado": "Inactivo",
+          "muestra": "Si",
+          "cantidadcum": "14",
+          "empaque": "MUESTRA MEDICA: CAJA POR 14 TABLETAS EN BLISTER DE PVC TRANSPARENTE - ALUMINIO POR 14 TABLETAS C/U."
+        },
+        {
+          "cum": "20062635-73",
+          "estado": "Inactivo",
+          "muestra": "Si",
+          "cantidadcum": "28",
+          "empaque": "MUESTRA MEDICA: . CAJA POR 28 TABLETAS EN BLISTER DE PVC TRANSPARENTE - ALUMINIO POR 14 TABLETAS C/U."
+        },
+        {
+          "cum": "20062635-74",
+          "estado": "Inactivo",
+          "muestra": "Si",
+          "cantidadcum": "252",
+          "empaque": "MUESTRA MEDICA: . CAJA POR 252 TABLETAS EN BLISTER DE PVC TRANSPARENTE - ALUMINIO POR 14 TABLETAS C/U."
+        },
+        {
+          "cum": "20062635-75",
+          "estado": "Inactivo",
+          "muestra": "Si",
+          "cantidadcum": "21",
+          "empaque": "MUESTRA MEDICA: CAJA POR 21 TABLETAS EN BLISTER DE PVC TRANSPARENTE - ALUMINIO POR 21 TABLETAS C/U."
+        },
+        {
+          "cum": "20062635-76",
+          "estado": "Inactivo",
+          "muestra": "Si",
+          "cantidadcum": "252",
+          "empaque": "MUESTRA MEDICA: CAJA POR 252 TABLETAS EN BLISTER DE PVC TRANSPARENTE - ALUMINIO POR 21 TABLETAS C/U."
+        },
+        {
+          "cum": "20062635-77",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidadcum": "30",
+          "empaque": "CAJA POR 30 TABLETAS EN BLÍTER DE PVC TRANSPARENTE -SIN DATOALUMINIO POR 15 TABLETAS C/U"
+        },
+        {
+          "cum": "20062635-78",
+          "estado": "Activo",
+          "muestra": "Si",
+          "cantidadcum": "30",
+          "empaque": "MUESTRA MÉDICA: CAJA POR 30 TABLETAS EN BLÍSTER DE PVC TRANSPARENTE - ALUMINIO POR 15 TABLETAS CADA UNO."
+        },
+        {
+          "cum": "20062635-79",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidadcum": "30",
+          "empaque": "MUESTRA MÉDICA: CAJA POR 30 TABLETAS EN BLÍSTER DE PVC TRANSPARENTE - ALUMINIO POR 15 TABLETAS CADA UNO. YA EXISTE"
+        },
+        {
+          "cum": "20062635-80",
+          "estado": "Activo",
+          "muestra": "Si",
+          "cantidadcum": "15",
+          "empaque": "MUESTRA MÉDICA: CAJA POR 15 TABLETAS EN BLÍSTER DE PVC TRANSPARENTE - ALUMINIO POR 15 TABLETAS"
+        }
+      ],
+      "roles": [
+        [
+          "TECNOQUIMICAS S.A. (PLANTA JAMUNDI)",
+          "FABRICANTE"
+        ]
+      ],
+      "inserto_vigente_especifico_confirmado": false
+    },
+    {
+      "expediente": "20072968",
+      "producto": "HIDROCLOROTIAZIDA TABLETAS 25 MG",
+      "principio": "HIDROCLOROTIAZIDA",
+      "titular": "LABORATORIO PROFESIONAL FARMACEUTICO S.A.S. - LABORATORIOS LAPROFF S.A.S.",
+      "registro": "INVIMA 2020M-0015566-R1",
+      "estado_CUM": "Vigente",
+      "estado_listado_octubre": "Vigente",
+      "listado_pagina": 208,
+      "concentracion_mg_tableta": 25,
+      "via": "ORAL",
+      "cum": [
+        {
+          "cum": "20072968-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidadcum": "10",
+          "empaque": "CAJA X 10 TABLETAS. EN BLÍSTER PVC TRANSPARENTE/ALUMINIO POR 10 TABLETAS."
+        },
+        {
+          "cum": "20072968-2",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidadcum": "40",
+          "empaque": "CAJA X 40 TABLETAS. EN BLÍSTER PVC TRANSPARENTE/ALUMINIO POR 10 TABLETAS."
+        },
+        {
+          "cum": "20072968-3",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidadcum": "100",
+          "empaque": "CAJA X 100 TABLETAS. EN BLÍSTER PVC TRANSPARENTE/ALUMINIO POR 10 TABLETAS."
+        },
+        {
+          "cum": "20072968-4",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidadcum": "400",
+          "empaque": "CAJA X 400 TABLETAS. EN BLÍSTER PVC TRANSPARENTE/ALUMINIO POR 10 TABLETAS."
+        },
+        {
+          "cum": "20072968-5",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidadcum": "30",
+          "empaque": "CAJA X 30 TABLETAS. EN BLÍSTER PVC TRANSPARENTE/ALUMINIO POR 30 TABLETAS (PRESENTACIÓN MINIPACK)."
+        },
+        {
+          "cum": "20072968-6",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidadcum": "300",
+          "empaque": "CAJA X 300 TABLETAS. EN BLÍSTER PVC TRANSPARENTE/ALUMINIO POR 30 TABLETAS (PRESENTACIÓN MINIPACK)."
+        },
+        {
+          "cum": "20072968-7",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidadcum": "300",
+          "empaque": "CAJA X 300 TABLETAS. EN BLÍSTER PVC TRANSPARENTE/ALUMINIO POR 30 TABLETAS. CADA BLÍSTER CON FUNDA DE CARTÓN CON EL MISMO DISEÑO DE LA CAJA (PRESENTACIÓN POCKET)"
+        },
+        {
+          "cum": "20072968-8",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidadcum": "300",
+          "empaque": "PRESENTACION USO INSTITUCIONAL:CAJA PLEGADIZA POR 300 TABLETAS MINIPACK.EN BLISTER PVC TRANSPARENTE/ALUMINIO POR 30 TABLETAS"
+        }
+      ],
+      "roles": [
+        [
+          "LABORATORIO PROFESIONAL FARMACEUTICO S.A.S. - LABORATORIOS LAPROFF S.A.S.",
+          "FABRICANTE"
+        ]
+      ],
+      "inserto_vigente_especifico_confirmado": false
+    },
+    {
+      "expediente": "212764",
+      "producto": "HIDROCLOROTIAZIDA TABLETAS 25 MG.",
+      "principio": "HIDROCLOROTIAZIDA",
+      "titular": "GENFAR S.A.",
+      "registro": "INVIMA 2022M-012410-R2",
+      "estado_CUM": "Vigente",
+      "estado_listado_octubre": "Vigente",
+      "listado_pagina": 35,
+      "concentracion_mg_tableta": 25,
+      "via": "ORAL",
+      "cum": [
+        {
+          "cum": "212764-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidadcum": "10",
+          "empaque": "CAJA POR 10 TABLETAS EN BLISTER DE PVC TRANSPARENTE/ALUMINIO"
+        },
+        {
+          "cum": "212764-2",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidadcum": "30",
+          "empaque": "CAJA POR 30 TABLETAS EN BLISTER DE PVC TRANSPARENTE/ALUMINIO POR 10 TABLETAS CADA UNO"
+        },
+        {
+          "cum": "212764-3",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidadcum": "50",
+          "empaque": "CAJA POR 50 TABLETAS EN BLISTER DE PVC TRANSPARENTE/ALUMINIO POR 10 TABLETAS CADA UNO"
+        },
+        {
+          "cum": "212764-4",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidadcum": "100",
+          "empaque": "CAJA POR 100 TABLETAS EN BLISTER DE PVC TRANSPARENTE/ALUMINIO POR 10 TABLETAS CADA UNO"
+        },
+        {
+          "cum": "212764-5",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidadcum": "200",
+          "empaque": "CAJA POR 200 TABLETAS EN BLISTER DE PVC TRANSPARENTE/ALUMINIO POR 10 TABLETAS CADA UNO"
+        },
+        {
+          "cum": "212764-6",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidadcum": "300",
+          "empaque": "CAJA POR 300 TABLETAS EN BLISTER DE PVC TRANSPARENTE/ALUMINIO POR 10 TABLETAS CADA UNO"
+        },
+        {
+          "cum": "212764-7",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidadcum": "500",
+          "empaque": "CAJA POR 500 TABLETAS EN BLISTER DE PVC TRANSPARENTE/ALUMINIO POR 10 TABLETAS CADA UNO"
+        },
+        {
+          "cum": "212764-8",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidadcum": "600",
+          "empaque": "CAJA POR 600 TABLETAS EN BLISTER DE PVC TRANSPARENTE/ALUMINIO POR 10 TABLETAS CADA UNO"
+        },
+        {
+          "cum": "212764-9",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidadcum": "900",
+          "empaque": "CAJA POR 900 TABLETAS EN BLISTER DE PVC TRANSPARENTE/ALUMINIO POR 10 TABLETAS CADA UNO"
+        },
+        {
+          "cum": "212764-10",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidadcum": "300",
+          "empaque": "CAJA POR 300 TABLETAS EN BLISTER DE PVC TRANSPARENTE/ALUMINIO POR 30 TABLETAS CADA UNO"
+        }
+      ],
+      "roles": [
+        [
+          "FAREVA VILLA RICA S.A.S.",
+          "FABRICANTE"
+        ]
+      ],
+      "inserto_vigente_especifico_confirmado": false
+    },
+    {
+      "expediente": "34162",
+      "producto": "HIDROCLOROTIAZIDA 25 MG",
+      "principio": "HIDROCLOROTIAZIDA",
+      "titular": "TECNOQUIMICAS S.A.",
+      "registro": "INVIMA 2022M-001733-R4",
+      "estado_CUM": "Vigente",
+      "estado_listado_octubre": "Vigente",
+      "listado_pagina": 11,
+      "concentracion_mg_tableta": 25,
+      "via": "ORAL",
+      "cum": [
+        {
+          "cum": "34162-1",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidadcum": "252",
+          "empaque": "CAJA POR 252 TABLETAS EN BLISTER POR 21 TABLETAS CADA UNO."
+        },
+        {
+          "cum": "34162-2",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidadcum": "30",
+          "empaque": "CAJA POR 30 TABLETAS EN BLISTER PVC/ALUMINIO POR 10 TABLETAS CADA UNO."
+        },
+        {
+          "cum": "34162-3",
+          "estado": "Inactivo",
+          "muestra": "Si",
+          "cantidadcum": "30",
+          "empaque": "MUESTRA MEDICA: CAJA POR 30 TABLETAS EN BLISTER PVC/ALU POR 10 TABLETAS C/U"
+        },
+        {
+          "cum": "34162-4",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidadcum": "100",
+          "empaque": "CAJA POR 100 TABLETAS EN BLISTERSIN DATOPVC / ALUMINIO POR 10 TABLETAS CADA UNO"
+        },
+        {
+          "cum": "34162-5",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidadcum": "200",
+          "empaque": "CAJA POR 200 TABLETAS EN BLISTERSIN DATOPVC / ALUMINIO POR 10 TABLETAS CADA UNO"
+        },
+        {
+          "cum": "34162-6",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidadcum": "300",
+          "empaque": "CAJA POR 300 TABLETAS EN BLISTERSIN DATOPVC / ALUMINIO POR 10 TABLETAS CADA UNO"
+        },
+        {
+          "cum": "34162-7",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidadcum": "300",
+          "empaque": "CAJAX 300 TABLETAS EN BLISTER PVC/ALUMINIO POR 30 TABLETAS CADA UNO PRESENTACION COMERCIAL"
+        },
+        {
+          "cum": "34162-8",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidadcum": "150",
+          "empaque": "CAJAX 150 TABLETAS EN BLISTER PVC / ALUMINIO POR 30 TABLETAS CADA UNO PRESENTACION COMERCIAL"
+        },
+        {
+          "cum": "34162-9",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidadcum": "300",
+          "empaque": "INSTITUCIONAL 1 CAJA X 300 TABLETAS EN BLISTER PVC/ALUMINIO POR 30 TABLETAS CADA UNO PRESENTACION INSTITUCIONAL"
+        },
+        {
+          "cum": "34162-10",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidadcum": "300",
+          "empaque": "2 CAJAS X 300 TABLETAS EN BLISTER PVC/ALUMINIO POR 30 TABLETAS CADA UNO"
+        },
+        {
+          "cum": "34162-11",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidadcum": "300",
+          "empaque": "3 CAJA X 300 TABLETAS EN BLISTER PVC/ALUMINIO POR 10 TABLETAS CADA UNO"
+        },
+        {
+          "cum": "34162-12",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidadcum": "300",
+          "empaque": "4 CAJA X 300 TABLETAS EN BLISTER PVC/ALUMINIO POR 10 TABLETAS CADA UNO"
+        },
+        {
+          "cum": "34162-13",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidadcum": "150",
+          "empaque": "CAJA X 150 TABLETAS EN BLISTER PVC/ALUMINIO POR 30 TABLETAS CADA UNO"
+        },
+        {
+          "cum": "34162-14",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidadcum": "150",
+          "empaque": "CAJA X 150 TABLETAS EN BLISTER PVC/ALUMINIO POR 10 TABLETAS CADA UNO"
+        },
+        {
+          "cum": "34162-15",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidadcum": "30",
+          "empaque": "CAJA POR 30 TABLETAS EN BLISTER PVC / ALUMINIO POR 30 TABLETAS CADA UNO"
+        },
+        {
+          "cum": "34162-16",
+          "estado": "Activo",
+          "muestra": "Si",
+          "cantidadcum": "30",
+          "empaque": "MUESTRA MÉDICA: CAJA POR 30 TABLETAS EN BLISTER PVC / ALUMINIO POR 30 TABLETAS CADA UNO"
+        },
+        {
+          "cum": "34162-17",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidadcum": "30",
+          "empaque": "CAJA POR 30 TABLETAS EN BLÍSTER PVC/ALUMINIO POR 15 TABLETAS CADA UNO"
+        }
+      ],
+      "roles": [
+        [
+          "TECNOQUIMICAS S.A. PLANTA JAMUNDI",
+          "FABRICANTE"
+        ]
+      ],
+      "inserto_vigente_especifico_confirmado": false
+    },
+    {
+      "expediente": "52468",
+      "producto": "HIDROCLOROTIAZIDA TABLETAS 25 MG",
+      "principio": "HIDROCLOROTIAZIDA",
+      "titular": "LABORATORIOS LA SANTÉ S.A.",
+      "registro": "INVIMA 2022M-001773-R3",
+      "estado_CUM": "Vigente",
+      "estado_listado_octubre": "Vigente",
+      "listado_pagina": 26,
+      "concentracion_mg_tableta": 25,
+      "via": "ORAL",
+      "cum": [
+        {
+          "cum": "52468-1",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidadcum": "250",
+          "empaque": "CAJA X 250 TABLETAS EN BLISTER PVC ALUMINIO EMPAQUE HOSPITALARIO. ENVASES PRIMARIOS YSECUNDARIOS CON LA LEYENDA MEDICAMENTO ESEN"
+        },
+        {
+          "cum": "52468-2",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidadcum": "30",
+          "empaque": "CAJA X 30 TABLETAS EN BLISTER PVC/ALUMINIO"
+        }
+      ],
+      "roles": [
+        [
+          "LABORATORIOS LA SANTÉ S.A.",
+          "FABRICANTE"
+        ]
+      ],
+      "inserto_vigente_especifico_confirmado": false
+    },
+    {
+      "expediente": "9813",
+      "producto": "HIDROCLOROTIAZIDA 25 MG TABLETAS",
+      "principio": "HIDROCLOROTIAZIDA",
+      "titular": "MEMPHIS PRODUCTS S.A.",
+      "registro": "INVIMA 2016M-002326-R2",
+      "estado_CUM": "Vigente",
+      "estado_listado_octubre": "Vigente",
+      "listado_pagina": 1,
+      "concentracion_mg_tableta": 25,
+      "via": "ORAL",
+      "cum": [
+        {
+          "cum": "9813-1",
+          "estado": "Activo",
+          "muestra": "Si",
+          "cantidadcum": "6",
+          "empaque": "MUESTRA MÉDICA: CAJA POR 6 TABLETAS EN BLISTER PVC TRANSPARENTE / ALUMINIO POR 6 TABLETAS."
+        },
+        {
+          "cum": "9813-2",
+          "estado": "Activo",
+          "muestra": "Si",
+          "cantidadcum": "10",
+          "empaque": "MUESTRA MÉDICA: CAJA POR 10 TABLETAS EN BLISTER PVC TRANSPARENTE / ALUMINIO POR 10 TABLETAS."
+        },
+        {
+          "cum": "9813-3",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidadcum": "10",
+          "empaque": "CAJA POR 10 TABLETAS EN BLISTER PVC TRANSPARENTE / ALUMINIO POR 10 TABLETAS."
+        },
+        {
+          "cum": "9813-4",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidadcum": "20",
+          "empaque": "CAJA POR 20 TABLETAS EN BLISTER PVC TRANSPARENTE / ALUMINIO POR 10 TABLETAS."
+        },
+        {
+          "cum": "9813-5",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidadcum": "30",
+          "empaque": "CAJA POR 30 TABLETAS EN BLISTER PVC TRANSPARENTE / ALUMINIO POR 10 TABLETAS."
+        },
+        {
+          "cum": "9813-6",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidadcum": "50",
+          "empaque": "CAJA POR 50 TABLETAS EN BLISTER PVC TRANSPARENTE / ALUMINIO POR 10 TABLETAS."
+        },
+        {
+          "cum": "9813-7",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidadcum": "60",
+          "empaque": "CAJA POR 60 TABLETAS EN BLISTER PVC TRANSPARENTE / ALUMINIO POR 10 TABLETAS."
+        },
+        {
+          "cum": "9813-8",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidadcum": "100",
+          "empaque": "CAJA POR 100 TABLETAS EN BLISTER PVC TRANSPARENTE / ALUMINIO POR 10 TABLETAS."
+        },
+        {
+          "cum": "9813-9",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidadcum": "200",
+          "empaque": "CAJA POR 200 TABLETAS EN BLISTER PVC TRANSPARENTE / ALUMINIO POR 10 TABLETAS."
+        },
+        {
+          "cum": "9813-10",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidadcum": "250",
+          "empaque": "CAJA POR 250 TABLETAS EN BLISTER PVC TRANSPARENTE / ALUMINIO POR 10 TABLETAS."
+        }
+      ],
+      "roles": [
+        [
+          "COLOMPACK S.A.",
+          "FABRICANTE"
+        ]
+      ],
+      "inserto_vigente_especifico_confirmado": false
+    }
+  ],
+  "expediente_sin_CUM": {
+    "expediente": "19973358",
+    "producto": "VICLEAR",
+    "registro": "2023M-0007696-R1",
+    "titular": "COLMED LTDA",
+    "estado_listado_octubre": "Vigente",
+    "pagina": 102,
+    "fuente_presentacion": "Acta 22 de 2021 SEM 3.1.13.1, acetazolamida 250 mg tableta",
+    "estado_CUM": "sin filas en consulta exacta; no inferir cancelación/stock"
+  },
+  "exclusiones": {
+    "HCTZ_combinaciones_filas": 1700,
+    "HCTZ_combinaciones_expedientes": 89,
+    "productos_revisados_en_lista_por_nombre": [
+      "20002094",
+      "20049191",
+      "20252249",
+      "20261194",
+      "20261238",
+      "20112732",
+      "20157466",
+      "20157467"
+    ],
+    "resultado": "Componentes asociados en CUM o listado oficial, no producto monocomponente; no usar para descongestión aislada"
+  },
+  "suministro_detalle": {
+    "HCTZ_12_5_25": {
+      "pagina": 80,
+      "fila": 169,
+      "estado": "No desabastecido",
+      "ultima_fecha": "2026-08-31",
+      "ATC_publicado": "N02AA03",
+      "observacion": "incorrecto para HCTZ, CUM C03AA03"
+    },
+    "HCTZ_50": {
+      "pagina": 91,
+      "fila": 71,
+      "estado": "No comercializado",
+      "ultima_fecha": "2026-10-30",
+      "ATC_publicado": "N02AA03"
+    },
+    "acetazolamida": "Sin coincidencias por nombre en suministro 30/11 ni MVND 12/11; no prueba ausencia definitiva de IV o de importación excepcional"
+  },
+  "control": {
+    "filas_expandidas": 141,
+    "expedientes_con_CUM": 9,
+    "cum_unicos": 135,
+    "activos": 42,
+    "inactivos": 93,
+    "muestras_activas": 9,
+    "activos_no_muestra": 33,
+    "registros_concordantes": 8,
+    "discrepancias_registro": 1,
+    "insertos_vigentes_confirmados": 0,
+    "ejemplos_aritmeticos": "25 mg tableta: 25/50/100 mg = 1/2/4; 12,5: 2/4/8; no dosis ni permiso de administración. Acetazolamida oral no intercambiable con IV."
+  }
+}
