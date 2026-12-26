@@ -37,8 +37,13 @@ const fixture={
  });
  await new Promise(r=>server.listen(0,'127.0.0.1',r));
  const url='http://127.0.0.1:'+server.address().port+'/app/';
- const browser=await chromium.launch({executablePath:process.env.CHROME_HEADLESS_SHELL,args:['--no-sandbox']});
+ let browser;
  try{
+  const executablePath=process.env.CHROME_HEADLESS_SHELL;
+  const channel=process.env.APP_MEDICA_BROWSER_CHANNEL;
+  if(channel&&executablePath)throw new Error('Choose APP_MEDICA_BROWSER_CHANNEL or CHROME_HEADLESS_SHELL, not both.');
+  if(channel&&!['chrome','msedge'].includes(channel))throw new Error('APP_MEDICA_BROWSER_CHANNEL must be chrome or msedge.');
+  browser=await chromium.launch({chromiumSandbox:true,...(channel?{channel}:executablePath?{executablePath}:{})});
   const key='app-medica-copia-educativa-v1';
   const termCases=[
     ['ACV',['Déficit neurológico agudo']],
@@ -335,5 +340,8 @@ const fixture={
   assert.equal(await past.p.locator('#clinicalApp').isVisible(),false);
   await past.ctx.close();
   console.log('PASS: instalación, actualización atómica y fallo de precarga; catálogo opt-in y siglas tras recargar sin red; aislamiento de cuenta y admin; reconexión, cierre, roles y caducidad.');
- }finally{await browser.close();await new Promise(r=>server.close(r));}
+ }finally{
+  try{if(browser)await browser.close();}
+  finally{await new Promise((resolve,reject)=>server.close(error=>error?reject(error):resolve()));}
+ }
 })().catch(error=>{console.error(error);process.exitCode=1;});
