@@ -1,0 +1,1001 @@
+{
+  "fecha_consulta": "2026-12-26",
+  "estado": "Identidad regulatoria nominal, propuesta documental; no aprobado para prescribir",
+  "base": "cdc8f1b736d5774619b144455ee27d2dceb74c44",
+  "fuente_cum": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+  "consulta_inicial": "atc='C02DB02' or atc='C08CA05' or upper(producto) like '%HIDRALAZ%' or upper(principioactivo) like '%HIDRALAZ%' or upper(producto) like '%NIFEDIP%' or upper(principioactivo) like '%NIFEDIP%'",
+  "consulta_exacta": "expediente in ('19938609','19938610','20061399','20025310','20019956','20222399','20217730') or upper(producto) like '%NIFE-PAR%' or upper(producto) like '%HIDRALACK%'",
+  "filas": 122,
+  "cum_unicos": 107,
+  "activos_nominales": 102,
+  "inactivos": 5,
+  "activos_muestra_campo": 27,
+  "activos_muestra_conflicto_descripcion": 3,
+  "expedientes_con_cum": 5,
+  "productos_nifedipino_prolongado": [
+    {
+      "expediente": "19938609",
+      "producto": "CARDIOSOL® 30 MG",
+      "titular": "PROCAPS S.A.",
+      "registrosanitario": "INVIMA 2014M-0003001-R1",
+      "principioactivo": "NIFEDIPINA",
+      "cantidad": "30",
+      "unidadmedida": "mg",
+      "viaadministracion": "ORAL",
+      "unidadreferencia": "TABLETA RECUBIERTA DE LIBERACION CONTROLADA POR SISTEMA OSMOTICO DE LIBERACION",
+      "formafarmaceutica": "TABLETA DE LIBERACION PROLONGADA",
+      "atc": "C08CA05",
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=67",
+      "forma_para_crisis_3280_acog": false,
+      "inserto_colombia_verificado": false,
+      "stock_confirmado": false,
+      "cum": [
+        {
+          "consecutivocum": "1",
+          "cantidadcum": "8",
+          "descripcioncomercial": "CAJA X 8 TABLETAS DE LIBERACIÓN CONTROLADA POR SISTEMA OSMÓTICO DE LIBERACIÓN (SOL). EN BLÍSTER ALUMINIO / ALUMINIO POR 8 TABLETAS.",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "discordancia_muestra": false
+        },
+        {
+          "consecutivocum": "2",
+          "cantidadcum": "16",
+          "descripcioncomercial": "CAJA X 16 TABLETAS DE LIBERACIÓN CONTROLADA POR SISTEMA OSMÓTICO DE LIBERACIÓN (SOL). EN BLÍSTER ALUMINIO / ALUMINIO POR 8 TABLETAS CADA UNO.",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "discordancia_muestra": false
+        },
+        {
+          "consecutivocum": "3",
+          "cantidadcum": "20",
+          "descripcioncomercial": "CAJA X 20 TABLETAS DE LIBERACIÓN CONTROLADA POR SISTEMA OSMÓTICO DE LIBERACIÓN (SOL). EN BLÍSTER ALUMINIO / ALUMINIO POR 10 TABLETAS CADA UNO.",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "discordancia_muestra": false
+        },
+        {
+          "consecutivocum": "4",
+          "cantidadcum": "4",
+          "descripcioncomercial": "MUESTRA MÉDICA: CAJA X 4 TABLETAS DE LIBERACIÓN CONTROLADA POR SISTEMA OSMÓTICO DE LIBERACIÓN (SOL). EN BLÍSTER ALUMINIO / ALUMINIO POR 4 TABLETAS.",
+          "estadocum": "Activo",
+          "muestramedica": "Si",
+          "discordancia_muestra": false
+        },
+        {
+          "consecutivocum": "5",
+          "cantidadcum": "4",
+          "descripcioncomercial": "CAJA X 4 TABLETAS DE LIBERACIÓN CONTROLADA POR SISTEMA OSMÓTICO DE LIBERACIÓN (SOL). EN BLÍSTER ALUMINIO / ALUMINIO POR 4 TABLETAS.",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "discordancia_muestra": false
+        },
+        {
+          "consecutivocum": "6",
+          "cantidadcum": "10",
+          "descripcioncomercial": "CAJA X 10 TABLETAS DE LIBERACIÓN CONTROLADA POR SISTEMA OSMÓTICO DE LIBERACIÓN (SOL). EN BLÍSTER ALUMINIO / ALUMINIO POR 10 TABLETAS CADA UNO.",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "discordancia_muestra": false
+        },
+        {
+          "consecutivocum": "7",
+          "cantidadcum": "2",
+          "descripcioncomercial": "MUESTRA MÉDICA: CAJA X 2 TABLETAS DE LIBERACIÓN CONTROLADA POR SISTEMA OSMÓTICO DE LIBERACIÓN (SOL). EN BLÍSTER ALUMINIO / ALUMINIO POR 4 TABLETAS.",
+          "estadocum": "Activo",
+          "muestramedica": "Si",
+          "discordancia_muestra": false
+        },
+        {
+          "consecutivocum": "8",
+          "cantidadcum": "30",
+          "descripcioncomercial": "CAJA X 30 TABLETAS DE LIBERACIÓN CONTROLADA POR SISTEMA OSMÓTICO DE LIBERACIÓN (SOL). EN BLÍSTER ALUMINIO / ALUMINIO POR 10 TABLETAS CADA UNO.",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "discordancia_muestra": false
+        }
+      ]
+    },
+    {
+      "expediente": "19938610",
+      "producto": "CARDIOSOL® 60 MG",
+      "titular": "PROCAPS S.A.",
+      "registrosanitario": "INVIMA 2016M-0002995-R1",
+      "principioactivo": "NIFEDIPINA",
+      "cantidad": "60",
+      "unidadmedida": "mg",
+      "viaadministracion": "ORAL",
+      "unidadreferencia": "TABLETA RECUBIERTA DE LIBERACIÓN CONTROLADA POR SISTEMA OSMOTICO DE LIBERACIÓN",
+      "formafarmaceutica": "TABLETA DE LIBERACION PROLONGADA",
+      "atc": "C08CA05",
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=67",
+      "forma_para_crisis_3280_acog": false,
+      "inserto_colombia_verificado": false,
+      "stock_confirmado": false,
+      "cum": [
+        {
+          "consecutivocum": "1",
+          "cantidadcum": "8",
+          "descripcioncomercial": "CAJA X 8 TABLETAS RECUBIERTAS DE LIBERACIÓN CONTROLADA POR SISTEMA OSMÓTICO DE LIBERACIÓN (SOL). EN BLÍSTER ALUMINIO/ALUMINIO POR 8 TABLETAS RECUBIERTAS (SOL).",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "discordancia_muestra": false
+        },
+        {
+          "consecutivocum": "2",
+          "cantidadcum": "16",
+          "descripcioncomercial": "CAJA X 16 TABLETAS RECUBIERTAS DE LIBERACIÓN CONTROLADA POR SISTEMA OSMÓTICO DE LIBERACIÓN (SOL). EN BLÍSTER ALUMINIO/ALUMINIO POR 8 TABLETAS RECUBIERTAS (SOL).",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "discordancia_muestra": false
+        },
+        {
+          "consecutivocum": "3",
+          "cantidadcum": "20",
+          "descripcioncomercial": "CAJA X 20 TABLETAS RECUBIERTAS DE LIBERACIÓN CONTROLADA POR SISTEMA OSMÓTICO DE LIBERACIÓN (SOL). EN BLÍSTER ALUMINIO/ALUMINIO POR 10 TABLETAS RECUBIERTAS (SOL).",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "discordancia_muestra": false
+        },
+        {
+          "consecutivocum": "4",
+          "cantidadcum": "4",
+          "descripcioncomercial": "MUESTRA MÉDICA: CAJA X 4 TABLETAS RECUBIERTAS DE LIBERACIÓN CONTROLADA POR SISTEMA OSMÓTICO DE LIBERACIÓN (SOL). EN BLÍSTER ALUMINIO/ALUMINIO POR 4 TABLETAS RECUBIERTAS (SOL).",
+          "estadocum": "Activo",
+          "muestramedica": "Si",
+          "discordancia_muestra": false
+        },
+        {
+          "consecutivocum": "5",
+          "cantidadcum": "10",
+          "descripcioncomercial": "CAJA X 10 TABLETAS RECUBIERTAS DE LIBERACIÓN CONTROLADA POR SISTEMA OSMÓTICO DE LIBERACIÓN (SOL). EN BLÍSTER ALUMINIO/ALUMINIO POR 10 TABLETAS RECUBIERTAS (SOL).",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "discordancia_muestra": false
+        },
+        {
+          "consecutivocum": "6",
+          "cantidadcum": "2",
+          "descripcioncomercial": "MUESTRA MÉDICA: CAJA X 2 TABLETAS RECUBIERTAS DE LIBERACIÓN CONTROLADA POR SISTEMA OSMÓTICO DE LIBERACIÓN (SOL). EN BLÍSTER ALUMINIO/ALUMINIO POR 2 TABLETAS RECUBIERTAS (SOL).",
+          "estadocum": "Activo",
+          "muestramedica": "Si",
+          "discordancia_muestra": false
+        },
+        {
+          "consecutivocum": "7",
+          "cantidadcum": "30",
+          "descripcioncomercial": "-CAJA POR 30 TABLETAS RECUBIERTAS DE LIBERACIÓN CONTROLADA POR SISTEMA OSMOTICO DE LIBERACIÓN (SOL) EN BLÍSTER DE ALUMINIO / ALUMINIO POR 10 TABLETAS RECUBIERTAS (SOL).",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "discordancia_muestra": false
+        }
+      ]
+    },
+    {
+      "expediente": "20019956",
+      "producto": "NIFEDIPINO 30 MG CAPSULAS",
+      "titular": "LABORATORIOS RICHMOND COLOMBIA S.A.S.",
+      "registrosanitario": "INVIMA 2016M-0011260-R1",
+      "principioactivo": "NIFEDIPINO",
+      "cantidad": "30",
+      "unidadmedida": "mg",
+      "viaadministracion": "ORAL",
+      "unidadreferencia": "CAPSULA",
+      "formafarmaceutica": "CAPSULA DE LIBERACION PROLONGADA",
+      "atc": "C08CA05",
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=156",
+      "forma_para_crisis_3280_acog": false,
+      "inserto_colombia_verificado": false,
+      "stock_confirmado": false,
+      "cum": [
+        {
+          "consecutivocum": "1",
+          "cantidadcum": "10",
+          "descripcioncomercial": "CAJA POR 10 CAPSULAS EN BLISTER PVDC AMBAR/ALUMINIO.",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "discordancia_muestra": false
+        },
+        {
+          "consecutivocum": "2",
+          "cantidadcum": "20",
+          "descripcioncomercial": "CAJA POR 20 CAPSULAS EN BLISTER PVDC AMBAR/ALUMINIO.",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "discordancia_muestra": false
+        },
+        {
+          "consecutivocum": "3",
+          "cantidadcum": "100",
+          "descripcioncomercial": "CAJA POR 100 CAPSULAS EN BLISTER PVDC AMBAR/ALUMINIO.",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "discordancia_muestra": false
+        },
+        {
+          "consecutivocum": "4",
+          "cantidadcum": "300",
+          "descripcioncomercial": "CAJA POR 300 CAPSULAS EN BLISTER PVDC AMBAR/ALUMINIO.",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "discordancia_muestra": false
+        },
+        {
+          "consecutivocum": "5",
+          "cantidadcum": "700",
+          "descripcioncomercial": "CAJA POR 700 CAPSULAS EN BLISTER PVDC AMBAR/ALUMINIO.",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "discordancia_muestra": false
+        },
+        {
+          "consecutivocum": "6",
+          "cantidadcum": "20",
+          "descripcioncomercial": "CAJA POR 20 CAPSULAS CON MICROGRANULOS DE LIBERACIÓN PROLONGADA EN BLISTER PVDC ÁMBAR/ALUMINIO",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "discordancia_muestra": false
+        },
+        {
+          "consecutivocum": "7",
+          "cantidadcum": "300",
+          "descripcioncomercial": "CAJA POR 300 CAPSULAS CON MICROGRANULOS DE LIBERACIÓN PROLONGADA EN BLISTER PVDC ÁMBAR/ALUMINIO. PRESENTACION INSTITUCIONAL",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "discordancia_muestra": false
+        },
+        {
+          "consecutivocum": "8",
+          "cantidadcum": "300",
+          "descripcioncomercial": "CAJA X 300 CÁPSULAS EN BLÍSTER PVDC ÁMBAR / ALUMINIO",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "discordancia_muestra": false
+        },
+        {
+          "consecutivocum": "9",
+          "cantidadcum": "100",
+          "descripcioncomercial": "CAJA X 100 CÁPSULAS EN BLÍSTER PVDC ÁMBAR / ALUMINIO",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "discordancia_muestra": false
+        },
+        {
+          "consecutivocum": "10",
+          "cantidadcum": "30",
+          "descripcioncomercial": "CAJA POR 30 CAPSULAS EN BLÍSTER PVDC AMBAR/ALUMINIO",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "discordancia_muestra": false
+        }
+      ]
+    },
+    {
+      "expediente": "20025310",
+      "producto": "NIFEDIPINO 30 MG CAPSULAS DE LIBERACION CONTROLADA",
+      "titular": "NOVAMED S.A.S.",
+      "registrosanitario": "INVIMA 2023M-0012346-R2",
+      "principioactivo": "NIFEDIPINO",
+      "cantidad": "30",
+      "unidadmedida": "mg",
+      "viaadministracion": "ORAL",
+      "unidadreferencia": "CAPSULA DE LIBERACION CONTROLADA",
+      "formafarmaceutica": "CAPSULA DE LIBERACION PROLONGADA",
+      "atc": "C08CA05",
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=162",
+      "forma_para_crisis_3280_acog": false,
+      "inserto_colombia_verificado": false,
+      "stock_confirmado": false,
+      "cum": [
+        {
+          "consecutivocum": "2",
+          "cantidadcum": "300",
+          "descripcioncomercial": "-CAJA CON BLISTER PVDC TRANSPARENTE/ALUMINIO POR 300 CAPSULAS. EN BLISTER POR 10 CAPSULAS",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "discordancia_muestra": false
+        },
+        {
+          "consecutivocum": "3",
+          "cantidadcum": "600",
+          "descripcioncomercial": "CAJA CON BLISTER PVDC TRANSPARENTE/ALUMINIO POR 600 CAPSULAS. EN BLISTER POR 10 CAPSULAS",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "discordancia_muestra": false
+        },
+        {
+          "consecutivocum": "4",
+          "cantidadcum": "900",
+          "descripcioncomercial": "CAJA CON BLISTER PVDC TRANSPARENTE/ALUMINIO POR 900 CAPSULAS. EN BLISTER POR 10 CAPSULAS",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "discordancia_muestra": false
+        },
+        {
+          "consecutivocum": "5",
+          "cantidadcum": "300",
+          "descripcioncomercial": "CAJA POR 300 CÁPSULAS. EN BLISTER PVDC TRANSPARENTE / ALUMINIO. POR 15 CÁPSULAS CADA BLISTER.",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "discordancia_muestra": false
+        },
+        {
+          "consecutivocum": "6",
+          "cantidadcum": "600",
+          "descripcioncomercial": "CAJA POR 600SIN DATOCÁPSULAS. EN BLISTER PVDC TRANSPARENTE / ALUMINIO. POR 15 CÁPSULAS CADA BLISTER.",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "discordancia_muestra": false
+        },
+        {
+          "consecutivocum": "7",
+          "cantidadcum": "900",
+          "descripcioncomercial": "CAJA POR 900 CÁPSULAS. EN BLISTER PVDC TRANSPARENTE / ALUMINIO. POR 15 CÁPSULAS CADA BLISTER.",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "discordancia_muestra": false
+        },
+        {
+          "consecutivocum": "8",
+          "cantidadcum": "30",
+          "descripcioncomercial": "CAJA PLEGADIZA CON 2 BLISTER PVDC TRANSPARENTE /FOIL ALUMINIO POR 15 CAPSULAS DE LIBERACION CONTROLADA.",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "discordancia_muestra": false
+        },
+        {
+          "consecutivocum": "9",
+          "cantidadcum": "900",
+          "descripcioncomercial": "CAJA PLEGADIZA CON 90 BLISTER PVDC TRANSPARENTE /FOIL ALUMINIO POR 10 CAPSULAS DE LIBERACION CONTROLADA",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "discordancia_muestra": false
+        },
+        {
+          "consecutivocum": "10",
+          "cantidadcum": "300",
+          "descripcioncomercial": "CAJA PLEGADIZA CON 30SIN DATOBLISTER PVDC TRANSPARENTE /FOIL ALUMINIO POR 10 CAPSULAS DE LIBERACION CONTROLADA",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "discordancia_muestra": false
+        },
+        {
+          "consecutivocum": "11",
+          "cantidadcum": "500",
+          "descripcioncomercial": "CAJA PLEGADIZA CONSIN DATO50 BLISTER PVDC TRANSPARENTE /FOIL ALUMINIO POR 10 CAPSULAS DE LIBERACION CONTROLADA",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "discordancia_muestra": false
+        },
+        {
+          "consecutivocum": "12",
+          "cantidadcum": "600",
+          "descripcioncomercial": "NCAJA PLEGADIZA CON 60SIN DATOBLISTER PVDC TRANSPARENTE /FOIL ALUMINIO POR 10 CAPSULAS DE LIBERACION CONTROLADA",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "discordancia_muestra": false
+        },
+        {
+          "consecutivocum": "13",
+          "cantidadcum": "900",
+          "descripcioncomercial": "CAJA PLEGADIZA CON 90SIN DATOBLISTER PVDC TRANSPARENTE /FOIL ALUMINIO POR 10 CAPSULAS DE LIBERACION CONTROLADA",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "discordancia_muestra": false
+        },
+        {
+          "consecutivocum": "14",
+          "cantidadcum": "15",
+          "descripcioncomercial": "CAJA PLEGADIZA CON 1SIN DATO BLISTER PVDC TRANSPERANTE /FOIL ALUMINIO POR 15 CAPSULAS DE LIBERACION CONTROLADA",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "discordancia_muestra": false
+        },
+        {
+          "consecutivocum": "15",
+          "cantidadcum": "30",
+          "descripcioncomercial": "CAJA PLEGADIZA CONSIN DATO2SIN DATOBLISTER PVDC TRANSPERANTE /FOIL ALUMINIO POR 15 CAPSULAS DE LIBERACION CONTROLADA",
+          "estadocum": "Activo",
+          "muestramedica": "Si",
+          "discordancia_muestra": false
+        },
+        {
+          "consecutivocum": "16",
+          "cantidadcum": "3",
+          "descripcioncomercial": "MUESTRA MEDICA CAJA PLEGADIZA CON 1 BLISTER PVDC TRANSPARENTE /FOIL ALUMINIO POR 1 CAPSULAS DE LIBERACION CONTROLADA TRANSPARENTE/ALUMINIO.",
+          "estadocum": "Activo",
+          "muestramedica": "Si",
+          "discordancia_muestra": false
+        },
+        {
+          "consecutivocum": "17",
+          "cantidadcum": "2",
+          "descripcioncomercial": "MUESTRA MEDICA CAJA PLEGADIZA CON 1 BLISTER PVDC TRANSPARENTE /FOIL ALUMINIO POR 2 CAPSULAS DE LIBERACION CONTROLADA TRANSPARENTE/ALUMINIO.",
+          "estadocum": "Activo",
+          "muestramedica": "Si",
+          "discordancia_muestra": false
+        },
+        {
+          "consecutivocum": "18",
+          "cantidadcum": "3",
+          "descripcioncomercial": "MUESTRA MEDICA CAJA PLEGADIZA CON 1 BLISTER PVDC TRANSPARENTE /FOIL ALUMINIO POR 3 CAPSULAS DE LIBERACION CONTROLADA TRANSPARENTE/ALUMINIO.",
+          "estadocum": "Activo",
+          "muestramedica": "Si",
+          "discordancia_muestra": false
+        },
+        {
+          "consecutivocum": "19",
+          "cantidadcum": "10",
+          "descripcioncomercial": "MUESTRA MEDICA CAJA PLEGADIZA CON 1 BLISTER PVDC TRANSPARENTE /FOIL ALUMINIO POR 4 CAPSULAS DE LIBERACION CONTROLADA TRANSPARENTE/ALUMINIO.",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "discordancia_muestra": true
+        },
+        {
+          "consecutivocum": "20",
+          "cantidadcum": "5",
+          "descripcioncomercial": "MUESTRA MEDICA CAJA PLEGADIZA CON 1 BLISTER PVDC TRANSPARENTE /FOIL ALUMINIO POR 5 CAPSULAS DE LIBERACION CONTROLADA TRANSPARENTE/ALUMINIO.",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "discordancia_muestra": true
+        },
+        {
+          "consecutivocum": "22",
+          "cantidadcum": "300",
+          "descripcioncomercial": "USO INSTITUCIONAL: CAJA CON BLISTER PVDC TRANSPARENTE/ALUMINIO POR 300 CAPSULAS. EN BLISTER POR 15 CAPSULAS.",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "discordancia_muestra": false
+        },
+        {
+          "consecutivocum": "23",
+          "cantidadcum": "1",
+          "descripcioncomercial": "MUESTRA MÉDICA: ACERDIL - CAJA POR 1.CÁPSULAS. EN BLISTER PVDC TRANSPARENTE / FOIL ALUMINIO.",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "discordancia_muestra": true
+        },
+        {
+          "consecutivocum": "24",
+          "cantidadcum": "2",
+          "descripcioncomercial": "MUESTRA MÉDICA: ACERDIL - CAJA PORSIN DATO2 CÁPSULAS. EN BLISTER PVDC TRANSPARENTE / FOIL ALUMINIO.",
+          "estadocum": "Activo",
+          "muestramedica": "Si",
+          "discordancia_muestra": false
+        },
+        {
+          "consecutivocum": "25",
+          "cantidadcum": "3",
+          "descripcioncomercial": "MUESTRA MÉDICA: ACERDIL - CAJA POR 3 CÁPSULAS. EN BLISTER PVDC TRANSPARENTE / FOIL ALUMINIO.",
+          "estadocum": "Activo",
+          "muestramedica": "Si",
+          "discordancia_muestra": false
+        },
+        {
+          "consecutivocum": "26",
+          "cantidadcum": "4",
+          "descripcioncomercial": "MUESTRA MÉDICA: ACERDIL - CAJA PORSIN DATO4 CÁPSULAS. EN BLISTER PVDC TRANSPARENTE / FOIL ALUMINIO.",
+          "estadocum": "Activo",
+          "muestramedica": "Si",
+          "discordancia_muestra": false
+        },
+        {
+          "consecutivocum": "27",
+          "cantidadcum": "5",
+          "descripcioncomercial": "MUESTRA MÉDICA: ACERDIL - CAJA PORSIN DATO5 CÁPSULAS. EN BLISTER PVDC TRANSPARENTE / FOIL ALUMINIO.",
+          "estadocum": "Activo",
+          "muestramedica": "Si",
+          "discordancia_muestra": false
+        },
+        {
+          "consecutivocum": "28",
+          "cantidadcum": "5",
+          "descripcioncomercial": "NIFEDIPINO-MUESTRA MEDICA-CAJA CON BLISTER PVDC TRANSPARENTE POR 5 CAPSULAS",
+          "estadocum": "Activo",
+          "muestramedica": "Si",
+          "discordancia_muestra": false
+        },
+        {
+          "consecutivocum": "29",
+          "cantidadcum": "30",
+          "descripcioncomercial": "PRESENTACION COMERCIAL-CAJA PLEGADIZA CON 3 BLISTER PVDC TRANSPARENTE /FOIL ALUMINIO POR 10 CAPSULAS DE LIBERACION CONTROLADA.",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "discordancia_muestra": false
+        },
+        {
+          "consecutivocum": "30",
+          "cantidadcum": "300",
+          "descripcioncomercial": "PRESENTACION COMERCIAL-CAJA PLEGADIZA CON 30 BLISTER PVDC TRANSPARENTE /FOIL ALUMINIO POR 10 CAPSULAS DE LIBERACION CONTROLADA.",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "discordancia_muestra": false
+        },
+        {
+          "consecutivocum": "31",
+          "cantidadcum": "300",
+          "descripcioncomercial": "PRESENTACION COMERCIAL-CAJA PLEGADIZA CON 20 BLISTER PVDC TRANSPARENTE /FOIL ALUMINIO POR 15 CAPSULAS DE LIBERACION CONTROLADA.",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "discordancia_muestra": false
+        },
+        {
+          "consecutivocum": "32",
+          "cantidadcum": "500",
+          "descripcioncomercial": "PRESENTACION COMERCIAL-CAJA PLEGADIZA CON 50 BLISTER PVDC TRANSPARENTE /FOIL ALUMINIO POR 10 CAPSULAS DE LIBERACION CONTROLADA.",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "discordancia_muestra": false
+        },
+        {
+          "consecutivocum": "33",
+          "cantidadcum": "600",
+          "descripcioncomercial": "PRESENTACION COMERCIAL-CAJA PLEGADIZA CON 60 BLISTER PVDC TRANSPARENTE /FOIL ALUMINIO POR 10 CAPSULAS DE LIBERACION CONTROLADA.",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "discordancia_muestra": false
+        },
+        {
+          "consecutivocum": "34",
+          "cantidadcum": "600",
+          "descripcioncomercial": "PRESENTACION COMERCIAL CAJA PLEGADIZA CON 40 BLISTER PVDC TRANSPERENTE /FOIL ALUMINIO POR 15 CAPSULAS DE LIBERACION CONTROLADA.",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "discordancia_muestra": false
+        },
+        {
+          "consecutivocum": "35",
+          "cantidadcum": "900",
+          "descripcioncomercial": "PRESENTACION COMERCIAL-CAJA PLEGADIZA CON 90 BLISTER PVDC TRANSPARENTE /FOIL ALUMINIO POR 10 CAPSULAS DE LIBERACION CONTROLADA.",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "discordancia_muestra": false
+        },
+        {
+          "consecutivocum": "36",
+          "cantidadcum": "900",
+          "descripcioncomercial": "RESENTACION COMERCIAL CAJA PLEGADIZA CON 60 BLISTER PVDC TRANSPERENTE /FOIL ALUMINIO POR 15 CAPSULAS DE LIBERACION CONTROLADA.",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "discordancia_muestra": false
+        }
+      ]
+    },
+    {
+      "expediente": "20061399",
+      "producto": "BECLAZONE30 MG CÁPSULAS DE LIBERACIÓN CONTROLADA 12 HORAS",
+      "titular": "C.I. FARMACAPSULAS S.A.S.",
+      "registrosanitario": "INVIMA 2015M-0015659",
+      "principioactivo": "NIFEDIPINO",
+      "cantidad": "30",
+      "unidadmedida": "mg",
+      "viaadministracion": "ORAL",
+      "unidadreferencia": "CÁPSULA",
+      "formafarmaceutica": "CAPSULA DE LIBERACION PROLONGADA",
+      "atc": "C08CA05",
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=195",
+      "forma_para_crisis_3280_acog": false,
+      "inserto_colombia_verificado": false,
+      "stock_confirmado": false,
+      "cum": [
+        {
+          "consecutivocum": "1",
+          "cantidadcum": "10",
+          "descripcioncomercial": "BECLAZONE PRESENTACION COMERCIAL - CAJA CON BLISTER PVDC ÁMBAR/ALUMINIO POR 10 CÁPSULAS. EN BLISTER POR 10 CÁPSULAS",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "discordancia_muestra": false
+        },
+        {
+          "consecutivocum": "2",
+          "cantidadcum": "15",
+          "descripcioncomercial": "BECLAZONE PRESENTACION COMERCIAL - CAJA CON BLISTER PVDC ÁMBAR/ALUMINIO POR 15 CÁPSULAS. EN BLISTER POR 15 CÁPSULAS",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "discordancia_muestra": false
+        },
+        {
+          "consecutivocum": "3",
+          "cantidadcum": "20",
+          "descripcioncomercial": "BECLAZONE PRESENTACION COMERCIAL - CAJA CON BLISTER PVDC ÁMBAR/ALUMINIO POR 20 CÁPSULAS. EN BLISTER POR 10 CÁPSULAS C/U",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "discordancia_muestra": false
+        },
+        {
+          "consecutivocum": "4",
+          "cantidadcum": "30",
+          "descripcioncomercial": "BECLAZONE PRESENTACION COMERCIAL - CAJA CON BLISTER PVDC ÁMBAR/ALUMINIO POR 30 CÁPSULAS. EN BLISTER POR 10 CÁPSULAS C/U",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "discordancia_muestra": false
+        },
+        {
+          "consecutivocum": "5",
+          "cantidadcum": "30",
+          "descripcioncomercial": "BECLAZONE PRESENTACION COMERCIAL - CAJA CON BLISTER PVDC ÁMBAR/ALUMINIO POR 30 CÁPSULAS. EN BLISTER POR 15 CÁPSULAS C/U",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "discordancia_muestra": false
+        },
+        {
+          "consecutivocum": "6",
+          "cantidadcum": "1",
+          "descripcioncomercial": "BECLAZONE - MUESTRA MÉDICA - CAJA POR 1 CÁPSULA EN BLISTER PVDC ÁMBAR/ALUMINIO",
+          "estadocum": "Activo",
+          "muestramedica": "Si",
+          "discordancia_muestra": false
+        },
+        {
+          "consecutivocum": "7",
+          "cantidadcum": "2",
+          "descripcioncomercial": "BECLAZONE - MUESTRA MÉDICA - CAJA POR 2 CÁPSULAS EN BLISTER PVDC ÁMBAR/ALUMINIO",
+          "estadocum": "Activo",
+          "muestramedica": "Si",
+          "discordancia_muestra": false
+        },
+        {
+          "consecutivocum": "8",
+          "cantidadcum": "3",
+          "descripcioncomercial": "BECLAZONE - MUESTRA MÉDICA - CAJA POR 3 CÁPSULAS EN BLISTER PVDC ÁMBAR/ALUMINIO",
+          "estadocum": "Activo",
+          "muestramedica": "Si",
+          "discordancia_muestra": false
+        },
+        {
+          "consecutivocum": "9",
+          "cantidadcum": "4",
+          "descripcioncomercial": "BECLAZONE - MUESTRA MÉDICA - CAJA POR 4 CÁPSULAS EN BLISTER PVDC ÁMBAR/ALUMINIO",
+          "estadocum": "Activo",
+          "muestramedica": "Si",
+          "discordancia_muestra": false
+        },
+        {
+          "consecutivocum": "10",
+          "cantidadcum": "5",
+          "descripcioncomercial": "BECLAZONE - MUESTRA MÉDICA - CAJA POR 5 CÁPSULAS EN BLISTER PVDC ÁMBAR/ALUMINIO",
+          "estadocum": "Activo",
+          "muestramedica": "Si",
+          "discordancia_muestra": false
+        },
+        {
+          "consecutivocum": "11",
+          "cantidadcum": "1",
+          "descripcioncomercial": "BECLAZONE - MUESTRA MÉDICA - PORTABLISTER POR 1 CÁPSULA EN BLISTER PVDC ÁMBAR/ALUMINIO",
+          "estadocum": "Activo",
+          "muestramedica": "Si",
+          "discordancia_muestra": false
+        },
+        {
+          "consecutivocum": "12",
+          "cantidadcum": "2",
+          "descripcioncomercial": "BECLAZONE - MUESTRA MÉDICA - PORTABLISTER POR 2 CÁPSULAS EN BLISTER PVDC ÁMBAR/ALUMINIO",
+          "estadocum": "Activo",
+          "muestramedica": "Si",
+          "discordancia_muestra": false
+        },
+        {
+          "consecutivocum": "13",
+          "cantidadcum": "300",
+          "descripcioncomercial": "BECLAZONE - USO INSTITUCIONAL - CAJA POR 300 CÁPSULAS. EN BLISTER PVDC ÁMBAR/ALUMINIO POR 10 CÁPSULAS C/U",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "discordancia_muestra": false
+        },
+        {
+          "consecutivocum": "14",
+          "cantidadcum": "300",
+          "descripcioncomercial": "BECLAZONE - USO INSTITUCIONAL - CAJA POR 300 CÁPSULAS. EN BLISTER PVDC ÁMBAR/ALUMINIO POR 15 CÁPSULAS C/U",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "discordancia_muestra": false
+        },
+        {
+          "consecutivocum": "15",
+          "cantidadcum": "600",
+          "descripcioncomercial": "BECLAZONE - USO INSTITUCIONAL - CAJA POR 600 CÁPSULAS. EN BLISTER PVDC ÁMBAR/ALUMINIO POR 10 CÁPSULAS C/U",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "discordancia_muestra": false
+        },
+        {
+          "consecutivocum": "16",
+          "cantidadcum": "600",
+          "descripcioncomercial": "BECLAZONE - USO INSTITUCIONAL - CAJA POR 600 CÁPSULAS. EN BLISTER PVDC ÁMBAR/ALUMINIO POR 15 CÁPSULAS C/U",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "discordancia_muestra": false
+        },
+        {
+          "consecutivocum": "17",
+          "cantidadcum": "900",
+          "descripcioncomercial": "BECLAZONE - USO INSTITUCIONAL - CAJA POR 900 CÁPSULAS. EN BLISTER PVDC ÁMBAR/ALUMINIO POR 10 CÁPSULAS C/U",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "discordancia_muestra": false
+        },
+        {
+          "consecutivocum": "18",
+          "cantidadcum": "900",
+          "descripcioncomercial": "BECLAZONE - USO INSTITUCIONAL - CAJA POR 900 CÁPSULAS. EN BLISTER PVDC ÁMBAR/ALUMINIO POR 15 CÁPSULAS C/U",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "discordancia_muestra": false
+        },
+        {
+          "consecutivocum": "19",
+          "cantidadcum": "300",
+          "descripcioncomercial": "BECLAZONE - USO INSTITUCIONAL - PROHIBIDA SU VENTA - CAJA POR 300 CÁPSULAS. EN BLISTER PVDC ÁMBAR/ALUMINIO POR 10 CÁPSULAS C/U",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "discordancia_muestra": false
+        },
+        {
+          "consecutivocum": "20",
+          "cantidadcum": "300",
+          "descripcioncomercial": "BECLAZONE - USO INSTITUCIONAL - PROHIBIDA SU VENTA - CAJA POR 300 CÁPSULAS. EN BLISTER PVDC ÁMBAR/ALUMINIO POR 15 CÁPSULAS C/U",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "discordancia_muestra": false
+        },
+        {
+          "consecutivocum": "21",
+          "cantidadcum": "600",
+          "descripcioncomercial": "BECLAZONE- USO INSTITUCIONAL - PROHIBIDA SU VENTA - CAJA POR 600 CÁPSULAS. EN BLISTER PVDC ÁMBAR/ALUMINIO POR 10 CÁPSULAS C/U",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "discordancia_muestra": false
+        },
+        {
+          "consecutivocum": "22",
+          "cantidadcum": "600",
+          "descripcioncomercial": "BECLAZONE- USO INSTITUCIONAL - PROHIBIDA SU VENTA - CAJA POR 600 CÁPSULAS. EN BLISTER PVDC ÁMBAR/ALUMINIO POR 15 CÁPSULAS C/U",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "discordancia_muestra": false
+        },
+        {
+          "consecutivocum": "23",
+          "cantidadcum": "900",
+          "descripcioncomercial": "BECLAZONE- USO INSTITUCIONAL - PROHIBIDA SU VENTA - CAJA POR 900 CÁPSULAS. EN BLISTER PVDC ÁMBAR/ALUMINIO POR 10 CÁPSULAS C/U",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "discordancia_muestra": false
+        },
+        {
+          "consecutivocum": "24",
+          "cantidadcum": "900",
+          "descripcioncomercial": "BECLAZONE- USO INSTITUCIONAL - PROHIBIDA SU VENTA - CAJA POR 900 CÁPSULAS. EN BLISTER PVDC ÁMBAR/ALUMINIO POR 15 CÁPSULAS C/U",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "discordancia_muestra": false
+        },
+        {
+          "consecutivocum": "25",
+          "cantidadcum": "10",
+          "descripcioncomercial": "NIFEDIPINO PRESENTACION COMERCIAL - CAJA CON BLISTER PVDC ÁMBAR/ALUMINIO POR 10 CÁPSULAS. EN BLISTER POR 10 CÁPSULAS",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "discordancia_muestra": false
+        },
+        {
+          "consecutivocum": "26",
+          "cantidadcum": "15",
+          "descripcioncomercial": "NIFEDIPINO PRESENTACION COMERCIAL - CAJA CON BLISTER PVDC ÁMBAR/ALUMINIO POR 15 CÁPSULAS. EN BLISTER POR 15 CÁPSULAS",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "discordancia_muestra": false
+        },
+        {
+          "consecutivocum": "27",
+          "cantidadcum": "20",
+          "descripcioncomercial": "NIFEDIPINO PRESENTACION COMERCIAL - CAJA CON BLISTER PVDC ÁMBAR/ALUMINIO POR 20 CÁPSULAS. EN BLISTER POR 10 CÁPSULAS C/U",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "discordancia_muestra": false
+        },
+        {
+          "consecutivocum": "28",
+          "cantidadcum": "30",
+          "descripcioncomercial": "NIFEDIPINO PRESENTACION COMERCIAL - CAJA CON BLISTER PVDC ÁMBAR/ALUMINIO POR 30 CÁPSULAS. EN BLISTER POR 10 CÁPSULAS C/U",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "discordancia_muestra": false
+        },
+        {
+          "consecutivocum": "29",
+          "cantidadcum": "30",
+          "descripcioncomercial": "NIFEDIPINO PRESENTACION COMERCIAL - CAJA CON BLISTER PVDC ÁMBAR/ALUMINIO POR 30 CÁPSULAS. EN BLISTER POR 15 CÁPSULAS C/U",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "discordancia_muestra": false
+        },
+        {
+          "consecutivocum": "30",
+          "cantidadcum": "1",
+          "descripcioncomercial": "NIFEDIPINO - MUESTRA MÉDICA - CAJA POR 1 CÁPSULA EN BLISTER PVDC ÁMBAR/ALUMINIO",
+          "estadocum": "Activo",
+          "muestramedica": "Si",
+          "discordancia_muestra": false
+        },
+        {
+          "consecutivocum": "31",
+          "cantidadcum": "2",
+          "descripcioncomercial": "NIFEDIPINO - MUESTRA MÉDICA - CAJA POR 2 CÁPSULAS EN BLISTER PVDC ÁMBAR/ALUMINIO",
+          "estadocum": "Activo",
+          "muestramedica": "Si",
+          "discordancia_muestra": false
+        },
+        {
+          "consecutivocum": "32",
+          "cantidadcum": "3",
+          "descripcioncomercial": "NIFEDIPINO - MUESTRA MÉDICA - CAJA POR 3 CÁPSULAS EN BLISTER PVDC ÁMBAR/ALUMINIO",
+          "estadocum": "Activo",
+          "muestramedica": "Si",
+          "discordancia_muestra": false
+        },
+        {
+          "consecutivocum": "33",
+          "cantidadcum": "4",
+          "descripcioncomercial": "NIFEDIPINO - MUESTRA MÉDICA - CAJA POR 4 CÁPSULAS EN BLISTER PVDC ÁMBAR/ALUMINIO",
+          "estadocum": "Activo",
+          "muestramedica": "Si",
+          "discordancia_muestra": false
+        },
+        {
+          "consecutivocum": "34",
+          "cantidadcum": "5",
+          "descripcioncomercial": "NIFEDIPINO - MUESTRA MÉDICA - CAJA POR 5 CÁPSULAS EN BLISTER PVDC ÁMBAR/ALUMINIO",
+          "estadocum": "Activo",
+          "muestramedica": "Si",
+          "discordancia_muestra": false
+        },
+        {
+          "consecutivocum": "35",
+          "cantidadcum": "1",
+          "descripcioncomercial": "NIFEDIPINO - MUESTRA MÉDICA - PORTABLISTER POR 1 CÁPSULA EN BLISTER PVDC ÁMBAR/ALUMINIO",
+          "estadocum": "Activo",
+          "muestramedica": "Si",
+          "discordancia_muestra": false
+        },
+        {
+          "consecutivocum": "36",
+          "cantidadcum": "2",
+          "descripcioncomercial": "NIFEDIPINO - MUESTRA MÉDICA - PORTABLISTER POR 2 CÁPSULAS EN BLISTER PVDC ÁMBAR/ALUMINIO",
+          "estadocum": "Activo",
+          "muestramedica": "Si",
+          "discordancia_muestra": false
+        },
+        {
+          "consecutivocum": "37",
+          "cantidadcum": "300",
+          "descripcioncomercial": "NIFEDIPINO - USO INSTITUCIONAL - CAJA POR 300 CÁPSULAS. EN BLISTER PVDC ÁMBAR/ALUMINIO POR 10 CÁPSULAS C/U",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "discordancia_muestra": false
+        },
+        {
+          "consecutivocum": "38",
+          "cantidadcum": "300",
+          "descripcioncomercial": "NIFEDIPINO - USO INSTITUCIONAL - CAJA POR 300 CÁPSULAS. EN BLISTER PVDC ÁMBAR/ALUMINIO POR 15 CÁPSULAS C/U",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "discordancia_muestra": false
+        },
+        {
+          "consecutivocum": "39",
+          "cantidadcum": "600",
+          "descripcioncomercial": "NIFEDIPINO - USO INSTITUCIONAL - CAJA POR 600 CÁPSULAS. EN BLISTER PVDC ÁMBAR/ALUMINIO POR 10 CÁPSULAS C/U",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "discordancia_muestra": false
+        },
+        {
+          "consecutivocum": "40",
+          "cantidadcum": "600",
+          "descripcioncomercial": "NIFEDIPINO - USO INSTITUCIONAL - CAJA POR 600 CÁPSULAS. EN BLISTER PVDC ÁMBAR/ALUMINIO POR 15 CÁPSULAS C/U",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "discordancia_muestra": false
+        },
+        {
+          "consecutivocum": "41",
+          "cantidadcum": "900",
+          "descripcioncomercial": "NIFEDIPINO - USO INSTITUCIONAL - CAJA POR 900 CÁPSULAS. EN BLISTER PVDC ÁMBAR/ALUMINIO POR 10 CÁPSULAS C/U",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "discordancia_muestra": false
+        },
+        {
+          "consecutivocum": "42",
+          "cantidadcum": "900",
+          "descripcioncomercial": "NIFEDIPINO - USO INSTITUCIONAL - CAJA POR 900 CÁPSULAS. EN BLISTER PVDC ÁMBAR/ALUMINIO POR 15 CÁPSULAS C/U",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "discordancia_muestra": false
+        },
+        {
+          "consecutivocum": "43",
+          "cantidadcum": "300",
+          "descripcioncomercial": "NIFEDIPINO - USO INSTITUCIONAL - PROHIBIDA SU VENTA - CAJA POR 300 CÁPSULAS. EN BLISTER PVDC ÁMBAR/ALUMINIO POR 10 CÁPSULAS C/U",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "discordancia_muestra": false
+        },
+        {
+          "consecutivocum": "44",
+          "cantidadcum": "300",
+          "descripcioncomercial": "NIFEDIPINO - USO INSTITUCIONAL - PROHIBIDA SU VENTA - CAJA POR 300 CÁPSULAS. EN BLISTER PVDC ÁMBAR/ALUMINIO POR 15 CÁPSULAS C/U",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "discordancia_muestra": false
+        },
+        {
+          "consecutivocum": "45",
+          "cantidadcum": "600",
+          "descripcioncomercial": "NIFEDIPINO - USO INSTITUCIONAL - PROHIBIDA SU VENTA - CAJA POR 600 CÁPSULAS. EN BLISTER PVDC ÁMBAR/ALUMINIO POR 10 CÁPSULAS C/U",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "discordancia_muestra": false
+        },
+        {
+          "consecutivocum": "46",
+          "cantidadcum": "600",
+          "descripcioncomercial": "NIFEDIPINO - USO INSTITUCIONAL - PROHIBIDA SU VENTA - CAJA POR 600 CÁPSULAS. EN BLISTER PVDC ÁMBAR/ALUMINIO POR 15 CÁPSULAS C/U",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "discordancia_muestra": false
+        },
+        {
+          "consecutivocum": "47",
+          "cantidadcum": "900",
+          "descripcioncomercial": "NIFEDIPINO - USO INSTITUCIONAL - PROHIBIDA SU VENTA - CAJA POR 900 CÁPSULAS. EN BLISTER PVDC ÁMBAR/ALUMINIO POR 10 CÁPSULAS C/U",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "discordancia_muestra": false
+        },
+        {
+          "consecutivocum": "48",
+          "cantidadcum": "900",
+          "descripcioncomercial": "NIFEDIPINO - USO INSTITUCIONAL - PROHIBIDA SU VENTA - CAJA POR 900 CÁPSULAS. EN BLISTER PVDC ÁMBAR/ALUMINIO POR 15 CÁPSULAS C/U",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "discordancia_muestra": false
+        }
+      ]
+    }
+  ],
+  "sin_cum": [
+    {
+      "principio": "Hidralazina inyectable",
+      "forma": "20 mg/1 mL; MVND",
+      "fuente": "https://www.invima.gov.co/biblioteca/download/146189#page=9",
+      "suministro": "https://www.invima.gov.co/biblioteca/download/146334#page=31",
+      "estado": "En monitorización, importación MVND reportada; discrepancia de fechas; no stock real ni autorización de lote comprobados. No CUM en consulta."
+    },
+    {
+      "principio": "Hidralazina oral",
+      "expediente_historico": "20217730",
+      "forma": "Hidralack 25 mg tableta recubierta",
+      "fuente": "https://www.invima.gov.co/biblioteca/download/124041#page=20",
+      "suministro": "https://www.invima.gov.co/biblioteca/download/146334#page=91",
+      "estado": "Concepto oral histórico; sin CUM ni coincidencia en vigentes de octubre. No comercializada según reporte. No transferir al inyectable."
+    },
+    {
+      "principio": "Nifedipino 10 mg",
+      "forma": "Tableta/cápsula dura/cápsula blanda; MVND",
+      "fuente": "https://www.invima.gov.co/biblioteca/download/146189#page=14",
+      "suministro": "https://www.invima.gov.co/biblioteca/download/146334#page=49",
+      "estado": "Desabastecido 5/10/20 mg en fila 335; sin registros vigentes ni trámites en curso al 30/11/2026 según informe; no CUM. Disponibilidad local no verificada."
+    },
+    {
+      "principio": "Nifedipino NIFE-PAR",
+      "expediente": "20222399",
+      "registro": "INVIMA 2025M-0022067",
+      "fuente": "https://www.invima.gov.co/biblioteca/download/146368#page=100",
+      "grant": "https://webservice.invima.gov.co/registros/202506.htm",
+      "estado": "Temporalmente no comercializado - vigente; sin CUM. PDF resolución 16794622_2025026118 404; forma, concentración e indicación colombianas no confirmadas. No sustituto de IR."
+    }
+  ],
+  "nota": "Cantidadcum identifica contenido comercial, no dosis. Campos Activo y muestra no prueban disponibilidad. No inferir equivalencia farmacocinética o autorización clínica por registro."
+}
