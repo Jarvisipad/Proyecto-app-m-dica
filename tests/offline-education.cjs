@@ -31,7 +31,7 @@ const fixture={
   const source=release===0?old:root;
   if(!Object.hasOwn(files,name)||(failAsset&&name==='offline-education.js')){res.writeHead(404).end('missing');return;}
   let body=fs.readFileSync(path.join(source,name));
-  if(release===2&&name==='sw.js')body=Buffer.from(body.toString().replace('66-sda-entrada-segura','67-fixture'));
+  if(release===2&&name==='sw.js')body=Buffer.from(body.toString().replace('67-busqueda-siglas','68-fixture'));
   if(release===2&&name==='index.html')body=Buffer.from(body.toString().replace('<body>','<body data-fixture-release="2">'));
   res.writeHead(200,{'Content-Type':files[name],'Cache-Control':'no-store'}).end(body);
  });
@@ -42,6 +42,16 @@ const fixture={
   const key='app-medica-copia-educativa-v1';
   const termCases=[
     ['ACV',['Déficit neurológico agudo']],
+    ['A.C.V.',['Déficit neurológico agudo']],
+    ['a. c. v.',['Déficit neurológico agudo']],
+    ['I.V.U.',['Cistitis aguda no complicada','Pielonefritis']],
+    ['F.A. arritmia',['Fibrilación auricular']],
+    ['X.Y.Z.',[]],
+    ['F..A',[]],
+    ['sin F.A.',[]],
+    ['no tengo dolor en el pecho',[]],
+    ['niega dificultad respiratoria',[]],
+    ['cistitis aguda no complicada',['Cistitis aguda no complicada']],
     ['IVU',['Cistitis aguda no complicada','Pielonefritis']],
     ['dolor precordial',['Dolor torácico','Síndrome coronario agudo']],
     ['¿Me duele el pecho?',['Dolor torácico']],
