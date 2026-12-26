@@ -679,12 +679,22 @@ const pharmRefs56=document.createElement('div');
 pharmRefs56.setAttribute('aria-live','polite');
 $('drugout').after(pharmRefs56);
 const aliases56={'Acetaminofén':['acetaminofén','paracetamol'],'Adrenalina':['adrenalina','epinefrina'],'Noradrenalina':['noradrenalina','norepinefrina'],'Insulina regular':['insulina regular','insulina de acción corta'],'Solución salina 0,9 %':['solución salina','cloruro de sodio'],'Lactato de Ringer':['lactato de ringer','ringer lactato']};
+// The index locates literal mentions only; it must not conflate drug names or infer use.
+function pharmWords56(text){
+ return String(text??'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLocaleLowerCase('es').match(/[\p{L}\p{N}]+/gu)||[];
+}
+function matchesPharm56(text,name){
+ const hay=pharmWords56(text), aliases=Object.hasOwn(aliases56,name)?aliases56[name]:[name];
+ return aliases.some(alias=>{
+  const needle=pharmWords56(alias);
+  return needle.length>0&&hay.some((_,i)=>needle.every((word,j)=>hay[i+j]===word));
+ });
+}
 function drawPharmRefs56(){
  pharmRefs56.replaceChildren();
  const d=drugs[pharmSelect56.value];if(!d)return;
- const terms=(aliases56[d.name]||[d.name]).map(x=>x.toLocaleLowerCase('es'));
- const matches=t=>terms.some(x=>(' '+String(t).toLocaleLowerCase('es')+' ').includes(x));
- el55('h3','Pautas existentes por patología',pharmRefs56);
+ const matches=t=>matchesPharm56(t,d.name);
+ el55('h3','Menciones en borradores por patología',pharmRefs56);
  el55('aside','Extractos completos de borradores existentes, no prescripciones. Pueden contener alternativas, exclusiones o menciones de otros fármacos. Revisar la ficha completa y sus fuentes.',pharmRefs56);
  let count=0;
  for(const name of new Set(integralRows.map(x=>x.name))){

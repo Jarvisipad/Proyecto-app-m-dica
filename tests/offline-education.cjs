@@ -31,7 +31,7 @@ const fixture={
   const source=release===0?old:root;
   if(!Object.hasOwn(files,name)||(failAsset&&name==='offline-education.js')){res.writeHead(404).end('missing');return;}
   let body=fs.readFileSync(path.join(source,name));
-  if(release===2&&name==='sw.js')body=Buffer.from(body.toString().replace('67-busqueda-siglas','68-fixture'));
+  if(release===2&&name==='sw.js')body=Buffer.from(body.toString().replace('68-indice-medicamentos','69-fixture'));
   if(release===2&&name==='index.html')body=Buffer.from(body.toString().replace('<body>','<body data-fixture-release="2">'));
   res.writeHead(200,{'Content-Type':files[name],'Cache-Control':'no-store'}).end(body);
  });
@@ -96,6 +96,17 @@ const fixture={
   const confirmCache=async pg=>pg.waitForFunction(()=>document.getElementById('offlineCacheStatus').dataset.ready==='true');
   await page.goto(url);await confirmCache(page);
   await page.getByText('Administración de usuarios · 5.0').waitFor();
+  // Render the actual medicine result panel without a clinical action.
+  const medMentions=label=>page.evaluate(label=>{
+   const select=document.getElementById('drug');
+   const option=Array.from(select.options).find(o=>o.textContent===label);
+   if(!option)throw Error('Medicine option missing: '+label);
+   select.value=option.value;select.dispatchEvent(new Event('change'));
+   return [...pharmRefs56.querySelectorAll('details > summary')].map(n=>n.textContent);
+  },label);
+  assert(!(await medMentions('Adrenalina')).includes('Sepsis'));
+  assert((await medMentions('Noradrenalina')).includes('Sepsis'));
+  await page.evaluate(()=>{const select=document.getElementById('drug');select.value='';select.dispatchEvent(new Event('change'));});
   const realNow=new Date();
   await page.clock.setFixedTime(new Date('2027-01-01T04:59:59Z'));
   await page.evaluate(()=>{
