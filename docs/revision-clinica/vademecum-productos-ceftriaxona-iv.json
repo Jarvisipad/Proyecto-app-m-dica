@@ -1,0 +1,2757 @@
+{
+  "fecha_consulta": "2026-12-27",
+  "estado": "candidato documental; no aprobado ni protocolo de administración",
+  "fuente_cum": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+  "filtro": "(atc='J01DD04' OR lower(principioactivo) like '%ceftriax%')",
+  "filas": 228,
+  "expedientes_consulta": 16,
+  "productos": [
+    {
+      "expediente": "19919587",
+      "producto": "CEFTRIAXONA PARA INYECCION1000 MG",
+      "titular": "AUROBINDO PHARMA LTD",
+      "registrosanitario": "INVIMA 2019M-0000406-R2",
+      "fechaexpedicion": "07/18/2001",
+      "estadoregistro": "Vigente",
+      "expedientecum": "19919587",
+      "consecutivocum": "1",
+      "cantidadcum": "50",
+      "descripcioncomercial": "CAJA X 50 VIALES EN VIDRIO TIPO I CON POLVO PARA RECONSTITUIR EQUIVALENTE A 1G DE CEFTRIAXONA C/U",
+      "estadocum": "Activo",
+      "fechaactivo": "11/10/2006",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "J01DD04",
+      "descripcionatc": "CEFTRIAXONA",
+      "concentracion": "A",
+      "principioactivo": "CEFTRIAXONA SÓDICA EQUIVALENTE A CEFTRIAXONA",
+      "unidadmedida": "g",
+      "cantidad": "1",
+      "unidadreferencia": "VIAL",
+      "formafarmaceutica": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "IMPORTAR Y VENDER",
+      "ium": "1C1013941012101",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "AUROBINDO PHARMA LIMITED"
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "AUROBINDO PHARMA COLOMBIA S.A.S"
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "EUGIA PHARMA COLOMBIA S.A.S."
+        }
+      ],
+      "filas_origen": 6
+    },
+    {
+      "expediente": "19919587",
+      "producto": "CEFTRIAXONA PARA INYECCION1000 MG",
+      "titular": "AUROBINDO PHARMA LTD",
+      "registrosanitario": "INVIMA 2019M-0000406-R2",
+      "fechaexpedicion": "07/18/2001",
+      "estadoregistro": "Vigente",
+      "expedientecum": "19919587",
+      "consecutivocum": "2",
+      "cantidadcum": "1",
+      "descripcioncomercial": "CAJA X UN VIAL EN VIDRIO TIPO I CON POLVO PARA RECONSTITUIR EQUIVALENTE A 1G DE CEFTRIAXONA",
+      "estadocum": "Activo",
+      "fechaactivo": "08/13/2008",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "J01DD04",
+      "descripcionatc": "CEFTRIAXONA",
+      "concentracion": "A",
+      "principioactivo": "CEFTRIAXONA SÓDICA EQUIVALENTE A CEFTRIAXONA",
+      "unidadmedida": "g",
+      "cantidad": "1",
+      "unidadreferencia": "VIAL",
+      "formafarmaceutica": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "IMPORTAR Y VENDER",
+      "ium": "1C1013941012100",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "AUROBINDO PHARMA LIMITED"
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "AUROBINDO PHARMA COLOMBIA S.A.S"
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "EUGIA PHARMA COLOMBIA S.A.S."
+        }
+      ],
+      "filas_origen": 6
+    },
+    {
+      "expediente": "19981442",
+      "producto": "CEFTRIAXONA 1000 MG POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE.",
+      "titular": "VENUS REMEDIES LIMITED",
+      "registrosanitario": "INVIMA 2023M-0007934-R2",
+      "fechaexpedicion": "04/07/2008",
+      "estadoregistro": "Vigente",
+      "expedientecum": "19981442",
+      "consecutivocum": "1",
+      "cantidadcum": "1",
+      "descripcioncomercial": "CAJA POR UN VIAL DE VIDRIO TIPO I TRANSPARENTE E INCOLORO CON TAPON DE CAUCHO GRIS. SELLO FLIP OFF DE ALU CON 1G DE CEFTRIAXONA",
+      "estadocum": "Inactivo",
+      "fechaactivo": "09/26/2007",
+      "fechainactivo": "07/30/2013",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "J01DD54",
+      "descripcionatc": "CEFTRIAXONA",
+      "concentracion": "A",
+      "principioactivo": "CEFTRIAXONA SODICA ESTERIL EQUIVALENTE A CEFTRIAXONA",
+      "unidadmedida": "mg",
+      "cantidad": "1000",
+      "unidadreferencia": "CADA VIAL",
+      "formafarmaceutica": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "IMPORTAR Y VENDER",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "VENUS REMEDIES LIMITED"
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "QUIRUX MEDICAL SAS"
+        }
+      ],
+      "filas_origen": 4
+    },
+    {
+      "expediente": "19981442",
+      "producto": "CEFTRIAXONA 1000 MG POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE.",
+      "titular": "VENUS REMEDIES LIMITED",
+      "registrosanitario": "INVIMA 2023M-0007934-R2",
+      "fechaexpedicion": "04/07/2008",
+      "estadoregistro": "Vigente",
+      "expedientecum": "19981442",
+      "consecutivocum": "2",
+      "cantidadcum": "20",
+      "descripcioncomercial": "PAQUETE X 20 CAJAS. C/U CON UN VIAL DE VIDRIO TIPO ISIN DATOCON TAPON DE CAUCHO GRIS. SELLO FLIP OFF DE ALU CON 1G DE CEFTRIAXONA",
+      "estadocum": "Inactivo",
+      "fechaactivo": "11/14/2012",
+      "fechainactivo": "07/30/2013",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "J01DD54",
+      "descripcionatc": "CEFTRIAXONA",
+      "concentracion": "A",
+      "principioactivo": "CEFTRIAXONA SODICA ESTERIL EQUIVALENTE A CEFTRIAXONA",
+      "unidadmedida": "mg",
+      "cantidad": "1000",
+      "unidadreferencia": "CADA VIAL",
+      "formafarmaceutica": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "IMPORTAR Y VENDER",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "VENUS REMEDIES LIMITED"
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "QUIRUX MEDICAL SAS"
+        }
+      ],
+      "filas_origen": 4
+    },
+    {
+      "expediente": "19981442",
+      "producto": "CEFTRIAXONA 1000 MG POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE.",
+      "titular": "VENUS REMEDIES LIMITED",
+      "registrosanitario": "INVIMA 2023M-0007934-R2",
+      "fechaexpedicion": "04/07/2008",
+      "estadoregistro": "Vigente",
+      "expedientecum": "19981442",
+      "consecutivocum": "3",
+      "cantidadcum": "1",
+      "descripcioncomercial": "CAJA POR UN VIAL DE VIDRIO TIPO II TRANSPARENTE E INCOLORO CON TAPON DE CAUCHO GRIS. SELLO FLIP OFF DE ALUMINIO.",
+      "estadocum": "Activo",
+      "fechaactivo": "07/30/2013",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "J01DD54",
+      "descripcionatc": "CEFTRIAXONA",
+      "concentracion": "A",
+      "principioactivo": "CEFTRIAXONA SODICA ESTERIL EQUIVALENTE A CEFTRIAXONA",
+      "unidadmedida": "mg",
+      "cantidad": "1000",
+      "unidadreferencia": "CADA VIAL",
+      "formafarmaceutica": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "IMPORTAR Y VENDER",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "VENUS REMEDIES LIMITED"
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "QUIRUX MEDICAL SAS"
+        }
+      ],
+      "filas_origen": 4
+    },
+    {
+      "expediente": "19981442",
+      "producto": "CEFTRIAXONA 1000 MG POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE.",
+      "titular": "VENUS REMEDIES LIMITED",
+      "registrosanitario": "INVIMA 2023M-0007934-R2",
+      "fechaexpedicion": "04/07/2008",
+      "estadoregistro": "Vigente",
+      "expedientecum": "19981442",
+      "consecutivocum": "4",
+      "cantidadcum": "20",
+      "descripcioncomercial": "PAQUETE X 20 CAJAS. C/U CON UN VIAL DE VIDRIO TIPO IISIN DATOCON TAPON DE CAUCHO GRIS. SELLO FLIP OFF DE ALUMINIO.",
+      "estadocum": "Activo",
+      "fechaactivo": "07/30/2013",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "J01DD54",
+      "descripcionatc": "CEFTRIAXONA",
+      "concentracion": "A",
+      "principioactivo": "CEFTRIAXONA SODICA ESTERIL EQUIVALENTE A CEFTRIAXONA",
+      "unidadmedida": "mg",
+      "cantidad": "1000",
+      "unidadreferencia": "CADA VIAL",
+      "formafarmaceutica": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "IMPORTAR Y VENDER",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "VENUS REMEDIES LIMITED"
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "QUIRUX MEDICAL SAS"
+        }
+      ],
+      "filas_origen": 4
+    },
+    {
+      "expediente": "19981442",
+      "producto": "CEFTRIAXONA 1000 MG POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE.",
+      "titular": "VENUS REMEDIES LIMITED",
+      "registrosanitario": "INVIMA 2023M-0007934-R2",
+      "fechaexpedicion": "04/07/2008",
+      "estadoregistro": "Vigente",
+      "expedientecum": "19981442",
+      "consecutivocum": "5",
+      "cantidadcum": "10",
+      "descripcioncomercial": "CAJA POR 10 VIALES DE VIDRIO TIPO II TRANSPARENTE E INCOLORO CON TAPON DE CAUCHO GRIS. SELLO FLIP OFF DE ALUMINIO.",
+      "estadocum": "Activo",
+      "fechaactivo": "10/10/2013",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "J01DD54",
+      "descripcionatc": "CEFTRIAXONA",
+      "concentracion": "A",
+      "principioactivo": "CEFTRIAXONA SODICA ESTERIL EQUIVALENTE A CEFTRIAXONA",
+      "unidadmedida": "mg",
+      "cantidad": "1000",
+      "unidadreferencia": "CADA VIAL",
+      "formafarmaceutica": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "IMPORTAR Y VENDER",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "VENUS REMEDIES LIMITED"
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "QUIRUX MEDICAL SAS"
+        }
+      ],
+      "filas_origen": 4
+    },
+    {
+      "expediente": "19985517",
+      "producto": "CEFTRIAXONA 1G",
+      "titular": "FARMALOGICA S.A.",
+      "registrosanitario": "INVIMA 2023M-0008081-R2",
+      "fechaexpedicion": "05/12/2008",
+      "estadoregistro": "Vigente",
+      "expedientecum": "19985517",
+      "consecutivocum": "1",
+      "cantidadcum": "1",
+      "descripcioncomercial": "FRASCO VIAL DE VIDRIO TIPO I POR 1 GRAMO DE POLVO ESTÉRIL PARA RECONSTITUIR A 5 ML CON AGUA ESTÉRIL PARA INYECCIÓN.",
+      "estadocum": "Activo",
+      "fechaactivo": "11/26/2007",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "J01DD04",
+      "descripcionatc": "CEFTRIAXONA",
+      "concentracion": "A",
+      "principioactivo": "CEFTRIAXONA SODICA1.235 G( EQUIVALENTE A CEFTRIAXONA BASE)",
+      "unidadmedida": "g",
+      "cantidad": "1",
+      "unidadreferencia": "FRASCO VIAL",
+      "formafarmaceutica": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "FABRICAR Y VENDER",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "FARMALOGICA S.A"
+        }
+      ],
+      "filas_origen": 2
+    },
+    {
+      "expediente": "19985517",
+      "producto": "CEFTRIAXONA 1G",
+      "titular": "FARMALOGICA S.A.",
+      "registrosanitario": "INVIMA 2023M-0008081-R2",
+      "fechaexpedicion": "05/12/2008",
+      "estadoregistro": "Vigente",
+      "expedientecum": "19985517",
+      "consecutivocum": "2",
+      "cantidadcum": "10",
+      "descripcioncomercial": "CAJA POR 10 FRASCOS VIAL DE VIDRIO TIPO I POR 1 GRAMO DE POLVO ESTÉRIL PARA RECONSTITUIR CON 5 ML CON AGUA ESTÉRIL PARA INYECCIÓN CADA UNO.",
+      "estadocum": "Activo",
+      "fechaactivo": "11/26/2007",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "J01DD04",
+      "descripcionatc": "CEFTRIAXONA",
+      "concentracion": "A",
+      "principioactivo": "CEFTRIAXONA SODICA1.235 G( EQUIVALENTE A CEFTRIAXONA BASE)",
+      "unidadmedida": "g",
+      "cantidad": "1",
+      "unidadreferencia": "FRASCO VIAL",
+      "formafarmaceutica": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "FABRICAR Y VENDER",
+      "ium": "1C1013941009100",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "FARMALOGICA S.A"
+        }
+      ],
+      "filas_origen": 2
+    },
+    {
+      "expediente": "19985517",
+      "producto": "CEFTRIAXONA 1G",
+      "titular": "FARMALOGICA S.A.",
+      "registrosanitario": "INVIMA 2023M-0008081-R2",
+      "fechaexpedicion": "05/12/2008",
+      "estadoregistro": "Vigente",
+      "expedientecum": "19985517",
+      "consecutivocum": "3",
+      "cantidadcum": "10",
+      "descripcioncomercial": "FRASCO VIAL POR 10 GRAMOS",
+      "estadocum": "Inactivo",
+      "fechaactivo": "08/11/2010",
+      "fechainactivo": "07/19/2018",
+      "muestramedica": "No",
+      "unidad": "g",
+      "atc": "J01DD04",
+      "descripcionatc": "CEFTRIAXONA",
+      "concentracion": "A",
+      "principioactivo": "CEFTRIAXONA SODICA1.235 G( EQUIVALENTE A CEFTRIAXONA BASE)",
+      "unidadmedida": "g",
+      "cantidad": "1",
+      "unidadreferencia": "FRASCO VIAL",
+      "formafarmaceutica": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "FABRICAR Y VENDER",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "FARMALOGICA S.A"
+        }
+      ],
+      "filas_origen": 2
+    },
+    {
+      "expediente": "19985517",
+      "producto": "CEFTRIAXONA 1G",
+      "titular": "FARMALOGICA S.A.",
+      "registrosanitario": "INVIMA 2023M-0008081-R2",
+      "fechaexpedicion": "05/12/2008",
+      "estadoregistro": "Vigente",
+      "expedientecum": "19985517",
+      "consecutivocum": "4",
+      "cantidadcum": "1",
+      "descripcioncomercial": "CAJA PLEGADIZA POR 1 FRASCO VIAL DE VIDRIO TIPO I POR 1 GRAMO DE POLVO ESTÉRIL PARA RECONSTITUIR CON 5 ML CON AGUA ESTÉRIL PARA INYECCIÓN.",
+      "estadocum": "Activo",
+      "fechaactivo": "03/26/2026",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "J01DD04",
+      "descripcionatc": "CEFTRIAXONA",
+      "concentracion": "A",
+      "principioactivo": "CEFTRIAXONA SODICA1.235 G( EQUIVALENTE A CEFTRIAXONA BASE)",
+      "unidadmedida": "g",
+      "cantidad": "1",
+      "unidadreferencia": "FRASCO VIAL",
+      "formafarmaceutica": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "FABRICAR Y VENDER",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "FARMALOGICA S.A"
+        }
+      ],
+      "filas_origen": 2
+    },
+    {
+      "expediente": "20028604",
+      "producto": "CEFTRIDELT®",
+      "titular": "LABORATORIOS DELTA S.A.S.",
+      "registrosanitario": "INVIMA 2022M-0012048-R2",
+      "fechaexpedicion": "04/07/2011",
+      "estadoregistro": "Vigente",
+      "expedientecum": "20028604",
+      "consecutivocum": "1",
+      "cantidadcum": "1",
+      "descripcioncomercial": "CAJA CON UN VIAL DE VIDRIO TIPO I. CON TAPÓN DE CAUCHO BUTÍLICO Y TAPA PLÁSTICA",
+      "estadocum": "Activo",
+      "fechaactivo": "04/02/2011",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "J01DD54",
+      "descripcionatc": "CEFTRIAXONA",
+      "concentracion": "C",
+      "principioactivo": "CEFTRIAXONA SODICA 1.190 G EQUIVALENTE A CEFTRIAXONA",
+      "unidadmedida": "g",
+      "cantidad": "1",
+      "unidadreferencia": "VIAL",
+      "formafarmaceutica": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "IMPORTAR Y VENDER",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "CSPC ZHONGNUO PHARMACEUTICAL CO LTD."
+        },
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "KUNMING JIDA PHARMACEUTICAL CO. LTD."
+        },
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "REYOUNG PHARMACEUTICAL CO LTD"
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "LABORATORIOS DELTA S.A.S."
+        }
+      ],
+      "filas_origen": 8
+    },
+    {
+      "expediente": "20028604",
+      "producto": "CEFTRIDELT®",
+      "titular": "LABORATORIOS DELTA S.A.S.",
+      "registrosanitario": "INVIMA 2022M-0012048-R2",
+      "fechaexpedicion": "04/07/2011",
+      "estadoregistro": "Vigente",
+      "expedientecum": "20028604",
+      "consecutivocum": "2",
+      "cantidadcum": "10",
+      "descripcioncomercial": "CAJA X 10 VIALES DE VIDRIO TIPO I CON TAPÓN DE CAUCHO BUTÍLICO Y TAPA PLÁSTICA.",
+      "estadocum": "Activo",
+      "fechaactivo": "11/23/2017",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "J01DD54",
+      "descripcionatc": "CEFTRIAXONA",
+      "concentracion": "C",
+      "principioactivo": "CEFTRIAXONA SODICA 1.190 G EQUIVALENTE A CEFTRIAXONA",
+      "unidadmedida": "g",
+      "cantidad": "1",
+      "unidadreferencia": "VIAL",
+      "formafarmaceutica": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "IMPORTAR Y VENDER",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "CSPC ZHONGNUO PHARMACEUTICAL CO LTD."
+        },
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "KUNMING JIDA PHARMACEUTICAL CO. LTD."
+        },
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "REYOUNG PHARMACEUTICAL CO LTD"
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "LABORATORIOS DELTA S.A.S."
+        }
+      ],
+      "filas_origen": 8
+    },
+    {
+      "expediente": "20028604",
+      "producto": "CEFTRIDELT®",
+      "titular": "LABORATORIOS DELTA S.A.S.",
+      "registrosanitario": "INVIMA 2022M-0012048-R2",
+      "fechaexpedicion": "04/07/2011",
+      "estadoregistro": "Vigente",
+      "expedientecum": "20028604",
+      "consecutivocum": "3",
+      "cantidadcum": "50",
+      "descripcioncomercial": "CAJA PLEGADIZA POR 50 VIALES DE VIDRIO TIPO I. CON TAPÓN DE CAUCHO BUTÍLICO Y TAPA PLÁSTICA",
+      "estadocum": "Activo",
+      "fechaactivo": "11/13/2019",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "J01DD54",
+      "descripcionatc": "CEFTRIAXONA",
+      "concentracion": "C",
+      "principioactivo": "CEFTRIAXONA SODICA 1.190 G EQUIVALENTE A CEFTRIAXONA",
+      "unidadmedida": "g",
+      "cantidad": "1",
+      "unidadreferencia": "VIAL",
+      "formafarmaceutica": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "IMPORTAR Y VENDER",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "CSPC ZHONGNUO PHARMACEUTICAL CO LTD."
+        },
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "KUNMING JIDA PHARMACEUTICAL CO. LTD."
+        },
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "REYOUNG PHARMACEUTICAL CO LTD"
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "LABORATORIOS DELTA S.A.S."
+        }
+      ],
+      "filas_origen": 8
+    },
+    {
+      "expediente": "20055495",
+      "producto": "CEFTRIAXONA 1.0 G. POLVO ESTERIL PARA RECONSTITUIR SOLUCION INYECTABLE",
+      "titular": "NORTH CHINA PHARMACEUTICAL CO LTD",
+      "registrosanitario": "INVIMA 2020M-0014541-R1",
+      "fechaexpedicion": "09/06/2013",
+      "estadoregistro": "Vigente",
+      "expedientecum": "20055495",
+      "consecutivocum": "1",
+      "cantidadcum": "1",
+      "descripcioncomercial": "CAJA PLEGADIZA CON UN VIAL DE VIDRIOSIN DATOTRANSPARENTE TIPO II. CON TAPÓN DE CAUCHO DESIN DATOBUTILO Y TAPA FLIP OFF CON AGRAFE DE ALUMINIO",
+      "estadocum": "Activo",
+      "fechaactivo": "02/18/2013",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "J01DD54",
+      "descripcionatc": "CEFTRIAXONA",
+      "concentracion": "A",
+      "principioactivo": "CEFTRIAXONA DISÓDICA EQUIVALENTE A CEFTRIAXONA",
+      "unidadmedida": "g",
+      "cantidad": "1",
+      "unidadreferencia": "VIAL",
+      "formafarmaceutica": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "IMPORTAR Y VENDER",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "NORTH CHINA PHARMACEUTICAL CO.. LTD - NCPC HEBEI HUAMIN PHARMACEUTICAL CO LTDA"
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "DISTRIBUIDORA SICMAFARMA S.A.S."
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "PHARMA TRADING COLOMBIA ZF S.A.S."
+        }
+      ],
+      "filas_origen": 6
+    },
+    {
+      "expediente": "20055495",
+      "producto": "CEFTRIAXONA 1.0 G. POLVO ESTERIL PARA RECONSTITUIR SOLUCION INYECTABLE",
+      "titular": "NORTH CHINA PHARMACEUTICAL CO LTD",
+      "registrosanitario": "INVIMA 2020M-0014541-R1",
+      "fechaexpedicion": "09/06/2013",
+      "estadoregistro": "Vigente",
+      "expedientecum": "20055495",
+      "consecutivocum": "2",
+      "cantidadcum": "5",
+      "descripcioncomercial": "CAJA PLEGADIZA CON 5 VIALES DE VIDRIO TRANSPARENTE TIPO II. CON TAPÓN DE CAUCHO DE BUTILO Y TAPA FLIP OFF CON AGRAFE DE ALUMINIO",
+      "estadocum": "Inactivo",
+      "fechaactivo": "08/14/2013",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "J01DD54",
+      "descripcionatc": "CEFTRIAXONA",
+      "concentracion": "A",
+      "principioactivo": "CEFTRIAXONA DISÓDICA EQUIVALENTE A CEFTRIAXONA",
+      "unidadmedida": "g",
+      "cantidad": "1",
+      "unidadreferencia": "VIAL",
+      "formafarmaceutica": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "IMPORTAR Y VENDER",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "NORTH CHINA PHARMACEUTICAL CO.. LTD - NCPC HEBEI HUAMIN PHARMACEUTICAL CO LTDA"
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "DISTRIBUIDORA SICMAFARMA S.A.S."
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "PHARMA TRADING COLOMBIA ZF S.A.S."
+        }
+      ],
+      "filas_origen": 6
+    },
+    {
+      "expediente": "20055495",
+      "producto": "CEFTRIAXONA 1.0 G. POLVO ESTERIL PARA RECONSTITUIR SOLUCION INYECTABLE",
+      "titular": "NORTH CHINA PHARMACEUTICAL CO LTD",
+      "registrosanitario": "INVIMA 2020M-0014541-R1",
+      "fechaexpedicion": "09/06/2013",
+      "estadoregistro": "Vigente",
+      "expedientecum": "20055495",
+      "consecutivocum": "3",
+      "cantidadcum": "10",
+      "descripcioncomercial": "CAJA PLEGADIZA CON 10 VIALES DE VIDRIO TRANSPARENTE TIPO II. CON TAPÓN DE CAUCHO DE BUTILO Y TAPA FLIP OFF CON AGRAFE DE ALUMINIO",
+      "estadocum": "Activo",
+      "fechaactivo": "08/14/2013",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "J01DD54",
+      "descripcionatc": "CEFTRIAXONA",
+      "concentracion": "A",
+      "principioactivo": "CEFTRIAXONA DISÓDICA EQUIVALENTE A CEFTRIAXONA",
+      "unidadmedida": "g",
+      "cantidad": "1",
+      "unidadreferencia": "VIAL",
+      "formafarmaceutica": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "IMPORTAR Y VENDER",
+      "ium": "1C1013941016100",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "NORTH CHINA PHARMACEUTICAL CO.. LTD - NCPC HEBEI HUAMIN PHARMACEUTICAL CO LTDA"
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "DISTRIBUIDORA SICMAFARMA S.A.S."
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "PHARMA TRADING COLOMBIA ZF S.A.S."
+        }
+      ],
+      "filas_origen": 6
+    },
+    {
+      "expediente": "20055495",
+      "producto": "CEFTRIAXONA 1.0 G. POLVO ESTERIL PARA RECONSTITUIR SOLUCION INYECTABLE",
+      "titular": "NORTH CHINA PHARMACEUTICAL CO LTD",
+      "registrosanitario": "INVIMA 2020M-0014541-R1",
+      "fechaexpedicion": "09/06/2013",
+      "estadoregistro": "Vigente",
+      "expedientecum": "20055495",
+      "consecutivocum": "4",
+      "cantidadcum": "20",
+      "descripcioncomercial": "CAJA PLEGADIZA CON 20 VIALES DE VIDRIO TRANSPARENTE TIPO II. CON TAPÓN DE CAUCHO DE BUTILO Y TAPA FLIP OFF CON AGRAFE DE ALUMINIO",
+      "estadocum": "Inactivo",
+      "fechaactivo": "08/14/2013",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "J01DD54",
+      "descripcionatc": "CEFTRIAXONA",
+      "concentracion": "A",
+      "principioactivo": "CEFTRIAXONA DISÓDICA EQUIVALENTE A CEFTRIAXONA",
+      "unidadmedida": "g",
+      "cantidad": "1",
+      "unidadreferencia": "VIAL",
+      "formafarmaceutica": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "IMPORTAR Y VENDER",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "NORTH CHINA PHARMACEUTICAL CO.. LTD - NCPC HEBEI HUAMIN PHARMACEUTICAL CO LTDA"
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "DISTRIBUIDORA SICMAFARMA S.A.S."
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "PHARMA TRADING COLOMBIA ZF S.A.S."
+        }
+      ],
+      "filas_origen": 6
+    },
+    {
+      "expediente": "20055495",
+      "producto": "CEFTRIAXONA 1.0 G. POLVO ESTERIL PARA RECONSTITUIR SOLUCION INYECTABLE",
+      "titular": "NORTH CHINA PHARMACEUTICAL CO LTD",
+      "registrosanitario": "INVIMA 2020M-0014541-R1",
+      "fechaexpedicion": "09/06/2013",
+      "estadoregistro": "Vigente",
+      "expedientecum": "20055495",
+      "consecutivocum": "5",
+      "cantidadcum": "50",
+      "descripcioncomercial": "CAJA PLEGADIZA CON 50 VIALES DE VIDRIO TRANSPARENTE TIPO II. CON TAPÓN DE CAUCHO DE BUTILO Y TAPA FLIP OFF CON AGRAFE DE ALIMUNIO",
+      "estadocum": "Activo",
+      "fechaactivo": "08/14/2013",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "J01DD54",
+      "descripcionatc": "CEFTRIAXONA",
+      "concentracion": "A",
+      "principioactivo": "CEFTRIAXONA DISÓDICA EQUIVALENTE A CEFTRIAXONA",
+      "unidadmedida": "g",
+      "cantidad": "1",
+      "unidadreferencia": "VIAL",
+      "formafarmaceutica": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "IMPORTAR Y VENDER",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "NORTH CHINA PHARMACEUTICAL CO.. LTD - NCPC HEBEI HUAMIN PHARMACEUTICAL CO LTDA"
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "DISTRIBUIDORA SICMAFARMA S.A.S."
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "PHARMA TRADING COLOMBIA ZF S.A.S."
+        }
+      ],
+      "filas_origen": 6
+    },
+    {
+      "expediente": "20055495",
+      "producto": "CEFTRIAXONA 1.0 G. POLVO ESTERIL PARA RECONSTITUIR SOLUCION INYECTABLE",
+      "titular": "NORTH CHINA PHARMACEUTICAL CO LTD",
+      "registrosanitario": "INVIMA 2020M-0014541-R1",
+      "fechaexpedicion": "09/06/2013",
+      "estadoregistro": "Vigente",
+      "expedientecum": "20055495",
+      "consecutivocum": "6",
+      "cantidadcum": "10",
+      "descripcioncomercial": "USO INSTITUCIONAL : CAJA PLEGADIZA CON 10 VIALES DE VIDRIO TRANSPARENTE TIPO II. CON TAPÓN DE CAUCHO DE BUTILO Y TAPA FLIP OFF CON AGRAFE DE ALUMINIO",
+      "estadocum": "Inactivo",
+      "fechaactivo": "05/09/2017",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "J01DD54",
+      "descripcionatc": "CEFTRIAXONA",
+      "concentracion": "A",
+      "principioactivo": "CEFTRIAXONA DISÓDICA EQUIVALENTE A CEFTRIAXONA",
+      "unidadmedida": "g",
+      "cantidad": "1",
+      "unidadreferencia": "VIAL",
+      "formafarmaceutica": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "IMPORTAR Y VENDER",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "NORTH CHINA PHARMACEUTICAL CO.. LTD - NCPC HEBEI HUAMIN PHARMACEUTICAL CO LTDA"
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "DISTRIBUIDORA SICMAFARMA S.A.S."
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "PHARMA TRADING COLOMBIA ZF S.A.S."
+        }
+      ],
+      "filas_origen": 6
+    },
+    {
+      "expediente": "20055495",
+      "producto": "CEFTRIAXONA 1.0 G. POLVO ESTERIL PARA RECONSTITUIR SOLUCION INYECTABLE",
+      "titular": "NORTH CHINA PHARMACEUTICAL CO LTD",
+      "registrosanitario": "INVIMA 2020M-0014541-R1",
+      "fechaexpedicion": "09/06/2013",
+      "estadoregistro": "Vigente",
+      "expedientecum": "20055495",
+      "consecutivocum": "7",
+      "cantidadcum": "50",
+      "descripcioncomercial": "USO INSTITUCIONAL: CAJA PLEGADIZA CON 50 VIALES DE VIDRIO TRANSPARENTE TIPO II. CON TAPÓN DE CAUCHO DE BUTILO Y TAPA FLIP OFF CON AGRAFE DE ALIMUNIO",
+      "estadocum": "Inactivo",
+      "fechaactivo": "05/09/2017",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "J01DD54",
+      "descripcionatc": "CEFTRIAXONA",
+      "concentracion": "A",
+      "principioactivo": "CEFTRIAXONA DISÓDICA EQUIVALENTE A CEFTRIAXONA",
+      "unidadmedida": "g",
+      "cantidad": "1",
+      "unidadreferencia": "VIAL",
+      "formafarmaceutica": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "IMPORTAR Y VENDER",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "NORTH CHINA PHARMACEUTICAL CO.. LTD - NCPC HEBEI HUAMIN PHARMACEUTICAL CO LTDA"
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "DISTRIBUIDORA SICMAFARMA S.A.S."
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "PHARMA TRADING COLOMBIA ZF S.A.S."
+        }
+      ],
+      "filas_origen": 6
+    },
+    {
+      "expediente": "20104687",
+      "producto": "CEFTRIAXONA 1.0 G",
+      "titular": "VICARFARMACEUTICA S.A.",
+      "registrosanitario": "INVIMA 2017M-0017672",
+      "fechaexpedicion": "04/20/2017",
+      "estadoregistro": "Vigente",
+      "expedientecum": "20104687",
+      "consecutivocum": "1",
+      "cantidadcum": "1",
+      "descripcioncomercial": "CAJA X 1 FRASCO VIALESSIN DATO DE VIDRIO TIPOSIN DATO1 POR 1 G",
+      "estadocum": "Activo",
+      "fechaactivo": "09/16/2016",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "J01DD04",
+      "descripcionatc": "CEFTRIAXONA",
+      "concentracion": "E",
+      "principioactivo": "CEFTRIAXONA DISODICA 1.18400G EQUIVALENTE A CEFTRIAXONA BASE",
+      "unidadmedida": "g",
+      "cantidad": "1",
+      "unidadreferencia": "FRASCO VIAL",
+      "formafarmaceutica": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "FABRICAR Y VENDER",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "VICAR FARMACEUTICA S.A."
+        },
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "VITROFARMA S.A. PLANTA 6"
+        }
+      ],
+      "filas_origen": 4
+    },
+    {
+      "expediente": "20104687",
+      "producto": "CEFTRIAXONA 1.0 G",
+      "titular": "VICARFARMACEUTICA S.A.",
+      "registrosanitario": "INVIMA 2017M-0017672",
+      "fechaexpedicion": "04/20/2017",
+      "estadoregistro": "Vigente",
+      "expedientecum": "20104687",
+      "consecutivocum": "2",
+      "cantidadcum": "1",
+      "descripcioncomercial": "CAJA X 10SIN DATOFRASCO VIALESSIN DATODE VIDRIO TIPOSIN DATO1 POR 1 G",
+      "estadocum": "Activo",
+      "fechaactivo": "09/16/2016",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "J01DD04",
+      "descripcionatc": "CEFTRIAXONA",
+      "concentracion": "E",
+      "principioactivo": "CEFTRIAXONA DISODICA 1.18400G EQUIVALENTE A CEFTRIAXONA BASE",
+      "unidadmedida": "g",
+      "cantidad": "1",
+      "unidadreferencia": "FRASCO VIAL",
+      "formafarmaceutica": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "FABRICAR Y VENDER",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "VICAR FARMACEUTICA S.A."
+        },
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "VITROFARMA S.A. PLANTA 6"
+        }
+      ],
+      "filas_origen": 4
+    },
+    {
+      "expediente": "20104687",
+      "producto": "CEFTRIAXONA 1.0 G",
+      "titular": "VICARFARMACEUTICA S.A.",
+      "registrosanitario": "INVIMA 2017M-0017672",
+      "fechaexpedicion": "04/20/2017",
+      "estadoregistro": "Vigente",
+      "expedientecum": "20104687",
+      "consecutivocum": "3",
+      "cantidadcum": "1",
+      "descripcioncomercial": "CAJA X 50SIN DATOFRASCOS VIALES DESIN DATOVIDRIO TIPO 1 POR 1 G",
+      "estadocum": "Activo",
+      "fechaactivo": "09/16/2016",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "J01DD04",
+      "descripcionatc": "CEFTRIAXONA",
+      "concentracion": "E",
+      "principioactivo": "CEFTRIAXONA DISODICA 1.18400G EQUIVALENTE A CEFTRIAXONA BASE",
+      "unidadmedida": "g",
+      "cantidad": "1",
+      "unidadreferencia": "FRASCO VIAL",
+      "formafarmaceutica": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "FABRICAR Y VENDER",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "VICAR FARMACEUTICA S.A."
+        },
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "VITROFARMA S.A. PLANTA 6"
+        }
+      ],
+      "filas_origen": 4
+    },
+    {
+      "expediente": "20104687",
+      "producto": "CEFTRIAXONA 1.0 G",
+      "titular": "VICARFARMACEUTICA S.A.",
+      "registrosanitario": "INVIMA 2017M-0017672",
+      "fechaexpedicion": "04/20/2017",
+      "estadoregistro": "Vigente",
+      "expedientecum": "20104687",
+      "consecutivocum": "4",
+      "cantidadcum": "1",
+      "descripcioncomercial": "CAJA X 100 FRASCOS VIALES DESIN DATOVIDRIO TIPOSIN DATO1 POR 1 G",
+      "estadocum": "Activo",
+      "fechaactivo": "09/16/2016",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "J01DD04",
+      "descripcionatc": "CEFTRIAXONA",
+      "concentracion": "E",
+      "principioactivo": "CEFTRIAXONA DISODICA 1.18400G EQUIVALENTE A CEFTRIAXONA BASE",
+      "unidadmedida": "g",
+      "cantidad": "1",
+      "unidadreferencia": "FRASCO VIAL",
+      "formafarmaceutica": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "FABRICAR Y VENDER",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "VICAR FARMACEUTICA S.A."
+        },
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "VITROFARMA S.A. PLANTA 6"
+        }
+      ],
+      "filas_origen": 4
+    },
+    {
+      "expediente": "20125717",
+      "producto": "CEFTRIAXONA 1 G POLVO PARA SOLUCION INYECTABLE",
+      "titular": "ANTIBIOTICOS DA COLOMBIA S.A.S.",
+      "registrosanitario": "INVIMA 2019M-0019351",
+      "fechaexpedicion": "10/11/2019",
+      "estadoregistro": "Vigente",
+      "expedientecum": "20125717",
+      "consecutivocum": "1",
+      "cantidadcum": "10",
+      "descripcioncomercial": "1C1013941000100 CAJA PLEGADIZA POR 10 VIALES DE VIDRIO TRANSPARENTE TIPO III CON TAPON DE BROMOBUTILO",
+      "estadocum": "Activo",
+      "fechaactivo": "03/21/2018",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "J01DD04",
+      "descripcionatc": "CEFTRIAXONA",
+      "concentracion": "A",
+      "principioactivo": "CEFTRIAXONA DISODICA HEMIHEPTAHIDRATADA 1.193 EQUIVALENTE CEFTRIAXONA BASE",
+      "unidadmedida": "g",
+      "cantidad": "1",
+      "unidadreferencia": "VIAL",
+      "formafarmaceutica": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "IMPORTAR Y VENDER",
+      "ium": "1C1013941000100",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "ACS DOBFAR S.P.A."
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "ANTIBIOTICOS DA COLOMBIA S.A.S."
+        }
+      ],
+      "filas_origen": 4
+    },
+    {
+      "expediente": "20142863",
+      "producto": "TRIAXIN® 1 G POLVO PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "titular": "EUROFARMA COLOMBIA S.A.S.",
+      "registrosanitario": "INVIMA 2019M-0019285",
+      "fechaexpedicion": "09/13/2019",
+      "fechavencimiento": "12/31/3000",
+      "estadoregistro": "Vigente",
+      "expedientecum": "20142863",
+      "consecutivocum": "1",
+      "cantidadcum": "50",
+      "descripcioncomercial": "CAJA DE USO HOSPITALARIO POR 50 FRASCOS AMPOLLA DE VIDRIO TIPO I INCOLORO + 50 AMPOLLAS EN POLIPROPILENO CON DILUYENTE (AGUA PARA INYECCION) POR 10 ML (IUM 1C1013941001100)",
+      "estadocum": "Inactivo",
+      "fechaactivo": "11/16/2018",
+      "fechainactivo": "01/01/1900",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "J01DD04",
+      "descripcionatc": "CEFTRIAXONA",
+      "concentracion": "A",
+      "principioactivo": "CEFTRIAXONA HEMITRIHIDRATADA O HEMIHEPTAHIDRATADA DISODICA EQUIVALENTE CEFTRIAXONA BASE",
+      "unidadmedida": "g",
+      "cantidad": "1",
+      "unidadreferencia": "POLVO PARA RECONSTITUIR A SOLUCIÓN INYECTABLE",
+      "formafarmaceutica": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "IMPORTAR Y VENDER",
+      "ium": "1C1013941001100",
+      "vias_cum": [
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "MOMENTA FARMACEUTICA LTDA"
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "EUROFARMA COLOMBIA S.A.S."
+        }
+      ],
+      "filas_origen": 2
+    },
+    {
+      "expediente": "20160174",
+      "producto": "CEFTRIAXONA 1G",
+      "titular": "NORSTRAY & NUART S.A.S.",
+      "registrosanitario": "INVIMA 2020M-0019759",
+      "fechaexpedicion": "07/28/2020",
+      "estadoregistro": "Vigente",
+      "expedientecum": "20160174",
+      "consecutivocum": "1",
+      "cantidadcum": "1",
+      "descripcioncomercial": "1C1013941002101: CAJA PLEGADIZA CON UN VIAL DE VIDRIO TIPO I TRANSPARENTE E INCOLORO DE 10 ML. CON TAPÓN DE BUTILO COLOR GRIS. AGRAFE DE ALUMINIO Y TAPA FLIP-OFF DE POLIPROPILENO AZUL MATE.",
+      "estadocum": "Activo",
+      "fechaactivo": "05/20/2020",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "J01DD04",
+      "descripcionatc": "CEFTRIAXONA",
+      "concentracion": "A",
+      "principioactivo": "CEFTRIAXONA DISÓDICA HEMIHEPTAHIDRATO EQUIVALENTE A CEFTRIAXONA",
+      "unidadmedida": "g",
+      "cantidad": "1",
+      "unidadreferencia": "VIAL",
+      "formafarmaceutica": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "IMPORTAR Y VENDER",
+      "ium": "1C1013941002101",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "REYOUNG PHARMACEUTICAL CO. LTD."
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "NORSTRAY & NUART S.A.S."
+        }
+      ],
+      "filas_origen": 4
+    },
+    {
+      "expediente": "20160174",
+      "producto": "CEFTRIAXONA 1G",
+      "titular": "NORSTRAY & NUART S.A.S.",
+      "registrosanitario": "INVIMA 2020M-0019759",
+      "fechaexpedicion": "07/28/2020",
+      "estadoregistro": "Vigente",
+      "expedientecum": "20160174",
+      "consecutivocum": "2",
+      "cantidadcum": "10",
+      "descripcioncomercial": "1C1013941002100: CAJA PLEGADIZA CON 10 VIALES DE VIDRIO TIPO I TRANSPARENTE E INCOLORO DE 10 ML CADA UNO. CON TAPÓN DE BUTILO COLOR GRIS. AGRAFE DE ALUMINIO Y TAPA FLIP-OFF DE POLIPROPILENO AZUL MATE.",
+      "estadocum": "Activo",
+      "fechaactivo": "10/14/2021",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "J01DD04",
+      "descripcionatc": "CEFTRIAXONA",
+      "concentracion": "A",
+      "principioactivo": "CEFTRIAXONA DISÓDICA HEMIHEPTAHIDRATO EQUIVALENTE A CEFTRIAXONA",
+      "unidadmedida": "g",
+      "cantidad": "1",
+      "unidadreferencia": "VIAL",
+      "formafarmaceutica": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "IMPORTAR Y VENDER",
+      "ium": "1C1013941002100",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "REYOUNG PHARMACEUTICAL CO. LTD."
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "NORSTRAY & NUART S.A.S."
+        }
+      ],
+      "filas_origen": 4
+    },
+    {
+      "expediente": "20160174",
+      "producto": "CEFTRIAXONA 1G",
+      "titular": "NORSTRAY & NUART S.A.S.",
+      "registrosanitario": "INVIMA 2020M-0019759",
+      "fechaexpedicion": "07/28/2020",
+      "estadoregistro": "Vigente",
+      "expedientecum": "20160174",
+      "consecutivocum": "3",
+      "cantidadcum": "50",
+      "descripcioncomercial": "1C1013941002102: CAJA PLEGADIZA CON 50 VIALES DE VIDRIO TIPO I TRANSPARENTE E INCOLORO DE 10 ML CADA UNO. CON TAPÓN DE BUTILO COLOR GRIS. AGRAFE DE ALUMINIO Y TAPA FLIP-OFF DE POLIPROPILENO AZUL MATE.",
+      "estadocum": "Activo",
+      "fechaactivo": "10/14/2021",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "J01DD04",
+      "descripcionatc": "CEFTRIAXONA",
+      "concentracion": "A",
+      "principioactivo": "CEFTRIAXONA DISÓDICA HEMIHEPTAHIDRATO EQUIVALENTE A CEFTRIAXONA",
+      "unidadmedida": "g",
+      "cantidad": "1",
+      "unidadreferencia": "VIAL",
+      "formafarmaceutica": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "IMPORTAR Y VENDER",
+      "ium": "1C1013941002102",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "REYOUNG PHARMACEUTICAL CO. LTD."
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "NORSTRAY & NUART S.A.S."
+        }
+      ],
+      "filas_origen": 4
+    },
+    {
+      "expediente": "20166360",
+      "producto": "CEFTRIAXONA 1.0 G POLVO LIOFILIZADO PARA RECONSTITUIR",
+      "titular": "PROCLIN PHARMA S.A.",
+      "registrosanitario": "INVIMA 2021M-0020022",
+      "fechaexpedicion": "02/16/2021",
+      "estadoregistro": "Vigente",
+      "expedientecum": "20166360",
+      "consecutivocum": "1",
+      "cantidadcum": "25",
+      "descripcioncomercial": "1C1013941003100 CAJA VIALES CON 25 DE VIDRIO TIPO I QUE CONTIENE 1 G DE CEFTRIAXONA POLVO PARA RECONTITUIR CON TAPÓN DE GOMA. Y SELLO DE ALUMINIO CON TAPA FLIP OFF DE POLIPROPILENO",
+      "estadocum": "Activo",
+      "fechaactivo": "04/27/2020",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "J01DD04",
+      "descripcionatc": "CEFTRIAXONA",
+      "concentracion": "A",
+      "principioactivo": "CEFTRIAXONA SODICA 1.190 G EQUIVALENTE A CEFTRIAXONA",
+      "unidadmedida": "g",
+      "cantidad": "1",
+      "unidadreferencia": "VIAL",
+      "formafarmaceutica": "POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "IMPORTAR Y VENDER",
+      "ium": "1C1013941003100",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "REYOUNG PHARMACEUTICAL CO. LTD"
+        },
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "REYOUNG PHARMACEUTICAL CO. LTD."
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "PROCLIN PHARMA S.A."
+        }
+      ],
+      "filas_origen": 6
+    },
+    {
+      "expediente": "20166360",
+      "producto": "CEFTRIAXONA 1.0 G POLVO LIOFILIZADO PARA RECONSTITUIR",
+      "titular": "PROCLIN PHARMA S.A.",
+      "registrosanitario": "INVIMA 2021M-0020022",
+      "fechaexpedicion": "02/16/2021",
+      "estadoregistro": "Vigente",
+      "expedientecum": "20166360",
+      "consecutivocum": "2",
+      "cantidadcum": "10",
+      "descripcioncomercial": "IUM 1C1013941003101:SIN DATOCAJA CON 10 VIALES DE VIDRIO TIPO I QUE CONTIENEN 1 G DE CEFTRIAXONA POLVO PARA RECONSTITUIR CON TAPÓN DE GOMA. Y SELLO DE ALUMINIO CON TAPA FLIP OFF DE POLIPROPILENO.",
+      "estadocum": "Activo",
+      "fechaactivo": "08/06/2021",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "J01DD04",
+      "descripcionatc": "CEFTRIAXONA",
+      "concentracion": "A",
+      "principioactivo": "CEFTRIAXONA SODICA 1.190 G EQUIVALENTE A CEFTRIAXONA",
+      "unidadmedida": "g",
+      "cantidad": "1",
+      "unidadreferencia": "VIAL",
+      "formafarmaceutica": "POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "IMPORTAR Y VENDER",
+      "ium": "1C1013941003101",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "REYOUNG PHARMACEUTICAL CO. LTD"
+        },
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "REYOUNG PHARMACEUTICAL CO. LTD."
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "PROCLIN PHARMA S.A."
+        }
+      ],
+      "filas_origen": 6
+    },
+    {
+      "expediente": "20166360",
+      "producto": "CEFTRIAXONA 1.0 G POLVO LIOFILIZADO PARA RECONSTITUIR",
+      "titular": "PROCLIN PHARMA S.A.",
+      "registrosanitario": "INVIMA 2021M-0020022",
+      "fechaexpedicion": "02/16/2021",
+      "estadoregistro": "Vigente",
+      "expedientecum": "20166360",
+      "consecutivocum": "3",
+      "cantidadcum": "50",
+      "descripcioncomercial": "IUM 1C1013941003102:SIN DATOCAJA CON 50 VIALES DE VIDRIO TIPO I QUE CONTIENEN 1 G DE CEFTRIAXONA POLVO PARA RECONSTITUIR CON TAPÓN DE GOMA. Y SELLO DE ALUMINIO CON TAPA FLIP OFF DE POLIPROPILENO.",
+      "estadocum": "Activo",
+      "fechaactivo": "08/06/2021",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "J01DD04",
+      "descripcionatc": "CEFTRIAXONA",
+      "concentracion": "A",
+      "principioactivo": "CEFTRIAXONA SODICA 1.190 G EQUIVALENTE A CEFTRIAXONA",
+      "unidadmedida": "g",
+      "cantidad": "1",
+      "unidadreferencia": "VIAL",
+      "formafarmaceutica": "POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "IMPORTAR Y VENDER",
+      "ium": "1C1013941003102",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "REYOUNG PHARMACEUTICAL CO. LTD"
+        },
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "REYOUNG PHARMACEUTICAL CO. LTD."
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "PROCLIN PHARMA S.A."
+        }
+      ],
+      "filas_origen": 6
+    },
+    {
+      "expediente": "20208606",
+      "producto": "CEFTRIAXONA PARA INYECCIÓN 1 G",
+      "titular": "SETAA PHARMA S.A.S.",
+      "registrosanitario": "INVIMA 2023M-0021066",
+      "fechaexpedicion": "09/15/2023",
+      "estadoregistro": "Vigente",
+      "expedientecum": "20208606",
+      "consecutivocum": "1",
+      "cantidadcum": "1",
+      "descripcioncomercial": "1C1013941008100 CEFTRIAXONA 1000 MG POLVOS PARA RECONSTITUIR INTRAMUSCULAR INTRAVENOSA (PUNISKA HEALTHCARE) VIAL 1U/CAJA X 1. CAJA POR 1 VIAL DE VIDRIO TRANSPARENTE TIPO III. TAPÓN DE CAUCHO BUTÍLICO GRIS DE 20 MM CON SELLO FLIP OFF 20 MM.",
+      "estadocum": "Activo",
+      "fechaactivo": "10/08/2021",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "J01DD04",
+      "descripcionatc": "CEFTRIAXONA",
+      "concentracion": "A",
+      "principioactivo": "CEFTRIAXONA SODICA EQUIVALENTE A CEFTRIAXONA",
+      "unidadmedida": "g",
+      "cantidad": "1",
+      "unidadreferencia": "VIAL",
+      "formafarmaceutica": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "IMPORTAR Y VENDER",
+      "ium": "1C1013941008100",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "ZEISS PHARMA LTD."
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "SETAA PHARMA S.A.S."
+        }
+      ],
+      "filas_origen": 4
+    },
+    {
+      "expediente": "20208606",
+      "producto": "CEFTRIAXONA PARA INYECCIÓN 1 G",
+      "titular": "SETAA PHARMA S.A.S.",
+      "registrosanitario": "INVIMA 2023M-0021066",
+      "fechaexpedicion": "09/15/2023",
+      "estadoregistro": "Vigente",
+      "expedientecum": "20208606",
+      "consecutivocum": "2",
+      "cantidadcum": "10",
+      "descripcioncomercial": "1C1013941008101 CEFTRIAXONA 1000 MG POLVOS PARA RECONSTITUIR INTRAMUSCULAR INTRAVENOSA (PUNISKA HEALTHCARE) VIAL 1U/CAJA X 10. CAJA POR 10 VIALES DE VIDRIO TRANSPARENTE TIPO III. TAPÓN DE CAUCHO BUTÍLICO GRIS DE 20 MM CON SELLO FLIP OFF 20 MM.",
+      "estadocum": "Activo",
+      "fechaactivo": "12/26/2022",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "J01DD04",
+      "descripcionatc": "CEFTRIAXONA",
+      "concentracion": "A",
+      "principioactivo": "CEFTRIAXONA SODICA EQUIVALENTE A CEFTRIAXONA",
+      "unidadmedida": "g",
+      "cantidad": "1",
+      "unidadreferencia": "VIAL",
+      "formafarmaceutica": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "IMPORTAR Y VENDER",
+      "ium": "1C1013941008101",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "ZEISS PHARMA LTD."
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "SETAA PHARMA S.A.S."
+        }
+      ],
+      "filas_origen": 4
+    },
+    {
+      "expediente": "20208606",
+      "producto": "CEFTRIAXONA PARA INYECCIÓN 1 G",
+      "titular": "SETAA PHARMA S.A.S.",
+      "registrosanitario": "INVIMA 2023M-0021066",
+      "fechaexpedicion": "09/15/2023",
+      "estadoregistro": "Vigente",
+      "expedientecum": "20208606",
+      "consecutivocum": "3",
+      "cantidadcum": "25",
+      "descripcioncomercial": "1C1013941008102 CEFTRIAXONA 1000 MG POLVOS PARA RECONSTITUIR INTRAMUSCULAR INTRAVENOSA (PUNISKA HEALTHCARE) VIAL 1U/CAJA X 25. CAJA POR 25 VIALES DE VIDRIO TRANSPARENTE TIPO III. TAPÓN DE CAUCHO BUTÍLICO GRIS DE 20 MM CON SELLO FLIP OFF 20 MM",
+      "estadocum": "Activo",
+      "fechaactivo": "12/26/2022",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "J01DD04",
+      "descripcionatc": "CEFTRIAXONA",
+      "concentracion": "A",
+      "principioactivo": "CEFTRIAXONA SODICA EQUIVALENTE A CEFTRIAXONA",
+      "unidadmedida": "g",
+      "cantidad": "1",
+      "unidadreferencia": "VIAL",
+      "formafarmaceutica": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "IMPORTAR Y VENDER",
+      "ium": "1C1013941008102",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "ZEISS PHARMA LTD."
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "SETAA PHARMA S.A.S."
+        }
+      ],
+      "filas_origen": 4
+    },
+    {
+      "expediente": "20208606",
+      "producto": "CEFTRIAXONA PARA INYECCIÓN 1 G",
+      "titular": "SETAA PHARMA S.A.S.",
+      "registrosanitario": "INVIMA 2023M-0021066",
+      "fechaexpedicion": "09/15/2023",
+      "estadoregistro": "Vigente",
+      "expedientecum": "20208606",
+      "consecutivocum": "4",
+      "cantidadcum": "50",
+      "descripcioncomercial": "1C1013941008103 CEFTRIAXONA 1000 MG POLVOS PARA RECONSTITUIR INTRAMUSCULAR INTRAVENOSA (PUNISKA HEALTHCARE) VIAL 1U/CAJA X 50. CAJA POR 50 VIALES DE VIDRIO TRANSPARENTE TIPO III. TAPÓN DE CAUCHO BUTÍLICO GRIS DE 20 MM CON SELLO FLIP OFF 20 MM",
+      "estadocum": "Activo",
+      "fechaactivo": "12/26/2022",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "J01DD04",
+      "descripcionatc": "CEFTRIAXONA",
+      "concentracion": "A",
+      "principioactivo": "CEFTRIAXONA SODICA EQUIVALENTE A CEFTRIAXONA",
+      "unidadmedida": "g",
+      "cantidad": "1",
+      "unidadreferencia": "VIAL",
+      "formafarmaceutica": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "IMPORTAR Y VENDER",
+      "ium": "1C1013941008103",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "ZEISS PHARMA LTD."
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "SETAA PHARMA S.A.S."
+        }
+      ],
+      "filas_origen": 4
+    },
+    {
+      "expediente": "20210307",
+      "producto": "BIOTRAXONA® 1G POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "titular": "BIOSELECT S.A.C.I.",
+      "registrosanitario": "INVIMA 2024M-0021336",
+      "fechaexpedicion": "02/26/2024",
+      "fechavencimiento": "01/01/3000",
+      "estadoregistro": "Vigente",
+      "expedientecum": "20210307",
+      "consecutivocum": "1",
+      "cantidadcum": "10",
+      "descripcioncomercial": "CAJA PLEGADIZA CON DIEZ (10) FRASCO VIAL DE VIDRIO TIPO I CON TAPÓN DE CAUCHO SILICONADO Y AGRAFE DE ALUMINIO. COLOR NATURAL (GRIS PLATA) CON SELLO PLÁSTICO TIPO FLIPP-OFF TRANSPARENTE",
+      "estadocum": "Activo",
+      "fechaactivo": "12/02/2021",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "J01DD04",
+      "descripcionatc": "CEFTRIAXONA",
+      "concentracion": "A",
+      "principioactivo": "CEFTRIAXONA SODICA 1.185 GRAMOS EQUIVALENTE A CEFTRIAXONA",
+      "unidadmedida": "g",
+      "cantidad": "1",
+      "unidadreferencia": "UN FRASCO VIAL CONTIENE POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE .",
+      "formafarmaceutica": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "FABRICAR Y VENDER",
+      "ium": "1C1013941005100",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "FARMALOGICA S.A."
+        }
+      ],
+      "filas_origen": 2
+    },
+    {
+      "expediente": "20210307",
+      "producto": "BIOTRAXONA® 1G POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "titular": "BIOSELECT S.A.C.I.",
+      "registrosanitario": "INVIMA 2024M-0021336",
+      "fechaexpedicion": "02/26/2024",
+      "fechavencimiento": "01/01/3000",
+      "estadoregistro": "Vigente",
+      "expedientecum": "20210307",
+      "consecutivocum": "2",
+      "cantidadcum": "1",
+      "descripcioncomercial": "CAJA PLEGADIZA CON UN (1) FRASCO VIAL DE VIDRIO TIPO I CON TAPÓN DE CAUCHO SILICONADO Y AGRAFE DE ALUMINIO. COLOR NATURAL (GRIS PLATA) CON SELLO PLÁSTICO TIPO FLIPP-OFF TRANSPARENTE",
+      "estadocum": "Activo",
+      "fechaactivo": "02/13/2024",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "J01DD04",
+      "descripcionatc": "CEFTRIAXONA",
+      "concentracion": "A",
+      "principioactivo": "CEFTRIAXONA SODICA 1.185 GRAMOS EQUIVALENTE A CEFTRIAXONA",
+      "unidadmedida": "g",
+      "cantidad": "1",
+      "unidadreferencia": "UN FRASCO VIAL CONTIENE POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE .",
+      "formafarmaceutica": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "FABRICAR Y VENDER",
+      "ium": "1C1013941005101",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "FARMALOGICA S.A."
+        }
+      ],
+      "filas_origen": 2
+    },
+    {
+      "expediente": "20266106",
+      "producto": "CEFTRIAXONA SÓDICA 1GRAMO",
+      "titular": "HOLLAND GROUP SAS",
+      "registrosanitario": "INVIMA 2025M-0022551",
+      "fechaexpedicion": "12/23/2025",
+      "fechavencimiento": "01/08/2031",
+      "estadoregistro": "Vigente",
+      "expedientecum": "20266106",
+      "consecutivocum": "1",
+      "cantidadcum": "50",
+      "descripcioncomercial": "CAJA PLEGADIZA CON 50 VIALES EN VIDRIO TIPO 1. TAPON DE BROMOBUTILO . AGRAFE EN ALUMINIO. TAPA EN PP COLOR AZUL POR 1 GRAMO C/U",
+      "estadocum": "Activo",
+      "fechaactivo": "07/16/2024",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "J01DD04",
+      "descripcionatc": "CEFTRIAXONA",
+      "concentracion": "A",
+      "principioactivo": "CEFTRIAXONA HEMIHEPTAHIDRATADA DISÓDICA ESTÉRIL 1.193 G EQUIVALENTE A CEFTRIAXONA",
+      "unidadmedida": "g",
+      "cantidad": "1",
+      "unidadreferencia": "VIAL CON POLVO PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "formafarmaceutica": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "IMPORTAR Y VENDER",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "REYOUNG PHARMACEUTICAL CO.. LTD."
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "HOLLAND GROUP S.A.S"
+        }
+      ],
+      "filas_origen": 4
+    },
+    {
+      "expediente": "208231",
+      "producto": "CEFTRIAXONA 1G INYECTABLE",
+      "titular": "VITALIS S.A.C.I.",
+      "registrosanitario": "INVIMA 2020M-010037-R2",
+      "fechaexpedicion": "01/01/1999",
+      "fechavencimiento": "01/01/3000",
+      "estadoregistro": "Vigente",
+      "expedientecum": "208231",
+      "consecutivocum": "10",
+      "cantidadcum": "25",
+      "descripcioncomercial": "CAJA POR 25 VIALES DE VIDRIO TIPO I INCOLORO. TAPON GRIS DE CAUCHO Y AGRAFE DE ALUMINIO CEBRA FLIP OFF AMARILLO",
+      "estadocum": "Activo",
+      "fechaactivo": "11/10/2006",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "J01DD04",
+      "descripcionatc": "CEFTRIAXONA",
+      "concentracion": "A",
+      "principioactivo": "CEFTRIAXONA SODICA EQUIVALENTE A CEFTRIAXONA BASE",
+      "unidadmedida": "g",
+      "cantidad": "1",
+      "unidadreferencia": "FRASCO VIAL",
+      "formafarmaceutica": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "FABRICAR Y VENDER",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "VITALIS S.A.C.I. COMPLEJO SOPÓ (PLANTA 6)"
+        }
+      ],
+      "filas_origen": 2
+    },
+    {
+      "expediente": "208231",
+      "producto": "CEFTRIAXONA 1G INYECTABLE",
+      "titular": "VITALIS S.A.C.I.",
+      "registrosanitario": "INVIMA 2020M-010037-R2",
+      "fechaexpedicion": "01/01/1999",
+      "fechavencimiento": "01/01/3000",
+      "estadoregistro": "Vigente",
+      "expedientecum": "208231",
+      "consecutivocum": "11",
+      "cantidadcum": "50",
+      "descripcioncomercial": "CAJA POR 50 VIALES DE VIDRIO TIPO I INCOLORO. TAPON GRIS DE CAUCHO Y AGRAFE DE ALUMINIO CEBRA FLIP OFF AMARILLO",
+      "estadocum": "Activo",
+      "fechaactivo": "11/10/2006",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "J01DD04",
+      "descripcionatc": "CEFTRIAXONA",
+      "concentracion": "A",
+      "principioactivo": "CEFTRIAXONA SODICA EQUIVALENTE A CEFTRIAXONA BASE",
+      "unidadmedida": "g",
+      "cantidad": "1",
+      "unidadreferencia": "FRASCO VIAL",
+      "formafarmaceutica": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "FABRICAR Y VENDER",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "VITALIS S.A.C.I. COMPLEJO SOPÓ (PLANTA 6)"
+        }
+      ],
+      "filas_origen": 2
+    },
+    {
+      "expediente": "208231",
+      "producto": "CEFTRIAXONA 1G INYECTABLE",
+      "titular": "VITALIS S.A.C.I.",
+      "registrosanitario": "INVIMA 2020M-010037-R2",
+      "fechaexpedicion": "01/01/1999",
+      "fechavencimiento": "01/01/3000",
+      "estadoregistro": "Vigente",
+      "expedientecum": "208231",
+      "consecutivocum": "13",
+      "cantidadcum": "100",
+      "descripcioncomercial": "CAJA POR 100 VIALES DE VIDRIO TIPO I INCOLORO. TAPON GRIS DE CAUCHO Y AGRAFE DE ALUMINIO CEBRA FLIP OFF AMARILLO",
+      "estadocum": "Activo",
+      "fechaactivo": "02/05/2007",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "J01DD04",
+      "descripcionatc": "CEFTRIAXONA",
+      "concentracion": "A",
+      "principioactivo": "CEFTRIAXONA SODICA EQUIVALENTE A CEFTRIAXONA BASE",
+      "unidadmedida": "g",
+      "cantidad": "1",
+      "unidadreferencia": "FRASCO VIAL",
+      "formafarmaceutica": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "FABRICAR Y VENDER",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "VITALIS S.A.C.I. COMPLEJO SOPÓ (PLANTA 6)"
+        }
+      ],
+      "filas_origen": 2
+    },
+    {
+      "expediente": "208231",
+      "producto": "CEFTRIAXONA 1G INYECTABLE",
+      "titular": "VITALIS S.A.C.I.",
+      "registrosanitario": "INVIMA 2020M-010037-R2",
+      "fechaexpedicion": "01/01/1999",
+      "fechavencimiento": "01/01/3000",
+      "estadoregistro": "Vigente",
+      "expedientecum": "208231",
+      "consecutivocum": "14",
+      "cantidadcum": "1",
+      "descripcioncomercial": "USO INSTITUCIONAL: CAJA POR 1 FRASCO AMPOLLA VIDRIO TIPO I INCOLORO. TAPON GRIS DE CAUCHO Y AGRAFE DE ALUMINIO TIPO CEBRA CON FLIP OFF PORSIN DATO1 GRAMO C/U.",
+      "estadocum": "Inactivo",
+      "fechaactivo": "06/02/2017",
+      "fechainactivo": "08/10/2020",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "J01DD04",
+      "descripcionatc": "CEFTRIAXONA",
+      "concentracion": "A",
+      "principioactivo": "CEFTRIAXONA SODICA EQUIVALENTE A CEFTRIAXONA BASE",
+      "unidadmedida": "g",
+      "cantidad": "1",
+      "unidadreferencia": "FRASCO VIAL",
+      "formafarmaceutica": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "FABRICAR Y VENDER",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "VITALIS S.A.C.I. COMPLEJO SOPÓ (PLANTA 6)"
+        }
+      ],
+      "filas_origen": 2
+    },
+    {
+      "expediente": "208231",
+      "producto": "CEFTRIAXONA 1G INYECTABLE",
+      "titular": "VITALIS S.A.C.I.",
+      "registrosanitario": "INVIMA 2020M-010037-R2",
+      "fechaexpedicion": "01/01/1999",
+      "fechavencimiento": "01/01/3000",
+      "estadoregistro": "Vigente",
+      "expedientecum": "208231",
+      "consecutivocum": "15",
+      "cantidadcum": "10",
+      "descripcioncomercial": "USO INSTITUCIONAL: CAJA POR 10 FRASCOS AMPOLLA VIDRIO TIPO I INCOLORO. TAPON GRIS DE CAUCHO Y AGRAFE DE ALUMINIO TIPO CEBRA CON FLIP OFF PORSIN DATO1 GRAMO C/U.",
+      "estadocum": "Inactivo",
+      "fechaactivo": "06/02/2017",
+      "fechainactivo": "08/10/2020",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "J01DD04",
+      "descripcionatc": "CEFTRIAXONA",
+      "concentracion": "A",
+      "principioactivo": "CEFTRIAXONA SODICA EQUIVALENTE A CEFTRIAXONA BASE",
+      "unidadmedida": "g",
+      "cantidad": "1",
+      "unidadreferencia": "FRASCO VIAL",
+      "formafarmaceutica": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "FABRICAR Y VENDER",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "VITALIS S.A.C.I. COMPLEJO SOPÓ (PLANTA 6)"
+        }
+      ],
+      "filas_origen": 2
+    },
+    {
+      "expediente": "208231",
+      "producto": "CEFTRIAXONA 1G INYECTABLE",
+      "titular": "VITALIS S.A.C.I.",
+      "registrosanitario": "INVIMA 2020M-010037-R2",
+      "fechaexpedicion": "01/01/1999",
+      "fechavencimiento": "01/01/3000",
+      "estadoregistro": "Vigente",
+      "expedientecum": "208231",
+      "consecutivocum": "16",
+      "cantidadcum": "50",
+      "descripcioncomercial": "USO INSTITUCIONAL: CAJA POR 50 FRASCOS AMPOLLA VIDRIO TIPO I INCOLORO. TAPON GRIS DE CAUCHO Y AGRAFE DE ALUMINIO TIPO CEBRA CON FLIP OFF PORSIN DATO1 GRAMO C/U.",
+      "estadocum": "Inactivo",
+      "fechaactivo": "06/02/2017",
+      "fechainactivo": "08/10/2020",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "J01DD04",
+      "descripcionatc": "CEFTRIAXONA",
+      "concentracion": "A",
+      "principioactivo": "CEFTRIAXONA SODICA EQUIVALENTE A CEFTRIAXONA BASE",
+      "unidadmedida": "g",
+      "cantidad": "1",
+      "unidadreferencia": "FRASCO VIAL",
+      "formafarmaceutica": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "FABRICAR Y VENDER",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "VITALIS S.A.C.I. COMPLEJO SOPÓ (PLANTA 6)"
+        }
+      ],
+      "filas_origen": 2
+    },
+    {
+      "expediente": "208231",
+      "producto": "CEFTRIAXONA 1G INYECTABLE",
+      "titular": "VITALIS S.A.C.I.",
+      "registrosanitario": "INVIMA 2020M-010037-R2",
+      "fechaexpedicion": "01/01/1999",
+      "fechavencimiento": "01/01/3000",
+      "estadoregistro": "Vigente",
+      "expedientecum": "208231",
+      "consecutivocum": "17",
+      "cantidadcum": "100",
+      "descripcioncomercial": "USO INSTITUCIONAL: CAJA POR 100 FRASCOS AMPOLLA VIDRIO TIPO I INCOLORO. TAPON GRIS DE CAUCHO Y AGRAFE DE ALUMINIO TIPO CEBRA CON FLIP OFF PORSIN DATO1 GRAMO C/U.",
+      "estadocum": "Inactivo",
+      "fechaactivo": "06/02/2017",
+      "fechainactivo": "08/10/2020",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "J01DD04",
+      "descripcionatc": "CEFTRIAXONA",
+      "concentracion": "A",
+      "principioactivo": "CEFTRIAXONA SODICA EQUIVALENTE A CEFTRIAXONA BASE",
+      "unidadmedida": "g",
+      "cantidad": "1",
+      "unidadreferencia": "FRASCO VIAL",
+      "formafarmaceutica": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "FABRICAR Y VENDER",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "VITALIS S.A.C.I. COMPLEJO SOPÓ (PLANTA 6)"
+        }
+      ],
+      "filas_origen": 2
+    },
+    {
+      "expediente": "208231",
+      "producto": "CEFTRIAXONA 1G INYECTABLE",
+      "titular": "VITALIS S.A.C.I.",
+      "registrosanitario": "INVIMA 2020M-010037-R2",
+      "fechaexpedicion": "01/01/1999",
+      "fechavencimiento": "01/01/3000",
+      "estadoregistro": "Vigente",
+      "expedientecum": "208231",
+      "consecutivocum": "18",
+      "cantidadcum": "400",
+      "descripcioncomercial": "CAJA POR 400 VIALES DE VIDRIO TIPO I INCOLORO. TAPON GRIS DE CAUCHO Y AGRAFE DE ALUMINIO CEBRA FLIP OFF AMARILLO",
+      "estadocum": "Activo",
+      "fechaactivo": "08/10/2020",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "J01DD04",
+      "descripcionatc": "CEFTRIAXONA",
+      "concentracion": "A",
+      "principioactivo": "CEFTRIAXONA SODICA EQUIVALENTE A CEFTRIAXONA BASE",
+      "unidadmedida": "g",
+      "cantidad": "1",
+      "unidadreferencia": "FRASCO VIAL",
+      "formafarmaceutica": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "FABRICAR Y VENDER",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "VITALIS S.A.C.I. COMPLEJO SOPÓ (PLANTA 6)"
+        }
+      ],
+      "filas_origen": 2
+    },
+    {
+      "expediente": "208231",
+      "producto": "CEFTRIAXONA 1G INYECTABLE",
+      "titular": "VITALIS S.A.C.I.",
+      "registrosanitario": "INVIMA 2020M-010037-R2",
+      "fechaexpedicion": "01/01/1999",
+      "fechavencimiento": "01/01/3000",
+      "estadoregistro": "Vigente",
+      "expedientecum": "208231",
+      "consecutivocum": "19",
+      "cantidadcum": "500",
+      "descripcioncomercial": "CAJA POR 500 VIALES DE VIDRIO TIPO I INCOLORO. TAPON GRIS DE CAUCHO Y AGRAFE DE ALUMINIO CEBRA FLIP OFF AMARILLO",
+      "estadocum": "Activo",
+      "fechaactivo": "08/10/2020",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "J01DD04",
+      "descripcionatc": "CEFTRIAXONA",
+      "concentracion": "A",
+      "principioactivo": "CEFTRIAXONA SODICA EQUIVALENTE A CEFTRIAXONA BASE",
+      "unidadmedida": "g",
+      "cantidad": "1",
+      "unidadreferencia": "FRASCO VIAL",
+      "formafarmaceutica": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "FABRICAR Y VENDER",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "VITALIS S.A.C.I. COMPLEJO SOPÓ (PLANTA 6)"
+        }
+      ],
+      "filas_origen": 2
+    },
+    {
+      "expediente": "208231",
+      "producto": "CEFTRIAXONA 1G INYECTABLE",
+      "titular": "VITALIS S.A.C.I.",
+      "registrosanitario": "INVIMA 2020M-010037-R2",
+      "fechaexpedicion": "01/01/1999",
+      "fechavencimiento": "01/01/3000",
+      "estadoregistro": "Vigente",
+      "expedientecum": "208231",
+      "consecutivocum": "2",
+      "cantidadcum": "1",
+      "descripcioncomercial": "CAJA POR 1 VIAL DE VIDRIO TIPO I INCOLORO. TAPON GRIS DE CAUCHO Y AGRAFE DE ALUMINIO CEBRA FLIP OFF AMARILLO",
+      "estadocum": "Activo",
+      "fechaactivo": "11/10/2006",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "J01DD04",
+      "descripcionatc": "CEFTRIAXONA",
+      "concentracion": "A",
+      "principioactivo": "CEFTRIAXONA SODICA EQUIVALENTE A CEFTRIAXONA BASE",
+      "unidadmedida": "g",
+      "cantidad": "1",
+      "unidadreferencia": "FRASCO VIAL",
+      "formafarmaceutica": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "FABRICAR Y VENDER",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "VITALIS S.A.C.I. COMPLEJO SOPÓ (PLANTA 6)"
+        }
+      ],
+      "filas_origen": 2
+    },
+    {
+      "expediente": "208231",
+      "producto": "CEFTRIAXONA 1G INYECTABLE",
+      "titular": "VITALIS S.A.C.I.",
+      "registrosanitario": "INVIMA 2020M-010037-R2",
+      "fechaexpedicion": "01/01/1999",
+      "fechavencimiento": "01/01/3000",
+      "estadoregistro": "Vigente",
+      "expedientecum": "208231",
+      "consecutivocum": "20",
+      "cantidadcum": "1000",
+      "descripcioncomercial": "CAJA POR 1000 VIALES DE VIDRIO TIPO I INCOLORO. TAPON GRIS DE CAUCHO Y AGRAFE DE ALUMINIO CEBRA FLIP OFF AMARILLO",
+      "estadocum": "Activo",
+      "fechaactivo": "08/10/2020",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "J01DD04",
+      "descripcionatc": "CEFTRIAXONA",
+      "concentracion": "A",
+      "principioactivo": "CEFTRIAXONA SODICA EQUIVALENTE A CEFTRIAXONA BASE",
+      "unidadmedida": "g",
+      "cantidad": "1",
+      "unidadreferencia": "FRASCO VIAL",
+      "formafarmaceutica": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "FABRICAR Y VENDER",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "VITALIS S.A.C.I. COMPLEJO SOPÓ (PLANTA 6)"
+        }
+      ],
+      "filas_origen": 2
+    },
+    {
+      "expediente": "208231",
+      "producto": "CEFTRIAXONA 1G INYECTABLE",
+      "titular": "VITALIS S.A.C.I.",
+      "registrosanitario": "INVIMA 2020M-010037-R2",
+      "fechaexpedicion": "01/01/1999",
+      "fechavencimiento": "01/01/3000",
+      "estadoregistro": "Vigente",
+      "expedientecum": "208231",
+      "consecutivocum": "3",
+      "cantidadcum": "2",
+      "descripcioncomercial": "CAJA POR 2 VIALES DE VIDRIO TIPO I INCOLORO. TAPON GRIS DE CAUCHO Y AGRAFE DE ALUMINIO CEBRA FLIP OFF AMARILLO",
+      "estadocum": "Activo",
+      "fechaactivo": "11/10/2006",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "J01DD04",
+      "descripcionatc": "CEFTRIAXONA",
+      "concentracion": "A",
+      "principioactivo": "CEFTRIAXONA SODICA EQUIVALENTE A CEFTRIAXONA BASE",
+      "unidadmedida": "g",
+      "cantidad": "1",
+      "unidadreferencia": "FRASCO VIAL",
+      "formafarmaceutica": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "FABRICAR Y VENDER",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "VITALIS S.A.C.I. COMPLEJO SOPÓ (PLANTA 6)"
+        }
+      ],
+      "filas_origen": 2
+    },
+    {
+      "expediente": "208231",
+      "producto": "CEFTRIAXONA 1G INYECTABLE",
+      "titular": "VITALIS S.A.C.I.",
+      "registrosanitario": "INVIMA 2020M-010037-R2",
+      "fechaexpedicion": "01/01/1999",
+      "fechavencimiento": "01/01/3000",
+      "estadoregistro": "Vigente",
+      "expedientecum": "208231",
+      "consecutivocum": "4",
+      "cantidadcum": "3",
+      "descripcioncomercial": "CAJA POR 3 VIALES DE VIDRIO TIPO I INCOLORO. TAPON GRIS DE CAUCHO Y AGRAFE DE ALUMINIO CEBRA FLIP OFF AMARILLO",
+      "estadocum": "Activo",
+      "fechaactivo": "11/10/2006",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "J01DD04",
+      "descripcionatc": "CEFTRIAXONA",
+      "concentracion": "A",
+      "principioactivo": "CEFTRIAXONA SODICA EQUIVALENTE A CEFTRIAXONA BASE",
+      "unidadmedida": "g",
+      "cantidad": "1",
+      "unidadreferencia": "FRASCO VIAL",
+      "formafarmaceutica": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "FABRICAR Y VENDER",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "VITALIS S.A.C.I. COMPLEJO SOPÓ (PLANTA 6)"
+        }
+      ],
+      "filas_origen": 2
+    },
+    {
+      "expediente": "208231",
+      "producto": "CEFTRIAXONA 1G INYECTABLE",
+      "titular": "VITALIS S.A.C.I.",
+      "registrosanitario": "INVIMA 2020M-010037-R2",
+      "fechaexpedicion": "01/01/1999",
+      "fechavencimiento": "01/01/3000",
+      "estadoregistro": "Vigente",
+      "expedientecum": "208231",
+      "consecutivocum": "5",
+      "cantidadcum": "5",
+      "descripcioncomercial": "CAJA POR 5 VIALES DE VIDRIO TIPO I INCOLORO. TAPON GRIS DE CAUCHO Y AGRAFE DE ALUMINIO CEBRA FLIP OFF AMARILLO",
+      "estadocum": "Activo",
+      "fechaactivo": "11/10/2006",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "J01DD04",
+      "descripcionatc": "CEFTRIAXONA",
+      "concentracion": "A",
+      "principioactivo": "CEFTRIAXONA SODICA EQUIVALENTE A CEFTRIAXONA BASE",
+      "unidadmedida": "g",
+      "cantidad": "1",
+      "unidadreferencia": "FRASCO VIAL",
+      "formafarmaceutica": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "FABRICAR Y VENDER",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "VITALIS S.A.C.I. COMPLEJO SOPÓ (PLANTA 6)"
+        }
+      ],
+      "filas_origen": 2
+    },
+    {
+      "expediente": "208231",
+      "producto": "CEFTRIAXONA 1G INYECTABLE",
+      "titular": "VITALIS S.A.C.I.",
+      "registrosanitario": "INVIMA 2020M-010037-R2",
+      "fechaexpedicion": "01/01/1999",
+      "fechavencimiento": "01/01/3000",
+      "estadoregistro": "Vigente",
+      "expedientecum": "208231",
+      "consecutivocum": "6",
+      "cantidadcum": "6",
+      "descripcioncomercial": "CAJA POR 6 VIALES DE VIDRIO TIPO I INCOLORO. TAPON GRIS DE CAUCHO Y AGRAFE DE ALUMINIO CEBRA FLIP OFF AMARILLO",
+      "estadocum": "Activo",
+      "fechaactivo": "11/10/2006",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "J01DD04",
+      "descripcionatc": "CEFTRIAXONA",
+      "concentracion": "A",
+      "principioactivo": "CEFTRIAXONA SODICA EQUIVALENTE A CEFTRIAXONA BASE",
+      "unidadmedida": "g",
+      "cantidad": "1",
+      "unidadreferencia": "FRASCO VIAL",
+      "formafarmaceutica": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "FABRICAR Y VENDER",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "VITALIS S.A.C.I. COMPLEJO SOPÓ (PLANTA 6)"
+        }
+      ],
+      "filas_origen": 2
+    },
+    {
+      "expediente": "208231",
+      "producto": "CEFTRIAXONA 1G INYECTABLE",
+      "titular": "VITALIS S.A.C.I.",
+      "registrosanitario": "INVIMA 2020M-010037-R2",
+      "fechaexpedicion": "01/01/1999",
+      "fechavencimiento": "01/01/3000",
+      "estadoregistro": "Vigente",
+      "expedientecum": "208231",
+      "consecutivocum": "8",
+      "cantidadcum": "10",
+      "descripcioncomercial": "CAJA POR 10 VIALES DE VIDRIO TIPO I INCOLORO. TAPON GRIS DE CAUCHO Y AGRAFE DE ALUMINIO CEBRA FLIP OFF AMARILLO",
+      "estadocum": "Activo",
+      "fechaactivo": "11/10/2006",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "J01DD04",
+      "descripcionatc": "CEFTRIAXONA",
+      "concentracion": "A",
+      "principioactivo": "CEFTRIAXONA SODICA EQUIVALENTE A CEFTRIAXONA BASE",
+      "unidadmedida": "g",
+      "cantidad": "1",
+      "unidadreferencia": "FRASCO VIAL",
+      "formafarmaceutica": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "FABRICAR Y VENDER",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "VITALIS S.A.C.I. COMPLEJO SOPÓ (PLANTA 6)"
+        }
+      ],
+      "filas_origen": 2
+    },
+    {
+      "expediente": "208231",
+      "producto": "CEFTRIAXONA 1G INYECTABLE",
+      "titular": "VITALIS S.A.C.I.",
+      "registrosanitario": "INVIMA 2020M-010037-R2",
+      "fechaexpedicion": "01/01/1999",
+      "fechavencimiento": "01/01/3000",
+      "estadoregistro": "Vigente",
+      "expedientecum": "208231",
+      "consecutivocum": "9",
+      "cantidadcum": "20",
+      "descripcioncomercial": "CAJA POR 20 VIALES DE VIDRIO TIPO I INCOLORO. TAPON GRIS DE CAUCHO Y AGRAFE DE ALUMINIO CEBRA FLIP OFF AMARILLO",
+      "estadocum": "Activo",
+      "fechaactivo": "09/01/2008",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "J01DD04",
+      "descripcionatc": "CEFTRIAXONA",
+      "concentracion": "A",
+      "principioactivo": "CEFTRIAXONA SODICA EQUIVALENTE A CEFTRIAXONA BASE",
+      "unidadmedida": "g",
+      "cantidad": "1",
+      "unidadreferencia": "FRASCO VIAL",
+      "formafarmaceutica": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "FABRICAR Y VENDER",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "VITALIS S.A.C.I. COMPLEJO SOPÓ (PLANTA 6)"
+        }
+      ],
+      "filas_origen": 2
+    }
+  ],
+  "exclusiones_contraste": [
+    {
+      "expediente": "19914040",
+      "producto": "AXTAR®1G POLVO ESTERIL PARA INYECCION",
+      "titular": "GRUPO UNIPHARM S.A. Y/O LABORATORIOS UNI S.A.",
+      "registrosanitario": "INVIMA 2016 M-015018-R2",
+      "fechaexpedicion": "01/25/2001",
+      "estadoregistro": "Vigente",
+      "expedientecum": "19914040",
+      "consecutivocum": "1",
+      "cantidadcum": "1",
+      "descripcioncomercial": "CAJA CON UN FRASCO VIAL DE POLIPROPILENO CLARO CON TAPÓN DE HULE SILICONADO. AGRAFE DE ALUMINIO DE 1G + UNA AMPOLLA DE VIDRIO TIPO I TRANSPARENTE DE 3.5ML DILUYENTE (AGUA ESTÉRIL PARA INYECCIÓN CON 10MG/ML DE LIDOCAINA).",
+      "estadocum": "Activo",
+      "fechaactivo": "11/10/2006",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "J01DD54",
+      "descripcionatc": "CEFTRIAXONA",
+      "concentracion": "A",
+      "principioactivo": "CEFTRIAXONA SODICA EQUIVALENTE A CEFTRIAXONA 1G",
+      "unidadmedida": "g",
+      "cantidad": "1.106",
+      "unidadreferencia": "FRASCO VIAL CON POLVO ESTERIL PARA INYECCION",
+      "formafarmaceutica": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "IMPORTAR Y VENDER",
+      "vias_cum": [
+        "INTRAMUSCULAR"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "UNIPHARM S.A."
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "GRUPO UNIPHARM S.A. Y/O LABORATORIOS UNI S.A."
+        }
+      ],
+      "filas_origen": 2,
+      "motivo_exclusion": "Solo IM, incluye lidocaína en el envase; no IV."
+    },
+    {
+      "expediente": "19914040",
+      "producto": "AXTAR®1G POLVO ESTERIL PARA INYECCION",
+      "titular": "GRUPO UNIPHARM S.A. Y/O LABORATORIOS UNI S.A.",
+      "registrosanitario": "INVIMA 2016 M-015018-R2",
+      "fechaexpedicion": "01/25/2001",
+      "estadoregistro": "Vigente",
+      "expedientecum": "19914040",
+      "consecutivocum": "2",
+      "cantidadcum": "1",
+      "descripcioncomercial": "MUESTRA MEDICA: CAJA CON UN FRASCO VIAL DE POLIPROPILENO CLARO CON TAPÓN DE HULE SILICONADO. AGRAFE DE ALUMINIO DE 1G + UNA AMPOLLA DE VIDRIO TIPO I TRANSPARENTE DE 3.5ML DILUYENTE (AGUA ESTÉRIL PARA INYECCIÓN CON 10MG/ML DE LIDOCAINA).",
+      "estadocum": "Activo",
+      "fechaactivo": "02/02/2007",
+      "muestramedica": "Si",
+      "unidad": "U",
+      "atc": "J01DD54",
+      "descripcionatc": "CEFTRIAXONA",
+      "concentracion": "A",
+      "principioactivo": "CEFTRIAXONA SODICA EQUIVALENTE A CEFTRIAXONA 1G",
+      "unidadmedida": "g",
+      "cantidad": "1.106",
+      "unidadreferencia": "FRASCO VIAL CON POLVO ESTERIL PARA INYECCION",
+      "formafarmaceutica": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "IMPORTAR Y VENDER",
+      "vias_cum": [
+        "INTRAMUSCULAR"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "UNIPHARM S.A."
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "GRUPO UNIPHARM S.A. Y/O LABORATORIOS UNI S.A."
+        }
+      ],
+      "filas_origen": 2,
+      "motivo_exclusion": "Solo IM, incluye lidocaína en el envase; no IV."
+    },
+    {
+      "expediente": "19914040",
+      "producto": "AXTAR®1G POLVO ESTERIL PARA INYECCION",
+      "titular": "GRUPO UNIPHARM S.A. Y/O LABORATORIOS UNI S.A.",
+      "registrosanitario": "INVIMA 2016 M-015018-R2",
+      "fechaexpedicion": "01/25/2001",
+      "estadoregistro": "Vigente",
+      "expedientecum": "19914040",
+      "consecutivocum": "3",
+      "cantidadcum": "50",
+      "descripcioncomercial": "CAJA CON 50 VIALES DE POLIPROPILENO CLARO CON TAPÓN DE HULE SILICONADO. AGRAFE SW ALUMINIO DE 1 G + CAJA CON 50 AMPOLLAS DE VIDRIO TIPO I TRANSPARENTE DE 3.5 ML DILUYENTE (AGUA ESTÉRIL PARA INYECCIÓN CON 10 MG/ML DE LIDOCAÍNA).",
+      "estadocum": "Activo",
+      "fechaactivo": "09/03/2018",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "J01DD54",
+      "descripcionatc": "CEFTRIAXONA",
+      "concentracion": "A",
+      "principioactivo": "CEFTRIAXONA SODICA EQUIVALENTE A CEFTRIAXONA 1G",
+      "unidadmedida": "g",
+      "cantidad": "1.106",
+      "unidadreferencia": "FRASCO VIAL CON POLVO ESTERIL PARA INYECCION",
+      "formafarmaceutica": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "IMPORTAR Y VENDER",
+      "vias_cum": [
+        "INTRAMUSCULAR"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "UNIPHARM S.A."
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "GRUPO UNIPHARM S.A. Y/O LABORATORIOS UNI S.A."
+        }
+      ],
+      "filas_origen": 2,
+      "motivo_exclusion": "Solo IM, incluye lidocaína en el envase; no IV."
+    },
+    {
+      "expediente": "42669",
+      "producto": "CEFTRIANINYECTABLE 1 G.",
+      "titular": "LABORATORIOS CHALVER DE COLOMBIA S.A.S",
+      "registrosanitario": "INVIMA 2016M-004426-R2",
+      "fechaexpedicion": "03/13/1996",
+      "estadoregistro": "Vigente",
+      "expedientecum": "42669",
+      "consecutivocum": "1",
+      "cantidadcum": "15",
+      "descripcioncomercial": "CAJA POR 15 FRASCOS VIAL DE VIDRIO INCOLOROSIN DATOTIPO ISIN DATOCON TAPON EN BROMOBUTILOSIN DATOGRIS Y AGRAFE DE ALUMINIO FLIP CAP BLANCOSIN DATOX 1 G.SIN DATOEN CAJA PLEGADIZA",
+      "estadocum": "Activo",
+      "fechaactivo": "11/10/2006",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "J01DD54",
+      "descripcionatc": "CEFTRIAXONA",
+      "concentracion": "E",
+      "principioactivo": "1.177 G DE CEFTRIAXONADISODICA3.5 H2O .EQUIVALENTE ADE CEFTRIAXONA",
+      "unidadmedida": "g",
+      "cantidad": "1",
+      "unidadreferencia": "FRASCO VIAL",
+      "formafarmaceutica": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "FABRICAR Y VENDER",
+      "vias_cum": [
+        "PARENTERAL"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "FARMALOGICA S.A."
+        },
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "LABORATORIOS CHALVER DE COLOMBIA S.A.S"
+        }
+      ],
+      "filas_origen": 2,
+      "motivo_exclusion": "CUM solo PARENTERAL; uno contiene lidocaína, otro agua; aclarar vías por etiqueta, no inferir IV."
+    },
+    {
+      "expediente": "42669",
+      "producto": "CEFTRIANINYECTABLE 1 G.",
+      "titular": "LABORATORIOS CHALVER DE COLOMBIA S.A.S",
+      "registrosanitario": "INVIMA 2016M-004426-R2",
+      "fechaexpedicion": "03/13/1996",
+      "estadoregistro": "Vigente",
+      "expedientecum": "42669",
+      "consecutivocum": "2",
+      "cantidadcum": "1",
+      "descripcioncomercial": "CAJA POR UN FRASCO VIALSIN DATODE VIDRIO TIPO I CON TAPON EN BROMOBUTILO GRISSIN DATOY AGRAFE DE ALUMINIOSIN DATOFLIP CAP BLANCO X 1 G. + UNA AMPOLLA DE VIDRIOSIN DATOINCOLORO TIPO I CON DILUYENTESIN DATOLIDOCAINA AL 1 % X 3.5 ML",
+      "estadocum": "Activo",
+      "fechaactivo": "11/10/2006",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "J01DD54",
+      "descripcionatc": "CEFTRIAXONA",
+      "concentracion": "E",
+      "principioactivo": "1.177 G DE CEFTRIAXONADISODICA3.5 H2O .EQUIVALENTE ADE CEFTRIAXONA",
+      "unidadmedida": "g",
+      "cantidad": "1",
+      "unidadreferencia": "FRASCO VIAL",
+      "formafarmaceutica": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "FABRICAR Y VENDER",
+      "vias_cum": [
+        "PARENTERAL"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "FARMALOGICA S.A."
+        },
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "LABORATORIOS CHALVER DE COLOMBIA S.A.S"
+        }
+      ],
+      "filas_origen": 2,
+      "motivo_exclusion": "CUM solo PARENTERAL; uno contiene lidocaína, otro agua; aclarar vías por etiqueta, no inferir IV."
+    },
+    {
+      "expediente": "42669",
+      "producto": "CEFTRIANINYECTABLE 1 G.",
+      "titular": "LABORATORIOS CHALVER DE COLOMBIA S.A.S",
+      "registrosanitario": "INVIMA 2016M-004426-R2",
+      "fechaexpedicion": "03/13/1996",
+      "estadoregistro": "Vigente",
+      "expedientecum": "42669",
+      "consecutivocum": "3",
+      "cantidadcum": "1",
+      "descripcioncomercial": "CAJA POR UN FRASCO VIALSIN DATODE VIDRIO TIPO I CON TAPON EN BROMOBUTILO GRISSIN DATOY AGRAFE DE ALUMINIOSIN DATOFLIP CAP BLANCO X 1 G. + UNA AMPOLLA DE VIDRIOSIN DATOINCOLORO TIPO I CON DILUYENTESIN DATOAGUA ESTERILSIN DATOPARA INYECCIONSIN DATOX 10 ML",
+      "estadocum": "Activo",
+      "fechaactivo": "11/10/2006",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "J01DD54",
+      "descripcionatc": "CEFTRIAXONA",
+      "concentracion": "E",
+      "principioactivo": "1.177 G DE CEFTRIAXONADISODICA3.5 H2O .EQUIVALENTE ADE CEFTRIAXONA",
+      "unidadmedida": "g",
+      "cantidad": "1",
+      "unidadreferencia": "FRASCO VIAL",
+      "formafarmaceutica": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "FABRICAR Y VENDER",
+      "vias_cum": [
+        "PARENTERAL"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "FARMALOGICA S.A."
+        },
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "LABORATORIOS CHALVER DE COLOMBIA S.A.S"
+        }
+      ],
+      "filas_origen": 2,
+      "motivo_exclusion": "CUM solo PARENTERAL; uno contiene lidocaína, otro agua; aclarar vías por etiqueta, no inferir IV."
+    }
+  ],
+  "registro_octubre": {
+    "19914040": {
+      "paginas": [
+        52
+      ],
+      "coincidencias": [
+        [
+          52,
+          "1223        19914040                                                                          INVIMA 2016 M-015018-R2         Vigente         IMPORTAR Y VENDER"
+        ]
+      ]
+    },
+    "19919587": {
+      "paginas": [
+        53
+      ],
+      "coincidencias": [
+        [
+          53,
+          "1265        19919587                                                                        INVIMA 2019M-0000406-R2         Vigente      IMPORTAR Y VENDER      AUROBINDO PHARMA LTD"
+        ]
+      ]
+    },
+    "19981442": {
+      "paginas": [
+        111
+      ],
+      "coincidencias": [
+        [
+          111,
+          "2654        19981442      ESTERIL PARA RECONSTITUIR A                                       INVIMA 2023M-0007934-R2         Vigente      IMPORTAR Y VENDER      VENUS REMEDIES LIMITED"
+        ]
+      ]
+    },
+    "19985517": {
+      "paginas": [
+        115
+      ],
+      "coincidencias": [
+        [
+          115,
+          "2742        19985517            CEFTRIAXONA 1G             EQUIVALENTE A CEFTRIAXONA        INVIMA 2023M-0008081-R2        Vigente       FABRICAR Y VENDER          FARMALOGICA S.A."
+        ]
+      ]
+    },
+    "20028604": {
+      "paginas": [
+        164
+      ],
+      "coincidencias": [
+        [
+          164,
+          "3930        20028604             CEFTRIDELT®                                                 INVIMA 2022M-0012048-R2         Vigente         IMPORTAR Y VENDER         LABORATORIOS DELTA S.A.S."
+        ]
+      ]
+    },
+    "20055495": {
+      "paginas": [
+        188
+      ],
+      "coincidencias": [
+        [
+          188,
+          "4498        20055495      PARA RECONSTITUIR SOLUCION                                         INVIMA 2020M-0014541-R1        Vigente      IMPORTAR Y VENDER"
+        ]
+      ]
+    },
+    "20104687": {
+      "paginas": [
+        241
+      ],
+      "coincidencias": [
+        [
+          241,
+          "5764        20104687          CEFTRIAXONA 1.0 G                                            INVIMA 2017M-0017672          Vigente      FABRICAR Y VENDER     VICAR FARMACEUTICA S.A."
+        ]
+      ]
+    },
+    "20125717": {
+      "paginas": [
+        259
+      ],
+      "coincidencias": [
+        [
+          259,
+          "6210        20125717                                       HEMIHEPTAHIDRATADA 1,193         INVIMA 2019M-0019351          Vigente      IMPORTAR Y VENDER   ANTIBIOTICOS DA COLOMBIA S.A.S."
+        ]
+      ]
+    },
+    "20139692": {
+      "paginas": [],
+      "coincidencias": []
+    },
+    "20142863": {
+      "paginas": [
+        277
+      ],
+      "coincidencias": [
+        [
+          277,
+          "6643        20142863      RECONSTITUIR A SOLUCION         HEMIHEPTAHIDRATADA DISODICA       INVIMA 2019M-0019285          Vigente      IMPORTAR Y VENDER     EUROFARMA COLOMBIA S.A.S."
+        ]
+      ]
+    },
+    "20160174": {
+      "paginas": [
+        293
+      ],
+      "coincidencias": [
+        [
+          293,
+          "7024        20160174           CEFTRIAXONA 1G          HEMIHEPTAHIDRATO EQUIVALENTE       INVIMA 2020M-0019759         Vigente         IMPORTAR Y VENDER          NORSTRAY & NUART S.A.S."
+        ]
+      ]
+    },
+    "20166360": {
+      "paginas": [
+        298
+      ],
+      "coincidencias": [
+        [
+          298,
+          "7130        20166360                                                                         INVIMA 2021M-0020022         Vigente         IMPORTAR Y VENDER           PROCLIN PHARMA S.A."
+        ]
+      ]
+    },
+    "20208606": {
+      "paginas": [
+        336
+      ],
+      "coincidencias": [
+        [
+          336,
+          "8038        20208606    CEFTRIAXONA PARA INYECCIÓN 1 G                                       INVIMA 2023M-0021066         Vigente         IMPORTAR Y VENDER            SETAA PHARMA S.A.S."
+        ]
+      ]
+    },
+    "20210307": {
+      "paginas": [
+        337
+      ],
+      "coincidencias": [
+        [
+          337,
+          "8078        20210307    PARA RECONSTITUIR A SOLUCION          GRAMOS EQUIVALENTE A         INVIMA 2024M-0021336        Vigente         FABRICAR Y VENDER            BIOSELECT S.A.C.I."
+        ]
+      ]
+    },
+    "20266106": {
+      "paginas": [
+        383
+      ],
+      "coincidencias": [
+        [
+          383,
+          "9166        20266106     CEFTRIAXONA SÓDICA 1GRAMO       HEMIHEPTAHIDRATADA DISÓDICA     INVIMA 2025M-0022551        Vigente      IMPORTAR Y VENDER          HOLLAND GROUP SAS"
+        ]
+      ]
+    },
+    "208231": {
+      "paginas": [
+        34
+      ],
+      "coincidencias": [
+        [
+          34,
+          "790         208231       CEFTRIAXONA 1G INYECTABLE                                          INVIMA 2020M-010037-R2         Vigente         FABRICAR Y VENDER               VITALIS S.A.C.I."
+        ]
+      ]
+    },
+    "42669": {
+      "paginas": [
+        20
+      ],
+      "coincidencias": [
+        [
+          20,
+          "457          42669       CEFTRIAN INYECTABLE 1 G.         3,5 H2O , EQUIVALENTE A DE     INVIMA 2016M-004426-R2        Vigente         FABRICAR Y VENDER"
+        ]
+      ]
+    }
+  },
+  "expedientes": 14,
+  "cum_unicos": 57,
+  "activos_nominales": 45,
+  "muestras": 0,
+  "contrastes": {
+    "registro_octubre": "https://www.invima.gov.co/biblioteca/download/146366",
+    "abastecimiento_noviembre": "https://www.invima.gov.co/biblioteca/download/146334#page=76",
+    "acta_baxter": "https://www.invima.gov.co/legacy-files/medicamentos_sala_especializada_medicamentos_sintesis/Acta-No-29-de-2018-SEM.pdf#page=61",
+    "aclaracion_baxter": "https://www.invima.gov.co/biblioteca/download/122742#page=58",
+    "observaciones": [
+      "Baxter exp20139692, consulta exacta CUM 0 y no listado octubre, concepto histórico 1 g/50 mL (forma liofilizada), no afirmar presentación comercial vigente lista para infundir.",
+      "AXTAR exp19914040 solo IM con lidocaína, excluido; CEFTRIAN exp42669 vía PARENTERAL sin especificar, -2 contiene diluyente lidocaína, -3 agua, no afirmar IV a partir del término parenteral.",
+      "19985517-3 Inactivo describe frasco 10 g mientras cantidad estructurada 1 g; discrepancia sin corregir por inferencia. Otros CUM del expediente describen reconstituir a/con 5 mL agua, no autorizar velocidad ni extrapolar a los demás productos.",
+      "TRIAXIN 20142863-1 inactivo; diluyente agua 10 mL por presentación; no stock.",
+      "Abastecimiento noviembre #70 p76, último seguimiento 29/05/2026 no desabastecido, no confirma stock IPS."
+    ]
+  }
+}
