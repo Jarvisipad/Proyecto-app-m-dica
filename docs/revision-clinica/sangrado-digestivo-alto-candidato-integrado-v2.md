@@ -84,3 +84,7 @@ No se han agregado al vademécum productivo ni se han contado nuevos expedientes
 ## Matriz de cierre
 
 Valoración, diagnóstico, diferenciación, gravedad, tiempos y disposición: candidato parcial con fuentes; no validado. Farmacología, ajuste, administración e inventario: sin verificar totalmente. Fuente colombiana actual nacional: no identificada en búsqueda focalizada. Recursos/ruta de referencia y seguimiento: decisión IPS. Pruebas estructurales del documento (nodos alcanzables, salidas válidas, hallazgos únicos, enlaces de fuentes) no validan conducta médica. Aprobación: **pendiente de validación clínica por Emiro**. Ningún cambio en HTML/algoritmo asistencial.
+
+### Continuidad documental — vasoactivos (27/12/2026, 06:15 Colombia)
+
+Se han conciliado seis CUM activos nominales de tres expedientes para octreótido/terlipresina de acción aguda en [el expediente VAV01–10](sda-vasoactivos-variceales-20261227.md) y [el registro documental](vademecum-productos-vasoactivos-variceales.json). Se distinguen ampollas SC/IV de LAR IM y radiofármaco; polvo con solvente de solución preparada; acetato y base. Everpressin en monitorización por reducción de oferta; no confirma stock. El acta Glypressin exige monitorización circulatoria continua y capacidad intensiva; no habilitar orden automática en centro sin esos recursos. No se ha obtenido IPP final local ni aprobado la administración. Continúan abiertos SDA14/SDA18, N08 y demás medicamentos/fases; el candidato previo y el HTML permanecen sin cambio asistencial.

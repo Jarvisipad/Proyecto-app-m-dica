@@ -1,0 +1,429 @@
+{
+  "fecha_consulta": "2026-12-27",
+  "estado": "candidato documental; no aprobado, no usar como prescripción",
+  "fuente_cum": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+  "consultas": [
+    {
+      "grupo": "oct",
+      "filtro": "(atc='H01CB02' OR lower(principioactivo) like '%octreot%' OR lower(producto) like '%sandostatin%')",
+      "filas": 20,
+      "expedientes": 4,
+      "cum_unicos": 5
+    },
+    {
+      "grupo": "ter",
+      "filtro": "(atc='H01BA04' OR lower(principioactivo) like '%terlipres%' OR lower(producto) like '%glypressin%')",
+      "filas": 10,
+      "expedientes": 2,
+      "cum_unicos": 4
+    }
+  ],
+  "productos": [
+    {
+      "expediente": "20007947",
+      "producto": "SANDOSTATIN® AMPOLLAS 0.1 MG",
+      "titular": "NOVARTIS PHARMA AG",
+      "registrosanitario": "INVIMA 2009M-0010249",
+      "fechaexpedicion": "12/09/2009",
+      "estadoregistro": "Vigente",
+      "expedientecum": "20007947",
+      "consecutivocum": "1",
+      "cantidadcum": "1",
+      "descripcioncomercial": "CAJA X 1 AMPOLLA DE VIDRIO INCOLORO X 1 ML",
+      "estadocum": "Activo",
+      "fechaactivo": "09/08/2009",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "H01CB02",
+      "descripcionatc": "OCTREOTIDO",
+      "concentracion": "A",
+      "principioactivo": "OCTREOTIDA",
+      "unidadmedida": "mg",
+      "cantidad": "0.1",
+      "unidadreferencia": "AMPOLLA",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "modalidad": "IMPORTAR Y VENDER",
+      "vias_cum": [
+        "INTRAVENOSA",
+        "SUBCUTANEA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "DELPHARM DIJON"
+        },
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "NOVARTIS PHARMA STEIN A.G."
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "NOVARTIS DE COLOMBIA S.A."
+        }
+      ],
+      "filas_origen": 6
+    },
+    {
+      "expediente": "20007947",
+      "producto": "SANDOSTATIN® AMPOLLAS 0.1 MG",
+      "titular": "NOVARTIS PHARMA AG",
+      "registrosanitario": "INVIMA 2009M-0010249",
+      "fechaexpedicion": "12/09/2009",
+      "estadoregistro": "Vigente",
+      "expedientecum": "20007947",
+      "consecutivocum": "2",
+      "cantidadcum": "5",
+      "descripcioncomercial": "CAJA X 5 AMPOLLAS DE VIDRIO INCOLORO X 1 ML",
+      "estadocum": "Activo",
+      "fechaactivo": "09/08/2009",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "H01CB02",
+      "descripcionatc": "OCTREOTIDO",
+      "concentracion": "A",
+      "principioactivo": "OCTREOTIDA",
+      "unidadmedida": "mg",
+      "cantidad": "0.1",
+      "unidadreferencia": "AMPOLLA",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "modalidad": "IMPORTAR Y VENDER",
+      "ium": "1O1048001000100",
+      "vias_cum": [
+        "INTRAVENOSA",
+        "SUBCUTANEA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "DELPHARM DIJON"
+        },
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "NOVARTIS PHARMA STEIN A.G."
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "NOVARTIS DE COLOMBIA S.A."
+        }
+      ],
+      "filas_origen": 6
+    },
+    {
+      "expediente": "19979420",
+      "producto": "GLYPRESSIN ® 1 MG",
+      "titular": "FERRING GMBH",
+      "registrosanitario": "INVIMA 2019M-0007481-R1",
+      "fechaexpedicion": "11/06/2007",
+      "estadoregistro": "Vigente",
+      "expedientecum": "19979420",
+      "consecutivocum": "1",
+      "cantidadcum": "1",
+      "descripcioncomercial": "CAJA POR 1 AMPOLLETA CON POLVO LIOFILIZADO + 1 AMPOLLETA CON SOLVENTE",
+      "estadocum": "Activo",
+      "fechaactivo": "07/19/2007",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "H01BA04",
+      "descripcionatc": "TERLIPRESINA",
+      "concentracion": "A",
+      "principioactivo": "TERLIPRESINA ACETATO 1 MILIGRAMO EQUIVALENTE A TELIPRESINA BASE",
+      "unidadmedida": "mg",
+      "cantidad": "0.86",
+      "unidadreferencia": "CADA VIAL",
+      "formafarmaceutica": "POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "IMPORTAR Y VENDER",
+      "vias_cum": [
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "FERRING GMBH"
+        },
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "HAUPT PHARMA WÛLFING GMBH"
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "LABORATORIOS BIOPAS S.A"
+        }
+      ],
+      "filas_origen": 3
+    },
+    {
+      "expediente": "19979420",
+      "producto": "GLYPRESSIN ® 1 MG",
+      "titular": "FERRING GMBH",
+      "registrosanitario": "INVIMA 2019M-0007481-R1",
+      "fechaexpedicion": "11/06/2007",
+      "estadoregistro": "Vigente",
+      "expedientecum": "19979420",
+      "consecutivocum": "2",
+      "cantidadcum": "5",
+      "descripcioncomercial": "CAJA POR 5 AMPOLLETAS CON POLVO LIOFILIZADO + 5SIN DATOAMPOLLETAS CON SOLVENTE",
+      "estadocum": "Activo",
+      "fechaactivo": "07/19/2007",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "H01BA04",
+      "descripcionatc": "TERLIPRESINA",
+      "concentracion": "A",
+      "principioactivo": "TERLIPRESINA ACETATO 1 MILIGRAMO EQUIVALENTE A TELIPRESINA BASE",
+      "unidadmedida": "mg",
+      "cantidad": "0.86",
+      "unidadreferencia": "CADA VIAL",
+      "formafarmaceutica": "POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "IMPORTAR Y VENDER",
+      "vias_cum": [
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "FERRING GMBH"
+        },
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "HAUPT PHARMA WÛLFING GMBH"
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "LABORATORIOS BIOPAS S.A"
+        }
+      ],
+      "filas_origen": 3
+    },
+    {
+      "expediente": "20131527",
+      "producto": "EVERPRESSIN® SOLUCIÓN INYECTABLE 1 MG/5ML",
+      "titular": "EVER VALINJECT GMBH.",
+      "registrosanitario": "INVIMA 2019M-0018721",
+      "fechaexpedicion": "01/25/2019",
+      "estadoregistro": "Vigente",
+      "expedientecum": "20131527",
+      "consecutivocum": "1",
+      "cantidadcum": "1",
+      "descripcioncomercial": "CAJA POR 1 VIALSIN DATODE VIDRIO INCOLORO TIPO I DE 5 ML. TAPÓN DE CAUCHO DE BROMOBUTILO Y UN TAPÓN DE ALUMINIO CON CIERRE FLIP-OFF",
+      "estadocum": "Activo",
+      "fechaactivo": "05/15/2018",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "H01BA04",
+      "descripcionatc": "TERLIPRESINA",
+      "concentracion": "A",
+      "principioactivo": "TERLIPRESINA ACETATO 1 MG CORRESPONDIENTE A TERLIPRESINA",
+      "unidadmedida": "mg",
+      "cantidad": "0.85",
+      "unidadreferencia": "VIAL DE 5 ML DE SOLUCIÓN",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "modalidad": "IMPORTAR Y VENDER",
+      "vias_cum": [
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "EVER PHARMA JENA GMBH"
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "PROCLIN PHARMA S.A."
+        }
+      ],
+      "filas_origen": 2
+    },
+    {
+      "expediente": "20131527",
+      "producto": "EVERPRESSIN® SOLUCIÓN INYECTABLE 1 MG/5ML",
+      "titular": "EVER VALINJECT GMBH.",
+      "registrosanitario": "INVIMA 2019M-0018721",
+      "fechaexpedicion": "01/25/2019",
+      "estadoregistro": "Vigente",
+      "expedientecum": "20131527",
+      "consecutivocum": "2",
+      "cantidadcum": "5",
+      "descripcioncomercial": "CAJA POR 5 VIALES DE VIDRIO INCOLORO TIPO I DE 5 ML. TAPÓN DE CAUCHO DE BROMOBUTILO Y UN TAPÓN DE ALUMINIO CON CIERRE FLIP-OFF",
+      "estadocum": "Activo",
+      "fechaactivo": "05/30/2018",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "H01BA04",
+      "descripcionatc": "TERLIPRESINA",
+      "concentracion": "A",
+      "principioactivo": "TERLIPRESINA ACETATO 1 MG CORRESPONDIENTE A TERLIPRESINA",
+      "unidadmedida": "mg",
+      "cantidad": "0.85",
+      "unidadreferencia": "VIAL DE 5 ML DE SOLUCIÓN",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "modalidad": "IMPORTAR Y VENDER",
+      "vias_cum": [
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "EVER PHARMA JENA GMBH"
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "PROCLIN PHARMA S.A."
+        }
+      ],
+      "filas_origen": 2
+    }
+  ],
+  "exclusiones": [
+    {
+      "expediente": "20215015",
+      "producto": "TEKTROTYD 20 MICROGRAMOS KIT PARA PREPARACIÓN RADIOFARMACÉUTICA",
+      "titular": "NARODOWE CENTRUM BADAN JADROWYCH",
+      "registrosanitario": "INVIMA 2023M-0020870",
+      "fechaexpedicion": "01/27/2023",
+      "estadoregistro": "Vigente",
+      "expedientecum": "20215015",
+      "consecutivocum": "1",
+      "cantidadcum": "1",
+      "descripcioncomercial": "CAJA POR DOS VIALES QUE CONTIENEN: -VIAL I. VIAL DE VIDRIO TIPO I CONTENIENDO HYNIC-[D-PHE1. TYR3-OCTREOTIDA] TRIFLUOROACETATO 20 MICROGRAMOS. -VIAL II. VIAL DE VIDRIO TIPO I CONTENIENDO EL RESTO DE LOS EXCIPIENTES.",
+      "estadocum": "Activo",
+      "fechaactivo": "07/11/2022",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "V09IA07",
+      "descripcionatc": "TECNECIO (99MTC) HYNIO-OCTREOTIDA",
+      "concentracion": "S",
+      "principioactivo": "HYNIC-[D-PHE1. TYR3-OCTREOTIDA] TRIFLUOROACETATO. EQUIVALENTE A 16 MICROGRAMOS DE PÉPTIDO NETO",
+      "unidadmedida": "µg",
+      "cantidad": "20",
+      "unidadreferencia": "VIAL I",
+      "formafarmaceutica": "SIN DATO",
+      "modalidad": "IMPORTAR Y VENDER",
+      "vias_cum": [
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "NARODOWE CENTRUM BADAN JADROWYCH"
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "ISOMEDIX TECHNOLOGY S.A.S."
+        }
+      ],
+      "filas_origen": 2,
+      "motivo_exclusion": "Kit radiofarmacéutico diagnóstico; no octreótido terapéutico"
+    },
+    {
+      "expediente": "228254",
+      "producto": "SANDOSTATIN® LAR20 MGMICROESFERAS PARA INYECCION",
+      "titular": "NOVARTIS PHARMA STEIN A.G. PHARMACEUTICAL OPERATIONS SCHEWEIZ",
+      "registrosanitario": "INVIMA 2019M-011766-R2",
+      "fechaexpedicion": "01/01/1999",
+      "estadoregistro": "Vigente",
+      "expedientecum": "228254",
+      "consecutivocum": "1",
+      "cantidadcum": "1",
+      "descripcioncomercial": "CAJA CON UNA BANDEJA RÍGIDA DE PLÁSTICO CONTENIENDOSIN DATOVIAL DE SANDOSTATIN®LAR® 20 MG DE VIDRIOSIN DATOTIPO I CONSIN DATOSIN DATOTAPÓNSIN DATO GOMA DESIN DATOBROMOBUTILO RECUBIERTO CON MATERIAL FLUOROELASTOMÉRICO YSIN DATOCÁPSULA DE ALUMINIO CONSIN DATOCIERRE FLIP OFFSIN DATOYSIN DATODISCO DESIN DATOCOLOR ROJOSIN DATOOSCURO. JERINGA PRECARGADA DE VEHÍCULO (2.0 ML) + ADAPTADOR PARA EL VIAL. AGUJA HIPODERMICA CON DISPOSITIVO DE SEGURIDAD.",
+      "estadocum": "Activo",
+      "fechaactivo": "11/10/2006",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "H01CB02",
+      "descripcionatc": "OCTREOTIDO",
+      "concentracion": "A",
+      "principioactivo": "ACETATO DE OCTREOTIDA EQUIVALENTE A OCTREOTIDABASE",
+      "unidadmedida": "mg",
+      "cantidad": "20",
+      "unidadreferencia": "VIAL",
+      "formafarmaceutica": "POLVO ESTERIL PARA RECONSTITUIR A SUSPENSIONINYECTABLE",
+      "modalidad": "IMPORTAR Y VENDER",
+      "ium": "1O1063541000100",
+      "vias_cum": [
+        "INTRAMUSCULAR"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "ABBOTT BIOLOGICALS B.V."
+        },
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "NOVARTIS PHARMACEUTICAL MANUFACTURING GMBH"
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "NOVARTIS DE COLOMBIA S.A."
+        }
+      ],
+      "filas_origen": 3,
+      "motivo_exclusion": "Depot LAR intramuscular, no para control agudo"
+    },
+    {
+      "expediente": "228256",
+      "producto": "SANDOSTATIN® LAR® 30 MG MICROESFERAS PARA INYECCION",
+      "titular": "NOVARTIS PHARMA A.G.",
+      "registrosanitario": "INVIMA 2019M-011700-R2",
+      "fechaexpedicion": "01/01/1999",
+      "estadoregistro": "Vigente",
+      "expedientecum": "228256",
+      "consecutivocum": "2",
+      "cantidadcum": "1",
+      "descripcioncomercial": "CAJA CON UNA BANDEJA RÍGIDA DE PLÁSTICO CON VIAL DE SANDOSTATIN® LAR® 30. JERINGA PRECARGADA DE VEHÍCULO(2.0 ML) ADAPTADOR.AGUJA",
+      "estadocum": "Activo",
+      "fechaactivo": "11/10/2006",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "H01CB02",
+      "descripcionatc": "OCTREOTIDO",
+      "concentracion": "A",
+      "principioactivo": "ACETATO DE OCTREOTIDAEQUIVALENTE A OCTREOTIDABASE",
+      "unidadmedida": "mg",
+      "cantidad": "30",
+      "unidadreferencia": "VIAL",
+      "formafarmaceutica": "POLVO ESTERIL PARA RECONSTITUIR A SUSPENSIONINYECTABLE",
+      "modalidad": "IMPORTAR Y VENDER",
+      "ium": "1O1063531000100",
+      "vias_cum": [
+        "INTRAMUSCULAR"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "ABBOTT BIOLOGICAL B.V."
+        },
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "NOVARTIS PHARMACEUTICAL MANUFACTURING GMBH"
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "NOVARTIS DE COLOMBIA S.A."
+        }
+      ],
+      "filas_origen": 3,
+      "motivo_exclusion": "Depot LAR intramuscular, no para control agudo"
+    }
+  ],
+  "expedientes": 3,
+  "cum_unicos": 6,
+  "activos_nominales": 6,
+  "muestras": 0,
+  "contrastes": {
+    "registro_octubre": "https://www.invima.gov.co/biblioteca/download/146366",
+    "abastecimiento_noviembre": "https://www.invima.gov.co/biblioteca/download/146334#page=69",
+    "acta_oct": "https://www.invima.gov.co/invima_website/static/attachments/medicamentos_sala_especializada_medicamentos_sintesis/ACTA-01-SEGUNDA-PARTE-SEMNNIMB-2018.pdf#page=131",
+    "acta_ter": "https://www.invima.gov.co/biblioteca/download/123660#page=83",
+    "fichas_extranjeras": [
+      "https://cima.aemps.es/cima/dochtml/ft/59559/FT_59559.html",
+      "https://cima.aemps.es/cima/dochtml/ft/61412/FT_61412.html",
+      "https://cima.aemps.es/cima/dochtml/ft/82806/FT_82806.html"
+    ],
+    "observaciones": [
+      "Sandostatin de liberación inmediata: 100 mcg/1 mL por ampolla, ambas vías SC/IV presentes por CUM; evitar perder una vía al deduplicar. No se observó presentación 500 mcg por ampolla en la consulta.",
+      "Glypressin: polvo con solvente, 1 mg acetato = 0,86 mg base por vial; Everpressin: solución 1 mg acetato/5 mL = 0,85 mg base. No igualar sal/base ni extrapolar instrucciones de preparación.",
+      "Everpressin 1 mg/5 mL figura en monitorización por reducción de oferta, no agotamiento general ni confirmación de stock IPS.",
+      "IPP final colombiano de los tres productos no cotejado. Fichas AEMPS extranjeras solo contraste."
+    ]
+  }
+}
