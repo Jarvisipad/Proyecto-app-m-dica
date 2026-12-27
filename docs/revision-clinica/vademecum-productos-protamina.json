@@ -1,0 +1,90 @@
+{
+  "fecha_colombia": "2026-12-27",
+  "base": "a03ac916049340554cbbc2eca32c630413f74e6c",
+  "estado": "documental parcial; no aprobada ni ejecutable",
+  "fuentes": {
+    "cum": {
+      "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+      "consulta": "atc like 'V03AB14%' or upper(principioactivo) like '%PROTAMIN%' or upper(producto) like '%PROTAMIN%'",
+      "reconsulta": "expediente='20079687'"
+    },
+    "registro": "https://www.invima.gov.co/biblioteca/download/146366#page=213",
+    "abastecimiento": "https://www.invima.gov.co/biblioteca/download/146334#page=59",
+    "mvnd": "https://www.invima.gov.co/biblioteca/download/146189#page=33",
+    "acta2019": "https://www.invima.gov.co/biblioteca/download/124201#page=53",
+    "acta2023": "https://www.invima.gov.co/invima_website/static/attachments/medicamentos_sala_especializada_medicamentos_sintesis/ACTA_20No._2004_20DE_202023_20SEM_20S_C3_A9ptima_20parte_1.pdf#page=8",
+    "ficha": "https://www.biomedicalpharmasas.com/pdf/DT-GEN-02%20Ficha%20tecnica%20de%20Protamyn%201000%20UI.pdf"
+  },
+  "conteos": {
+    "filas_amplias": 3,
+    "filas_exactas": 3,
+    "expedientes": 1,
+    "cum_unicos": 3,
+    "activos_nominales": 3,
+    "activos_muestra": 0,
+    "insertos_finales": 0,
+    "fichas_fabricante_historicas": 1
+  },
+  "producto": {
+    "expediente": "20079687",
+    "producto": "PROTAMYN 1000® UI/ML AMPOLLA",
+    "titular": "BIOMEDICALPHARMA LTDA.",
+    "registrosanitario": "INVIMA 2015M-0016494",
+    "estadoregistro": "Vigente",
+    "principioactivo": "CLORHIDRATO DE PROTAMINA",
+    "atc": "V03AB14",
+    "formafarmaceutica": "SOLUCION INYECTABLE",
+    "cantidad": "5000",
+    "unidadmedida": "UI",
+    "unidadreferencia": "AMPOLLA X 5 ML DE SOLUCIÓN INYECTABLE",
+    "nombrerol": "ARBOFARMA S.A.S.",
+    "tiporol": "FABRICANTE",
+    "fechavencimiento": "01/01/3000",
+    "ficha_fecha_revision": "09/09/2022, versión 2, próxima revisión septiembre 2025 no comprobada",
+    "concentracion_nominal": "1000 UI/mL; ficha fabricante indica 50 mg clorhidrato/5 mL",
+    "estado_IPP": "sin verificar",
+    "estado_IPS": "sin verificar",
+    "cum": [
+      {
+        "cantidadcum": "1",
+        "descripcioncomercial": "CAJA X 1 AMPOLLA DE VIDRIO INCOLORO TIPO I X 5 ML DE SOLUCIÓN INYECTABLE.",
+        "estadocum": "Activo",
+        "muestramedica": "No",
+        "viaadministracion": "INTRAVENOSA",
+        "ium": "1P1039971003101",
+        "fechaactivo": "03/25/2015",
+        "fechainactivo": "01/01/2021",
+        "codigo": "20079687-1"
+      },
+      {
+        "cantidadcum": "5",
+        "descripcioncomercial": "CAJA X 5 AMPOLLAS DE VIDRIO INCOLORO TIPO I X 5 ML DE SOLUCIÓN INYECTABLE CADA UNA.",
+        "estadocum": "Activo",
+        "muestramedica": "No",
+        "viaadministracion": "INTRAVENOSA",
+        "ium": "1P1039971003102",
+        "fechaactivo": "10/23/2015",
+        "fechainactivo": "01/01/2021",
+        "codigo": "20079687-2"
+      },
+      {
+        "cantidadcum": "50",
+        "descripcioncomercial": "CAJA X 50 AMPOLLAS DE VIDRIO INCOLORO TIPO I X 5 ML DE SOLUCIÓN INYECTABLE CADA UNA.",
+        "estadocum": "Activo",
+        "muestramedica": "No",
+        "viaadministracion": "INTRAVENOSA",
+        "ium": "1P1039971003100",
+        "fechaactivo": "10/23/2015",
+        "fechainactivo": "01/01/2021",
+        "codigo": "20079687-3"
+      }
+    ]
+  },
+  "alertas": [
+    "Tres CUM activos nominales pese a fecha inactivo 01/01/2021 en los tres; requerir confirmación administrativa, no resolver por inferencia. Fecha de vencimiento 01/01/3000 del conjunto no implica vigencia ilimitada.",
+    "Ficha titular SAS, CUM y lista octubre LTDA; verificar titular/IPP vigente.",
+    "Ficha fabricante indica caja x50 solo; CUM 1/5/50, no inferir stock.",
+    "Ficha mezcla términos clorhidrato y sulfato en precauciones; no extrapolar equivalencia de masa/potencia a otro producto.",
+    "No se halló sulfato monocomponente en CUM consultado; no inferir inexistencia, no usar medicamento de importación sin verificar."
+  ]
+}
