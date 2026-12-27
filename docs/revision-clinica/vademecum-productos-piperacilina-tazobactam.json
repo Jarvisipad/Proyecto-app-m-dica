@@ -1,0 +1,2813 @@
+{
+  "fecha_consulta": "2026-12-27",
+  "estado": "candidato documental no aprobado; no prueba stock o indicación",
+  "fuentes": {
+    "CUM": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+    "filtro": "atc='J01CR05' OR lower(principioactivo) like '%piperacilin%'",
+    "contraste": "lower(principioactivo) like '%tazobactam%' OR lower(producto) like '%tazocin%' OR expediente in ('203143','19988366')",
+    "octubre": "https://www.invima.gov.co/biblioteca/download/146366",
+    "temporales": "https://www.invima.gov.co/biblioteca/download/146368",
+    "abastecimiento": "https://www.invima.gov.co/biblioteca/download/146334",
+    "resolucion_20218987": "https://webservice.invima.gov.co/registros/pdf/16703298_2025001256.pdf"
+  },
+  "conteos": {
+    "filas_base": 380,
+    "filas_contraste": 224,
+    "expedientes": 16,
+    "cum_unicos": 99,
+    "activos_nominales": 65,
+    "muestras_activas": 2,
+    "inactivos": 34,
+    "iv_im_ambiguos": 12,
+    "iv_im_ambiguos_activos": 6,
+    "solo_iv": 87,
+    "solo_iv_activos": 59,
+    "insertos_finales_verificados": 0
+  },
+  "productos": [
+    {
+      "expediente": "19969105",
+      "producto": "PIPERACILINA 4G + TAZOBACTAM 0.5G POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "registro": "INVIMA 2022M-0006639-R2",
+      "titular": "VITALIS S.A.C.I.",
+      "estado_registro_CUM": "Vigente",
+      "forma": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "registro_octubre": [
+        {
+          "pagina": 99,
+          "texto": "2360        19969105        0,5G POLVO ESTERIL PARA         GRAMOS EQUIVALENTES A        INVIMA 2022M-0006639-R2        Vigente      FABRICAR Y VENDER          VITALIS S.A.C.I."
+        }
+      ],
+      "roles": [
+        {
+          "nombre": "VITALIS S.A.C.I. COMPLEJO SOPO PLANTA 1",
+          "rol": "FABRICANTE"
+        }
+      ],
+      "CUM": [
+        {
+          "cum": "19969105-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "1",
+          "descripcion": "CAJA PLEGADIZA CON 1 FRASCO AMPOLLA EN VIDRIO TIPO II INCOLORO POR 4.5 G",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "PIPERACILINA SODICA4.180 GRAMOS EQUIVALENTES A PIPELACILINA BASE",
+              "cantidad": "4",
+              "unidad": "g",
+              "referencia": "FRASCO AMPOLLA"
+            },
+            {
+              "principio_activo": "TAZOBACTAM SODICO 0.538 GRAMOS EQUIVALENTES A TAZOBACTAM BASE",
+              "cantidad": "0.5",
+              "unidad": "g",
+              "referencia": "FRASCO AMPOLLA"
+            }
+          ]
+        },
+        {
+          "cum": "19969105-2",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidad_empaque": "9",
+          "descripcion": "CAJA POR 2 FRASCOS - AMPOLLA DE VIDRIO TIPO II INCOLORO X 4.5 GRAMOS",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "PIPERACILINA SODICA4.180 GRAMOS EQUIVALENTES A PIPELACILINA BASE",
+              "cantidad": "4",
+              "unidad": "g",
+              "referencia": "FRASCO AMPOLLA"
+            },
+            {
+              "principio_activo": "TAZOBACTAM SODICO 0.538 GRAMOS EQUIVALENTES A TAZOBACTAM BASE",
+              "cantidad": "0.5",
+              "unidad": "g",
+              "referencia": "FRASCO AMPOLLA"
+            }
+          ]
+        },
+        {
+          "cum": "19969105-3",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidad_empaque": "13.5",
+          "descripcion": "CAJA POR 3 FRASCOS - AMPOLLA DE VIDRIO TIPO II INCOLORO X 4.5 GRAMOS",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "PIPERACILINA SODICA4.180 GRAMOS EQUIVALENTES A PIPELACILINA BASE",
+              "cantidad": "4",
+              "unidad": "g",
+              "referencia": "FRASCO AMPOLLA"
+            },
+            {
+              "principio_activo": "TAZOBACTAM SODICO 0.538 GRAMOS EQUIVALENTES A TAZOBACTAM BASE",
+              "cantidad": "0.5",
+              "unidad": "g",
+              "referencia": "FRASCO AMPOLLA"
+            }
+          ]
+        },
+        {
+          "cum": "19969105-4",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidad_empaque": "27",
+          "descripcion": "CAJA PORSIN DATO6 FRASCOS - AMPOLLA DE VIDRIO TIPO II INCOLORO X 4.5 GRAMOS",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "PIPERACILINA SODICA4.180 GRAMOS EQUIVALENTES A PIPELACILINA BASE",
+              "cantidad": "4",
+              "unidad": "g",
+              "referencia": "FRASCO AMPOLLA"
+            },
+            {
+              "principio_activo": "TAZOBACTAM SODICO 0.538 GRAMOS EQUIVALENTES A TAZOBACTAM BASE",
+              "cantidad": "0.5",
+              "unidad": "g",
+              "referencia": "FRASCO AMPOLLA"
+            }
+          ]
+        },
+        {
+          "cum": "19969105-5",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidad_empaque": "40.5",
+          "descripcion": "CAJA POR 9 FRASCOS - AMPOLLA DE VIDRIO TIPO II INCOLORO X 4.5 GRAMOS",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "PIPERACILINA SODICA4.180 GRAMOS EQUIVALENTES A PIPELACILINA BASE",
+              "cantidad": "4",
+              "unidad": "g",
+              "referencia": "FRASCO AMPOLLA"
+            },
+            {
+              "principio_activo": "TAZOBACTAM SODICO 0.538 GRAMOS EQUIVALENTES A TAZOBACTAM BASE",
+              "cantidad": "0.5",
+              "unidad": "g",
+              "referencia": "FRASCO AMPOLLA"
+            }
+          ]
+        },
+        {
+          "cum": "19969105-6",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidad_empaque": "22.5",
+          "descripcion": "CAJA POR 5 FRASCOS - AMPOLLA DE VIDRIO TIPO II INCOLORO X 4.5 GRAMOS",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "PIPERACILINA SODICA4.180 GRAMOS EQUIVALENTES A PIPELACILINA BASE",
+              "cantidad": "4",
+              "unidad": "g",
+              "referencia": "FRASCO AMPOLLA"
+            },
+            {
+              "principio_activo": "TAZOBACTAM SODICO 0.538 GRAMOS EQUIVALENTES A TAZOBACTAM BASE",
+              "cantidad": "0.5",
+              "unidad": "g",
+              "referencia": "FRASCO AMPOLLA"
+            }
+          ]
+        },
+        {
+          "cum": "19969105-7",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "10",
+          "descripcion": "CAJA PLEGADIZA CON 10 FRASCOS AMPOLLA EN VIDRIO TIPO II INCOLORO POR 4.5 G C/U.",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "PIPERACILINA SODICA4.180 GRAMOS EQUIVALENTES A PIPELACILINA BASE",
+              "cantidad": "4",
+              "unidad": "g",
+              "referencia": "FRASCO AMPOLLA"
+            },
+            {
+              "principio_activo": "TAZOBACTAM SODICO 0.538 GRAMOS EQUIVALENTES A TAZOBACTAM BASE",
+              "cantidad": "0.5",
+              "unidad": "g",
+              "referencia": "FRASCO AMPOLLA"
+            }
+          ]
+        },
+        {
+          "cum": "19969105-8",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidad_empaque": "90",
+          "descripcion": "CAJA POR 20 FRASCOS-AMPOLLA DE VIDRIO TIPO II INCOLORO X 4.5 GRAMOS",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "PIPERACILINA SODICA4.180 GRAMOS EQUIVALENTES A PIPELACILINA BASE",
+              "cantidad": "4",
+              "unidad": "g",
+              "referencia": "FRASCO AMPOLLA"
+            },
+            {
+              "principio_activo": "TAZOBACTAM SODICO 0.538 GRAMOS EQUIVALENTES A TAZOBACTAM BASE",
+              "cantidad": "0.5",
+              "unidad": "g",
+              "referencia": "FRASCO AMPOLLA"
+            }
+          ]
+        },
+        {
+          "cum": "19969105-9",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidad_empaque": "112.5",
+          "descripcion": "CAJA POR 25 FRASCOS -AMPOLLA DE VIDRIO TIPO II INCOLOROX 4.5 GRAMOS",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "PIPERACILINA SODICA4.180 GRAMOS EQUIVALENTES A PIPELACILINA BASE",
+              "cantidad": "4",
+              "unidad": "g",
+              "referencia": "FRASCO AMPOLLA"
+            },
+            {
+              "principio_activo": "TAZOBACTAM SODICO 0.538 GRAMOS EQUIVALENTES A TAZOBACTAM BASE",
+              "cantidad": "0.5",
+              "unidad": "g",
+              "referencia": "FRASCO AMPOLLA"
+            }
+          ]
+        },
+        {
+          "cum": "19969105-10",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "50",
+          "descripcion": "CAJA PLEGADIZA CON 50 FRASCOS AMPOLLA EN VIDRIO TIPO II INCOLORO POR 4.5 GSIN DATOC/U.",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "PIPERACILINA SODICA4.180 GRAMOS EQUIVALENTES A PIPELACILINA BASE",
+              "cantidad": "4",
+              "unidad": "g",
+              "referencia": "FRASCO AMPOLLA"
+            },
+            {
+              "principio_activo": "TAZOBACTAM SODICO 0.538 GRAMOS EQUIVALENTES A TAZOBACTAM BASE",
+              "cantidad": "0.5",
+              "unidad": "g",
+              "referencia": "FRASCO AMPOLLA"
+            }
+          ]
+        },
+        {
+          "cum": "19969105-11",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "100",
+          "descripcion": "CAJA PLEGADIZA CON 100 FRASCOS AMPOLLA EN VIDRIO TIPO II INCOLORO POR 4.5 GSIN DATOC/U.",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "PIPERACILINA SODICA4.180 GRAMOS EQUIVALENTES A PIPELACILINA BASE",
+              "cantidad": "4",
+              "unidad": "g",
+              "referencia": "FRASCO AMPOLLA"
+            },
+            {
+              "principio_activo": "TAZOBACTAM SODICO 0.538 GRAMOS EQUIVALENTES A TAZOBACTAM BASE",
+              "cantidad": "0.5",
+              "unidad": "g",
+              "referencia": "FRASCO AMPOLLA"
+            }
+          ]
+        },
+        {
+          "cum": "19969105-12",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "1",
+          "descripcion": "CAJA PLEGADIZA CON 1 VIAL VIDRIO TIPO I TRANSPARENTE. CON TAPÓN DE CAUCHO BROMOBUTILO Y AGRAFE ALUMINIO TIPO CEBRA CON FLIP OFF POR 4.5 G",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "PIPERACILINA SODICA4.180 GRAMOS EQUIVALENTES A PIPELACILINA BASE",
+              "cantidad": "4",
+              "unidad": "g",
+              "referencia": "FRASCO AMPOLLA"
+            },
+            {
+              "principio_activo": "TAZOBACTAM SODICO 0.538 GRAMOS EQUIVALENTES A TAZOBACTAM BASE",
+              "cantidad": "0.5",
+              "unidad": "g",
+              "referencia": "FRASCO AMPOLLA"
+            }
+          ]
+        },
+        {
+          "cum": "19969105-13",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "10",
+          "descripcion": "CAJA PLEGADIZA CON 10 VIAL VIDRIO TIPO I TRANSPARENTE. CON TAPÓN DE CAUCHO BROMOBUTILO Y AGRAFE ALUMINIO TIPO CEBRA CON FLIP OFF POR 4.5 G C/U.",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "PIPERACILINA SODICA4.180 GRAMOS EQUIVALENTES A PIPELACILINA BASE",
+              "cantidad": "4",
+              "unidad": "g",
+              "referencia": "FRASCO AMPOLLA"
+            },
+            {
+              "principio_activo": "TAZOBACTAM SODICO 0.538 GRAMOS EQUIVALENTES A TAZOBACTAM BASE",
+              "cantidad": "0.5",
+              "unidad": "g",
+              "referencia": "FRASCO AMPOLLA"
+            }
+          ]
+        },
+        {
+          "cum": "19969105-14",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "50",
+          "descripcion": "CAJA PLEGADIZA CON 50 VIAL VIDRIO TIPO I TRANSPARENTE. CON TAPÓN DE CAUCHO BROMOBUTILO Y AGRAFE ALUMINIO TIPO CEBRA CON FLIP OFF POR 4.5 G C/U.",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "PIPERACILINA SODICA4.180 GRAMOS EQUIVALENTES A PIPELACILINA BASE",
+              "cantidad": "4",
+              "unidad": "g",
+              "referencia": "FRASCO AMPOLLA"
+            },
+            {
+              "principio_activo": "TAZOBACTAM SODICO 0.538 GRAMOS EQUIVALENTES A TAZOBACTAM BASE",
+              "cantidad": "0.5",
+              "unidad": "g",
+              "referencia": "FRASCO AMPOLLA"
+            }
+          ]
+        },
+        {
+          "cum": "19969105-15",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "100",
+          "descripcion": "CAJA PLEGADIZA CON 100 VIAL VIDRIO TIPO I TRANSPARENTE. CON TAPÓN DE CAUCHO BROMOBUTILO Y AGRAFE ALUMINIO TIPO CEBRA CON FLIP OFF POR 4.5 G C/U.",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "PIPERACILINA SODICA4.180 GRAMOS EQUIVALENTES A PIPELACILINA BASE",
+              "cantidad": "4",
+              "unidad": "g",
+              "referencia": "FRASCO AMPOLLA"
+            },
+            {
+              "principio_activo": "TAZOBACTAM SODICO 0.538 GRAMOS EQUIVALENTES A TAZOBACTAM BASE",
+              "cantidad": "0.5",
+              "unidad": "g",
+              "referencia": "FRASCO AMPOLLA"
+            }
+          ]
+        }
+      ],
+      "insertos_finales_verificados": 0,
+      "estado": "contraste documental; no habilitado"
+    },
+    {
+      "expediente": "19974254",
+      "producto": "SUMIMED PIPERTAZO®",
+      "registro": "INVIMA 2020M-0007071-R1",
+      "titular": "BLAU FARMACÉUTICA COLOMBIA S.A.S.",
+      "estado_registro_CUM": "Vigente",
+      "forma": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "registro_octubre": [
+        {
+          "pagina": 103,
+          "texto": "2462        19974254         SUMIMED PIPERTAZO®            EQUIVALENTE A PIPERACILINA     INVIMA 2020M-0007071-R1        Vigente      IMPORTAR Y VENDER"
+        }
+      ],
+      "roles": [
+        {
+          "nombre": "BLAU FARMACÉUTICA COLOMBIA S.A.S.",
+          "rol": "IMPORTADOR"
+        },
+        {
+          "nombre": "BLAU FARMACÉUTICA S.A.",
+          "rol": "FABRICANTE"
+        }
+      ],
+      "CUM": [
+        {
+          "cum": "19974254-1",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidad_empaque": "22.5",
+          "descripcion": "CAJASIN DATOPORSIN DATO5SIN DATOFRASCOS AMPOLLA CONSIN DATO4.5SIN DATOG DE POLVO ESTÉRILSIN DATOPARA RECONSTIUIR A 50 ML CON 20SIN DATOML DE AGUA PARA INYECCIÓN OSIN DATO NACLSIN DATOALSIN DATO0.9%",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "PIPERACILINASÓDICA 4.17GEQUIVALENTE A PIPERACILINABASE",
+              "cantidad": "4",
+              "unidad": "g",
+              "referencia": "FRASCOAMPOLLA"
+            },
+            {
+              "principio_activo": "TAZOBACTAMSÓDICO 0.537 EQUIVALENTE ATAZOBACTAM",
+              "cantidad": "0.5",
+              "unidad": "g",
+              "referencia": "FRASCOAMPOLLA"
+            }
+          ]
+        },
+        {
+          "cum": "19974254-2",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidad_empaque": "45",
+          "descripcion": "CAJA POR 10SIN DATOFRASCOS AMPOLLA CONSIN DATO4.5SIN DATOG DE POLVO ESTÉRILSIN DATOPARA RECONSTIUIR A 50 ML CON 20SIN DATOML DE AGUA PARA INYECCIÓN OSIN DATO NACLSIN DATOALSIN DATO0.9%",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "PIPERACILINASÓDICA 4.17GEQUIVALENTE A PIPERACILINABASE",
+              "cantidad": "4",
+              "unidad": "g",
+              "referencia": "FRASCOAMPOLLA"
+            },
+            {
+              "principio_activo": "TAZOBACTAMSÓDICO 0.537 EQUIVALENTE ATAZOBACTAM",
+              "cantidad": "0.5",
+              "unidad": "g",
+              "referencia": "FRASCOAMPOLLA"
+            }
+          ]
+        },
+        {
+          "cum": "19974254-3",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidad_empaque": "90",
+          "descripcion": "CAJA POR 20SIN DATOFRASCOS AMPOLLA CONSIN DATO4.5SIN DATOG DE POLVO ESTÉRILSIN DATOPARA RECONSTIUIR A 50 ML CON 20SIN DATOML DE AGUA PARA INYECCIÓN OSIN DATO NACLSIN DATOALSIN DATO0.9%",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "PIPERACILINASÓDICA 4.17GEQUIVALENTE A PIPERACILINABASE",
+              "cantidad": "4",
+              "unidad": "g",
+              "referencia": "FRASCOAMPOLLA"
+            },
+            {
+              "principio_activo": "TAZOBACTAMSÓDICO 0.537 EQUIVALENTE ATAZOBACTAM",
+              "cantidad": "0.5",
+              "unidad": "g",
+              "referencia": "FRASCOAMPOLLA"
+            }
+          ]
+        },
+        {
+          "cum": "19974254-4",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidad_empaque": "112.5",
+          "descripcion": "CAJA POR 25SIN DATOFRASCOS AMPOLLA CONSIN DATO4.5SIN DATOG DE POLVO ESTÉRILSIN DATOPARA RECONSTIUIR A 50 ML CON 20SIN DATOML DE AGUA PARA INYECCIÓN OSIN DATO NACLSIN DATOALSIN DATO0.9%",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "PIPERACILINASÓDICA 4.17GEQUIVALENTE A PIPERACILINABASE",
+              "cantidad": "4",
+              "unidad": "g",
+              "referencia": "FRASCOAMPOLLA"
+            },
+            {
+              "principio_activo": "TAZOBACTAMSÓDICO 0.537 EQUIVALENTE ATAZOBACTAM",
+              "cantidad": "0.5",
+              "unidad": "g",
+              "referencia": "FRASCOAMPOLLA"
+            }
+          ]
+        },
+        {
+          "cum": "19974254-5",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidad_empaque": "225",
+          "descripcion": "CAJA POR 50SIN DATOFRASCOS AMPOLLA CONSIN DATO4.5SIN DATOG DE POLVO ESTÉRILSIN DATOPARA RECONSTIUIR A 50 ML CON 20SIN DATOML DE AGUA PARA INYECCIÓN OSIN DATO NACLSIN DATOALSIN DATO0.9%",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "PIPERACILINASÓDICA 4.17GEQUIVALENTE A PIPERACILINABASE",
+              "cantidad": "4",
+              "unidad": "g",
+              "referencia": "FRASCOAMPOLLA"
+            },
+            {
+              "principio_activo": "TAZOBACTAMSÓDICO 0.537 EQUIVALENTE ATAZOBACTAM",
+              "cantidad": "0.5",
+              "unidad": "g",
+              "referencia": "FRASCOAMPOLLA"
+            }
+          ]
+        },
+        {
+          "cum": "19974254-6",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidad_empaque": "450",
+          "descripcion": "CAJA POR 100SIN DATOFRASCOS AMPOLLA CONSIN DATO4.5SIN DATOG DE POLVO ESTÉRILSIN DATOPARA RECONSTIUIR A 50 ML CON 20SIN DATOML DE AGUA PARA INYECCIÓN OSIN DATO NACLSIN DATOALSIN DATO0.9%",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "PIPERACILINASÓDICA 4.17GEQUIVALENTE A PIPERACILINABASE",
+              "cantidad": "4",
+              "unidad": "g",
+              "referencia": "FRASCOAMPOLLA"
+            },
+            {
+              "principio_activo": "TAZOBACTAMSÓDICO 0.537 EQUIVALENTE ATAZOBACTAM",
+              "cantidad": "0.5",
+              "unidad": "g",
+              "referencia": "FRASCOAMPOLLA"
+            }
+          ]
+        },
+        {
+          "cum": "19974254-7",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "5",
+          "descripcion": "CAJA POR 5SIN DATOFRASCOS AMPOLLA DE VIDRIO TRANSPARENTE TIPO I . TAPÓN DE BROMOBUTILO GRIS. PRECINTO DE ALUMINIO CON TAPA FLIP OF.",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "PIPERACILINASÓDICA 4.17GEQUIVALENTE A PIPERACILINABASE",
+              "cantidad": "4",
+              "unidad": "g",
+              "referencia": "FRASCOAMPOLLA"
+            },
+            {
+              "principio_activo": "TAZOBACTAMSÓDICO 0.537 EQUIVALENTE ATAZOBACTAM",
+              "cantidad": "0.5",
+              "unidad": "g",
+              "referencia": "FRASCOAMPOLLA"
+            }
+          ]
+        },
+        {
+          "cum": "19974254-8",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "10",
+          "descripcion": "CAJA POR 10 FRASCOS AMPOLLA DE VIDRIO TRANSPARENTE TIPO I . TAPÓN DE BROMOBUTILO GRIS. PRECINTO DE ALUMINIO CON TAPA FLIP OF.",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "PIPERACILINASÓDICA 4.17GEQUIVALENTE A PIPERACILINABASE",
+              "cantidad": "4",
+              "unidad": "g",
+              "referencia": "FRASCOAMPOLLA"
+            },
+            {
+              "principio_activo": "TAZOBACTAMSÓDICO 0.537 EQUIVALENTE ATAZOBACTAM",
+              "cantidad": "0.5",
+              "unidad": "g",
+              "referencia": "FRASCOAMPOLLA"
+            }
+          ]
+        },
+        {
+          "cum": "19974254-9",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "20",
+          "descripcion": "CAJA POR 20 FRASCOS AMPOLLA DE VIDRIO TRANSPARENTE TIPO I . TAPÓN DE BROMOBUTILO GRIS. PRECINTO DE ALUMINIO CON TAPA FLIP OF.",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "PIPERACILINASÓDICA 4.17GEQUIVALENTE A PIPERACILINABASE",
+              "cantidad": "4",
+              "unidad": "g",
+              "referencia": "FRASCOAMPOLLA"
+            },
+            {
+              "principio_activo": "TAZOBACTAMSÓDICO 0.537 EQUIVALENTE ATAZOBACTAM",
+              "cantidad": "0.5",
+              "unidad": "g",
+              "referencia": "FRASCOAMPOLLA"
+            }
+          ]
+        },
+        {
+          "cum": "19974254-10",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "25",
+          "descripcion": "CAJA POR 25 FRASCOS AMPOLLA DE VIDRIO TRANSPARENTE TIPO I . TAPÓN DE BROMOBUTILO GRIS. PRECINTO DE ALUMINIO CON TAPA FLIP OF.",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "PIPERACILINASÓDICA 4.17GEQUIVALENTE A PIPERACILINABASE",
+              "cantidad": "4",
+              "unidad": "g",
+              "referencia": "FRASCOAMPOLLA"
+            },
+            {
+              "principio_activo": "TAZOBACTAMSÓDICO 0.537 EQUIVALENTE ATAZOBACTAM",
+              "cantidad": "0.5",
+              "unidad": "g",
+              "referencia": "FRASCOAMPOLLA"
+            }
+          ]
+        },
+        {
+          "cum": "19974254-11",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "50",
+          "descripcion": "CAJA POR 50 FRASCOS AMPOLLA DE VIDRIO TRANSPARENTE TIPO I . TAPÓN DE BROMOBUTILO GRIS. PRECINTO DE ALUMINIO CON TAPA FLIP OF.",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "PIPERACILINASÓDICA 4.17GEQUIVALENTE A PIPERACILINABASE",
+              "cantidad": "4",
+              "unidad": "g",
+              "referencia": "FRASCOAMPOLLA"
+            },
+            {
+              "principio_activo": "TAZOBACTAMSÓDICO 0.537 EQUIVALENTE ATAZOBACTAM",
+              "cantidad": "0.5",
+              "unidad": "g",
+              "referencia": "FRASCOAMPOLLA"
+            }
+          ]
+        },
+        {
+          "cum": "19974254-12",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "100",
+          "descripcion": "CAJA POR 100SIN DATOFRASCOS AMPOLLA DE VIDRIO TRANSPARENTE TIPO I . TAPÓN DE BROMOBUTILO GRIS. PRECINTO DE ALUMINIO CON TAPA FLIP OF.",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "PIPERACILINASÓDICA 4.17GEQUIVALENTE A PIPERACILINABASE",
+              "cantidad": "4",
+              "unidad": "g",
+              "referencia": "FRASCOAMPOLLA"
+            },
+            {
+              "principio_activo": "TAZOBACTAMSÓDICO 0.537 EQUIVALENTE ATAZOBACTAM",
+              "cantidad": "0.5",
+              "unidad": "g",
+              "referencia": "FRASCOAMPOLLA"
+            }
+          ]
+        }
+      ],
+      "insertos_finales_verificados": 0,
+      "estado": "contraste documental; no habilitado",
+      "alerta": "Todos los CUM traen IV e IM; no autorizar IM. Descripciones históricas de reconstitución inactivas. Verificar inserto de la presentación vigente."
+    },
+    {
+      "expediente": "20005168",
+      "producto": "TAPECTAM®",
+      "registro": "INVIMA 2019M-0009760-R1",
+      "titular": "PROCAPS S.A.",
+      "estado_registro_CUM": "Vigente",
+      "forma": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "registro_octubre": [
+        {
+          "pagina": 139,
+          "texto": "3316        20005168              TAPECTAM®                 TAZOBACTAM SODICO ESTERIL:       INVIMA 2019M-0009760-R1        Vigente      FABRICAR Y VENDER           PROCAPS S.A."
+        }
+      ],
+      "roles": [
+        {
+          "nombre": "PHARMAYECT S.A. (PLANTA PENICILINICOS)",
+          "rol": "FABRICANTE"
+        }
+      ],
+      "CUM": [
+        {
+          "cum": "20005168-1",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidad_empaque": "1",
+          "descripcion": "CAJA POR 1 FRASCO VIAL DE VIDRIO TRANSPARENTE TIPO I",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEZCLA DE PIPERACILINA SODICA Y TAZOBACTAM SODICO ESTERIL:PIPERACILINA SODICA EQUIVALENTE A PIPERACILINA BASE",
+              "cantidad": "4",
+              "unidad": "g",
+              "referencia": "VIAL CON POLVO ESTÉRIL PARA RECONSTITUIR"
+            },
+            {
+              "principio_activo": "TAZOBACTAM SODICO EQUIVALENTE ATAZOBACTAM BASE",
+              "cantidad": "0.5",
+              "unidad": "g",
+              "referencia": "VIAL CON POLVO ESTÉRIL PARA RECONSTITUIR"
+            }
+          ]
+        },
+        {
+          "cum": "20005168-2",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidad_empaque": "5",
+          "descripcion": "CAJA POR 5 FRASCOS VIALES DE VIDRIO TRANSPARENTE TIPO I",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEZCLA DE PIPERACILINA SODICA Y TAZOBACTAM SODICO ESTERIL:PIPERACILINA SODICA EQUIVALENTE A PIPERACILINA BASE",
+              "cantidad": "4",
+              "unidad": "g",
+              "referencia": "VIAL CON POLVO ESTÉRIL PARA RECONSTITUIR"
+            },
+            {
+              "principio_activo": "TAZOBACTAM SODICO EQUIVALENTE ATAZOBACTAM BASE",
+              "cantidad": "0.5",
+              "unidad": "g",
+              "referencia": "VIAL CON POLVO ESTÉRIL PARA RECONSTITUIR"
+            }
+          ]
+        },
+        {
+          "cum": "20005168-3",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidad_empaque": "10",
+          "descripcion": "CAJA POR 10 FRASCOS VIALES DE VIDRIO TRANSPARENTE TIPO I",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEZCLA DE PIPERACILINA SODICA Y TAZOBACTAM SODICO ESTERIL:PIPERACILINA SODICA EQUIVALENTE A PIPERACILINA BASE",
+              "cantidad": "4",
+              "unidad": "g",
+              "referencia": "VIAL CON POLVO ESTÉRIL PARA RECONSTITUIR"
+            },
+            {
+              "principio_activo": "TAZOBACTAM SODICO EQUIVALENTE ATAZOBACTAM BASE",
+              "cantidad": "0.5",
+              "unidad": "g",
+              "referencia": "VIAL CON POLVO ESTÉRIL PARA RECONSTITUIR"
+            }
+          ]
+        },
+        {
+          "cum": "20005168-4",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidad_empaque": "25",
+          "descripcion": "CAJA POR 25 FRASCOS VIALES DE VIDRIO TRANSPARENTE TIPO I",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEZCLA DE PIPERACILINA SODICA Y TAZOBACTAM SODICO ESTERIL:PIPERACILINA SODICA EQUIVALENTE A PIPERACILINA BASE",
+              "cantidad": "4",
+              "unidad": "g",
+              "referencia": "VIAL CON POLVO ESTÉRIL PARA RECONSTITUIR"
+            },
+            {
+              "principio_activo": "TAZOBACTAM SODICO EQUIVALENTE ATAZOBACTAM BASE",
+              "cantidad": "0.5",
+              "unidad": "g",
+              "referencia": "VIAL CON POLVO ESTÉRIL PARA RECONSTITUIR"
+            }
+          ]
+        },
+        {
+          "cum": "20005168-5",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidad_empaque": "50",
+          "descripcion": "CAJA POR 50 FRASCOS VIALES DE VIDRIO TRANSPARENTE TIPO I PARA ENTIDADES",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEZCLA DE PIPERACILINA SODICA Y TAZOBACTAM SODICO ESTERIL:PIPERACILINA SODICA EQUIVALENTE A PIPERACILINA BASE",
+              "cantidad": "4",
+              "unidad": "g",
+              "referencia": "VIAL CON POLVO ESTÉRIL PARA RECONSTITUIR"
+            },
+            {
+              "principio_activo": "TAZOBACTAM SODICO EQUIVALENTE ATAZOBACTAM BASE",
+              "cantidad": "0.5",
+              "unidad": "g",
+              "referencia": "VIAL CON POLVO ESTÉRIL PARA RECONSTITUIR"
+            }
+          ]
+        },
+        {
+          "cum": "20005168-6",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidad_empaque": "100",
+          "descripcion": "CAJA POR 100 FRASCOS VIALES DE VIDRIO TRANSPARENTE TIPO I PARA ENTIDADES",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEZCLA DE PIPERACILINA SODICA Y TAZOBACTAM SODICO ESTERIL:PIPERACILINA SODICA EQUIVALENTE A PIPERACILINA BASE",
+              "cantidad": "4",
+              "unidad": "g",
+              "referencia": "VIAL CON POLVO ESTÉRIL PARA RECONSTITUIR"
+            },
+            {
+              "principio_activo": "TAZOBACTAM SODICO EQUIVALENTE ATAZOBACTAM BASE",
+              "cantidad": "0.5",
+              "unidad": "g",
+              "referencia": "VIAL CON POLVO ESTÉRIL PARA RECONSTITUIR"
+            }
+          ]
+        },
+        {
+          "cum": "20005168-7",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "1",
+          "descripcion": "CAJA PORSIN DATO1SIN DATOFRASCO VIAL DE VIDRIO TIPO I TRANSPARENTE Y AGRAFE FLIP OFF VIOLETA CON ADAPTADOR PARA RECONSTRUCCIÓN. ME",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEZCLA DE PIPERACILINA SODICA Y TAZOBACTAM SODICO ESTERIL:PIPERACILINA SODICA EQUIVALENTE A PIPERACILINA BASE",
+              "cantidad": "4",
+              "unidad": "g",
+              "referencia": "VIAL CON POLVO ESTÉRIL PARA RECONSTITUIR"
+            },
+            {
+              "principio_activo": "TAZOBACTAM SODICO EQUIVALENTE ATAZOBACTAM BASE",
+              "cantidad": "0.5",
+              "unidad": "g",
+              "referencia": "VIAL CON POLVO ESTÉRIL PARA RECONSTITUIR"
+            }
+          ]
+        },
+        {
+          "cum": "20005168-8",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "5",
+          "descripcion": "CAJA PORSIN DATO5SIN DATOFRASCOS VIALES DE VIDRIO TIPO I TRANSPARENTE Y AGRAFE FLIP OFF VIOLETA CON ADAPTADOR PARA RECONSTRUCCIÓN. ME",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEZCLA DE PIPERACILINA SODICA Y TAZOBACTAM SODICO ESTERIL:PIPERACILINA SODICA EQUIVALENTE A PIPERACILINA BASE",
+              "cantidad": "4",
+              "unidad": "g",
+              "referencia": "VIAL CON POLVO ESTÉRIL PARA RECONSTITUIR"
+            },
+            {
+              "principio_activo": "TAZOBACTAM SODICO EQUIVALENTE ATAZOBACTAM BASE",
+              "cantidad": "0.5",
+              "unidad": "g",
+              "referencia": "VIAL CON POLVO ESTÉRIL PARA RECONSTITUIR"
+            }
+          ]
+        },
+        {
+          "cum": "20005168-9",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "25",
+          "descripcion": "CAJA PORSIN DATO25 FRASCOS VIALES DE VIDRIO TIPO I TRANSPARENTE Y AGRAFE FLIP OFF VIOLETA CON ADAPTADOR PARA RECONSTRUCCIÓN. ME",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEZCLA DE PIPERACILINA SODICA Y TAZOBACTAM SODICO ESTERIL:PIPERACILINA SODICA EQUIVALENTE A PIPERACILINA BASE",
+              "cantidad": "4",
+              "unidad": "g",
+              "referencia": "VIAL CON POLVO ESTÉRIL PARA RECONSTITUIR"
+            },
+            {
+              "principio_activo": "TAZOBACTAM SODICO EQUIVALENTE ATAZOBACTAM BASE",
+              "cantidad": "0.5",
+              "unidad": "g",
+              "referencia": "VIAL CON POLVO ESTÉRIL PARA RECONSTITUIR"
+            }
+          ]
+        },
+        {
+          "cum": "20005168-10",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "1",
+          "descripcion": "CAJA POR 1 FRASCO VIAL DE VIDRIO TIPO I TRANSPARENTE Y AGRAFE FLIP OFF VIOLETA PARA ENTIDADES CON ADAPTADOR PARA RECONS",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEZCLA DE PIPERACILINA SODICA Y TAZOBACTAM SODICO ESTERIL:PIPERACILINA SODICA EQUIVALENTE A PIPERACILINA BASE",
+              "cantidad": "4",
+              "unidad": "g",
+              "referencia": "VIAL CON POLVO ESTÉRIL PARA RECONSTITUIR"
+            },
+            {
+              "principio_activo": "TAZOBACTAM SODICO EQUIVALENTE ATAZOBACTAM BASE",
+              "cantidad": "0.5",
+              "unidad": "g",
+              "referencia": "VIAL CON POLVO ESTÉRIL PARA RECONSTITUIR"
+            }
+          ]
+        },
+        {
+          "cum": "20005168-11",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "100",
+          "descripcion": "CAJA POR 100 FRASCOS VIALES DE VIDRIO TIPO I TRANSPARENTE Y AGRAFE FLIP OFF VIOLETA PARA ENTIDADES CON ADAPTADOR PARA RECONS",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEZCLA DE PIPERACILINA SODICA Y TAZOBACTAM SODICO ESTERIL:PIPERACILINA SODICA EQUIVALENTE A PIPERACILINA BASE",
+              "cantidad": "4",
+              "unidad": "g",
+              "referencia": "VIAL CON POLVO ESTÉRIL PARA RECONSTITUIR"
+            },
+            {
+              "principio_activo": "TAZOBACTAM SODICO EQUIVALENTE ATAZOBACTAM BASE",
+              "cantidad": "0.5",
+              "unidad": "g",
+              "referencia": "VIAL CON POLVO ESTÉRIL PARA RECONSTITUIR"
+            }
+          ]
+        },
+        {
+          "cum": "20005168-12",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "1",
+          "descripcion": "CAJA POR 1 FRASCO VIAL DE VIDRIO TIPO I TRANSPARENTESIN DATOY AGRAFE FLIP OFF VIOLETA CON ADAPTADOR MULTIDOSIS.",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEZCLA DE PIPERACILINA SODICA Y TAZOBACTAM SODICO ESTERIL:PIPERACILINA SODICA EQUIVALENTE A PIPERACILINA BASE",
+              "cantidad": "4",
+              "unidad": "g",
+              "referencia": "VIAL CON POLVO ESTÉRIL PARA RECONSTITUIR"
+            },
+            {
+              "principio_activo": "TAZOBACTAM SODICO EQUIVALENTE ATAZOBACTAM BASE",
+              "cantidad": "0.5",
+              "unidad": "g",
+              "referencia": "VIAL CON POLVO ESTÉRIL PARA RECONSTITUIR"
+            }
+          ]
+        },
+        {
+          "cum": "20005168-13",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "5",
+          "descripcion": "CAJA POR 5 FRASCOS VIALES DE VIDRIO TIPO I TRANSPARENTESIN DATOY AGRAFE FLIP OFF VIOLETA CON ADAPTADOR MULTIDOSIS.",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEZCLA DE PIPERACILINA SODICA Y TAZOBACTAM SODICO ESTERIL:PIPERACILINA SODICA EQUIVALENTE A PIPERACILINA BASE",
+              "cantidad": "4",
+              "unidad": "g",
+              "referencia": "VIAL CON POLVO ESTÉRIL PARA RECONSTITUIR"
+            },
+            {
+              "principio_activo": "TAZOBACTAM SODICO EQUIVALENTE ATAZOBACTAM BASE",
+              "cantidad": "0.5",
+              "unidad": "g",
+              "referencia": "VIAL CON POLVO ESTÉRIL PARA RECONSTITUIR"
+            }
+          ]
+        },
+        {
+          "cum": "20005168-14",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "10",
+          "descripcion": "CAJA POR 10SIN DATOFRASCOS VIALES DE VIDRIO TIPO I TRANSPARENTESIN DATOY AGRAFE FLIP OFF VIOLETA CON ADAPTADOR MULTIDOSIS.",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEZCLA DE PIPERACILINA SODICA Y TAZOBACTAM SODICO ESTERIL:PIPERACILINA SODICA EQUIVALENTE A PIPERACILINA BASE",
+              "cantidad": "4",
+              "unidad": "g",
+              "referencia": "VIAL CON POLVO ESTÉRIL PARA RECONSTITUIR"
+            },
+            {
+              "principio_activo": "TAZOBACTAM SODICO EQUIVALENTE ATAZOBACTAM BASE",
+              "cantidad": "0.5",
+              "unidad": "g",
+              "referencia": "VIAL CON POLVO ESTÉRIL PARA RECONSTITUIR"
+            }
+          ]
+        },
+        {
+          "cum": "20005168-15",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "25",
+          "descripcion": "CAJA PORSIN DATO25 FRASCOS VIALES DE VIDRIO TIPO I TRANSPARENTESIN DATOY AGRAFE FLIP OFF VIOLETA CON ADAPTADOR MULTIDOSIS.",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEZCLA DE PIPERACILINA SODICA Y TAZOBACTAM SODICO ESTERIL:PIPERACILINA SODICA EQUIVALENTE A PIPERACILINA BASE",
+              "cantidad": "4",
+              "unidad": "g",
+              "referencia": "VIAL CON POLVO ESTÉRIL PARA RECONSTITUIR"
+            },
+            {
+              "principio_activo": "TAZOBACTAM SODICO EQUIVALENTE ATAZOBACTAM BASE",
+              "cantidad": "0.5",
+              "unidad": "g",
+              "referencia": "VIAL CON POLVO ESTÉRIL PARA RECONSTITUIR"
+            }
+          ]
+        },
+        {
+          "cum": "20005168-16",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "50",
+          "descripcion": "CAJA POR 50SIN DATOFRASCOS VIALES DE VIDRIO TIPO I TRANSPARENTE Y AGRAFE FLIPP OFF VIOLETA CON ADAPTADOR MULTIDOSISSIN DATOPARA ENTIDADES",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEZCLA DE PIPERACILINA SODICA Y TAZOBACTAM SODICO ESTERIL:PIPERACILINA SODICA EQUIVALENTE A PIPERACILINA BASE",
+              "cantidad": "4",
+              "unidad": "g",
+              "referencia": "VIAL CON POLVO ESTÉRIL PARA RECONSTITUIR"
+            },
+            {
+              "principio_activo": "TAZOBACTAM SODICO EQUIVALENTE ATAZOBACTAM BASE",
+              "cantidad": "0.5",
+              "unidad": "g",
+              "referencia": "VIAL CON POLVO ESTÉRIL PARA RECONSTITUIR"
+            }
+          ]
+        },
+        {
+          "cum": "20005168-17",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "100",
+          "descripcion": "CAJA POR 100 FRASCOS VIALES DE VIDRIO TIPO I TRANSPARENTE Y AGRAFE FLIPP OFF VIOLETA CON ADAPTADOR MULTIDOSISSIN DATOPARA ENTIDADES",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEZCLA DE PIPERACILINA SODICA Y TAZOBACTAM SODICO ESTERIL:PIPERACILINA SODICA EQUIVALENTE A PIPERACILINA BASE",
+              "cantidad": "4",
+              "unidad": "g",
+              "referencia": "VIAL CON POLVO ESTÉRIL PARA RECONSTITUIR"
+            },
+            {
+              "principio_activo": "TAZOBACTAM SODICO EQUIVALENTE ATAZOBACTAM BASE",
+              "cantidad": "0.5",
+              "unidad": "g",
+              "referencia": "VIAL CON POLVO ESTÉRIL PARA RECONSTITUIR"
+            }
+          ]
+        },
+        {
+          "cum": "20005168-18",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "1",
+          "descripcion": "CAJA POR 1 FRASCO VIAL DE VIDRIO TIPO I TRANSPARENTE Y AGRAFE FLIP OFF VIOLETA SIN ADAPTADOR",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEZCLA DE PIPERACILINA SODICA Y TAZOBACTAM SODICO ESTERIL:PIPERACILINA SODICA EQUIVALENTE A PIPERACILINA BASE",
+              "cantidad": "4",
+              "unidad": "g",
+              "referencia": "VIAL CON POLVO ESTÉRIL PARA RECONSTITUIR"
+            },
+            {
+              "principio_activo": "TAZOBACTAM SODICO EQUIVALENTE ATAZOBACTAM BASE",
+              "cantidad": "0.5",
+              "unidad": "g",
+              "referencia": "VIAL CON POLVO ESTÉRIL PARA RECONSTITUIR"
+            }
+          ]
+        },
+        {
+          "cum": "20005168-19",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "5",
+          "descripcion": "CAJA POR 5 FRASCO VIAL DE VIDRIO TIPO I TRANSPARENTE Y AGRAFE FLIP OFF VIOLETA SIN ADAPTADOR",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEZCLA DE PIPERACILINA SODICA Y TAZOBACTAM SODICO ESTERIL:PIPERACILINA SODICA EQUIVALENTE A PIPERACILINA BASE",
+              "cantidad": "4",
+              "unidad": "g",
+              "referencia": "VIAL CON POLVO ESTÉRIL PARA RECONSTITUIR"
+            },
+            {
+              "principio_activo": "TAZOBACTAM SODICO EQUIVALENTE ATAZOBACTAM BASE",
+              "cantidad": "0.5",
+              "unidad": "g",
+              "referencia": "VIAL CON POLVO ESTÉRIL PARA RECONSTITUIR"
+            }
+          ]
+        },
+        {
+          "cum": "20005168-20",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "10",
+          "descripcion": "CAJA POR 10 FRASCO VIAL DE VIDRIO TIPO I TRANSPARENTE Y AGRAFE FLIP OFF VIOLETA SIN ADAPTADOR",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEZCLA DE PIPERACILINA SODICA Y TAZOBACTAM SODICO ESTERIL:PIPERACILINA SODICA EQUIVALENTE A PIPERACILINA BASE",
+              "cantidad": "4",
+              "unidad": "g",
+              "referencia": "VIAL CON POLVO ESTÉRIL PARA RECONSTITUIR"
+            },
+            {
+              "principio_activo": "TAZOBACTAM SODICO EQUIVALENTE ATAZOBACTAM BASE",
+              "cantidad": "0.5",
+              "unidad": "g",
+              "referencia": "VIAL CON POLVO ESTÉRIL PARA RECONSTITUIR"
+            }
+          ]
+        },
+        {
+          "cum": "20005168-21",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "25",
+          "descripcion": "CAJA POR 25 FRASCO VIAL DE VIDRIO TIPO I TRANSPARENTE Y AGRAFE FLIP OFF VIOLETA SIN ADAPTADOR",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEZCLA DE PIPERACILINA SODICA Y TAZOBACTAM SODICO ESTERIL:PIPERACILINA SODICA EQUIVALENTE A PIPERACILINA BASE",
+              "cantidad": "4",
+              "unidad": "g",
+              "referencia": "VIAL CON POLVO ESTÉRIL PARA RECONSTITUIR"
+            },
+            {
+              "principio_activo": "TAZOBACTAM SODICO EQUIVALENTE ATAZOBACTAM BASE",
+              "cantidad": "0.5",
+              "unidad": "g",
+              "referencia": "VIAL CON POLVO ESTÉRIL PARA RECONSTITUIR"
+            }
+          ]
+        },
+        {
+          "cum": "20005168-22",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "5",
+          "descripcion": "CAJA POR 5 FRASCO VIAL DE VIDRIO TIPO I TRANSPARENTE Y AGRAFE FLIP OFF VIOLETA CON ADAPTADOR",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEZCLA DE PIPERACILINA SODICA Y TAZOBACTAM SODICO ESTERIL:PIPERACILINA SODICA EQUIVALENTE A PIPERACILINA BASE",
+              "cantidad": "4",
+              "unidad": "g",
+              "referencia": "VIAL CON POLVO ESTÉRIL PARA RECONSTITUIR"
+            },
+            {
+              "principio_activo": "TAZOBACTAM SODICO EQUIVALENTE ATAZOBACTAM BASE",
+              "cantidad": "0.5",
+              "unidad": "g",
+              "referencia": "VIAL CON POLVO ESTÉRIL PARA RECONSTITUIR"
+            }
+          ]
+        },
+        {
+          "cum": "20005168-23",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "10",
+          "descripcion": "CAJA POR 10 FRASCO VIAL DE VIDRIO TIPO I TRANSPARENTE Y AGRAFE FLIP OFF VIOLETA CON ADAPTADOR",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEZCLA DE PIPERACILINA SODICA Y TAZOBACTAM SODICO ESTERIL:PIPERACILINA SODICA EQUIVALENTE A PIPERACILINA BASE",
+              "cantidad": "4",
+              "unidad": "g",
+              "referencia": "VIAL CON POLVO ESTÉRIL PARA RECONSTITUIR"
+            },
+            {
+              "principio_activo": "TAZOBACTAM SODICO EQUIVALENTE ATAZOBACTAM BASE",
+              "cantidad": "0.5",
+              "unidad": "g",
+              "referencia": "VIAL CON POLVO ESTÉRIL PARA RECONSTITUIR"
+            }
+          ]
+        },
+        {
+          "cum": "20005168-24",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "25",
+          "descripcion": "CAJA POR 25 FRASCO VIAL DE VIDRIO TIPO I TRANSPARENTE Y AGRAFE FLIP OFF VIOLETA CON ADAPTADOR",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEZCLA DE PIPERACILINA SODICA Y TAZOBACTAM SODICO ESTERIL:PIPERACILINA SODICA EQUIVALENTE A PIPERACILINA BASE",
+              "cantidad": "4",
+              "unidad": "g",
+              "referencia": "VIAL CON POLVO ESTÉRIL PARA RECONSTITUIR"
+            },
+            {
+              "principio_activo": "TAZOBACTAM SODICO EQUIVALENTE ATAZOBACTAM BASE",
+              "cantidad": "0.5",
+              "unidad": "g",
+              "referencia": "VIAL CON POLVO ESTÉRIL PARA RECONSTITUIR"
+            }
+          ]
+        }
+      ],
+      "insertos_finales_verificados": 0,
+      "estado": "contraste documental; no habilitado"
+    },
+    {
+      "expediente": "20005170",
+      "producto": "PIPERACILINA 4.0 G + TAZOBACTAM 0.5 G",
+      "registro": "INVIMA 2019M-0009747-R1",
+      "titular": "COLMED LTDA",
+      "estado_registro_CUM": "Vigente",
+      "forma": "POLVO PARA SOLUCIÓN INYECTABLE",
+      "registro_octubre": [
+        {
+          "pagina": 139,
+          "texto": "3317        20005170                                        TAZOBACTAM SODICO, ESTERIL       INVIMA 2019M-0009747-R1        Vigente      FABRICAR Y VENDER          COLMED LTDA"
+        }
+      ],
+      "roles": [
+        {
+          "nombre": "PHARMAYECT S.A.",
+          "rol": "FABRICANTE"
+        }
+      ],
+      "CUM": [
+        {
+          "cum": "20005170-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "1",
+          "descripcion": "CAJA POR 1 FRASCO VIAL DE VIDRIO TRANSPARENTE TIPO I",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEZCLA DE PIPERACILINA SODICA YTAZOBACTAM SODICO. ESTERIL EQUIVALENTE A : 4.0 G DE PIPERACILINA BASE + 0.5 G TAZOBACTAM",
+              "cantidad": "0",
+              "unidad": "-",
+              "referencia": "VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "20005170-2",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "5",
+          "descripcion": "CAJA POR 5 FRASCOS VIALES DE VIDRIO TRANSPARENTE TIPO I",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEZCLA DE PIPERACILINA SODICA YTAZOBACTAM SODICO. ESTERIL EQUIVALENTE A : 4.0 G DE PIPERACILINA BASE + 0.5 G TAZOBACTAM",
+              "cantidad": "0",
+              "unidad": "-",
+              "referencia": "VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "20005170-3",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "10",
+          "descripcion": "CAJA POR 10 FRASCOS VIALES DE VIDRIO TRANSPARENTE TIPO I",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEZCLA DE PIPERACILINA SODICA YTAZOBACTAM SODICO. ESTERIL EQUIVALENTE A : 4.0 G DE PIPERACILINA BASE + 0.5 G TAZOBACTAM",
+              "cantidad": "0",
+              "unidad": "-",
+              "referencia": "VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "20005170-4",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "25",
+          "descripcion": "CAJA POR 25 FRASCOS VIALES DE VIDRIO TRANSPARENTE TIPO I",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEZCLA DE PIPERACILINA SODICA YTAZOBACTAM SODICO. ESTERIL EQUIVALENTE A : 4.0 G DE PIPERACILINA BASE + 0.5 G TAZOBACTAM",
+              "cantidad": "0",
+              "unidad": "-",
+              "referencia": "VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "20005170-5",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "50",
+          "descripcion": "CAJA POR 50 FRASCOS VIALES DE VIDRIO TRANSPARENTE TIPO I",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEZCLA DE PIPERACILINA SODICA YTAZOBACTAM SODICO. ESTERIL EQUIVALENTE A : 4.0 G DE PIPERACILINA BASE + 0.5 G TAZOBACTAM",
+              "cantidad": "0",
+              "unidad": "-",
+              "referencia": "VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "20005170-6",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "100",
+          "descripcion": "CAJA POR 100 FRASCOS VIALES DE VIDRIO TRANSPARENTE TIPO I",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEZCLA DE PIPERACILINA SODICA YTAZOBACTAM SODICO. ESTERIL EQUIVALENTE A : 4.0 G DE PIPERACILINA BASE + 0.5 G TAZOBACTAM",
+              "cantidad": "0",
+              "unidad": "-",
+              "referencia": "VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "20005170-7",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidad_empaque": "50",
+          "descripcion": "CAJA POR 50 FRASCOS VIALES DE VIDRIO TRANSPARENTE TIPO I PARA ENTIDADES",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEZCLA DE PIPERACILINA SODICA YTAZOBACTAM SODICO. ESTERIL EQUIVALENTE A : 4.0 G DE PIPERACILINA BASE + 0.5 G TAZOBACTAM",
+              "cantidad": "0",
+              "unidad": "-",
+              "referencia": "VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "20005170-8",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidad_empaque": "100",
+          "descripcion": "CAJA POR 100 FRASCOS VIALES DE VIDRIO TRANSPARENTE TIPO I PARA ENTIDADES",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEZCLA DE PIPERACILINA SODICA YTAZOBACTAM SODICO. ESTERIL EQUIVALENTE A : 4.0 G DE PIPERACILINA BASE + 0.5 G TAZOBACTAM",
+              "cantidad": "0",
+              "unidad": "-",
+              "referencia": "VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "20005170-9",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidad_empaque": "1",
+          "descripcion": "USO HOSPITALARIO: CAJA POR 1 FRASCO VIAL DE VIDRIO TRANSPARENTE TIPO I.",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEZCLA DE PIPERACILINA SODICA YTAZOBACTAM SODICO. ESTERIL EQUIVALENTE A : 4.0 G DE PIPERACILINA BASE + 0.5 G TAZOBACTAM",
+              "cantidad": "0",
+              "unidad": "-",
+              "referencia": "VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "20005170-10",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidad_empaque": "5",
+          "descripcion": "USO HOSPITALARIO: CAJA POR 5 FRASCOS VIALES DE VIDRIO TRANSPARENTE TIPO I.",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEZCLA DE PIPERACILINA SODICA YTAZOBACTAM SODICO. ESTERIL EQUIVALENTE A : 4.0 G DE PIPERACILINA BASE + 0.5 G TAZOBACTAM",
+              "cantidad": "0",
+              "unidad": "-",
+              "referencia": "VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "20005170-11",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidad_empaque": "10",
+          "descripcion": "USO HOSPITALARIO: CAJA POR 10 FRASCOS VIALES DE VIDRIO TRANSPARENTE TIPO I.",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEZCLA DE PIPERACILINA SODICA YTAZOBACTAM SODICO. ESTERIL EQUIVALENTE A : 4.0 G DE PIPERACILINA BASE + 0.5 G TAZOBACTAM",
+              "cantidad": "0",
+              "unidad": "-",
+              "referencia": "VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "20005170-12",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidad_empaque": "25",
+          "descripcion": "USO HOSPITALARIO: CAJA POR 25 FRASCOS VIALES DE VIDRIO TRANSPARENTE TIPO I.",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEZCLA DE PIPERACILINA SODICA YTAZOBACTAM SODICO. ESTERIL EQUIVALENTE A : 4.0 G DE PIPERACILINA BASE + 0.5 G TAZOBACTAM",
+              "cantidad": "0",
+              "unidad": "-",
+              "referencia": "VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "20005170-13",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidad_empaque": "50",
+          "descripcion": "USO HOSPITALARIO: CAJA POR 50 FRASCOS VIALES DE VIDRIO TRANSPARENTE TIPO I.",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEZCLA DE PIPERACILINA SODICA YTAZOBACTAM SODICO. ESTERIL EQUIVALENTE A : 4.0 G DE PIPERACILINA BASE + 0.5 G TAZOBACTAM",
+              "cantidad": "0",
+              "unidad": "-",
+              "referencia": "VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "20005170-14",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidad_empaque": "100",
+          "descripcion": "USO HOSPITALARIO: CAJA POR 100 FRASCOS VIALES DE VIDRIO TRANSPARENTE TIPO I.",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEZCLA DE PIPERACILINA SODICA YTAZOBACTAM SODICO. ESTERIL EQUIVALENTE A : 4.0 G DE PIPERACILINA BASE + 0.5 G TAZOBACTAM",
+              "cantidad": "0",
+              "unidad": "-",
+              "referencia": "VIAL"
+            }
+          ]
+        }
+      ],
+      "insertos_finales_verificados": 0,
+      "estado": "contraste documental; no habilitado",
+      "alerta": "Cantidad estructurada 0/unidad -, texto de mezcla identifica 4 g/0,5 g; no calcular desde campo 0."
+    },
+    {
+      "expediente": "20010839",
+      "producto": "PIPERACILINA (SODICA)4G + TAZOBACTAM (SODICO) 0.5 G",
+      "registro": "INVIMA 2021M-0010804-R1",
+      "titular": "VENUS REMEDIES LIMITED",
+      "estado_registro_CUM": "Vigente",
+      "forma": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "registro_octubre": [
+        {
+          "pagina": 146,
+          "texto": "3493        20010839                                                                         INVIMA 2021M-0010804-R1        Vigente          IMPORTAR Y VENDER          VENUS REMEDIES LIMITED"
+        }
+      ],
+      "roles": [
+        {
+          "nombre": "QUIRUX MEDICAL SAS",
+          "rol": "IMPORTADOR"
+        },
+        {
+          "nombre": "VENUS REMEDIES LIMITED",
+          "rol": "FABRICANTE"
+        }
+      ],
+      "CUM": [
+        {
+          "cum": "20010839-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "1",
+          "descripcion": "CCAJA PLEGADIZA POR UN VIAL DE VIDRIO TIPO II USP TRANSPARENTE E INCOLORO CON TAPÓN DE CAUCHO GRIS CON SELLO FLIP OFF DE ALUMINIO",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "PIPERACILINA SODICA EQUIVALENTE A PIPERACILINA",
+              "cantidad": "4",
+              "unidad": "g",
+              "referencia": "VIAL"
+            },
+            {
+              "principio_activo": "TAZOBACTAM SODICO EQUIVALENTE A TAZOBACTAM",
+              "cantidad": "0.5",
+              "unidad": "g",
+              "referencia": "VIAL"
+            }
+          ]
+        }
+      ],
+      "insertos_finales_verificados": 0,
+      "estado": "contraste documental; no habilitado"
+    },
+    {
+      "expediente": "20025675",
+      "producto": "DELBACTAM®",
+      "registro": "INVIMA 2023M-0011644-R2",
+      "titular": "LABORATORIOS DELTA S.A.S.",
+      "estado_registro_CUM": "Vigente",
+      "forma": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "registro_octubre": [
+        {
+          "pagina": 162,
+          "texto": "3872        20025675             DELBACTAM®                                                 INVIMA 2023M-0011644-R2         Vigente      IMPORTAR Y VENDER     LABORATORIOS DELTA S.A.S."
+        }
+      ],
+      "roles": [
+        {
+          "nombre": "CSPC ZHONGNUO PHARMACEUTICAL (SHIJIAZHUANG) CO.. LTD.",
+          "rol": "FABRICANTE"
+        },
+        {
+          "nombre": "LABORATORIOS DELTA S.A.S.",
+          "rol": "IMPORTADOR"
+        },
+        {
+          "nombre": "REYOUNG PHARMACEUTICAL CO LTD",
+          "rol": "FABRICANTE"
+        }
+      ],
+      "CUM": [
+        {
+          "cum": "20025675-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "4.5",
+          "descripcion": "CAJA CON 1 VIAL EN VIDRIO TIPO I POR 4.5 GRAMOS",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "PIPERACILINA SODICA EQUIVALENTE A PIPERACILINA",
+              "cantidad": "4",
+              "unidad": "g",
+              "referencia": "VIAL"
+            },
+            {
+              "principio_activo": "TAZOBACTAM SODICO EQUIVALENTE A TAZOBACTAM",
+              "cantidad": "0.5",
+              "unidad": "g",
+              "referencia": "VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "20025675-2",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "10",
+          "descripcion": "CAJA CON 10 VIALES EN VIDRIO TIPO I POR 4.5 GRAMOS",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "PIPERACILINA SODICA EQUIVALENTE A PIPERACILINA",
+              "cantidad": "4",
+              "unidad": "g",
+              "referencia": "VIAL"
+            },
+            {
+              "principio_activo": "TAZOBACTAM SODICO EQUIVALENTE A TAZOBACTAM",
+              "cantidad": "0.5",
+              "unidad": "g",
+              "referencia": "VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "20025675-3",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "50",
+          "descripcion": "CAJA CON 50 VIALES EN VIDRIO TIPO I POR 4.5 GRAMOS",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "PIPERACILINA SODICA EQUIVALENTE A PIPERACILINA",
+              "cantidad": "4",
+              "unidad": "g",
+              "referencia": "VIAL"
+            },
+            {
+              "principio_activo": "TAZOBACTAM SODICO EQUIVALENTE A TAZOBACTAM",
+              "cantidad": "0.5",
+              "unidad": "g",
+              "referencia": "VIAL"
+            }
+          ]
+        }
+      ],
+      "insertos_finales_verificados": 0,
+      "estado": "contraste documental; no habilitado"
+    },
+    {
+      "expediente": "20057245",
+      "producto": "PIPERACILINA 4.0 G + TAZOBACTAM 0.5 G POLVO PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "registro": "INVIMA 2020M-0014818-R1",
+      "titular": "NORTH CHINA PHARMACEUTICAL CO LTD",
+      "estado_registro_CUM": "Vigente",
+      "forma": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "registro_octubre": [
+        {
+          "pagina": 191,
+          "texto": "4558        20057245    0,5 G POLVO PARA RECONSTITUIR A                                       INVIMA 2020M-0014818-R1         Vigente         IMPORTAR Y VENDER"
+        }
+      ],
+      "roles": [
+        {
+          "nombre": "DISTRIBUIDORA SICMAFARMA S.A.S",
+          "rol": "IMPORTADOR"
+        },
+        {
+          "nombre": "NORTH CHINA PHARMACEUTICAL CO LTD",
+          "rol": "FABRICANTE"
+        },
+        {
+          "nombre": "PHARMA TRADING COLOMBIA ZF SAS",
+          "rol": "IMPORTADOR"
+        }
+      ],
+      "CUM": [
+        {
+          "cum": "20057245-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "1",
+          "descripcion": "CAJA DE CARTÓN IMPRESA POR 1 VIAL DE VIDRIO TRANSPARENTE TIPO I. TAPÓN DE CAUCHO DE BUTILO Y TAPA FLIP OFF ALUMINIO-PLÁSTICO CONTENIENDO 4.5G DE PRODUCTO.",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "PIPERACILINA SODICA 4.170G EQUIVALENTE A PIPERACILINA",
+              "cantidad": "4",
+              "unidad": "g",
+              "referencia": "VIAL"
+            },
+            {
+              "principio_activo": "TAZOBACTAM SODICO 0.537G EQUIVALENTE A TAZOBACTAM",
+              "cantidad": "0.5",
+              "unidad": "g",
+              "referencia": "VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "20057245-2",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidad_empaque": "2",
+          "descripcion": "CAJA DE CARTÓN IMPRESA POR 2 VIALES DE VIDRIO TRANSPARENTE TIPO I. TAPÓN DE CAUCHO DE BUTILO Y TAPA FLIP OFF ALUMINIO-PLÁSTICO CONTENIENDO 4.5G DE PRODUCTO CADA UNO.",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "PIPERACILINA SODICA 4.170G EQUIVALENTE A PIPERACILINA",
+              "cantidad": "4",
+              "unidad": "g",
+              "referencia": "VIAL"
+            },
+            {
+              "principio_activo": "TAZOBACTAM SODICO 0.537G EQUIVALENTE A TAZOBACTAM",
+              "cantidad": "0.5",
+              "unidad": "g",
+              "referencia": "VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "20057245-3",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidad_empaque": "3",
+          "descripcion": "CAJA DE CARTÓN IMPRESA POR 3 VIALES DE VIDRIO TRANSPARENTE TIPO I. TAPÓN DE CAUCHO DE BUTILO Y TAPA FLIP OFF ALUMINIO-PLÁSTICO CONTENIENDO 4.5G DE PRODUCTO CADA UNO.",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "PIPERACILINA SODICA 4.170G EQUIVALENTE A PIPERACILINA",
+              "cantidad": "4",
+              "unidad": "g",
+              "referencia": "VIAL"
+            },
+            {
+              "principio_activo": "TAZOBACTAM SODICO 0.537G EQUIVALENTE A TAZOBACTAM",
+              "cantidad": "0.5",
+              "unidad": "g",
+              "referencia": "VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "20057245-4",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidad_empaque": "5",
+          "descripcion": "CAJA DE CARTÓN IMPRESA POR 5 VIALES DE VIDRIO TRANSPARENTE TIPO I. TAPÓN DE CAUCHO DE BUTILO Y TAPA FLIP OFF ALUMINIO-PLÁSTICO CONTENIENDO 4.5G DE PRODUCTO CADA UNO.",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "PIPERACILINA SODICA 4.170G EQUIVALENTE A PIPERACILINA",
+              "cantidad": "4",
+              "unidad": "g",
+              "referencia": "VIAL"
+            },
+            {
+              "principio_activo": "TAZOBACTAM SODICO 0.537G EQUIVALENTE A TAZOBACTAM",
+              "cantidad": "0.5",
+              "unidad": "g",
+              "referencia": "VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "20057245-5",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "10",
+          "descripcion": "CAJA DE CARTÓN IMPRESA POR 10 VIALES DE VIDRIO TRANSPARENTE TIPO I. TAPÓN DE CAUCHO DE BUTILO Y TAPA FLIP OFF ALUMINIO-PLÁSTICO CONTENIENDO 4.5G DE PRODUCTO CADA UNO.",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "PIPERACILINA SODICA 4.170G EQUIVALENTE A PIPERACILINA",
+              "cantidad": "4",
+              "unidad": "g",
+              "referencia": "VIAL"
+            },
+            {
+              "principio_activo": "TAZOBACTAM SODICO 0.537G EQUIVALENTE A TAZOBACTAM",
+              "cantidad": "0.5",
+              "unidad": "g",
+              "referencia": "VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "20057245-6",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidad_empaque": "15",
+          "descripcion": "CAJA DE CARTÓN IMPRESA POR 15 VIALES DE VIDRIO TRANSPARENTE TIPO I. TAPÓN DE CAUCHO DE BUTILO Y TAPA FLIP OFF ALUMINIO-PLÁSTICO CONTENIENDO 4.5G DE PRODUCTO CADA UNO.",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "PIPERACILINA SODICA 4.170G EQUIVALENTE A PIPERACILINA",
+              "cantidad": "4",
+              "unidad": "g",
+              "referencia": "VIAL"
+            },
+            {
+              "principio_activo": "TAZOBACTAM SODICO 0.537G EQUIVALENTE A TAZOBACTAM",
+              "cantidad": "0.5",
+              "unidad": "g",
+              "referencia": "VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "20057245-7",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidad_empaque": "20",
+          "descripcion": "CAJA DE CARTÓN IMPRESA POR 20 VIALES DE VIDRIO TRANSPARENTE TIPO I. TAPÓN DE CAUCHO DE BUTILO Y TAPA FLIP OFF ALUMINIO-PLÁSTICO CONTENIENDO 4.5G DE PRODUCTO CADA UNO.",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "PIPERACILINA SODICA 4.170G EQUIVALENTE A PIPERACILINA",
+              "cantidad": "4",
+              "unidad": "g",
+              "referencia": "VIAL"
+            },
+            {
+              "principio_activo": "TAZOBACTAM SODICO 0.537G EQUIVALENTE A TAZOBACTAM",
+              "cantidad": "0.5",
+              "unidad": "g",
+              "referencia": "VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "20057245-8",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidad_empaque": "25",
+          "descripcion": "CAJA DE CARTÓN IMPRESA POR 25 VIALES DE VIDRIO TRANSPARENTE TIPO I. TAPÓN DE CAUCHO DE BUTILO Y TAPA FLIP OFF ALUMINIO-PLÁSTICO CONTENIENDO 4.5G DE PRODUCTO CADA UNO.",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "PIPERACILINA SODICA 4.170G EQUIVALENTE A PIPERACILINA",
+              "cantidad": "4",
+              "unidad": "g",
+              "referencia": "VIAL"
+            },
+            {
+              "principio_activo": "TAZOBACTAM SODICO 0.537G EQUIVALENTE A TAZOBACTAM",
+              "cantidad": "0.5",
+              "unidad": "g",
+              "referencia": "VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "20057245-9",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "50",
+          "descripcion": "CAJA DE CARTÓN IMPRESA POR 50 VIALES DE VIDRIO TRANSPARENTE TIPO I. TAPÓN DE CAUCHO DE BUTILO Y TAPA FLIP OFF ALUMINIO-PLÁSTICO CONTENIENDO 4.5G DE PRODUCTO CADA UNO.",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "PIPERACILINA SODICA 4.170G EQUIVALENTE A PIPERACILINA",
+              "cantidad": "4",
+              "unidad": "g",
+              "referencia": "VIAL"
+            },
+            {
+              "principio_activo": "TAZOBACTAM SODICO 0.537G EQUIVALENTE A TAZOBACTAM",
+              "cantidad": "0.5",
+              "unidad": "g",
+              "referencia": "VIAL"
+            }
+          ]
+        }
+      ],
+      "insertos_finales_verificados": 0,
+      "estado": "contraste documental; no habilitado"
+    },
+    {
+      "expediente": "20059801",
+      "producto": "PIPERACILINA 4G + TAZOBACTAM 0.5G",
+      "registro": "INVIMA 2020M-0014792-R1",
+      "titular": "NORSTRAY NUART S.A.S",
+      "estado_registro_CUM": "Vigente",
+      "forma": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "registro_octubre": [
+        {
+          "pagina": 193,
+          "texto": "4611        20059801                                                                      INVIMA 2020M-0014792-R1         Vigente         IMPORTAR Y VENDER           NORSTRAY NUART S.A.S"
+        }
+      ],
+      "roles": [
+        {
+          "nombre": "NORSTRAY & NUART S.A.S.",
+          "rol": "IMPORTADOR"
+        },
+        {
+          "nombre": "NORSTRAY NUART S.A.S",
+          "rol": "IMPORTADOR"
+        },
+        {
+          "nombre": "REYOUNG PHARMACEUTICAL CO. LTD.",
+          "rol": "FABRICANTE"
+        }
+      ],
+      "CUM": [
+        {
+          "cum": "20059801-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "25",
+          "descripcion": "CAJA CON 25 VIALES INCOLOROS DE VIDRIO DE BOROSILICATO TIPO I DE 50 ML CON TAPON DE BROMOBUTILO 20 MM Y PRECINTO FLIP - OFF DE ALUMINIO. BOCA 20 MM",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "PIPERACICLINA SODICA EQUIVALENTE A PIPERACICLINA",
+              "cantidad": "4",
+              "unidad": "g",
+              "referencia": "CADA VIAL"
+            },
+            {
+              "principio_activo": "TAZOBACTAM SODICO EQUIVALENTE A TAZOBACTAM",
+              "cantidad": "0.5",
+              "unidad": "g",
+              "referencia": "CADA VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "20059801-2",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "1",
+          "descripcion": "CAJA CON 1 VIAL INCOLORO DE VIDRIO DE BOROSILICATO TIPO I POR 32 ML CON TAPÒN DE BROMOBUTILO 20 MM Y PRECINTO FLIP-OFF DE ALUMINIO. BOCA 20 MM.",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "PIPERACICLINA SODICA EQUIVALENTE A PIPERACICLINA",
+              "cantidad": "4",
+              "unidad": "g",
+              "referencia": "CADA VIAL"
+            },
+            {
+              "principio_activo": "TAZOBACTAM SODICO EQUIVALENTE A TAZOBACTAM",
+              "cantidad": "0.5",
+              "unidad": "g",
+              "referencia": "CADA VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "20059801-3",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "25",
+          "descripcion": "CAJA CON 25 VIALES INCOLOROS DE VIDRIO DE BOROSILICATO TIPO I POR 32 ML CON TAPÒN DE BROMOBUTILO 20 MM Y PRECINTO FLIP-OFF DE ALUMINIO. BOCA 20 MM.",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "PIPERACICLINA SODICA EQUIVALENTE A PIPERACICLINA",
+              "cantidad": "4",
+              "unidad": "g",
+              "referencia": "CADA VIAL"
+            },
+            {
+              "principio_activo": "TAZOBACTAM SODICO EQUIVALENTE A TAZOBACTAM",
+              "cantidad": "0.5",
+              "unidad": "g",
+              "referencia": "CADA VIAL"
+            }
+          ]
+        }
+      ],
+      "insertos_finales_verificados": 0,
+      "estado": "contraste documental; no habilitado"
+    },
+    {
+      "expediente": "20082710",
+      "producto": "KABICTAM® POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "registro": "INVIMA 2021M-0017134-R1",
+      "titular": "FRESENIUS KABI PHARMA PORTUGAL LTDA.",
+      "estado_registro_CUM": "Vigente",
+      "forma": "POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "registro_octubre": [
+        {
+          "pagina": 216,
+          "texto": "5158        20082710     PARA RECONSTITUIR A SOLUCION                                      INVIMA 2021M-0017134-R1        Vigente         IMPORTAR Y VENDER"
+        }
+      ],
+      "roles": [
+        {
+          "nombre": "FRESENIUS KABI COLOMBIA S.A.S",
+          "rol": "IMPORTADOR"
+        },
+        {
+          "nombre": "FRESENIUS KABI IPSUM S.R.L. (PRODUCTO INTERMEDIO)",
+          "rol": "FABRICANTE"
+        },
+        {
+          "nombre": "LABESFAL - LABORATORIOS ALMIRO S.A.",
+          "rol": "FABRICANTE"
+        }
+      ],
+      "CUM": [
+        {
+          "cum": "20082710-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "5",
+          "descripcion": "CAJA CON 5 VIALES DE VIDRIO INCOLORO TIPO II DE 50ML CON TAPON DE GOMA DE CLOROBUTILO CON AGRAFE DE ALUMINIO TIPO FLIP OFF",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "PIPERACILINA SODICA 4.17G EQUIVALENTE A PIPERACILINA",
+              "cantidad": "4",
+              "unidad": "g",
+              "referencia": "VIAL CON POLVO LIOFILIZADO"
+            },
+            {
+              "principio_activo": "TAZOBACTAM SODICO 536.65MG EQUIVALENTE A TAZOBACTAM",
+              "cantidad": "500",
+              "unidad": "mg",
+              "referencia": "VIAL CON POLVO LIOFILIZADO"
+            }
+          ]
+        },
+        {
+          "cum": "20082710-2",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "10",
+          "descripcion": "CAJA CON 10 VIALES DE VIDRIO INCOLORO TIPO II DE 50ML CON TAPON DE GOMA DE CLOROBUTILO CON AGRAFE DE ALUMINIO TIPO FLIP OFF",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "PIPERACILINA SODICA 4.17G EQUIVALENTE A PIPERACILINA",
+              "cantidad": "4",
+              "unidad": "g",
+              "referencia": "VIAL CON POLVO LIOFILIZADO"
+            },
+            {
+              "principio_activo": "TAZOBACTAM SODICO 536.65MG EQUIVALENTE A TAZOBACTAM",
+              "cantidad": "500",
+              "unidad": "mg",
+              "referencia": "VIAL CON POLVO LIOFILIZADO"
+            }
+          ]
+        },
+        {
+          "cum": "20082710-3",
+          "estado": "Activo",
+          "muestra": "Si",
+          "cantidad_empaque": "5",
+          "descripcion": "MUESTRA MEDICA CAJA CON 5 VIALES DE VIDRIO INCOLORO TIPO II DE 50 ML CON TAPON DE GOMA DE CLOROBUTILO CON AGRAFE DE ALUMINIO TIPO FLIP OFF",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "PIPERACILINA SODICA 4.17G EQUIVALENTE A PIPERACILINA",
+              "cantidad": "4",
+              "unidad": "g",
+              "referencia": "VIAL CON POLVO LIOFILIZADO"
+            },
+            {
+              "principio_activo": "TAZOBACTAM SODICO 536.65MG EQUIVALENTE A TAZOBACTAM",
+              "cantidad": "500",
+              "unidad": "mg",
+              "referencia": "VIAL CON POLVO LIOFILIZADO"
+            }
+          ]
+        },
+        {
+          "cum": "20082710-4",
+          "estado": "Activo",
+          "muestra": "Si",
+          "cantidad_empaque": "10",
+          "descripcion": "MUESTRA MEDICA CAJA CON 10 VIALES DE VIDRIO INCOLORO TIPO II DE 50ML CON TAPON DE GOMA DE CLOROBUTILO CON AGRAFE DE ALUMINIO TIPO FLIP OFF",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "PIPERACILINA SODICA 4.17G EQUIVALENTE A PIPERACILINA",
+              "cantidad": "4",
+              "unidad": "g",
+              "referencia": "VIAL CON POLVO LIOFILIZADO"
+            },
+            {
+              "principio_activo": "TAZOBACTAM SODICO 536.65MG EQUIVALENTE A TAZOBACTAM",
+              "cantidad": "500",
+              "unidad": "mg",
+              "referencia": "VIAL CON POLVO LIOFILIZADO"
+            }
+          ]
+        },
+        {
+          "cum": "20082710-5",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "10",
+          "descripcion": "CAJA CON 10 VIALES DE VIDRIO INCOLORO TIPO II DE 50ML CON TAPON DE GOMA DE CLOROBUTILO CON AGRAFE DE ALUMINIO TIPO FLIP OFF (GENERICA)",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "PIPERACILINA SODICA 4.17G EQUIVALENTE A PIPERACILINA",
+              "cantidad": "4",
+              "unidad": "g",
+              "referencia": "VIAL CON POLVO LIOFILIZADO"
+            },
+            {
+              "principio_activo": "TAZOBACTAM SODICO 536.65MG EQUIVALENTE A TAZOBACTAM",
+              "cantidad": "500",
+              "unidad": "mg",
+              "referencia": "VIAL CON POLVO LIOFILIZADO"
+            }
+          ]
+        }
+      ],
+      "insertos_finales_verificados": 0,
+      "estado": "contraste documental; no habilitado"
+    },
+    {
+      "expediente": "20089767",
+      "producto": "AUROTAZ-P 4.5 G",
+      "registro": "INVIMA 2017M-0017589",
+      "titular": "EUGIA PHARMA SPECIALITIES LIMITED",
+      "estado_registro_CUM": "Vigente",
+      "forma": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "registro_octubre": [
+        {
+          "pagina": 223,
+          "texto": "5336        20089767           AUROTAZ-P 4.5 G                    PIPERACILINA              INVIMA 2017M-0017589          Vigente      IMPORTAR Y VENDER"
+        }
+      ],
+      "roles": [
+        {
+          "nombre": "AUROBINDO PHARMA COLOMBIA S.A.S.",
+          "rol": "IMPORTADOR"
+        },
+        {
+          "nombre": "AUROBINDO PHARMA LTD. UNIT XII",
+          "rol": "FABRICANTE"
+        },
+        {
+          "nombre": "EUGIA PHARMA COLOMBIA S.A.S.",
+          "rol": "IMPORTADOR"
+        },
+        {
+          "nombre": "EUGIA SEZ PRIVATE LIMITED",
+          "rol": "FABRICANTE"
+        }
+      ],
+      "CUM": [
+        {
+          "cum": "20089767-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "1",
+          "descripcion": "CAJA POR UN VIAL DE VIDRIO TIPO I DE 40 ML DE CAPACIDAD. CON PRODUCTO. TAPON DE CAUCHO BROMOBUTILO GRIS Y SELLO FLIP OFF ROJO.",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "PIPERACILINA",
+              "cantidad": "4",
+              "unidad": "g",
+              "referencia": "VIAL"
+            },
+            {
+              "principio_activo": "TAZOBACTAM",
+              "cantidad": "0.5",
+              "unidad": "g",
+              "referencia": "VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "20089767-2",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "1",
+          "descripcion": "CAJA POR UN VIAL DE VIDRIO TIPO I DE 50 ML DE CAPACIDAD. CON PRODUCTO. TAPON DE CAUCHO BROMOBUTILO GRIS Y SELLO FLIP OFF ROJO",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "PIPERACILINA",
+              "cantidad": "4",
+              "unidad": "g",
+              "referencia": "VIAL"
+            },
+            {
+              "principio_activo": "TAZOBACTAM",
+              "cantidad": "0.5",
+              "unidad": "g",
+              "referencia": "VIAL"
+            }
+          ]
+        }
+      ],
+      "insertos_finales_verificados": 0,
+      "estado": "contraste documental; no habilitado"
+    },
+    {
+      "expediente": "20106909",
+      "producto": "SALATAZ® 4 /0.5 G",
+      "registro": "INVIMA 2023M-0018155-R1",
+      "titular": "LABORATORIOS BAXTER S.A.",
+      "estado_registro_CUM": "Vigente",
+      "forma": "POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "registro_octubre": [
+        {
+          "pagina": 243,
+          "texto": "5808        20106909           SALATAZ® 4 /0.5 G                                               INVIMA 2023M-0018155-R1        Vigente         IMPORTAR Y VENDER        LABORATORIOS BAXTER S.A."
+        }
+      ],
+      "roles": [
+        {
+          "nombre": "LABORATORIO REIG JOFRE S.A.",
+          "rol": "FABRICANTE"
+        },
+        {
+          "nombre": "LABORATORIOS BAXTER S.A.",
+          "rol": "IMPORTADOR"
+        },
+        {
+          "nombre": "SHANDONG ANXIN PHARMACEUTICAL CO. LIMITED",
+          "rol": "FABRICANTE"
+        }
+      ],
+      "CUM": [
+        {
+          "cum": "20106909-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "1",
+          "descripcion": "CAJA POR 1 FRASCO VIAL TIPO II INCOLORO POR 50ML CONTENIENDO 4/0.5 G DE PIPERACILINA/TAZOBACTAM PARA RECONSTITUIR A 20ML",
+          "vias": [
+            "INFUSIÓN INTRAVENOSA",
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "PIPERACILINA SÓDICA 4.17G EQUIVALENTE A PIPERACILINA",
+              "cantidad": "4",
+              "unidad": "g",
+              "referencia": "FRASCO VIAL POR 50ML"
+            },
+            {
+              "principio_activo": "TAZOBACTAM SÓDICO 536.6MG EQUIVALENTE A TAZOBACTAM",
+              "cantidad": "500",
+              "unidad": "mg",
+              "referencia": "SIN DATO"
+            }
+          ]
+        },
+        {
+          "cum": "20106909-2",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "1",
+          "descripcion": "MUESTRA MEDICA DE: CAJA POR 1 FRASCO VIAL TIPO II INCOLORO POR 50ML CONTENIENDO 4/0.5G DE PIPERACILINA/TAZOBACTAM PARA RECONSTITUIR A 20ML.",
+          "vias": [
+            "INFUSIÓN INTRAVENOSA",
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "PIPERACILINA SÓDICA 4.17G EQUIVALENTE A PIPERACILINA",
+              "cantidad": "4",
+              "unidad": "g",
+              "referencia": "FRASCO VIAL POR 50ML"
+            },
+            {
+              "principio_activo": "TAZOBACTAM SÓDICO 536.6MG EQUIVALENTE A TAZOBACTAM",
+              "cantidad": "500",
+              "unidad": "mg",
+              "referencia": "SIN DATO"
+            }
+          ]
+        }
+      ],
+      "insertos_finales_verificados": 0,
+      "estado": "contraste documental; no habilitado"
+    },
+    {
+      "expediente": "20110801",
+      "producto": "PENIBECTAM®",
+      "registro": "INVIMA 2022M-0017473-R1",
+      "titular": "BIOSELECT S.A.C.I.",
+      "estado_registro_CUM": "Vigente",
+      "forma": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "registro_octubre": [
+        {
+          "pagina": 246,
+          "texto": "5891        20110801             PENIBECTAM®            MONOHIDRATADA EQUIVALENTE A        INVIMA 2022M-0017473-R1        Vigente         FABRICAR Y VENDER             BIOSELECT S.A.C.I."
+        }
+      ],
+      "roles": [
+        {
+          "nombre": "FARMALOGICA S.A.",
+          "rol": "FABRICANTE"
+        }
+      ],
+      "CUM": [
+        {
+          "cum": "20110801-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "1",
+          "descripcion": "IUM 2P1000251000100: CAJA PLEGADIZA DE CARTÓN CON UN FRASCO VIAL DE VIDRIO TIPO I TAPÓN DE CAUCHO Y AGRAFE DE ALUMINIO CON SELLO PLÁSTICO TIPO FLIP OFF DE COLOR AMARILLO CON 4.5 G DE POLVO ESTÉRIL PARA RECONSTITUIR A SOLUCIÓN INYECTABLE.",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "PIPERACILINA SODICA MONOHIDRATADAEQUIVALENTE A PIPERACILINA",
+              "cantidad": "4",
+              "unidad": "g",
+              "referencia": "FRASCO VIAL PARA RECOSNTITUIR A SOLUCIÓNINYECTABLE"
+            },
+            {
+              "principio_activo": "TAZOBACTAM SODICO EQUIVALENTE A TAZOBACTAM",
+              "cantidad": "0.5",
+              "unidad": "g",
+              "referencia": "FRASCO VIAL PARA RECOSNTITUIR A SOLUCIÓNINYECTABLE"
+            }
+          ]
+        },
+        {
+          "cum": "20110801-2",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidad_empaque": "10",
+          "descripcion": "FRASCO VIAL DE VIDRIO TIPO I TAPÓN DE CAUCHO Y AGRAFE DE ALUMINIO CON SELLO PLÁSTICO TIPO FLIP OFF DE COLOR AMARILLO CON 4.5 G CAJA POR 10 UNIDADES.",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "PIPERACILINA SODICA MONOHIDRATADAEQUIVALENTE A PIPERACILINA",
+              "cantidad": "4",
+              "unidad": "g",
+              "referencia": "FRASCO VIAL PARA RECOSNTITUIR A SOLUCIÓNINYECTABLE"
+            },
+            {
+              "principio_activo": "TAZOBACTAM SODICO EQUIVALENTE A TAZOBACTAM",
+              "cantidad": "0.5",
+              "unidad": "g",
+              "referencia": "FRASCO VIAL PARA RECOSNTITUIR A SOLUCIÓNINYECTABLE"
+            }
+          ]
+        },
+        {
+          "cum": "20110801-3",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "10",
+          "descripcion": "2P1000251000101: FRASCO VIAL DE VIDRIO TIPO I TAPÓN DE CAUCHO Y AGRAFE DE ALUMINIO CON SELLO PLÁSTICO TIPO FLIP OFF DE COLOR AMARILLO CON 4.5. CAJA POR 10 UNIDADES.",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "PIPERACILINA SODICA MONOHIDRATADAEQUIVALENTE A PIPERACILINA",
+              "cantidad": "4",
+              "unidad": "g",
+              "referencia": "FRASCO VIAL PARA RECOSNTITUIR A SOLUCIÓNINYECTABLE"
+            },
+            {
+              "principio_activo": "TAZOBACTAM SODICO EQUIVALENTE A TAZOBACTAM",
+              "cantidad": "0.5",
+              "unidad": "g",
+              "referencia": "FRASCO VIAL PARA RECOSNTITUIR A SOLUCIÓNINYECTABLE"
+            }
+          ]
+        }
+      ],
+      "insertos_finales_verificados": 0,
+      "estado": "contraste documental; no habilitado"
+    },
+    {
+      "expediente": "20152991",
+      "producto": "PIPERACILINA 4000 MG Y TAZOBACTAM 500 MG",
+      "registro": "INVIMA 2020M-19700",
+      "titular": "FARMALOGICA S.A",
+      "estado_registro_CUM": "Vigente",
+      "forma": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "registro_octubre": [
+        {
+          "pagina": 288,
+          "texto": "6889        20152991                                            A PIPERACILINA              INVIMA 2020M-19700           Vigente      FABRICAR Y VENDER         FARMALOGICA S.A"
+        }
+      ],
+      "roles": [
+        {
+          "nombre": "FARMALOGICA S.A.",
+          "rol": "FABRICANTE"
+        }
+      ],
+      "CUM": [
+        {
+          "cum": "20152991-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "10",
+          "descripcion": "PRESENTACIÓN COMERCIAL: CAJA PLEGADIZA POR 10 VIALES DE VIDRIO TIPO I TRANSPARENTE",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "PIPERACILINA SÓDICA EQUIVALENTE A PIPERACILINA",
+              "cantidad": "4000",
+              "unidad": "MG",
+              "referencia": "VIAL"
+            },
+            {
+              "principio_activo": "TAZOBACTAM SÓDICO EQUIVALENTE A TAZOBACTAM",
+              "cantidad": "500",
+              "unidad": "MG",
+              "referencia": "SIN DATO"
+            }
+          ]
+        }
+      ],
+      "insertos_finales_verificados": 0,
+      "estado": "contraste documental; no habilitado"
+    },
+    {
+      "expediente": "20218987",
+      "producto": "PIPERACICLINA SÓDICA Y TAZOBACTAM POLVO PARA RECONSTITUIR A SOLUCIÓN INYECTABLE 4.5 G",
+      "registro": "INVIMA 2025M-0021717",
+      "titular": "HOLLAND GROUP SAS",
+      "estado_registro_CUM": "Vigente",
+      "forma": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "registro_octubre": [
+        {
+          "pagina": 344,
+          "texto": "8245        20218987       TAZOBACTAM POLVO PARA                                              INVIMA 2025M-0021717         Vigente         IMPORTAR Y VENDER            HOLLAND GROUP SAS"
+        }
+      ],
+      "roles": [
+        {
+          "nombre": "HOLLAND GROUP SAS",
+          "rol": "IMPORTADOR"
+        },
+        {
+          "nombre": "REYOUNG PHARMACEUTICAL CO.. LTD.",
+          "rol": "FABRICANTE"
+        }
+      ],
+      "CUM": [
+        {
+          "cum": "20218987-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "25",
+          "descripcion": "CAJA CONSIN DATO25 VIALESSIN DATODE VIDRIO USP TIPO II TRANSPARENTE CON TAPÓN DE CAUCHO BUTÍLICO GRIS Y AGRAFE FLIP-OFF AZUL CON 4.5 G POR CADA VIAL.",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "PIPERACILINA SODICAEQUIVALENTES A PIPELACILINA BASE",
+              "cantidad": "4",
+              "unidad": "g",
+              "referencia": "POLVO PARA INYECCIÓN"
+            },
+            {
+              "principio_activo": "TAZOBACTAM SÓDICO TAZOBACTAM SODICO EQUIVALENTE A TAZOBACTAM BASE",
+              "cantidad": "0.5",
+              "unidad": "g",
+              "referencia": "POLVO PARA INYECCIÓN"
+            }
+          ]
+        }
+      ],
+      "insertos_finales_verificados": 0,
+      "estado": "contraste documental; no habilitado",
+      "alerta": "Resolución 2025001256 pp.1–2 acepta inserto 2024 y estabilidad reconstituida 24 h a 30 °C; no contiene texto completo de inserto ni compatibilidad de infusión prolongada."
+    },
+    {
+      "expediente": "20224803",
+      "producto": "PIPERACILINA + TAZOBACTAM 4.5G",
+      "registro": "INVIMA 2025M-0022183",
+      "titular": "NORSTRAY & NUART S.A.S.",
+      "estado_registro_CUM": "Vigente",
+      "forma": "POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "registro_octubre": [
+        {
+          "pagina": 349,
+          "texto": "8358        20224803    PIPERACILINA + TAZOBACTAM 4,5G                                     INVIMA 2025M-0022183        Vigente         IMPORTAR Y VENDER         NORSTRAY & NUART S.A.S."
+        }
+      ],
+      "roles": [
+        {
+          "nombre": "NORSTRAY & NUART S.A.S.",
+          "rol": "IMPORTADOR"
+        },
+        {
+          "nombre": "SHANDONG ANXIN PHARMACEUTICAL CO.. LIMITED",
+          "rol": "FABRICANTE"
+        }
+      ],
+      "CUM": [
+        {
+          "cum": "20224803-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "1",
+          "descripcion": "CAJA CON UN VIAL DE VIDRIO TIPO I X 50 MLSIN DATOTAPÓN DESIN DATOBROMOBUTILO AGRAFE ENSIN DATOALUMINIO Y TAPA PLASTICA COLOR (VIOLETA)",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "PIPERACILINA SODICA 4.17G EQUIVALENTE A PIPERACILINA",
+              "cantidad": "4",
+              "unidad": "g",
+              "referencia": "VIAL"
+            },
+            {
+              "principio_activo": "TAZOBACTAM SODICO 0.54G EQUIVALENTE A",
+              "cantidad": "0.5",
+              "unidad": "g",
+              "referencia": "VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "20224803-2",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "10",
+          "descripcion": "CAJA CON 10SIN DATOVIALES DE VIDRIO TIPO I X 50 MLSIN DATOTAPÓN DESIN DATOBROMOBUTILO AGRAFE ENSIN DATOALUMINIO Y TAPA PLASTICA COLOR (VIOLETA)",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "PIPERACILINA SODICA 4.17G EQUIVALENTE A PIPERACILINA",
+              "cantidad": "4",
+              "unidad": "g",
+              "referencia": "VIAL"
+            },
+            {
+              "principio_activo": "TAZOBACTAM SODICO 0.54G EQUIVALENTE A",
+              "cantidad": "0.5",
+              "unidad": "g",
+              "referencia": "VIAL"
+            }
+          ]
+        }
+      ],
+      "insertos_finales_verificados": 0,
+      "estado": "contraste documental; no habilitado"
+    },
+    {
+      "expediente": "20239556",
+      "producto": "TAZODELT®",
+      "registro": "INVIMA 2025M-0022076",
+      "titular": "LABORATORIOS DELTA S.A.S.",
+      "estado_registro_CUM": "Vigente",
+      "forma": "POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "registro_octubre": [
+        {
+          "pagina": 360,
+          "texto": "8634        20239556              TAZODELT®                                                  INVIMA 2025M-0022076         Vigente      IMPORTAR Y VENDER     LABORATORIOS DELTA S.A.S."
+        }
+      ],
+      "roles": [
+        {
+          "nombre": "LABORATORIOS DELTA S.A.S.",
+          "rol": "IMPORTADOR"
+        },
+        {
+          "nombre": "SHANDONG ANXIN PHARMACEUTICAL CO.LTD",
+          "rol": "FABRICANTE"
+        }
+      ],
+      "CUM": [
+        {
+          "cum": "20239556-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "10",
+          "descripcion": "CAJA PLEGADIZA CON 10 VIALES DE VIDRIO TIPO I TRANSPARENTE DE CAPACIDAD 50ML. CON TAPÓN DE GOMA DE BROMOBUTILO Y AGRAFE COMBINADO DE PLÁSTICO/ALUMINIOSIN DATOCOLOR VIOLETA",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "PIPERACILINA SÓDICA 4.17 G EQUIVALENTE A PIPERACILINA",
+              "cantidad": "4",
+              "unidad": "g",
+              "referencia": "VIAL CON POLVO LIOFILIZADO"
+            },
+            {
+              "principio_activo": "TAZOBACTAM SÓDICO EQUIVALENTE A 0.57 G EQUIVALENTE A TAZOBACTAM",
+              "cantidad": "0.5",
+              "unidad": "g",
+              "referencia": "VIAL CON POLVO LIOFILIZADO"
+            }
+          ]
+        },
+        {
+          "cum": "20239556-2",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "1",
+          "descripcion": "CAJA PLEGADIZA CON 1 VIAL DE VIDRIO TIPO I TRANSPARENTE DE CAPACIDAD 50ML. CON TAPÓN DE GOMA DE BROMOBUTILO Y AGRAFE COMBINADO DE PLÁSTICO/ALUMINIOSIN DATOCOLOR VIOLETA",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "PIPERACILINA SÓDICA 4.17 G EQUIVALENTE A PIPERACILINA",
+              "cantidad": "4",
+              "unidad": "g",
+              "referencia": "VIAL CON POLVO LIOFILIZADO"
+            },
+            {
+              "principio_activo": "TAZOBACTAM SÓDICO EQUIVALENTE A 0.57 G EQUIVALENTE A TAZOBACTAM",
+              "cantidad": "0.5",
+              "unidad": "g",
+              "referencia": "VIAL CON POLVO LIOFILIZADO"
+            }
+          ]
+        }
+      ],
+      "insertos_finales_verificados": 0,
+      "estado": "contraste documental; no habilitado"
+    }
+  ],
+  "contrastes_excluidos": [
+    {
+      "expediente": "20104180",
+      "producto": "ZERBAXA 1 g/0,5 g",
+      "razon": "ceftolozano/tazobactam, no piperacilina; un CUM en consulta de contraste, no sumado"
+    },
+    {
+      "expediente": "203143",
+      "producto": "TAZOCIN 4,5 g",
+      "registro": "INVIMA 2022M-006238-R3",
+      "razon": "octubre temporalmente no comercializado p.5, cero CUM base/contraste; Acta 17/2023 §3.1.9.3 pp.95–116 histórica"
+    },
+    {
+      "expediente": "19988366",
+      "producto": "Piperacilina + tazobactam Aurobindo",
+      "registro": "INVIMA 2021M-0007812-R1",
+      "razon": "octubre temporalmente no comercializado p.26, cero CUM base/contraste; Acta 11/2020 §3.1.9.1 pp.2–4 histórica; no equiparar a AUROTAZ-P exp20089767"
+    }
+  ]
+}
