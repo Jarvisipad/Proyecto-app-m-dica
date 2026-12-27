@@ -1,0 +1,2573 @@
+{
+  "fecha_consulta": "2026-12-27",
+  "estado": "candidato documental, no aprobado; IPP finales no verificados",
+  "fuente_cum": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+  "consultas": [
+    {
+      "grupo": "omeprazol",
+      "filtro": "(atc='A02BC01' OR lower(principioactivo) like '%omeprazol%') AND (upper(viaadministracion) like '%INTRAVEN%' OR upper(formafarmaceutica) like '%INYECT%' OR upper(formafarmaceutica) like '%INFUS%')",
+      "filas": 99,
+      "expedientes": 11,
+      "cum_unicos": 54
+    },
+    {
+      "grupo": "pantoprazol",
+      "filtro": "(atc='A02BC02' OR lower(principioactivo) like '%pantoprazol%') AND (upper(viaadministracion) like '%INTRAVEN%' OR upper(formafarmaceutica) like '%INYECT%' OR upper(formafarmaceutica) like '%INFUS%')",
+      "filas": 16,
+      "expedientes": 1,
+      "cum_unicos": 8
+    }
+  ],
+  "productos": [
+    {
+      "expediente": "19922566",
+      "producto": "OMEPRAZOL 40 MG",
+      "titular": "VITALIS S.A.C.I.",
+      "registrosanitario": "INVIMA 2022M-0000504-R3",
+      "fechaexpedicion": "08/28/2001",
+      "fechavencimiento": "12/31/3000",
+      "estadoregistro": "Vigente",
+      "expedientecum": "19922566",
+      "consecutivocum": "1",
+      "cantidadcum": "1",
+      "descripcioncomercial": "CAJA PLEGADIZA CON 1 VIAL DE VIDRIO TIPO I. INCOLORO TAPON GRIS DE CAUCHO.",
+      "estadocum": "Activo",
+      "fechaactivo": "11/10/2006",
+      "fechainactivo": "01/01/1900",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "A02BC01",
+      "descripcionatc": "OMEPRAZOL",
+      "concentracion": "A",
+      "principioactivo": "OMEPRAZOL SODICO 42.55 MG EQUIVALENTES A OMEPRAZOL BASE",
+      "unidadmedida": "mg",
+      "cantidad": "40",
+      "unidadreferencia": "FRASCO VIAL",
+      "formafarmaceutica": "POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "FABRICAR Y VENDER",
+      "vias_cum": [
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "VITALIS S.A.C.I. PLANTA 8"
+        }
+      ],
+      "filas_origen": 1
+    },
+    {
+      "expediente": "19922566",
+      "producto": "OMEPRAZOL 40 MG",
+      "titular": "VITALIS S.A.C.I.",
+      "registrosanitario": "INVIMA 2022M-0000504-R3",
+      "fechaexpedicion": "08/28/2001",
+      "fechavencimiento": "12/31/3000",
+      "estadoregistro": "Vigente",
+      "expedientecum": "19922566",
+      "consecutivocum": "10",
+      "cantidadcum": "100",
+      "descripcioncomercial": "CAJA PLEGADIZA CON 100 VIALES DE VIDRIO TIPO I. INCOLORO TAPON GRIS DE CAUCHO.",
+      "estadocum": "Activo",
+      "fechaactivo": "11/10/2006",
+      "fechainactivo": "01/01/1900",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "A02BC01",
+      "descripcionatc": "OMEPRAZOL",
+      "concentracion": "A",
+      "principioactivo": "OMEPRAZOL SODICO 42.55 MG EQUIVALENTES A OMEPRAZOL BASE",
+      "unidadmedida": "mg",
+      "cantidad": "40",
+      "unidadreferencia": "FRASCO VIAL",
+      "formafarmaceutica": "POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "FABRICAR Y VENDER",
+      "vias_cum": [
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "VITALIS S.A.C.I. PLANTA 8"
+        }
+      ],
+      "filas_origen": 1
+    },
+    {
+      "expediente": "19922566",
+      "producto": "OMEPRAZOL 40 MG",
+      "titular": "VITALIS S.A.C.I.",
+      "registrosanitario": "INVIMA 2022M-0000504-R3",
+      "fechaexpedicion": "08/28/2001",
+      "fechavencimiento": "12/31/3000",
+      "estadoregistro": "Vigente",
+      "expedientecum": "19922566",
+      "consecutivocum": "2",
+      "cantidadcum": "2",
+      "descripcioncomercial": "CAJA POR 2 FRASCO AMPOLLA VIDRIO TIPO I. INCOLORO TAPON GRIS DE CAUCHO",
+      "estadocum": "Inactivo",
+      "fechaactivo": "11/10/2006",
+      "fechainactivo": "11/30/2016",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "A02BC01",
+      "descripcionatc": "OMEPRAZOL",
+      "concentracion": "A",
+      "principioactivo": "OMEPRAZOL SODICO 42.55 MG EQUIVALENTES A OMEPRAZOL BASE",
+      "unidadmedida": "mg",
+      "cantidad": "40",
+      "unidadreferencia": "FRASCO VIAL",
+      "formafarmaceutica": "POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "FABRICAR Y VENDER",
+      "vias_cum": [
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "VITALIS S.A.C.I. PLANTA 8"
+        }
+      ],
+      "filas_origen": 1
+    },
+    {
+      "expediente": "19922566",
+      "producto": "OMEPRAZOL 40 MG",
+      "titular": "VITALIS S.A.C.I.",
+      "registrosanitario": "INVIMA 2022M-0000504-R3",
+      "fechaexpedicion": "08/28/2001",
+      "fechavencimiento": "12/31/3000",
+      "estadoregistro": "Vigente",
+      "expedientecum": "19922566",
+      "consecutivocum": "3",
+      "cantidadcum": "3",
+      "descripcioncomercial": "CAJA POR 3 FRASCO AMPOLLA VIDRIO TIPO I. INCOLORO TAPON GRIS DE CAUCHO",
+      "estadocum": "Inactivo",
+      "fechaactivo": "11/10/2006",
+      "fechainactivo": "11/30/2016",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "A02BC01",
+      "descripcionatc": "OMEPRAZOL",
+      "concentracion": "A",
+      "principioactivo": "OMEPRAZOL SODICO 42.55 MG EQUIVALENTES A OMEPRAZOL BASE",
+      "unidadmedida": "mg",
+      "cantidad": "40",
+      "unidadreferencia": "FRASCO VIAL",
+      "formafarmaceutica": "POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "FABRICAR Y VENDER",
+      "vias_cum": [
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "VITALIS S.A.C.I. PLANTA 8"
+        }
+      ],
+      "filas_origen": 1
+    },
+    {
+      "expediente": "19922566",
+      "producto": "OMEPRAZOL 40 MG",
+      "titular": "VITALIS S.A.C.I.",
+      "registrosanitario": "INVIMA 2022M-0000504-R3",
+      "fechaexpedicion": "08/28/2001",
+      "fechavencimiento": "12/31/3000",
+      "estadoregistro": "Vigente",
+      "expedientecum": "19922566",
+      "consecutivocum": "4",
+      "cantidadcum": "5",
+      "descripcioncomercial": "CAJA POR 5SIN DATOFRASCO AMPOLLA VIDRIO TIPO I. INCOLORO TAPON GRIS DE CAUCHO",
+      "estadocum": "Inactivo",
+      "fechaactivo": "11/10/2006",
+      "fechainactivo": "11/30/2016",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "A02BC01",
+      "descripcionatc": "OMEPRAZOL",
+      "concentracion": "A",
+      "principioactivo": "OMEPRAZOL SODICO 42.55 MG EQUIVALENTES A OMEPRAZOL BASE",
+      "unidadmedida": "mg",
+      "cantidad": "40",
+      "unidadreferencia": "FRASCO VIAL",
+      "formafarmaceutica": "POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "FABRICAR Y VENDER",
+      "vias_cum": [
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "VITALIS S.A.C.I. PLANTA 8"
+        }
+      ],
+      "filas_origen": 1
+    },
+    {
+      "expediente": "19922566",
+      "producto": "OMEPRAZOL 40 MG",
+      "titular": "VITALIS S.A.C.I.",
+      "registrosanitario": "INVIMA 2022M-0000504-R3",
+      "fechaexpedicion": "08/28/2001",
+      "fechavencimiento": "12/31/3000",
+      "estadoregistro": "Vigente",
+      "expedientecum": "19922566",
+      "consecutivocum": "5",
+      "cantidadcum": "6",
+      "descripcioncomercial": "CAJA POR 6 FRASCO AMPOLLA VIDRIO TIPO I. INCOLORO TAPON GRIS DE CAUCHO",
+      "estadocum": "Inactivo",
+      "fechaactivo": "11/10/2006",
+      "fechainactivo": "11/30/2016",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "A02BC01",
+      "descripcionatc": "OMEPRAZOL",
+      "concentracion": "A",
+      "principioactivo": "OMEPRAZOL SODICO 42.55 MG EQUIVALENTES A OMEPRAZOL BASE",
+      "unidadmedida": "mg",
+      "cantidad": "40",
+      "unidadreferencia": "FRASCO VIAL",
+      "formafarmaceutica": "POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "FABRICAR Y VENDER",
+      "vias_cum": [
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "VITALIS S.A.C.I. PLANTA 8"
+        }
+      ],
+      "filas_origen": 1
+    },
+    {
+      "expediente": "19922566",
+      "producto": "OMEPRAZOL 40 MG",
+      "titular": "VITALIS S.A.C.I.",
+      "registrosanitario": "INVIMA 2022M-0000504-R3",
+      "fechaexpedicion": "08/28/2001",
+      "fechavencimiento": "12/31/3000",
+      "estadoregistro": "Vigente",
+      "expedientecum": "19922566",
+      "consecutivocum": "6",
+      "cantidadcum": "10",
+      "descripcioncomercial": "CAJA PLEGADIZA CON 10 VIALES DE VIDRIO TIPO I. INCOLORO TAPON GRIS DE CAUCHO.",
+      "estadocum": "Activo",
+      "fechaactivo": "11/10/2006",
+      "fechainactivo": "01/01/1900",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "A02BC01",
+      "descripcionatc": "OMEPRAZOL",
+      "concentracion": "A",
+      "principioactivo": "OMEPRAZOL SODICO 42.55 MG EQUIVALENTES A OMEPRAZOL BASE",
+      "unidadmedida": "mg",
+      "cantidad": "40",
+      "unidadreferencia": "FRASCO VIAL",
+      "formafarmaceutica": "POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "FABRICAR Y VENDER",
+      "vias_cum": [
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "VITALIS S.A.C.I. PLANTA 8"
+        }
+      ],
+      "filas_origen": 1
+    },
+    {
+      "expediente": "19922566",
+      "producto": "OMEPRAZOL 40 MG",
+      "titular": "VITALIS S.A.C.I.",
+      "registrosanitario": "INVIMA 2022M-0000504-R3",
+      "fechaexpedicion": "08/28/2001",
+      "fechavencimiento": "12/31/3000",
+      "estadoregistro": "Vigente",
+      "expedientecum": "19922566",
+      "consecutivocum": "7",
+      "cantidadcum": "20",
+      "descripcioncomercial": "CAJA POR 20SIN DATOFRASCO AMPOLLA VIDRIO TIPO I. INCOLORO TAPON GRIS DE CAUCHO",
+      "estadocum": "Inactivo",
+      "fechaactivo": "11/10/2006",
+      "fechainactivo": "11/30/2016",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "A02BC01",
+      "descripcionatc": "OMEPRAZOL",
+      "concentracion": "A",
+      "principioactivo": "OMEPRAZOL SODICO 42.55 MG EQUIVALENTES A OMEPRAZOL BASE",
+      "unidadmedida": "mg",
+      "cantidad": "40",
+      "unidadreferencia": "FRASCO VIAL",
+      "formafarmaceutica": "POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "FABRICAR Y VENDER",
+      "vias_cum": [
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "VITALIS S.A.C.I. PLANTA 8"
+        }
+      ],
+      "filas_origen": 1
+    },
+    {
+      "expediente": "19922566",
+      "producto": "OMEPRAZOL 40 MG",
+      "titular": "VITALIS S.A.C.I.",
+      "registrosanitario": "INVIMA 2022M-0000504-R3",
+      "fechaexpedicion": "08/28/2001",
+      "fechavencimiento": "12/31/3000",
+      "estadoregistro": "Vigente",
+      "expedientecum": "19922566",
+      "consecutivocum": "8",
+      "cantidadcum": "25",
+      "descripcioncomercial": "CAJA POR 25 FRASCO AMPOLLA VIDRIO TIPO I. INCOLORO TAPON GRIS DE CAUCHO",
+      "estadocum": "Inactivo",
+      "fechaactivo": "11/10/2006",
+      "fechainactivo": "11/30/2016",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "A02BC01",
+      "descripcionatc": "OMEPRAZOL",
+      "concentracion": "A",
+      "principioactivo": "OMEPRAZOL SODICO 42.55 MG EQUIVALENTES A OMEPRAZOL BASE",
+      "unidadmedida": "mg",
+      "cantidad": "40",
+      "unidadreferencia": "FRASCO VIAL",
+      "formafarmaceutica": "POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "FABRICAR Y VENDER",
+      "vias_cum": [
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "VITALIS S.A.C.I. PLANTA 8"
+        }
+      ],
+      "filas_origen": 1
+    },
+    {
+      "expediente": "19922566",
+      "producto": "OMEPRAZOL 40 MG",
+      "titular": "VITALIS S.A.C.I.",
+      "registrosanitario": "INVIMA 2022M-0000504-R3",
+      "fechaexpedicion": "08/28/2001",
+      "fechavencimiento": "12/31/3000",
+      "estadoregistro": "Vigente",
+      "expedientecum": "19922566",
+      "consecutivocum": "9",
+      "cantidadcum": "50",
+      "descripcioncomercial": "CAJA PLEGADIZA CON 50 VIALES DE VIDRIO TIPO I. INCOLORO TAPON GRIS DE CAUCHO.",
+      "estadocum": "Activo",
+      "fechaactivo": "11/10/2006",
+      "fechainactivo": "01/01/1900",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "A02BC01",
+      "descripcionatc": "OMEPRAZOL",
+      "concentracion": "A",
+      "principioactivo": "OMEPRAZOL SODICO 42.55 MG EQUIVALENTES A OMEPRAZOL BASE",
+      "unidadmedida": "mg",
+      "cantidad": "40",
+      "unidadreferencia": "FRASCO VIAL",
+      "formafarmaceutica": "POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "FABRICAR Y VENDER",
+      "vias_cum": [
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "VITALIS S.A.C.I. PLANTA 8"
+        }
+      ],
+      "filas_origen": 1
+    },
+    {
+      "expediente": "19989805",
+      "producto": "SUMICETRON® 40 MG",
+      "titular": "BLAU FARMACEUTICA COLOMBIA S.A.S",
+      "registrosanitario": "INVIMA 2021M-0008525-R1",
+      "fechaexpedicion": "10/08/2008",
+      "estadoregistro": "Vigente",
+      "expedientecum": "19989805",
+      "consecutivocum": "3",
+      "cantidadcum": "1",
+      "descripcioncomercial": "CAJA POR 1 FRASCO AMPOLLA DE VIDRIO TIPO I INCOLORO. CON TAPÓN DE GOMA Y TAPA FLIP OFF.",
+      "estadocum": "Activo",
+      "fechaactivo": "10/03/2008",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "A02BC01",
+      "descripcionatc": "OMEPRAZOL",
+      "concentracion": "A",
+      "principioactivo": "OMEPRAZOL SODICO EQUIVALENTE A OMEPRAZOL",
+      "unidadmedida": "mg",
+      "cantidad": "40",
+      "unidadreferencia": "FRASCO AMPOLLA",
+      "formafarmaceutica": "POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "IMPORTAR Y VENDER",
+      "vias_cum": [
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "BLAU FARMACÉUTICA S.A."
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "BLAU FARMACEUTICA COLOMBIA S.A.S"
+        }
+      ],
+      "filas_origen": 2
+    },
+    {
+      "expediente": "19989805",
+      "producto": "SUMICETRON® 40 MG",
+      "titular": "BLAU FARMACEUTICA COLOMBIA S.A.S",
+      "registrosanitario": "INVIMA 2021M-0008525-R1",
+      "fechaexpedicion": "10/08/2008",
+      "estadoregistro": "Vigente",
+      "expedientecum": "19989805",
+      "consecutivocum": "4",
+      "cantidadcum": "50",
+      "descripcioncomercial": "CAJA POR 50SIN DATOFRASCOS AMPOLLA DE VIDRIO TIPO I INCOLORO. CON TAPÓN DE GOMA Y TAPA FLIP OFF.",
+      "estadocum": "Activo",
+      "fechaactivo": "10/03/2008",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "A02BC01",
+      "descripcionatc": "OMEPRAZOL",
+      "concentracion": "A",
+      "principioactivo": "OMEPRAZOL SODICO EQUIVALENTE A OMEPRAZOL",
+      "unidadmedida": "mg",
+      "cantidad": "40",
+      "unidadreferencia": "FRASCO AMPOLLA",
+      "formafarmaceutica": "POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "IMPORTAR Y VENDER",
+      "vias_cum": [
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "BLAU FARMACÉUTICA S.A."
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "BLAU FARMACEUTICA COLOMBIA S.A.S"
+        }
+      ],
+      "filas_origen": 2
+    },
+    {
+      "expediente": "19989805",
+      "producto": "SUMICETRON® 40 MG",
+      "titular": "BLAU FARMACEUTICA COLOMBIA S.A.S",
+      "registrosanitario": "INVIMA 2021M-0008525-R1",
+      "fechaexpedicion": "10/08/2008",
+      "estadoregistro": "Vigente",
+      "expedientecum": "19989805",
+      "consecutivocum": "5",
+      "cantidadcum": "100",
+      "descripcioncomercial": "CAJA POR 100 FRASCOS AMPOLLA DE VIDRIO TIPO I INCOLORO. CON TAPÓN DE GOMA Y TAPA FLIP OFF.",
+      "estadocum": "Activo",
+      "fechaactivo": "10/03/2008",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "A02BC01",
+      "descripcionatc": "OMEPRAZOL",
+      "concentracion": "A",
+      "principioactivo": "OMEPRAZOL SODICO EQUIVALENTE A OMEPRAZOL",
+      "unidadmedida": "mg",
+      "cantidad": "40",
+      "unidadreferencia": "FRASCO AMPOLLA",
+      "formafarmaceutica": "POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "IMPORTAR Y VENDER",
+      "vias_cum": [
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "BLAU FARMACÉUTICA S.A."
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "BLAU FARMACEUTICA COLOMBIA S.A.S"
+        }
+      ],
+      "filas_origen": 2
+    },
+    {
+      "expediente": "19989805",
+      "producto": "SUMICETRON® 40 MG",
+      "titular": "BLAU FARMACEUTICA COLOMBIA S.A.S",
+      "registrosanitario": "INVIMA 2021M-0008525-R1",
+      "fechaexpedicion": "10/08/2008",
+      "estadoregistro": "Vigente",
+      "expedientecum": "19989805",
+      "consecutivocum": "6",
+      "cantidadcum": "10",
+      "descripcioncomercial": "CAJA POR 10 FRASCOS AMPOLLA DE VIDRIO TIPO I INCOLORO. CON TAPÓN DE GOMA Y TAPA FLIP OFF.",
+      "estadocum": "Activo",
+      "fechaactivo": "09/27/2017",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "A02BC01",
+      "descripcionatc": "OMEPRAZOL",
+      "concentracion": "A",
+      "principioactivo": "OMEPRAZOL SODICO EQUIVALENTE A OMEPRAZOL",
+      "unidadmedida": "mg",
+      "cantidad": "40",
+      "unidadreferencia": "FRASCO AMPOLLA",
+      "formafarmaceutica": "POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "IMPORTAR Y VENDER",
+      "vias_cum": [
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "BLAU FARMACÉUTICA S.A."
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "BLAU FARMACEUTICA COLOMBIA S.A.S"
+        }
+      ],
+      "filas_origen": 2
+    },
+    {
+      "expediente": "19989805",
+      "producto": "SUMICETRON® 40 MG",
+      "titular": "BLAU FARMACEUTICA COLOMBIA S.A.S",
+      "registrosanitario": "INVIMA 2021M-0008525-R1",
+      "fechaexpedicion": "10/08/2008",
+      "estadoregistro": "Vigente",
+      "expedientecum": "19989805",
+      "consecutivocum": "7",
+      "cantidadcum": "20",
+      "descripcioncomercial": "CAJA POR 20 FRASCOS AMPOLLA DE VIDRIO TIPO I INCOLORO. CON TAPÓN DE GOMA Y TAPA FLIP OFF.",
+      "estadocum": "Activo",
+      "fechaactivo": "09/27/2017",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "A02BC01",
+      "descripcionatc": "OMEPRAZOL",
+      "concentracion": "A",
+      "principioactivo": "OMEPRAZOL SODICO EQUIVALENTE A OMEPRAZOL",
+      "unidadmedida": "mg",
+      "cantidad": "40",
+      "unidadreferencia": "FRASCO AMPOLLA",
+      "formafarmaceutica": "POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "IMPORTAR Y VENDER",
+      "vias_cum": [
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "BLAU FARMACÉUTICA S.A."
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "BLAU FARMACEUTICA COLOMBIA S.A.S"
+        }
+      ],
+      "filas_origen": 2
+    },
+    {
+      "expediente": "20044344",
+      "producto": "K- DELPRAZOL®",
+      "titular": "LABORATORIOS DELTA S.A.S",
+      "registrosanitario": "INVIMA 2023M-0013645-R1",
+      "fechaexpedicion": "09/11/2012",
+      "fechavencimiento": "01/01/3000",
+      "estadoregistro": "Vigente",
+      "expedientecum": "20044344",
+      "consecutivocum": "1",
+      "cantidadcum": "1",
+      "descripcioncomercial": "CAJA POR 1 VIAL DE VIDRIO TIPO I INCOLORO TRANSPARENTE. CON TAPÓN DE CAUCHO Y TAPA FLIP OFF. POR 40 MILIGRAMOS PARA RECONSTITUIR A 100 ML DE SOLUCIÓN INYECTABLE",
+      "estadocum": "Activo",
+      "fechaactivo": "05/28/2012",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "A02BC01",
+      "descripcionatc": "OMEPRAZOL",
+      "concentracion": "A",
+      "principioactivo": "OMEPRAZOL SODICO EQUIVALENTE OMEPRAZOL",
+      "unidadmedida": "mg",
+      "cantidad": "40",
+      "unidadreferencia": "VIAL",
+      "formafarmaceutica": "POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "IMPORTAR Y VENDER",
+      "ium": "1O1027391001100",
+      "vias_cum": [
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "REYOUNG PHARMACEUTICAL CO. LTD"
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "LABORATORIOS DELTA S.A.S"
+        }
+      ],
+      "filas_origen": 2
+    },
+    {
+      "expediente": "20044344",
+      "producto": "K- DELPRAZOL®",
+      "titular": "LABORATORIOS DELTA S.A.S",
+      "registrosanitario": "INVIMA 2023M-0013645-R1",
+      "fechaexpedicion": "09/11/2012",
+      "fechavencimiento": "01/01/3000",
+      "estadoregistro": "Vigente",
+      "expedientecum": "20044344",
+      "consecutivocum": "2",
+      "cantidadcum": "10",
+      "descripcioncomercial": "CAJA POR 10 VIALES DE VIDRIO TIPO I INCOLORO TRANSPARENTE. CON TAPÓN DE CAUCHO Y TAPA FLIP OFF. POR 40 MILIGRAMOS PARA RECONSTITUIR A 100 ML DE SOLUCIÓN INYECTABLE",
+      "estadocum": "Activo",
+      "fechaactivo": "10/26/2019",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "A02BC01",
+      "descripcionatc": "OMEPRAZOL",
+      "concentracion": "A",
+      "principioactivo": "OMEPRAZOL SODICO EQUIVALENTE OMEPRAZOL",
+      "unidadmedida": "mg",
+      "cantidad": "40",
+      "unidadreferencia": "VIAL",
+      "formafarmaceutica": "POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "IMPORTAR Y VENDER",
+      "ium": "1O1027391001102",
+      "vias_cum": [
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "REYOUNG PHARMACEUTICAL CO. LTD"
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "LABORATORIOS DELTA S.A.S"
+        }
+      ],
+      "filas_origen": 2
+    },
+    {
+      "expediente": "20044344",
+      "producto": "K- DELPRAZOL®",
+      "titular": "LABORATORIOS DELTA S.A.S",
+      "registrosanitario": "INVIMA 2023M-0013645-R1",
+      "fechaexpedicion": "09/11/2012",
+      "fechavencimiento": "01/01/3000",
+      "estadoregistro": "Vigente",
+      "expedientecum": "20044344",
+      "consecutivocum": "3",
+      "cantidadcum": "50",
+      "descripcioncomercial": "CAJA POR 50 VIALES DE VIDRIO TIPO I INCOLORO TRANSPARENTE. CON TAPÓN DE CAUCHO Y TAPA FLIP OFF. POR 40 MILIGRAMOS PARA RECONSTITUIR A 100 ML DE SOLUCIÓN INYECTABLE",
+      "estadocum": "Activo",
+      "fechaactivo": "10/26/2019",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "A02BC01",
+      "descripcionatc": "OMEPRAZOL",
+      "concentracion": "A",
+      "principioactivo": "OMEPRAZOL SODICO EQUIVALENTE OMEPRAZOL",
+      "unidadmedida": "mg",
+      "cantidad": "40",
+      "unidadreferencia": "VIAL",
+      "formafarmaceutica": "POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "IMPORTAR Y VENDER",
+      "ium": "1O1027391001101",
+      "vias_cum": [
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "REYOUNG PHARMACEUTICAL CO. LTD"
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "LABORATORIOS DELTA S.A.S"
+        }
+      ],
+      "filas_origen": 2
+    },
+    {
+      "expediente": "20199295",
+      "producto": "OMEPRAZOL 40 MG",
+      "titular": "NORSTRAY & NUART S.A.S.",
+      "registrosanitario": "INVIMA 2023M-0021091",
+      "fechaexpedicion": "10/10/2023",
+      "estadoregistro": "Vigente",
+      "expedientecum": "20199295",
+      "consecutivocum": "1",
+      "cantidadcum": "1",
+      "descripcioncomercial": "CAJA PLEGADIZA CON 1 VIAL DE VIDRIO TIPO II AMBAR DE 10 ML CON TAPÓN DE CAUCHO GRIS DE BUTILO CON AGRAFE DE ALUMINIO Y TAPA FLIP-OFF DE POLIPROPILENO AZUL MATE.",
+      "estadocum": "Activo",
+      "fechaactivo": "04/22/2021",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "A02BC01",
+      "descripcionatc": "OMEPRAZOL",
+      "concentracion": "A",
+      "principioactivo": "OMEPRAZOL SODICO",
+      "unidadmedida": "mg",
+      "cantidad": "40",
+      "unidadreferencia": "CADA VIAL DE POLVO LIOFILIZADO PARA RECONSTITUIRA SOLUCION ORAL CONTIENE:",
+      "formafarmaceutica": "POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "IMPORTAR Y VENDER",
+      "ium": "1O1027391002100",
+      "vias_cum": [
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "REYOUNG PHARMACEUTICAL CO.. LTD"
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "NORSTRAY & NUART S.A.S."
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "NORSTRAY NUART BG S.A.S."
+        }
+      ],
+      "filas_origen": 3
+    },
+    {
+      "expediente": "20199295",
+      "producto": "OMEPRAZOL 40 MG",
+      "titular": "NORSTRAY & NUART S.A.S.",
+      "registrosanitario": "INVIMA 2023M-0021091",
+      "fechaexpedicion": "10/10/2023",
+      "estadoregistro": "Vigente",
+      "expedientecum": "20199295",
+      "consecutivocum": "2",
+      "cantidadcum": "50",
+      "descripcioncomercial": "CAJA PLEGADIZA CON 50 VIAL DE VIDRIO TIPO II AMBAR DE 10 ML CADA UNO. CON TAPÓN DE CAUCHO GRIS DE BUTILO CON AGRAFE DE ALUMINIO Y TAPA FLIP-OFF DE POLIPROPILENO AZUL MATE.",
+      "estadocum": "Activo",
+      "fechaactivo": "04/22/2021",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "A02BC01",
+      "descripcionatc": "OMEPRAZOL",
+      "concentracion": "A",
+      "principioactivo": "OMEPRAZOL SODICO",
+      "unidadmedida": "mg",
+      "cantidad": "40",
+      "unidadreferencia": "CADA VIAL DE POLVO LIOFILIZADO PARA RECONSTITUIRA SOLUCION ORAL CONTIENE:",
+      "formafarmaceutica": "POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "IMPORTAR Y VENDER",
+      "ium": "1O1027391002101",
+      "vias_cum": [
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "REYOUNG PHARMACEUTICAL CO.. LTD"
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "NORSTRAY & NUART S.A.S."
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "NORSTRAY NUART BG S.A.S."
+        }
+      ],
+      "filas_origen": 3
+    },
+    {
+      "expediente": "20200408",
+      "producto": "OMEPRAZOL 40 MG",
+      "titular": "SEVEN PHARMA COLOMBIA S.A.S.",
+      "registrosanitario": "INVIMA 2023M-0021105",
+      "fechaexpedicion": "10/30/2023",
+      "estadoregistro": "Vigente",
+      "expedientecum": "20200408",
+      "consecutivocum": "1",
+      "cantidadcum": "1",
+      "descripcioncomercial": "CAJA CAJA PLEGADIZA CON 1 VIAL DE VIDRIO ÁMBAR TIPO I POR 40 MG. CON TAPÓN DE CAUCHO DE BROMO BUTILO Y SELLO DE ALUMINIO TIPO FLIP OFF",
+      "estadocum": "Activo",
+      "fechaactivo": "05/31/2021",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "A02BC01",
+      "descripcionatc": "OMEPRAZOL",
+      "concentracion": "A",
+      "principioactivo": "OMEPRAZOL SODICO EQUIVALENTEA OMEPRAZOL",
+      "unidadmedida": "mg",
+      "cantidad": "40",
+      "unidadreferencia": "FRASCO VIAL",
+      "formafarmaceutica": "POLVO LIOFILIZADO",
+      "modalidad": "IMPORTAR Y VENDER",
+      "ium": "1O1027391004100",
+      "vias_cum": [
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "NAPROD LIFE SCIENCES PVT. LTD."
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "SEVEN PHARMA COLOMBIA S.A.S."
+        }
+      ],
+      "filas_origen": 2
+    },
+    {
+      "expediente": "20200408",
+      "producto": "OMEPRAZOL 40 MG",
+      "titular": "SEVEN PHARMA COLOMBIA S.A.S.",
+      "registrosanitario": "INVIMA 2023M-0021105",
+      "fechaexpedicion": "10/30/2023",
+      "estadoregistro": "Vigente",
+      "expedientecum": "20200408",
+      "consecutivocum": "2",
+      "cantidadcum": "1",
+      "descripcioncomercial": "MUESTRA MÉDICASIN DATOCAJA PLEGADIZA CON 1 VIAL DE VIDRIO ÁMBAR TIPO I POR 40 MG. CON TAPÓN DE CAUCHO DE BROMO BUTILO Y SELLO DE ALUMINIO TIPO FLIP OFF.",
+      "estadocum": "Activo",
+      "fechaactivo": "05/31/2021",
+      "muestramedica": "Si",
+      "unidad": "U",
+      "atc": "A02BC01",
+      "descripcionatc": "OMEPRAZOL",
+      "concentracion": "A",
+      "principioactivo": "OMEPRAZOL SODICO EQUIVALENTEA OMEPRAZOL",
+      "unidadmedida": "mg",
+      "cantidad": "40",
+      "unidadreferencia": "FRASCO VIAL",
+      "formafarmaceutica": "POLVO LIOFILIZADO",
+      "modalidad": "IMPORTAR Y VENDER",
+      "ium": "1O1027391004101",
+      "vias_cum": [
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "NAPROD LIFE SCIENCES PVT. LTD."
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "SEVEN PHARMA COLOMBIA S.A.S."
+        }
+      ],
+      "filas_origen": 2
+    },
+    {
+      "expediente": "20200408",
+      "producto": "OMEPRAZOL 40 MG",
+      "titular": "SEVEN PHARMA COLOMBIA S.A.S.",
+      "registrosanitario": "INVIMA 2023M-0021105",
+      "fechaexpedicion": "10/30/2023",
+      "estadoregistro": "Vigente",
+      "expedientecum": "20200408",
+      "consecutivocum": "3",
+      "cantidadcum": "10",
+      "descripcioncomercial": "CAJA PLEGADIZA CON 10 VIALES DE VIDRIO ÁMBAR TIPO I POR 40 MG. CON TAPÓN DE CAUCHO DE BROMO BUTILO Y SELLO DE ALUMINIO TIPO FLIP OFF.",
+      "estadocum": "Activo",
+      "fechaactivo": "06/27/2025",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "A02BC01",
+      "descripcionatc": "OMEPRAZOL",
+      "concentracion": "A",
+      "principioactivo": "OMEPRAZOL SODICO EQUIVALENTEA OMEPRAZOL",
+      "unidadmedida": "mg",
+      "cantidad": "40",
+      "unidadreferencia": "FRASCO VIAL",
+      "formafarmaceutica": "POLVO LIOFILIZADO",
+      "modalidad": "IMPORTAR Y VENDER",
+      "vias_cum": [
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "NAPROD LIFE SCIENCES PVT. LTD."
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "SEVEN PHARMA COLOMBIA S.A.S."
+        }
+      ],
+      "filas_origen": 2
+    },
+    {
+      "expediente": "20200408",
+      "producto": "OMEPRAZOL 40 MG",
+      "titular": "SEVEN PHARMA COLOMBIA S.A.S.",
+      "registrosanitario": "INVIMA 2023M-0021105",
+      "fechaexpedicion": "10/30/2023",
+      "estadoregistro": "Vigente",
+      "expedientecum": "20200408",
+      "consecutivocum": "4",
+      "cantidadcum": "20",
+      "descripcioncomercial": "CAJA PLEGADIZA CON 20 VIALES DE VIDRIO ÁMBAR TIPO I POR 40 MG. CON TAPÓN DE CAUCHO DE BROMO BUTILO Y SELLO DE ALUMINIO TIPO FLIP OFF.",
+      "estadocum": "Activo",
+      "fechaactivo": "06/27/2025",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "A02BC01",
+      "descripcionatc": "OMEPRAZOL",
+      "concentracion": "A",
+      "principioactivo": "OMEPRAZOL SODICO EQUIVALENTEA OMEPRAZOL",
+      "unidadmedida": "mg",
+      "cantidad": "40",
+      "unidadreferencia": "FRASCO VIAL",
+      "formafarmaceutica": "POLVO LIOFILIZADO",
+      "modalidad": "IMPORTAR Y VENDER",
+      "vias_cum": [
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "NAPROD LIFE SCIENCES PVT. LTD."
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "SEVEN PHARMA COLOMBIA S.A.S."
+        }
+      ],
+      "filas_origen": 2
+    },
+    {
+      "expediente": "20200408",
+      "producto": "OMEPRAZOL 40 MG",
+      "titular": "SEVEN PHARMA COLOMBIA S.A.S.",
+      "registrosanitario": "INVIMA 2023M-0021105",
+      "fechaexpedicion": "10/30/2023",
+      "estadoregistro": "Vigente",
+      "expedientecum": "20200408",
+      "consecutivocum": "5",
+      "cantidadcum": "50",
+      "descripcioncomercial": "CAJA PLEGADIZA CON 50 VIALES DE VIDRIO ÁMBAR TIPO I POR 40 MG. CON TAPÓN DE CAUCHO DE BROMO BUTILO Y SELLO DE ALUMINIO TIPO FLIP OFF.",
+      "estadocum": "Activo",
+      "fechaactivo": "06/27/2025",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "A02BC01",
+      "descripcionatc": "OMEPRAZOL",
+      "concentracion": "A",
+      "principioactivo": "OMEPRAZOL SODICO EQUIVALENTEA OMEPRAZOL",
+      "unidadmedida": "mg",
+      "cantidad": "40",
+      "unidadreferencia": "FRASCO VIAL",
+      "formafarmaceutica": "POLVO LIOFILIZADO",
+      "modalidad": "IMPORTAR Y VENDER",
+      "vias_cum": [
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "NAPROD LIFE SCIENCES PVT. LTD."
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "SEVEN PHARMA COLOMBIA S.A.S."
+        }
+      ],
+      "filas_origen": 2
+    },
+    {
+      "expediente": "20200408",
+      "producto": "OMEPRAZOL 40 MG",
+      "titular": "SEVEN PHARMA COLOMBIA S.A.S.",
+      "registrosanitario": "INVIMA 2023M-0021105",
+      "fechaexpedicion": "10/30/2023",
+      "estadoregistro": "Vigente",
+      "expedientecum": "20200408",
+      "consecutivocum": "6",
+      "cantidadcum": "100",
+      "descripcioncomercial": "CAJA PLEGADIZA CON 100 VIALES DE VIDRIO ÁMBAR TIPO I POR 40 MG. CON TAPÓN DE CAUCHO DE BROMO BUTILO Y SELLO DE ALUMINIO TIPO FLIP OFF.",
+      "estadocum": "Activo",
+      "fechaactivo": "06/27/2025",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "A02BC01",
+      "descripcionatc": "OMEPRAZOL",
+      "concentracion": "A",
+      "principioactivo": "OMEPRAZOL SODICO EQUIVALENTEA OMEPRAZOL",
+      "unidadmedida": "mg",
+      "cantidad": "40",
+      "unidadreferencia": "FRASCO VIAL",
+      "formafarmaceutica": "POLVO LIOFILIZADO",
+      "modalidad": "IMPORTAR Y VENDER",
+      "vias_cum": [
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "NAPROD LIFE SCIENCES PVT. LTD."
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "SEVEN PHARMA COLOMBIA S.A.S."
+        }
+      ],
+      "filas_origen": 2
+    },
+    {
+      "expediente": "20211124",
+      "producto": "ORAZOLE® 40 MG POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCIÓN INYECTABLE",
+      "titular": "LABORATORIOS BUSSIÉ S.A.",
+      "registrosanitario": "INVIMA 2022M-0020732",
+      "fechaexpedicion": "08/02/2022",
+      "estadoregistro": "Vigente",
+      "expedientecum": "20211124",
+      "consecutivocum": "1",
+      "cantidadcum": "1",
+      "descripcioncomercial": "CAJA X 1 VIAL DE VIDRIO TIPO I COLOR ÁMBAR CON TAPÓN DE GOMA DE BROMOBUTILO COLOR GRIS DE 10ML CON 40 MG.",
+      "estadocum": "Activo",
+      "fechaactivo": "09/22/2021",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "A02BC01",
+      "descripcionatc": "OMEPRAZOL",
+      "concentracion": "A",
+      "principioactivo": "OMEPRAZOL SODICO 42.5 MGEQUIVALENTE A OMEPRAZOL",
+      "unidadmedida": "mg",
+      "cantidad": "40",
+      "unidadreferencia": "VIAL",
+      "formafarmaceutica": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "IMPORTAR Y VENDER",
+      "vias_cum": [
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "IMMACULE LIFESCIENCES PRIVATE LIMITED"
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "LABORATORIOS BUSSIÉ S.A."
+        }
+      ],
+      "filas_origen": 2
+    },
+    {
+      "expediente": "20211124",
+      "producto": "ORAZOLE® 40 MG POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCIÓN INYECTABLE",
+      "titular": "LABORATORIOS BUSSIÉ S.A.",
+      "registrosanitario": "INVIMA 2022M-0020732",
+      "fechaexpedicion": "08/02/2022",
+      "estadoregistro": "Vigente",
+      "expedientecum": "20211124",
+      "consecutivocum": "10",
+      "cantidadcum": "200",
+      "descripcioncomercial": "CAJA X 200 VIALES DE VIDRIO TIPO I COLOR ÁMBAR CON TAPÓN DE GOMA DE BROMOBUTILO COLOR GRIS DE 10ML CON 40 MG.",
+      "estadocum": "Activo",
+      "fechaactivo": "09/22/2021",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "A02BC01",
+      "descripcionatc": "OMEPRAZOL",
+      "concentracion": "A",
+      "principioactivo": "OMEPRAZOL SODICO 42.5 MGEQUIVALENTE A OMEPRAZOL",
+      "unidadmedida": "mg",
+      "cantidad": "40",
+      "unidadreferencia": "VIAL",
+      "formafarmaceutica": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "IMPORTAR Y VENDER",
+      "vias_cum": [
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "IMMACULE LIFESCIENCES PRIVATE LIMITED"
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "LABORATORIOS BUSSIÉ S.A."
+        }
+      ],
+      "filas_origen": 2
+    },
+    {
+      "expediente": "20211124",
+      "producto": "ORAZOLE® 40 MG POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCIÓN INYECTABLE",
+      "titular": "LABORATORIOS BUSSIÉ S.A.",
+      "registrosanitario": "INVIMA 2022M-0020732",
+      "fechaexpedicion": "08/02/2022",
+      "estadoregistro": "Vigente",
+      "expedientecum": "20211124",
+      "consecutivocum": "11",
+      "cantidadcum": "250",
+      "descripcioncomercial": "CAJA X 250 VIALES DE VIDRIO TIPO I COLOR ÁMBAR CON TAPÓN DE GOMA DE BROMOBUTILO COLOR GRIS DE 10ML CON 40 MG.",
+      "estadocum": "Activo",
+      "fechaactivo": "09/22/2021",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "A02BC01",
+      "descripcionatc": "OMEPRAZOL",
+      "concentracion": "A",
+      "principioactivo": "OMEPRAZOL SODICO 42.5 MGEQUIVALENTE A OMEPRAZOL",
+      "unidadmedida": "mg",
+      "cantidad": "40",
+      "unidadreferencia": "VIAL",
+      "formafarmaceutica": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "IMPORTAR Y VENDER",
+      "vias_cum": [
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "IMMACULE LIFESCIENCES PRIVATE LIMITED"
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "LABORATORIOS BUSSIÉ S.A."
+        }
+      ],
+      "filas_origen": 2
+    },
+    {
+      "expediente": "20211124",
+      "producto": "ORAZOLE® 40 MG POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCIÓN INYECTABLE",
+      "titular": "LABORATORIOS BUSSIÉ S.A.",
+      "registrosanitario": "INVIMA 2022M-0020732",
+      "fechaexpedicion": "08/02/2022",
+      "estadoregistro": "Vigente",
+      "expedientecum": "20211124",
+      "consecutivocum": "2",
+      "cantidadcum": "5",
+      "descripcioncomercial": "CAJA X 5 VIALES DE VIDRIO TIPO I COLOR ÁMBAR CON TAPÓN DE GOMA DE BROMOBUTILO COLOR GRIS DE 10ML CON 40 MG.",
+      "estadocum": "Activo",
+      "fechaactivo": "09/22/2021",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "A02BC01",
+      "descripcionatc": "OMEPRAZOL",
+      "concentracion": "A",
+      "principioactivo": "OMEPRAZOL SODICO 42.5 MGEQUIVALENTE A OMEPRAZOL",
+      "unidadmedida": "mg",
+      "cantidad": "40",
+      "unidadreferencia": "VIAL",
+      "formafarmaceutica": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "IMPORTAR Y VENDER",
+      "vias_cum": [
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "IMMACULE LIFESCIENCES PRIVATE LIMITED"
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "LABORATORIOS BUSSIÉ S.A."
+        }
+      ],
+      "filas_origen": 2
+    },
+    {
+      "expediente": "20211124",
+      "producto": "ORAZOLE® 40 MG POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCIÓN INYECTABLE",
+      "titular": "LABORATORIOS BUSSIÉ S.A.",
+      "registrosanitario": "INVIMA 2022M-0020732",
+      "fechaexpedicion": "08/02/2022",
+      "estadoregistro": "Vigente",
+      "expedientecum": "20211124",
+      "consecutivocum": "3",
+      "cantidadcum": "10",
+      "descripcioncomercial": "CAJA X 10 VIALES DE VIDRIO TIPO I COLOR ÁMBAR CON TAPÓN DE GOMA DE BROMOBUTILO COLOR GRIS DE 10ML CON 40 MG.",
+      "estadocum": "Activo",
+      "fechaactivo": "09/22/2021",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "A02BC01",
+      "descripcionatc": "OMEPRAZOL",
+      "concentracion": "A",
+      "principioactivo": "OMEPRAZOL SODICO 42.5 MGEQUIVALENTE A OMEPRAZOL",
+      "unidadmedida": "mg",
+      "cantidad": "40",
+      "unidadreferencia": "VIAL",
+      "formafarmaceutica": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "IMPORTAR Y VENDER",
+      "vias_cum": [
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "IMMACULE LIFESCIENCES PRIVATE LIMITED"
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "LABORATORIOS BUSSIÉ S.A."
+        }
+      ],
+      "filas_origen": 2
+    },
+    {
+      "expediente": "20211124",
+      "producto": "ORAZOLE® 40 MG POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCIÓN INYECTABLE",
+      "titular": "LABORATORIOS BUSSIÉ S.A.",
+      "registrosanitario": "INVIMA 2022M-0020732",
+      "fechaexpedicion": "08/02/2022",
+      "estadoregistro": "Vigente",
+      "expedientecum": "20211124",
+      "consecutivocum": "4",
+      "cantidadcum": "20",
+      "descripcioncomercial": "CAJA X 20 VIALES DE VIDRIO TIPO I COLOR ÁMBAR CON TAPÓN DE GOMA DE BROMOBUTILO COLOR GRIS DE 10ML CON 40 MG.",
+      "estadocum": "Activo",
+      "fechaactivo": "09/22/2021",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "A02BC01",
+      "descripcionatc": "OMEPRAZOL",
+      "concentracion": "A",
+      "principioactivo": "OMEPRAZOL SODICO 42.5 MGEQUIVALENTE A OMEPRAZOL",
+      "unidadmedida": "mg",
+      "cantidad": "40",
+      "unidadreferencia": "VIAL",
+      "formafarmaceutica": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "IMPORTAR Y VENDER",
+      "vias_cum": [
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "IMMACULE LIFESCIENCES PRIVATE LIMITED"
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "LABORATORIOS BUSSIÉ S.A."
+        }
+      ],
+      "filas_origen": 2
+    },
+    {
+      "expediente": "20211124",
+      "producto": "ORAZOLE® 40 MG POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCIÓN INYECTABLE",
+      "titular": "LABORATORIOS BUSSIÉ S.A.",
+      "registrosanitario": "INVIMA 2022M-0020732",
+      "fechaexpedicion": "08/02/2022",
+      "estadoregistro": "Vigente",
+      "expedientecum": "20211124",
+      "consecutivocum": "5",
+      "cantidadcum": "25",
+      "descripcioncomercial": "CAJA X 25 VIALES DE VIDRIO TIPO I COLOR ÁMBAR CON TAPÓN DE GOMA DE BROMOBUTILO COLOR GRIS DE 10ML CON 40 MG.",
+      "estadocum": "Activo",
+      "fechaactivo": "09/22/2021",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "A02BC01",
+      "descripcionatc": "OMEPRAZOL",
+      "concentracion": "A",
+      "principioactivo": "OMEPRAZOL SODICO 42.5 MGEQUIVALENTE A OMEPRAZOL",
+      "unidadmedida": "mg",
+      "cantidad": "40",
+      "unidadreferencia": "VIAL",
+      "formafarmaceutica": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "IMPORTAR Y VENDER",
+      "vias_cum": [
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "IMMACULE LIFESCIENCES PRIVATE LIMITED"
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "LABORATORIOS BUSSIÉ S.A."
+        }
+      ],
+      "filas_origen": 2
+    },
+    {
+      "expediente": "20211124",
+      "producto": "ORAZOLE® 40 MG POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCIÓN INYECTABLE",
+      "titular": "LABORATORIOS BUSSIÉ S.A.",
+      "registrosanitario": "INVIMA 2022M-0020732",
+      "fechaexpedicion": "08/02/2022",
+      "estadoregistro": "Vigente",
+      "expedientecum": "20211124",
+      "consecutivocum": "6",
+      "cantidadcum": "30",
+      "descripcioncomercial": "CAJA X 30 VIALES DE VIDRIO TIPO I COLOR ÁMBAR CON TAPÓN DE GOMA DE BROMOBUTILO COLOR GRIS DE 10ML CON 40 MG.",
+      "estadocum": "Activo",
+      "fechaactivo": "09/22/2021",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "A02BC01",
+      "descripcionatc": "OMEPRAZOL",
+      "concentracion": "A",
+      "principioactivo": "OMEPRAZOL SODICO 42.5 MGEQUIVALENTE A OMEPRAZOL",
+      "unidadmedida": "mg",
+      "cantidad": "40",
+      "unidadreferencia": "VIAL",
+      "formafarmaceutica": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "IMPORTAR Y VENDER",
+      "vias_cum": [
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "IMMACULE LIFESCIENCES PRIVATE LIMITED"
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "LABORATORIOS BUSSIÉ S.A."
+        }
+      ],
+      "filas_origen": 2
+    },
+    {
+      "expediente": "20211124",
+      "producto": "ORAZOLE® 40 MG POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCIÓN INYECTABLE",
+      "titular": "LABORATORIOS BUSSIÉ S.A.",
+      "registrosanitario": "INVIMA 2022M-0020732",
+      "fechaexpedicion": "08/02/2022",
+      "estadoregistro": "Vigente",
+      "expedientecum": "20211124",
+      "consecutivocum": "7",
+      "cantidadcum": "50",
+      "descripcioncomercial": "CAJA X 50 VIALES DE VIDRIO TIPO I COLOR ÁMBAR CON TAPÓN DE GOMA DE BROMOBUTILO COLOR GRIS DE 10ML CON 40 MG.",
+      "estadocum": "Activo",
+      "fechaactivo": "09/22/2021",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "A02BC01",
+      "descripcionatc": "OMEPRAZOL",
+      "concentracion": "A",
+      "principioactivo": "OMEPRAZOL SODICO 42.5 MGEQUIVALENTE A OMEPRAZOL",
+      "unidadmedida": "mg",
+      "cantidad": "40",
+      "unidadreferencia": "VIAL",
+      "formafarmaceutica": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "IMPORTAR Y VENDER",
+      "vias_cum": [
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "IMMACULE LIFESCIENCES PRIVATE LIMITED"
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "LABORATORIOS BUSSIÉ S.A."
+        }
+      ],
+      "filas_origen": 2
+    },
+    {
+      "expediente": "20211124",
+      "producto": "ORAZOLE® 40 MG POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCIÓN INYECTABLE",
+      "titular": "LABORATORIOS BUSSIÉ S.A.",
+      "registrosanitario": "INVIMA 2022M-0020732",
+      "fechaexpedicion": "08/02/2022",
+      "estadoregistro": "Vigente",
+      "expedientecum": "20211124",
+      "consecutivocum": "8",
+      "cantidadcum": "100",
+      "descripcioncomercial": "CAJA X 100 VIALES DE VIDRIO TIPO I COLOR ÁMBAR CON TAPÓN DE GOMA DE BROMOBUTILO COLOR GRIS DE 10ML CON 40 MG.",
+      "estadocum": "Activo",
+      "fechaactivo": "09/22/2021",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "A02BC01",
+      "descripcionatc": "OMEPRAZOL",
+      "concentracion": "A",
+      "principioactivo": "OMEPRAZOL SODICO 42.5 MGEQUIVALENTE A OMEPRAZOL",
+      "unidadmedida": "mg",
+      "cantidad": "40",
+      "unidadreferencia": "VIAL",
+      "formafarmaceutica": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "IMPORTAR Y VENDER",
+      "vias_cum": [
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "IMMACULE LIFESCIENCES PRIVATE LIMITED"
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "LABORATORIOS BUSSIÉ S.A."
+        }
+      ],
+      "filas_origen": 2
+    },
+    {
+      "expediente": "20211124",
+      "producto": "ORAZOLE® 40 MG POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCIÓN INYECTABLE",
+      "titular": "LABORATORIOS BUSSIÉ S.A.",
+      "registrosanitario": "INVIMA 2022M-0020732",
+      "fechaexpedicion": "08/02/2022",
+      "estadoregistro": "Vigente",
+      "expedientecum": "20211124",
+      "consecutivocum": "9",
+      "cantidadcum": "150",
+      "descripcioncomercial": "CAJA X 150 VIALES DE VIDRIO TIPO I COLOR ÁMBAR CON TAPÓN DE GOMA DE BROMOBUTILO COLOR GRIS DE 10ML CON 40 MG.",
+      "estadocum": "Activo",
+      "fechaactivo": "09/22/2021",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "A02BC01",
+      "descripcionatc": "OMEPRAZOL",
+      "concentracion": "A",
+      "principioactivo": "OMEPRAZOL SODICO 42.5 MGEQUIVALENTE A OMEPRAZOL",
+      "unidadmedida": "mg",
+      "cantidad": "40",
+      "unidadreferencia": "VIAL",
+      "formafarmaceutica": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "IMPORTAR Y VENDER",
+      "vias_cum": [
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "IMMACULE LIFESCIENCES PRIVATE LIMITED"
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "LABORATORIOS BUSSIÉ S.A."
+        }
+      ],
+      "filas_origen": 2
+    },
+    {
+      "expediente": "20212743",
+      "producto": "OMEPRAZOL 40 MG POLVO PARA INYECCIÓN",
+      "titular": "HOLLAND GROUP S.A.S",
+      "registrosanitario": "INVIMA 2024M-0021474",
+      "fechaexpedicion": "05/08/2024",
+      "fechavencimiento": "01/01/3000",
+      "estadoregistro": "Vigente",
+      "expedientecum": "20212743",
+      "consecutivocum": "1",
+      "cantidadcum": "50",
+      "descripcioncomercial": "- 50 VIALES TUBULARES DE VIDRIO TIPO II ÁMBAR POR 10ML CON TAPÓN DE CAUCHO BUTÍLICO Y CIERRE FLIP-OFF EN CAJA PLEGADIZA.",
+      "estadocum": "Activo",
+      "fechaactivo": "12/01/2021",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "A02BC01",
+      "descripcionatc": "OMEPRAZOL",
+      "concentracion": "A",
+      "principioactivo": "OMEPRAZOL SÓDICO EQUIVALENTE A OMEPRAZOL",
+      "unidadmedida": "mg",
+      "cantidad": "40",
+      "unidadreferencia": "VIAL DE POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCIÓN INYECTABLE",
+      "formafarmaceutica": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "IMPORTAR Y VENDER",
+      "ium": "1O1027251001100",
+      "vias_cum": [
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "REYOUNG PHARMACEUTICAL CO.. LTD"
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "HOLLAND GROUP S.A.S"
+        }
+      ],
+      "filas_origen": 2
+    },
+    {
+      "expediente": "20220123",
+      "producto": "ATREON ®",
+      "titular": "PROCAPS S.A.",
+      "registrosanitario": "INVIMA 2023M-0020957",
+      "fechaexpedicion": "05/05/2023",
+      "fechavencimiento": "01/01/3000",
+      "estadoregistro": "Vigente",
+      "expedientecum": "20220123",
+      "consecutivocum": "1",
+      "cantidadcum": "10",
+      "descripcioncomercial": "CAJA POR 10 FRASCO VIAL DE VIDRIO TIPO I TRANSPARENTE CON TAPÓN DE CAUCHO GRIS Y AGRAFE FLIP OFF BLANCO.",
+      "estadocum": "Activo",
+      "fechaactivo": "01/24/2023",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "A02BC01",
+      "descripcionatc": "OMEPRAZOL",
+      "concentracion": "A",
+      "principioactivo": "OMEPRAZOL SODICO EQUIVALENTE A OMEPRAZOL BASE",
+      "unidadmedida": "mg",
+      "cantidad": "40",
+      "unidadreferencia": "VIAL",
+      "formafarmaceutica": "POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "FABRICAR Y VENDER",
+      "ium": "1O1027391009100",
+      "vias_cum": [
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "PHARMAYECT S.A. PLANTA DE LÍQUIDOS ESTÉRILES"
+        }
+      ],
+      "filas_origen": 1
+    },
+    {
+      "expediente": "20286244",
+      "producto": "KA- DELPRAZOL® 40 MG",
+      "titular": "LABORATORIOS DELTA S.A.S.",
+      "registrosanitario": "INVIMA 2026M-0023027",
+      "fechaexpedicion": "11/12/2026",
+      "fechavencimiento": "11/27/2031",
+      "estadoregistro": "Vigente",
+      "expedientecum": "20286244",
+      "consecutivocum": "1",
+      "cantidadcum": "10",
+      "descripcioncomercial": "CAJA POR 10 VIALES DE VIDRIO TIPO I COLOR ÁMBAR CON TAPÓN DE GOMA Y TAPADO CON TAPONES DE ALUMINIO-PLÁSTICO",
+      "estadocum": "Activo",
+      "fechaactivo": "06/12/2026",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "A02BC01",
+      "descripcionatc": "OMEPRAZOL",
+      "concentracion": "A",
+      "principioactivo": "OMEPRAZOL SÓDICO 42.6 MG EQUIVALENTE A OMEPRAZOL BASE",
+      "unidadmedida": "mg",
+      "cantidad": "40",
+      "unidadreferencia": "POLVO PARA RECONSTITUIR A SOLUCIÓN INYECTABLE",
+      "formafarmaceutica": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "IMPORTAR Y VENDER",
+      "vias_cum": [
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "CSPC OUYI PHARMACEUTICAL CO.. LTD"
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "LABORATORIOS DELTA S.A.S."
+        }
+      ],
+      "filas_origen": 2
+    },
+    {
+      "expediente": "20039985",
+      "producto": "ZURCAL ® I.V. POLVO LIOFILIZADO PARA SOLUCION INYECTABLE",
+      "titular": "MONTE VERDE S.A.",
+      "registrosanitario": "INVIMA 2021M-0013234-R1",
+      "fechaexpedicion": "05/23/2012",
+      "estadoregistro": "Vigente",
+      "expedientecum": "20039985",
+      "consecutivocum": "1",
+      "cantidadcum": "1",
+      "descripcioncomercial": "CAJA DE CARTON CON 1 VAIL DE VIDRIO TIPO I CON TAPON DE CAUCHO DE BUTILO GRIS Y AGRAFE DE ALUMINIO SANP-OFF CON 40 MG DE LIOFILIZADO + 1 AMPOLLETA DE PEBD CON 10 ML DE DILUYENTE + INSTRUCTIVO",
+      "estadocum": "Activo",
+      "fechaactivo": "12/12/2011",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "A02BC02",
+      "descripcionatc": "PANTOPRAZOL",
+      "concentracion": "A",
+      "principioactivo": "PANTOPRAZOL SÓDICO SESQUIHIDRATO EQUIVALENTE A PANTOPRAZOL",
+      "unidadmedida": "mg",
+      "cantidad": "40",
+      "unidadreferencia": "POR FRASCO AMPOLLA",
+      "formafarmaceutica": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "IMPORTAR Y VENDER",
+      "vias_cum": [
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "TAKEDA GMBH"
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "ADIUM SAS"
+        }
+      ],
+      "filas_origen": 2
+    },
+    {
+      "expediente": "20039985",
+      "producto": "ZURCAL ® I.V. POLVO LIOFILIZADO PARA SOLUCION INYECTABLE",
+      "titular": "MONTE VERDE S.A.",
+      "registrosanitario": "INVIMA 2021M-0013234-R1",
+      "fechaexpedicion": "05/23/2012",
+      "estadoregistro": "Vigente",
+      "expedientecum": "20039985",
+      "consecutivocum": "2",
+      "cantidadcum": "5",
+      "descripcioncomercial": "CAJA DE CARTON CON 5 VIALESSIN DATO DE VIDRIO TIPO I CON TAPÓN DE CAUCHO DE BUTILO GRIS Y AGRAFE DE ALUMINIO SNAP-OFF CON 40 MG DE LIOFILIZADO + 1 AMPOLLETA DE PEBD CON 10 ML DE DILUYENTE + INSTRUCTIVO",
+      "estadocum": "Activo",
+      "fechaactivo": "12/15/2011",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "A02BC02",
+      "descripcionatc": "PANTOPRAZOL",
+      "concentracion": "A",
+      "principioactivo": "PANTOPRAZOL SÓDICO SESQUIHIDRATO EQUIVALENTE A PANTOPRAZOL",
+      "unidadmedida": "mg",
+      "cantidad": "40",
+      "unidadreferencia": "POR FRASCO AMPOLLA",
+      "formafarmaceutica": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "IMPORTAR Y VENDER",
+      "vias_cum": [
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "TAKEDA GMBH"
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "ADIUM SAS"
+        }
+      ],
+      "filas_origen": 2
+    },
+    {
+      "expediente": "20039985",
+      "producto": "ZURCAL ® I.V. POLVO LIOFILIZADO PARA SOLUCION INYECTABLE",
+      "titular": "MONTE VERDE S.A.",
+      "registrosanitario": "INVIMA 2021M-0013234-R1",
+      "fechaexpedicion": "05/23/2012",
+      "estadoregistro": "Vigente",
+      "expedientecum": "20039985",
+      "consecutivocum": "3",
+      "cantidadcum": "1",
+      "descripcioncomercial": "USO INSTITUCIONAL CAJA DE CARTON CON 1 FRASCO AMPOLLA CON 40 MG DE LIOFILIZADO + 1 AMPOLLETA DE PEBD CON 10 ML DE DILUYENTE + INSTRUCTIVO",
+      "estadocum": "Inactivo",
+      "fechaactivo": "05/27/2013",
+      "fechainactivo": "05/21/2019",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "A02BC02",
+      "descripcionatc": "PANTOPRAZOL",
+      "concentracion": "A",
+      "principioactivo": "PANTOPRAZOL SÓDICO SESQUIHIDRATO EQUIVALENTE A PANTOPRAZOL",
+      "unidadmedida": "mg",
+      "cantidad": "40",
+      "unidadreferencia": "POR FRASCO AMPOLLA",
+      "formafarmaceutica": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "IMPORTAR Y VENDER",
+      "vias_cum": [
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "TAKEDA GMBH"
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "ADIUM SAS"
+        }
+      ],
+      "filas_origen": 2
+    },
+    {
+      "expediente": "20039985",
+      "producto": "ZURCAL ® I.V. POLVO LIOFILIZADO PARA SOLUCION INYECTABLE",
+      "titular": "MONTE VERDE S.A.",
+      "registrosanitario": "INVIMA 2021M-0013234-R1",
+      "fechaexpedicion": "05/23/2012",
+      "estadoregistro": "Vigente",
+      "expedientecum": "20039985",
+      "consecutivocum": "4",
+      "cantidadcum": "1",
+      "descripcioncomercial": "CAJA DE CARTÓN CON 1 VIAL DE VIDRIO TIPO I CON TAPÓN DE CAUCHO DE BUTILO GRIS Y AGRAFE DE ALUMINIO SNAP-OFF CON 40 MG DE LIOFILIZADO + SIN DILUENTE + INSTRUCTIVO",
+      "estadocum": "Activo",
+      "fechaactivo": "02/02/2015",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "A02BC02",
+      "descripcionatc": "PANTOPRAZOL",
+      "concentracion": "A",
+      "principioactivo": "PANTOPRAZOL SÓDICO SESQUIHIDRATO EQUIVALENTE A PANTOPRAZOL",
+      "unidadmedida": "mg",
+      "cantidad": "40",
+      "unidadreferencia": "POR FRASCO AMPOLLA",
+      "formafarmaceutica": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "IMPORTAR Y VENDER",
+      "vias_cum": [
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "TAKEDA GMBH"
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "ADIUM SAS"
+        }
+      ],
+      "filas_origen": 2
+    },
+    {
+      "expediente": "20039985",
+      "producto": "ZURCAL ® I.V. POLVO LIOFILIZADO PARA SOLUCION INYECTABLE",
+      "titular": "MONTE VERDE S.A.",
+      "registrosanitario": "INVIMA 2021M-0013234-R1",
+      "fechaexpedicion": "05/23/2012",
+      "estadoregistro": "Vigente",
+      "expedientecum": "20039985",
+      "consecutivocum": "5",
+      "cantidadcum": "1",
+      "descripcioncomercial": "CAJA DE CARTÓN CON 5 VIALES DE VIDRIO TIPO I CON TAPÓN DE CAUCHO DE BUTILO GRIS Y AGRAFE DE ALUMINIO SNAP-OFF CON 40 MG DE LIOFILIZADO + SIN DILUENTE + INSTRUCTIVO",
+      "estadocum": "Activo",
+      "fechaactivo": "02/02/2015",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "A02BC02",
+      "descripcionatc": "PANTOPRAZOL",
+      "concentracion": "A",
+      "principioactivo": "PANTOPRAZOL SÓDICO SESQUIHIDRATO EQUIVALENTE A PANTOPRAZOL",
+      "unidadmedida": "mg",
+      "cantidad": "40",
+      "unidadreferencia": "POR FRASCO AMPOLLA",
+      "formafarmaceutica": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "IMPORTAR Y VENDER",
+      "vias_cum": [
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "TAKEDA GMBH"
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "ADIUM SAS"
+        }
+      ],
+      "filas_origen": 2
+    },
+    {
+      "expediente": "20039985",
+      "producto": "ZURCAL ® I.V. POLVO LIOFILIZADO PARA SOLUCION INYECTABLE",
+      "titular": "MONTE VERDE S.A.",
+      "registrosanitario": "INVIMA 2021M-0013234-R1",
+      "fechaexpedicion": "05/23/2012",
+      "estadoregistro": "Vigente",
+      "expedientecum": "20039985",
+      "consecutivocum": "6",
+      "cantidadcum": "1",
+      "descripcioncomercial": "USO INSTITUCIONAL CAJA DE CARTÓN CON 1 FRASCO AMPOLLA CON 40 MG DE LIOFILIZADO SIN DILUYENTE + INSTRUCTIVO.",
+      "estadocum": "Inactivo",
+      "fechaactivo": "02/02/2015",
+      "fechainactivo": "05/21/2019",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "A02BC02",
+      "descripcionatc": "PANTOPRAZOL",
+      "concentracion": "A",
+      "principioactivo": "PANTOPRAZOL SÓDICO SESQUIHIDRATO EQUIVALENTE A PANTOPRAZOL",
+      "unidadmedida": "mg",
+      "cantidad": "40",
+      "unidadreferencia": "POR FRASCO AMPOLLA",
+      "formafarmaceutica": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "IMPORTAR Y VENDER",
+      "vias_cum": [
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "TAKEDA GMBH"
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "ADIUM SAS"
+        }
+      ],
+      "filas_origen": 2
+    },
+    {
+      "expediente": "20039985",
+      "producto": "ZURCAL ® I.V. POLVO LIOFILIZADO PARA SOLUCION INYECTABLE",
+      "titular": "MONTE VERDE S.A.",
+      "registrosanitario": "INVIMA 2021M-0013234-R1",
+      "fechaexpedicion": "05/23/2012",
+      "estadoregistro": "Vigente",
+      "expedientecum": "20039985",
+      "consecutivocum": "7",
+      "cantidadcum": "1",
+      "descripcioncomercial": "MUESTRA MEDICA: CAJA DE CARTÓN CON 1 VIAL DE VIDRIO TIPO I CON TAPÓN DE CAUCHO DE BUTILO GRIS Y AGRAFE DE ALUMINIO SNAP-OFF CON 40 MG DE LIOFILIZADO + 1 AMPOLLETA DE PEBD CON 10 ML DE DILUYENTE + INSTRUCTIVO",
+      "estadocum": "Activo",
+      "fechaactivo": "10/22/2015",
+      "muestramedica": "Si",
+      "unidad": "U",
+      "atc": "A02BC02",
+      "descripcionatc": "PANTOPRAZOL",
+      "concentracion": "A",
+      "principioactivo": "PANTOPRAZOL SÓDICO SESQUIHIDRATO EQUIVALENTE A PANTOPRAZOL",
+      "unidadmedida": "mg",
+      "cantidad": "40",
+      "unidadreferencia": "POR FRASCO AMPOLLA",
+      "formafarmaceutica": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "IMPORTAR Y VENDER",
+      "vias_cum": [
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "TAKEDA GMBH"
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "ADIUM SAS"
+        }
+      ],
+      "filas_origen": 2
+    },
+    {
+      "expediente": "20039985",
+      "producto": "ZURCAL ® I.V. POLVO LIOFILIZADO PARA SOLUCION INYECTABLE",
+      "titular": "MONTE VERDE S.A.",
+      "registrosanitario": "INVIMA 2021M-0013234-R1",
+      "fechaexpedicion": "05/23/2012",
+      "estadoregistro": "Vigente",
+      "expedientecum": "20039985",
+      "consecutivocum": "8",
+      "cantidadcum": "1",
+      "descripcioncomercial": "MUESTRA MEDICA: CAJA DE CARTÓN CON 1 VIAL DE VIDRIO TIPO I CON TAPÓN DE CAUCHO DE BUTILO GRIS Y AGRAFE DE ALUMINIO SNAP-OFF CON 40 MG DE LIOFILIZADO + SIN DILUENTE + INSTRUCTIVO.",
+      "estadocum": "Activo",
+      "fechaactivo": "10/22/2015",
+      "muestramedica": "Si",
+      "unidad": "U",
+      "atc": "A02BC02",
+      "descripcionatc": "PANTOPRAZOL",
+      "concentracion": "A",
+      "principioactivo": "PANTOPRAZOL SÓDICO SESQUIHIDRATO EQUIVALENTE A PANTOPRAZOL",
+      "unidadmedida": "mg",
+      "cantidad": "40",
+      "unidadreferencia": "POR FRASCO AMPOLLA",
+      "formafarmaceutica": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "IMPORTAR Y VENDER",
+      "vias_cum": [
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "TAKEDA GMBH"
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "ADIUM SAS"
+        }
+      ],
+      "filas_origen": 2
+    }
+  ],
+  "exclusiones": [
+    {
+      "expediente": "19986854",
+      "producto": "ESOMEPRAZOL 40 MGPOLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "titular": "VITALIS S.A. C.I. (PLANTA 6)",
+      "registrosanitario": "INVIMA 2021M-0008173-R1",
+      "fechaexpedicion": "05/30/2008",
+      "fechavencimiento": "12/31/3000",
+      "estadoregistro": "Vigente",
+      "expedientecum": "19986854",
+      "consecutivocum": "1",
+      "cantidadcum": "1",
+      "descripcioncomercial": "CAJA POR 1SIN DATOVIALES DE VIDRIO TIPO I INCOLORO. TAPON GRIS DE CAUCHO Y AGRAFESIN DATODE ALUMINIO",
+      "estadocum": "Activo",
+      "fechaactivo": "12/19/2007",
+      "fechainactivo": "01/01/1900",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "A02BC05",
+      "descripcionatc": "ESOMEPRAZOL",
+      "concentracion": "A",
+      "principioactivo": "ESOMEPRAZOL SODICO 42.54 MGEQUIVALENTE A ESOMEPRAZOL BASE .",
+      "unidadmedida": "mg",
+      "cantidad": "40",
+      "unidadreferencia": "VIAL",
+      "formafarmaceutica": "POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "FABRICAR Y VENDER",
+      "vias_cum": [
+        "INFUSIÓN INTRAVENOSA",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "VITALIS S.A.C.I. PLANTA 8"
+        }
+      ],
+      "filas_origen": 2,
+      "motivo_exclusion": "Esomeprazol; principio activo diferente, no contar como omeprazol."
+    },
+    {
+      "expediente": "19986854",
+      "producto": "ESOMEPRAZOL 40 MGPOLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "titular": "VITALIS S.A. C.I. (PLANTA 6)",
+      "registrosanitario": "INVIMA 2021M-0008173-R1",
+      "fechaexpedicion": "05/30/2008",
+      "fechavencimiento": "12/31/3000",
+      "estadoregistro": "Vigente",
+      "expedientecum": "19986854",
+      "consecutivocum": "10",
+      "cantidadcum": "100",
+      "descripcioncomercial": "CAJA PORSIN DATO100 VIALES DE VIDRIO TIPO I INCOLORO. TAPON GRIS DE CAUCHO Y AGRAFESIN DATODE ALUMINIO",
+      "estadocum": "Activo",
+      "fechaactivo": "12/19/2007",
+      "fechainactivo": "01/01/1900",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "A02BC05",
+      "descripcionatc": "ESOMEPRAZOL",
+      "concentracion": "A",
+      "principioactivo": "ESOMEPRAZOL SODICO 42.54 MGEQUIVALENTE A ESOMEPRAZOL BASE .",
+      "unidadmedida": "mg",
+      "cantidad": "40",
+      "unidadreferencia": "VIAL",
+      "formafarmaceutica": "POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "FABRICAR Y VENDER",
+      "vias_cum": [
+        "INFUSIÓN INTRAVENOSA",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "VITALIS S.A.C.I. PLANTA 8"
+        }
+      ],
+      "filas_origen": 2,
+      "motivo_exclusion": "Esomeprazol; principio activo diferente, no contar como omeprazol."
+    },
+    {
+      "expediente": "19986854",
+      "producto": "ESOMEPRAZOL 40 MGPOLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "titular": "VITALIS S.A. C.I. (PLANTA 6)",
+      "registrosanitario": "INVIMA 2021M-0008173-R1",
+      "fechaexpedicion": "05/30/2008",
+      "fechavencimiento": "12/31/3000",
+      "estadoregistro": "Vigente",
+      "expedientecum": "19986854",
+      "consecutivocum": "11",
+      "cantidadcum": "500",
+      "descripcioncomercial": "CAJA PORSIN DATO500 VIALES DE VIDRIO TIPO I INCOLORO. TAPON GRIS DE CAUCHO Y AGRAFESIN DATODE ALUMINIO",
+      "estadocum": "Activo",
+      "fechaactivo": "07/12/2021",
+      "fechainactivo": "01/01/1900",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "A02BC05",
+      "descripcionatc": "ESOMEPRAZOL",
+      "concentracion": "A",
+      "principioactivo": "ESOMEPRAZOL SODICO 42.54 MGEQUIVALENTE A ESOMEPRAZOL BASE .",
+      "unidadmedida": "mg",
+      "cantidad": "40",
+      "unidadreferencia": "VIAL",
+      "formafarmaceutica": "POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "FABRICAR Y VENDER",
+      "vias_cum": [
+        "INFUSIÓN INTRAVENOSA",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "VITALIS S.A.C.I. PLANTA 8"
+        }
+      ],
+      "filas_origen": 2,
+      "motivo_exclusion": "Esomeprazol; principio activo diferente, no contar como omeprazol."
+    },
+    {
+      "expediente": "19986854",
+      "producto": "ESOMEPRAZOL 40 MGPOLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "titular": "VITALIS S.A. C.I. (PLANTA 6)",
+      "registrosanitario": "INVIMA 2021M-0008173-R1",
+      "fechaexpedicion": "05/30/2008",
+      "fechavencimiento": "12/31/3000",
+      "estadoregistro": "Vigente",
+      "expedientecum": "19986854",
+      "consecutivocum": "12",
+      "cantidadcum": "1000",
+      "descripcioncomercial": "CAJA PORSIN DATO1000SIN DATOVIALES DE VIDRIO TIPO I INCOLORO. TAPON GRIS DE CAUCHO Y AGRAFESIN DATODE ALUMINIO",
+      "estadocum": "Activo",
+      "fechaactivo": "07/12/2021",
+      "fechainactivo": "01/01/1900",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "A02BC05",
+      "descripcionatc": "ESOMEPRAZOL",
+      "concentracion": "A",
+      "principioactivo": "ESOMEPRAZOL SODICO 42.54 MGEQUIVALENTE A ESOMEPRAZOL BASE .",
+      "unidadmedida": "mg",
+      "cantidad": "40",
+      "unidadreferencia": "VIAL",
+      "formafarmaceutica": "POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "FABRICAR Y VENDER",
+      "vias_cum": [
+        "INFUSIÓN INTRAVENOSA",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "VITALIS S.A.C.I. PLANTA 8"
+        }
+      ],
+      "filas_origen": 2,
+      "motivo_exclusion": "Esomeprazol; principio activo diferente, no contar como omeprazol."
+    },
+    {
+      "expediente": "19986854",
+      "producto": "ESOMEPRAZOL 40 MGPOLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "titular": "VITALIS S.A. C.I. (PLANTA 6)",
+      "registrosanitario": "INVIMA 2021M-0008173-R1",
+      "fechaexpedicion": "05/30/2008",
+      "fechavencimiento": "12/31/3000",
+      "estadoregistro": "Vigente",
+      "expedientecum": "19986854",
+      "consecutivocum": "2",
+      "cantidadcum": "2",
+      "descripcioncomercial": "CAJA PORSIN DATO2SIN DATOFRASCO AMPOLLA DE VIDRIO TIPO I . INCOLORO TAPON GRIS DE CAUCHO Y AGRAFESIN DATODE ALU",
+      "estadocum": "Inactivo",
+      "fechaactivo": "12/19/2007",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "A02BC05",
+      "descripcionatc": "ESOMEPRAZOL",
+      "concentracion": "A",
+      "principioactivo": "ESOMEPRAZOL SODICO 42.54 MGEQUIVALENTE A ESOMEPRAZOL BASE .",
+      "unidadmedida": "mg",
+      "cantidad": "40",
+      "unidadreferencia": "VIAL",
+      "formafarmaceutica": "POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "FABRICAR Y VENDER",
+      "vias_cum": [
+        "INFUSIÓN INTRAVENOSA",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "VITALIS S.A.C.I. PLANTA 8"
+        }
+      ],
+      "filas_origen": 2,
+      "motivo_exclusion": "Esomeprazol; principio activo diferente, no contar como omeprazol."
+    },
+    {
+      "expediente": "19986854",
+      "producto": "ESOMEPRAZOL 40 MGPOLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "titular": "VITALIS S.A. C.I. (PLANTA 6)",
+      "registrosanitario": "INVIMA 2021M-0008173-R1",
+      "fechaexpedicion": "05/30/2008",
+      "fechavencimiento": "12/31/3000",
+      "estadoregistro": "Vigente",
+      "expedientecum": "19986854",
+      "consecutivocum": "3",
+      "cantidadcum": "3",
+      "descripcioncomercial": "CAJA POR 3SIN DATOFRASCO AMPOLLA DE VIDRIO TIPO I . INCOLORO TA PON GRIS DE CAUCHO Y AGRAFESIN DATODE ALU",
+      "estadocum": "Inactivo",
+      "fechaactivo": "12/19/2007",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "A02BC05",
+      "descripcionatc": "ESOMEPRAZOL",
+      "concentracion": "A",
+      "principioactivo": "ESOMEPRAZOL SODICO 42.54 MGEQUIVALENTE A ESOMEPRAZOL BASE .",
+      "unidadmedida": "mg",
+      "cantidad": "40",
+      "unidadreferencia": "VIAL",
+      "formafarmaceutica": "POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "FABRICAR Y VENDER",
+      "vias_cum": [
+        "INFUSIÓN INTRAVENOSA",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "VITALIS S.A.C.I. PLANTA 8"
+        }
+      ],
+      "filas_origen": 2,
+      "motivo_exclusion": "Esomeprazol; principio activo diferente, no contar como omeprazol."
+    },
+    {
+      "expediente": "19986854",
+      "producto": "ESOMEPRAZOL 40 MGPOLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "titular": "VITALIS S.A. C.I. (PLANTA 6)",
+      "registrosanitario": "INVIMA 2021M-0008173-R1",
+      "fechaexpedicion": "05/30/2008",
+      "fechavencimiento": "12/31/3000",
+      "estadoregistro": "Vigente",
+      "expedientecum": "19986854",
+      "consecutivocum": "4",
+      "cantidadcum": "5",
+      "descripcioncomercial": "CAJA PORSIN DATO5SIN DATOFRASCO AMPOLLA DE VIDRIO TIPO I . INCOLORO TAPON GRIS DE CAUCHO Y AGRAFESIN DATODE ALU",
+      "estadocum": "Inactivo",
+      "fechaactivo": "12/19/2007",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "A02BC05",
+      "descripcionatc": "ESOMEPRAZOL",
+      "concentracion": "A",
+      "principioactivo": "ESOMEPRAZOL SODICO 42.54 MGEQUIVALENTE A ESOMEPRAZOL BASE .",
+      "unidadmedida": "mg",
+      "cantidad": "40",
+      "unidadreferencia": "VIAL",
+      "formafarmaceutica": "POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "FABRICAR Y VENDER",
+      "vias_cum": [
+        "INFUSIÓN INTRAVENOSA",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "VITALIS S.A.C.I. PLANTA 8"
+        }
+      ],
+      "filas_origen": 2,
+      "motivo_exclusion": "Esomeprazol; principio activo diferente, no contar como omeprazol."
+    },
+    {
+      "expediente": "19986854",
+      "producto": "ESOMEPRAZOL 40 MGPOLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "titular": "VITALIS S.A. C.I. (PLANTA 6)",
+      "registrosanitario": "INVIMA 2021M-0008173-R1",
+      "fechaexpedicion": "05/30/2008",
+      "fechavencimiento": "12/31/3000",
+      "estadoregistro": "Vigente",
+      "expedientecum": "19986854",
+      "consecutivocum": "5",
+      "cantidadcum": "6",
+      "descripcioncomercial": "CAJA POR 6SIN DATOFRASCO AMPOLLA DE VIDRIO TIPO I . INCOLORO TAPON GRIS DE CAUCHO Y AGRAFESIN DATODE ALU",
+      "estadocum": "Inactivo",
+      "fechaactivo": "12/19/2007",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "A02BC05",
+      "descripcionatc": "ESOMEPRAZOL",
+      "concentracion": "A",
+      "principioactivo": "ESOMEPRAZOL SODICO 42.54 MGEQUIVALENTE A ESOMEPRAZOL BASE .",
+      "unidadmedida": "mg",
+      "cantidad": "40",
+      "unidadreferencia": "VIAL",
+      "formafarmaceutica": "POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "FABRICAR Y VENDER",
+      "vias_cum": [
+        "INFUSIÓN INTRAVENOSA",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "VITALIS S.A.C.I. PLANTA 8"
+        }
+      ],
+      "filas_origen": 2,
+      "motivo_exclusion": "Esomeprazol; principio activo diferente, no contar como omeprazol."
+    },
+    {
+      "expediente": "19986854",
+      "producto": "ESOMEPRAZOL 40 MGPOLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "titular": "VITALIS S.A. C.I. (PLANTA 6)",
+      "registrosanitario": "INVIMA 2021M-0008173-R1",
+      "fechaexpedicion": "05/30/2008",
+      "fechavencimiento": "12/31/3000",
+      "estadoregistro": "Vigente",
+      "expedientecum": "19986854",
+      "consecutivocum": "6",
+      "cantidadcum": "10",
+      "descripcioncomercial": "CAJA POR 10 VIALES DE VIDRIO TIPO I . INCOLORO TAPON GRSI DE CAUCHO Y AGRAFESIN DATODE ALUMINIO.",
+      "estadocum": "Activo",
+      "fechaactivo": "12/19/2007",
+      "fechainactivo": "01/01/1900",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "A02BC05",
+      "descripcionatc": "ESOMEPRAZOL",
+      "concentracion": "A",
+      "principioactivo": "ESOMEPRAZOL SODICO 42.54 MGEQUIVALENTE A ESOMEPRAZOL BASE .",
+      "unidadmedida": "mg",
+      "cantidad": "40",
+      "unidadreferencia": "VIAL",
+      "formafarmaceutica": "POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "FABRICAR Y VENDER",
+      "vias_cum": [
+        "INFUSIÓN INTRAVENOSA",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "VITALIS S.A.C.I. PLANTA 8"
+        }
+      ],
+      "filas_origen": 2,
+      "motivo_exclusion": "Esomeprazol; principio activo diferente, no contar como omeprazol."
+    },
+    {
+      "expediente": "19986854",
+      "producto": "ESOMEPRAZOL 40 MGPOLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "titular": "VITALIS S.A. C.I. (PLANTA 6)",
+      "registrosanitario": "INVIMA 2021M-0008173-R1",
+      "fechaexpedicion": "05/30/2008",
+      "fechavencimiento": "12/31/3000",
+      "estadoregistro": "Vigente",
+      "expedientecum": "19986854",
+      "consecutivocum": "7",
+      "cantidadcum": "20",
+      "descripcioncomercial": "CAJA PORSIN DATO20SIN DATOFRASCO AMPOLLA DE VIDRIO TIPO I . INCOLORO TAPON GRIS DE CAUCHO Y AGRAFESIN DATODE ALU",
+      "estadocum": "Inactivo",
+      "fechaactivo": "12/19/2007",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "A02BC05",
+      "descripcionatc": "ESOMEPRAZOL",
+      "concentracion": "A",
+      "principioactivo": "ESOMEPRAZOL SODICO 42.54 MGEQUIVALENTE A ESOMEPRAZOL BASE .",
+      "unidadmedida": "mg",
+      "cantidad": "40",
+      "unidadreferencia": "VIAL",
+      "formafarmaceutica": "POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "FABRICAR Y VENDER",
+      "vias_cum": [
+        "INFUSIÓN INTRAVENOSA",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "VITALIS S.A.C.I. PLANTA 8"
+        }
+      ],
+      "filas_origen": 2,
+      "motivo_exclusion": "Esomeprazol; principio activo diferente, no contar como omeprazol."
+    },
+    {
+      "expediente": "19986854",
+      "producto": "ESOMEPRAZOL 40 MGPOLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "titular": "VITALIS S.A. C.I. (PLANTA 6)",
+      "registrosanitario": "INVIMA 2021M-0008173-R1",
+      "fechaexpedicion": "05/30/2008",
+      "fechavencimiento": "12/31/3000",
+      "estadoregistro": "Vigente",
+      "expedientecum": "19986854",
+      "consecutivocum": "8",
+      "cantidadcum": "25",
+      "descripcioncomercial": "CAJA PORSIN DATO25SIN DATOFRASCO AMPOLLA DE VIDRIO TIPO I . INCOLORO TAPON GRIS DE CAUCHO Y AGRAFESIN DATODE ALU",
+      "estadocum": "Inactivo",
+      "fechaactivo": "12/19/2007",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "A02BC05",
+      "descripcionatc": "ESOMEPRAZOL",
+      "concentracion": "A",
+      "principioactivo": "ESOMEPRAZOL SODICO 42.54 MGEQUIVALENTE A ESOMEPRAZOL BASE .",
+      "unidadmedida": "mg",
+      "cantidad": "40",
+      "unidadreferencia": "VIAL",
+      "formafarmaceutica": "POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "FABRICAR Y VENDER",
+      "vias_cum": [
+        "INFUSIÓN INTRAVENOSA",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "VITALIS S.A.C.I. PLANTA 8"
+        }
+      ],
+      "filas_origen": 2,
+      "motivo_exclusion": "Esomeprazol; principio activo diferente, no contar como omeprazol."
+    },
+    {
+      "expediente": "19986854",
+      "producto": "ESOMEPRAZOL 40 MGPOLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "titular": "VITALIS S.A. C.I. (PLANTA 6)",
+      "registrosanitario": "INVIMA 2021M-0008173-R1",
+      "fechaexpedicion": "05/30/2008",
+      "fechavencimiento": "12/31/3000",
+      "estadoregistro": "Vigente",
+      "expedientecum": "19986854",
+      "consecutivocum": "9",
+      "cantidadcum": "50",
+      "descripcioncomercial": "CAJA POR 50 VIALES DE VIDRIO TIPO I INCOLORO. TAPON GRIS DE CAUCHO Y AGRAFESIN DATODE ALUMINIO",
+      "estadocum": "Activo",
+      "fechaactivo": "12/19/2007",
+      "fechainactivo": "01/01/1900",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "A02BC05",
+      "descripcionatc": "ESOMEPRAZOL",
+      "concentracion": "A",
+      "principioactivo": "ESOMEPRAZOL SODICO 42.54 MGEQUIVALENTE A ESOMEPRAZOL BASE .",
+      "unidadmedida": "mg",
+      "cantidad": "40",
+      "unidadreferencia": "VIAL",
+      "formafarmaceutica": "POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "FABRICAR Y VENDER",
+      "vias_cum": [
+        "INFUSIÓN INTRAVENOSA",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "VITALIS S.A.C.I. PLANTA 8"
+        }
+      ],
+      "filas_origen": 2,
+      "motivo_exclusion": "Esomeprazol; principio activo diferente, no contar como omeprazol."
+    },
+    {
+      "expediente": "20062744",
+      "producto": "DELSOMEP®",
+      "titular": "LABORATORIOS DELTA S.A.S.",
+      "registrosanitario": "INVIMA 2019M-0014998-R1",
+      "fechaexpedicion": "04/22/2014",
+      "estadoregistro": "Vigente",
+      "expedientecum": "20062744",
+      "consecutivocum": "1",
+      "cantidadcum": "1",
+      "descripcioncomercial": "CAJA POR 1 FRASCOSIN DATOVIAL DE VIDRIO TIPO I . INCOLORO. TAPÓN GRIS Y AGRAFE DE ALU . 40 MG",
+      "estadocum": "Activo",
+      "fechaactivo": "12/04/2013",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "A02BC05",
+      "descripcionatc": "ESOMEPRAZOL",
+      "concentracion": "A",
+      "principioactivo": "ESOMEPRAZOL SODICO EQUIVALENTE A ESOMEPRAZOL",
+      "unidadmedida": "mg",
+      "cantidad": "40",
+      "unidadreferencia": "FRASCO VIAL",
+      "formafarmaceutica": "POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "IMPORTAR Y VENDER",
+      "vias_cum": [
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "REYOUNG PHARMACEUTICAL CO. LTD."
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "LABORATORIOS DELTA S.A.S."
+        }
+      ],
+      "filas_origen": 2,
+      "motivo_exclusion": "Esomeprazol; principio activo diferente, no contar como omeprazol."
+    },
+    {
+      "expediente": "20062744",
+      "producto": "DELSOMEP®",
+      "titular": "LABORATORIOS DELTA S.A.S.",
+      "registrosanitario": "INVIMA 2019M-0014998-R1",
+      "fechaexpedicion": "04/22/2014",
+      "estadoregistro": "Vigente",
+      "expedientecum": "20062744",
+      "consecutivocum": "2",
+      "cantidadcum": "10",
+      "descripcioncomercial": "CAJA POR 10 FRASCOSSIN DATOVIAL DE VIDRIO TIPO I . INCOLORO. TAPÓN GRIS Y AGRAFE DE ALU . 40 MGSIN DATOC/U",
+      "estadocum": "Activo",
+      "fechaactivo": "03/17/2014",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "A02BC05",
+      "descripcionatc": "ESOMEPRAZOL",
+      "concentracion": "A",
+      "principioactivo": "ESOMEPRAZOL SODICO EQUIVALENTE A ESOMEPRAZOL",
+      "unidadmedida": "mg",
+      "cantidad": "40",
+      "unidadreferencia": "FRASCO VIAL",
+      "formafarmaceutica": "POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "modalidad": "IMPORTAR Y VENDER",
+      "vias_cum": [
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "REYOUNG PHARMACEUTICAL CO. LTD."
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "LABORATORIOS DELTA S.A.S."
+        }
+      ],
+      "filas_origen": 2,
+      "motivo_exclusion": "Esomeprazol; principio activo diferente, no contar como omeprazol."
+    }
+  ],
+  "expedientes": 10,
+  "cum_unicos": 48,
+  "activos_nominales": 40,
+  "muestras": 3,
+  "muestras_activas": 3,
+  "registro_octubre": {
+    "19922566": {
+      "paginas": [
+        54
+      ],
+      "coincidencias": [
+        [
+          54,
+          "1281        19922566           OMEPRAZOL 40 MG                                              INVIMA 2022M-0000504-R3        Vigente      FABRICAR Y VENDER           VITALIS S.A.C.I."
+        ]
+      ]
+    },
+    "19989805": {
+      "paginas": [
+        120
+      ],
+      "coincidencias": [
+        [
+          120,
+          "2862        19989805          SUMICETRON® 40 MG                                            INVIMA 2021M-0008525-R1         Vigente      IMPORTAR Y VENDER"
+        ]
+      ]
+    },
+    "20039985": {
+      "paginas": [
+        174
+      ],
+      "coincidencias": [
+        [
+          174,
+          "4154        20039985                                        SESQUIHIDRATO EQUIVALENTE A     INVIMA 2021M-0013234-R1        Vigente         IMPORTAR Y VENDER             MONTE VERDE S.A."
+        ]
+      ]
+    },
+    "20044344": {
+      "paginas": [
+        177
+      ],
+      "coincidencias": [
+        [
+          177,
+          "4236        20044344            K- DELPRAZOL®                                               INVIMA 2023M-0013645-R1        Vigente      IMPORTAR Y VENDER     LABORATORIOS DELTA S.A.S"
+        ]
+      ]
+    },
+    "20194118": {
+      "paginas": [],
+      "coincidencias": []
+    },
+    "20199295": {
+      "paginas": [
+        326
+      ],
+      "coincidencias": [
+        [
+          326,
+          "7818        20199295           OMEPRAZOL 40 MG                  OMEPRAZOL SODICO            INVIMA 2023M-0021091        Vigente         IMPORTAR Y VENDER         NORSTRAY & NUART S.A.S."
+        ]
+      ]
+    },
+    "20200408": {
+      "paginas": [
+        328
+      ],
+      "coincidencias": [
+        [
+          328,
+          "7863        20200408           OMEPRAZOL 40 MG                                               INVIMA 2023M-0021105         Vigente      IMPORTAR Y VENDER   SEVEN PHARMA COLOMBIA S.A.S."
+        ]
+      ]
+    },
+    "20211124": {
+      "paginas": [
+        338
+      ],
+      "coincidencias": [
+        [
+          338,
+          "8096        20211124    LIOFILIZADO PARA RECONSTITUIR A                                      INVIMA 2022M-0020732         Vigente         IMPORTAR Y VENDER         LABORATORIOS BUSSIÉ S.A."
+        ]
+      ]
+    },
+    "20212743": {
+      "paginas": [
+        341
+      ],
+      "coincidencias": [
+        [
+          341,
+          "8158        20212743                                                                      INVIMA 2024M-0021474        Vigente          IMPORTAR Y VENDER            HOLLAND GROUP S.A.S"
+        ]
+      ]
+    },
+    "20220123": {
+      "paginas": [
+        346
+      ],
+      "coincidencias": [
+        [
+          346,
+          "8296        20220123               ATREON ®                                                  INVIMA 2023M-0020957        Vigente          FABRICAR Y VENDER                PROCAPS S.A."
+        ]
+      ]
+    },
+    "20228311": {
+      "paginas": [],
+      "coincidencias": []
+    },
+    "20286244": {
+      "paginas": [],
+      "coincidencias": []
+    }
+  },
+  "contrastes": {
+    "registro_octubre": "https://www.invima.gov.co/biblioteca/download/146366",
+    "registro_noviembre": "https://webservice.invima.gov.co/registros/202611.htm",
+    "registro_abril_2025": "https://webservice.invima.gov.co/registros/202504.htm",
+    "abastecimiento_noviembre": "https://www.invima.gov.co/biblioteca/download/146334#page=85",
+    "acta_omeprazol": "https://www.invima.gov.co/invima_website/static/attachments/medicamentos_sala_especializada_medicamentos_sintesis/Acta_20No._2016_20de_202021_20SEM.pdf#page=9",
+    "acta_zurcal": "https://www.invima.gov.co/biblioteca/download/124134#page=489",
+    "observaciones": [
+      "20199295 unidadreferencia contiene frase solución oral contradictoria con IV y forma inyectable; verificar etiqueta.",
+      "K-DELPRAZOL 20044344 CUM describe reconstituir a 100 mL en algunas presentaciones; no prueba diluyente o estabilidad. KA-DELPRAZOL 20286244 distinto expediente, no copiar instrucciones.",
+      "Zurcal empaques con diluyente 10 mL; no equivale por sí solo a preparación validada, diluyente y volumen final a confirmar.",
+      "Producto 20228311 registrado abril 2025 no encontrado en consulta focalizada ni exacta por expediente; ausencia no prueba cancelación o agotamiento.",
+      "Omeprazol 40 mg IV no desabastecido según último seguimiento 30/04/2025; listado noviembre 2026. Omeprazol cápsula 10 mg desabastecido no extrapolar a vial. Pantoprazol no mención; stock IPS no verificado."
+    ]
+  }
+}
