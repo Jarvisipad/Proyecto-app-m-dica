@@ -1,0 +1,65 @@
+{
+  "fecha_consulta": "2026-12-27",
+  "estado": "candidato documental, no aprobado; IPP final colombiano no obtenido",
+  "fuente_cum": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+  "filtro": "(atc='V03AB37' OR lower(principioactivo) like '%idarucizumab%' OR lower(producto) like '%praxbind%')",
+  "filas": 2,
+  "expedientes": 1,
+  "cum_unicos": 1,
+  "activos_nominales": 1,
+  "muestras": 0,
+  "productos": [
+    {
+      "expediente": "20102557",
+      "producto": "PRAXBIND®",
+      "titular": "BOEHRINGER INGELHEIM INTERNATIONAL GMBH",
+      "registrosanitario": "INVIMA 2017MBT-0017748",
+      "fechaexpedicion": "06/20/2017",
+      "fechavencimiento": "01/01/3000",
+      "estadoregistro": "Vigente",
+      "expedientecum": "20102557",
+      "consecutivocum": "1",
+      "cantidadcum": "1",
+      "descripcioncomercial": "IDARUCIZUMAB 50.0000 MG OTRAS SOLUCIONES INTRAVENOSA (PRAXBIND) VIAL 50.0000ML / CAJA X 2",
+      "estadocum": "Activo",
+      "fechaactivo": "04/04/2017",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "V03AB37",
+      "descripcionatc": "IDARUCIZUMAB",
+      "viaadministracion": "INTRAVENOSA",
+      "concentracion": "S",
+      "principioactivo": "IDARUCIZUMAB",
+      "unidadmedida": "mg",
+      "cantidad": "50",
+      "unidadreferencia": "ML. SOLUCION INYECTABLE",
+      "formafarmaceutica": "SOLUCIÓN CONCENTRADA PARA INFUSIÓN",
+      "modalidad": "IMPORTAR Y VENDER",
+      "ium": "1I1006211000100",
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "BOEHRINGER INGELHEIM PHARMA GMBH & CO KG."
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "BOEHRINGER INGELHEIM S A"
+        }
+      ]
+    }
+  ],
+  "contrastes": {
+    "registro_octubre": "https://www.invima.gov.co/biblioteca/download/146366#page=237",
+    "acta": "https://www.invima.gov.co/biblioteca/preview/122904#page=12",
+    "estado_abastecimiento": "https://www.invima.gov.co/biblioteca/download/146334",
+    "hallazgo_abastecimiento": "sin coincidencia textual por IDARUCIZUMAB; no demuestra stock ni ausencia de desabastecimiento",
+    "ficha_extranjera": "https://cima.aemps.es/cima/dochtml/ft/1151056001/FT_1151056001.html",
+    "observaciones": [
+      "2017MBT-0017748 vigente en lista octubre, #5683; antiguo 2017M-0017748 en listados de protección, no confundir.",
+      "Fecha 01/01/3000 no prueba vigencia ilimitada.",
+      "50 mg/mL × 50 mL = 2500 mg/vial; 2 viales = 5 g, 100 mL. cantidadcum=1 no significa un vial: texto comercial caja x2.",
+      "Concepto colombiano contraindicación hipersensibilidad; ficha europea sin contraindicación formal. Segundo esquema europeo y reinicio no extrapolables a HIC.",
+      "Solo reversión de dabigatrán, no de otros anticoagulantes. No autoriza pauta ni administración."
+    ]
+  }
+}
