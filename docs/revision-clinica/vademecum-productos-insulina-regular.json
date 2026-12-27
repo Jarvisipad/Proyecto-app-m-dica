@@ -1,0 +1,303 @@
+{
+  "fecha": "2026-12-27",
+  "estado": "contraste documental no aprobado",
+  "fuentes": {
+    "CUM": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+    "filtro": "atc='A10AB01' OR atc='A10AE01' OR atc='A10AC01' OR atc='A10AD01' OR lower(producto) like '%insulex%' OR lower(producto) like '%humulin%' OR lower(producto) like '%actrapid%' OR lower(principioactivo) like '%insulina humana%'",
+    "control_amplio": "lower(producto) like '%insulin%' OR lower(principioactivo) like '%insulin%' OR atc like 'A10A%' OR lower(producto) like '%wosulin%' OR lower(producto) like '%novolin%' OR lower(producto) like '%humulin%'",
+    "vigentes_octubre": "https://www.invima.gov.co/biblioteca/download/146366",
+    "temporales_octubre": "https://www.invima.gov.co/biblioteca/download/146368",
+    "abastecimiento_noviembre": "https://www.invima.gov.co/biblioteca/download/146334#page=33",
+    "MVND": "https://www.invima.gov.co/biblioteca/download/146189#page=10",
+    "acta": "https://www.invima.gov.co/biblioteca/download/123332#page=72"
+  },
+  "conteos": {
+    "filas": 26,
+    "expedientes": 4,
+    "CUM_unicos": 6,
+    "activos_nominales": 6,
+    "muestras": 0,
+    "regular_expedientes": 2,
+    "regular_CUM": 3,
+    "NPH_excluidos_expedientes": 2,
+    "NPH_excluidos_CUM": 3,
+    "amplio_filas": 527,
+    "amplio_expedientes": 17,
+    "amplio_CUM": 132,
+    "IPP_finales": 0
+  },
+  "productos": [
+    {
+      "expediente": "20013207",
+      "producto": "INSULEX ® R100 UI/ML (INSULINA HUMANA)",
+      "registro": "INVIMA 2018M-0012046-R1",
+      "estado_registro_CUM": "Vigente",
+      "titular": "LABORATORIOS PISA S.A. DE C.V.",
+      "atc": [
+        "A10AB01"
+      ],
+      "roles": [
+        {
+          "nombre": "BIOCON LTD. (PRINCIPIO ACTIVO)",
+          "rol": "FABRICANTE"
+        },
+        {
+          "nombre": "LABORATORIOS PISA. S.A. DE C.V.",
+          "rol": "FABRICANTE"
+        },
+        {
+          "nombre": "ONE LATAM PHARMA S.A.S",
+          "rol": "IMPORTADOR"
+        },
+        {
+          "nombre": "PISA FARMACEUTICA DE COLOMBIA S.A.",
+          "rol": "IMPORTADOR"
+        }
+      ],
+      "vigente_octubre": [
+        {
+          "pagina": 149,
+          "fila": "3565        20013207                                           INSULINA HUMANA DNA R         INVIMA 2018M-0012046-R1          Vigente      IMPORTAR Y VENDER   LABORATORIOS PISA S.A. DE C.V."
+        }
+      ],
+      "temporal_octubre": [],
+      "clase": "regular soluble",
+      "CUM": [
+        {
+          "cum": "20013207-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_activo": "02/19/2010",
+          "cantidad_cum": "1",
+          "descripcion": "CAJA CON FRASCO AMPULA CON TAPON DE BROMOBUTILO Y CASQUILLO DE ALUMINIO POR 10 ML",
+          "forma": "SOLUCION INYECTABLE",
+          "vias": [
+            "SUBCUTANEA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "INSULINA HUMANA DNA R",
+              "cantidad": "100",
+              "unidad": "IU",
+              "referencia": "ML"
+            }
+          ],
+          "estado_elegibilidad": "bloqueado; no autorización de perfusión"
+        }
+      ],
+      "alerta": "CUM solo SC; Acta10/2025 §3.5.1 recomienda SC e IV y negar IM; falta acto final e IPP.",
+      "insertos_finales_colombianos_verificados": 0
+    },
+    {
+      "expediente": "20021159",
+      "producto": "INSULEX ® N",
+      "registro": "INVIMA 2019M-0013216-R1",
+      "estado_registro_CUM": "Vigente",
+      "titular": "LABORATORIOS PISA S.A. DE C.V.",
+      "atc": [
+        "A10AB01"
+      ],
+      "roles": [
+        {
+          "nombre": "LABORATORIOS PISA. S.A. DE C.V.",
+          "rol": "FABRICANTE"
+        },
+        {
+          "nombre": "ONE LATAM PHARMA S.A.S",
+          "rol": "IMPORTADOR"
+        },
+        {
+          "nombre": "PISA FARMACEUTICA DE COLOMBIA S.A.",
+          "rol": "IMPORTADOR"
+        }
+      ],
+      "vigente_octubre": [
+        {
+          "pagina": 158,
+          "fila": "3774        20021159             INSULEX ® N                                               INVIMA 2019M-0013216-R1         Vigente          IMPORTAR Y VENDER        LABORATORIOS PISA S.A. DE C.V."
+        }
+      ],
+      "temporal_octubre": [],
+      "clase": "NPH contraste excluido",
+      "CUM": [
+        {
+          "cum": "20021159-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_activo": "11/23/2011",
+          "cantidad_cum": "1",
+          "descripcion": "CAJA CON UN FRASCO VIAL DE VIDRIO TIPO I CON 10 ML",
+          "forma": "SUSPENSION INYECTABLE",
+          "vias": [
+            "INTRAMUSCULAR",
+            "SUBCUTANEA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "INSULINA HUMANA ISOFANA (ADN RECOMBINANTE)",
+              "cantidad": "100",
+              "unidad": "UI",
+              "referencia": "CADA ML"
+            }
+          ],
+          "estado_elegibilidad": "bloqueado; no autorización de perfusión"
+        }
+      ],
+      "alerta": "NPH suspensión, ATC A10AB01 y CUM IM discordantes con §3.5.2 Acta10/2025 (solo SC, negar IM/IV). Excluir de crisis IV.",
+      "insertos_finales_colombianos_verificados": 0
+    },
+    {
+      "expediente": "20061250",
+      "producto": "WOSULIN ® R 100UI/ML SOLUCIÓN INYECTABLE",
+      "registro": "INVIMA 2020M-0019698",
+      "estado_registro_CUM": "Vigente",
+      "titular": "ELIXYM BIOPHARMACEUTICAL S.A.S",
+      "atc": [
+        "A10AB01"
+      ],
+      "roles": [
+        {
+          "nombre": "ELIXYM BIOPHARMACEUTICAL S.A.S",
+          "rol": "IMPORTADOR"
+        },
+        {
+          "nombre": "WOCKHARDT LIMITED",
+          "rol": "FABRICANTE"
+        }
+      ],
+      "vigente_octubre": [
+        {
+          "pagina": 195,
+          "fila": "4659        20061250                                     INSULINA HUMANA RECOMBI NANATE      INVIMA 2020M-0019698          Vigente          IMPORTAR Y VENDER        ELIXYM BIOPHARMACEUTICAL S.A.S"
+        }
+      ],
+      "temporal_octubre": [],
+      "clase": "regular soluble",
+      "CUM": [
+        {
+          "cum": "20061250-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_activo": "04/11/2019",
+          "cantidad_cum": "1",
+          "descripcion": "IUM 1I1032911000100 :CAJA POR 1 CARTUCHO MULTIDOSIS DE 3 ML DE SOLUCIÓN DE INSULINA HUMANA 100 UI/ML",
+          "forma": "SOLUCION INYECTABLE",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA",
+            "SUBCUTANEA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "INSULINA HUMANA RECOMBI NANATE",
+              "cantidad": "100",
+              "unidad": "UI",
+              "referencia": "ML"
+            }
+          ],
+          "estado_elegibilidad": "bloqueado; no autorización de perfusión"
+        },
+        {
+          "cum": "20061250-2",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_activo": "04/11/2019",
+          "cantidad_cum": "1",
+          "descripcion": "IUM 1I1032911000101: CAJA POR 1 VIAL MULTIDOSIS DE 10 ML DE SOLUCIÓNSIN DATODE INSULINA HUMANA 100 UI/ML",
+          "forma": "SOLUCION INYECTABLE",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA",
+            "SUBCUTANEA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "INSULINA HUMANA RECOMBI NANATE",
+              "cantidad": "100",
+              "unidad": "UI",
+              "referencia": "ML"
+            }
+          ],
+          "estado_elegibilidad": "bloqueado; no autorización de perfusión"
+        }
+      ],
+      "alerta": "Vial 10mL y cartucho 3mL ambos IV/IM/SC en CUM; ficha NAFDAC cartucho §3–4.2 solo SC pese a metadato IV/SC; no usar cartucho para infusión, vial sin IPP colombiano.",
+      "insertos_finales_colombianos_verificados": 0
+    },
+    {
+      "expediente": "20061253",
+      "producto": "WOSULIN N 100UI/ML SUSPENSIÓN INYECTABLE",
+      "registro": "INVIMA 2020M-0019684",
+      "estado_registro_CUM": "Vigente",
+      "titular": "ELIXYM BIOPHARMACEUTICAL S.A.S",
+      "atc": [
+        "A10AC01"
+      ],
+      "roles": [
+        {
+          "nombre": "ELIXYM BIOPHARMACEUTICAL S.A.S",
+          "rol": "IMPORTADOR"
+        },
+        {
+          "nombre": "WOCKHARDT LIMITED",
+          "rol": "FABRICANTE"
+        }
+      ],
+      "vigente_octubre": [
+        {
+          "pagina": 195,
+          "fila": "4660        20061253                                     INSULINA HUMANA (RECOMBINANTE)      INVIMA 2020M-0019684          Vigente          IMPORTAR Y VENDER        ELIXYM BIOPHARMACEUTICAL S.A.S"
+        }
+      ],
+      "temporal_octubre": [],
+      "clase": "NPH contraste excluido",
+      "CUM": [
+        {
+          "cum": "20061253-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_activo": "04/04/2019",
+          "cantidad_cum": "10",
+          "descripcion": "IUM 1I1032691000100 : CAJA POR 1 VIAL (VIDRIO TIPO I) DE 10ML MULTIDOSIS CONSIN DATOTAPÓN DE GOMA DE BROMOBUTILO RECUBIERTO DE POLÍMERO FLUORADO.",
+          "forma": "SUSPENSION INYECTABLE",
+          "vias": [
+            "SUBCUTANEA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "INSULINA HUMANA (RECOMBINANTE)",
+              "cantidad": "100",
+              "unidad": "UI",
+              "referencia": "ML"
+            }
+          ],
+          "estado_elegibilidad": "bloqueado; no autorización de perfusión"
+        },
+        {
+          "cum": "20061253-2",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_activo": "04/07/2020",
+          "cantidad_cum": "3",
+          "descripcion": "IUM 1I1032691000101: CAJA POR 1 CARTUCHO (VIDRIO TIPO I) DE 3ML MULTIDOSIS. SELLO SUPERIOR CON DISCO DE GOMA. Y ÉMBOLO INFERIOR (GOMA DE BROMOBUTILO).",
+          "forma": "SUSPENSION INYECTABLE",
+          "vias": [
+            "SUBCUTANEA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "INSULINA HUMANA (RECOMBINANTE)",
+              "cantidad": "100",
+              "unidad": "UI",
+              "referencia": "ML"
+            }
+          ],
+          "estado_elegibilidad": "bloqueado; no autorización de perfusión"
+        }
+      ],
+      "alerta": "NPH suspensión, contraste; no usar IV, no equivalencia de unidad con regular; cantidad CUM 3/10 vs descripción caja 1.",
+      "insertos_finales_colombianos_verificados": 0
+    }
+  ],
+  "nota": "No probar disponibilidad por CUM activo. Los 3 CUM NPH se conservan como contraste excluido; no se incluyen en selección de regular. Los 13 expedientes adicionales de la búsqueda amplia no se concilian ni cuentan en este lote. No se aprueba ningún producto para perfusión."
+}
