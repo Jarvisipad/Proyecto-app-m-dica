@@ -1,0 +1,2468 @@
+{
+  "fecha_consulta": "2026-12-27",
+  "estado": "revisión de seguridad y disponibilidad nominal; metoclopramida bloqueada como opción automática en SDA; eritromicina IV no localizada; no prescripción",
+  "fuente_cum": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+  "consultas": [
+    {
+      "grupo": "eritro",
+      "filtro": "(atc='J01FA01' OR lower(principioactivo) like '%eritromic%')",
+      "filas": 83,
+      "expedientes": 10,
+      "cum_unicos": 69
+    },
+    {
+      "grupo": "meto",
+      "filtro": "(atc='A03FA01' OR lower(principioactivo) like '%metoclopram%')",
+      "filas": 210,
+      "expedientes": 22,
+      "cum_unicos": 148
+    }
+  ],
+  "productos": [
+    {
+      "expediente": "19927476",
+      "producto": "PLASIL® INYECTABLE",
+      "titular": "LABORATORIOS BUSSIE S.A",
+      "registrosanitario": "INVIMA 2020M-0001222-R2",
+      "fechaexpedicion": "03/22/2002",
+      "estadoregistro": "Vigente",
+      "expedientecum": "19927476",
+      "consecutivocum": "1",
+      "cantidadcum": "1",
+      "descripcioncomercial": "MUESTRA MEDICA CAJA POR UNA AMPOLLASIN DATOVIDRIO INCOLORO TIPO ISIN DATOX 2 ML.",
+      "estadocum": "Activo",
+      "fechaactivo": "11/10/2006",
+      "muestramedica": "Si",
+      "unidad": "U",
+      "atc": "A03FA01",
+      "descripcionatc": "METOCLOPRAMIDA",
+      "concentracion": "A",
+      "principioactivo": "METOCLOPRAMIDA CLORHIDRATO MONOHIDRATO EQUIVALENTE A METOCLOPRAMIDA CLORHIDRATO",
+      "unidadmedida": "mg",
+      "cantidad": "10",
+      "unidadreferencia": "AMPOLLA X 2 ML",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "modalidad": "FABRICAR Y VENDER",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "VITALIS S.A. C.I. PLANTA 8"
+        }
+      ],
+      "filas_origen": 2,
+      "estado_sda": "bloqueado para opción automática; contraindicación en conceptos locales y ficha extranjera; no se verificó IPP final actual"
+    },
+    {
+      "expediente": "19927476",
+      "producto": "PLASIL® INYECTABLE",
+      "titular": "LABORATORIOS BUSSIE S.A",
+      "registrosanitario": "INVIMA 2020M-0001222-R2",
+      "fechaexpedicion": "03/22/2002",
+      "estadoregistro": "Vigente",
+      "expedientecum": "19927476",
+      "consecutivocum": "2",
+      "cantidadcum": "5",
+      "descripcioncomercial": "AMPOLLA DESIN DATOVIDRIO INCOLORO TIPO ISIN DATO X 2 ML.SIN DATOCAJA POR 5 AMPOLLAS.",
+      "estadocum": "Activo",
+      "fechaactivo": "11/10/2006",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "A03FA01",
+      "descripcionatc": "METOCLOPRAMIDA",
+      "concentracion": "A",
+      "principioactivo": "METOCLOPRAMIDA CLORHIDRATO MONOHIDRATO EQUIVALENTE A METOCLOPRAMIDA CLORHIDRATO",
+      "unidadmedida": "mg",
+      "cantidad": "10",
+      "unidadreferencia": "AMPOLLA X 2 ML",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "modalidad": "FABRICAR Y VENDER",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "VITALIS S.A. C.I. PLANTA 8"
+        }
+      ],
+      "filas_origen": 2,
+      "estado_sda": "bloqueado para opción automática; contraindicación en conceptos locales y ficha extranjera; no se verificó IPP final actual"
+    },
+    {
+      "expediente": "19927476",
+      "producto": "PLASIL® INYECTABLE",
+      "titular": "LABORATORIOS BUSSIE S.A",
+      "registrosanitario": "INVIMA 2020M-0001222-R2",
+      "fechaexpedicion": "03/22/2002",
+      "estadoregistro": "Vigente",
+      "expedientecum": "19927476",
+      "consecutivocum": "3",
+      "cantidadcum": "100",
+      "descripcioncomercial": "AMPOLLA DESIN DATOVIDRIO INCOLORO TIPO ISIN DATO X 2 ML. CAJA POR 100 AMPOLLAS.",
+      "estadocum": "Activo",
+      "fechaactivo": "11/10/2006",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "A03FA01",
+      "descripcionatc": "METOCLOPRAMIDA",
+      "concentracion": "A",
+      "principioactivo": "METOCLOPRAMIDA CLORHIDRATO MONOHIDRATO EQUIVALENTE A METOCLOPRAMIDA CLORHIDRATO",
+      "unidadmedida": "mg",
+      "cantidad": "10",
+      "unidadreferencia": "AMPOLLA X 2 ML",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "modalidad": "FABRICAR Y VENDER",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "VITALIS S.A. C.I. PLANTA 8"
+        }
+      ],
+      "filas_origen": 2,
+      "estado_sda": "bloqueado para opción automática; contraindicación en conceptos locales y ficha extranjera; no se verificó IPP final actual"
+    },
+    {
+      "expediente": "19927476",
+      "producto": "PLASIL® INYECTABLE",
+      "titular": "LABORATORIOS BUSSIE S.A",
+      "registrosanitario": "INVIMA 2020M-0001222-R2",
+      "fechaexpedicion": "03/22/2002",
+      "estadoregistro": "Vigente",
+      "expedientecum": "19927476",
+      "consecutivocum": "4",
+      "cantidadcum": "1",
+      "descripcioncomercial": "CAJA POR UNA AMPOLLA DESIN DATOVIDRIO INCOLORO TIPO ISIN DATOX 2 ML.",
+      "estadocum": "Activo",
+      "fechaactivo": "02/05/2007",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "A03FA01",
+      "descripcionatc": "METOCLOPRAMIDA",
+      "concentracion": "A",
+      "principioactivo": "METOCLOPRAMIDA CLORHIDRATO MONOHIDRATO EQUIVALENTE A METOCLOPRAMIDA CLORHIDRATO",
+      "unidadmedida": "mg",
+      "cantidad": "10",
+      "unidadreferencia": "AMPOLLA X 2 ML",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "modalidad": "FABRICAR Y VENDER",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "VITALIS S.A. C.I. PLANTA 8"
+        }
+      ],
+      "filas_origen": 2,
+      "estado_sda": "bloqueado para opción automática; contraindicación en conceptos locales y ficha extranjera; no se verificó IPP final actual"
+    },
+    {
+      "expediente": "19927476",
+      "producto": "PLASIL® INYECTABLE",
+      "titular": "LABORATORIOS BUSSIE S.A",
+      "registrosanitario": "INVIMA 2020M-0001222-R2",
+      "fechaexpedicion": "03/22/2002",
+      "estadoregistro": "Vigente",
+      "expedientecum": "19927476",
+      "consecutivocum": "5",
+      "cantidadcum": "5",
+      "descripcioncomercial": "MUESTRA MÉDICA: CAJA POR 5 AMPOLLAS X 2 ML.",
+      "estadocum": "Activo",
+      "fechaactivo": "08/01/2012",
+      "muestramedica": "Si",
+      "unidad": "U",
+      "atc": "A03FA01",
+      "descripcionatc": "METOCLOPRAMIDA",
+      "concentracion": "A",
+      "principioactivo": "METOCLOPRAMIDA CLORHIDRATO MONOHIDRATO EQUIVALENTE A METOCLOPRAMIDA CLORHIDRATO",
+      "unidadmedida": "mg",
+      "cantidad": "10",
+      "unidadreferencia": "AMPOLLA X 2 ML",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "modalidad": "FABRICAR Y VENDER",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "VITALIS S.A. C.I. PLANTA 8"
+        }
+      ],
+      "filas_origen": 2,
+      "estado_sda": "bloqueado para opción automática; contraindicación en conceptos locales y ficha extranjera; no se verificó IPP final actual"
+    },
+    {
+      "expediente": "19927476",
+      "producto": "PLASIL® INYECTABLE",
+      "titular": "LABORATORIOS BUSSIE S.A",
+      "registrosanitario": "INVIMA 2020M-0001222-R2",
+      "fechaexpedicion": "03/22/2002",
+      "estadoregistro": "Vigente",
+      "expedientecum": "19927476",
+      "consecutivocum": "6",
+      "cantidadcum": "5",
+      "descripcioncomercial": "USO INSTITUCIONAL:AMPOLLA DESIN DATOVIDRIO INCOLORO TIPO ISIN DATO POR 2 ML.SIN DATOCAJA POR 5 AMPOLLAS.",
+      "estadocum": "Inactivo",
+      "fechaactivo": "03/30/2017",
+      "fechainactivo": "04/24/2020",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "A03FA01",
+      "descripcionatc": "METOCLOPRAMIDA",
+      "concentracion": "A",
+      "principioactivo": "METOCLOPRAMIDA CLORHIDRATO MONOHIDRATO EQUIVALENTE A METOCLOPRAMIDA CLORHIDRATO",
+      "unidadmedida": "mg",
+      "cantidad": "10",
+      "unidadreferencia": "AMPOLLA X 2 ML",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "modalidad": "FABRICAR Y VENDER",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "VITALIS S.A. C.I. PLANTA 8"
+        }
+      ],
+      "filas_origen": 2,
+      "estado_sda": "bloqueado para opción automática; contraindicación en conceptos locales y ficha extranjera; no se verificó IPP final actual"
+    },
+    {
+      "expediente": "19927476",
+      "producto": "PLASIL® INYECTABLE",
+      "titular": "LABORATORIOS BUSSIE S.A",
+      "registrosanitario": "INVIMA 2020M-0001222-R2",
+      "fechaexpedicion": "03/22/2002",
+      "estadoregistro": "Vigente",
+      "expedientecum": "19927476",
+      "consecutivocum": "7",
+      "cantidadcum": "100",
+      "descripcioncomercial": "USO INSTITUCIONAL:AMPOLLA DESIN DATOVIDRIO INCOLORO TIPO ISIN DATO POR 2 ML.SIN DATOCAJA POR 100 AMPOLLAS",
+      "estadocum": "Inactivo",
+      "fechaactivo": "03/30/2017",
+      "fechainactivo": "04/24/2020",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "A03FA01",
+      "descripcionatc": "METOCLOPRAMIDA",
+      "concentracion": "A",
+      "principioactivo": "METOCLOPRAMIDA CLORHIDRATO MONOHIDRATO EQUIVALENTE A METOCLOPRAMIDA CLORHIDRATO",
+      "unidadmedida": "mg",
+      "cantidad": "10",
+      "unidadreferencia": "AMPOLLA X 2 ML",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "modalidad": "FABRICAR Y VENDER",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "VITALIS S.A. C.I. PLANTA 8"
+        }
+      ],
+      "filas_origen": 2,
+      "estado_sda": "bloqueado para opción automática; contraindicación en conceptos locales y ficha extranjera; no se verificó IPP final actual"
+    },
+    {
+      "expediente": "19927476",
+      "producto": "PLASIL® INYECTABLE",
+      "titular": "LABORATORIOS BUSSIE S.A",
+      "registrosanitario": "INVIMA 2020M-0001222-R2",
+      "fechaexpedicion": "03/22/2002",
+      "estadoregistro": "Vigente",
+      "expedientecum": "19927476",
+      "consecutivocum": "8",
+      "cantidadcum": "1",
+      "descripcioncomercial": "USO INSITUCIONAL:CAJA POR UNA AMPOLLA DESIN DATOVIDRIO INCOLORO TIPO ISIN DATOPOR 2 ML.",
+      "estadocum": "Inactivo",
+      "fechaactivo": "03/30/2017",
+      "fechainactivo": "04/24/2020",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "A03FA01",
+      "descripcionatc": "METOCLOPRAMIDA",
+      "concentracion": "A",
+      "principioactivo": "METOCLOPRAMIDA CLORHIDRATO MONOHIDRATO EQUIVALENTE A METOCLOPRAMIDA CLORHIDRATO",
+      "unidadmedida": "mg",
+      "cantidad": "10",
+      "unidadreferencia": "AMPOLLA X 2 ML",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "modalidad": "FABRICAR Y VENDER",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "VITALIS S.A. C.I. PLANTA 8"
+        }
+      ],
+      "filas_origen": 2,
+      "estado_sda": "bloqueado para opción automática; contraindicación en conceptos locales y ficha extranjera; no se verificó IPP final actual"
+    },
+    {
+      "expediente": "19931879",
+      "producto": "METOCLOPRAMIDA 10MG /2ML",
+      "titular": "LABORATORIO BIOSANO S.A.",
+      "registrosanitario": "INVIMA 2020M-0002205-R2",
+      "fechaexpedicion": "02/12/2003",
+      "estadoregistro": "Vigente",
+      "expedientecum": "19931879",
+      "consecutivocum": "1",
+      "cantidadcum": "5",
+      "descripcioncomercial": "CAJA DE CARTÓN ETIQUETADA O IMPRESA POR 5 AMPOLLAS DE VIDRIO BOROSILICATO ÁMBAR TIPO I. ROTULADA. CONTENIENDO 2ML DE SOLUCIÓN INYECTABLE. DENTRO O NO DE UN BLISTERPACK DE PAPEL PVC O TERMOFORMADO TRANSPARENTE",
+      "estadocum": "Inactivo",
+      "fechaactivo": "11/10/2006",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "A03FA01",
+      "descripcionatc": "METOCLOPRAMIDA",
+      "concentracion": "A",
+      "principioactivo": "METOCLOPRAMIDA CLORHIDRATO MONOHIDRATO 11.8MGEQUIVALENTE A METOCLOPRAMIDA",
+      "unidadmedida": "mg",
+      "cantidad": "10",
+      "unidadreferencia": "AMPOLLA DE 2 ML",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "modalidad": "IMPORTAR Y VENDER",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "LABORATORIO BIOSANO S.A."
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "DISTRIBUIDORA SICFARMA S.A.S"
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "PHARMA TRADING COLOMBIA ZF SAS"
+        }
+      ],
+      "filas_origen": 6,
+      "estado_sda": "bloqueado para opción automática; contraindicación en conceptos locales y ficha extranjera; no se verificó IPP final actual"
+    },
+    {
+      "expediente": "19931879",
+      "producto": "METOCLOPRAMIDA 10MG /2ML",
+      "titular": "LABORATORIO BIOSANO S.A.",
+      "registrosanitario": "INVIMA 2020M-0002205-R2",
+      "fechaexpedicion": "02/12/2003",
+      "estadoregistro": "Vigente",
+      "expedientecum": "19931879",
+      "consecutivocum": "2",
+      "cantidadcum": "10",
+      "descripcioncomercial": "CAJA DE CARTÓN ETIQUETADA O IMPRESA POR 10 AMPOLLAS DE VIDRIO BOROSILICATO ÁMBAR TIPO I. ROTULADA. CONTENIENDO 2ML DE SOLUCIÓN INYECTABLE. DENTRO O NO DE UN BLISTERPACK DE PAPEL PVC O TERMOFORMADO TRANSPARENTE",
+      "estadocum": "Activo",
+      "fechaactivo": "11/10/2006",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "A03FA01",
+      "descripcionatc": "METOCLOPRAMIDA",
+      "concentracion": "A",
+      "principioactivo": "METOCLOPRAMIDA CLORHIDRATO MONOHIDRATO 11.8MGEQUIVALENTE A METOCLOPRAMIDA",
+      "unidadmedida": "mg",
+      "cantidad": "10",
+      "unidadreferencia": "AMPOLLA DE 2 ML",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "modalidad": "IMPORTAR Y VENDER",
+      "ium": "1M1008891003100",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "LABORATORIO BIOSANO S.A."
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "DISTRIBUIDORA SICFARMA S.A.S"
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "PHARMA TRADING COLOMBIA ZF SAS"
+        }
+      ],
+      "filas_origen": 6,
+      "estado_sda": "bloqueado para opción automática; contraindicación en conceptos locales y ficha extranjera; no se verificó IPP final actual"
+    },
+    {
+      "expediente": "19931879",
+      "producto": "METOCLOPRAMIDA 10MG /2ML",
+      "titular": "LABORATORIO BIOSANO S.A.",
+      "registrosanitario": "INVIMA 2020M-0002205-R2",
+      "fechaexpedicion": "02/12/2003",
+      "estadoregistro": "Vigente",
+      "expedientecum": "19931879",
+      "consecutivocum": "3",
+      "cantidadcum": "20",
+      "descripcioncomercial": "CAJA DE CARTÓN ETIQUETADA O IMPRESA POR 20 AMPOLLAS DE VIDRIO BOROSILICATO ÁMBAR TIPO I. ROTULADA. CONTENIENDO 2ML DE SOLUCIÓN INYECTABLE. DENTRO O NO DE UN BLISTERPACK DE PAPEL PVC O TERMOFORMADO TRANSPARENTE",
+      "estadocum": "Inactivo",
+      "fechaactivo": "11/10/2006",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "A03FA01",
+      "descripcionatc": "METOCLOPRAMIDA",
+      "concentracion": "A",
+      "principioactivo": "METOCLOPRAMIDA CLORHIDRATO MONOHIDRATO 11.8MGEQUIVALENTE A METOCLOPRAMIDA",
+      "unidadmedida": "mg",
+      "cantidad": "10",
+      "unidadreferencia": "AMPOLLA DE 2 ML",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "modalidad": "IMPORTAR Y VENDER",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "LABORATORIO BIOSANO S.A."
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "DISTRIBUIDORA SICFARMA S.A.S"
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "PHARMA TRADING COLOMBIA ZF SAS"
+        }
+      ],
+      "filas_origen": 6,
+      "estado_sda": "bloqueado para opción automática; contraindicación en conceptos locales y ficha extranjera; no se verificó IPP final actual"
+    },
+    {
+      "expediente": "19931879",
+      "producto": "METOCLOPRAMIDA 10MG /2ML",
+      "titular": "LABORATORIO BIOSANO S.A.",
+      "registrosanitario": "INVIMA 2020M-0002205-R2",
+      "fechaexpedicion": "02/12/2003",
+      "estadoregistro": "Vigente",
+      "expedientecum": "19931879",
+      "consecutivocum": "4",
+      "cantidadcum": "100",
+      "descripcioncomercial": "CAJA DE CARTÓN ETIQUETADA O IMPRESA POR 100 AMPOLLAS DE VIDRIO BOROSILICATO ÁMBAR TIPO I. ROTULADA. CONTENIENDO 2ML DE SOLUCIÓN INYECTABLE. DENTRO O NO DE UN BLISTERPACK DE PAPEL PVC O TERMOFORMADO TRANSPARENTE",
+      "estadocum": "Activo",
+      "fechaactivo": "11/10/2006",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "A03FA01",
+      "descripcionatc": "METOCLOPRAMIDA",
+      "concentracion": "A",
+      "principioactivo": "METOCLOPRAMIDA CLORHIDRATO MONOHIDRATO 11.8MGEQUIVALENTE A METOCLOPRAMIDA",
+      "unidadmedida": "mg",
+      "cantidad": "10",
+      "unidadreferencia": "AMPOLLA DE 2 ML",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "modalidad": "IMPORTAR Y VENDER",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "LABORATORIO BIOSANO S.A."
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "DISTRIBUIDORA SICFARMA S.A.S"
+        },
+        {
+          "tipo": "IMPORTADOR",
+          "nombre": "PHARMA TRADING COLOMBIA ZF SAS"
+        }
+      ],
+      "filas_origen": 6,
+      "estado_sda": "bloqueado para opción automática; contraindicación en conceptos locales y ficha extranjera; no se verificó IPP final actual"
+    },
+    {
+      "expediente": "19969624",
+      "producto": "METOCLOPRAMIDA 10MG/2ML SOLUCION INYECTABLE",
+      "titular": "GENFAR S.A",
+      "registrosanitario": "INVIMA 2023M-0006490-R2",
+      "fechaexpedicion": "10/11/2006",
+      "fechavencimiento": "01/01/3000",
+      "estadoregistro": "Vigente",
+      "expedientecum": "19969624",
+      "consecutivocum": "1",
+      "cantidadcum": "5",
+      "descripcioncomercial": "CAJA POR 5 AMPOLLAS POR 2 ML",
+      "estadocum": "Activo",
+      "fechaactivo": "01/30/2007",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "A03FA01",
+      "descripcionatc": "METOCLOPRAMIDA",
+      "concentracion": "A",
+      "principioactivo": "METOCLOPRAMIDA CLORHIDRATO MONOHIDRATO 10.56 MG EQUIVALENTE A METOCLOPRAMIDA BASE",
+      "unidadmedida": "mg",
+      "cantidad": "10",
+      "unidadreferencia": "AMPOLLA 2ML",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "modalidad": "FABRICAR Y VENDER",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "FAREVA VILLA RICA S.A.S."
+        }
+      ],
+      "filas_origen": 2,
+      "estado_sda": "bloqueado para opción automática; contraindicación en conceptos locales y ficha extranjera; no se verificó IPP final actual"
+    },
+    {
+      "expediente": "19969624",
+      "producto": "METOCLOPRAMIDA 10MG/2ML SOLUCION INYECTABLE",
+      "titular": "GENFAR S.A",
+      "registrosanitario": "INVIMA 2023M-0006490-R2",
+      "fechaexpedicion": "10/11/2006",
+      "fechavencimiento": "01/01/3000",
+      "estadoregistro": "Vigente",
+      "expedientecum": "19969624",
+      "consecutivocum": "2",
+      "cantidadcum": "20",
+      "descripcioncomercial": "CAJA POR 20 AMPOLLAS POR 2 ML",
+      "estadocum": "Activo",
+      "fechaactivo": "01/30/2007",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "A03FA01",
+      "descripcionatc": "METOCLOPRAMIDA",
+      "concentracion": "A",
+      "principioactivo": "METOCLOPRAMIDA CLORHIDRATO MONOHIDRATO 10.56 MG EQUIVALENTE A METOCLOPRAMIDA BASE",
+      "unidadmedida": "mg",
+      "cantidad": "10",
+      "unidadreferencia": "AMPOLLA 2ML",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "modalidad": "FABRICAR Y VENDER",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "FAREVA VILLA RICA S.A.S."
+        }
+      ],
+      "filas_origen": 2,
+      "estado_sda": "bloqueado para opción automática; contraindicación en conceptos locales y ficha extranjera; no se verificó IPP final actual"
+    },
+    {
+      "expediente": "19969624",
+      "producto": "METOCLOPRAMIDA 10MG/2ML SOLUCION INYECTABLE",
+      "titular": "GENFAR S.A",
+      "registrosanitario": "INVIMA 2023M-0006490-R2",
+      "fechaexpedicion": "10/11/2006",
+      "fechavencimiento": "01/01/3000",
+      "estadoregistro": "Vigente",
+      "expedientecum": "19969624",
+      "consecutivocum": "3",
+      "cantidadcum": "50",
+      "descripcioncomercial": "CAJA POR 50 AMPOLLAS POR 2 ML",
+      "estadocum": "Activo",
+      "fechaactivo": "12/17/2009",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "A03FA01",
+      "descripcionatc": "METOCLOPRAMIDA",
+      "concentracion": "A",
+      "principioactivo": "METOCLOPRAMIDA CLORHIDRATO MONOHIDRATO 10.56 MG EQUIVALENTE A METOCLOPRAMIDA BASE",
+      "unidadmedida": "mg",
+      "cantidad": "10",
+      "unidadreferencia": "AMPOLLA 2ML",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "modalidad": "FABRICAR Y VENDER",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "FAREVA VILLA RICA S.A.S."
+        }
+      ],
+      "filas_origen": 2,
+      "estado_sda": "bloqueado para opción automática; contraindicación en conceptos locales y ficha extranjera; no se verificó IPP final actual"
+    },
+    {
+      "expediente": "19969624",
+      "producto": "METOCLOPRAMIDA 10MG/2ML SOLUCION INYECTABLE",
+      "titular": "GENFAR S.A",
+      "registrosanitario": "INVIMA 2023M-0006490-R2",
+      "fechaexpedicion": "10/11/2006",
+      "fechavencimiento": "01/01/3000",
+      "estadoregistro": "Vigente",
+      "expedientecum": "19969624",
+      "consecutivocum": "4",
+      "cantidadcum": "10",
+      "descripcioncomercial": "CAJA POR 10 AMPOLLAS POR 2 ML",
+      "estadocum": "Activo",
+      "fechaactivo": "02/05/2025",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "A03FA01",
+      "descripcionatc": "METOCLOPRAMIDA",
+      "concentracion": "A",
+      "principioactivo": "METOCLOPRAMIDA CLORHIDRATO MONOHIDRATO 10.56 MG EQUIVALENTE A METOCLOPRAMIDA BASE",
+      "unidadmedida": "mg",
+      "cantidad": "10",
+      "unidadreferencia": "AMPOLLA 2ML",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "modalidad": "FABRICAR Y VENDER",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "FAREVA VILLA RICA S.A.S."
+        }
+      ],
+      "filas_origen": 2,
+      "estado_sda": "bloqueado para opción automática; contraindicación en conceptos locales y ficha extranjera; no se verificó IPP final actual"
+    },
+    {
+      "expediente": "19993923",
+      "producto": "METOCLOPRAMIDA 10 MG/2ML SOLUCION INYECTABLE",
+      "titular": "PRODUCTORA DE CAPSULAS DE GELATINA S.A.. PROCAPS S.A.",
+      "registrosanitario": "INVIMA 2020M-0009120-R1",
+      "fechaexpedicion": "01/22/2009",
+      "fechavencimiento": "01/01/3000",
+      "estadoregistro": "Vigente",
+      "expedientecum": "19993923",
+      "consecutivocum": "1",
+      "cantidadcum": "2",
+      "descripcioncomercial": "CAJA X 1 AMPOLLA DE VIDRIO BLANCO TRANSPARENTE TIPO I X 2 ML CADA UNA",
+      "estadocum": "Inactivo",
+      "fechaactivo": "09/15/2008",
+      "fechainactivo": "07/21/2020",
+      "muestramedica": "No",
+      "unidad": "ml",
+      "atc": "A03FA01",
+      "descripcionatc": "METOCLOPRAMIDA",
+      "concentracion": "A",
+      "principioactivo": "METOCLOPRAMIDA CLORHIDRATO11.22 MG EQUIVALENTE A METOCLOPRAMIDA BASE",
+      "unidadmedida": "mg",
+      "cantidad": "10",
+      "unidadreferencia": "AMPOLLA DE 2 ML DE SOLUCIÓN INYECTABLE",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "modalidad": "FABRICAR Y VENDER",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "PHARMAYECT S.A."
+        }
+      ],
+      "filas_origen": 2,
+      "estado_sda": "bloqueado para opción automática; contraindicación en conceptos locales y ficha extranjera; no se verificó IPP final actual"
+    },
+    {
+      "expediente": "19993923",
+      "producto": "METOCLOPRAMIDA 10 MG/2ML SOLUCION INYECTABLE",
+      "titular": "PRODUCTORA DE CAPSULAS DE GELATINA S.A.. PROCAPS S.A.",
+      "registrosanitario": "INVIMA 2020M-0009120-R1",
+      "fechaexpedicion": "01/22/2009",
+      "fechavencimiento": "01/01/3000",
+      "estadoregistro": "Vigente",
+      "expedientecum": "19993923",
+      "consecutivocum": "10",
+      "cantidadcum": "1",
+      "descripcioncomercial": "CAJA POR 1 AMPOLLA DE VIDRIO TRANSPARENTE TIPO I POR 2 ML",
+      "estadocum": "Activo",
+      "fechaactivo": "07/21/2020",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "A03FA01",
+      "descripcionatc": "METOCLOPRAMIDA",
+      "concentracion": "A",
+      "principioactivo": "METOCLOPRAMIDA CLORHIDRATO11.22 MG EQUIVALENTE A METOCLOPRAMIDA BASE",
+      "unidadmedida": "mg",
+      "cantidad": "10",
+      "unidadreferencia": "AMPOLLA DE 2 ML DE SOLUCIÓN INYECTABLE",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "modalidad": "FABRICAR Y VENDER",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "PHARMAYECT S.A."
+        }
+      ],
+      "filas_origen": 2,
+      "estado_sda": "bloqueado para opción automática; contraindicación en conceptos locales y ficha extranjera; no se verificó IPP final actual"
+    },
+    {
+      "expediente": "19993923",
+      "producto": "METOCLOPRAMIDA 10 MG/2ML SOLUCION INYECTABLE",
+      "titular": "PRODUCTORA DE CAPSULAS DE GELATINA S.A.. PROCAPS S.A.",
+      "registrosanitario": "INVIMA 2020M-0009120-R1",
+      "fechaexpedicion": "01/22/2009",
+      "fechavencimiento": "01/01/3000",
+      "estadoregistro": "Vigente",
+      "expedientecum": "19993923",
+      "consecutivocum": "11",
+      "cantidadcum": "3",
+      "descripcioncomercial": "CAJA POR 3 AMPOLLAS DE VIDRIO TRANSPARENTE TIPO I POR 2 ML CADA UNA",
+      "estadocum": "Activo",
+      "fechaactivo": "07/21/2020",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "A03FA01",
+      "descripcionatc": "METOCLOPRAMIDA",
+      "concentracion": "A",
+      "principioactivo": "METOCLOPRAMIDA CLORHIDRATO11.22 MG EQUIVALENTE A METOCLOPRAMIDA BASE",
+      "unidadmedida": "mg",
+      "cantidad": "10",
+      "unidadreferencia": "AMPOLLA DE 2 ML DE SOLUCIÓN INYECTABLE",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "modalidad": "FABRICAR Y VENDER",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "PHARMAYECT S.A."
+        }
+      ],
+      "filas_origen": 2,
+      "estado_sda": "bloqueado para opción automática; contraindicación en conceptos locales y ficha extranjera; no se verificó IPP final actual"
+    },
+    {
+      "expediente": "19993923",
+      "producto": "METOCLOPRAMIDA 10 MG/2ML SOLUCION INYECTABLE",
+      "titular": "PRODUCTORA DE CAPSULAS DE GELATINA S.A.. PROCAPS S.A.",
+      "registrosanitario": "INVIMA 2020M-0009120-R1",
+      "fechaexpedicion": "01/22/2009",
+      "fechavencimiento": "01/01/3000",
+      "estadoregistro": "Vigente",
+      "expedientecum": "19993923",
+      "consecutivocum": "12",
+      "cantidadcum": "5",
+      "descripcioncomercial": "CAJA POR 5 AMPOLLAS DE VIDRIO TRANSPARENTE TIPO I POR 2 ML CADA UNA",
+      "estadocum": "Activo",
+      "fechaactivo": "07/21/2020",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "A03FA01",
+      "descripcionatc": "METOCLOPRAMIDA",
+      "concentracion": "A",
+      "principioactivo": "METOCLOPRAMIDA CLORHIDRATO11.22 MG EQUIVALENTE A METOCLOPRAMIDA BASE",
+      "unidadmedida": "mg",
+      "cantidad": "10",
+      "unidadreferencia": "AMPOLLA DE 2 ML DE SOLUCIÓN INYECTABLE",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "modalidad": "FABRICAR Y VENDER",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "PHARMAYECT S.A."
+        }
+      ],
+      "filas_origen": 2,
+      "estado_sda": "bloqueado para opción automática; contraindicación en conceptos locales y ficha extranjera; no se verificó IPP final actual"
+    },
+    {
+      "expediente": "19993923",
+      "producto": "METOCLOPRAMIDA 10 MG/2ML SOLUCION INYECTABLE",
+      "titular": "PRODUCTORA DE CAPSULAS DE GELATINA S.A.. PROCAPS S.A.",
+      "registrosanitario": "INVIMA 2020M-0009120-R1",
+      "fechaexpedicion": "01/22/2009",
+      "fechavencimiento": "01/01/3000",
+      "estadoregistro": "Vigente",
+      "expedientecum": "19993923",
+      "consecutivocum": "13",
+      "cantidadcum": "10",
+      "descripcioncomercial": "CAJA POR 10 AMPOLLAS DE VIDRIO TRANSPARENTE TIPO I POR 2 ML CADA UNA",
+      "estadocum": "Activo",
+      "fechaactivo": "07/21/2020",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "A03FA01",
+      "descripcionatc": "METOCLOPRAMIDA",
+      "concentracion": "A",
+      "principioactivo": "METOCLOPRAMIDA CLORHIDRATO11.22 MG EQUIVALENTE A METOCLOPRAMIDA BASE",
+      "unidadmedida": "mg",
+      "cantidad": "10",
+      "unidadreferencia": "AMPOLLA DE 2 ML DE SOLUCIÓN INYECTABLE",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "modalidad": "FABRICAR Y VENDER",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "PHARMAYECT S.A."
+        }
+      ],
+      "filas_origen": 2,
+      "estado_sda": "bloqueado para opción automática; contraindicación en conceptos locales y ficha extranjera; no se verificó IPP final actual"
+    },
+    {
+      "expediente": "19993923",
+      "producto": "METOCLOPRAMIDA 10 MG/2ML SOLUCION INYECTABLE",
+      "titular": "PRODUCTORA DE CAPSULAS DE GELATINA S.A.. PROCAPS S.A.",
+      "registrosanitario": "INVIMA 2020M-0009120-R1",
+      "fechaexpedicion": "01/22/2009",
+      "fechavencimiento": "01/01/3000",
+      "estadoregistro": "Vigente",
+      "expedientecum": "19993923",
+      "consecutivocum": "14",
+      "cantidadcum": "50",
+      "descripcioncomercial": "CAJA POR 50 AMPOLLAS DE VIDRIO TRANSPARENTE TIPO I POR 2 ML CADA UNA",
+      "estadocum": "Activo",
+      "fechaactivo": "07/21/2020",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "A03FA01",
+      "descripcionatc": "METOCLOPRAMIDA",
+      "concentracion": "A",
+      "principioactivo": "METOCLOPRAMIDA CLORHIDRATO11.22 MG EQUIVALENTE A METOCLOPRAMIDA BASE",
+      "unidadmedida": "mg",
+      "cantidad": "10",
+      "unidadreferencia": "AMPOLLA DE 2 ML DE SOLUCIÓN INYECTABLE",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "modalidad": "FABRICAR Y VENDER",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "PHARMAYECT S.A."
+        }
+      ],
+      "filas_origen": 2,
+      "estado_sda": "bloqueado para opción automática; contraindicación en conceptos locales y ficha extranjera; no se verificó IPP final actual"
+    },
+    {
+      "expediente": "19993923",
+      "producto": "METOCLOPRAMIDA 10 MG/2ML SOLUCION INYECTABLE",
+      "titular": "PRODUCTORA DE CAPSULAS DE GELATINA S.A.. PROCAPS S.A.",
+      "registrosanitario": "INVIMA 2020M-0009120-R1",
+      "fechaexpedicion": "01/22/2009",
+      "fechavencimiento": "01/01/3000",
+      "estadoregistro": "Vigente",
+      "expedientecum": "19993923",
+      "consecutivocum": "15",
+      "cantidadcum": "100",
+      "descripcioncomercial": "CAJA POR 100 AMPOLLAS DE VIDRIO TRANSPARENTE TIPO I POR 2 ML CADA UNA",
+      "estadocum": "Activo",
+      "fechaactivo": "07/21/2020",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "A03FA01",
+      "descripcionatc": "METOCLOPRAMIDA",
+      "concentracion": "A",
+      "principioactivo": "METOCLOPRAMIDA CLORHIDRATO11.22 MG EQUIVALENTE A METOCLOPRAMIDA BASE",
+      "unidadmedida": "mg",
+      "cantidad": "10",
+      "unidadreferencia": "AMPOLLA DE 2 ML DE SOLUCIÓN INYECTABLE",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "modalidad": "FABRICAR Y VENDER",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "PHARMAYECT S.A."
+        }
+      ],
+      "filas_origen": 2,
+      "estado_sda": "bloqueado para opción automática; contraindicación en conceptos locales y ficha extranjera; no se verificó IPP final actual"
+    },
+    {
+      "expediente": "19993923",
+      "producto": "METOCLOPRAMIDA 10 MG/2ML SOLUCION INYECTABLE",
+      "titular": "PRODUCTORA DE CAPSULAS DE GELATINA S.A.. PROCAPS S.A.",
+      "registrosanitario": "INVIMA 2020M-0009120-R1",
+      "fechaexpedicion": "01/22/2009",
+      "fechavencimiento": "01/01/3000",
+      "estadoregistro": "Vigente",
+      "expedientecum": "19993923",
+      "consecutivocum": "16",
+      "cantidadcum": "1",
+      "descripcioncomercial": "CAJA POR 1 AMPOLLA DE VIDRIO TRANSPARENTE TIPO I POR 2 ML + 1 JERINGA DE 3 ML 3 PARTES LUER LOCK",
+      "estadocum": "Activo",
+      "fechaactivo": "07/21/2020",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "A03FA01",
+      "descripcionatc": "METOCLOPRAMIDA",
+      "concentracion": "A",
+      "principioactivo": "METOCLOPRAMIDA CLORHIDRATO11.22 MG EQUIVALENTE A METOCLOPRAMIDA BASE",
+      "unidadmedida": "mg",
+      "cantidad": "10",
+      "unidadreferencia": "AMPOLLA DE 2 ML DE SOLUCIÓN INYECTABLE",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "modalidad": "FABRICAR Y VENDER",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "PHARMAYECT S.A."
+        }
+      ],
+      "filas_origen": 2,
+      "estado_sda": "bloqueado para opción automática; contraindicación en conceptos locales y ficha extranjera; no se verificó IPP final actual"
+    },
+    {
+      "expediente": "19993923",
+      "producto": "METOCLOPRAMIDA 10 MG/2ML SOLUCION INYECTABLE",
+      "titular": "PRODUCTORA DE CAPSULAS DE GELATINA S.A.. PROCAPS S.A.",
+      "registrosanitario": "INVIMA 2020M-0009120-R1",
+      "fechaexpedicion": "01/22/2009",
+      "fechavencimiento": "01/01/3000",
+      "estadoregistro": "Vigente",
+      "expedientecum": "19993923",
+      "consecutivocum": "17",
+      "cantidadcum": "5",
+      "descripcioncomercial": "CAJA POR 5 AMPOLLAS DE VIDRIO TRANSPARENTE TIPO I POR 2 ML CADA UNA + 5 JERINGAS DE 3 ML 3 PARTES LUER LOCK",
+      "estadocum": "Activo",
+      "fechaactivo": "07/21/2020",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "A03FA01",
+      "descripcionatc": "METOCLOPRAMIDA",
+      "concentracion": "A",
+      "principioactivo": "METOCLOPRAMIDA CLORHIDRATO11.22 MG EQUIVALENTE A METOCLOPRAMIDA BASE",
+      "unidadmedida": "mg",
+      "cantidad": "10",
+      "unidadreferencia": "AMPOLLA DE 2 ML DE SOLUCIÓN INYECTABLE",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "modalidad": "FABRICAR Y VENDER",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "PHARMAYECT S.A."
+        }
+      ],
+      "filas_origen": 2,
+      "estado_sda": "bloqueado para opción automática; contraindicación en conceptos locales y ficha extranjera; no se verificó IPP final actual"
+    },
+    {
+      "expediente": "19993923",
+      "producto": "METOCLOPRAMIDA 10 MG/2ML SOLUCION INYECTABLE",
+      "titular": "PRODUCTORA DE CAPSULAS DE GELATINA S.A.. PROCAPS S.A.",
+      "registrosanitario": "INVIMA 2020M-0009120-R1",
+      "fechaexpedicion": "01/22/2009",
+      "fechavencimiento": "01/01/3000",
+      "estadoregistro": "Vigente",
+      "expedientecum": "19993923",
+      "consecutivocum": "18",
+      "cantidadcum": "10",
+      "descripcioncomercial": "CAJA POR 10 AMPOLLAS DE VIDRIO TRANSPARENTE TIPO I POR 2 ML CADA UNA + 10 JERINGAS DE 3 ML 3 PARTES LUER LOCK",
+      "estadocum": "Activo",
+      "fechaactivo": "07/21/2020",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "A03FA01",
+      "descripcionatc": "METOCLOPRAMIDA",
+      "concentracion": "A",
+      "principioactivo": "METOCLOPRAMIDA CLORHIDRATO11.22 MG EQUIVALENTE A METOCLOPRAMIDA BASE",
+      "unidadmedida": "mg",
+      "cantidad": "10",
+      "unidadreferencia": "AMPOLLA DE 2 ML DE SOLUCIÓN INYECTABLE",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "modalidad": "FABRICAR Y VENDER",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "PHARMAYECT S.A."
+        }
+      ],
+      "filas_origen": 2,
+      "estado_sda": "bloqueado para opción automática; contraindicación en conceptos locales y ficha extranjera; no se verificó IPP final actual"
+    },
+    {
+      "expediente": "19993923",
+      "producto": "METOCLOPRAMIDA 10 MG/2ML SOLUCION INYECTABLE",
+      "titular": "PRODUCTORA DE CAPSULAS DE GELATINA S.A.. PROCAPS S.A.",
+      "registrosanitario": "INVIMA 2020M-0009120-R1",
+      "fechaexpedicion": "01/22/2009",
+      "fechavencimiento": "01/01/3000",
+      "estadoregistro": "Vigente",
+      "expedientecum": "19993923",
+      "consecutivocum": "2",
+      "cantidadcum": "6",
+      "descripcioncomercial": "CAJA X 3 AMPOLLAS DE VIDRIO BLANCO TRANSPARENTE TIPO I X 2 ML CADA UNA",
+      "estadocum": "Inactivo",
+      "fechaactivo": "09/16/2008",
+      "fechainactivo": "07/21/2020",
+      "muestramedica": "No",
+      "unidad": "ml",
+      "atc": "A03FA01",
+      "descripcionatc": "METOCLOPRAMIDA",
+      "concentracion": "A",
+      "principioactivo": "METOCLOPRAMIDA CLORHIDRATO11.22 MG EQUIVALENTE A METOCLOPRAMIDA BASE",
+      "unidadmedida": "mg",
+      "cantidad": "10",
+      "unidadreferencia": "AMPOLLA DE 2 ML DE SOLUCIÓN INYECTABLE",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "modalidad": "FABRICAR Y VENDER",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "PHARMAYECT S.A."
+        }
+      ],
+      "filas_origen": 2,
+      "estado_sda": "bloqueado para opción automática; contraindicación en conceptos locales y ficha extranjera; no se verificó IPP final actual"
+    },
+    {
+      "expediente": "19993923",
+      "producto": "METOCLOPRAMIDA 10 MG/2ML SOLUCION INYECTABLE",
+      "titular": "PRODUCTORA DE CAPSULAS DE GELATINA S.A.. PROCAPS S.A.",
+      "registrosanitario": "INVIMA 2020M-0009120-R1",
+      "fechaexpedicion": "01/22/2009",
+      "fechavencimiento": "01/01/3000",
+      "estadoregistro": "Vigente",
+      "expedientecum": "19993923",
+      "consecutivocum": "3",
+      "cantidadcum": "10",
+      "descripcioncomercial": "CAJA X 5 AMPOLLAS DE VIDRIO BLANCO TRANSPARENTE TIPO I X 2 ML CADA UNA",
+      "estadocum": "Inactivo",
+      "fechaactivo": "09/16/2008",
+      "fechainactivo": "07/21/2020",
+      "muestramedica": "No",
+      "unidad": "ml",
+      "atc": "A03FA01",
+      "descripcionatc": "METOCLOPRAMIDA",
+      "concentracion": "A",
+      "principioactivo": "METOCLOPRAMIDA CLORHIDRATO11.22 MG EQUIVALENTE A METOCLOPRAMIDA BASE",
+      "unidadmedida": "mg",
+      "cantidad": "10",
+      "unidadreferencia": "AMPOLLA DE 2 ML DE SOLUCIÓN INYECTABLE",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "modalidad": "FABRICAR Y VENDER",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "PHARMAYECT S.A."
+        }
+      ],
+      "filas_origen": 2,
+      "estado_sda": "bloqueado para opción automática; contraindicación en conceptos locales y ficha extranjera; no se verificó IPP final actual"
+    },
+    {
+      "expediente": "19993923",
+      "producto": "METOCLOPRAMIDA 10 MG/2ML SOLUCION INYECTABLE",
+      "titular": "PRODUCTORA DE CAPSULAS DE GELATINA S.A.. PROCAPS S.A.",
+      "registrosanitario": "INVIMA 2020M-0009120-R1",
+      "fechaexpedicion": "01/22/2009",
+      "fechavencimiento": "01/01/3000",
+      "estadoregistro": "Vigente",
+      "expedientecum": "19993923",
+      "consecutivocum": "4",
+      "cantidadcum": "20",
+      "descripcioncomercial": "CAJA X 10 AMPOLLAS DE VIDRIO BLANCO TRANSPARENTE TIPO I X 2 ML CADA UNA",
+      "estadocum": "Inactivo",
+      "fechaactivo": "09/16/2008",
+      "fechainactivo": "07/21/2020",
+      "muestramedica": "No",
+      "unidad": "ml",
+      "atc": "A03FA01",
+      "descripcionatc": "METOCLOPRAMIDA",
+      "concentracion": "A",
+      "principioactivo": "METOCLOPRAMIDA CLORHIDRATO11.22 MG EQUIVALENTE A METOCLOPRAMIDA BASE",
+      "unidadmedida": "mg",
+      "cantidad": "10",
+      "unidadreferencia": "AMPOLLA DE 2 ML DE SOLUCIÓN INYECTABLE",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "modalidad": "FABRICAR Y VENDER",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "PHARMAYECT S.A."
+        }
+      ],
+      "filas_origen": 2,
+      "estado_sda": "bloqueado para opción automática; contraindicación en conceptos locales y ficha extranjera; no se verificó IPP final actual"
+    },
+    {
+      "expediente": "19993923",
+      "producto": "METOCLOPRAMIDA 10 MG/2ML SOLUCION INYECTABLE",
+      "titular": "PRODUCTORA DE CAPSULAS DE GELATINA S.A.. PROCAPS S.A.",
+      "registrosanitario": "INVIMA 2020M-0009120-R1",
+      "fechaexpedicion": "01/22/2009",
+      "fechavencimiento": "01/01/3000",
+      "estadoregistro": "Vigente",
+      "expedientecum": "19993923",
+      "consecutivocum": "5",
+      "cantidadcum": "100",
+      "descripcioncomercial": "CAJA X 50SIN DATOAMPOLLAS DE VIDRIO BLANCO TRANSPARENTE TIPO I X 2 ML CADA UNA",
+      "estadocum": "Inactivo",
+      "fechaactivo": "09/16/2008",
+      "fechainactivo": "07/21/2020",
+      "muestramedica": "No",
+      "unidad": "ml",
+      "atc": "A03FA01",
+      "descripcionatc": "METOCLOPRAMIDA",
+      "concentracion": "A",
+      "principioactivo": "METOCLOPRAMIDA CLORHIDRATO11.22 MG EQUIVALENTE A METOCLOPRAMIDA BASE",
+      "unidadmedida": "mg",
+      "cantidad": "10",
+      "unidadreferencia": "AMPOLLA DE 2 ML DE SOLUCIÓN INYECTABLE",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "modalidad": "FABRICAR Y VENDER",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "PHARMAYECT S.A."
+        }
+      ],
+      "filas_origen": 2,
+      "estado_sda": "bloqueado para opción automática; contraindicación en conceptos locales y ficha extranjera; no se verificó IPP final actual"
+    },
+    {
+      "expediente": "19993923",
+      "producto": "METOCLOPRAMIDA 10 MG/2ML SOLUCION INYECTABLE",
+      "titular": "PRODUCTORA DE CAPSULAS DE GELATINA S.A.. PROCAPS S.A.",
+      "registrosanitario": "INVIMA 2020M-0009120-R1",
+      "fechaexpedicion": "01/22/2009",
+      "fechavencimiento": "01/01/3000",
+      "estadoregistro": "Vigente",
+      "expedientecum": "19993923",
+      "consecutivocum": "6",
+      "cantidadcum": "200",
+      "descripcioncomercial": "CAJA X 100 AMPOLLAS DE VIDRIO BLANCO TRANSPARENTE TIPO I X 2 ML CADA UNA",
+      "estadocum": "Inactivo",
+      "fechaactivo": "09/16/2008",
+      "fechainactivo": "07/21/2020",
+      "muestramedica": "No",
+      "unidad": "ml",
+      "atc": "A03FA01",
+      "descripcionatc": "METOCLOPRAMIDA",
+      "concentracion": "A",
+      "principioactivo": "METOCLOPRAMIDA CLORHIDRATO11.22 MG EQUIVALENTE A METOCLOPRAMIDA BASE",
+      "unidadmedida": "mg",
+      "cantidad": "10",
+      "unidadreferencia": "AMPOLLA DE 2 ML DE SOLUCIÓN INYECTABLE",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "modalidad": "FABRICAR Y VENDER",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "PHARMAYECT S.A."
+        }
+      ],
+      "filas_origen": 2,
+      "estado_sda": "bloqueado para opción automática; contraindicación en conceptos locales y ficha extranjera; no se verificó IPP final actual"
+    },
+    {
+      "expediente": "19993923",
+      "producto": "METOCLOPRAMIDA 10 MG/2ML SOLUCION INYECTABLE",
+      "titular": "PRODUCTORA DE CAPSULAS DE GELATINA S.A.. PROCAPS S.A.",
+      "registrosanitario": "INVIMA 2020M-0009120-R1",
+      "fechaexpedicion": "01/22/2009",
+      "fechavencimiento": "01/01/3000",
+      "estadoregistro": "Vigente",
+      "expedientecum": "19993923",
+      "consecutivocum": "7",
+      "cantidadcum": "2",
+      "descripcioncomercial": "CAJA POR 1 AMPOLLA DE VIDRIO BLANCO TRANSPARENTE TIPO I POR 2 ML CADA UNA + 1 JERINGA DE 3 ML 3 PARTES LUER LOCK",
+      "estadocum": "Inactivo",
+      "fechaactivo": "03/31/2016",
+      "fechainactivo": "07/21/2020",
+      "muestramedica": "No",
+      "unidad": "ml",
+      "atc": "A03FA01",
+      "descripcionatc": "METOCLOPRAMIDA",
+      "concentracion": "A",
+      "principioactivo": "METOCLOPRAMIDA CLORHIDRATO11.22 MG EQUIVALENTE A METOCLOPRAMIDA BASE",
+      "unidadmedida": "mg",
+      "cantidad": "10",
+      "unidadreferencia": "AMPOLLA DE 2 ML DE SOLUCIÓN INYECTABLE",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "modalidad": "FABRICAR Y VENDER",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "PHARMAYECT S.A."
+        }
+      ],
+      "filas_origen": 2,
+      "estado_sda": "bloqueado para opción automática; contraindicación en conceptos locales y ficha extranjera; no se verificó IPP final actual"
+    },
+    {
+      "expediente": "19993923",
+      "producto": "METOCLOPRAMIDA 10 MG/2ML SOLUCION INYECTABLE",
+      "titular": "PRODUCTORA DE CAPSULAS DE GELATINA S.A.. PROCAPS S.A.",
+      "registrosanitario": "INVIMA 2020M-0009120-R1",
+      "fechaexpedicion": "01/22/2009",
+      "fechavencimiento": "01/01/3000",
+      "estadoregistro": "Vigente",
+      "expedientecum": "19993923",
+      "consecutivocum": "8",
+      "cantidadcum": "10",
+      "descripcioncomercial": "CAJA POR 5 AMPOLLA DE VIDRIO BLANCO TRANSPARENTE TIPO I POR 2 ML CADA UNA + 5 JERINGA DE 3 ML 3 PARTES LUER LOCK.",
+      "estadocum": "Inactivo",
+      "fechaactivo": "03/31/2016",
+      "fechainactivo": "07/21/2020",
+      "muestramedica": "No",
+      "unidad": "ml",
+      "atc": "A03FA01",
+      "descripcionatc": "METOCLOPRAMIDA",
+      "concentracion": "A",
+      "principioactivo": "METOCLOPRAMIDA CLORHIDRATO11.22 MG EQUIVALENTE A METOCLOPRAMIDA BASE",
+      "unidadmedida": "mg",
+      "cantidad": "10",
+      "unidadreferencia": "AMPOLLA DE 2 ML DE SOLUCIÓN INYECTABLE",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "modalidad": "FABRICAR Y VENDER",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "PHARMAYECT S.A."
+        }
+      ],
+      "filas_origen": 2,
+      "estado_sda": "bloqueado para opción automática; contraindicación en conceptos locales y ficha extranjera; no se verificó IPP final actual"
+    },
+    {
+      "expediente": "19993923",
+      "producto": "METOCLOPRAMIDA 10 MG/2ML SOLUCION INYECTABLE",
+      "titular": "PRODUCTORA DE CAPSULAS DE GELATINA S.A.. PROCAPS S.A.",
+      "registrosanitario": "INVIMA 2020M-0009120-R1",
+      "fechaexpedicion": "01/22/2009",
+      "fechavencimiento": "01/01/3000",
+      "estadoregistro": "Vigente",
+      "expedientecum": "19993923",
+      "consecutivocum": "9",
+      "cantidadcum": "20",
+      "descripcioncomercial": "CAJA POR 10 AMPOLLA DE VIDRIO BLANCO TRANSPARENTE TIPO I POR 2 ML CADA UNA + 10 JERINGA DE 3 ML 3 PARTES LUER LOCK.",
+      "estadocum": "Inactivo",
+      "fechaactivo": "03/31/2016",
+      "fechainactivo": "07/21/2020",
+      "muestramedica": "No",
+      "unidad": "ml",
+      "atc": "A03FA01",
+      "descripcionatc": "METOCLOPRAMIDA",
+      "concentracion": "A",
+      "principioactivo": "METOCLOPRAMIDA CLORHIDRATO11.22 MG EQUIVALENTE A METOCLOPRAMIDA BASE",
+      "unidadmedida": "mg",
+      "cantidad": "10",
+      "unidadreferencia": "AMPOLLA DE 2 ML DE SOLUCIÓN INYECTABLE",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "modalidad": "FABRICAR Y VENDER",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "PHARMAYECT S.A."
+        }
+      ],
+      "filas_origen": 2,
+      "estado_sda": "bloqueado para opción automática; contraindicación en conceptos locales y ficha extranjera; no se verificó IPP final actual"
+    },
+    {
+      "expediente": "20043363",
+      "producto": "METOCLOPRAMIDA INFUSION 10 MG / 100 ML DE SODIO CLORURO AL 0.9 %",
+      "titular": "LABORATORIOS MEDIFARMA S.A.S",
+      "registrosanitario": "INVIMA 2020M-0013930-R1",
+      "fechaexpedicion": "12/10/2012",
+      "estadoregistro": "Vigente",
+      "expedientecum": "20043363",
+      "consecutivocum": "1",
+      "cantidadcum": "100",
+      "descripcioncomercial": "-BOLSA DE POLIETILENO ATOXICO DE BAJA DENSIDAD (PEBD) POR 100 ML. CON TAPA TIPO EURO CON ANILLO DE DESGARRE DE PEBD. LA CUAL POSEE UN DISCO DE CAUCHO NATURAL. EN CAJA CORRUGADA POR 84 UNIDADES.",
+      "estadocum": "Inactivo",
+      "fechaactivo": "08/14/2012",
+      "fechainactivo": "12/29/2024",
+      "muestramedica": "No",
+      "unidad": "ml",
+      "atc": "A03FA01",
+      "descripcionatc": "METOCLOPRAMIDA",
+      "concentracion": "C",
+      "principioactivo": "METOCLOPRAMIDA CLORHIDRATO MONHIDRATO 11.82MG EQUIVALENTE A METOCLOPRAMIDA BASE",
+      "unidadmedida": "mg",
+      "cantidad": "10",
+      "unidadreferencia": "CADA 100ML CONTIENEN:",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "modalidad": "FABRICAR Y VENDER",
+      "vias_cum": [
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "LABORATORIOS MEDIFARMA S.A.S."
+        }
+      ],
+      "filas_origen": 1,
+      "estado_sda": "bloqueado para opción automática; contraindicación en conceptos locales y ficha extranjera; no se verificó IPP final actual"
+    },
+    {
+      "expediente": "20043363",
+      "producto": "METOCLOPRAMIDA INFUSION 10 MG / 100 ML DE SODIO CLORURO AL 0.9 %",
+      "titular": "LABORATORIOS MEDIFARMA S.A.S",
+      "registrosanitario": "INVIMA 2020M-0013930-R1",
+      "fechaexpedicion": "12/10/2012",
+      "estadoregistro": "Vigente",
+      "expedientecum": "20043363",
+      "consecutivocum": "2",
+      "cantidadcum": "100",
+      "descripcioncomercial": "BOLSA DE POLIETILENO ATOXICO DE BAJA DENSIDAD (PEBD) POR 100 ML.CON TAPA CABEZA EURO CON FOIL. EN CAJA CORRUGADA POR 84 UNIDADES.",
+      "estadocum": "Inactivo",
+      "fechaactivo": "09/08/2020",
+      "fechainactivo": "12/29/2024",
+      "muestramedica": "No",
+      "unidad": "ml",
+      "atc": "A03FA01",
+      "descripcionatc": "METOCLOPRAMIDA",
+      "concentracion": "C",
+      "principioactivo": "METOCLOPRAMIDA CLORHIDRATO MONHIDRATO 11.82MG EQUIVALENTE A METOCLOPRAMIDA BASE",
+      "unidadmedida": "mg",
+      "cantidad": "10",
+      "unidadreferencia": "CADA 100ML CONTIENEN:",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "modalidad": "FABRICAR Y VENDER",
+      "vias_cum": [
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "LABORATORIOS MEDIFARMA S.A.S."
+        }
+      ],
+      "filas_origen": 1,
+      "estado_sda": "bloqueado para opción automática; contraindicación en conceptos locales y ficha extranjera; no se verificó IPP final actual"
+    },
+    {
+      "expediente": "20043363",
+      "producto": "METOCLOPRAMIDA INFUSION 10 MG / 100 ML DE SODIO CLORURO AL 0.9 %",
+      "titular": "LABORATORIOS MEDIFARMA S.A.S",
+      "registrosanitario": "INVIMA 2020M-0013930-R1",
+      "fechaexpedicion": "12/10/2012",
+      "estadoregistro": "Vigente",
+      "expedientecum": "20043363",
+      "consecutivocum": "3",
+      "cantidadcum": "100",
+      "descripcioncomercial": "BOLSA PEBD CON TAPA CABEZA EURO CON FOIL POR 100 ML",
+      "estadocum": "Activo",
+      "fechaactivo": "12/29/2024",
+      "muestramedica": "No",
+      "unidad": "ml",
+      "atc": "A03FA01",
+      "descripcionatc": "METOCLOPRAMIDA",
+      "concentracion": "C",
+      "principioactivo": "METOCLOPRAMIDA CLORHIDRATO MONHIDRATO 11.82MG EQUIVALENTE A METOCLOPRAMIDA BASE",
+      "unidadmedida": "mg",
+      "cantidad": "10",
+      "unidadreferencia": "CADA 100ML CONTIENEN:",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "modalidad": "FABRICAR Y VENDER",
+      "vias_cum": [
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "LABORATORIOS MEDIFARMA S.A.S."
+        }
+      ],
+      "filas_origen": 1,
+      "estado_sda": "bloqueado para opción automática; contraindicación en conceptos locales y ficha extranjera; no se verificó IPP final actual"
+    },
+    {
+      "expediente": "20043363",
+      "producto": "METOCLOPRAMIDA INFUSION 10 MG / 100 ML DE SODIO CLORURO AL 0.9 %",
+      "titular": "LABORATORIOS MEDIFARMA S.A.S",
+      "registrosanitario": "INVIMA 2020M-0013930-R1",
+      "fechaexpedicion": "12/10/2012",
+      "estadoregistro": "Vigente",
+      "expedientecum": "20043363",
+      "consecutivocum": "4",
+      "cantidadcum": "100",
+      "descripcioncomercial": "BOLSA PEBD CON TAPA CABEZA EURO POR 100 ML",
+      "estadocum": "Activo",
+      "fechaactivo": "12/29/2024",
+      "muestramedica": "No",
+      "unidad": "ml",
+      "atc": "A03FA01",
+      "descripcionatc": "METOCLOPRAMIDA",
+      "concentracion": "C",
+      "principioactivo": "METOCLOPRAMIDA CLORHIDRATO MONHIDRATO 11.82MG EQUIVALENTE A METOCLOPRAMIDA BASE",
+      "unidadmedida": "mg",
+      "cantidad": "10",
+      "unidadreferencia": "CADA 100ML CONTIENEN:",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "modalidad": "FABRICAR Y VENDER",
+      "vias_cum": [
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "LABORATORIOS MEDIFARMA S.A.S."
+        }
+      ],
+      "filas_origen": 1,
+      "estado_sda": "bloqueado para opción automática; contraindicación en conceptos locales y ficha extranjera; no se verificó IPP final actual"
+    },
+    {
+      "expediente": "20162259",
+      "producto": "METOCLOPRAMIDA 10 MG/2 ML",
+      "titular": "VITALIS S.A.C.I.",
+      "registrosanitario": "INVIMA 2021M-0020010",
+      "fechaexpedicion": "01/29/2021",
+      "estadoregistro": "Vigente",
+      "expedientecum": "20162259",
+      "consecutivocum": "1",
+      "cantidadcum": "1",
+      "descripcioncomercial": "CAJA POR UNA (1) AMPOLLA DE VIDRIO TIPO I INCOLORA. POR 2 ML. INCLUYE INSERTO",
+      "estadocum": "Activo",
+      "fechaactivo": "07/06/2020",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "A03FA01",
+      "descripcionatc": "METOCLOPRAMIDA",
+      "concentracion": "A",
+      "principioactivo": "METOCLOPRAMIDA CLORHIDRATO MONOHIDRATO. 11.817 MG. EQUIVALENTE A METOCLOPRAMIDA BASE",
+      "unidadmedida": "mg",
+      "cantidad": "10",
+      "unidadreferencia": "AMPOLLA POR 2 ML",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "modalidad": "FABRICAR Y VENDER",
+      "ium": "1M1008891002100",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "VITALIS S.A. C.I. PLANTA 8"
+        }
+      ],
+      "filas_origen": 2,
+      "estado_sda": "bloqueado para opción automática; contraindicación en conceptos locales y ficha extranjera; no se verificó IPP final actual"
+    },
+    {
+      "expediente": "20162259",
+      "producto": "METOCLOPRAMIDA 10 MG/2 ML",
+      "titular": "VITALIS S.A.C.I.",
+      "registrosanitario": "INVIMA 2021M-0020010",
+      "fechaexpedicion": "01/29/2021",
+      "estadoregistro": "Vigente",
+      "expedientecum": "20162259",
+      "consecutivocum": "2",
+      "cantidadcum": "10",
+      "descripcioncomercial": "CAJA POR DIEZ (10) AMPOLLAS DE VIDRIO TIPO I INCOLORAS. POR 2 ML C/U. INCLUYE INSERTO",
+      "estadocum": "Activo",
+      "fechaactivo": "07/07/2020",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "A03FA01",
+      "descripcionatc": "METOCLOPRAMIDA",
+      "concentracion": "A",
+      "principioactivo": "METOCLOPRAMIDA CLORHIDRATO MONOHIDRATO. 11.817 MG. EQUIVALENTE A METOCLOPRAMIDA BASE",
+      "unidadmedida": "mg",
+      "cantidad": "10",
+      "unidadreferencia": "AMPOLLA POR 2 ML",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "modalidad": "FABRICAR Y VENDER",
+      "ium": "1M1008891002101",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "VITALIS S.A. C.I. PLANTA 8"
+        }
+      ],
+      "filas_origen": 2,
+      "estado_sda": "bloqueado para opción automática; contraindicación en conceptos locales y ficha extranjera; no se verificó IPP final actual"
+    },
+    {
+      "expediente": "20162259",
+      "producto": "METOCLOPRAMIDA 10 MG/2 ML",
+      "titular": "VITALIS S.A.C.I.",
+      "registrosanitario": "INVIMA 2021M-0020010",
+      "fechaexpedicion": "01/29/2021",
+      "estadoregistro": "Vigente",
+      "expedientecum": "20162259",
+      "consecutivocum": "3",
+      "cantidadcum": "50",
+      "descripcioncomercial": "CAJA POR (50) AMPOLLAS DE VIDRIO TIPO I INCOLORAS. DE 2 ML C/U. INCLUYE INSERTO",
+      "estadocum": "Activo",
+      "fechaactivo": "07/07/2020",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "A03FA01",
+      "descripcionatc": "METOCLOPRAMIDA",
+      "concentracion": "A",
+      "principioactivo": "METOCLOPRAMIDA CLORHIDRATO MONOHIDRATO. 11.817 MG. EQUIVALENTE A METOCLOPRAMIDA BASE",
+      "unidadmedida": "mg",
+      "cantidad": "10",
+      "unidadreferencia": "AMPOLLA POR 2 ML",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "modalidad": "FABRICAR Y VENDER",
+      "ium": "1M1008891002102",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "VITALIS S.A. C.I. PLANTA 8"
+        }
+      ],
+      "filas_origen": 2,
+      "estado_sda": "bloqueado para opción automática; contraindicación en conceptos locales y ficha extranjera; no se verificó IPP final actual"
+    },
+    {
+      "expediente": "20162259",
+      "producto": "METOCLOPRAMIDA 10 MG/2 ML",
+      "titular": "VITALIS S.A.C.I.",
+      "registrosanitario": "INVIMA 2021M-0020010",
+      "fechaexpedicion": "01/29/2021",
+      "estadoregistro": "Vigente",
+      "expedientecum": "20162259",
+      "consecutivocum": "4",
+      "cantidadcum": "100",
+      "descripcioncomercial": "CAJA POR (100) AMPOLLAS DE VIDRIO TIPO I INCOLORAS. DE 2 ML C/U. INCLUYE INSERTO",
+      "estadocum": "Activo",
+      "fechaactivo": "01/08/2021",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "A03FA01",
+      "descripcionatc": "METOCLOPRAMIDA",
+      "concentracion": "A",
+      "principioactivo": "METOCLOPRAMIDA CLORHIDRATO MONOHIDRATO. 11.817 MG. EQUIVALENTE A METOCLOPRAMIDA BASE",
+      "unidadmedida": "mg",
+      "cantidad": "10",
+      "unidadreferencia": "AMPOLLA POR 2 ML",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "modalidad": "FABRICAR Y VENDER",
+      "ium": "1M1008891002103",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "VITALIS S.A. C.I. PLANTA 8"
+        }
+      ],
+      "filas_origen": 2,
+      "estado_sda": "bloqueado para opción automática; contraindicación en conceptos locales y ficha extranjera; no se verificó IPP final actual"
+    },
+    {
+      "expediente": "230145",
+      "producto": "METOCLOPRAMIDA 10MG/2ML",
+      "titular": "LABORATORIOS RYAN DE COLOMBIA S.A.S",
+      "registrosanitario": "INVIMA 2019M-012181-R2",
+      "fechaexpedicion": "01/01/1999",
+      "estadoregistro": "Vigente",
+      "expedientecum": "230145",
+      "consecutivocum": "1",
+      "cantidadcum": "12",
+      "descripcioncomercial": "AMPOLLA DE VIDRIO TIPO I POR 2 ML EN CAJA POR 6 AMPOLLAS",
+      "estadocum": "Activo",
+      "fechaactivo": "11/10/2006",
+      "muestramedica": "No",
+      "unidad": "ml",
+      "atc": "A03FA01",
+      "descripcionatc": "METOCLOPRAMIDA",
+      "concentracion": "A",
+      "principioactivo": "METOCLOPRAMIDA CLORHIDRATO MONOHIDRATOEQUIVALENTE A METOCLOPRAMIDA BASE ANHIDRA.",
+      "unidadmedida": "mg",
+      "cantidad": "10",
+      "unidadreferencia": "AMPOLLA DE 2 ML.",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "modalidad": "FABRICAR Y VENDER",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "LABORATORIOS RYAN DE COLOMBIA S.A.S."
+        }
+      ],
+      "filas_origen": 2,
+      "estado_sda": "bloqueado para opción automática; contraindicación en conceptos locales y ficha extranjera; no se verificó IPP final actual"
+    },
+    {
+      "expediente": "230145",
+      "producto": "METOCLOPRAMIDA 10MG/2ML",
+      "titular": "LABORATORIOS RYAN DE COLOMBIA S.A.S",
+      "registrosanitario": "INVIMA 2019M-012181-R2",
+      "fechaexpedicion": "01/01/1999",
+      "estadoregistro": "Vigente",
+      "expedientecum": "230145",
+      "consecutivocum": "2",
+      "cantidadcum": "100",
+      "descripcioncomercial": "AMPOLLA DE VIDRIO TIPO I POR 2 ML EN CAJA POR 50 AMPOLLAS.",
+      "estadocum": "Activo",
+      "fechaactivo": "11/10/2006",
+      "muestramedica": "No",
+      "unidad": "ml",
+      "atc": "A03FA01",
+      "descripcionatc": "METOCLOPRAMIDA",
+      "concentracion": "A",
+      "principioactivo": "METOCLOPRAMIDA CLORHIDRATO MONOHIDRATOEQUIVALENTE A METOCLOPRAMIDA BASE ANHIDRA.",
+      "unidadmedida": "mg",
+      "cantidad": "10",
+      "unidadreferencia": "AMPOLLA DE 2 ML.",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "modalidad": "FABRICAR Y VENDER",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "LABORATORIOS RYAN DE COLOMBIA S.A.S."
+        }
+      ],
+      "filas_origen": 2,
+      "estado_sda": "bloqueado para opción automática; contraindicación en conceptos locales y ficha extranjera; no se verificó IPP final actual"
+    },
+    {
+      "expediente": "230145",
+      "producto": "METOCLOPRAMIDA 10MG/2ML",
+      "titular": "LABORATORIOS RYAN DE COLOMBIA S.A.S",
+      "registrosanitario": "INVIMA 2019M-012181-R2",
+      "fechaexpedicion": "01/01/1999",
+      "estadoregistro": "Vigente",
+      "expedientecum": "230145",
+      "consecutivocum": "3",
+      "cantidadcum": "200",
+      "descripcioncomercial": "AMPOLLA DE VIDRIO TIPO I POR 2 ML EN CAJA POR 100 AMPOLLAS.",
+      "estadocum": "Activo",
+      "fechaactivo": "11/10/2006",
+      "muestramedica": "No",
+      "unidad": "ml",
+      "atc": "A03FA01",
+      "descripcionatc": "METOCLOPRAMIDA",
+      "concentracion": "A",
+      "principioactivo": "METOCLOPRAMIDA CLORHIDRATO MONOHIDRATOEQUIVALENTE A METOCLOPRAMIDA BASE ANHIDRA.",
+      "unidadmedida": "mg",
+      "cantidad": "10",
+      "unidadreferencia": "AMPOLLA DE 2 ML.",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "modalidad": "FABRICAR Y VENDER",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "LABORATORIOS RYAN DE COLOMBIA S.A.S."
+        }
+      ],
+      "filas_origen": 2,
+      "estado_sda": "bloqueado para opción automática; contraindicación en conceptos locales y ficha extranjera; no se verificó IPP final actual"
+    },
+    {
+      "expediente": "230145",
+      "producto": "METOCLOPRAMIDA 10MG/2ML",
+      "titular": "LABORATORIOS RYAN DE COLOMBIA S.A.S",
+      "registrosanitario": "INVIMA 2019M-012181-R2",
+      "fechaexpedicion": "01/01/1999",
+      "estadoregistro": "Vigente",
+      "expedientecum": "230145",
+      "consecutivocum": "4",
+      "cantidadcum": "20",
+      "descripcioncomercial": "AMPOLLA DE VIDRIO TIPO I POR 2 ML EN CAJA POR 10 AMPOLLAS.",
+      "estadocum": "Activo",
+      "fechaactivo": "02/09/2007",
+      "muestramedica": "No",
+      "unidad": "ml",
+      "atc": "A03FA01",
+      "descripcionatc": "METOCLOPRAMIDA",
+      "concentracion": "A",
+      "principioactivo": "METOCLOPRAMIDA CLORHIDRATO MONOHIDRATOEQUIVALENTE A METOCLOPRAMIDA BASE ANHIDRA.",
+      "unidadmedida": "mg",
+      "cantidad": "10",
+      "unidadreferencia": "AMPOLLA DE 2 ML.",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "modalidad": "FABRICAR Y VENDER",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "roles": [
+        {
+          "tipo": "FABRICANTE",
+          "nombre": "LABORATORIOS RYAN DE COLOMBIA S.A.S."
+        }
+      ],
+      "filas_origen": 2,
+      "estado_sda": "bloqueado para opción automática; contraindicación en conceptos locales y ficha extranjera; no se verificó IPP final actual"
+    }
+  ],
+  "exclusiones_por_expediente": [
+    {
+      "expediente": "19943882",
+      "producto": "RETROMICINA ® LOCION",
+      "registro": "INVIMA 2021M-0003925-R2",
+      "filas": 16,
+      "cum_unicos": 8,
+      "cum_activos": 7,
+      "vias": [
+        "TOPICA (EXTERNA)"
+      ],
+      "motivo": "No contiene vía IV en la consulta; no sustituir preparación IV."
+    },
+    {
+      "expediente": "19956045",
+      "producto": "ERITROMICINA 500 MG TABLETAS CUBIERTAS",
+      "registro": "INVIMA 2022M-0005385-R2",
+      "filas": 9,
+      "cum_unicos": 9,
+      "cum_activos": 9,
+      "vias": [
+        "ORAL"
+      ],
+      "motivo": "No contiene vía IV en la consulta; no sustituir preparación IV."
+    },
+    {
+      "expediente": "19962961",
+      "producto": "ILOTICINA® PLUS GEL",
+      "registro": "INVIMA 2022M-0005506-R2",
+      "filas": 16,
+      "cum_unicos": 16,
+      "cum_activos": 16,
+      "vias": [
+        "TOPICA (EXTERNA)"
+      ],
+      "motivo": "No contiene vía IV en la consulta; no sustituir preparación IV."
+    },
+    {
+      "expediente": "19964640",
+      "producto": "ERITROMICINA 600 MG TABLETAS",
+      "registro": "INVIMA 2022M-0006105-R2",
+      "filas": 1,
+      "cum_unicos": 1,
+      "cum_activos": 1,
+      "vias": [
+        "ORAL"
+      ],
+      "motivo": "No contiene vía IV en la consulta; no sustituir preparación IV."
+    },
+    {
+      "expediente": "20005687",
+      "producto": "ILOTICINA® PLUSSOLUCIONTOPICA",
+      "registro": "INVIMA 2022M-0010638-R1",
+      "filas": 2,
+      "cum_unicos": 2,
+      "cum_activos": 2,
+      "vias": [
+        "TOPICA (EXTERNA)"
+      ],
+      "motivo": "No contiene vía IV en la consulta; no sustituir preparación IV."
+    },
+    {
+      "expediente": "200107",
+      "producto": "BONAC® GEL 4%",
+      "registro": "INVIMA 2018M-010463-R2",
+      "filas": 8,
+      "cum_unicos": 4,
+      "cum_activos": 3,
+      "vias": [
+        "TOPICA (EXTERNA)"
+      ],
+      "motivo": "No contiene vía IV en la consulta; no sustituir preparación IV."
+    },
+    {
+      "expediente": "20023524",
+      "producto": "ILOTICINA DUO SOLUCION TOPICA",
+      "registro": "INVIMA 2022M-0012035-R2",
+      "filas": 3,
+      "cum_unicos": 3,
+      "cum_activos": 3,
+      "vias": [
+        "TOPICA (EXTERNA)"
+      ],
+      "motivo": "No contiene vía IV en la consulta; no sustituir preparación IV."
+    },
+    {
+      "expediente": "20099136",
+      "producto": "ERITROMICINA TABLETAS RECUBIERTAS X 500 MG.",
+      "registro": "INVIMA 2022M-0017370-R1",
+      "filas": 22,
+      "cum_unicos": 22,
+      "cum_activos": 11,
+      "vias": [
+        "ORAL"
+      ],
+      "motivo": "No contiene vía IV en la consulta; no sustituir preparación IV."
+    },
+    {
+      "expediente": "25798",
+      "producto": "ERITROMICINA SUSPENSIÓN X 250 MG / 5 ML",
+      "registro": "INVIMA 2023M-008266-R4",
+      "filas": 3,
+      "cum_unicos": 3,
+      "cum_activos": 2,
+      "vias": [
+        "ORAL"
+      ],
+      "motivo": "No contiene vía IV en la consulta; no sustituir preparación IV."
+    },
+    {
+      "expediente": "34403",
+      "producto": "BONAC®",
+      "registro": "INVIMA 2020M-011409-R3",
+      "filas": 3,
+      "cum_unicos": 1,
+      "cum_activos": 1,
+      "vias": [
+        "TOPICA (EXTERNA)"
+      ],
+      "motivo": "No contiene vía IV en la consulta; no sustituir preparación IV."
+    },
+    {
+      "expediente": "1980019",
+      "producto": "METOCLOPRAMIDA 10 MG TABLETAS",
+      "registro": "INVIMA 2020M-14670-R3",
+      "filas": 3,
+      "cum_unicos": 3,
+      "cum_activos": 3,
+      "vias": [
+        "ORAL"
+      ],
+      "motivo": "No contiene vía IV en la consulta; no sustituir preparación IV."
+    },
+    {
+      "expediente": "19909576",
+      "producto": "METOCLOPRAMIDA 10 MG TABLETAS",
+      "registro": "INVIMA 2022M-014551-R3",
+      "filas": 4,
+      "cum_unicos": 4,
+      "cum_activos": 4,
+      "vias": [
+        "ORAL"
+      ],
+      "motivo": "No contiene vía IV en la consulta; no sustituir preparación IV."
+    },
+    {
+      "expediente": "19930423",
+      "producto": "METOCLOPRAMIDA 4 MG / ML GOTAS",
+      "registro": "INVIMA 2020M-0001687-R2",
+      "filas": 4,
+      "cum_unicos": 4,
+      "cum_activos": 2,
+      "vias": [
+        "ORAL"
+      ],
+      "motivo": "No contiene vía IV en la consulta; no sustituir preparación IV."
+    },
+    {
+      "expediente": "19932174",
+      "producto": "PLASIL®10 MG.",
+      "registro": "INVIMA 2020M-0001972-R2",
+      "filas": 7,
+      "cum_unicos": 7,
+      "cum_activos": 7,
+      "vias": [
+        "ORAL"
+      ],
+      "motivo": "No contiene vía IV en la consulta; no sustituir preparación IV."
+    },
+    {
+      "expediente": "19933831",
+      "producto": "METOCLOPRAMIDA 4 MG/ML GOTAS",
+      "registro": "INVIMA 2018M-0002256-R2",
+      "filas": 1,
+      "cum_unicos": 1,
+      "cum_activos": 1,
+      "vias": [
+        "ORAL"
+      ],
+      "motivo": "No contiene vía IV en la consulta; no sustituir preparación IV."
+    },
+    {
+      "expediente": "19941418",
+      "producto": "METOCLOPRAMIDA10 MG",
+      "registro": "INVIMA 2020M-0002998-R2",
+      "filas": 7,
+      "cum_unicos": 7,
+      "cum_activos": 3,
+      "vias": [
+        "ORAL"
+      ],
+      "motivo": "No contiene vía IV en la consulta; no sustituir preparación IV."
+    },
+    {
+      "expediente": "19951449",
+      "producto": "ENZIMARTABLETAS",
+      "registro": "INVIMA 2021M-0004597-R2",
+      "filas": 2,
+      "cum_unicos": 2,
+      "cum_activos": 2,
+      "vias": [
+        "ORAL"
+      ],
+      "motivo": "No contiene vía IV en la consulta; no sustituir preparación IV."
+    },
+    {
+      "expediente": "19955371",
+      "producto": "METOCLOPRAMIDA 10 MG TABLETAS",
+      "registro": "INVIMA 2017M-0005184-R1",
+      "filas": 7,
+      "cum_unicos": 7,
+      "cum_activos": 7,
+      "vias": [
+        "ORAL"
+      ],
+      "motivo": "No contiene vía IV en la consulta; no sustituir preparación IV."
+    },
+    {
+      "expediente": "19956364",
+      "producto": "ENZIMAR GOTAS PEDIATRICAS",
+      "registro": "INVIMA 2017M-0005391-R1",
+      "filas": 3,
+      "cum_unicos": 3,
+      "cum_activos": 2,
+      "vias": [
+        "ORAL"
+      ],
+      "motivo": "No contiene vía IV en la consulta; no sustituir preparación IV."
+    },
+    {
+      "expediente": "19995047",
+      "producto": "METOCLOPRAMIDA 10 MG. TABLETAS",
+      "registro": "INVIMA 2021M-0009047-R1",
+      "filas": 2,
+      "cum_unicos": 2,
+      "cum_activos": 2,
+      "vias": [
+        "ORAL"
+      ],
+      "motivo": "No contiene vía IV en la consulta; no sustituir preparación IV."
+    },
+    {
+      "expediente": "19998587",
+      "producto": "REFLUFIN® PLUS SUSPENSION",
+      "registro": "INVIMA 2021M-0009555-R1",
+      "filas": 6,
+      "cum_unicos": 3,
+      "cum_activos": 2,
+      "vias": [
+        "ORAL"
+      ],
+      "motivo": "No contiene vía IV en la consulta; no sustituir preparación IV."
+    },
+    {
+      "expediente": "20035539",
+      "producto": "METROPRASIL 10 MG TABLETAS",
+      "registro": "INVIMA 2021M-0014686-R1",
+      "filas": 2,
+      "cum_unicos": 2,
+      "cum_activos": 1,
+      "vias": [
+        "ORAL"
+      ],
+      "motivo": "No contiene vía IV en la consulta; no sustituir preparación IV."
+    },
+    {
+      "expediente": "20050909",
+      "producto": "DIGESPAR®10MG TABLETAS",
+      "registro": "INVIMA 2021M-0013901-R1",
+      "filas": 55,
+      "cum_unicos": 55,
+      "cum_activos": 39,
+      "vias": [
+        "ORAL"
+      ],
+      "motivo": "No contiene vía IV en la consulta; no sustituir preparación IV."
+    },
+    {
+      "expediente": "20077703",
+      "producto": "BONADOXINA®4MG/ML",
+      "registro": "INVIMA 2015M-0016136",
+      "filas": 2,
+      "cum_unicos": 1,
+      "cum_activos": 1,
+      "vias": [
+        "ORAL"
+      ],
+      "motivo": "No contiene vía IV en la consulta; no sustituir preparación IV."
+    },
+    {
+      "expediente": "20158221",
+      "producto": "HEMETIL",
+      "registro": "INVIMA 2019M-0019098",
+      "filas": 1,
+      "cum_unicos": 1,
+      "cum_activos": 1,
+      "vias": [
+        "ORAL"
+      ],
+      "motivo": "No contiene vía IV en la consulta; no sustituir preparación IV."
+    }
+  ],
+  "registro_octubre": {
+    "19943882": {
+      "paginas": [
+        74
+      ],
+      "coincidencias": [
+        [
+          74,
+          "1751        19943882        RETROMICINA ® LOCION                 ACIDO RETINOICO            INVIMA 2021M-0003925-R2         Vigente         FABRICAR Y VENDER             PHARMADERM S.A."
+        ]
+      ]
+    },
+    "19956045": {
+      "paginas": [
+        86
+      ],
+      "coincidencias": [
+        [
+          86,
+          "2058        19956045                                                                         INVIMA 2022M-0005385-R2         Vigente      FABRICAR Y VENDER       TECNOQUIMICAS S.A."
+        ]
+      ]
+    },
+    "19962961": {
+      "paginas": [
+        92
+      ],
+      "coincidencias": [
+        [
+          92,
+          "2192        19962961         ILOTICINA® PLUS GEL               ERITROMICINA BASE            INVIMA 2022M-0005506-R2         Vigente          FABRICAR Y VENDER              TECNOFAR TQ S.A.S"
+        ]
+      ]
+    },
+    "19964640": {
+      "paginas": [
+        94
+      ],
+      "coincidencias": [
+        [
+          94,
+          "2240        19964640     ERITROMICINA 600 MG TABLETAS                                      INVIMA 2022M-0006105-R2        Vigente      FABRICAR Y VENDER          PENTACOOP S.A."
+        ]
+      ]
+    },
+    "20005687": {
+      "paginas": [
+        139
+      ],
+      "coincidencias": [
+        [
+          139,
+          "3324        20005687                                             ERITROMICINA BASE           INVIMA 2022M-0010638-R1        Vigente      FABRICAR Y VENDER        TECNOFAR TQ S.A.S"
+        ]
+      ]
+    },
+    "200107": {
+      "paginas": [
+        31
+      ],
+      "coincidencias": [
+        [
+          31,
+          "734         200107             BONAC® GEL 4%                  ERITROMICINA BASE USP          INVIMA 2018M-010463-R2          Vigente      FABRICAR Y VENDER     MEGALABS COLOMBIA S.A.S."
+        ]
+      ]
+    },
+    "20023524": {
+      "paginas": [
+        160
+      ],
+      "coincidencias": [
+        [
+          160,
+          "3816        20023524     ILOTICINA DUO SOLUCION TOPICA             ADAPALENO                INVIMA 2022M-0012035-R2        Vigente      FABRICAR Y VENDER         TECNOFAR TQ S.A.S"
+        ]
+      ]
+    },
+    "20099136": {
+      "paginas": [
+        234
+      ],
+      "coincidencias": [
+        [
+          234,
+          "5590        20099136                                                                      INVIMA 2022M-0017370-R1        Vigente          FABRICAR Y VENDER                 GENFAR S.A"
+        ]
+      ]
+    },
+    "25798": {
+      "paginas": [
+        5
+      ],
+      "coincidencias": [
+        [
+          5,
+          "102          25798                                     MICRONIZADA 8,333 G EQUIVALENTE   INVIMA 2023M-008266-R4         Vigente         FABRICAR Y VENDER               GENFAR S.A."
+        ]
+      ]
+    },
+    "34403": {
+      "paginas": [
+        12
+      ],
+      "coincidencias": [
+        [
+          12,
+          "262          34403                 BONAC®                      ERITROMICINA BASE          INVIMA 2020M-011409-R3          Vigente          FABRICAR Y VENDER           MEGALABS COLOMBIA S.A.S"
+        ]
+      ]
+    },
+    "1980019": {
+      "paginas": [
+        42
+      ],
+      "coincidencias": [
+        [
+          42,
+          "987         1980019    METOCLOPRAMIDA 10 MG TABLETAS EQUIVALENTE A METOCLOPRAMIDA           INVIMA 2020M-14670-R3          Vigente         FABRICAR Y VENDER               PENTACOOP S.A."
+        ]
+      ]
+    },
+    "19909576": {
+      "paginas": [
+        50
+      ],
+      "coincidencias": [
+        [
+          50,
+          "1190        19909576    METOCLOPRAMIDA 10 MG TABLETAS     MONOHIDRATO 11,820 MG          INVIMA 2022M-014551-R3          Vigente      FABRICAR Y VENDER      AMERICAN GENERICS S.A.S."
+        ]
+      ]
+    },
+    "19927476": {
+      "paginas": [
+        56
+      ],
+      "coincidencias": [
+        [
+          56,
+          "1338        19927476         PLASIL® INYECTABLE           MONOHIDRATO EQUIVALENTE A      INVIMA 2020M-0001222-R2        Vigente          FABRICAR Y VENDER          LABORATORIOS BUSSIE S.A"
+        ]
+      ]
+    },
+    "19930423": {
+      "paginas": [
+        59
+      ],
+      "coincidencias": [
+        [
+          59,
+          "1401        19930423    METOCLOPRAMIDA 4 MG / ML GOTAS    MONOHIDRATO EQUIVALENTE A         INVIMA 2020M-0001687-R2        Vigente      FABRICAR Y VENDER     LABORATORIOS BUSSIÉ S.A."
+        ]
+      ]
+    },
+    "19931879": {
+      "paginas": [
+        61
+      ],
+      "coincidencias": [
+        [
+          61,
+          "1443        19931879      METOCLOPRAMIDA 10MG /2ML             MONOHIDRATO 11,8MG               INVIMA 2020M-0002205-R2         Vigente         IMPORTAR Y VENDER         LABORATORIO BIOSANO S.A."
+        ]
+      ]
+    },
+    "19932174": {
+      "paginas": [
+        61
+      ],
+      "coincidencias": [
+        [
+          61,
+          "1452        19932174            PLASIL® 10 MG.               MONOHIDRATADO 11,817 MG            INVIMA 2020M-0001972-R2         Vigente         FABRICAR Y VENDER         LABORATORIOS BUSSIE S.A"
+        ]
+      ]
+    },
+    "19933831": {
+      "paginas": [
+        63
+      ],
+      "coincidencias": [
+        [
+          63,
+          "1485        19933831    METOCLOPRAMIDA 4 MG/ML GOTAS        EQUIVALENTE A METOCLOPRAMIDA      INVIMA 2018M-0002256-R2        Vigente      FABRICAR Y VENDER          PENTACOOP S.A."
+        ]
+      ]
+    },
+    "19941418": {
+      "paginas": [
+        70
+      ],
+      "coincidencias": [
+        [
+          70,
+          "1660        19941418       METOCLOPRAMIDA 10 MG            MONOHIDRATO EQUIVALENTE A        INVIMA 2020M-0002998-R2         Vigente          FABRICAR Y VENDER           FARMACEUTICO S.A.S. -"
+        ]
+      ]
+    },
+    "19951449": {
+      "paginas": [
+        81
+      ],
+      "coincidencias": [
+        [
+          81,
+          "1925        19951449          ENZIMAR TABLETAS                   MONOHIDRATO 11,22 MG         INVIMA 2021M-0004597-R2        Vigente      FABRICAR Y VENDER"
+        ]
+      ]
+    },
+    "19955371": {
+      "paginas": [
+        85
+      ],
+      "coincidencias": [
+        [
+          85,
+          "2032        19955371    METOCLOPRAMIDA 10 MG TABLETAS   CLORHIDRATO MONOHIDRATO            INVIMA 2017M-0005184-R1        Vigente      FABRICAR Y VENDER"
+        ]
+      ]
+    },
+    "19956364": {
+      "paginas": [
+        87
+      ],
+      "coincidencias": [
+        [
+          87,
+          "2070        19956364     ENZIMAR GOTAS PEDIATRICAS          EQUIVALENTE A 4,74 MG          INVIMA 2017M-0005391-R1        Vigente      FABRICAR Y VENDER"
+        ]
+      ]
+    },
+    "19969624": {
+      "paginas": [
+        99
+      ],
+      "coincidencias": [
+        [
+          99,
+          "2372        19969624                                         MONOHIDRATO 10.56 MG        INVIMA 2023M-0006490-R2        Vigente      FABRICAR Y VENDER           GENFAR S.A"
+        ]
+      ]
+    },
+    "19993923": {
+      "paginas": [
+        125
+      ],
+      "coincidencias": [
+        [
+          125,
+          "2986        19993923                                            11,22 MG EQUIVALENTE A       INVIMA 2020M-0009120-R1        Vigente         FABRICAR Y VENDER"
+        ]
+      ]
+    },
+    "19995047": {
+      "paginas": [
+        126
+      ],
+      "coincidencias": [
+        [
+          126,
+          "3020        19995047    METOCLOPRAMIDA 10 MG. TABLETAS EQUIVALENTE A METOCLOPRAMIDA          INVIMA 2021M-0009047-R1         Vigente      FABRICAR Y VENDER     LABORATORIOS LA SANTÉ S.A."
+        ]
+      ]
+    },
+    "19998587": {
+      "paginas": [
+        131
+      ],
+      "coincidencias": [
+        [
+          131,
+          "3134        19998587      REFLUFIN® PLUS SUSPENSION       METOCLOPRAMIDA CLORHIDRATO     INVIMA 2021M-0009555-R1        Vigente      FABRICAR Y VENDER          FARMASER S.A.S."
+        ]
+      ]
+    },
+    "20035539": {
+      "paginas": [
+        170
+      ],
+      "coincidencias": [
+        [
+          170,
+          "4059        20035539      METROPRASIL 10 MG TABLETAS      EQUIVALENTE A METOCLOPRAMIDA       INVIMA 2021M-0014686-R1        Vigente          FABRICAR Y VENDER          DROGUISTAS DETALLISTAS -"
+        ]
+      ]
+    },
+    "20043363": {
+      "paginas": [
+        176
+      ],
+      "coincidencias": [
+        [
+          176,
+          "4212        20043363                                          MONHIDRATO 11,82MG             INVIMA 2020M-0013930-R1        Vigente         FABRICAR Y VENDER       LABORATORIOS MEDIFARMA S.A.S"
+        ]
+      ]
+    },
+    "20050909": {
+      "paginas": [
+        183
+      ],
+      "coincidencias": [
+        [
+          183,
+          "4385        20050909      DIGESPAR® 10 MG TABLETAS                                        INVIMA 2021M-0013901-R1        Vigente      FABRICAR Y VENDER          NOVAMED S.A.S."
+        ]
+      ]
+    },
+    "20077703": {
+      "paginas": [
+        211
+      ],
+      "coincidencias": [
+        [
+          211,
+          "5053        20077703         BONADOXINA® 4MG/ML              4,73 MG EQUIVALENTE A          INVIMA 2015M-0016136          Vigente          FABRICAR Y VENDER"
+        ]
+      ]
+    },
+    "20158221": {
+      "paginas": [
+        292
+      ],
+      "coincidencias": [
+        [
+          292,
+          "6990        20158221               HEMETIL                        4,730 MG                   INVIMA 2019M-0019098        Vigente         FABRICAR Y VENDER              LABQUIFAR LTDA."
+        ]
+      ]
+    },
+    "20162259": {
+      "paginas": [
+        295
+      ],
+      "coincidencias": [
+        [
+          295,
+          "7055        20162259      METOCLOPRAMIDA 10 MG/2 ML           MONOHIDRATO, 11,817 MG,          INVIMA 2021M-0020010        Vigente         FABRICAR Y VENDER               VITALIS S.A.C.I."
+        ]
+      ]
+    },
+    "230145": {
+      "paginas": [
+        41
+      ],
+      "coincidencias": [
+        [
+          41,
+          "967         230145        METOCLOPRAMIDA 10MG/2ML         MONOHIDRATO EQUIVALENTE A       INVIMA 2019M-012181-R2          Vigente      FABRICAR Y VENDER"
+        ]
+      ]
+    }
+  },
+  "expedientes": 7,
+  "cum_unicos": 46,
+  "activos_nominales": 30,
+  "muestras": 2,
+  "muestras_activas": 2,
+  "contrastes": {
+    "registro_octubre": "https://www.invima.gov.co/biblioteca/download/146366",
+    "abastecimiento_noviembre": "https://www.invima.gov.co/biblioteca/download/146334",
+    "vitales_noviembre": "https://www.invima.gov.co/biblioteca/download/146189",
+    "acta_plasil": "https://www.invima.gov.co/biblioteca/download/123593#page=69",
+    "acta_infusion": "https://www.invima.gov.co/biblioteca/download/123546#page=38",
+    "observaciones": [
+      "Eritromicina: 83 filas, 10 expedientes, 69 CUM; ninguno IV. Sin coincidencia eritromicina/lactobionato en lista MVND noviembre; no prueba de ausencia absoluta de acceso excepcional.",
+      "Metoclopramida IV: 7 expedientes, ampollas 10mg/2mL o infusión 10mg/100mL. Ambas vías preservadas por CUM cuando aplican; no confundir concentración.",
+      "Plasil 19927476 acta06/2014 contraindicación hemorragia digestiva; actual titular distinto, IPP final no verificado. Infusión 20043363 acta15/2013 contraindicación hemorragia; no extrapolar indicación preparación exploración.",
+      "Abastecimiento metoclopramida 10mg/100mL no desabastecido último seguimiento abril 2026, no stock IPS ni aplicable a ampollas."
+    ]
+  }
+}
