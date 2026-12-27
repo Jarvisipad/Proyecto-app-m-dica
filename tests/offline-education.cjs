@@ -31,7 +31,7 @@ const fixture={
   const source=release===0?old:root;
   if(!Object.hasOwn(files,name)||(failAsset&&name==='offline-education.js')){res.writeHead(404).end('missing');return;}
   let body=fs.readFileSync(path.join(source,name));
-  if(release===2&&name==='sw.js')body=Buffer.from(body.toString().replace('70-contexto-ruta','71-fixture'));
+  if(release===2&&name==='sw.js')body=Buffer.from(body.toString().replace('71-inventario-rutas','72-fixture'));
   if(release===2&&name==='index.html')body=Buffer.from(body.toString().replace('<body>','<body data-fixture-release="2">'));
   res.writeHead(200,{'Content-Type':files[name],'Cache-Control':'no-store'}).end(body);
  });
@@ -166,6 +166,17 @@ const fixture={
   assert(hf[matrix[0].indexOf('Secciones cardiovasculares con señales de borrador')].includes('Tratamiento'));
   assert.match(hf[matrix[0].indexOf('Control documental preliminar')],/^Incompleto/);
   assert(matrix.slice(1).every(r=>r[matrix[0].indexOf('Dependencias exclusivamente IPS (registro manual)')]===''));
+  // The specialty inventory must agree with the final catalogue and export, not an early snapshot.
+  const specialtyInventory=await page.evaluate(()=>{
+   const buttons=[...panel28.querySelectorAll('details button')];
+   return {count:buttons.length,summary:panel28.children[2].textContent,
+    rows:[...panel28.querySelectorAll('details')].flatMap(g=>[...g.querySelectorAll('button')].map(b=>[g.querySelector('summary').textContent.split(': ')[0],b.textContent]))};
+  });
+  assert.equal(specialtyInventory.count,94);
+  const expectedInventory=matrix.slice(1).map(r=>JSON.stringify([r[0]+' / '+r[1],r[2]+' — '+r[3]])).sort();
+  assert.deepEqual(specialtyInventory.rows.map(r=>JSON.stringify(r)).sort(),expectedInventory);
+  assert.match(specialtyInventory.summary,/94 entradas:.*0 aprobadas/);
+  assert.equal(matrix.slice(1).find(r=>r[0]==='Urgencias'&&r[1]==='Cardiovascular'&&r[2]==='Dolor torácico')[3],'Estructura vinculada');
   const csvExpected=await page.evaluate(()=>reviewMatrixCsv(reviewMatrixRows(integralRows,clinicalNotes,coverage,cvDrafts)));
   const downloadPromise=page.waitForEvent('download');
   await page.getByRole('button',{name:'Exportar matriz para revisión clínica (CSV)',exact:true}).click();
