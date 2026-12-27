@@ -1,0 +1,1869 @@
+{
+  "fecha_consulta": "2026-12-26 Colombia",
+  "base": "b1b1051bf4466dd0345bfa433a90268935497127",
+  "atc": "C07AG02",
+  "fuente_cum": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+  "metodo": "ATC C07AB07/C07AG02 o principio activo bisoprolol/carvedilol; 559 filas, 33 expedientes. Reconsulta por expediente: 595 filas, 5 combinaciones excluidas (144 filas, 54 CUM). 28 monocomponentes con CUM; 11 expedientes adicionales de listas regulatorias consultados por ID sin filas. CUM no es stock ni pauta autorizada.",
+  "cum_columnas": [
+    "consecutivocum",
+    "cantidadcum",
+    "estadocum",
+    "muestramedica",
+    "descripcioncomercial",
+    "ium_lista"
+  ],
+  "estadisticas": {
+    "expedientes_con_cum": 13,
+    "expedientes_adicionales_sin_cum": 7,
+    "cum_unicos": 181,
+    "inactivos": 97,
+    "activos_nominales": 84,
+    "muestras_activas": 16,
+    "activos_por_concentracion": {
+      "25 mg": 20,
+      "12.5 mg": 19,
+      "6.25 mg": 45
+    }
+  },
+  "productos": [
+    {
+      "expediente": "19969274",
+      "producto": "CARVEDILOL 25 MG TABLETAS RECUBIERTAS",
+      "titular": "LABORATORIOS LA SANTE S.A.",
+      "registrosanitario": "INVIMA 2023M-0006683-R2",
+      "fechaexpedicion": "12/12/2006",
+      "fechavencimiento": null,
+      "estadoregistro": "Vigente",
+      "modalidad": "FABRICAR Y VENDER",
+      "principioactivo": "CARVEDILOL",
+      "cantidad": "25",
+      "unidadmedida": "mg",
+      "viaadministracion": "ORAL",
+      "formafarmaceutica": "TABLETA RECUBIERTA",
+      "unidadreferencia": "TABLETA RECUBIERTA",
+      "estado_listado_octubre": "vigente",
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=99",
+      "registro_coincide": true,
+      "stock_confirmado": false,
+      "inserto_colombia_final_verificado": false,
+      "pauta_aprobada": false,
+      "cum": [
+        [
+          "7",
+          "20",
+          "Inactivo",
+          "No",
+          "CAJA POR 20 TABLETAS EN BLÍSTER (PVC/ACLAR 300/02) / ALUMINIO",
+          null
+        ],
+        [
+          "13",
+          "60",
+          "Activo",
+          "No",
+          "CAJA POR 60 TABLETAS EN FOIL PA 300/02 (PVC/ACLAR) / ALUMINIO.",
+          null
+        ],
+        [
+          "6",
+          "10",
+          "Inactivo",
+          "No",
+          "CAJA POR 10 TABLETAS EN BLÍSTER (PVC/ACLAR 300/02) / ALUMINIO",
+          null
+        ],
+        [
+          "3",
+          "30",
+          "Inactivo",
+          "No",
+          "CAJA POR 30 TABLETAS EN 5 FOIL ALUMINIO/ALUMINIO POR 6 TABLETAS C/U.",
+          null
+        ],
+        [
+          "11",
+          "30",
+          "Activo",
+          "No",
+          "CAJA POR 30 TABLETAS EN FOIL PA 300/02 (PVC/ACLAR) / ALUMINIO POR 6 TABLETAS CADA UNO.",
+          null
+        ],
+        [
+          "10",
+          "30",
+          "Activo",
+          "No",
+          "CAJA POR 30 TABLETAS EN FOIL PA 300/02 (PVC/ACLAR) / ALUMINIO POR 10 TABLETAS CADA UNO.",
+          null
+        ],
+        [
+          "4",
+          "30",
+          "Inactivo",
+          "No",
+          "USO INSTITUCIONAL CAJA X 30SIN DATOTABLETAS RECUBIERTAS EN FOIL ALUMINIO / ALUMINIO Y CAJA PLEGADIZA.",
+          null
+        ],
+        [
+          "1",
+          "30",
+          "Inactivo",
+          "No",
+          "CAJA POR 30 TABLETAS EN 3 FOIL ALUMINIO/ALUMINIO POR 10 TABLETAS C/U.",
+          null
+        ],
+        [
+          "8",
+          "30",
+          "Inactivo",
+          "No",
+          "CAJA POR 30 TABLETAS EN BLÍSTER (PVC/ACLAR 300/02) / ALUMINIO",
+          null
+        ],
+        [
+          "5",
+          "60",
+          "Inactivo",
+          "No",
+          "USO INSTITUCIONAL CAJA X 60SIN DATOTABLETAS RECUBIERTAS EN FOIL ALUMINIO / ALUMINIO Y CAJA PLEGADIZA.",
+          null
+        ],
+        [
+          "9",
+          "60",
+          "Inactivo",
+          "No",
+          "CAJA POR 60 TABLETAS EN BLÍSTER (PVC/ACLAR 300/02) / ALUMINIO",
+          null
+        ],
+        [
+          "2",
+          "10",
+          "Inactivo",
+          "No",
+          "CAJA POR 10 TABLETAS EN FOIL ALUMINIO/ALUMINIO",
+          null
+        ],
+        [
+          "12",
+          "10",
+          "Activo",
+          "No",
+          "CAJA POR 10 TABLETAS EN FOIL PA 300/02 (PVC/ACLAR) / ALUMINIO.",
+          null
+        ]
+      ]
+    },
+    {
+      "expediente": "19972152",
+      "producto": "CARVEDILOL25 MG TABLETAS.",
+      "titular": "GENFAR S.A.",
+      "registrosanitario": "INVIMA 2022M-0006841-R2",
+      "fechaexpedicion": "03/06/2007",
+      "fechavencimiento": null,
+      "estadoregistro": "Vigente",
+      "modalidad": "FABRICAR Y VENDER",
+      "principioactivo": "CARVEDILOL",
+      "cantidad": "25",
+      "unidadmedida": "mg",
+      "viaadministracion": "ORAL",
+      "formafarmaceutica": "TABLETA",
+      "unidadreferencia": "TABLETA",
+      "estado_listado_octubre": "vigente",
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=101",
+      "registro_coincide": true,
+      "stock_confirmado": false,
+      "inserto_colombia_final_verificado": false,
+      "pauta_aprobada": false,
+      "cum": [
+        [
+          "7",
+          "500",
+          "Activo",
+          "No",
+          "CAJA PLEGADIZA POR 500 TABLETAS EN BLISTER PVC-PVDC/ ALUMINIO BLANCO.",
+          null
+        ],
+        [
+          "3",
+          "100",
+          "Activo",
+          "No",
+          "CAJA PLEGADIZA POR 100 TABLETAS ENBLISTER PVC-PVDC/ ALUMINIO BLANCO",
+          null
+        ],
+        [
+          "4",
+          "120",
+          "Activo",
+          "No",
+          "CAJA PLEGADIZA POR 120 TABLETAS EN BLISTER PVC-PVDC/ ALUMINIO BLANCO",
+          null
+        ],
+        [
+          "5",
+          "200",
+          "Activo",
+          "No",
+          "CAJA PLEGADIZA POR 200 TABLETAS EN BLISTER PVC-PVDC/ ALUMINIO BLANCO",
+          null
+        ],
+        [
+          "2",
+          "30",
+          "Activo",
+          "No",
+          "CAJA PLEGADIZA PORSIN DATO30 TABLETAS EN BLISTER PVC-PVDC/ ALUMINIO BLANCO",
+          null
+        ],
+        [
+          "1",
+          "30",
+          "Activo",
+          "No",
+          "CAJA POR 30 TABLETAS EN BLISTER PVC/PVDC /ALUMINIO BLANCOSIN DATOPOR 10 TABLETAS C/U",
+          null
+        ],
+        [
+          "8",
+          "600",
+          "Activo",
+          "No",
+          "CAJA PLEGADIZA POR 600 TABLETAS EN BLISTER PVC-PVDC/ ALUMINIO BLANCO",
+          null
+        ],
+        [
+          "9",
+          "900",
+          "Activo",
+          "No",
+          "CAJA PLEGADIZASIN DATOPOR 900TABLETAS EN BLISTER PVC-PVDC/ ALUMINIO BLANCO",
+          null
+        ],
+        [
+          "6",
+          "300",
+          "Activo",
+          "No",
+          "CAJA PLEGADIZA POR 300 TABLETAS EN BLISTER PVC-PVDC/ ALUMINIO BLANCO",
+          null
+        ]
+      ]
+    },
+    {
+      "expediente": "20005109",
+      "producto": "CARVEDILOL 12.5 MG TABLETAS",
+      "titular": "GENFAR S.A.",
+      "registrosanitario": "INVIMA 2020M-0010492-R1",
+      "fechaexpedicion": "03/01/2010",
+      "fechavencimiento": null,
+      "estadoregistro": "Vigente",
+      "modalidad": "FABRICAR Y VENDER",
+      "principioactivo": "CARVEDILOL",
+      "cantidad": "12.5",
+      "unidadmedida": "mg",
+      "viaadministracion": "ORAL",
+      "formafarmaceutica": "TABLETA",
+      "unidadreferencia": "TABLETA",
+      "estado_listado_octubre": "vigente",
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=139",
+      "registro_coincide": true,
+      "stock_confirmado": false,
+      "inserto_colombia_final_verificado": false,
+      "pauta_aprobada": false,
+      "cum": [
+        [
+          "8",
+          "500",
+          "Activo",
+          "No",
+          "CAJA PLEGADIZA POR 500 TABLETAS EN BLISTER PVC-PVDC/ ALUMINIO BLANCO",
+          null
+        ],
+        [
+          "9",
+          "600",
+          "Activo",
+          "No",
+          "CAJA PLEGADIZA POR 600 TABLETAS EN BLISTER PVC-PVDC/ ALUMINIO BLANCO",
+          null
+        ],
+        [
+          "4",
+          "100",
+          "Activo",
+          "No",
+          "CAJA PLEGADIZA POR 100 TABLETAS ENBLISTER PVC-PVDC/ ALUMINIO BLANCO",
+          null
+        ],
+        [
+          "7",
+          "300",
+          "Activo",
+          "No",
+          "CAJA PLEGADIZA POR 300 TABLETAS EN BLISTER PVC-PVDC/ ALUMINIO BLANCO",
+          null
+        ],
+        [
+          "2",
+          "30",
+          "Activo",
+          "No",
+          "CAJA PLEGADIZA POR 30 TABLETAS BLISTER ALUMINIO/PVC-PVDC BLANCO POR 30 TABLETAS CADA BLISTER",
+          null
+        ],
+        [
+          "3",
+          "30",
+          "Activo",
+          "No",
+          "CAJA PLEGADIZA PORSIN DATO30 TABLETAS EN BLISTER PVC-PVDC/ ALUMINIO BLANCO",
+          null
+        ],
+        [
+          "10",
+          "900",
+          "Activo",
+          "No",
+          "CAJA PLEGADIZASIN DATOPOR 900TABLETAS EN BLISTER PVC-PVDC/ ALUMINIO BLANCO",
+          null
+        ],
+        [
+          "1",
+          "30",
+          "Activo",
+          "No",
+          "CAJA PLEGADIZA POR 30 TABLETAS ENSIN DATOBLISTER ALUMINIO/PVC-PVDC BLANCO POR 10 TABLETAS",
+          null
+        ],
+        [
+          "6",
+          "200",
+          "Activo",
+          "No",
+          "CAJA PLEGADIZA POR 200 TABLETAS EN BLISTER PVC-PVDC/ ALUMINIO BLANCO",
+          null
+        ],
+        [
+          "5",
+          "120",
+          "Activo",
+          "No",
+          "CAJA PLEGADIZA POR 120 TABLETAS EN BLISTER PVC-PVDC/ ALUMINIO BLANCO",
+          null
+        ]
+      ]
+    },
+    {
+      "expediente": "20005748",
+      "producto": "CARVEDILOL 6.25 MG TABLETAS",
+      "titular": "GENFAR S.A.",
+      "registrosanitario": "INVIMA 2019M-0010098-R1",
+      "fechaexpedicion": "10/13/2009",
+      "fechavencimiento": "12/31/3000",
+      "estadoregistro": "Vigente",
+      "modalidad": "FABRICAR Y VENDER",
+      "principioactivo": "CARVEDILOL",
+      "cantidad": "6.25",
+      "unidadmedida": "mg",
+      "viaadministracion": "ORAL",
+      "formafarmaceutica": "TABLETA",
+      "unidadreferencia": "TABLETA",
+      "estado_listado_octubre": "vigente",
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=139",
+      "registro_coincide": true,
+      "stock_confirmado": false,
+      "inserto_colombia_final_verificado": false,
+      "pauta_aprobada": false,
+      "cum": [
+        [
+          "3",
+          "30",
+          "Activo",
+          "No",
+          "CAJA PLEGADIZA PORSIN DATO30 TABLETASSIN DATOEN BLISTER PVC-PVDC/ ALUMINIO BLANCO",
+          null
+        ],
+        [
+          "1",
+          "30",
+          "Activo",
+          "No",
+          "CAJA PLEGADIZA POR 30 TABLETAS EN BLISTER PVC-PVDC/ ALUMINIO BLANCO POR 10 TABLETAS",
+          null
+        ],
+        [
+          "10",
+          "900",
+          "Activo",
+          "No",
+          "CAJA PLEGADIZA POR 900 TABLETAS EN BLISTER PVC-PVDC/ ALUMINIO BLANCO",
+          null
+        ],
+        [
+          "6",
+          "200",
+          "Activo",
+          "No",
+          "CAJA PLEGADIZA POR 200 TABLETAS EN BLISTER PVC-PVDC/ ALUMINIO BLANCO",
+          null
+        ],
+        [
+          "5",
+          "120",
+          "Activo",
+          "No",
+          "CAJA PLEGADIZA POR 120 TABLETAS EN BLISTER PVC-PVDC/ ALUMINIO BLANCO",
+          null
+        ],
+        [
+          "2",
+          "30",
+          "Activo",
+          "No",
+          "CAJA POR 30 TABLETAS ENSIN DATOBLISTER PVC-PVDC/ ALUMINIO BLANCO POR 30 TABLETAS C/U.",
+          null
+        ],
+        [
+          "9",
+          "600",
+          "Activo",
+          "No",
+          "CAJA PLEGADIZA POR 600 TABLETAS EN BLISTER PVC-PVDC/ ALUMINIO BLANCO",
+          null
+        ],
+        [
+          "8",
+          "500",
+          "Activo",
+          "No",
+          "CAJA PLEGADIZA POR 500 TABLETAS EN BLISTER PVC-PVDC/ ALUMINIO BLANCO",
+          null
+        ],
+        [
+          "4",
+          "100",
+          "Activo",
+          "No",
+          "CAJA PLEGADIZA POR 100 TABLETAS ENBLISTER PVC-PVDC/ ALUMINIO BLANCO",
+          null
+        ],
+        [
+          "7",
+          "300",
+          "Activo",
+          "No",
+          "CAJA PLEGADIZA POR 300 TABLETAS EN BLISTER PVC-PVDC/ ALUMINIO BLANCO",
+          null
+        ]
+      ]
+    },
+    {
+      "expediente": "20086955",
+      "producto": "CARVEDILOL 6.25 MG TABLETAS RECUBIERTAS",
+      "titular": "LABORATORIOS LA SANTÉ S.A.",
+      "registrosanitario": "INVIMA 2021M-0016568-R1",
+      "fechaexpedicion": "11/17/2015",
+      "fechavencimiento": null,
+      "estadoregistro": "Vigente",
+      "modalidad": "FABRICAR Y VENDER",
+      "principioactivo": "CARVEDILOL",
+      "cantidad": "6.25",
+      "unidadmedida": "mg",
+      "viaadministracion": "ORAL",
+      "formafarmaceutica": "TABLETA RECUBIERTA",
+      "unidadreferencia": "TABLETA RECUBIERTA",
+      "estado_listado_octubre": "vigente",
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=220",
+      "registro_coincide": true,
+      "stock_confirmado": false,
+      "inserto_colombia_final_verificado": false,
+      "pauta_aprobada": false,
+      "cum": [
+        [
+          "1",
+          "10",
+          "Activo",
+          "No",
+          "CAJA DE CARTÓN CARTULINA MAULE C-16 REVERSO BLANCO POR 10 TABLETAS RECUBIERTAS EN BLÍSTER TRIFLEX II (PP/AL/PVC/PVDC) / ALUMINIO.",
+          null
+        ],
+        [
+          "3",
+          "30",
+          "Activo",
+          "No",
+          "CAJA DE CARTÓN CARTULINA MAULE C-16 REVERSO BLANCO POR 30 TABLETAS RECUBIERTAS EN BLÍSTER TRIFLEX II (PP/AL/PVC/PVDC) / ALUMINIO.",
+          null
+        ],
+        [
+          "6",
+          "60",
+          "Activo",
+          "No",
+          "USO INSTITUCIONAL: CAJA POR 60 TABLETAS RECUBIERTAS EN BLÍSTER TRIFLEX II (PP/AL/PVC/PVDC) / ALUMINIO.",
+          null
+        ],
+        [
+          "2",
+          "20",
+          "Activo",
+          "No",
+          "CAJA DE CARTÓN CARTULINA MAULE C-16 REVERSO BLANCO POR 20 TABLETAS RECUBIERTAS EN BLÍSTER TRIFLEX II (PP/AL/PVC/PVDC) / ALUMINIO.",
+          null
+        ],
+        [
+          "5",
+          "30",
+          "Activo",
+          "No",
+          "USO INSTITUCIONAL: CAJA POR 30 TABLETAS RECUBIERTAS EN BLÍSTER TRIFLEX II (PP/AL/PVC/PVDC) / ALUMINIO.",
+          null
+        ],
+        [
+          "4",
+          "60",
+          "Activo",
+          "No",
+          "CAJA DE CARTÓN CARTULINA MAULE C-16 REVERSO BLANCO POR 60 TABLETAS RECUBIERTAS EN BLÍSTER TRIFLEX II (PP/AL/PVC/PVDC) / ALUMINIO.",
+          null
+        ]
+      ]
+    },
+    {
+      "expediente": "20099612",
+      "producto": "CARVEDILOL 6.25 MG",
+      "titular": "TECNOQUIMICAS S.A.",
+      "registrosanitario": "INVIMA 2022M-0016781-R1",
+      "fechaexpedicion": "02/02/2016",
+      "fechavencimiento": null,
+      "estadoregistro": "Vigente",
+      "modalidad": "FABRICAR Y VENDER",
+      "principioactivo": "CARVEDILOL",
+      "cantidad": "6.25",
+      "unidadmedida": "mg",
+      "viaadministracion": "ORAL",
+      "formafarmaceutica": "TABLETA",
+      "unidadreferencia": "TABLETA",
+      "estado_listado_octubre": "vigente",
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=234",
+      "registro_coincide": true,
+      "stock_confirmado": false,
+      "inserto_colombia_final_verificado": false,
+      "pauta_aprobada": false,
+      "cum": [
+        [
+          "18",
+          "15",
+          "Inactivo",
+          "Si",
+          "MUESTRA MEDICA: CAJA POR 15 TABLETAS EN BLISTER ALU/ALU POR 5 TABLETAS CADA UNO",
+          null
+        ],
+        [
+          "9",
+          "14",
+          "Activo",
+          "No",
+          "CAJA POR 14 TABLETAS EN BLISTER ALU/ALU POR 7 TABLETAS CADA UNO",
+          null
+        ],
+        [
+          "29",
+          "60",
+          "Activo",
+          "No",
+          "CAJA POR 60 TABLETAS EN BLISTER ALU/ALU POR 30 TABLETAS CADA UNO",
+          null
+        ],
+        [
+          "8",
+          "7",
+          "Activo",
+          "No",
+          "CAJA POR 7 TABLETAS EN BLISTER ALU/ALU POR 7 TABLETAS CADA UNO",
+          null
+        ],
+        [
+          "13",
+          "60",
+          "Activo",
+          "No",
+          "CAJA POR 60 TABLETAS EN BLISTER ALU/ALU POR 10 TABLETAS CADA UNO",
+          null
+        ],
+        [
+          "3",
+          "15",
+          "Inactivo",
+          "No",
+          "CAJA POR 15 TABLETAS EN BLISTER ALU/ALU POR 5 TABLETAS CADA UNO",
+          null
+        ],
+        [
+          "2",
+          "10",
+          "Activo",
+          "No",
+          "CAJA POR 10 TABLETAS EN BLISTER ALU/ALU POR 5 TABLETAS CADA UNO",
+          null
+        ],
+        [
+          "22",
+          "28",
+          "Activo",
+          "Si",
+          "MUESTRA MEDICA: CAJA POR 28 TABLETAS EN BLISTER ALU/ALU POR 7 TABLETAS CADA UNO",
+          null
+        ],
+        [
+          "35",
+          "30",
+          "Activo",
+          "Si",
+          "MUESTRA MÉDICA: CAJA POR 30 TABLETAS EN BLÍSTER ALU/ALU POR 15 TABLETAS CADA UNO.",
+          null
+        ],
+        [
+          "27",
+          "300",
+          "Activo",
+          "No",
+          "CAJA POR 300 TABLETAS EN BLISTER ALU/ALU POR 10 TABLETAS CADA UNO",
+          null
+        ],
+        [
+          "14",
+          "90",
+          "Activo",
+          "No",
+          "CAJA POR 90 TABLETAS EN BLISTER ALU/ALU POR 10 TABLETAS CADA UNO",
+          null
+        ],
+        [
+          "33",
+          "30",
+          "Activo",
+          "No",
+          "CAJA PLEGADIZA POR 30 TABLETAS EN BLÍSTER ALU/ALU. CADA BLÍSTER CONTIENE 15 TABLETAS.",
+          null
+        ],
+        [
+          "1",
+          "5",
+          "Activo",
+          "No",
+          "CAJA POR 5 TABLETAS EN BLISTER ALU/ALU POR 5 TABLETAS CADA UNO",
+          null
+        ],
+        [
+          "7",
+          "100",
+          "Activo",
+          "No",
+          "CAJA POR 100 TABLETAS EN BLISTER ALU/ALU POR 5 TABLETAS CADA UNO",
+          null
+        ],
+        [
+          "25",
+          "20",
+          "Activo",
+          "No",
+          "CAJA POR 20 TABLETAS EN BLISTER ALU/ALU POR 10 TABLETAS CADA UNO",
+          null
+        ],
+        [
+          "10",
+          "28",
+          "Activo",
+          "No",
+          "CAJA POR 28 TABLETAS EN BLISTER ALU/ALU POR 7 TABLETAS CADA UNO",
+          null
+        ],
+        [
+          "16",
+          "5",
+          "Activo",
+          "Si",
+          "MUESTRA MEDICA: CAJA POR 5 TABLETAS EN BLISTER ALU/ALU POR 5 TABLETAS CADA UNO",
+          null
+        ],
+        [
+          "24",
+          "30",
+          "Inactivo",
+          "Si",
+          "MUESTRA MEDICA: CAJA POR 30 TABLETAS EN BLISTER ALU/ALU POR 10 TABLETAS CADA UNO",
+          null
+        ],
+        [
+          "26",
+          "200",
+          "Activo",
+          "No",
+          "CAJA POR 200TABLETAS EN BLISTER ALU/ALU POR 10 TABLETAS CADA UNO",
+          null
+        ],
+        [
+          "20",
+          "7",
+          "Activo",
+          "Si",
+          "MUESTRA MEDICA: CAJA POR 7 TABLETAS EN BLISTER ALU/ALU POR 7 TABLETAS CADA UNO",
+          null
+        ],
+        [
+          "28",
+          "30",
+          "Inactivo",
+          "No",
+          "CAJA POR 30 TABLETAS EN BLISTER ALU/ALU POR 30 TABLETAS CADA UNO",
+          null
+        ],
+        [
+          "21",
+          "14",
+          "Activo",
+          "Si",
+          "MUESTRA MEDICA: CAJA POR 14 TABLETAS EN BLISTER ALU/ALU POR 7 TABLETAS CADA UNO",
+          null
+        ],
+        [
+          "34",
+          "15",
+          "Activo",
+          "Si",
+          "MUESTRA MÉDICA: CAJA PLEGADIZA POR 15 TABLETAS EN BLÍSTER ALU/ALU.",
+          null
+        ],
+        [
+          "4",
+          "30",
+          "Inactivo",
+          "No",
+          "CAJA POR 30 TABLETAS EN BLISTER ALU/ALU POR 5 TABLETAS CADA UNO",
+          null
+        ],
+        [
+          "32",
+          "50",
+          "Activo",
+          "No",
+          "CAJA PLEGADIZA POR 50 TABLETAS EN BLÍSTER ALU/ALU. CADA BLÍSTER CONTIENE 10 TABLETAS.",
+          null
+        ],
+        [
+          "11",
+          "10",
+          "Activo",
+          "No",
+          "CAJA POR 10 TABLETAS EN BLISTER ALU/ALU POR 10 TABLETAS CADA UNO",
+          null
+        ],
+        [
+          "19",
+          "30",
+          "Inactivo",
+          "Si",
+          "MUESTRA MEDICA: CAJA POR 30 TABLETAS EN BLISTER ALU/ALU POR 5 TABLETAS CADA UNO",
+          null
+        ],
+        [
+          "15",
+          "100",
+          "Activo",
+          "No",
+          "CAJA POR 100 TABLETAS EN BLISTER ALU/ALU POR 10 TABLETAS CADA UNO",
+          null
+        ],
+        [
+          "31",
+          "300",
+          "Activo",
+          "No",
+          "CAJA POR 300 TABLETAS EN BLISTER ALU/ALU POR 30 TABLETAS CADA UNO",
+          null
+        ],
+        [
+          "23",
+          "10",
+          "Activo",
+          "Si",
+          "MUESTRA MEDICA: CAJA POR 10 TABLETAS EN BLISTER ALU/ALU POR 10 TABLETAS CADA UNO",
+          null
+        ],
+        [
+          "5",
+          "60",
+          "Activo",
+          "No",
+          "CAJA POR 60 TABLETAS EN BLISTER ALU/ALU POR 5 TABLETAS CADA UNO",
+          null
+        ],
+        [
+          "12",
+          "30",
+          "Inactivo",
+          "No",
+          "CAJA POR 30 TABLETAS EN BLISTER ALU/ALU POR 10 TABLETAS CADA UNO",
+          null
+        ],
+        [
+          "30",
+          "90",
+          "Activo",
+          "No",
+          "CAJA POR 90 TABLETAS EN BLISTER ALU/ALU POR 30 TABLETAS CADA UNO",
+          null
+        ],
+        [
+          "17",
+          "10",
+          "Activo",
+          "Si",
+          "MUESTRA MEDICA: CAJA POR 10 TABLETAS EN BLISTER ALU/ALU POR 5 TABLETAS CADA UNO",
+          null
+        ],
+        [
+          "6",
+          "90",
+          "Activo",
+          "No",
+          "CAJA POR 90 TABLETAS EN BLISTER ALU/ALU POR 5 TABLETAS CADA UNO",
+          null
+        ]
+      ]
+    },
+    {
+      "expediente": "20099616",
+      "producto": "CARVEDILOL 12.5 MG",
+      "titular": "LABORATORIOS MK S.A.S.",
+      "registrosanitario": "INVIMA 2023M-0016913-R1",
+      "fechaexpedicion": "03/11/2016",
+      "fechavencimiento": null,
+      "estadoregistro": "Vigente",
+      "modalidad": "FABRICAR Y VENDER",
+      "principioactivo": "CARVEDILOL",
+      "cantidad": "12.5",
+      "unidadmedida": "mg",
+      "viaadministracion": "ORAL",
+      "formafarmaceutica": "TABLETA",
+      "unidadreferencia": "TABLETA",
+      "estado_listado_octubre": "vigente",
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=234",
+      "registro_coincide": true,
+      "stock_confirmado": false,
+      "inserto_colombia_final_verificado": false,
+      "pauta_aprobada": false,
+      "cum": [
+        [
+          "10",
+          "28",
+          "Inactivo",
+          "No",
+          "CAJA POR 28 TABLETAS EN BLISTER ALU/ALU POR 7 TABLETAS CADA UNO.",
+          null
+        ],
+        [
+          "40",
+          "30",
+          "Activo",
+          "Si",
+          "MUESTRA MEDICA: CAJA X 30 TABLETAS EN BLÍSTER ALU/ALU. CADA BLÍSTER CONTIENE 15 TABLETAS",
+          null
+        ],
+        [
+          "15",
+          "100",
+          "Inactivo",
+          "No",
+          "CAJA POR 100 TABLETAS EN BLISTER ALU/ALU POR 10 TABLETAS CADA UNO.",
+          null
+        ],
+        [
+          "13",
+          "60",
+          "Inactivo",
+          "No",
+          "CAJA POR 60 TABLETAS EN BLISTER ALU/ALU POR 10 TABLETAS CADA UNO.",
+          null
+        ],
+        [
+          "11",
+          "10",
+          "Inactivo",
+          "No",
+          "CAJA POR 10 TABLETAS EN BLISTER ALU/ALU POR 10 TABLETAS.",
+          null
+        ],
+        [
+          "7",
+          "100",
+          "Inactivo",
+          "No",
+          "CAJA POR 100 TABLETAS EN BLISTER ALU/ALU POR 5 TABLETAS CADA UNO.",
+          null
+        ],
+        [
+          "12",
+          "30",
+          "Inactivo",
+          "No",
+          "CAJA POR 30 TABLETAS EN BLISTER ALU/ALU POR 10 TABLETAS CADA UNO.",
+          null
+        ],
+        [
+          "36",
+          "300",
+          "Inactivo",
+          "No",
+          "USO INSTITUCIONAL: CAJA POR 300 TABLETAS EN BLISTER ALU/ALU POR 30 TABLETAS CADA UNO.",
+          null
+        ],
+        [
+          "38",
+          "30",
+          "Activo",
+          "No",
+          "CAJA PLEGADIZA POR 30 TABLETAS EN BLÍSTER ALU/ALU. CADA BLÍSTER CONTIENE 15 TABLETAS",
+          null
+        ],
+        [
+          "34",
+          "60",
+          "Inactivo",
+          "No",
+          "USO INSTITUCIONAL: CAJA POR 60 TABLETAS EN BLISTER ALU/ALU POR 30 TABLETAS CADA UNO.",
+          null
+        ],
+        [
+          "18",
+          "15",
+          "Inactivo",
+          "Si",
+          "MUESTRA MÉDICA: CAJA POR 15 TABLETAS EN BLISTER ALU/ALU POR 5 TABLETAS CADA UNO.",
+          null
+        ],
+        [
+          "17",
+          "10",
+          "Inactivo",
+          "Si",
+          "MUESTRA MÉDICA: CAJA POR 10 TABLETAS EN BLISTER ALU/ALU POR 5 TABLETAS CADA UNO.",
+          null
+        ],
+        [
+          "29",
+          "90",
+          "Inactivo",
+          "No",
+          "USO INSTITUCIONAL: CAJA POR 90 TABLETAS EN BLISTER ALU/ALU POR 10 TABLETAS CADA UNO.",
+          null
+        ],
+        [
+          "2",
+          "10",
+          "Inactivo",
+          "No",
+          "CAJA POR 10 TABLETAS EN BLISTER ALU/ALU POR 5 TABLETAS CADA UNO.",
+          null
+        ],
+        [
+          "26",
+          "20",
+          "Inactivo",
+          "No",
+          "USO INSTITUCIONAL: CAJA POR 20 TABLETAS EN BLISTER ALU/ALU POR 10 TABLETAS CADA UNO.",
+          null
+        ],
+        [
+          "37",
+          "50",
+          "Inactivo",
+          "No",
+          "CAJA PLEGADIZA POR 50 TABLETAS EN BLÍSTER ALU/ALU. CADA BLÍSTER CONTIENE 10 TABLETAS.",
+          null
+        ],
+        [
+          "14",
+          "90",
+          "Inactivo",
+          "No",
+          "CAJA POR 90 TABLETAS EN BLISTER ALU/ALU POR 10 TABLETAS CADA UNO.",
+          null
+        ],
+        [
+          "39",
+          "15",
+          "Activo",
+          "Si",
+          "MUESTRA MÉDICA: CAJA PLEGADIZA POR 15 TABLETAS EN BLÍSTER ALU/ALU.",
+          null
+        ],
+        [
+          "5",
+          "60",
+          "Inactivo",
+          "No",
+          "CAJA POR 60 TABLETAS EN BLISTER ALU/ALU POR 5 TABLETAS CADA UNO.",
+          null
+        ],
+        [
+          "3",
+          "15",
+          "Inactivo",
+          "No",
+          "CAJA POR 15 TABLETAS EN BLISTER ALU/ALU POR 5 TABLETAS CADA UNO.",
+          null
+        ],
+        [
+          "1",
+          "5",
+          "Inactivo",
+          "No",
+          "CAJA POR 5 TABLETAS EN BLISTER ALU/ALU (LAMINADO COLDFORM OPA/ALU/PVC + ALUMINIO HAPA) POR 5 TABLETAS.",
+          null
+        ],
+        [
+          "6",
+          "90",
+          "Inactivo",
+          "No",
+          "CAJA POR 90 TABLETAS EN BLISTER ALU/ALU POR 5 TABLETAS CADA UNO.",
+          null
+        ],
+        [
+          "31",
+          "200",
+          "Inactivo",
+          "No",
+          "USO INSTITUCIONAL: CAJA POR 200 TABLETAS EN BLISTER ALU/ALU POR 10 TABLETAS CADA UNO.",
+          null
+        ],
+        [
+          "27",
+          "30",
+          "Inactivo",
+          "No",
+          "USO INSTITUCIONAL: CAJA POR 30 TABLETAS EN BLISTER ALU/ALU POR 10 TABLETAS CADA UNO.",
+          null
+        ],
+        [
+          "32",
+          "300",
+          "Inactivo",
+          "No",
+          "USO INSTITUCIONAL: CAJA POR 300 TABLETAS EN BLISTER ALU/ALU POR 10 TABLETAS CADA UNO.",
+          null
+        ],
+        [
+          "4",
+          "30",
+          "Inactivo",
+          "No",
+          "CAJA POR 30 TABLETAS EN BLISTER ALU/ALU POR 5 TABLETAS CADA UNO.",
+          null
+        ],
+        [
+          "8",
+          "7",
+          "Inactivo",
+          "No",
+          "CAJA POR 7 TABLETAS EN BLISTER ALU/ALU POR 7 TABLETAS.",
+          null
+        ],
+        [
+          "33",
+          "30",
+          "Inactivo",
+          "No",
+          "USO INSTITUCIONAL: CAJA POR 30 TABLETAS EN BLISTER ALU/ALU POR 30 TABLETAS CADA UNO.",
+          null
+        ],
+        [
+          "25",
+          "10",
+          "Inactivo",
+          "No",
+          "USO INSTITUCIONAL: CAJA POR 10 TABLETAS EN BLISTER ALU/ALU POR 10 TABLETAS .",
+          null
+        ],
+        [
+          "23",
+          "10",
+          "Inactivo",
+          "Si",
+          "MUESTRA MÉDICA: CAJA POR 10 TABLETAS EN BLISTER ALU/ALU POR 10 TABLETAS.",
+          null
+        ],
+        [
+          "35",
+          "90",
+          "Inactivo",
+          "No",
+          "USO INSTITUCIONAL: CAJA POR 90 TABLETAS EN BLISTER ALU/ALU POR 30 TABLETAS CADA UNO.",
+          null
+        ],
+        [
+          "20",
+          "7",
+          "Inactivo",
+          "Si",
+          "MUESTRA MÉDICA: CAJA POR 7 TABLETAS EN BLISTER ALU/ALU POR 7 TABLETAS.",
+          null
+        ],
+        [
+          "16",
+          "5",
+          "Inactivo",
+          "Si",
+          "MUESTRA MÉDICA: CAJA POR 5 TABLETAS EN BLISTER ALU/ALU POR 5 TABLETAS.",
+          null
+        ],
+        [
+          "30",
+          "100",
+          "Inactivo",
+          "No",
+          "USO INSTITUCIONAL: CAJA POR 100 TABLETAS EN BLISTER ALU/ALU POR 10 TABLETAS CADA UNO.",
+          null
+        ],
+        [
+          "28",
+          "60",
+          "Inactivo",
+          "No",
+          "USO INSTITUCIONAL: CAJA POR 60 TABLETAS EN BLISTER ALU/ALU POR 10 TABLETAS CADA UNO.",
+          null
+        ],
+        [
+          "19",
+          "30",
+          "Inactivo",
+          "Si",
+          "MUESTRA MÉDICA: CAJA POR 30 TABLETAS EN BLISTER ALU/ALU POR 5 TABLETAS CADA UNO.",
+          null
+        ],
+        [
+          "21",
+          "14",
+          "Inactivo",
+          "Si",
+          "MUESTRA MÉDICA: CAJA POR 14 TABLETAS EN BLISTER ALU/ALU POR 7 TABLETAS CADA UNO.",
+          null
+        ],
+        [
+          "24",
+          "30",
+          "Inactivo",
+          "Si",
+          "MUESTRA MÉDICA: CAJA POR 30 TABLETAS EN BLISTER ALU/ALU POR 10 TABLETAS CADA UNO.",
+          null
+        ],
+        [
+          "9",
+          "14",
+          "Inactivo",
+          "No",
+          "CAJA POR 14 TABLETAS EN BLISTER ALU/ALU POR 7 TABLETAS CADA UNO.",
+          null
+        ],
+        [
+          "22",
+          "28",
+          "Inactivo",
+          "Si",
+          "MUESTRA MÉDICA: CAJA POR 28 TABLETAS EN BLISTER ALU/ALU POR 7 TABLETAS CADA UNO.",
+          null
+        ]
+      ]
+    },
+    {
+      "expediente": "20105963",
+      "producto": "CARVEDILOL 25 MG",
+      "titular": "LABORATORIOS MK S.A.S.",
+      "registrosanitario": "INVIMA 2017M-0017723",
+      "fechaexpedicion": "06/02/2017",
+      "fechavencimiento": "01/01/3000",
+      "estadoregistro": "Vigente",
+      "modalidad": "FABRICAR Y VENDER",
+      "principioactivo": "CARVEDILOL",
+      "cantidad": "25",
+      "unidadmedida": "mg",
+      "viaadministracion": "ORAL",
+      "formafarmaceutica": "TABLETA",
+      "unidadreferencia": "TABLETA",
+      "estado_listado_octubre": "vigente",
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=242",
+      "registro_coincide": true,
+      "stock_confirmado": false,
+      "inserto_colombia_final_verificado": false,
+      "pauta_aprobada": false,
+      "cum": [
+        [
+          "28",
+          "10",
+          "Inactivo",
+          "Si",
+          "MUESTRA MÉDICA: CAJA PLEGADIZA POR 10 TABLETAS EN BLÍSTER ALU/ALU POR 10 TABLETAS CADA UNO.",
+          null
+        ],
+        [
+          "1",
+          "5",
+          "Inactivo",
+          "No",
+          "CAJA PLEGADIZA POR 5 TABLETAS EN BLÍSTER ALU/ALU POR 5 TABLETAS CADA UNO.",
+          null
+        ],
+        [
+          "6",
+          "60",
+          "Inactivo",
+          "No",
+          "CAJA PLEGADIZA POR 60 TABLETAS EN BLÍSTER ALU/ALU POR 5 TABLETAS CADA UNO.",
+          null
+        ],
+        [
+          "12",
+          "28",
+          "Inactivo",
+          "No",
+          "CAJA PLEGADIZA POR 28 TABLETAS EN BLÍSTER ALU/ALU POR 7 TABLETAS CADA UNO.",
+          null
+        ],
+        [
+          "44",
+          "30",
+          "Activo",
+          "No",
+          "CAJA PLEGADIZA POR 30 TABLETAS EN BLÍSTER ALU/ALU POR 15 TABLETAS CADA UNO",
+          null
+        ],
+        [
+          "38",
+          "300",
+          "Inactivo",
+          "No",
+          "INSTITUCIONAL: CAJA PLEGADIZA POR 300 TABLETAS EN BLÍSTER ALU/ALU POR 10 TABLETAS CADA UNO.",
+          null
+        ],
+        [
+          "18",
+          "100",
+          "Inactivo",
+          "No",
+          "CAJA PLEGADIZA POR 100 TABLETAS EN BLÍSTER ALU/ALU POR 10 TABLETAS CADA UNO.",
+          null
+        ],
+        [
+          "22",
+          "20",
+          "Inactivo",
+          "Si",
+          "MUESTRA MÉDICA:CAJA PLEGADIZA POR 20 TABLETAS EN BLÍSTER ALU/ALU POR 5 TABLETAS CADA UNO.",
+          null
+        ],
+        [
+          "15",
+          "30",
+          "Inactivo",
+          "No",
+          "CAJA PLEGADIZA POR 30 TABLETAS EN BLÍSTER ALU/ALU POR 10 TABLETAS CADA UNO.",
+          null
+        ],
+        [
+          "21",
+          "15",
+          "Inactivo",
+          "Si",
+          "MUESTRA MÉDICA:CAJA PLEGADIZA POR 15 TABLETAS EN BLÍSTER ALU/ALU POR 5 TABLETAS CADA UNO.",
+          null
+        ],
+        [
+          "37",
+          "200",
+          "Inactivo",
+          "No",
+          "INSTITUCIONAL: CAJA PLEGADIZA POR 200 TABLETAS EN BLÍSTER ALU/ALU POR 10 TABLETAS CADA UNO.",
+          null
+        ],
+        [
+          "5",
+          "30",
+          "Inactivo",
+          "No",
+          "CAJA PLEGADIZA POR 30 TABLETAS EN BLÍSTER ALU/ALU POR 5 TABLETAS CADA UNO.",
+          null
+        ],
+        [
+          "16",
+          "60",
+          "Inactivo",
+          "No",
+          "CAJA PLEGADIZA POR 60 TABLETAS EN BLÍSTER ALU/ALU POR 10 TABLETAS CADA UNO.",
+          null
+        ],
+        [
+          "13",
+          "10",
+          "Inactivo",
+          "No",
+          "CAJA PLEGADIZA POR 10 TABLETAS EN BLÍSTER ALU/ALU POR 10 TABLETAS CADA UNO.",
+          null
+        ],
+        [
+          "19",
+          "5",
+          "Inactivo",
+          "Si",
+          "MUESTRA MÉDICA:CAJA PLEGADIZA POR 5 TABLETAS EN BLÍSTER ALU/ALU POR 5 TABLETAS CADA UNO.",
+          null
+        ],
+        [
+          "43",
+          "200",
+          "Inactivo",
+          "No",
+          "CAJA PLEGADIZA POR 200 TABLETAS EN BLÍSTER ALU/ALU POR 30 TABLETAS CADA",
+          null
+        ],
+        [
+          "14",
+          "20",
+          "Inactivo",
+          "No",
+          "CAJA PLEGADIZA POR 20 TABLETAS EN BLÍSTER ALU/ALU POR 10 TABLETAS CADA UNO.",
+          null
+        ],
+        [
+          "45",
+          "15",
+          "Activo",
+          "Si",
+          "MUESTRA MÉDICA: CAJA PLEGADIZA POR 15 TABLETAS EN BLÍSTER ALU/ALU POR 15 TABLETAS CADA UNO",
+          null
+        ],
+        [
+          "29",
+          "20",
+          "Inactivo",
+          "Si",
+          "MUESTRA MÉDICA: CAJA PLEGADIZA POR 20 TABLETAS EN BLÍSTER ALU/ALU POR 10 TABLETAS CADA UNO.",
+          null
+        ],
+        [
+          "41",
+          "90",
+          "Inactivo",
+          "No",
+          "INSTITUCIONAL: CAJA PLEGADIZA POR 90 TABLETAS EN BLÍSTER ALU/ALU POR 30 TABLETAS CADA UNO.",
+          null
+        ],
+        [
+          "32",
+          "20",
+          "Inactivo",
+          "No",
+          "INSTITUCIONAL: CAJA PLEGADIZA POR 20 TABLETAS EN BLÍSTER ALU/ALU POR 10 TABLETAS CADA UNO.",
+          null
+        ],
+        [
+          "34",
+          "60",
+          "Inactivo",
+          "No",
+          "INSTITUCIONAL: CAJA PLEGADIZA POR 60 TABLETAS EN BLÍSTER ALU/ALU POR 10 TABLETAS CADA UNO.",
+          null
+        ],
+        [
+          "20",
+          "10",
+          "Inactivo",
+          "Si",
+          "MUESTRA MÉDICA:CAJA PLEGADIZA POR 10 TABLETAS EN BLÍSTER ALU/ALU POR 5 TABLETAS CADA UNO.",
+          null
+        ],
+        [
+          "47",
+          "30",
+          "Activo",
+          "Si",
+          "MUESTRA MÉDICA: CAJA PLEGADIZA POR 30 TABLETAS EN BLÍSTER ALU/ALU POR 15 TABLETAS CADA UNO",
+          null
+        ],
+        [
+          "3",
+          "15",
+          "Inactivo",
+          "No",
+          "CAJA PLEGADIZA POR 15 TABLETAS EN BLÍSTER ALU/ALU POR 5 TABLETAS CADA UNO.",
+          null
+        ],
+        [
+          "30",
+          "30",
+          "Inactivo",
+          "Si",
+          "MUESTRA MÉDICA: CAJA PLEGADIZA POR 30 TABLETAS EN BLÍSTER ALU/ALU POR 10 TABLETAS CADA UNO.",
+          null
+        ],
+        [
+          "27",
+          "28",
+          "Inactivo",
+          "Si",
+          "MUESTRA MÉDICA: CAJA PLEGADIZA POR 28 TABLETAS EN BLÍSTER ALU/ALU POR 7 TABLETAS CADA UNO.",
+          null
+        ],
+        [
+          "8",
+          "100",
+          "Inactivo",
+          "No",
+          "CAJA PLEGADIZA POR 100 TABLETAS EN BLÍSTER ALU/ALU POR 5 TABLETAS CADA UNO.",
+          null
+        ],
+        [
+          "7",
+          "90",
+          "Inactivo",
+          "No",
+          "CAJA PLEGADIZA POR 90 TABLETAS EN BLÍSTER ALU/ALU POR 5 TABLETAS CADA UNO.",
+          null
+        ],
+        [
+          "36",
+          "100",
+          "Inactivo",
+          "No",
+          "INSTITUCIONAL: CAJA PLEGADIZA POR 100 TABLETAS EN BLÍSTER ALU/ALU POR 10 TABLETAS CADA UNO.",
+          null
+        ],
+        [
+          "42",
+          "300",
+          "Inactivo",
+          "No",
+          "INSTITUCIONAL: CAJA PLEGADIZA POR 300 TABLETAS EN BLÍSTER ALU/ALU POR 30 TABLETAS CADA UNO.",
+          null
+        ],
+        [
+          "33",
+          "30",
+          "Inactivo",
+          "No",
+          "INSTITUCIONAL: CAJA PLEGADIZA POR 30 TABLETAS EN BLÍSTER ALU/ALU POR 10 TABLETAS CADA UNO.",
+          null
+        ],
+        [
+          "31",
+          "10",
+          "Inactivo",
+          "No",
+          "INSTITUCIONAL: CAJA PLEGADIZA POR 10 TABLETAS EN BLÍSTER ALU/ALU POR 10 TABLETAS CADA UNO.",
+          null
+        ],
+        [
+          "23",
+          "30",
+          "Inactivo",
+          "Si",
+          "MUESTRA MÉDICA:CAJA PLEGADIZA POR 30 TABLETAS EN BLÍSTER ALU/ALU POR 5 TABLETAS CADA UNO.",
+          null
+        ],
+        [
+          "10",
+          "14",
+          "Inactivo",
+          "No",
+          "CAJA PLEGADIZA POR 14 TABLETAS EN BLÍSTER ALU/ALU POR 7 TABLETAS CADA UNO.",
+          null
+        ],
+        [
+          "26",
+          "21",
+          "Inactivo",
+          "Si",
+          "MUESTRA MÉDICA: CAJA PLEGADIZA POR 21 TABLETAS EN BLÍSTER ALU/ALU POR 7 TABLETAS CADA UNO.",
+          null
+        ],
+        [
+          "35",
+          "90",
+          "Inactivo",
+          "No",
+          "INSTITUCIONAL: CAJA PLEGADIZA POR 90 TABLETAS EN BLÍSTER ALU/ALU POR 10 TABLETAS CADA UNO.",
+          null
+        ],
+        [
+          "46",
+          "30",
+          "Inactivo",
+          "No",
+          "CAJA PLEGADIZA POR 30 TABLETAS EN BLÍSTER ALU/ALU POR 30 TABLETAS C/U.",
+          null
+        ],
+        [
+          "25",
+          "14",
+          "Inactivo",
+          "Si",
+          "MUESTRA MÉDICA: CAJA PLEGADIZA POR 14 TABLETAS EN BLÍSTER ALU/ALU POR 7 TABLETAS CADA UNO.",
+          null
+        ],
+        [
+          "2",
+          "10",
+          "Inactivo",
+          "No",
+          "CAJA PLEGADIZA POR 10 TABLETAS EN BLÍSTER ALU/ALU POR 5 TABLETAS CADA UNO.",
+          null
+        ],
+        [
+          "24",
+          "7",
+          "Inactivo",
+          "Si",
+          "MUESTRA MÉDICA: CAJA PLEGADIZA POR 7 TABLETAS EN BLÍSTER ALU/ALU POR 7 TABLETAS CADA UNO.",
+          null
+        ],
+        [
+          "40",
+          "60",
+          "Inactivo",
+          "No",
+          "INSTITUCIONAL: CAJA PLEGADIZA POR 60 TABLETAS EN BLÍSTER ALU/ALU POR 30 TABLETAS CADA UNO.",
+          null
+        ],
+        [
+          "39",
+          "30",
+          "Inactivo",
+          "No",
+          "INSTITUCIONAL: CAJA PLEGADIZA POR 30 TABLETAS EN BLÍSTER ALU/ALU POR 30 TABLETAS CADA UNO.",
+          null
+        ],
+        [
+          "17",
+          "90",
+          "Inactivo",
+          "No",
+          "CAJA PLEGADIZA POR 90 TABLETAS EN BLÍSTER ALU/ALU POR 10 TABLETAS CADA UNO.",
+          null
+        ],
+        [
+          "4",
+          "20",
+          "Inactivo",
+          "No",
+          "CAJA PLEGADIZA POR 20 TABLETAS EN BLÍSTER ALU/ALU POR 5 TABLETAS CADA UNO.",
+          null
+        ],
+        [
+          "11",
+          "21",
+          "Inactivo",
+          "No",
+          "CAJA PLEGADIZA POR 21 TABLETAS EN BLÍSTER ALU/ALU POR 7 TABLETAS CADA UNO.",
+          null
+        ],
+        [
+          "9",
+          "7",
+          "Inactivo",
+          "No",
+          "CAJA PLEGADIZA POR 7 TABLETAS EN BLÍSTER ALU/ALU POR 7 TABLETAS CADA UNO.",
+          null
+        ]
+      ]
+    },
+    {
+      "expediente": "20195368",
+      "producto": "CARVEDILOL 6.25 MG TABLETAS",
+      "titular": "MEMPHIS PRODUCTS S.A.",
+      "registrosanitario": "INVIMA 2021M-0020249",
+      "fechaexpedicion": "06/21/2021",
+      "fechavencimiento": null,
+      "estadoregistro": "Vigente",
+      "modalidad": "FABRICAR Y VENDER",
+      "principioactivo": "CARVEDILOL",
+      "cantidad": "6.25",
+      "unidadmedida": "mg",
+      "viaadministracion": "ORAL",
+      "formafarmaceutica": "TABLETA",
+      "unidadreferencia": "TABLETAS",
+      "estado_listado_octubre": "vigente",
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=321",
+      "registro_coincide": true,
+      "stock_confirmado": false,
+      "inserto_colombia_final_verificado": false,
+      "pauta_aprobada": false,
+      "cum": [
+        [
+          "1",
+          "30",
+          "Activo",
+          "No",
+          "1C1011141004100- CAJA DE CARTÓN POR 30 TABLETAS EN BLÍSTER PVC/PVDC TRANSPARENTE / ALUMINIO IMPRESO.",
+          null
+        ]
+      ]
+    },
+    {
+      "expediente": "20195369",
+      "producto": "CARVEDILOL 12.5 MG TABLETAS",
+      "titular": "MEMPHIS PRODUCTS S.A.",
+      "registrosanitario": "INVIMA 2021M-0020250",
+      "fechaexpedicion": "06/21/2021",
+      "fechavencimiento": null,
+      "estadoregistro": "Vigente",
+      "modalidad": "FABRICAR Y VENDER",
+      "principioactivo": "CARVEDILOL",
+      "cantidad": "12.5",
+      "unidadmedida": "mg",
+      "viaadministracion": "ORAL",
+      "formafarmaceutica": "TABLETA",
+      "unidadreferencia": "TABLETAS",
+      "estado_listado_octubre": "vigente",
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=321",
+      "registro_coincide": true,
+      "stock_confirmado": false,
+      "inserto_colombia_final_verificado": false,
+      "pauta_aprobada": false,
+      "cum": [
+        [
+          "1",
+          "30",
+          "Activo",
+          "No",
+          "1C1011151002100 - CAJA DE CARTÓN POR 30 TABLETAS EN BLÍSTER PVC/PVDC TRANSPARENTE / ALUMINIO IMPRESO",
+          null
+        ]
+      ]
+    },
+    {
+      "expediente": "20224669",
+      "producto": "COMERCOR 12.5 MG TABLETA",
+      "titular": "TORRENT PHARMACEUTICALS LIMITED",
+      "registrosanitario": "INVIMA 2025M-0021831",
+      "fechaexpedicion": "03/31/2025",
+      "fechavencimiento": "04/15/2030",
+      "estadoregistro": "Vigente",
+      "modalidad": "IMPORTAR Y VENDER",
+      "principioactivo": "CARVEDILOL",
+      "cantidad": "12.5",
+      "unidadmedida": "mg",
+      "viaadministracion": "ORAL",
+      "formafarmaceutica": "TABLETA",
+      "unidadreferencia": "TABLETAS",
+      "estado_listado_octubre": "vigente",
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=349",
+      "registro_coincide": true,
+      "stock_confirmado": false,
+      "inserto_colombia_final_verificado": false,
+      "pauta_aprobada": false,
+      "cum": [
+        [
+          "1",
+          "30",
+          "Activo",
+          "No",
+          "CAJA POR 30 TABLETAS. CON 2 BLÍSTER EN POLIAMIDA ORIENTADA/ALUMINIO/POLICLORURO DE VINILO Y LAMINADO DE ALUMINIO CON CUBIERTA ADHESIVA DE SELLADO POR CALENTAMIENTO EN LA CARA DE SELLADO E IMPRESIÓN EN LA CARA EXTERNA CON CUBIERTA DE NITROCELULOSA. CADA BLÍSTER POR 15 TABLETAS RECUBIERTAS.",
+          null
+        ]
+      ]
+    },
+    {
+      "expediente": "218021",
+      "producto": "DILATREND TABLETAS 12.5MG.",
+      "titular": "CHEPLAPHARM ARZNEIMITTEL GMBH",
+      "registrosanitario": "INVIMA 2023M-007249-R3",
+      "fechaexpedicion": "10/27/1997",
+      "fechavencimiento": "01/01/3000",
+      "estadoregistro": "Vigente",
+      "modalidad": "IMPORTAR Y VENDER",
+      "principioactivo": "CADA TABLETA CONTIENE CARVEDILOL",
+      "cantidad": "12.5",
+      "unidadmedida": "mg",
+      "viaadministracion": "ORAL",
+      "formafarmaceutica": "TABLETA",
+      "unidadreferencia": "TABLETAS",
+      "estado_listado_octubre": "vigente",
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=36",
+      "registro_coincide": true,
+      "stock_confirmado": false,
+      "inserto_colombia_final_verificado": false,
+      "pauta_aprobada": false,
+      "cum": [
+        [
+          "1",
+          "28",
+          "Activo",
+          "No",
+          "CAJA POR 28 TABLETAS EN BLISTER ALU/ALU",
+          null
+        ],
+        [
+          "4",
+          "14",
+          "Activo",
+          "Si",
+          "MUESTRA MÉDICA CAJA PLEGADIZA POR 14 TABLETAS EN BLÍSTER ALU/ALU.",
+          null
+        ],
+        [
+          "2",
+          "7",
+          "Activo",
+          "Si",
+          "MUESTRA MEDICA CAJA POR 7 TABLETAS EN BLISTER ALU/ALU",
+          null
+        ],
+        [
+          "3",
+          "14",
+          "Activo",
+          "No",
+          "CAJA POR 14 TABLETAS EN BLISTER ALU/ALU. CADA BLISTER CONTIENE 7 TABLETAS.",
+          null
+        ]
+      ]
+    },
+    {
+      "expediente": "40526",
+      "producto": "DILATREND 25MGTABLETAS",
+      "titular": "CHEPLAPHARM ARZNEIMITTEL GMBH",
+      "registrosanitario": "INVIMA 2021M-014780-R3",
+      "fechaexpedicion": "07/21/1994",
+      "fechavencimiento": null,
+      "estadoregistro": "Vigente",
+      "modalidad": "IMPORTAR Y VENDER",
+      "principioactivo": "CARVEDILOL",
+      "cantidad": "25",
+      "unidadmedida": "mg",
+      "viaadministracion": "ORAL",
+      "formafarmaceutica": "TABLETA",
+      "unidadreferencia": "TABLETA",
+      "estado_listado_octubre": "vigente",
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=18",
+      "registro_coincide": true,
+      "stock_confirmado": false,
+      "inserto_colombia_final_verificado": false,
+      "pauta_aprobada": false,
+      "cum": [
+        [
+          "1",
+          "28",
+          "Activo",
+          "No",
+          "CAJA POR 28 TABLETAS EN BLISTER ALUMINIO/ALUMINIO.",
+          null
+        ],
+        [
+          "2",
+          "14",
+          "Activo",
+          "Si",
+          "MUESTRA MEDICA: CAJA POR 14 TABLETAS EN BLISTER ALUMINIO/ALUMINIO.",
+          null
+        ],
+        [
+          "4",
+          "14",
+          "Activo",
+          "No",
+          "CAJA PLEGADIZA POR 14 TABLETAS EN BLÍSTER ALUMINIO/ALUMINIO. CADA BLÍSTER CONTIENE 7 TABLETAS.",
+          null
+        ],
+        [
+          "3",
+          "7",
+          "Activo",
+          "Si",
+          "MUESTRA MEDICA: CAJA POR 7 TABLETAS EN BLISTER ALUMINIO ALUMINIO",
+          null
+        ]
+      ]
+    }
+  ],
+  "expedientes_adicionales_sin_cum": [
+    {
+      "expediente": "218019",
+      "producto": "DILATREND 6,25 mg",
+      "registrosanitario": "2023M-010274-R3",
+      "estado": "vigente",
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=36",
+      "cum_hallados": 0,
+      "stock_confirmado": false,
+      "inserto_colombia_final_verificado": false,
+      "pauta_aprobada": false
+    },
+    {
+      "expediente": "20224647",
+      "producto": "COMERCOR 6,25 mg",
+      "registrosanitario": "2025M-0021827",
+      "estado": "vigente",
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=349",
+      "cum_hallados": 0,
+      "stock_confirmado": false,
+      "inserto_colombia_final_verificado": false,
+      "pauta_aprobada": false
+    },
+    {
+      "expediente": "20224680",
+      "producto": "COMERCOR 25 mg",
+      "registrosanitario": "2025M-0021832",
+      "estado": "vigente",
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=349",
+      "cum_hallados": 0,
+      "stock_confirmado": false,
+      "inserto_colombia_final_verificado": false,
+      "pauta_aprobada": false
+    },
+    {
+      "expediente": "20207796",
+      "producto": "CARVEDILOL RICHMOND 6,25 mg",
+      "registrosanitario": "2022M-0020660",
+      "estado": "temporal_no_comercializado",
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146368#page=96",
+      "cum_hallados": 0,
+      "stock_confirmado": false,
+      "inserto_colombia_final_verificado": false,
+      "pauta_aprobada": false
+    },
+    {
+      "expediente": "20207799",
+      "producto": "CARVEDILOL RICHMOND 12,5 mg",
+      "registrosanitario": "2022M-0020671",
+      "estado": "temporal_no_comercializado",
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146368#page=96",
+      "cum_hallados": 0,
+      "stock_confirmado": false,
+      "inserto_colombia_final_verificado": false,
+      "pauta_aprobada": false
+    },
+    {
+      "expediente": "20207808",
+      "producto": "CARVEDILOL RICHMOND 25 mg",
+      "registrosanitario": "2022M-0020661",
+      "estado": "temporal_no_comercializado",
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146368#page=96",
+      "cum_hallados": 0,
+      "stock_confirmado": false,
+      "inserto_colombia_final_verificado": false,
+      "pauta_aprobada": false
+    },
+    {
+      "expediente": "20086950",
+      "producto": "CARVEDILOL 12,5 mg LA SANTÉ",
+      "registrosanitario": "2016M-0017066",
+      "estado": "en_tramite_renovacion",
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146371#page=5",
+      "cum_hallados": 0,
+      "stock_confirmado": false,
+      "inserto_colombia_final_verificado": false,
+      "pauta_aprobada": false
+    }
+  ]
+}

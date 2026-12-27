@@ -1,0 +1,1620 @@
+{
+  "fecha_consulta": "2026-12-26 Colombia",
+  "base": "b1b1051bf4466dd0345bfa433a90268935497127",
+  "atc": "C07AB07",
+  "fuente_cum": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+  "metodo": "ATC C07AB07/C07AG02 o principio activo bisoprolol/carvedilol; 559 filas, 33 expedientes. Reconsulta por expediente: 595 filas, 5 combinaciones excluidas (144 filas, 54 CUM). 28 monocomponentes con CUM; 11 expedientes adicionales de listas regulatorias consultados por ID sin filas. CUM no es stock ni pauta autorizada.",
+  "cum_columnas": [
+    "consecutivocum",
+    "cantidadcum",
+    "estadocum",
+    "muestramedica",
+    "descripcioncomercial",
+    "ium_lista"
+  ],
+  "estadisticas": {
+    "expedientes_con_cum": 15,
+    "expedientes_adicionales_sin_cum": 4,
+    "cum_unicos": 148,
+    "activos_nominales": 125,
+    "muestras_activas": 46,
+    "inactivos": 23,
+    "activos_por_concentracion": {
+      "2.5 mg": 21,
+      "5 mg": 66,
+      "10 mg": 38
+    }
+  },
+  "productos": [
+    {
+      "expediente": "19908192",
+      "producto": "CONCOR® 2.5 MG TABLETAS",
+      "titular": "MERCK S.A.",
+      "registrosanitario": "INVIMA 2021M-014655-R3",
+      "fechaexpedicion": "01/01/1999",
+      "fechavencimiento": "01/01/3000",
+      "estadoregistro": "Vigente",
+      "modalidad": "IMPORTAR. ENVASAR Y VENDER",
+      "principioactivo": "BISOPROPOL FUMARATO",
+      "cantidad": "2.5",
+      "unidadmedida": "mg",
+      "viaadministracion": "ORAL",
+      "formafarmaceutica": "TABLETA RECUBIERTA",
+      "unidadreferencia": "TABLETA RECUBIERTE",
+      "estado_listado_octubre": "vigente",
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=49",
+      "registro_coincide": true,
+      "stock_confirmado": false,
+      "inserto_colombia_final_verificado": false,
+      "pauta_aprobada": false,
+      "cum": [
+        [
+          "8",
+          "50",
+          "Activo",
+          "No",
+          "CAJA X 50 TABLETAS RECUBIERTAS EN FRASCO PEAD",
+          null
+        ],
+        [
+          "9",
+          "60",
+          "Activo",
+          "No",
+          "CAJA X 60 TABLETAS RECUBIERTAS EN FRASCO PEAD",
+          null
+        ],
+        [
+          "12",
+          "10",
+          "Inactivo",
+          "No",
+          "CAJA POR 10 TABLETAS RECUBIERTAS EN FRASCO PASTILLERO BLANCO PEAD CON TAPA DE SEGURIDAD BLANC",
+          null
+        ],
+        [
+          "11",
+          "5",
+          "Inactivo",
+          "No",
+          "CAJA POR 5 TABLETAS RECUBIERTAS EN FRASCO PASTILLERO BLANCO PEAD CON TAPA DE SEGURIDAD BLANC",
+          null
+        ],
+        [
+          "3",
+          "10",
+          "Activo",
+          "No",
+          "CAJA X 10 TABLETAS RECUBIERTAS EN FRASCO PEAD",
+          null
+        ],
+        [
+          "21",
+          "7",
+          "Activo",
+          "Si",
+          "CAJA X 7 TABLETAS RECUBIERTAS EN FRASCO PEAD - MUESTRA MEDICA",
+          null
+        ],
+        [
+          "19",
+          "100",
+          "Inactivo",
+          "No",
+          "CAJA POR 100 TABLETAS RECUBIERTAS EN FRASCO PASTILLERO BLANCO PEAD CON TAPA DE SEGURIDAD BLANC",
+          null
+        ],
+        [
+          "15",
+          "28",
+          "Inactivo",
+          "No",
+          "CAJA POR 28 TABLETAS RECUBIERTAS EN FRASCO PASTILLERO BLANCO PEAD CON TAPA DE SEGURIDAD BLANC",
+          null
+        ],
+        [
+          "7",
+          "30",
+          "Activo",
+          "No",
+          "CAJA X 30 TABLETAS RECUBIERTAS EN FRASCO PEAD",
+          null
+        ],
+        [
+          "14",
+          "20",
+          "Inactivo",
+          "No",
+          "CAJA POR 20 TABLETAS RECUBIERTAS EN FRASCO PASTILLERO BLANCO PEAD CON TAPA DE SEGURIDAD BLANC",
+          null
+        ],
+        [
+          "1",
+          "5",
+          "Activo",
+          "Si",
+          "CAJA X 5 TABLETAS RECUBIERTAS EN FRASCO PEAD - MUESTRA MEDICA",
+          null
+        ],
+        [
+          "18",
+          "60",
+          "Inactivo",
+          "No",
+          "CAJA POR 60 TABLETAS RECUBIERTAS EN FRASCO PASTILLERO BLANCO PEAD CON TAPA DE SEGURIDAD BLANC",
+          null
+        ],
+        [
+          "16",
+          "30",
+          "Inactivo",
+          "No",
+          "CAJA POR 30 TABLETAS RECUBIERTAS EN FRASCO PASTILLERO BLANCO PEAD CON TAPA DE SEGURIDAD BLANC",
+          null
+        ],
+        [
+          "5",
+          "20",
+          "Activo",
+          "No",
+          "CAJA X 20 TABLETAS RECUBIERTAS EN FRASCO PEAD",
+          null
+        ],
+        [
+          "17",
+          "50",
+          "Inactivo",
+          "No",
+          "CAJA POR 50 TABLETAS RECUBIERTAS EN FRASCO PASTILLERO BLANCO PEAD CON TAPA DE SEGURIDAD BLANC",
+          null
+        ],
+        [
+          "2",
+          "5",
+          "Activo",
+          "No",
+          "CAJA X 5 TABLETAS RECUBIERTAS EN FRASCO PEAD",
+          null
+        ],
+        [
+          "6",
+          "28",
+          "Activo",
+          "No",
+          "CAJA X 28 TABLETAS RECUBIERTAS EN FRASCO PEAD",
+          null
+        ],
+        [
+          "20",
+          "5",
+          "Inactivo",
+          "Si",
+          "MUESTRA MEDICA: CAJA POR 5 TABLETAS RECUBIERTAS EN FRASCO PASTILLERO BLANCO PEAD CON TAPA DE SEGURIDAD BLANC",
+          null
+        ],
+        [
+          "10",
+          "100",
+          "Activo",
+          "No",
+          "CAJA X 100 TABLETAS RECUBIERTAS EN FRASCO PEAD",
+          null
+        ],
+        [
+          "4",
+          "14",
+          "Activo",
+          "No",
+          "CAJA X 14 TABLETAS RECUBIERTAS EN FRASCO PEAD",
+          null
+        ],
+        [
+          "13",
+          "14",
+          "Inactivo",
+          "No",
+          "CAJA POR 14 TABLETAS RECUBIERTAS EN FRASCO PASTILLERO BLANCO PEAD CON TAPA DE SEGURIDAD BLANC",
+          null
+        ]
+      ]
+    },
+    {
+      "expediente": "20094212",
+      "producto": "BISOPROLOL 5 MG",
+      "titular": "TECNOQUIMICAS S.A.",
+      "registrosanitario": "INVIMA 2021M-0016454-R1",
+      "fechaexpedicion": "10/21/2015",
+      "fechavencimiento": null,
+      "estadoregistro": "Vigente",
+      "modalidad": "FABRICAR Y VENDER",
+      "principioactivo": "BISOPROLOL FUMARATO",
+      "cantidad": "5",
+      "unidadmedida": "mg",
+      "viaadministracion": "ORAL",
+      "formafarmaceutica": "TABLETA RECUBIERTA",
+      "unidadreferencia": "TABLETA CUBIERTA",
+      "estado_listado_octubre": "vigente",
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=228",
+      "registro_coincide": true,
+      "stock_confirmado": false,
+      "inserto_colombia_final_verificado": false,
+      "pauta_aprobada": false,
+      "cum": [
+        [
+          "3",
+          "30",
+          "Activo",
+          "Si",
+          "MUESTRA MÉDICA: CAJA PLEGADIZA CON FRASCO PEAD X 30 TABLETAS CUBIERTAS.",
+          null
+        ],
+        [
+          "1",
+          "30",
+          "Activo",
+          "No",
+          "CAJA PLEGADIZA CON FRASCO PEAD X 30 TABLETAS CUBIERTAS.",
+          null
+        ],
+        [
+          "2",
+          "30",
+          "Inactivo",
+          "No",
+          "USO INSTITUCIONAL: CAJA PLEGADIZA CON FRASCO PEAD X 30 TABLETAS CUBIERTAS.",
+          null
+        ]
+      ]
+    },
+    {
+      "expediente": "20094213",
+      "producto": "BISOPROLOL 2.5 MG",
+      "titular": "LABORATORIOS MK S.A.S.",
+      "registrosanitario": "INVIMA 2021M-0016455-R1",
+      "fechaexpedicion": "10/21/2015",
+      "fechavencimiento": null,
+      "estadoregistro": "Vigente",
+      "modalidad": "FABRICAR Y VENDER",
+      "principioactivo": "BISOPROLOL FUMARATO",
+      "cantidad": "2.5",
+      "unidadmedida": "mg",
+      "viaadministracion": "ORAL",
+      "formafarmaceutica": "TABLETA RECUBIERTA",
+      "unidadreferencia": "TABLETA CUBIERTA",
+      "estado_listado_octubre": "vigente",
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=228",
+      "registro_coincide": true,
+      "stock_confirmado": false,
+      "inserto_colombia_final_verificado": false,
+      "pauta_aprobada": false,
+      "cum": [
+        [
+          "2",
+          "30",
+          "Activo",
+          "Si",
+          "MUESTRA MÉDICA: CAJA PLEGADIZA CON FRASCO PEAD X 30 TABLETAS CUBIERTAS.",
+          null
+        ],
+        [
+          "1",
+          "30",
+          "Activo",
+          "No",
+          "CAJA PLEGADIZA CON FRASCO PEAD X 30 TABLETAS CUBIERTAS.",
+          null
+        ],
+        [
+          "3",
+          "30",
+          "Inactivo",
+          "No",
+          "USO INSTITUCIONAL: CAJA PLEGADIZA CON FRASCO PEAD X 30 TABLETAS CUBIERTAS.",
+          null
+        ]
+      ]
+    },
+    {
+      "expediente": "20096371",
+      "producto": "BISOPROLOL TABLETAS RECUBIERTAS 5 MG",
+      "titular": "GENFAR S.A.",
+      "registrosanitario": "INVIMA 2021M-0016545-R1",
+      "fechaexpedicion": "11/12/2015",
+      "fechavencimiento": null,
+      "estadoregistro": "Vigente",
+      "modalidad": "FABRICAR Y VENDER",
+      "principioactivo": "BISOPROLOL FUMARATO",
+      "cantidad": "5",
+      "unidadmedida": "mg",
+      "viaadministracion": "ORAL",
+      "formafarmaceutica": "TABLETA RECUBIERTA",
+      "unidadreferencia": "TABLETA RECUBIERTA",
+      "estado_listado_octubre": "vigente",
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=230",
+      "registro_coincide": true,
+      "stock_confirmado": false,
+      "inserto_colombia_final_verificado": false,
+      "pauta_aprobada": false,
+      "cum": [
+        [
+          "26",
+          "30",
+          "Activo",
+          "No",
+          "CAJA POR 30 TABLETAS RECUBIERTAS EN 1 BLISTER PVC/PVDC TRANSPARENTE POR 30 TABLETAS CADA BLISTER",
+          null
+        ],
+        [
+          "24",
+          "900",
+          "Activo",
+          "No",
+          "CAJA POR 900 TABLETAS RECUBIERTAS EN 90 BLISTER PVC/PVDC TRANSPARENTE POR 10 TABLETAS CADA BLISTER",
+          null
+        ],
+        [
+          "21",
+          "250",
+          "Activo",
+          "No",
+          "CAJA POR 250 TABLETAS RECUBIERTAS EN 25 BLISTER PVC/PVDC TRANSPARENTE POR 10 TABLETAS CADA BLISTER",
+          null
+        ],
+        [
+          "16",
+          "7",
+          "Activo",
+          "Si",
+          "MUESTRA MEDICA: CAJA POR 7 TABLETAS RECUBIERTAS EN UN BLISTER PVC/PVDC TRANSPARENTE POR 7 TABLETAS CADA BLISTER",
+          null
+        ],
+        [
+          "5",
+          "20",
+          "Activo",
+          "No",
+          "CAJA POR 20 TABLETAS RECUBIERTAS EN DOS BLISTER PVC/PVDC TRANSPARENTE POR 10 TABLETAS CADA BLISTER.",
+          null
+        ],
+        [
+          "1",
+          "5",
+          "Activo",
+          "No",
+          "CAJA POR 5 TABLETAS RECUBIERTAS EN UN BLISTER PVC/PVDC TRANSPARENTE POR 5 TABLETAS CADA BLISTER.",
+          null
+        ],
+        [
+          "15",
+          "5",
+          "Activo",
+          "Si",
+          "MUESTRA MEDICA: CAJA POR 5 TABLETAS RECUBIERTAS EN UN BLISTER PVC/PVDC TRANSPARENTE POR 5 TABLETAS CADA BLISTER",
+          null
+        ],
+        [
+          "17",
+          "10",
+          "Activo",
+          "Si",
+          "MUESTRA MEDICA: CAJA POR 10 TABLETAS RECUBIERTAS EN UN BLISTER PVC/PVDC TRANSPARENTE POR 10 TABLETAS CADA BLISTER",
+          null
+        ],
+        [
+          "20",
+          "200",
+          "Activo",
+          "No",
+          "CAJA POR 200 TABLETAS RECUBIERTAS EN 20 BLISTER PVC/PVDC TRANSPARENTE POR 10 TABLETAS CADA BLISTER",
+          null
+        ],
+        [
+          "4",
+          "14",
+          "Activo",
+          "No",
+          "CAJA POR 14 TABLETAS RECUBIERTAS EN DOS BLISTER PVC/PVDC TRANSPARENTE POR 7 TABLETAS CADA BLISTER",
+          null
+        ],
+        [
+          "19",
+          "100",
+          "Activo",
+          "No",
+          "CAJA POR 100 TABLETAS RECUBIERTAS EN 10 BLISTER PVC/PVDC TRANSPARENTE POR 10 TABLETAS CADA BLISTER",
+          null
+        ],
+        [
+          "9",
+          "50",
+          "Activo",
+          "No",
+          "CAJA POR 50 TABLETAS RECUBIERTAS EN CINCO BLISTER PVC/PVDC TRANSPARENTE POR 10 TABLETAS CADA BLISTER",
+          null
+        ],
+        [
+          "3",
+          "10",
+          "Activo",
+          "No",
+          "CAJA POR 10 TABLETAS RECUBIERTAS EN BLISTER PVC/PVDC TRANSPARENTE POR 10 TABLETAS CADA BLISTER",
+          null
+        ],
+        [
+          "11",
+          "70",
+          "Activo",
+          "No",
+          "CAJA POR 70 TABLETAS RECUBIERTAS EN SIETE BLISTER PVC/PVDC TRANSPARENTE POR 10 TABLETAS CADA BLISTER",
+          null
+        ],
+        [
+          "12",
+          "80",
+          "Activo",
+          "No",
+          "CAJA POR 80 TABLETAS RECUBIERTAS EN OCHO BLISTER PVC/PVDC TRANSPARENTE POR 10 TABLETAS CADA BLISTER",
+          null
+        ],
+        [
+          "22",
+          "300",
+          "Activo",
+          "No",
+          "CAJA POR 300 TABLETAS RECUBIERTAS EN 30 BLISTER PVC/PVDC TRANSPARENTE POR 10 TABLETAS CADA BLISTER",
+          null
+        ],
+        [
+          "6",
+          "28",
+          "Activo",
+          "No",
+          "CAJA POR 28 TABLETAS RECUBIERTAS EN CUATRO BLISTER PVC/PVDC TRANSPARENTE POR 7 TABLETAS CADA BLISTER",
+          null
+        ],
+        [
+          "2",
+          "7",
+          "Activo",
+          "No",
+          "CAJA POR 7 TABLETAS RECUBIERTAS EN UN BLISTER PVC/PVDC TRANSPARENTE POR 7 TABLETAS CADA BLISTER",
+          null
+        ],
+        [
+          "23",
+          "600",
+          "Activo",
+          "No",
+          "CAJA POR 600 TABLETAS RECUBIERTAS EN 60 BLISTER PVC/PVDC TRANSPARENTE POR 10 TABLETAS CADA BLISTER",
+          null
+        ],
+        [
+          "14",
+          "2",
+          "Activo",
+          "Si",
+          "MUESTRA MEDICA: CAJA POR 2 TABLETAS RECUBIERTAS EN UN BLISTER PVC/PVDC TRANSPARENTE POR 2 TABLETAS CADA BLISTER",
+          null
+        ],
+        [
+          "10",
+          "60",
+          "Activo",
+          "No",
+          "CAJA POR 60 TABLETAS RECUBIERTAS EN SEIS BLISTER PVC/PVDC TRANSPARENTE POR 10 TABLETAS CADA BLISTER",
+          null
+        ],
+        [
+          "18",
+          "30",
+          "Activo",
+          "Si",
+          "MUESTRA MEDICA: CAJA POR 30 TABLETAS RECUBIERTAS EN TRES BLISTER PVC/PVDC TRANSPARENTE POR 10 TABLETAS CADA BLISTER",
+          null
+        ],
+        [
+          "25",
+          "30",
+          "Activo",
+          "No",
+          "CALA POR 30 TABLETAS RECUBIERTAS EN TRES BLISTER PVC/PVDC POR 10 TABLETAS CADA BLISTER",
+          null
+        ],
+        [
+          "8",
+          "40",
+          "Activo",
+          "No",
+          "CAJA POR 40 TABLETAS RECUBIERTAS EN CUATRO BLISTER PVC/PVDC TRANSPARENTE POR 10 TABLETAS CADA BLISTER",
+          null
+        ],
+        [
+          "13",
+          "90",
+          "Activo",
+          "No",
+          "CAJA POR 90 TABLETAS RECUBIERTAS EN NUEVE BLISTER PVC/PVDC TRANSPARENTE POR 10 TABLETAS CADA BLISTER",
+          null
+        ],
+        [
+          "7",
+          "30",
+          "Activo",
+          "No",
+          "CAJA POR 30 TABLETAS RECUBIERTAS EN BLISTER PVC/PVDC TRANSPARENTEPOR 30 TABLETAS CADA BLISTER",
+          null
+        ]
+      ]
+    },
+    {
+      "expediente": "20102484",
+      "producto": "CORBIS® 5",
+      "titular": "LABORATORIOS SIEGFRIED S.A.S.",
+      "registrosanitario": "INVIMA 2022M-0017397-R1",
+      "fechaexpedicion": "10/21/2016",
+      "fechavencimiento": null,
+      "estadoregistro": "Vigente",
+      "modalidad": "IMPORTAR Y VENDER",
+      "principioactivo": "BISOPROLOL FUMARATO",
+      "cantidad": "5",
+      "unidadmedida": "mg",
+      "viaadministracion": "ORAL",
+      "formafarmaceutica": "TABLETA RECUBIERTA",
+      "unidadreferencia": "TABLETA RECUBIERTA",
+      "estado_listado_octubre": "vigente",
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=237",
+      "registro_coincide": true,
+      "stock_confirmado": false,
+      "inserto_colombia_final_verificado": false,
+      "pauta_aprobada": false,
+      "cum": [
+        [
+          "4",
+          "30",
+          "Activo",
+          "Si",
+          "MUESTRA MEDICA: CAJA POR 30 TABLETAS EN BLÍSTER DE PVC INCOLORO / ALUMINIO POR 10 TABLETAS C/U",
+          null
+        ],
+        [
+          "1",
+          "30",
+          "Activo",
+          "No",
+          "IUM 1B1020101003100: CAJA PLEGADIZA POR 30 TABLETAS EN BLISTER PVC INCOLORO /ALUMINIO POR 10 TABLETAS CADA UNO.",
+          null
+        ],
+        [
+          "2",
+          "5",
+          "Activo",
+          "Si",
+          "IUM 1B1020101003101: MUESTRA MÉDICA: CAJA PLEGADIZA POR 5 TABLETAS EN BLISTER PVC INCOLORO /ALUMINIO POR 5 TABLETAS.",
+          null
+        ],
+        [
+          "3",
+          "30",
+          "Inactivo",
+          "No",
+          "USO INSTITUCIONAL: CAJA PLEGADIZA POR 30 TABLETAS EN BLISTER PVC INCOLORO /ALUMINIO POR 10 TABLETAS CADA UNO.",
+          null
+        ]
+      ]
+    },
+    {
+      "expediente": "20106279",
+      "producto": "CORBIS® 10MG TABLETAS RECUBIERTAS",
+      "titular": "LABORATORIOS SIEGFRIED S.A.S.",
+      "registrosanitario": "INVIMA 2017M-0017793",
+      "fechaexpedicion": "08/08/2017",
+      "fechavencimiento": null,
+      "estadoregistro": "Vigente",
+      "modalidad": "IMPORTAR Y VENDER",
+      "principioactivo": "BISOPROLOL FUMARATO",
+      "cantidad": "10",
+      "unidadmedida": "mg",
+      "viaadministracion": "ORAL",
+      "formafarmaceutica": "TABLETA RECUBIERTA",
+      "unidadreferencia": "TABLETA RECUBIERTA",
+      "estado_listado_octubre": "vigente",
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=242",
+      "registro_coincide": true,
+      "stock_confirmado": false,
+      "inserto_colombia_final_verificado": false,
+      "pauta_aprobada": false,
+      "cum": [
+        [
+          "1",
+          "30",
+          "Activo",
+          "No",
+          "CAJA POR 30 TABLETAS RECUBIERTAS EN BLISTER DE ALU - PVC TRASLUCIDO INCOLORO",
+          null
+        ],
+        [
+          "2",
+          "5",
+          "Activo",
+          "No",
+          "CAJA POR 5 TABLETAS RECUBIERTAS EN BLISTER DE ALU - PVC TRASLUCIDO INCOLORO",
+          null
+        ]
+      ]
+    },
+    {
+      "expediente": "20106305",
+      "producto": "CORBIS ® 2.5 TABLETAS RECUBIERTAS.",
+      "titular": "LABORATORIOS SIEGFRIED S.A.S.",
+      "registrosanitario": "INVIMA 2017M-0017798",
+      "fechaexpedicion": "08/09/2017",
+      "fechavencimiento": "01/01/3000",
+      "estadoregistro": "Vigente",
+      "modalidad": "IMPORTAR Y VENDER",
+      "principioactivo": "BISOPROLOL FUMARATO",
+      "cantidad": "2.5",
+      "unidadmedida": "mg",
+      "viaadministracion": "ORAL",
+      "formafarmaceutica": "TABLETA RECUBIERTA",
+      "unidadreferencia": "TABLETA RECUBIERTA",
+      "estado_listado_octubre": "vigente",
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=242",
+      "registro_coincide": true,
+      "stock_confirmado": false,
+      "inserto_colombia_final_verificado": false,
+      "pauta_aprobada": false,
+      "cum": [
+        [
+          "1",
+          "30",
+          "Activo",
+          "No",
+          "CAJA POR 30 TABLETAS RECUBIERTAS EN BLISTER DE ALUMINIO / PVC TRASLÚCIDO INCOLORO.",
+          null
+        ],
+        [
+          "3",
+          "30",
+          "Activo",
+          "Si",
+          "MUESTRA MÉDICA: CAJA POR 30 EN BLÍSTER DE PVC INCOLORO / ALUMINIO POR 10 TABLETAS C/U",
+          null
+        ],
+        [
+          "2",
+          "5",
+          "Activo",
+          "Si",
+          "MUESTRA MEDICA CAJA POR 5 TABLETAS RECUBIERTAS EN BLISTER DE ALUMINIO / PVC TRASLÚCIDO INCOLORO",
+          null
+        ]
+      ]
+    },
+    {
+      "expediente": "20132020",
+      "producto": "ZOPROLOL® 5 MG TABLETAS",
+      "titular": "IPCA LABORATORIES LIMITED",
+      "registrosanitario": "INVIMA 2019M-0018710",
+      "fechaexpedicion": "01/17/2019",
+      "fechavencimiento": "01/01/3000",
+      "estadoregistro": "Vigente",
+      "modalidad": "IMPORTAR Y VENDER",
+      "principioactivo": "BISOPROLOL FUMARATO",
+      "cantidad": "5",
+      "unidadmedida": "mg",
+      "viaadministracion": "ORAL",
+      "formafarmaceutica": "TABLETA RECUBIERTA",
+      "unidadreferencia": "TAABLETA RECUBIERTA",
+      "estado_listado_octubre": "vigente",
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=265",
+      "registro_coincide": true,
+      "stock_confirmado": false,
+      "inserto_colombia_final_verificado": false,
+      "pauta_aprobada": false,
+      "cum": [
+        [
+          "24",
+          "30",
+          "Activo",
+          "Si",
+          "MUESTRA MEDICA-CAJA POR 30 TABLETAS RECUBIERTAS EN BLÍSTER ALU-ALU",
+          null
+        ],
+        [
+          "13",
+          "2",
+          "Activo",
+          "Si",
+          "MUESTRA MEDICA-CAJA POR 2 TABLETAS RECUBIERTAS EN BLÍSTER ALU-ALU",
+          null
+        ],
+        [
+          "10",
+          "1000",
+          "Activo",
+          "No",
+          "CAJA POR 1000 TABLETAS RECUBIERTAS EN BLISTER ALU-ALU",
+          null
+        ],
+        [
+          "19",
+          "10",
+          "Activo",
+          "Si",
+          "MUESTRA MEDICA-CAJA POR 10 TABLETAS RECUBIERTAS EN BLÍSTER ALU-ALU",
+          null
+        ],
+        [
+          "9",
+          "500",
+          "Activo",
+          "No",
+          "CAJA POR 500 TABLETAS RECUBIERTAS EN BLISTER ALU-ALU",
+          null
+        ],
+        [
+          "1",
+          "10",
+          "Activo",
+          "No",
+          "CAJA POR 10 TABLETAS RECUBIERTAS EN BLISTER ALU-ALU",
+          null
+        ],
+        [
+          "20",
+          "14",
+          "Activo",
+          "Si",
+          "MUESTRA MEDICA-CAJA POR 14 TABLETAS RECUBIERTAS EN BLÍSTER ALU-ALU",
+          null
+        ],
+        [
+          "8",
+          "200",
+          "Activo",
+          "No",
+          "CAJA POR 200 TABLETAS RECUBIERTAS EN BLISTER ALU-ALU",
+          null
+        ],
+        [
+          "16",
+          "6",
+          "Activo",
+          "Si",
+          "MUESTRA MEDICA-CAJA POR 6 TABLETAS RECUBIERTAS EN BLÍSTER ALU-ALU",
+          null
+        ],
+        [
+          "7",
+          "100",
+          "Activo",
+          "No",
+          "CAJA POR 100 TABLETAS RECUBIERTAS EN BLISTER ALU-ALU",
+          null
+        ],
+        [
+          "6",
+          "50",
+          "Activo",
+          "No",
+          "CAJA POR 50 TABLETAS RECUBIERTAS EN BLISTER ALU-ALU",
+          null
+        ],
+        [
+          "21",
+          "15",
+          "Activo",
+          "Si",
+          "MUESTRA MEDICA-CAJA POR 15 TABLETAS RECUBIERTAS EN BLÍSTER ALU-ALU",
+          null
+        ],
+        [
+          "15",
+          "4",
+          "Activo",
+          "Si",
+          "MUESTRA MEDICA-CAJA POR 4 TABLETAS RECUBIERTAS EN BLÍSTER ALU-ALU",
+          null
+        ],
+        [
+          "3",
+          "15",
+          "Activo",
+          "No",
+          "CAJA POR 15 TABLETAS RECUBIERTAS EN BLISTER ALU-ALU",
+          null
+        ],
+        [
+          "5",
+          "28",
+          "Activo",
+          "No",
+          "CAJA POR 28 TABLETAS RECUBIERTAS EN BLISTER ALU-ALU",
+          null
+        ],
+        [
+          "22",
+          "20",
+          "Activo",
+          "Si",
+          "MUESTRA MEDICA-CAJA POR 20 TABLETAS RECUBIERTAS EN BLÍSTER ALU-ALU",
+          null
+        ],
+        [
+          "11",
+          "30",
+          "Activo",
+          "No",
+          "CAJA POR 30 TABLETAS RECUBIERTAS EN BLISTER ALU-ALU",
+          null
+        ],
+        [
+          "2",
+          "14",
+          "Activo",
+          "No",
+          "CAJA POR 14 TABLETAS RECUBIERTAS EN BLISTER ALU-ALU",
+          null
+        ],
+        [
+          "12",
+          "1",
+          "Activo",
+          "Si",
+          "MUESTRA MEDICA-CAJA POR 1 TABLETA RECUBIERTA EN BLÍSTER ALU-ALU",
+          null
+        ],
+        [
+          "17",
+          "5",
+          "Activo",
+          "Si",
+          "MUESTRA MEDICA-CAJA POR 5 TABLETAS RECUBIERTAS EN BLÍSTER ALU-ALU",
+          null
+        ],
+        [
+          "14",
+          "3",
+          "Activo",
+          "Si",
+          "MUESTRA MEDICA-CAJA POR 3 TABLETAS RECUBIERTAS EN BLÍSTER ALU-ALU",
+          null
+        ],
+        [
+          "23",
+          "28",
+          "Activo",
+          "Si",
+          "MUESTRA MEDICA-CAJA POR 28 TABLETAS RECUBIERTAS EN BLÍSTER ALU-ALU",
+          null
+        ],
+        [
+          "4",
+          "20",
+          "Activo",
+          "No",
+          "CAJA POR 20 TABLETAS RECUBIERTAS EN BLISTER ALU-ALU",
+          null
+        ],
+        [
+          "18",
+          "8",
+          "Activo",
+          "Si",
+          "MUESTRA MEDICA-CAJA POR 8 TABLETAS RECUBIERTAS EN BLÍSTER ALU-ALU",
+          null
+        ]
+      ]
+    },
+    {
+      "expediente": "20132472",
+      "producto": "ZOPROLOL 10 MG TABLETAS",
+      "titular": "IPCA LABORATORIES LIMITED",
+      "registrosanitario": "INVIMA 2018M-0018394",
+      "fechaexpedicion": "09/17/2018",
+      "fechavencimiento": "01/01/3000",
+      "estadoregistro": "Vigente",
+      "modalidad": "IMPORTAR Y VENDER",
+      "principioactivo": "BISOPROLOL FUMARATO",
+      "cantidad": "10",
+      "unidadmedida": "mg",
+      "viaadministracion": "ORAL",
+      "formafarmaceutica": "TABLETA RECUBIERTA",
+      "unidadreferencia": "CADA T ABLETA RECUBIERTA",
+      "estado_listado_octubre": "vigente",
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=265",
+      "registro_coincide": true,
+      "stock_confirmado": false,
+      "inserto_colombia_final_verificado": false,
+      "pauta_aprobada": false,
+      "cum": [
+        [
+          "22",
+          "200",
+          "Activo",
+          "No",
+          "1B1020131000121SIN DATOBISOPROLOL 10.0000 MG TABLETAS DE LIBERACION NO MODIFICADA ORAL (IPCA & ZOPROLOL) TABLETA 1.0000U / CAJA X 200",
+          null
+        ],
+        [
+          "14",
+          "10",
+          "Activo",
+          "No",
+          "1B1020131000113SIN DATOBISOPROLOL 10.0000 MG TABLETAS DE LIBERACION NO MODIFICADA ORAL (IPCA & ZOPROLOL) TABLETA 1.0000U / CAJA X 10",
+          null
+        ],
+        [
+          "4",
+          "4",
+          "Activo",
+          "Si",
+          "1B1020131000103 BISOPROLOL 10.0000 MG TABLETAS DE LIBERACION NO MODIFICADA ORAL (IPCA & ZOPROLOL) TABLETA 1.0000U / CAJA X 4 (MUESTRA MEDICA)",
+          null
+        ],
+        [
+          "3",
+          "3",
+          "Activo",
+          "Si",
+          "1B1020131000102SIN DATOBISOPROLOL 10.0000 MG TABLETAS DE LIBERACION NO MODIFICADA ORAL (IPCA & ZOPROLOL) TABLETA 1.0000U / CAJA X 3 (MUESTRA MEDICA)",
+          null
+        ],
+        [
+          "5",
+          "5",
+          "Activo",
+          "Si",
+          "1B1020131000104 BISOPROLOL 10.0000 MG TABLETAS DE LIBERACION NO MODIFICADA ORAL (IPCA & ZOPROLOL) TABLETA 1.0000U / CAJA X 5 (MUESTRA MEDICA)",
+          null
+        ],
+        [
+          "17",
+          "20",
+          "Activo",
+          "No",
+          "1B1020131000116SIN DATOBISOPROLOL 10.0000 MG TABLETAS DE LIBERACION NO MODIFICADA ORAL (IPCA & ZOPROLOL) TABLETA 1.0000U / CAJA X 20",
+          null
+        ],
+        [
+          "23",
+          "500",
+          "Activo",
+          "No",
+          "1B1020131000122SIN DATOBISOPROLOL 10.0000 MG TABLETAS DE LIBERACION NO MODIFICADA ORAL (IPCA & ZOPROLOL) TABLETA 1.0000U / CAJA X 500",
+          null
+        ],
+        [
+          "19",
+          "30",
+          "Activo",
+          "No",
+          "1B1020131000118SIN DATOBISOPROLOL 10.0000 MG TABLETAS DE LIBERACION NO MODIFICADA ORAL (IPCA & ZOPROLOL) TABLETA 1.0000U / CAJA X 30",
+          null
+        ],
+        [
+          "2",
+          "2",
+          "Activo",
+          "Si",
+          "1B1020131000101SIN DATOBISOPROLOL 10.0000 MG TABLETAS DE LIBERACION NO MODIFICADA ORAL (IPCA & ZOPROLOL) TABLETA 1.0000U / CAJA X 2 (MUESTRA MEDICA)",
+          null
+        ],
+        [
+          "11",
+          "20",
+          "Activo",
+          "Si",
+          "1B1020131000110 BISOPROLOL 10.0000 MG TABLETAS DE LIBERACION NO MODIFICADA ORAL (IPCA & ZOPROLOL) TABLETA 1.0000U / CAJA X 20SIN DATO(MUESTRA MEDICA)",
+          null
+        ],
+        [
+          "8",
+          "10",
+          "Activo",
+          "Si",
+          "1B1020131000107SIN DATOBISOPROLOL 10.0000 MG TABLETAS DE LIBERACION NO MODIFICADA ORAL (IPCA & ZOPROLOL) TABLETA 1.0000U / CAJA X 10SIN DATO(MUESTRA MEDICA)",
+          null
+        ],
+        [
+          "13",
+          "30",
+          "Activo",
+          "Si",
+          "1B1020131000112 BISOPROLOL 10.0000 MG TABLETAS DE LIBERACION NO MODIFICADA ORAL (IPCA & ZOPROLOL) TABLETA 1.0000U / CAJA X 30SIN DATO(MUESTRA MEDICA)",
+          null
+        ],
+        [
+          "24",
+          "1000",
+          "Activo",
+          "No",
+          "1B1020131000123SIN DATOBISOPROLOL 10.0000 MG TABLETAS DE LIBERACION NO MODIFICADA ORAL (IPCA & ZOPROLOL) TABLETA 1.0000U / CAJA X 1000",
+          null
+        ],
+        [
+          "16",
+          "15",
+          "Activo",
+          "No",
+          "1B1020131000115SIN DATOBISOPROLOL 10.0000 MG TABLETAS DE LIBERACION NO MODIFICADA ORAL (IPCA & ZOPROLOL) TABLETA 1.0000U / CAJA X 15",
+          null
+        ],
+        [
+          "20",
+          "50",
+          "Activo",
+          "No",
+          "1B1020131000119SIN DATOBISOPROLOL 10.0000 MG TABLETAS DE LIBERACION NO MODIFICADA ORAL (IPCA & ZOPROLOL) TABLETA 1.0000U / CAJA X 50",
+          null
+        ],
+        [
+          "21",
+          "100",
+          "Activo",
+          "No",
+          "1B1020131000120SIN DATOBISOPROLOL 10.0000 MG TABLETAS DE LIBERACION NO MODIFICADA ORAL (IPCA & ZOPROLOL) TABLETA 1.0000U / CAJA X 100",
+          null
+        ],
+        [
+          "15",
+          "14",
+          "Activo",
+          "No",
+          "1B1020131000114SIN DATOBISOPROLOL 10.0000 MG TABLETAS DE LIBERACION NO MODIFICADA ORAL (IPCA & ZOPROLOL) TABLETA 1.0000U / CAJA X 14",
+          null
+        ],
+        [
+          "18",
+          "28",
+          "Activo",
+          "No",
+          "1B1020131000117 BISOPROLOL 10.0000 MG TABLETAS DE LIBERACION NO MODIFICADA ORAL (IPCA & ZOPROLOL) TABLETA 1.0000U / CAJA X 28",
+          null
+        ],
+        [
+          "1",
+          "1",
+          "Activo",
+          "Si",
+          "1B1020131000100 BISOPROLOL 10.0000 MG TABLETAS DE LIBERACION NO MODIFICADA ORAL (IPCA & ZOPROLOL) TABLETA 1.0000U / CAJA X 1SIN DATO(MUESTRA MEDICA)",
+          null
+        ],
+        [
+          "7",
+          "8",
+          "Activo",
+          "Si",
+          "1B1020131000106SIN DATOBISOPROLOL 10.0000 MG TABLETAS DE LIBERACION NO MODIFICADA ORAL (IPCA & ZOPROLOL) TABLETA 1.0000U / CAJA X 8 (MUESTRA MEDICA)",
+          null
+        ],
+        [
+          "10",
+          "15",
+          "Activo",
+          "Si",
+          "1B1020131000109SIN DATOBISOPROLOL 10.0000 MG TABLETAS DE LIBERACION NO MODIFICADA ORAL (IPCA & ZOPROLOL) TABLETA 1.0000U / CAJA X 15 (MUESTRA MEDICA)",
+          null
+        ],
+        [
+          "9",
+          "14",
+          "Activo",
+          "Si",
+          "1B1020131000108SIN DATOBISOPROLOL 10.0000 MG TABLETAS DE LIBERACION NO MODIFICADA ORAL (IPCA & ZOPROLOL) TABLETA 1.0000U / CAJA X 14SIN DATO(MUESTRA MEDICA)",
+          null
+        ],
+        [
+          "12",
+          "28",
+          "Activo",
+          "Si",
+          "1B1020131000111SIN DATOBISOPROLOL 10.0000 MG TABLETAS DE LIBERACION NO MODIFICADA ORAL (IPCA & ZOPROLOL) TABLETA 1.0000U / CAJA X 28SIN DATO(MUESTRA MEDICA)",
+          null
+        ],
+        [
+          "6",
+          "6",
+          "Activo",
+          "Si",
+          "1B1020131000105SIN DATOBISOPROLOL 10.0000 MG TABLETAS DE LIBERACION NO MODIFICADA ORAL (IPCA & ZOPROLOL) TABLETA 1.0000U / CAJA X 6 (MUESTRA MEDICA)",
+          null
+        ]
+      ]
+    },
+    {
+      "expediente": "20248290",
+      "producto": "ZEBELOL® 2.5 MG TABLETA RECUBIERTA",
+      "titular": "HETERO LABS LIMITED",
+      "registrosanitario": "INVIMA 2025M-0022096",
+      "fechaexpedicion": "07/02/2025",
+      "fechavencimiento": "07/17/2030",
+      "estadoregistro": "Vigente",
+      "modalidad": "IMPORTAR Y VENDER",
+      "principioactivo": "BISOPROLOL FUMARATO",
+      "cantidad": "2.5",
+      "unidadmedida": "mg",
+      "viaadministracion": "ORAL",
+      "formafarmaceutica": "TABLETA RECUBIERTA",
+      "unidadreferencia": "TABLETAS RECUBIERTAS",
+      "estado_listado_octubre": "vigente",
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=367",
+      "registro_coincide": true,
+      "stock_confirmado": false,
+      "inserto_colombia_final_verificado": false,
+      "pauta_aprobada": false,
+      "cum": [
+        [
+          "1",
+          "10",
+          "Activo",
+          "No",
+          "CAJA PLEGADIZA X 1 BLÍSTER ALU-ALU CON DESECANTE X 10 TAB RECUB (10 TAB RECUBI)",
+          null
+        ],
+        [
+          "4",
+          "100",
+          "Activo",
+          "No",
+          "CAJA PLEGADIZA X 10 BLÍSTER ALU-ALU CON DESECANTE X 10 TAB RECUB (100 TAB RECUBI)",
+          null
+        ],
+        [
+          "2",
+          "20",
+          "Activo",
+          "No",
+          "CAJA PLEGADIZA X 2 BLÍSTER ALU-ALU CON DESECANTE X 10 TAB RECUB (20 TAB RECUBI)",
+          null
+        ],
+        [
+          "5",
+          "10",
+          "Activo",
+          "Si",
+          "M. MEDICA: CAJA PLEGADIZA X 1 BLÍSTER ALU-ALU CON DESECANTE X 10 TAB RECUB (10 TAB RECUBI)",
+          null
+        ],
+        [
+          "3",
+          "33",
+          "Activo",
+          "No",
+          "CAJA PLEGADIZA X 3 BLÍSTER ALU-ALU CON DESECANTE X 10 TAB RECUB (30 TAB RECUBI)",
+          null
+        ]
+      ]
+    },
+    {
+      "expediente": "20248296",
+      "producto": "ZEBELOL® 5 MG TABLETA RECUBIERTA",
+      "titular": "HETERO LABS LIMITED",
+      "registrosanitario": "INVIMA 2025M-0022082",
+      "fechaexpedicion": "07/01/2025",
+      "fechavencimiento": "07/16/2030",
+      "estadoregistro": "Vigente",
+      "modalidad": "IMPORTAR Y VENDER",
+      "principioactivo": "BISOPROLOL FUMARATO",
+      "cantidad": "5",
+      "unidadmedida": "mg",
+      "viaadministracion": "ORAL",
+      "formafarmaceutica": "TABLETA RECUBIERTA",
+      "unidadreferencia": "TABLETAS RECUBIERTAS",
+      "estado_listado_octubre": "vigente",
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=368",
+      "registro_coincide": true,
+      "stock_confirmado": false,
+      "inserto_colombia_final_verificado": false,
+      "pauta_aprobada": false,
+      "cum": [
+        [
+          "5",
+          "10",
+          "Activo",
+          "Si",
+          "M.MEDICA: CAJA PLEGADIZA X 1 BLÍSTER ALU-ALU CON DESECANTE X 10 TAB RECUB (10 TAB RECUB)",
+          null
+        ],
+        [
+          "3",
+          "30",
+          "Activo",
+          "No",
+          "CAJA PLEGADIZA X 3 BLÍSTER ALU-ALU CON DESECANTE X 10 TAB RECUB (30 TAB RECUB)",
+          null
+        ],
+        [
+          "2",
+          "20",
+          "Activo",
+          "No",
+          "CAJA PLEGADIZA X 2 BLÍSTER ALU-ALU CON DESECANTE X 10 TAB RECUB (20 TAB RECUB)",
+          null
+        ],
+        [
+          "1",
+          "10",
+          "Activo",
+          "No",
+          "CAJA PLEGADIZA X 1 BLÍSTER ALU-ALU CON DESECANTE X 10 TAB RECUB (10 TAB RECUB)",
+          null
+        ],
+        [
+          "4",
+          "100",
+          "Activo",
+          "No",
+          "CAJA PLEGADIZA X 10 BLÍSTER ALU-ALU CON DESECANTE X 10 TAB RECUB (100 TAB RECUB)",
+          null
+        ]
+      ]
+    },
+    {
+      "expediente": "20248306",
+      "producto": "ZEBELOL® 10 MG TABLETA RECUBIERTA",
+      "titular": "HETERO LABS LIMITED",
+      "registrosanitario": "INVIMA 2025M-0022083",
+      "fechaexpedicion": "07/01/2025",
+      "fechavencimiento": "07/16/2030",
+      "estadoregistro": "Vigente",
+      "modalidad": "IMPORTAR Y VENDER",
+      "principioactivo": "BISOPROLOL FUMARATO",
+      "cantidad": "10",
+      "unidadmedida": "mg",
+      "viaadministracion": "ORAL",
+      "formafarmaceutica": "TABLETA RECUBIERTA",
+      "unidadreferencia": "TABLETAS RECUBIERTAS",
+      "estado_listado_octubre": "vigente",
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=368",
+      "registro_coincide": true,
+      "stock_confirmado": false,
+      "inserto_colombia_final_verificado": false,
+      "pauta_aprobada": false,
+      "cum": [
+        [
+          "4",
+          "100",
+          "Activo",
+          "No",
+          "CAJA PLEGADIZA X 10 BLÍSTER ALU-ALU CON DESECANTE X 10 TAB RECUB (100 TAB RECUB)",
+          null
+        ],
+        [
+          "5",
+          "10",
+          "Activo",
+          "Si",
+          "M. MEDICA: CAJA PLEGADIZA X 1 BLÍSTER ALU-ALU CON DESECANTE X 10 TAB RECUB (10 TAB RECUB)",
+          null
+        ],
+        [
+          "3",
+          "30",
+          "Activo",
+          "No",
+          "CAJA PLEGADIZA X 3 BLÍSTER ALU-ALU CON DESECANTE X 10 TAB RECUB (30 TAB RECUB)",
+          null
+        ],
+        [
+          "2",
+          "20",
+          "Activo",
+          "No",
+          "CAJA PLEGADIZA X 2 BLÍSTER ALU-ALU CON DESECANTE X 10 TAB RECUB (20 TAB RECUB)",
+          null
+        ],
+        [
+          "1",
+          "10",
+          "Activo",
+          "No",
+          "CAJA PLEGADIZA X 1 BLÍSTER ALU-ALU CON DESECANTE X 10 TAB RECUB (10 TAB RECUB)",
+          null
+        ]
+      ]
+    },
+    {
+      "expediente": "20275994",
+      "producto": "BISOPROLOL FUMARATO 10 MG TABLETAS RECUBIERTAS",
+      "titular": "LABORATORIOS MK S.A.S.",
+      "registrosanitario": "INVIMA 2026M-0022764",
+      "fechaexpedicion": "06/05/2026",
+      "fechavencimiento": "06/23/2031",
+      "estadoregistro": "Vigente",
+      "modalidad": "FABRICAR Y VENDER",
+      "principioactivo": "BISOPROLOL FUMARATO",
+      "cantidad": "10",
+      "unidadmedida": "mg",
+      "viaadministracion": "ORAL",
+      "formafarmaceutica": "TABLETA RECUBIERTA",
+      "unidadreferencia": "TABLETA RECUBIERTA",
+      "estado_listado_octubre": "vigente",
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=390",
+      "registro_coincide": true,
+      "stock_confirmado": false,
+      "inserto_colombia_final_verificado": false,
+      "pauta_aprobada": false,
+      "cum": [
+        [
+          "3",
+          "15",
+          "Activo",
+          "Si",
+          "M.M. CAJA PLEGADIZA POR 15 TABLETAS RECUBIERTAS EN BLÍSTER COLDFORM/OPA/ALU/PVC (INCOLORO)- ALUMINIO POR 15 TABLETAS RECUBIERTAS",
+          null
+        ],
+        [
+          "2",
+          "30",
+          "Activo",
+          "Si",
+          "M.M. CAJA PLEGADIZA POR 30 TABLETAS RECUBIERTAS EN BLÍSTER COLDFORM/OPA/ALU/PVC (INCOLORO)- ALUMINIO POR 15 TABLETAS RECUBIERTAS CADA UNO.",
+          null
+        ],
+        [
+          "1",
+          "30",
+          "Activo",
+          "No",
+          "CAJA PLEGADIZA POR 30 TABLETAS RECUBIERTAS EN BLÍSTER COLDFORM/OPA/ALU/PVC (INCOLORO)- ALUMINIO POR 15 TABLETAS RECUBIERTAS CADA UNO.",
+          null
+        ]
+      ]
+    },
+    {
+      "expediente": "34016",
+      "producto": "CONCOR® 5 MG TABLETAS CUBIERTAS CON PELÍCULA",
+      "titular": "MERCK S.A.",
+      "registrosanitario": "INVIMA 2023M-010765-R4",
+      "fechaexpedicion": "01/01/1999",
+      "fechavencimiento": "01/01/3000",
+      "estadoregistro": "Vigente",
+      "modalidad": "IMPORTAR. ENVASAR Y VENDER",
+      "principioactivo": "BISOPROLOL FUMARATO",
+      "cantidad": "5",
+      "unidadmedida": "mg",
+      "viaadministracion": "ORAL",
+      "formafarmaceutica": "TABLETA CUBIERTA CON PELICULA",
+      "unidadreferencia": "TABLETA",
+      "estado_listado_octubre": "vigente",
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=11",
+      "registro_coincide": true,
+      "stock_confirmado": false,
+      "inserto_colombia_final_verificado": false,
+      "pauta_aprobada": false,
+      "cum": [
+        [
+          "3",
+          "50",
+          "Activo",
+          "No",
+          "CAJASIN DATOXSIN DATO50SIN DATO TABLETAS CUBIERTAS CON PELÍCULA ENVASADAS ENSIN DATOFRASCOSIN DATOBLANCO PEAD",
+          null
+        ],
+        [
+          "2",
+          "30",
+          "Activo",
+          "No",
+          "CAJASIN DATOXSIN DATO30SIN DATO TABLETAS CUBIERTAS CON PELÍCULA ENVASADAS ENSIN DATOFRASCOSIN DATOBLANCO PEAD",
+          null
+        ],
+        [
+          "5",
+          "5",
+          "Activo",
+          "Si",
+          "MUESTRA MÉDICA: CAJASIN DATOXSIN DATO5 TABLETAS CUBIERTAS CON PELÍCULA ENVASADAS ENSIN DATOFRASCOSIN DATOBLANCO PEAD",
+          null
+        ],
+        [
+          "6",
+          "7",
+          "Activo",
+          "Si",
+          "MUESTRA MÉDICA: CAJA X 7 TABLETAS CUBIERTAS CON PELÍCULA ENVASADAS ENSIN DATOFRASCOSIN DATOBLANCO PEAD",
+          null
+        ],
+        [
+          "4",
+          "100",
+          "Activo",
+          "No",
+          "CAJASIN DATOXSIN DATO100 TABLETAS CUBIERTAS CON PELÍCULA ENVASADAS ENSIN DATOFRASCOSIN DATOBLANCO PEAD",
+          null
+        ],
+        [
+          "1",
+          "20",
+          "Activo",
+          "No",
+          "CAJASIN DATOXSIN DATO20SIN DATO TABLETAS CUBIERTAS CON PELÍCULA ENVASADAS ENSIN DATOFRASCOSIN DATOBLANCO PEAD",
+          null
+        ]
+      ]
+    },
+    {
+      "expediente": "34017",
+      "producto": "CONCOR® 10 MG TABLETAS RECUBIERTAS CON PELICULA",
+      "titular": "MERCK S.A.",
+      "registrosanitario": "INVIMA 2023M-010766-R4",
+      "fechaexpedicion": "01/01/1999",
+      "fechavencimiento": "01/01/3000",
+      "estadoregistro": "Vigente",
+      "modalidad": "IMPORTAR. ENVASAR Y VENDER",
+      "principioactivo": "BISOPROLOL FUMARATO",
+      "cantidad": "10",
+      "unidadmedida": "mg",
+      "viaadministracion": "ORAL",
+      "formafarmaceutica": "TABLETA RECUBIERTA",
+      "unidadreferencia": "TABLETA RECUBIERTA",
+      "estado_listado_octubre": "vigente",
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=11",
+      "registro_coincide": true,
+      "stock_confirmado": false,
+      "inserto_colombia_final_verificado": false,
+      "pauta_aprobada": false,
+      "cum": [
+        [
+          "8",
+          "20",
+          "Inactivo",
+          "No",
+          "FRASCO DE VIDRIO CON TAPÓN PLÁSTICO X 20 TABLETAS RECUBIETAS CON PELICULA.",
+          null
+        ],
+        [
+          "11",
+          "20",
+          "Activo",
+          "No",
+          "CAJA POR 20 TABLETAS CUBIERTAS CON PELICULA (RECUBIERTAS) ENVASADAS EN FRASCO BLANCO PEAD",
+          null
+        ],
+        [
+          "3",
+          "7",
+          "Inactivo",
+          "Si",
+          "MUESTRA MEDICA: CAJA POR 7 TABLETASSIN DATORECUBIETAS CON PELICULA EN BLISTER PVC/ALUMINIO.",
+          null
+        ],
+        [
+          "14",
+          "100",
+          "Activo",
+          "No",
+          "CAJA POR 100 TABLETAS CUBIERTAS CON PELICULA (RECUBIERTAS) ENVASADAS EN FRASCO BLANCO PEAD",
+          null
+        ],
+        [
+          "4",
+          "20",
+          "Inactivo",
+          "No",
+          "BLISTER PVC/ALUMINIO X 20 TABLETAS RECUBIETAS CON PELICULA EN CAJA DE CARTÓN.",
+          null
+        ],
+        [
+          "6",
+          "50",
+          "Inactivo",
+          "No",
+          "BLISTER PVC/ALUMINIO X 50 TABLETAS RECUBIETAS CON PELICULA EN CAJA DE CARTÓN.",
+          null
+        ],
+        [
+          "5",
+          "30",
+          "Inactivo",
+          "No",
+          "BLISTER PVC/ALUMINIO X 30 TABLETAS RECUBIETAS CON PELICULA EN CAJA DE CARTÓN.",
+          null
+        ],
+        [
+          "2",
+          "5",
+          "Inactivo",
+          "Si",
+          "MUESTRA MEDICA: CAJA POR 5 TABLETAS RECUBIETAS CON PELICULASIN DATOEN BLISTER PVC/ALUMINIO.",
+          null
+        ],
+        [
+          "10",
+          "50",
+          "Inactivo",
+          "No",
+          "FRASCO DE VIDRIO CON TAPÓN PLÁSTICO X 50 TABLETAS RECUBIETAS CON PELICULA.",
+          null
+        ],
+        [
+          "1",
+          "100",
+          "Inactivo",
+          "No",
+          "FRASCO DE VIDRIO CON TAPÓN PLÁSTICO X 100 TABLETAS RECUBIETAS CON PELICULA.",
+          null
+        ],
+        [
+          "13",
+          "50",
+          "Activo",
+          "No",
+          "CAJA POR 50 TABLETAS CUBIERTAS CON PELICULA (RECUBIERTAS) ENVASADAS EN FRASCO BLANCO PEAD",
+          null
+        ],
+        [
+          "9",
+          "30",
+          "Inactivo",
+          "No",
+          "FRASCO DE VIDRIO CON TAPÓN PLÁSTICO X 30 TABLETAS RECUBIETAS CON PELICULA.",
+          null
+        ],
+        [
+          "7",
+          "100",
+          "Inactivo",
+          "No",
+          "BLISTER PVC/ALUMINIO X 100 TABLETAS RECUBIETAS CON PELICULA EN CAJA DE CARTÓN.",
+          null
+        ],
+        [
+          "12",
+          "30",
+          "Activo",
+          "No",
+          "CAJA POR 30 TABLETAS CUBIERTAS CON PELICULA (RECUBIERTAS) ENVASADAS EN FRASCO BLANCO PEAD",
+          null
+        ]
+      ]
+    }
+  ],
+  "expedientes_adicionales_sin_cum": [
+    {
+      "expediente": "20224148",
+      "producto": "COMBLOK 10 mg",
+      "registrosanitario": "2025M-0022006",
+      "estado": "vigente",
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=348",
+      "cum_hallados": 0,
+      "stock_confirmado": false,
+      "inserto_colombia_final_verificado": false,
+      "pauta_aprobada": false
+    },
+    {
+      "expediente": "20224982",
+      "producto": "COMBLOK 5 mg",
+      "registrosanitario": "2025M-0022273",
+      "estado": "vigente",
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=349",
+      "cum_hallados": 0,
+      "stock_confirmado": false,
+      "inserto_colombia_final_verificado": false,
+      "pauta_aprobada": false
+    },
+    {
+      "expediente": "20225179",
+      "producto": "COMBLOK 2,5 mg",
+      "registrosanitario": "2025M-0022274",
+      "estado": "vigente",
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=349",
+      "cum_hallados": 0,
+      "stock_confirmado": false,
+      "inserto_colombia_final_verificado": false,
+      "pauta_aprobada": false
+    },
+    {
+      "expediente": "19908191",
+      "producto": "CONCOR 1,25 mg",
+      "registrosanitario": "2021M-014656-R3",
+      "estado": "temporal_no_comercializado",
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146368#page=8",
+      "cum_hallados": 0,
+      "stock_confirmado": false,
+      "inserto_colombia_final_verificado": false,
+      "pauta_aprobada": false
+    }
+  ]
+}
