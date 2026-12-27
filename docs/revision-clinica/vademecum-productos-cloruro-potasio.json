@@ -1,0 +1,287 @@
+{
+  "version": 1,
+  "fecha_consulta_colombia": "2026-12-26",
+  "base": "d1d7f2f6f875709c0052548a5f38c7e2dff02a33",
+  "medicamento": "Cloruro de potasio",
+  "estado": "revisión documental parcial; NO aprobado ni ejecutable",
+  "fuentes": {
+    "cum": {
+      "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+      "filtro_amplio": "atc in ('B05XA01','A12BA01') or upper(principioactivo) like '%CLORURO%POTASIO%' or upper(producto) like '%CLORURO%POTASIO%'",
+      "filtro_exacto": "expediente in ('1980597','19939225','20039730','211363')"
+    },
+    "vigentes": {
+      "url": "https://www.invima.gov.co/biblioteca/download/146366",
+      "localizador": "octubre 2026, p.34,42,68,174"
+    },
+    "temporales": {
+      "url": "https://www.invima.gov.co/biblioteca/download/146368#page=27",
+      "localizador": "octubre 2026, entradas 630 y 641"
+    },
+    "abastecimiento": {
+      "url": "https://www.invima.gov.co/biblioteca/download/146334#page=77",
+      "localizador": "30 noviembre de 2026, entrada 87; seguimiento cerrado 30 abril 2026; porcentaje incongruente con mEq/mL"
+    },
+    "ropsohn_ficha": {
+      "url": "https://www.ropsohn.com.co/wp-content/uploads/2024/10/Cloruro-de-potasio-solucion-inyectable.pdf",
+      "localizador": "AR 412 ANEXO 019 V00, p.1,2; no inserto final"
+    },
+    "ropsohn_web": {
+      "url": "https://www.ropsohn.com.co/productos/cloruro-de-potasio-app-x-10-ml/",
+      "localizador": "composición web dice 1,49 g/mL, ficha 1,49 g/10 mL; no usar la web para cálculo"
+    }
+  },
+  "conteos": {
+    "filas_amplias": 878,
+    "expedientes_amplios": 58,
+    "filas_exactas": 13,
+    "expedientes_candidatos": 4,
+    "cum_unicos": 12,
+    "activos_nominales": 10,
+    "activos_muestra": 1,
+    "muestra_variantes": [
+      "No",
+      "Si"
+    ],
+    "inactivos": 2,
+    "temporal_sin_CUM": 2,
+    "fichas_fabricante": 1,
+    "insertos_finales": 0
+  },
+  "productos": [
+    {
+      "expediente": "1980597",
+      "producto": "CLORURO DE POTASIO INYECTABLE 2MEQ/ML..",
+      "titular": "LABORATORIOS RYAN DE COLOMBIA S.A.S",
+      "registrosanitario": "INVIMA 2019M-002204-R3",
+      "estadoregistro": "Vigente",
+      "atc": "B05XA01",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "ingredientes": [
+        {
+          "principioactivo": "CLORURO DE POTASIO",
+          "cantidad": "1.491",
+          "unidadmedida": "g",
+          "unidadreferencia": "AMPOLLA"
+        }
+      ],
+      "tipo": "concentrado 2 mEq/mL, ampolla de 10 mL; requiere dilución verificada",
+      "registro_octubre_pagina": 42,
+      "cum": [
+        {
+          "codigo": "1980597-1",
+          "estado": "Activo",
+          "es_muestra": "No",
+          "cantidad_reportada": "1000",
+          "descripcion": "CAJA CARTON POR 100 AMPOLLAS INCOLORAS VIDRIO TIPO I POR 10 ML CADA UNA.",
+          "via": "INTRAVENOSA",
+          "filas_origen": 1
+        },
+        {
+          "codigo": "1980597-2",
+          "estado": "Activo",
+          "es_muestra": "No",
+          "cantidad_reportada": "2000",
+          "descripcion": "CAJA CARTON POR 200 AMPOLLAS INCOLORAS VIDRIO TIPO I POR 10 ML CADA UNA.",
+          "via": "INTRAVENOSA",
+          "filas_origen": 1
+        }
+      ],
+      "inserto_final": "no verificado",
+      "ips": "no verificado",
+      "ficha_fabricante": "no localizada"
+    },
+    {
+      "expediente": "19939225",
+      "producto": "CLORURO DE POTASIO 2 MEQ/ML",
+      "titular": "LABORATORIOS MEDIFARMA S.A.S",
+      "registrosanitario": "INVIMA 2020M-0002795-R2",
+      "estadoregistro": "Vigente",
+      "atc": "B05XA01",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "ingredientes": [
+        {
+          "principioactivo": "CLORURO DE POTASIO20 MEQ.",
+          "cantidad": "1.491",
+          "unidadmedida": "g",
+          "unidadreferencia": "AMPOLLA CON 10 MLDE SOLUCIÓN INYECTABLE"
+        }
+      ],
+      "tipo": "concentrado 2 mEq/mL, ampolla de 10 mL; requiere dilución verificada",
+      "registro_octubre_pagina": 68,
+      "cum": [
+        {
+          "codigo": "19939225-1",
+          "estado": "Activo",
+          "es_muestra": "No",
+          "cantidad_reportada": "25",
+          "descripcion": "AMPOLLA EN POLIETILENO ATÓXICO DE BAJA DENSIDAD POR 10 ML. CAJA POR 25 AMPOLLAS",
+          "via": "INTRAVENOSA",
+          "filas_origen": 1
+        },
+        {
+          "codigo": "19939225-2",
+          "estado": "Inactivo",
+          "es_muestra": "No",
+          "cantidad_reportada": "100",
+          "descripcion": "BOLSA X 100 ML",
+          "via": "INTRAVENOSA",
+          "filas_origen": 1
+        },
+        {
+          "codigo": "19939225-3",
+          "estado": "Activo",
+          "es_muestra": "No",
+          "cantidad_reportada": "24",
+          "descripcion": "AMPOLLA EN POLIETILENO ATÓXICO DE BAJA DENSIDAD POR 10 ML. CAJA POR 24 AMPOLLAS.",
+          "via": "INTRAVENOSA",
+          "filas_origen": 1
+        },
+        {
+          "codigo": "19939225-4",
+          "estado": "Activo",
+          "es_muestra": "No",
+          "cantidad_reportada": "48",
+          "descripcion": "AMPOLLA EN POLIETILENO ATÓXICO DE BAJA DENSIDAD POR 10 ML. CAJA POR 48 AMPOLLAS.",
+          "via": "INTRAVENOSA",
+          "filas_origen": 1
+        }
+      ],
+      "inserto_final": "no verificado",
+      "ips": "no verificado",
+      "ficha_fabricante": "no localizada"
+    },
+    {
+      "expediente": "20039730",
+      "producto": "CLORURO DE POTASIO 20 MEQ EN SODIO CLORURO 0.9 % POR 100 ML",
+      "titular": "LABORATORIOS MEDIFARMA S.A.S",
+      "registrosanitario": "INVIMA 2020M-0013167-R1",
+      "estadoregistro": "Vigente",
+      "atc": "B05XA01",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "ingredientes": [
+        {
+          "principioactivo": "CLORURO DE POTASIO",
+          "cantidad": "1.491",
+          "unidadmedida": "g",
+          "unidadreferencia": "100 ML. DE SOLUCION INYECTABLE"
+        },
+        {
+          "principioactivo": "CLORURO DE SODIO",
+          "cantidad": "0.9",
+          "unidadmedida": "g",
+          "unidadreferencia": "100 ML. DE SOLUCION INYECTABLE"
+        }
+      ],
+      "tipo": "mezcla industrial concentrada 20 mEq/100 mL; no asumir lista para perfusión",
+      "registro_octubre_pagina": 174,
+      "cum": [
+        {
+          "codigo": "20039730-1",
+          "estado": "Activo",
+          "es_muestra": "No",
+          "cantidad_reportada": "1",
+          "descripcion": "BOLSA POR 100 ML EN POLIETILENO ATOXICO DE BAJA DENSIDAD (PEBD)",
+          "via": "INTRAVENOSA",
+          "filas_origen": 2
+        }
+      ],
+      "inserto_final": "no verificado",
+      "ips": "no verificado",
+      "ficha_fabricante": "no localizada"
+    },
+    {
+      "expediente": "211363",
+      "producto": "CLORURO DE POTASIO SOLUCION INYECTABLE",
+      "titular": "ROPSOHN THERAPEUTICS S.A.S.",
+      "registrosanitario": "INVIMA 2023M-012758-R2",
+      "estadoregistro": "Vigente",
+      "atc": "B05XA01",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "ingredientes": [
+        {
+          "principioactivo": "CLORURO DE POTASIO EQUIVALENTE A 2 MEQ/ML",
+          "cantidad": "1.49",
+          "unidadmedida": "g",
+          "unidadreferencia": "AMPOULEPACK DE 10 ML"
+        }
+      ],
+      "tipo": "concentrado 2 mEq/mL, ampolla de 10 mL; requiere dilución verificada",
+      "registro_octubre_pagina": 34,
+      "cum": [
+        {
+          "codigo": "211363-1",
+          "estado": "Activo",
+          "es_muestra": "No",
+          "cantidad_reportada": "10",
+          "descripcion": "1AMPOULEPACK EN PEBD POR 10 ML EN CAJA PLEGADIZA.",
+          "via": "INTRAVENOSA",
+          "filas_origen": 1
+        },
+        {
+          "codigo": "211363-2",
+          "estado": "Activo",
+          "es_muestra": "No",
+          "cantidad_reportada": "24",
+          "descripcion": "24 AMPOULEPACK EN PEBD POR 10 ML EN CAJA PLEGADIZA.",
+          "via": "INTRAVENOSA",
+          "filas_origen": 1
+        },
+        {
+          "codigo": "211363-3",
+          "estado": "Activo",
+          "es_muestra": "No",
+          "cantidad_reportada": "40",
+          "descripcion": "40 AMPOULEPACK EN PEBD POR 10 ML EN CAJA PLEGADIZA.",
+          "via": "INTRAVENOSA",
+          "filas_origen": 1
+        },
+        {
+          "codigo": "211363-4",
+          "estado": "Activo",
+          "es_muestra": "Si",
+          "cantidad_reportada": "40",
+          "descripcion": "MUESTRA MÉDICA: 40 AMPOULEPACK EN PEBD POR 10 ML EN CAJA PLEGADIZA.",
+          "via": "INTRAVENOSA",
+          "filas_origen": 1
+        },
+        {
+          "codigo": "211363-5",
+          "estado": "Inactivo",
+          "es_muestra": "No",
+          "cantidad_reportada": "40",
+          "descripcion": "USO INSTITUCIONAL: 40 AMPOULEPACK EN PEBD POR 10 ML EN CAJA PLEGADIZA.",
+          "via": "INTRAVENOSA",
+          "filas_origen": 1
+        }
+      ],
+      "inserto_final": "no verificado",
+      "ips": "no verificado",
+      "ficha_fabricante": "AR 412 ANEXO 019 V00; conflicto página web por unidad de volumen"
+    }
+  ],
+  "exclusiones": {
+    "otros_expedientes_en_busqueda_amplia": 54,
+    "criterio": "soluciones multielectrolíticas, rehidratación oral, irrigación/oftálmicos, nutrición, otros; no equivalen a KCl medicinal para reposición",
+    "temporales_sin_CUM": [
+      {
+        "expediente": "19990900",
+        "registro": "INVIMA 2021M-0008305-R1",
+        "producto": "CLORURO DE POTASIO 14.9%",
+        "titular": "LABORATORIO SANDERSON S.A."
+      },
+      {
+        "expediente": "19992186",
+        "registro": "INVIMA 2019M-0009147-R1",
+        "producto": "CLORURO DE POTASIO 20 MEQ/10 ML",
+        "titular": "PROCAPS S.A."
+      }
+    ]
+  },
+  "pendientes": [
+    "No hay KCl oral monocomponente en la consulta; no inferir inexistencia ni emplear inyectable por vía oral.",
+    "Confirmar IPP de 4 registros, concentración, diluyente, estabilidad, acceso permitido, velocidad, vigilancia y ajuste renal.",
+    "Confirmar si bolsa 20039730 es para perfusión directa o requiere dilución adicional; no asumir aptitud periférica.",
+    "Resolver contradicción de factor diez fabricante web y ficha; no usar como instrucción de dosis."
+  ]
+}
