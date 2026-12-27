@@ -1,0 +1,390 @@
+{
+  "fecha_colombia": "2026-12-27",
+  "base": "bfc0a7cfacafc8de90f3717f92aa44aadf7cac75",
+  "estado": "parcial, no aprobado ni ejecutable",
+  "fuentes": {
+    "cum": {
+      "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+      "filtro": "atc like 'B03AC%' or upper(principioactivo) like '%CARBOXIMALT%' or upper(principioactivo) like '%DERISOMALT%' or upper(producto) like '%MONOFER%' or upper(producto) like '%FERINJECT%'",
+      "filtro_exacto": "expediente in ('20042955','20251804','20285101','20300149')"
+    },
+    "vigentes": "https://www.invima.gov.co/biblioteca/download/146366",
+    "noviembre": "https://webservice.invima.gov.co/registros/202611.htm",
+    "acta_ferinject": "https://www.invima.gov.co/invima_website/static/attachments/medicamentos_sala_especializada_medicamentos_sintesis/acta_no._07_de_2025_sempb_cuarta_parte.pdf#page=9",
+    "acta_monofer": "https://www.invima.gov.co/biblioteca/download/90751#page=3",
+    "abastecimiento": "https://www.invima.gov.co/biblioteca/download/146334#page=76",
+    "ads_resolucion_404": "https://webservice.invima.gov.co/registros/pdf/17040853_2026078364.pdf",
+    "redcyte_resolucion_404": "https://webservice.invima.gov.co/registros/pdf/17052130_2026078648.pdf"
+  },
+  "conteos": {
+    "filas_amplias": 127,
+    "expedientes_amplios": 14,
+    "filas_exactas": 46,
+    "expedientes_candidatos": 4,
+    "cum_unicos": 21,
+    "activos_nominales": 14,
+    "activos_muestra": 5,
+    "inactivos": 7,
+    "conceptos_regulatorios_con_posologia": 2,
+    "insertos_finales": 0
+  },
+  "productos": [
+    {
+      "expediente": "20042955",
+      "producto": "FERINJECT®",
+      "titular": "VIFOR INTERNATIONAL INC",
+      "registrosanitario": "INVIMA 2023M-0014026-R2",
+      "estadoregistro": "Vigente",
+      "atc": "B03AC01",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "complejo": "carboximaltosa",
+      "concentracion_nominal": "50 mg Fe/mL",
+      "ingredientes": [
+        {
+          "principioactivo": "CARBOXIMALTOSA DE HIERRO 1800 MGEQUIVALENTE A HIERRO",
+          "cantidad": "500",
+          "unidadmedida": "mg",
+          "unidadreferencia": "VIAL POR 10 ML"
+        }
+      ],
+      "evidencia": "octubre p.176, Acta 07/2025 parte 4 pp.9–16",
+      "IPP_final": "Acta concepto noviembre 2024, IPP final no obtenida",
+      "stock_ips": "sin verificar",
+      "cum": [
+        {
+          "codigo": "20042955-1",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "descripcion": "CAJA POR 1SIN DATOVIAL DE VIDRIO TIPO I. CON TAPON DE GOMA DE BROMOBUTILO Y TAPA DE ALUMINIOSIN DATOPOR 2ML C/U.",
+          "cantidad_empaque": "1",
+          "via": "INTRAVENOSA",
+          "filas_origen": 2
+        },
+        {
+          "codigo": "20042955-2",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "descripcion": "CAJA POR 2SIN DATOVIALSIN DATODE VIDRIO TIPO I. CON TAPON DE GOMA DE BROMOBUTILO Y TAPA DE ALUMINIOSIN DATOPOR 2ML C/U.",
+          "cantidad_empaque": "2",
+          "via": "INTRAVENOSA",
+          "filas_origen": 2
+        },
+        {
+          "codigo": "20042955-3",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "descripcion": "CAJA POR 5SIN DATOVIALSIN DATODE VIDRIO TIPO I. CON TAPON DE GOMA DE BROMOBUTILO Y TAPA DE ALUMINIOSIN DATOPOR 2ML C/U.",
+          "cantidad_empaque": "5",
+          "via": "INTRAVENOSA",
+          "filas_origen": 2
+        },
+        {
+          "codigo": "20042955-4",
+          "estado": "Inactivo",
+          "muestra": "Si",
+          "descripcion": "CAJA POR 1SIN DATOVIAL DE VIDRIO TIPO I. CON TAPON DE GOMA DE BROMOBUTILO Y TAPA DE ALUMINIOSIN DATOPOR 2ML C/U.MUESTRA MEDICA",
+          "cantidad_empaque": "1",
+          "via": "INTRAVENOSA",
+          "filas_origen": 2
+        },
+        {
+          "codigo": "20042955-5",
+          "estado": "Inactivo",
+          "muestra": "Si",
+          "descripcion": "CAJA POR 2SIN DATOVIALSIN DATODE VIDRIO TIPO I. CON TAPON DE GOMA DE BROMOBUTILO Y TAPA DE ALUMINIOSIN DATOPOR 2ML C/U.MUESTRA MEDICA",
+          "cantidad_empaque": "2",
+          "via": "INTRAVENOSA",
+          "filas_origen": 2
+        },
+        {
+          "codigo": "20042955-6",
+          "estado": "Inactivo",
+          "muestra": "Si",
+          "descripcion": "CAJA POR 5SIN DATOVIALSIN DATODE VIDRIO TIPO I. CON TAPON DE GOMA DE BROMOBUTILO Y TAPA DE ALUMINIOSIN DATOPOR 2ML C/U.MUESTRA MEDICA",
+          "cantidad_empaque": "5",
+          "via": "INTRAVENOSA",
+          "filas_origen": 2
+        },
+        {
+          "codigo": "20042955-7",
+          "estado": "Activo",
+          "muestra": "No",
+          "descripcion": "CAJA POR 1 VIAL DE VIDRIO TIPO I. CON TAPÓN DE GOMA DE BROMOBUTILO Y TAPA DE ALUMINIO POR 10 ML",
+          "cantidad_empaque": "1",
+          "via": "INTRAVENOSA",
+          "filas_origen": 2
+        },
+        {
+          "codigo": "20042955-8",
+          "estado": "Activo",
+          "muestra": "No",
+          "descripcion": "CAJA POR 2 VIALES DE VIDRIO TIPO I. CON TAPÓN DE GOMA DE BROMOBUTILO Y TAPA DE ALUMINIO POR 10 ML",
+          "cantidad_empaque": "2",
+          "via": "INTRAVENOSA",
+          "filas_origen": 2
+        },
+        {
+          "codigo": "20042955-9",
+          "estado": "Activo",
+          "muestra": "No",
+          "descripcion": "CAJA POR 5 VIALES DE VIDRIO TIPO I. CON TAPÓN DE GOMA DE BROMOBUTILO Y TAPA DE ALUMINIO POR 10 ML",
+          "cantidad_empaque": "5",
+          "via": "INTRAVENOSA",
+          "filas_origen": 2
+        },
+        {
+          "codigo": "20042955-10",
+          "estado": "Activo",
+          "muestra": "Si",
+          "descripcion": "MUESTRA MÉDICA: CAJA POR 1 VIAL DE VIDRIO TIPO I. CON TAPÓN DE GOMA DE BROMOBUTILO Y TAPA DE ALUMINIO POR 10 ML",
+          "cantidad_empaque": "1",
+          "via": "INTRAVENOSA",
+          "filas_origen": 2
+        },
+        {
+          "codigo": "20042955-11",
+          "estado": "Activo",
+          "muestra": "No",
+          "descripcion": "CAJA DE CARTÓN CON 1 VIAL DE VIDRIO TIPO I INCOLORO X 20 ML (1000 MG HIERRO)",
+          "cantidad_empaque": "1",
+          "via": "INTRAVENOSA",
+          "filas_origen": 2
+        }
+      ]
+    },
+    {
+      "expediente": "20251804",
+      "producto": "MONOFER®",
+      "titular": "PHARMACOSMOS A/S",
+      "registrosanitario": "INVIMA 2025M-0022426",
+      "estadoregistro": "Vigente",
+      "atc": "B03AC02",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "complejo": "derisomaltosa",
+      "concentracion_nominal": "100 mg Fe/mL",
+      "ingredientes": [
+        {
+          "principioactivo": "DERISOMALTOSA FÉRRICA 417MG EQUIVALENTE A 100MG DE HIERRO (III)",
+          "cantidad": "100",
+          "unidadmedida": "mg",
+          "unidadreferencia": "CADA ML DE SOLUCIÓN INYECTABLE"
+        }
+      ],
+      "evidencia": "octubre p.370, Acta 08/2025 parte 3 pp.3–11",
+      "IPP_final": "Acta recomienda IPP febrero 2025; IPP final no obtenida",
+      "stock_ips": "sin verificar",
+      "cum": [
+        {
+          "codigo": "20251804-1",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "descripcion": "CAJA X 1SIN DATOVIAL DE VIDRIO ESTÁNDAR. TIPO I CON TAPON DE GOMA DE CLOROBUTILO Y TAPON DE ALUMINIO FLIP- OFF DE ALUMINIO",
+          "cantidad_empaque": "1",
+          "via": "INTRAVENOSA",
+          "filas_origen": 3
+        },
+        {
+          "codigo": "20251804-2",
+          "estado": "Activo",
+          "muestra": "No",
+          "descripcion": "CAJA X 1 VIAL POR 10ML DE VIDRIO ESTÁNDAR. TIPO I CON TAPÓN DE GOMA DE CLOROBUTILO Y TAPÓN DE ALUMINIO FLIP- OFF DE ALUMINIO",
+          "cantidad_empaque": "1",
+          "via": "INTRAVENOSA",
+          "filas_origen": 3
+        },
+        {
+          "codigo": "20251804-3",
+          "estado": "Activo",
+          "muestra": "No",
+          "descripcion": "CAJA X 1 VIAL POR 5ML DE VIDRIO ESTÁNDAR. TIPO I CON TAPÓN DE GOMA DE CLOROBUTILO Y TAPÓN DE ALUMINIO FLIP- OFF DE ALUMINIO",
+          "cantidad_empaque": "1",
+          "via": "INTRAVENOSA",
+          "filas_origen": 3
+        },
+        {
+          "codigo": "20251804-4",
+          "estado": "Activo",
+          "muestra": "Si",
+          "descripcion": "MUESTRA MÉDICA: CAJA X 1 VIAL POR 5ML DE VIDRIO ESTÁNDAR. TIPO I CON TAPÓN DE GOMA DE CLOROBUTILO Y TAPÓN DE ALUMINIO FLIP- OFF DE ALUMINIO",
+          "cantidad_empaque": "1",
+          "via": "INTRAVENOSA",
+          "filas_origen": 3
+        },
+        {
+          "codigo": "20251804-5",
+          "estado": "Activo",
+          "muestra": "Si",
+          "descripcion": "MUESTRA MÉDICA: CAJA X 1 VIAL POR 10ML DE VIDRIO ESTÁNDAR. TIPO I CON TAPÓN DE GOMA DE CLOROBUTILO Y TAPÓN DE ALUMINIO FLIP- OFF DE ALUMINIO",
+          "cantidad_empaque": "1",
+          "via": "INTRAVENOSA",
+          "filas_origen": 3
+        }
+      ]
+    },
+    {
+      "expediente": "20285101",
+      "producto": "ADS-ALEFER® 50 MG/ML",
+      "titular": "ADS PHARMA S.A.S.",
+      "registrosanitario": "INVIMA 2026M-0023068",
+      "estadoregistro": "Vigente",
+      "atc": "B03AC01",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "complejo": "carboximaltosa",
+      "concentracion_nominal": "50 mg Fe/mL",
+      "ingredientes": [
+        {
+          "principioactivo": "HIERRO CARBOXIMALTOSA 180.0 MG EQUIVALENTE A HIERRO",
+          "cantidad": "50",
+          "unidadmedida": "mg",
+          "unidadreferencia": "1 ML DE SOLUCION INYECTABLE"
+        }
+      ],
+      "evidencia": "noviembre webservice resolución 2026078364, PDF 404",
+      "IPP_final": "no obtenido",
+      "stock_ips": "sin verificar",
+      "cum": [
+        {
+          "codigo": "20285101-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "descripcion": "CAJA PLEGADIZA CON 1 VIAL DE VIDRIO TIPO I TRANSPARENTE CON TAPON EN BROMOBUTILO Y AGRAFE EN ALUMINIO Y TAPA FLIP OFF COLOR ROJO POR 10 ML",
+          "cantidad_empaque": "1",
+          "via": "INTRAVENOSA",
+          "filas_origen": 1
+        }
+      ]
+    },
+    {
+      "expediente": "20300149",
+      "producto": "REDCYTEPLUS® (50 MG/ML) 500MG/10ML SOLUCIÓN INYECTABLE",
+      "titular": "DR. REDDY´S LABORATORIES LIMITED",
+      "registrosanitario": "INVIMA 2026M-0023074",
+      "estadoregistro": "Vigente",
+      "atc": "B03AC01",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "complejo": "carboximaltosa",
+      "concentracion_nominal": "50 mg Fe/mL",
+      "ingredientes": [
+        {
+          "principioactivo": "CONTIENE HIERRO CARBOXIMALTOSA EQUIVALENTE A HIERRO",
+          "cantidad": "50",
+          "unidadmedida": "mg",
+          "unidadreferencia": "1 ML"
+        }
+      ],
+      "evidencia": "noviembre webservice resolución 2026078648, PDF 404",
+      "IPP_final": "no obtenido",
+      "stock_ips": "sin verificar",
+      "cum": [
+        {
+          "codigo": "20300149-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "descripcion": "MARCA: CAJA CON 1 VIAL DE VIDRIO TIPO I TRANSPARENTE DE 10 ML DE SOLUCIÓN INYECTABLE (500MG/10ML) CON TAPÓN DE CAUCHO DE CLOROBUTILO GRIS RECUBIERTO Y TAPA FLIP-OFF AZUL",
+          "cantidad_empaque": "1",
+          "via": "INTRAVENOSA",
+          "filas_origen": 2
+        },
+        {
+          "codigo": "20300149-2",
+          "estado": "Activo",
+          "muestra": "No",
+          "descripcion": "GENÉRICO: CAJA CON 1 VIAL DE VIDRIO TIPO I TRANSPARENTE DE 10 ML DE SOLUCIÓN INYECTABLE (500MG/10ML) CON TAPÓN DE CAUCHO DE CLOROBUTILO GRIS RECUBIERTO Y TAPA FLIP-OFF AZUL.",
+          "cantidad_empaque": "1",
+          "via": "INTRAVENOSA",
+          "filas_origen": 2
+        },
+        {
+          "codigo": "20300149-3",
+          "estado": "Activo",
+          "muestra": "Si",
+          "descripcion": "MARCA - MUESTRA MEDICA: CAJA CON 1 VIAL DE VIDRIO TIPO I TRANSPARENTE DE 10 ML DE SOLUCIÓN INYECTABLE (500MG/10ML) CON TAPÓN DE CAUCHO DE CLOROBUTILO GRIS RECUBIERTO Y TAPA FLIP-OFF AZUL.",
+          "cantidad_empaque": "1",
+          "via": "INTRAVENOSA",
+          "filas_origen": 2
+        },
+        {
+          "codigo": "20300149-4",
+          "estado": "Activo",
+          "muestra": "Si",
+          "descripcion": "GENÉRICO - MUESTRA MÉDICA: CAJA CON 1 VIAL DE VIDRIO TIPO I TRANSPARENTE DE 10 ML DE SOLUCIÓN INYECTABLE (500MG/10ML) CON TAPÓN DE CAUCHO DE CLOROBUTILO GRIS RECUBIERTO Y TAPA FLIP-OFF AZUL.",
+          "cantidad_empaque": "1",
+          "via": "INTRAVENOSA",
+          "filas_origen": 2
+        }
+      ]
+    }
+  ],
+  "exclusiones": [
+    "No sumar exposiciones de otros complejos; el código ATC B03AC02 mezcla sacarato, Monofer e incluso orales.",
+    "Otros diez expedientes de filtro amplio: ocho de sacarosa/sacarato y dos jarabes, fuera de indicación IC evaluada."
+  ],
+  "otros_expedientes_contraste": [
+    {
+      "expediente": "13358",
+      "producto": "VENOFER INYECTABLE.",
+      "atc": "B03AC02",
+      "forma": "SOLUCION INYECTABLE"
+    },
+    {
+      "expediente": "19949577",
+      "producto": "EUROFER® JARABE",
+      "atc": "B03AC02",
+      "forma": "JARABE"
+    },
+    {
+      "expediente": "19954863",
+      "producto": "CHALVER HEMATIN FOL®",
+      "atc": "B03AC99",
+      "forma": "JARABE"
+    },
+    {
+      "expediente": "20037853",
+      "producto": "GLIRRON® 100 MG/5 ML",
+      "atc": "B03AC02",
+      "forma": "SOLUCION INYECTABLE"
+    },
+    {
+      "expediente": "20043426",
+      "producto": "HIERRO SACAROSA 100 MG / 5 ML",
+      "atc": "B03AC02",
+      "forma": "SOLUCION INYECTABLE"
+    },
+    {
+      "expediente": "20109030",
+      "producto": "COMPLEJO DE HIDROXIDO DE HIERRO EN SACAROSA EQUIVALENTE A 100 MG DE HIERRO ELEMENTAL INYECTABLE",
+      "atc": "B03AC02",
+      "forma": "SOLUCION INYECTABLE"
+    },
+    {
+      "expediente": "20120320",
+      "producto": "FERROQUEL",
+      "atc": "B03AC02",
+      "forma": "SOLUCION INYECTABLE"
+    },
+    {
+      "expediente": "20121570",
+      "producto": "FERROPURUM ®",
+      "atc": "B03AC02",
+      "forma": "SOLUCION INYECTABLE"
+    },
+    {
+      "expediente": "20201425",
+      "producto": "CHELTIN® IV SOLUCIÓN INYECTABLE",
+      "atc": "B03AC02",
+      "forma": "SOLUCION INYECTABLE"
+    },
+    {
+      "expediente": "20235717",
+      "producto": "HIERRO SACARATO SOLUCIÓN INYECTABLE",
+      "atc": "B03AC02",
+      "forma": "SOLUCION INYECTABLE"
+    }
+  ],
+  "pendientes": [
+    "IPP finales vigentes de cuatro productos y etiqueta exacta de cada envase.",
+    "CUM Ferinject 20 mL tiene ingrediente maestro 500 mg/10 mL pero descripción 1000 mg/20 mL: separar concentración y contenido total.",
+    "Monofer CUM 100 mg/mL no equivale a 417 mg/mL de hierro elemental.",
+    "No extrapolar pauta de Ferinject a ADS-Alefer/Redcyteplus sin IPP, ni a Monofer o sacarato."
+  ]
+}
