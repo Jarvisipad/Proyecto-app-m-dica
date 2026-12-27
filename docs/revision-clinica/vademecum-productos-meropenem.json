@@ -1,0 +1,2763 @@
+{
+  "fecha_consulta": "2026-12-27",
+  "estado": "candidato documental no aprobado; no indica stock ni uso",
+  "fuentes": {
+    "CUM": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+    "filtro": "atc='J01DH02' OR lower(principioactivo) like '%meropenem%' OR lower(producto) like '%meronem%'",
+    "contraste": "expediente in ('20179740','19973889','20010368','20010478','20180776','20180947') OR atc='J01DH52' OR lower(producto) like '%vaborbactam%' OR lower(principioactivo) like '%vaborbactam%'",
+    "octubre": "https://www.invima.gov.co/biblioteca/download/146366",
+    "temporales": "https://www.invima.gov.co/biblioteca/download/146368",
+    "abastecimiento": "https://www.invima.gov.co/biblioteca/download/146334",
+    "acta16": "https://www.invima.gov.co/biblioteca/download/122635#page=2",
+    "acta14": "https://www.invima.gov.co/biblioteca/download/90560#page=10",
+    "holland": "https://webservice.invima.gov.co/registros/202509.htm",
+    "deltapem": "https://webservice.invima.gov.co/registros/202510.htm"
+  },
+  "conteos": {
+    "filas_base": 199,
+    "filas_contraste": 8,
+    "expedientes": 23,
+    "cum_unicos": 110,
+    "activos_nominales": 76,
+    "muestras_activas": 4,
+    "inactivos": 34,
+    "expedientes_vigentes_octubre": 22,
+    "cum_vigentes_octubre": 106,
+    "activos_nominales_vigentes_octubre": 72,
+    "temporales_con_CUM": 1,
+    "activos_nominales_temporales_bloqueados": 4,
+    "iv_im_ambiguos": 2,
+    "iv_im_ambiguos_activos": 2,
+    "insertos_finales_verificados": 0
+  },
+  "productos": [
+    {
+      "expediente": "201199",
+      "producto": "MERONEM1G",
+      "registro": "INVIMA 2019M-006423-R2",
+      "titular": "PFIZER S.A.S.",
+      "estado_registro_CUM": "Vigente",
+      "forma": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "registro_octubre_vigentes": [
+        {
+          "pagina": 32,
+          "texto": "745         201199             MERONEM 1G               EQUIVALENTE A MEROPENEM           INVIMA 2019M-006423-R2           Vigente      IMPORTAR Y VENDER           PFIZER S.A.S."
+        }
+      ],
+      "registro_octubre_temporal": [],
+      "roles": [
+        {
+          "nombre": "ACS DOBFAR S.P.A.",
+          "rol": "FABRICANTE"
+        },
+        {
+          "nombre": "ACS DOBFAR SPA",
+          "rol": "FABRICANTE"
+        },
+        {
+          "nombre": "PFIZER S.A.S.",
+          "rol": "IMPORTADOR"
+        },
+        {
+          "nombre": "SUMITOMO PHARMACEUTICALS CO. LTDA.",
+          "rol": "FABRICANTE"
+        }
+      ],
+      "CUM": [
+        {
+          "cum": "201199-1",
+          "estado": "Inactivo",
+          "muestra": "Si",
+          "cantidad_empaque": "10",
+          "descripcion": "MUESTRA MEDICA: CAJA POR 10 FRASCOS AMPULAS. FRASCO AMPULA DE 30 ML. X 1 G. DE POLVO.",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEROPENEM TRIHIDRATO (1.140) EQUIVALENTE A MEROPENEM ANHIDRO",
+              "cantidad": "1000",
+              "unidad": "mg",
+              "referencia": "FRASCO AMPOLLA"
+            }
+          ]
+        },
+        {
+          "cum": "201199-2",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "10",
+          "descripcion": "CAJA POR 10 FRASCOS AMPULAS. FRASCO AMPULA DE 30 ML. POR 1 G. DE POLVO.",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEROPENEM TRIHIDRATO (1.140) EQUIVALENTE A MEROPENEM ANHIDRO",
+              "cantidad": "1000",
+              "unidad": "mg",
+              "referencia": "FRASCO AMPOLLA"
+            }
+          ]
+        },
+        {
+          "cum": "201199-3",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidad_empaque": "10",
+          "descripcion": "SEGURO SOCIAL: CAJA POR 10 FRASCOS AMPULAS. FRASCO AMPULA DE 30 ML. POR 1 G. DE POLVO.",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEROPENEM TRIHIDRATO (1.140) EQUIVALENTE A MEROPENEM ANHIDRO",
+              "cantidad": "1000",
+              "unidad": "mg",
+              "referencia": "FRASCO AMPOLLA"
+            }
+          ]
+        }
+      ],
+      "insertos_finales_verificados": 0,
+      "estado": "contraste documental; no habilitado",
+      "alerta": "MERONEM actas 2015–2016 AstraZeneca histórico; titular Pfizer listado octubre. No equiparar ficha AEMPS con inserto colombiano."
+    },
+    {
+      "expediente": "201200",
+      "producto": "MERONEM®500 MG",
+      "registro": "INVIMA 2019M-006499-R2",
+      "titular": "PFIZER S.A.S.",
+      "estado_registro_CUM": "Vigente",
+      "forma": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "registro_octubre_vigentes": [
+        {
+          "pagina": 32,
+          "texto": "746         201200           MERONEM® 500 MG            EQUIVALENTE A MEROPENEM           INVIMA 2019M-006499-R2           Vigente      IMPORTAR Y VENDER           PFIZER S.A.S."
+        }
+      ],
+      "registro_octubre_temporal": [],
+      "roles": [
+        {
+          "nombre": "ACS DOBFAR S.P.A.",
+          "rol": "FABRICANTE"
+        },
+        {
+          "nombre": "PFIZER S.A.S.",
+          "rol": "IMPORTADOR"
+        },
+        {
+          "nombre": "SUMITOMO PHARMACEUTICALS CO. LTDA.",
+          "rol": "FABRICANTE"
+        }
+      ],
+      "CUM": [
+        {
+          "cum": "201200-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "5",
+          "descripcion": "CAJASIN DATODESIN DATOCARTÓNSIN DATOPOR 10 FRASCOS ÁMPULASSIN DATODE 20 ML.POR 500 MG. DE POLVO.",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEROPENEM TRIHIDRATADOEQUIVALENTE A MEROPENEM ANHIDRO",
+              "cantidad": "500",
+              "unidad": "mg",
+              "referencia": "FRASCO"
+            }
+          ]
+        },
+        {
+          "cum": "201200-2",
+          "estado": "Inactivo",
+          "muestra": "Si",
+          "cantidad_empaque": "5",
+          "descripcion": "MUESTRA MEDICA: CAJA DESIN DATOCARTÓNSIN DATOPOR 10 FRASCOS ÁMPULAS DE 20 ML. POR 500 MG.",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEROPENEM TRIHIDRATADOEQUIVALENTE A MEROPENEM ANHIDRO",
+              "cantidad": "500",
+              "unidad": "mg",
+              "referencia": "FRASCO"
+            }
+          ]
+        },
+        {
+          "cum": "201200-3",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidad_empaque": "5",
+          "descripcion": "SEGUROSIN DATOSOCIAL : CAJA DESIN DATOCARTÓN POR 10 FRASCOS ÁMPULAS DE 20 ML. POR 500 MG.",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEROPENEM TRIHIDRATADOEQUIVALENTE A MEROPENEM ANHIDRO",
+              "cantidad": "500",
+              "unidad": "mg",
+              "referencia": "FRASCO"
+            }
+          ]
+        },
+        {
+          "cum": "201200-4",
+          "estado": "Activo",
+          "muestra": "Si",
+          "cantidad_empaque": "5",
+          "descripcion": "MUESTRA MEDICA: CAJASIN DATODESIN DATOCARTÓNSIN DATOPOR 10 FRASCOS ÁMPULASSIN DATODE VIDRIO DE 20 ML .POR 500 MG DE POLVO",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEROPENEM TRIHIDRATADOEQUIVALENTE A MEROPENEM ANHIDRO",
+              "cantidad": "500",
+              "unidad": "mg",
+              "referencia": "FRASCO"
+            }
+          ]
+        }
+      ],
+      "insertos_finales_verificados": 0,
+      "estado": "contraste documental; no habilitado",
+      "alerta": "MERONEM actas 2015–2016 AstraZeneca histórico; titular Pfizer listado octubre. No equiparar ficha AEMPS con inserto colombiano."
+    },
+    {
+      "expediente": "19942150",
+      "producto": "MEROPENEM 1G POLVO ESTERIL PARA SOLUCION INYECTABLE",
+      "registro": "INVIMA 2020M-0003839-R2",
+      "titular": "VITALIS S.A.C.I.",
+      "estado_registro_CUM": "Vigente",
+      "forma": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "registro_octubre_vigentes": [
+        {
+          "pagina": 71,
+          "texto": "1685        19942150                                                                      INVIMA 2020M-0003839-R2          Vigente         FABRICAR Y VENDER                VITALIS S.A.C.I."
+        }
+      ],
+      "registro_octubre_temporal": [],
+      "roles": [
+        {
+          "nombre": "VITALIS S.A.C.I.. COMPLEJO SOPÓ. PLANTA 6",
+          "rol": "FABRICANTE"
+        }
+      ],
+      "CUM": [
+        {
+          "cum": "19942150-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "1",
+          "descripcion": "CAJA POR 1 FRASCO VIAL DE VIDRIO TIPO I INCOLORO. CON TAPON GRIS DE BROMOBUTILO Y AGRAFE DE ALUMINIO CON FLIP OFF",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEROPENEM TRIHIDRATO 1.14 G EQUIVALENTE A MEROPENEM BASE",
+              "cantidad": "1",
+              "unidad": "g",
+              "referencia": "FRASCO VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "19942150-2",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "2",
+          "descripcion": "CAJA POR 2 FRASCOS VIAL DE VIDRIO TIPO I INCOLORO. CON TAPON GRIS DE BROMOBUTILO Y AGRAFE DE ALUMINIO CON FLIP OFF",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEROPENEM TRIHIDRATO 1.14 G EQUIVALENTE A MEROPENEM BASE",
+              "cantidad": "1",
+              "unidad": "g",
+              "referencia": "FRASCO VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "19942150-3",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "3",
+          "descripcion": "CAJA POR 3 FRASCOS VIAL DE VIDRIO TIPO I INCOLORO. CON TAPON GRIS DE BROMOBUTILO Y AGRAFE DE ALUMINIO CON FLIP OFFAZUL.",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEROPENEM TRIHIDRATO 1.14 G EQUIVALENTE A MEROPENEM BASE",
+              "cantidad": "1",
+              "unidad": "g",
+              "referencia": "FRASCO VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "19942150-4",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "6",
+          "descripcion": "CAJA POR 6 FRASCOS VIAL DE VIDRIO TIPO I INCOLORO. CON TAPON GRIS DE BROMOBUTILO Y AGRAFE DE ALUMINIO CON FLIP OFF",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEROPENEM TRIHIDRATO 1.14 G EQUIVALENTE A MEROPENEM BASE",
+              "cantidad": "1",
+              "unidad": "g",
+              "referencia": "FRASCO VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "19942150-5",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "10",
+          "descripcion": "CAJA POR 10 FRASCOS VIAL DE VIDRIO TIPO I INCOLORO. CON TAPON GRIS DE BROMOBUTILO Y AGRAFE DE ALUMINIO CON FLIP OFF",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEROPENEM TRIHIDRATO 1.14 G EQUIVALENTE A MEROPENEM BASE",
+              "cantidad": "1",
+              "unidad": "g",
+              "referencia": "FRASCO VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "19942150-6",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "20",
+          "descripcion": "CAJA POR 20 FRASCOS VIAL DE VIDRIO TIPO I INCOLORO. CON TAPON GRIS DE BROMOBUTILO Y AGRAFE DE ALUMINIO CON FLIP OFF",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEROPENEM TRIHIDRATO 1.14 G EQUIVALENTE A MEROPENEM BASE",
+              "cantidad": "1",
+              "unidad": "g",
+              "referencia": "FRASCO VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "19942150-7",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "25",
+          "descripcion": "CAJA POR 25 FRASCOS VIAL DE VIDRIO TIPO I INCOLORO. CON TAPON GRIS DE BROMOBUTILO Y AGRAFE DE ALUMINIO CON FLIP OFF",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEROPENEM TRIHIDRATO 1.14 G EQUIVALENTE A MEROPENEM BASE",
+              "cantidad": "1",
+              "unidad": "g",
+              "referencia": "FRASCO VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "19942150-8",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "50",
+          "descripcion": "CAJA POR 50 FRASCOS VIAL DE VIDRIO TIPO I INCOLORO. CON TAPON GRIS DE BROMOBUTILO Y AGRAFE DE ALUMINIO CON FLIP OFF",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEROPENEM TRIHIDRATO 1.14 G EQUIVALENTE A MEROPENEM BASE",
+              "cantidad": "1",
+              "unidad": "g",
+              "referencia": "FRASCO VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "19942150-9",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "100",
+          "descripcion": "CAJA POR 100 FRASCOS VIAL DE VIDRIO TIPO I INCOLORO. CON TAPON GRIS DE BROMOBUTILO Y AGRAFE DE ALUMINIO CON FLIP OFF",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEROPENEM TRIHIDRATO 1.14 G EQUIVALENTE A MEROPENEM BASE",
+              "cantidad": "1",
+              "unidad": "g",
+              "referencia": "FRASCO VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "19942150-10",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "500",
+          "descripcion": "CAJA POR 500 FRASCOS VIAL DE VIDRIO TIPO I INCOLORO. CON TAPON GRIS DE BROMOBUTILO Y AGRAFE DE ALUMINIO CON FLIP OFF",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEROPENEM TRIHIDRATO 1.14 G EQUIVALENTE A MEROPENEM BASE",
+              "cantidad": "1",
+              "unidad": "g",
+              "referencia": "FRASCO VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "19942150-11",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "1000",
+          "descripcion": "CAJA POR 1000 FRASCOS VIAL DE VIDRIO TIPO I INCOLORO. CON TAPON GRIS DE BROMOBUTILO Y AGRAFE DE ALUMINIO CON FLIP OFF",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEROPENEM TRIHIDRATO 1.14 G EQUIVALENTE A MEROPENEM BASE",
+              "cantidad": "1",
+              "unidad": "g",
+              "referencia": "FRASCO VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "19942150-12",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "5",
+          "descripcion": "CAJA POR 5 FRASCOS VIAL DE VIDRIO TIPO I INCOLORO. CON TAPON GRIS DE BROMOBUTILO Y AGRAFE DE ALUMINIO CON FLIP OFF",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEROPENEM TRIHIDRATO 1.14 G EQUIVALENTE A MEROPENEM BASE",
+              "cantidad": "1",
+              "unidad": "g",
+              "referencia": "FRASCO VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "19942150-13",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "400",
+          "descripcion": "CAJA POR 400 FRASCOS VIAL DE VIDRIO TIPO I INCOLORO. CON TAPON GRIS DE BROMOBUTILO Y AGRAFE DE ALUMINIO CON FLIP OFF",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEROPENEM TRIHIDRATO 1.14 G EQUIVALENTE A MEROPENEM BASE",
+              "cantidad": "1",
+              "unidad": "g",
+              "referencia": "FRASCO VIAL"
+            }
+          ]
+        }
+      ],
+      "insertos_finales_verificados": 0,
+      "estado": "contraste documental; no habilitado"
+    },
+    {
+      "expediente": "19942152",
+      "producto": "MEROPENEM 500 MG POLVO ESTERIL PARA SOLUCION INYECTABLE",
+      "registro": "INVIMA 2020M-0003819-R2",
+      "titular": "VITALIS S.A.C.I.",
+      "estado_registro_CUM": "Vigente",
+      "forma": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "registro_octubre_vigentes": [
+        {
+          "pagina": 71,
+          "texto": "1686        19942152        ESTERIL PARA SOLUCION        TRIHIDRATO Y CARBONATO DE        INVIMA 2020M-0003819-R2          Vigente         FABRICAR Y VENDER                VITALIS S.A.C.I."
+        }
+      ],
+      "registro_octubre_temporal": [],
+      "roles": [
+        {
+          "nombre": "VITALIS S.A. C.I. COMPLEJO SOPO (PLANTA 6)",
+          "rol": "FABRICANTE"
+        }
+      ],
+      "CUM": [
+        {
+          "cum": "19942152-1",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidad_empaque": "0.6",
+          "descripcion": "CAJA PLEGADIZA EN CARTULINA X 1 FRASCO VIAL EN VIDRIO TIPO I INCOLORO. TAPÓN DE BROMOBUTILO COLOR GRIS Y AGRAFE TIPO FLIP OFF.",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEZCLA ESTERIL DE MEROPENEM TRIHIDRATO Y CARBONATO DE SODIO 690.02 MGEQUIVALENTE A MEROPENEM TRIHIDRATADO 570.5 MG (QUE CONTIENE 500 MG DE MEROPENEM)",
+              "cantidad": "500",
+              "unidad": "mg",
+              "referencia": "VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "19942152-2",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidad_empaque": "1.2",
+          "descripcion": "CAJA PLEGADIZA EN CARTULINA X 2 FRASCOS VIAL EN VIDRIO TIPO I COLOR BLANCO. TAPÀN GRIS EN CLOROBUTILO Y AGRAFE FLIP OFF. .",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEZCLA ESTERIL DE MEROPENEM TRIHIDRATO Y CARBONATO DE SODIO 690.02 MGEQUIVALENTE A MEROPENEM TRIHIDRATADO 570.5 MG (QUE CONTIENE 500 MG DE MEROPENEM)",
+              "cantidad": "500",
+              "unidad": "mg",
+              "referencia": "VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "19942152-3",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidad_empaque": "1.8",
+          "descripcion": "CAJA PLEGADIZA EN CARTULINA X 3 FRASCOS VIAL EN VIDRIO TIPO I COLOR BLANCO. TAPÀN GRIS EN CLOROBUTILO Y AGRAFE FLIP OFF. .",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEZCLA ESTERIL DE MEROPENEM TRIHIDRATO Y CARBONATO DE SODIO 690.02 MGEQUIVALENTE A MEROPENEM TRIHIDRATADO 570.5 MG (QUE CONTIENE 500 MG DE MEROPENEM)",
+              "cantidad": "500",
+              "unidad": "mg",
+              "referencia": "VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "19942152-4",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidad_empaque": "3",
+          "descripcion": "CAJA PLEGADIZA EN CARTULINA X 5 FRASCOS VIAL EN VIDRIO TIPO I COLOR BLANCO. TAPÀN GRIS EN CLOROBUTILO Y AGRAFE FLIP OFF. .",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEZCLA ESTERIL DE MEROPENEM TRIHIDRATO Y CARBONATO DE SODIO 690.02 MGEQUIVALENTE A MEROPENEM TRIHIDRATADO 570.5 MG (QUE CONTIENE 500 MG DE MEROPENEM)",
+              "cantidad": "500",
+              "unidad": "mg",
+              "referencia": "VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "19942152-5",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidad_empaque": "6",
+          "descripcion": "CAJA PLEGADIZA EN CARTULINA X 10 FRASCOS VIAL EN VIDRIO TIPO I COLOR BLANCO. TAPÀN GRIS EN CLOROBUTILO Y AGRAFE FLIP OFF. .",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEZCLA ESTERIL DE MEROPENEM TRIHIDRATO Y CARBONATO DE SODIO 690.02 MGEQUIVALENTE A MEROPENEM TRIHIDRATADO 570.5 MG (QUE CONTIENE 500 MG DE MEROPENEM)",
+              "cantidad": "500",
+              "unidad": "mg",
+              "referencia": "VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "19942152-6",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidad_empaque": "12",
+          "descripcion": "CAJA PLEGADIZA EN CARTULINA X 20 FRASCOS VIAL EN VIDRIO TIPO I COLOR BLANCO. TAPÀN GRIS EN CLOROBUTILO Y AGRAFE FLIP OFF. .",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEZCLA ESTERIL DE MEROPENEM TRIHIDRATO Y CARBONATO DE SODIO 690.02 MGEQUIVALENTE A MEROPENEM TRIHIDRATADO 570.5 MG (QUE CONTIENE 500 MG DE MEROPENEM)",
+              "cantidad": "500",
+              "unidad": "mg",
+              "referencia": "VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "19942152-7",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidad_empaque": "15",
+          "descripcion": "CAJA PLEGADIZA EN CARTULINA X 25 FRASCOS VIAL EN VIDRIO TIPO I COLOR BLANCO. TAPÀN GRIS EN CLOROBUTILO Y AGRAFE FLIP OFF. .",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEZCLA ESTERIL DE MEROPENEM TRIHIDRATO Y CARBONATO DE SODIO 690.02 MGEQUIVALENTE A MEROPENEM TRIHIDRATADO 570.5 MG (QUE CONTIENE 500 MG DE MEROPENEM)",
+              "cantidad": "500",
+              "unidad": "mg",
+              "referencia": "VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "19942152-8",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidad_empaque": "30",
+          "descripcion": "CAJA PLEGADIZA EN CARTULINA X 50 FRASCOS VIAL EN VIDRIO TIPO I COLOR BLANCO. TAPÀN GRIS EN CLOROBUTILO Y AGRAFE FLIP OFF. .",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEZCLA ESTERIL DE MEROPENEM TRIHIDRATO Y CARBONATO DE SODIO 690.02 MGEQUIVALENTE A MEROPENEM TRIHIDRATADO 570.5 MG (QUE CONTIENE 500 MG DE MEROPENEM)",
+              "cantidad": "500",
+              "unidad": "mg",
+              "referencia": "VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "19942152-9",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidad_empaque": "60",
+          "descripcion": "CAJA PLEGADIZA EN CARTULINA X 100 FRASCOS VIAL EN VIDRIO TIPO I COLOR BLANCO. TAPÀN GRIS EN CLOROBUTILO Y AGRAFE FLIP OFF. .",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEZCLA ESTERIL DE MEROPENEM TRIHIDRATO Y CARBONATO DE SODIO 690.02 MGEQUIVALENTE A MEROPENEM TRIHIDRATADO 570.5 MG (QUE CONTIENE 500 MG DE MEROPENEM)",
+              "cantidad": "500",
+              "unidad": "mg",
+              "referencia": "VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "19942152-10",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidad_empaque": "300",
+          "descripcion": "CAJA PLEGADIZA EN CARTULINA X 500 FRASCOS VIAL EN VIDRIO TIPO I COLOR BLANCO. TAPÀN GRIS EN CLOROBUTILO Y AGRAFE FLIP OFF. .",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEZCLA ESTERIL DE MEROPENEM TRIHIDRATO Y CARBONATO DE SODIO 690.02 MGEQUIVALENTE A MEROPENEM TRIHIDRATADO 570.5 MG (QUE CONTIENE 500 MG DE MEROPENEM)",
+              "cantidad": "500",
+              "unidad": "mg",
+              "referencia": "VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "19942152-11",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidad_empaque": "600",
+          "descripcion": "CAJA PLEGADIZA EN CARTULINA X 1000 FRASCOS VIAL EN VIDRIO TIPO I COLOR BLANCO. TAPÀN GRIS EN CLOROBUTILO Y AGRAFE FLIP OFF. .",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEZCLA ESTERIL DE MEROPENEM TRIHIDRATO Y CARBONATO DE SODIO 690.02 MGEQUIVALENTE A MEROPENEM TRIHIDRATADO 570.5 MG (QUE CONTIENE 500 MG DE MEROPENEM)",
+              "cantidad": "500",
+              "unidad": "mg",
+              "referencia": "VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "19942152-12",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "10",
+          "descripcion": "CAJA POR 10 VIALES DE VIDRIO INCOLORO TIPO I CON ETIQUETA. TAPÓN DE BROMOBUTILO GRIS Y AGRAFE DE ALUMINIO TIPO CEBRA FLIP-OFF. CON POLVO PARA RECONSTITUIR EQUIVALENTE A 500 MG DE MEROPENEM.",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEZCLA ESTERIL DE MEROPENEM TRIHIDRATO Y CARBONATO DE SODIO 690.02 MGEQUIVALENTE A MEROPENEM TRIHIDRATADO 570.5 MG (QUE CONTIENE 500 MG DE MEROPENEM)",
+              "cantidad": "500",
+              "unidad": "mg",
+              "referencia": "VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "19942152-13",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "50",
+          "descripcion": "CAJA POR 50 VIALES DE VIDRIO INCOLORO TIPO I CON ETIQUETA. TAPÓN DE BROMOBUTILO GRIS Y AGRAFE DE ALUMINIO TIPO CEBRA FLIP-OFF. CON POLVO PARA RECONSTITUIR EQUIVALENTE A 500 MG DE MEROPENEM.",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEZCLA ESTERIL DE MEROPENEM TRIHIDRATO Y CARBONATO DE SODIO 690.02 MGEQUIVALENTE A MEROPENEM TRIHIDRATADO 570.5 MG (QUE CONTIENE 500 MG DE MEROPENEM)",
+              "cantidad": "500",
+              "unidad": "mg",
+              "referencia": "VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "19942152-14",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "100",
+          "descripcion": "CAJA POR 100 VIALES DE VIDRIO INCOLORO TIPO I CON ETIQUETA. TAPÓN DE BROMOBUTILO GRIS Y AGRAFE DE ALUMINIO TIPO CEBRA FLIP-OFF. CON POLVO PARA RECONSTITUIR EQUIVALENTE A 500 MG DE MEROPENEM.",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEZCLA ESTERIL DE MEROPENEM TRIHIDRATO Y CARBONATO DE SODIO 690.02 MGEQUIVALENTE A MEROPENEM TRIHIDRATADO 570.5 MG (QUE CONTIENE 500 MG DE MEROPENEM)",
+              "cantidad": "500",
+              "unidad": "mg",
+              "referencia": "VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "19942152-15",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "1",
+          "descripcion": "CAJA POR UN VIAL DE VIDRIO INCOLORO TIPO I CON ETIQUETA. TAPÓN DE BROMOBUTILO GRIS Y AGRAFE DE ALUMINIO TIPO CEBRA FLIP-OFF. CON POLVO PARA RECONSTITUIR EQUIVALENTE A 500 MG DE MEROPENEM.",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEZCLA ESTERIL DE MEROPENEM TRIHIDRATO Y CARBONATO DE SODIO 690.02 MGEQUIVALENTE A MEROPENEM TRIHIDRATADO 570.5 MG (QUE CONTIENE 500 MG DE MEROPENEM)",
+              "cantidad": "500",
+              "unidad": "mg",
+              "referencia": "VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "19942152-16",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidad_empaque": "1",
+          "descripcion": "CAJA POR 1 VIAL DE VIDRIO INCOLORO TIPO I CON ETIQUETA. TAPÓN DE BROMOBUTILO GRIS Y AGRAFE DE ALUMINIO TIPO CEBRA FLIP-OFF. CON POLVO PARA RECONSTITUIR EQUIVALENTE A 500 MG DE MEROPENEM.",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEZCLA ESTERIL DE MEROPENEM TRIHIDRATO Y CARBONATO DE SODIO 690.02 MGEQUIVALENTE A MEROPENEM TRIHIDRATADO 570.5 MG (QUE CONTIENE 500 MG DE MEROPENEM)",
+              "cantidad": "500",
+              "unidad": "mg",
+              "referencia": "VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "19942152-17",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "2",
+          "descripcion": "CAJA POR 2 VIALES DE VIDRIO INCOLORO TIPO I CON ETIQUETA. TAPÓN DE BROMOBUTILO GRIS Y AGRAFE DE ALUMINIO TIPO CEBRA FLIP-OFF. CON POLVO PARA RECONSTITUIR EQUIVALENTE A 500 MG DE MEROPENEM.",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEZCLA ESTERIL DE MEROPENEM TRIHIDRATO Y CARBONATO DE SODIO 690.02 MGEQUIVALENTE A MEROPENEM TRIHIDRATADO 570.5 MG (QUE CONTIENE 500 MG DE MEROPENEM)",
+              "cantidad": "500",
+              "unidad": "mg",
+              "referencia": "VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "19942152-18",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "3",
+          "descripcion": "CAJA POR 3 VIALES DE VIDRIO INCOLORO TIPO I CON ETIQUETA. TAPÓN DE BROMOBUTILO GRIS Y AGRAFE DE ALUMINIO TIPO CEBRA FLIP-OFF. CON POLVO PARA RECONSTITUIR EQUIVALENTE A 500 MG DE MEROPENEM.",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEZCLA ESTERIL DE MEROPENEM TRIHIDRATO Y CARBONATO DE SODIO 690.02 MGEQUIVALENTE A MEROPENEM TRIHIDRATADO 570.5 MG (QUE CONTIENE 500 MG DE MEROPENEM)",
+              "cantidad": "500",
+              "unidad": "mg",
+              "referencia": "VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "19942152-19",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "5",
+          "descripcion": "CAJA POR 5 VIALES DE VIDRIO INCOLORO TIPO I CON ETIQUETA. TAPÓN DE BROMOBUTILO GRIS Y AGRAFE DE ALUMINIO TIPO CEBRA FLIP-OFF. CON POLVO PARA RECONSTITUIR EQUIVALENTE A 500 MG DE MEROPENEM.",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEZCLA ESTERIL DE MEROPENEM TRIHIDRATO Y CARBONATO DE SODIO 690.02 MGEQUIVALENTE A MEROPENEM TRIHIDRATADO 570.5 MG (QUE CONTIENE 500 MG DE MEROPENEM)",
+              "cantidad": "500",
+              "unidad": "mg",
+              "referencia": "VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "19942152-20",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "6",
+          "descripcion": "CAJA POR 6 VIALES DE VIDRIO INCOLORO TIPO I CON ETIQUETA. TAPÓN DE BROMOBUTILO GRIS Y AGRAFE DE ALUMINIO TIPO CEBRA FLIP-OFF. CON POLVO PARA RECONSTITUIR EQUIVALENTE A 500 MG DE MEROPENEM.",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEZCLA ESTERIL DE MEROPENEM TRIHIDRATO Y CARBONATO DE SODIO 690.02 MGEQUIVALENTE A MEROPENEM TRIHIDRATADO 570.5 MG (QUE CONTIENE 500 MG DE MEROPENEM)",
+              "cantidad": "500",
+              "unidad": "mg",
+              "referencia": "VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "19942152-21",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "20",
+          "descripcion": "CAJA POR 20 VIALES DE VIDRIO INCOLORO TIPO I CON ETIQUETA. TAPÓN DE BROMOBUTILO GRIS Y AGRAFE DE ALUMINIO TIPO CEBRA FLIP-OFF. CON POLVO PARA RECONSTITUIR EQUIVALENTE A 500 MG DE MEROPENEM.",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEZCLA ESTERIL DE MEROPENEM TRIHIDRATO Y CARBONATO DE SODIO 690.02 MGEQUIVALENTE A MEROPENEM TRIHIDRATADO 570.5 MG (QUE CONTIENE 500 MG DE MEROPENEM)",
+              "cantidad": "500",
+              "unidad": "mg",
+              "referencia": "VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "19942152-22",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "25",
+          "descripcion": "CAJA POR 25 VIALES DE VIDRIO INCOLORO TIPO I CON ETIQUETA. TAPÓN DE BROMOBUTILO GRIS Y AGRAFE DE ALUMINIO TIPO CEBRA FLIP-OFF. CON POLVO PARA RECONSTITUIR EQUIVALENTE A 500 MG DE MEROPENEM.",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEZCLA ESTERIL DE MEROPENEM TRIHIDRATO Y CARBONATO DE SODIO 690.02 MGEQUIVALENTE A MEROPENEM TRIHIDRATADO 570.5 MG (QUE CONTIENE 500 MG DE MEROPENEM)",
+              "cantidad": "500",
+              "unidad": "mg",
+              "referencia": "VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "19942152-23",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "400",
+          "descripcion": "CAJA POR 400 VIALES DE VIDRIO INCOLORO TIPO I CON ETIQUETA. TAPÓN DE BROMOBUTILO GRIS Y AGRAFE DE ALUMINIO TIPO CEBRA FLIP-OFF. CON POLVO PARA RECONSTITUIR EQUIVALENTE A 500 MG DE MEROPENEM.",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEZCLA ESTERIL DE MEROPENEM TRIHIDRATO Y CARBONATO DE SODIO 690.02 MGEQUIVALENTE A MEROPENEM TRIHIDRATADO 570.5 MG (QUE CONTIENE 500 MG DE MEROPENEM)",
+              "cantidad": "500",
+              "unidad": "mg",
+              "referencia": "VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "19942152-24",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "500",
+          "descripcion": "CAJA POR 500 VIALES DE VIDRIO INCOLORO TIPO I CON ETIQUETA. TAPÓN DE BROMOBUTILO GRIS Y AGRAFE DE ALUMINIO TIPO CEBRA FLIP-OFF. CON POLVO PARA RECONSTITUIR EQUIVALENTE A 500 MG DE MEROPENEM.",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEZCLA ESTERIL DE MEROPENEM TRIHIDRATO Y CARBONATO DE SODIO 690.02 MGEQUIVALENTE A MEROPENEM TRIHIDRATADO 570.5 MG (QUE CONTIENE 500 MG DE MEROPENEM)",
+              "cantidad": "500",
+              "unidad": "mg",
+              "referencia": "VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "19942152-25",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "1000",
+          "descripcion": "CAJA POR 1000 VIALES DE VIDRIO INCOLORO TIPO I CON ETIQUETA. TAPÓN DE BROMOBUTILO GRIS Y AGRAFE DE ALUMINIO TIPO CEBRA FLIP-OFF. CON POLVO PARA RECONSTITUIR EQUIVALENTE A 500 MG DE MEROPENEM.",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEZCLA ESTERIL DE MEROPENEM TRIHIDRATO Y CARBONATO DE SODIO 690.02 MGEQUIVALENTE A MEROPENEM TRIHIDRATADO 570.5 MG (QUE CONTIENE 500 MG DE MEROPENEM)",
+              "cantidad": "500",
+              "unidad": "mg",
+              "referencia": "VIAL"
+            }
+          ]
+        }
+      ],
+      "insertos_finales_verificados": 0,
+      "estado": "contraste documental; no habilitado"
+    },
+    {
+      "expediente": "19961388",
+      "producto": "MEROPENEM 1 G",
+      "registro": "INVIMA 2021M-0005798-R2",
+      "titular": "FARMALOGICA S.A.",
+      "estado_registro_CUM": "Vigente",
+      "forma": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "registro_octubre_vigentes": [
+        {
+          "pagina": 90,
+          "texto": "2148        19961388            MEROPENEM 1 G                                               INVIMA 2021M-0005798-R2        Vigente      FABRICAR Y VENDER          FARMALOGICA S.A."
+        }
+      ],
+      "registro_octubre_temporal": [],
+      "roles": [
+        {
+          "nombre": "FARMALOGICA S.A.",
+          "rol": "FABRICANTE"
+        }
+      ],
+      "CUM": [
+        {
+          "cum": "19961388-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "10",
+          "descripcion": "CAJA PLEGADIZA POR 10 FRASCOSSIN DATOVIAL X 1 G",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEROPENEM TRIHIDRATO 1.135 G ( EQUIVALENTE A MEROPENEM BASE)",
+              "cantidad": "1",
+              "unidad": "g",
+              "referencia": "FRASCO VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "19961388-2",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidad_empaque": "1",
+          "descripcion": "FRASCO X 1 G DE VIDRIO TIPO I.",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEROPENEM TRIHIDRATO 1.135 G ( EQUIVALENTE A MEROPENEM BASE)",
+              "cantidad": "1",
+              "unidad": "g",
+              "referencia": "FRASCO VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "19961388-3",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidad_empaque": "4",
+          "descripcion": "FRASCO VIAL X 4 G DE VIDRIO TIPO I.",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEROPENEM TRIHIDRATO 1.135 G ( EQUIVALENTE A MEROPENEM BASE)",
+              "cantidad": "1",
+              "unidad": "g",
+              "referencia": "FRASCO VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "19961388-4",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "1",
+          "descripcion": "CAJA PLEGADIZA POR 1 FRASCO VIAL X 1 G",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEROPENEM TRIHIDRATO 1.135 G ( EQUIVALENTE A MEROPENEM BASE)",
+              "cantidad": "1",
+              "unidad": "g",
+              "referencia": "FRASCO VIAL"
+            }
+          ]
+        }
+      ],
+      "insertos_finales_verificados": 0,
+      "estado": "contraste documental; no habilitado"
+    },
+    {
+      "expediente": "19978219",
+      "producto": "MEROPENEM1 G",
+      "registro": "INVIMA 2019M-0007641-R1",
+      "titular": "VICARFARMACEUTICA S.A.",
+      "estado_registro_CUM": "Vigente",
+      "forma": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "registro_octubre_vigentes": [
+        {
+          "pagina": 108,
+          "texto": "2572        19978219           MEROPENEM 1 G                 EQUIVALENTE A MEROPENEM          INVIMA 2019M-0007641-R1         Vigente      FABRICAR Y VENDER     VICAR FARMACEUTICA S.A."
+        }
+      ],
+      "registro_octubre_temporal": [],
+      "roles": [
+        {
+          "nombre": "VICARFARMACEUTICA S.A.",
+          "rol": "FABRICANTE"
+        },
+        {
+          "nombre": "VITALIS S.A.C.I. - PLANTA 6",
+          "rol": "FABRICANTE"
+        }
+      ],
+      "CUM": [
+        {
+          "cum": "19978219-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "10",
+          "descripcion": "CAJA PLEGADIZA CON 10 FRASCOS VIALES ENSIN DATOVIDRIO TRANSPARENTE TIPO I CON TAPÓN DE CAUCHO GRIS POR 1G CADA VIAL.",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEROPENEM TRIHIDRATO EQUIVALENTE A MEROPENEM ANHIDRO( ESTABILILZADO CON CARBONATO DE SODIO ANHIDRO.)",
+              "cantidad": "1",
+              "unidad": "g",
+              "referencia": "FRASCO VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "19978219-2",
+          "estado": "Activo",
+          "muestra": "Si",
+          "cantidad_empaque": "10",
+          "descripcion": "MUESTRA MEDICA: CAJA PLEGADIZA CON 10 FRASCOS VIALES EN VIDRIO TRANSPARENTE TIPO I CON TAPÓN DE CAUCHO GRIS POR 1G CADA VIAL.",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEROPENEM TRIHIDRATO EQUIVALENTE A MEROPENEM ANHIDRO( ESTABILILZADO CON CARBONATO DE SODIO ANHIDRO.)",
+              "cantidad": "1",
+              "unidad": "g",
+              "referencia": "FRASCO VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "19978219-3",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "24",
+          "descripcion": "CAJA PLEGADIZA CON 24 FRASCOS VIALES EN VIDRIO TRANSPARENTE TIPO I CON TAPÓN DE CAUCHO GRIS POR 1G CADA VIAL.",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEROPENEM TRIHIDRATO EQUIVALENTE A MEROPENEM ANHIDRO( ESTABILILZADO CON CARBONATO DE SODIO ANHIDRO.)",
+              "cantidad": "1",
+              "unidad": "g",
+              "referencia": "FRASCO VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "19978219-4",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "50",
+          "descripcion": "CAJA BANDEJA CON 50 FRASCOS VIALES EN VIDRIO TRANSPARENTE TIPO I CON TAPÓN DE CAUCHO GRIS POR 1G CADA VIAL.",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEROPENEM TRIHIDRATO EQUIVALENTE A MEROPENEM ANHIDRO( ESTABILILZADO CON CARBONATO DE SODIO ANHIDRO.)",
+              "cantidad": "1",
+              "unidad": "g",
+              "referencia": "FRASCO VIAL"
+            }
+          ]
+        }
+      ],
+      "insertos_finales_verificados": 0,
+      "estado": "contraste documental; no habilitado"
+    },
+    {
+      "expediente": "19981441",
+      "producto": "MEROPENEM PARA INYECCION USP POR 1000 MG",
+      "registro": "INVIMA 2023M-0007980-R2",
+      "titular": "VENUS REMEDIES LIMITED",
+      "estado_registro_CUM": "Vigente",
+      "forma": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "registro_octubre_vigentes": [
+        {
+          "pagina": 111,
+          "texto": "2653        19981441                                         (EQUIVALENTE A 1000 MG. DE     INVIMA 2023M-0007980-R2         Vigente      IMPORTAR Y VENDER      VENUS REMEDIES LIMITED"
+        }
+      ],
+      "registro_octubre_temporal": [],
+      "roles": [
+        {
+          "nombre": "QUIRUX MEDICAL SAS",
+          "rol": "IMPORTADOR"
+        },
+        {
+          "nombre": "VENUS REMEDIES LIMITED",
+          "rol": "FABRICANTE"
+        }
+      ],
+      "CUM": [
+        {
+          "cum": "19981441-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "1",
+          "descripcion": "CAJA PLEGADIZA POR UN VIAL DE VIDRIO TIPO I TRANSPARENTE E INCOLORO CON TAPON DE CAUCHO GRIS Y SELLO FLIP OFF DE ALUMINIO.",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEROPENEM TRIHIDRATO (EQUIVALENTE A 1000 MG. DE MEROPENEM ANHIDRO)",
+              "cantidad": "1000",
+              "unidad": "mg.",
+              "referencia": "VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "19981441-2",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "10",
+          "descripcion": "PAQUETE POR 10 VIALES (CADA VIAL EN CAJA INDIVIDUAL)",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEROPENEM TRIHIDRATO (EQUIVALENTE A 1000 MG. DE MEROPENEM ANHIDRO)",
+              "cantidad": "1000",
+              "unidad": "mg.",
+              "referencia": "VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "19981441-3",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "10",
+          "descripcion": "CAJA PLEGADIZA POR 10 VIALES.",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEROPENEM TRIHIDRATO (EQUIVALENTE A 1000 MG. DE MEROPENEM ANHIDRO)",
+              "cantidad": "1000",
+              "unidad": "mg.",
+              "referencia": "VIAL"
+            }
+          ]
+        }
+      ],
+      "insertos_finales_verificados": 0,
+      "estado": "contraste documental; no habilitado"
+    },
+    {
+      "expediente": "19987994",
+      "producto": "MEROPENEM 500 MG",
+      "registro": "INVIMA 2023M-0008044-R2",
+      "titular": "FARMALOGICA S.A.",
+      "estado_registro_CUM": "Vigente",
+      "forma": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "registro_octubre_vigentes": [
+        {
+          "pagina": 117,
+          "texto": "2804        19987994          MEROPENEM 500 MG                                             INVIMA 2023M-0008044-R2        Vigente      FABRICAR Y VENDER         FARMALOGICA S.A."
+        }
+      ],
+      "registro_octubre_temporal": [],
+      "roles": [
+        {
+          "nombre": "FARMALOGICA S.A.",
+          "rol": "FABRICANTE"
+        }
+      ],
+      "CUM": [
+        {
+          "cum": "19987994-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "10",
+          "descripcion": "CAJA POR 10 FRASCOS VIAL DE VIDRIO TIPO I CON TAPÓN DE SILICONA Y AGRAFE DE ALUMINIO",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEROPENEM SODICO USP 676MG EQUIVALENTE AMEROPENEM BASE",
+              "cantidad": "500",
+              "unidad": "mg",
+              "referencia": "FRASCO VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "19987994-2",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "1",
+          "descripcion": "CAJA PLEGADIZA POR 1 UN VIAL DE VIDRIO TIPO I CON TAPÓN DE SILICONA Y AGRAFE DE ALUMINIO",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEROPENEM SODICO USP 676MG EQUIVALENTE AMEROPENEM BASE",
+              "cantidad": "500",
+              "unidad": "mg",
+              "referencia": "FRASCO VIAL"
+            }
+          ]
+        }
+      ],
+      "insertos_finales_verificados": 0,
+      "estado": "contraste documental; no habilitado",
+      "alerta": "Vías IV/IM simultáneas en 2 CUM activos; no autorizar IM. CUM meropenem sódico 676 mg equivale 500 mg; verificar inserto."
+    },
+    {
+      "expediente": "20010367",
+      "producto": "MEROBAC® 1 G",
+      "registro": "INVIMA 2020M-0010486-R1",
+      "titular": "PROCAPS S.A.",
+      "estado_registro_CUM": "Vigente",
+      "forma": "POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "registro_octubre_vigentes": [
+        {
+          "pagina": 145,
+          "texto": "3475        20010367            MEROBAC® 1 G                TRIHIDRATO Y CARBONATO DE      INVIMA 2020M-0010486-R1        Vigente      FABRICAR Y VENDER           PROCAPS S.A."
+        }
+      ],
+      "registro_octubre_temporal": [],
+      "roles": [
+        {
+          "nombre": "PHARMAYECT S.A.",
+          "rol": "FABRICANTE"
+        }
+      ],
+      "CUM": [
+        {
+          "cum": "20010367-1",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidad_empaque": "1",
+          "descripcion": "CAJA X 1SIN DATOFRASCOSIN DATOVIALSIN DATODE VIDRIO TIPO ISIN DATOTRANSPARENTE X 30 ML Y AGRAFE FLIP OFF ROJO.",
+          "vias": [
+            "INFUSIÓN INTRAVENOSA",
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEZCLA DE MEROPENEM TRIHIDRATO Y CARBONATO DE SODIO EQUIVALENTE A MEROPENEM ANHIDRO",
+              "cantidad": "1000",
+              "unidad": "mg",
+              "referencia": "FRASCO VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "20010367-2",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidad_empaque": "5",
+          "descripcion": "CAJA X 5SIN DATOFRASCOSSIN DATOVIALESSIN DATODE VIDRIO TIPO ISIN DATOTRANSPARENTE X 30 MLY AGRAFE FLIP OFF ROJO",
+          "vias": [
+            "INFUSIÓN INTRAVENOSA",
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEZCLA DE MEROPENEM TRIHIDRATO Y CARBONATO DE SODIO EQUIVALENTE A MEROPENEM ANHIDRO",
+              "cantidad": "1000",
+              "unidad": "mg",
+              "referencia": "FRASCO VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "20010367-3",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidad_empaque": "10",
+          "descripcion": "CAJA X 10SIN DATOFRASCOSSIN DATOVIALESSIN DATODE VIDRIO TIPO ISIN DATOTRANSPARENTE X 30 MLY AGRAFE FLIP OFF ROJO",
+          "vias": [
+            "INFUSIÓN INTRAVENOSA",
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEZCLA DE MEROPENEM TRIHIDRATO Y CARBONATO DE SODIO EQUIVALENTE A MEROPENEM ANHIDRO",
+              "cantidad": "1000",
+              "unidad": "mg",
+              "referencia": "FRASCO VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "20010367-4",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidad_empaque": "25",
+          "descripcion": "CAJA XSIN DATO25SIN DATOFRASCOSSIN DATOVIALESSIN DATODE VIDRIO TIPO ISIN DATOTRANSPARENTE X 30 ML Y AGRAFE FLIP OFF ROJO",
+          "vias": [
+            "INFUSIÓN INTRAVENOSA",
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEZCLA DE MEROPENEM TRIHIDRATO Y CARBONATO DE SODIO EQUIVALENTE A MEROPENEM ANHIDRO",
+              "cantidad": "1000",
+              "unidad": "mg",
+              "referencia": "FRASCO VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "20010367-5",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidad_empaque": "50",
+          "descripcion": "CAJA XSIN DATO50SIN DATOFRASCOSSIN DATOVIALESSIN DATODE VIDRIO TIPO ISIN DATOTRANSPARENTE X 30 ML Y AGRAFE FLIP OFF ROJO.",
+          "vias": [
+            "INFUSIÓN INTRAVENOSA",
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEZCLA DE MEROPENEM TRIHIDRATO Y CARBONATO DE SODIO EQUIVALENTE A MEROPENEM ANHIDRO",
+              "cantidad": "1000",
+              "unidad": "mg",
+              "referencia": "FRASCO VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "20010367-6",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidad_empaque": "100",
+          "descripcion": "CAJA XSIN DATO100SIN DATOFRASCOSSIN DATOVIALESSIN DATODE VIDRIO TIPO ISIN DATOTRANSPARENTE X 30 ML Y AGRAFE FLIP OFF ROJO",
+          "vias": [
+            "INFUSIÓN INTRAVENOSA",
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEZCLA DE MEROPENEM TRIHIDRATO Y CARBONATO DE SODIO EQUIVALENTE A MEROPENEM ANHIDRO",
+              "cantidad": "1000",
+              "unidad": "mg",
+              "referencia": "FRASCO VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "20010367-7",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidad_empaque": "1",
+          "descripcion": "CAJA X 1SIN DATOFRASCOSIN DATOVIALSIN DATODE VIDRIO TIPO ISIN DATOTRANSPARENTE X 30 ML. AGRAFE FLIP OFF ROJO Y ADAPTADOR MULTIDOSIS.",
+          "vias": [
+            "INFUSIÓN INTRAVENOSA",
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEZCLA DE MEROPENEM TRIHIDRATO Y CARBONATO DE SODIO EQUIVALENTE A MEROPENEM ANHIDRO",
+              "cantidad": "1000",
+              "unidad": "mg",
+              "referencia": "FRASCO VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "20010367-8",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidad_empaque": "5",
+          "descripcion": "CAJA X 5SIN DATOFRASCOSSIN DATOVIALESSIN DATODE VIDRIO TIPO ISIN DATOTRANSPARENTE X 30 ML.SIN DATOAGRAFE FLIP OFF ROJO Y ADAPTADOR MULTIDOSIS.",
+          "vias": [
+            "INFUSIÓN INTRAVENOSA",
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEZCLA DE MEROPENEM TRIHIDRATO Y CARBONATO DE SODIO EQUIVALENTE A MEROPENEM ANHIDRO",
+              "cantidad": "1000",
+              "unidad": "mg",
+              "referencia": "FRASCO VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "20010367-9",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidad_empaque": "10",
+          "descripcion": "CAJA X 10SIN DATOFRASCOSSIN DATOVIALESSIN DATODE VIDRIO TIPO ISIN DATOTRANSPARENTE X 30 ML. AGRAFE FLIP OFF ROJO Y ADAPTADOR MULTIDOSIS.",
+          "vias": [
+            "INFUSIÓN INTRAVENOSA",
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEZCLA DE MEROPENEM TRIHIDRATO Y CARBONATO DE SODIO EQUIVALENTE A MEROPENEM ANHIDRO",
+              "cantidad": "1000",
+              "unidad": "mg",
+              "referencia": "FRASCO VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "20010367-10",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidad_empaque": "25",
+          "descripcion": "CAJA XSIN DATO25SIN DATOFRASCOSSIN DATOVIALESSIN DATODE VIDRIO TIPO ISIN DATOTRANSPARENTE X 30 ML.SIN DATOAGRAFE FLIP OFF ROJO Y ADAPTADOR MULTIDOSIS.",
+          "vias": [
+            "INFUSIÓN INTRAVENOSA",
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEZCLA DE MEROPENEM TRIHIDRATO Y CARBONATO DE SODIO EQUIVALENTE A MEROPENEM ANHIDRO",
+              "cantidad": "1000",
+              "unidad": "mg",
+              "referencia": "FRASCO VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "20010367-11",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidad_empaque": "50",
+          "descripcion": "CAJA XSIN DATO50SIN DATOFRASCOSSIN DATOVIALESSIN DATODE VIDRIO TIPO ISIN DATOTRANSPARENTE X 30 ML. AGRAFE FLIP OFF ROJO Y ADAPTADOR MULTIDOSIS.",
+          "vias": [
+            "INFUSIÓN INTRAVENOSA",
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEZCLA DE MEROPENEM TRIHIDRATO Y CARBONATO DE SODIO EQUIVALENTE A MEROPENEM ANHIDRO",
+              "cantidad": "1000",
+              "unidad": "mg",
+              "referencia": "FRASCO VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "20010367-12",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidad_empaque": "100",
+          "descripcion": "CAJA XSIN DATO100SIN DATOFRASCOSSIN DATOVIALESSIN DATODE VIDRIO TIPO ISIN DATOTRANSPARENTE X 30 ML. AGRAFE FLIP OFF ROJO Y ADAPTADOR MULTIDOSIS.",
+          "vias": [
+            "INFUSIÓN INTRAVENOSA",
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEZCLA DE MEROPENEM TRIHIDRATO Y CARBONATO DE SODIO EQUIVALENTE A MEROPENEM ANHIDRO",
+              "cantidad": "1000",
+              "unidad": "mg",
+              "referencia": "FRASCO VIAL"
+            }
+          ]
+        }
+      ],
+      "insertos_finales_verificados": 0,
+      "estado": "contraste documental; no habilitado",
+      "alerta": "Los 12 CUM están inactivos aunque registro vigente en octubre."
+    },
+    {
+      "expediente": "20010477",
+      "producto": "MEROPENEM 500 MG",
+      "registro": "INVIMA 2020M-0010488-R1",
+      "titular": "COLMED LTDA",
+      "estado_registro_CUM": "Vigente",
+      "forma": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "registro_octubre_vigentes": [
+        {
+          "pagina": 146,
+          "texto": "3479        20010477          MEROPENEM 500 MG               TRIHIDRATO Y CARBONATO DE       INVIMA 2020M-0010488-R1        Vigente          FABRICAR Y VENDER               COLMED LTDA"
+        }
+      ],
+      "registro_octubre_temporal": [],
+      "roles": [
+        {
+          "nombre": "PHARMAYECT S.A.",
+          "rol": "FABRICANTE"
+        }
+      ],
+      "CUM": [
+        {
+          "cum": "20010477-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "1",
+          "descripcion": "CAJA POR UN FRASCO VIAL TRANSPARENTE DE 20 ML Y AGRAFE FLIP OFF GRIS",
+          "vias": [
+            "INFUSIÓN INTRAVENOSA",
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEZCLA DEMEROPENEM TRIHIDRATO Y CARBONATO DE SODIOEQUIVALENTE A MEROPENEM",
+              "cantidad": "500",
+              "unidad": "mg",
+              "referencia": "FRASCO VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "20010477-2",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "5",
+          "descripcion": "CAJA POR 5 FRASCOS VIALESSIN DATOTRANSPARENTESSIN DATODE 20 ML Y AGRAFE FLIP OFF GRIS",
+          "vias": [
+            "INFUSIÓN INTRAVENOSA",
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEZCLA DEMEROPENEM TRIHIDRATO Y CARBONATO DE SODIOEQUIVALENTE A MEROPENEM",
+              "cantidad": "500",
+              "unidad": "mg",
+              "referencia": "FRASCO VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "20010477-3",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "10",
+          "descripcion": "CAJA POR 10 FRASCOS VIALESSIN DATOTRANSPARENTESSIN DATODE 20 ML Y AGRAFE FLIP OFF GRIS",
+          "vias": [
+            "INFUSIÓN INTRAVENOSA",
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEZCLA DEMEROPENEM TRIHIDRATO Y CARBONATO DE SODIOEQUIVALENTE A MEROPENEM",
+              "cantidad": "500",
+              "unidad": "mg",
+              "referencia": "FRASCO VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "20010477-4",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "25",
+          "descripcion": "CAJASIN DATO25 FRASCOS VIALESSIN DATOTRANSPARENTESSIN DATODE 20 ML Y AGRAFE FLIP OFF GRIS",
+          "vias": [
+            "INFUSIÓN INTRAVENOSA",
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEZCLA DEMEROPENEM TRIHIDRATO Y CARBONATO DE SODIOEQUIVALENTE A MEROPENEM",
+              "cantidad": "500",
+              "unidad": "mg",
+              "referencia": "FRASCO VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "20010477-5",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "50",
+          "descripcion": "CAJA POR 50 FRASCOS VIALESSIN DATOTRANSPARENTESSIN DATODE 20 ML Y AGRAFE FLIP OFF GRIS",
+          "vias": [
+            "INFUSIÓN INTRAVENOSA",
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEZCLA DEMEROPENEM TRIHIDRATO Y CARBONATO DE SODIOEQUIVALENTE A MEROPENEM",
+              "cantidad": "500",
+              "unidad": "mg",
+              "referencia": "FRASCO VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "20010477-6",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "100",
+          "descripcion": "CAJA POR 100 FRASCOS VIALESSIN DATOTRANSPARENTESSIN DATODE 20 ML Y AGRAFE FLIP OFF GRIS",
+          "vias": [
+            "INFUSIÓN INTRAVENOSA",
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEZCLA DEMEROPENEM TRIHIDRATO Y CARBONATO DE SODIOEQUIVALENTE A MEROPENEM",
+              "cantidad": "500",
+              "unidad": "mg",
+              "referencia": "FRASCO VIAL"
+            }
+          ]
+        }
+      ],
+      "insertos_finales_verificados": 0,
+      "estado": "contraste documental; no habilitado"
+    },
+    {
+      "expediente": "20085484",
+      "producto": "KABIPENEM® 1.0 G POLVO PARA SOLUCION INYECTABLE",
+      "registro": "INVIMA 2021M-0016622-R1",
+      "titular": "FRESENIUS KABI DEUTSCHLAND GMBH",
+      "estado_registro_CUM": "Vigente",
+      "forma": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "registro_octubre_vigentes": [
+        {
+          "pagina": 218,
+          "texto": "5220        20085484                                                                          INVIMA 2021M-0016622-R1         Vigente      IMPORTAR Y VENDER"
+        }
+      ],
+      "registro_octubre_temporal": [],
+      "roles": [
+        {
+          "nombre": "ACS DOBFAR S.P.A",
+          "rol": "FABRICANTE"
+        },
+        {
+          "nombre": "ACS DOBFAR S.P.A.",
+          "rol": "FABRICANTE"
+        },
+        {
+          "nombre": "FRESENIUS KABI COLOMBIA S.A.S.",
+          "rol": "IMPORTADOR"
+        }
+      ],
+      "CUM": [
+        {
+          "cum": "20085484-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "1",
+          "descripcion": "CAJA POR 10 VIALES DE VIDRIO TIPO III INCOLORO CON CAPACIDAD POR 20 ML .CERRADOS CON TAPÓN DE GOMA BROMOBUTÍLICO Y SELLADO CON CÁPSULA DE ALUMINIO",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEROPENEM TRIHIDRATO EQUIVALENTE A MEROPENEM",
+              "cantidad": "1",
+              "unidad": "g",
+              "referencia": "VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "20085484-2",
+          "estado": "Activo",
+          "muestra": "Si",
+          "cantidad_empaque": "10",
+          "descripcion": "MUESTRA MEDICA: CAJA POR 10 VIALES DE VIDRIO TIPO III INCOLORO DE 20 ML .CIERRE DE TAPÓN DE GOMA BROMOBUTÍLICO Y AGRAFE DE ALUMINIO",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEROPENEM TRIHIDRATO EQUIVALENTE A MEROPENEM",
+              "cantidad": "1",
+              "unidad": "g",
+              "referencia": "VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "20085484-3",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "10",
+          "descripcion": "COMERCIAL GENERICA: CAJA POR 10 VIALES DE VIDRIO TIPO III INCOLORO CON CAPACIDAD POR 20 ML. CERRADOS CON TAPÓN DE GOMA BROMOBUTÍLICO Y SELLADO CON CÁPSULA DE ALUMINIO",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEROPENEM TRIHIDRATO EQUIVALENTE A MEROPENEM",
+              "cantidad": "1",
+              "unidad": "g",
+              "referencia": "VIAL"
+            }
+          ]
+        }
+      ],
+      "insertos_finales_verificados": 0,
+      "estado": "contraste documental; no habilitado"
+    },
+    {
+      "expediente": "20087663",
+      "producto": "MEROGRAM®500MG",
+      "registro": "INVIMA 2021M-0016292-R1",
+      "titular": "EUGIA PHARMA SPECIALITIES LIMITED",
+      "estado_registro_CUM": "Vigente",
+      "forma": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "registro_octubre_vigentes": [
+        {
+          "pagina": 221,
+          "texto": "5292        20087663          MEROGRAM®500MG                 EQUIVALENTE A MEROPENEM           INVIMA 2021M-0016292-R1         Vigente         IMPORTAR Y VENDER"
+        }
+      ],
+      "registro_octubre_temporal": [],
+      "roles": [
+        {
+          "nombre": "AUROBINDO PHARMA COLOMBIA S.A.S.",
+          "rol": "IMPORTADOR"
+        },
+        {
+          "nombre": "EUGIA PHARMA COLOMBIA S.A.S",
+          "rol": "IMPORTADOR"
+        },
+        {
+          "nombre": "EUGIA PHARMA SPECIALITIES LIMITED",
+          "rol": "FABRICANTE"
+        }
+      ],
+      "CUM": [
+        {
+          "cum": "20087663-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "1",
+          "descripcion": "CAJA POR UN FRASCO VIAL DE VIDRIO CON TAPON DE BROMOBUTILO Y TAPA FLIP-OFF CONTIENDO 500MG DE MEROPENEM + INSERTO",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEROPENEM TRIHIDRATO570.5 MG EQUIVALENTE A MEROPENEM ANHIDRO",
+              "cantidad": "500",
+              "unidad": "mg",
+              "referencia": "FRASCO VIAL"
+            }
+          ]
+        }
+      ],
+      "insertos_finales_verificados": 0,
+      "estado": "contraste documental; no habilitado"
+    },
+    {
+      "expediente": "20087664",
+      "producto": "MEROGRAM® 1000MG",
+      "registro": "INVIMA 2021M-0016293-R1",
+      "titular": "EUGIA PHARMA SPECIALITIES LIMITED",
+      "estado_registro_CUM": "Vigente",
+      "forma": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "registro_octubre_vigentes": [
+        {
+          "pagina": 221,
+          "texto": "5293        20087664          MEROGRAM® 1000MG               EQUIVALENTE A MEROPENEM           INVIMA 2021M-0016293-R1         Vigente         IMPORTAR Y VENDER"
+        }
+      ],
+      "registro_octubre_temporal": [],
+      "roles": [
+        {
+          "nombre": "AUROBINDO PHARMA COLOMBIA S.A.S.",
+          "rol": "IMPORTADOR"
+        },
+        {
+          "nombre": "EUGIA PHARMA COLOMBIA S.A.S.",
+          "rol": "IMPORTADOR"
+        },
+        {
+          "nombre": "EUGIA PHARMA SPECIALITIES LIMITED",
+          "rol": "FABRICANTE"
+        }
+      ],
+      "CUM": [
+        {
+          "cum": "20087664-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "1",
+          "descripcion": "CAJA POR UN FRASCO VIAL DE VIDRIO TIPO I DE 20 ML CON TAPON DE BROMOBUTILO Y AGRAFE DE ALUMINIO Y TAPA FLIP-OFF CONTIENDO 1000 MG DE MEROPENEM + INSERTO",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEROPENEM TRIHIDRATO1141 MG EQUIVALENTE A MEROPENEM ANHIDRO",
+              "cantidad": "1000",
+              "unidad": "mg",
+              "referencia": "FRASCO VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "20087664-2",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "1",
+          "descripcion": "CAJA POR UN FRASCO TUBULAR VIAL DE VIDRIO TIPO I DE 40 ML CON TAPON DE BROMOBUTILO Y AGRAFE DE ALUMINIO Y TAPA FLIP-OFF CONTIENDO 1000 MG DE MEROPENEM + INSERTO",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEROPENEM TRIHIDRATO1141 MG EQUIVALENTE A MEROPENEM ANHIDRO",
+              "cantidad": "1000",
+              "unidad": "mg",
+              "referencia": "FRASCO VIAL"
+            }
+          ]
+        }
+      ],
+      "insertos_finales_verificados": 0,
+      "estado": "contraste documental; no habilitado"
+    },
+    {
+      "expediente": "20113369",
+      "producto": "BIOSMER 1 G VIAL",
+      "registro": "INVIMA 2023M-0018102-R1",
+      "titular": "BIOSELECT S.A.C.I.",
+      "estado_registro_CUM": "Vigente",
+      "forma": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "registro_octubre_vigentes": [
+        {
+          "pagina": 248,
+          "texto": "5925        20113369           BIOSMER 1 G VIAL                                             INVIMA 2023M-0018102-R1        Vigente          FABRICAR Y VENDER               BIOSELECT S.A.C.I."
+        }
+      ],
+      "registro_octubre_temporal": [],
+      "roles": [
+        {
+          "nombre": "FARMALOGICA S.A",
+          "rol": "FABRICANTE"
+        }
+      ],
+      "CUM": [
+        {
+          "cum": "20113369-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "1",
+          "descripcion": ": 1M1003691000100 MEROPENEM 1000.0000 MG POLVOS PARA RECONSTITUIR INTRAVENOSA (BIOSMER) VIAL 1.0000U / CAJA X 1",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEROPENEM TRIHIDRATO 1.135 G EQUIVALENTE A MEROPENEM",
+              "cantidad": "1",
+              "unidad": "g",
+              "referencia": "VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "20113369-2",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "10",
+          "descripcion": "CAJA PLEGADIZA POR 10 FRASCOS VIAL DE VIDRIO TIPO I X 1 G CON TAPÓN DE CAUCHO Y AGRAFE DE ALUMINIO TIPO FLIPP - OFF",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEROPENEM TRIHIDRATO 1.135 G EQUIVALENTE A MEROPENEM",
+              "cantidad": "1",
+              "unidad": "g",
+              "referencia": "VIAL"
+            }
+          ]
+        }
+      ],
+      "insertos_finales_verificados": 0,
+      "estado": "contraste documental; no habilitado"
+    },
+    {
+      "expediente": "20125165",
+      "producto": "MEROPENEM 500 MG POLVO PARA RECONSTITUIR",
+      "registro": "INVIMA 2020M-0019713",
+      "titular": "ANTIBIOTICOS DA COLOMBIA SAS",
+      "estado_registro_CUM": "Vigente",
+      "forma": "POLVO PARA SOLUCIÓN INYECTABLE",
+      "registro_octubre_vigentes": [
+        {
+          "pagina": 258,
+          "texto": "6188        20125165                                                                          INVIMA 2020M-0019713          Vigente      IMPORTAR Y VENDER   ANTIBIOTICOS DA COLOMBIA SAS"
+        }
+      ],
+      "registro_octubre_temporal": [],
+      "roles": [
+        {
+          "nombre": "ACS DOBFAR S.P.A.",
+          "rol": "FABRICANTE"
+        },
+        {
+          "nombre": "ANTIBIOTICOS DA COLOMBIA S.A.S.",
+          "rol": "IMPORTADOR"
+        }
+      ],
+      "CUM": [
+        {
+          "cum": "20125165-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "10",
+          "descripcion": "1M1003751001100: CAJA PLEGADIZA CON 10 VIALES DE VIDRIO TIPO ILL TRANSPARENTE. CON TAPÓN DE BROMOBUTILO TIPO I COLOR GRIS. AGRAFE DE ALUMINIO Y TAPA FLIP-OFF DE POLIPROPILENO COLOR VIOLETA.",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEROPENEM TRIHIDRATO EQUIVALENTE A MEROPENEM",
+              "cantidad": "500",
+              "unidad": "mg",
+              "referencia": "VIAL"
+            }
+          ]
+        }
+      ],
+      "insertos_finales_verificados": 0,
+      "estado": "contraste documental; no habilitado"
+    },
+    {
+      "expediente": "20125407",
+      "producto": "MEROPENEM 1 G POLVO PARA RECONSTITUIR",
+      "registro": "INVIMA 2019M-0019370",
+      "titular": "ANTIBIOTICOS DA COLOMBIA SAS",
+      "estado_registro_CUM": "Vigente",
+      "forma": "POLVO PARA SOLUCIÓN INYECTABLE",
+      "registro_octubre_vigentes": [
+        {
+          "pagina": 259,
+          "texto": "6204        20125407                                                                        INVIMA 2019M-0019370          Vigente      IMPORTAR Y VENDER   ANTIBIOTICOS DA COLOMBIA SAS"
+        }
+      ],
+      "registro_octubre_temporal": [],
+      "roles": [
+        {
+          "nombre": "ACS DOBFAR S.P.A",
+          "rol": "FABRICANTE"
+        },
+        {
+          "nombre": "ANTIBIOTICOS DA COLOMBIA SAS",
+          "rol": "IMPORTADOR"
+        }
+      ],
+      "CUM": [
+        {
+          "cum": "20125407-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "10",
+          "descripcion": "1M1003691002100 CAJA PLEGADIZA POR 10 VIALES DE VIDRIO TRANSPARENTE TIPO III. CON TAPÓN DE BROMOBUTILOSIN DATO",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEROPENEM TRIHIDRATO 1.140 G EQUIVALENTE A MEROPENEM",
+              "cantidad": "1000",
+              "unidad": "mg",
+              "referencia": "VIAL"
+            }
+          ]
+        }
+      ],
+      "insertos_finales_verificados": 0,
+      "estado": "contraste documental; no habilitado"
+    },
+    {
+      "expediente": "20159905",
+      "producto": "MEROPENEM 0.5 G",
+      "registro": "INVIMA 2020M-0019663",
+      "titular": "VICARFARMACEUTICA S.A.",
+      "estado_registro_CUM": "Vigente",
+      "forma": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "registro_octubre_vigentes": [
+        {
+          "pagina": 293,
+          "texto": "7020        20159905          MEROPENEM 0,5 G                   MEROPENEM                 INVIMA 2020M-0019663         Vigente         FABRICAR Y VENDER          VICAR FARMACEUTICA S.A."
+        }
+      ],
+      "registro_octubre_temporal": [],
+      "roles": [
+        {
+          "nombre": "VICARFARMACEUTICA S.A.",
+          "rol": "FABRICANTE"
+        }
+      ],
+      "CUM": [
+        {
+          "cum": "20159905-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "10",
+          "descripcion": "IUMSIN DATO1M1003751000100 CAJA PLEGADIZA CONTENIENDO 10 FRASCOS VIALES DE VIDRIO TIPO I TRANSPARENTE CON TAPÓN EN BROMOBUTILO MAS TAPA FLIP-OFF COLOR AMARILLO MAS AGRAFE DE ALUMINIO POR 0.5 GRAMOS CADA VIAL.",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEROPENEM",
+              "cantidad": "0.5",
+              "unidad": "g",
+              "referencia": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCIÓN INYECTABLE"
+            }
+          ]
+        },
+        {
+          "cum": "20159905-2",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "24",
+          "descripcion": "IUMSIN DATO1M10037510001001SIN DATOCAJA PLEGADIZA CONTENIENDO 24 FRASCOS VIALES DE VIDRIO TIPO I TRANSPARENTE CON TAPÓN EN BROMOBUTILO MAS TAPA FLIP-OFF COLOR AMARILLO MAS AGRAFE DE ALUMINIO POR 0.5 GRAMOS CADA VIAL.",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEROPENEM",
+              "cantidad": "0.5",
+              "unidad": "g",
+              "referencia": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCIÓN INYECTABLE"
+            }
+          ]
+        },
+        {
+          "cum": "20159905-3",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "50",
+          "descripcion": "IUMSIN DATO1M1003751000102SIN DATOCAJA PLEGADIZA CONTENIENDO 50 FRASCOS VIALES DE VIDRIO TIPO I TRANSPARENTE CON TAPÓN EN BROMOBUTILO MAS TAPA FLIP-OFF COLOR AMARILLO MAS AGRAFE DE ALUMINIO POR 0.5 GRAMOS CADA VIAL.",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEROPENEM",
+              "cantidad": "0.5",
+              "unidad": "g",
+              "referencia": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCIÓN INYECTABLE"
+            }
+          ]
+        }
+      ],
+      "insertos_finales_verificados": 0,
+      "estado": "contraste documental; no habilitado"
+    },
+    {
+      "expediente": "20170276",
+      "producto": "KABIPENEM® 500MG POLVO PARA SOLUCIÓN INYECTABLE Y PARA INFUSIÓN",
+      "registro": "INVIMA 2021M-0020070",
+      "titular": "FRESENIUS KABI DEUTSCHLAND GMBH",
+      "estado_registro_CUM": "Vigente",
+      "forma": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "registro_octubre_vigentes": [
+        {
+          "pagina": 301,
+          "texto": "7202        20170276     SOLUCIÓN INYECTABLE Y PARA                                           INVIMA 2021M-0020070         Vigente      IMPORTAR Y VENDER"
+        }
+      ],
+      "registro_octubre_temporal": [],
+      "roles": [
+        {
+          "nombre": "ACS DOBFAR S.P.A.",
+          "rol": "FABRICANTE"
+        },
+        {
+          "nombre": "FRESENIUS KABI COLOMBIA S.A.S.",
+          "rol": "IMPORTADOR"
+        }
+      ],
+      "CUM": [
+        {
+          "cum": "20170276-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "10",
+          "descripcion": "1M1003751005100- CAJA X 10 VIALESSIN DATODE VIDRIO TIPO IIISIN DATOINCOLORO DE CAPACIDAD DE 20 MLSIN DATOCERRADO CON TAPÓN DE GOMASIN DATOBROMOBUTÍLICO Y SELLADO CON CAPSULA DE ALUMINIO.SIN DATO",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEROPENEM TRIHIDRATO 570 MG EQUIVALENTE A MEROPENEM",
+              "cantidad": "500",
+              "unidad": "mg",
+              "referencia": "VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "20170276-2",
+          "estado": "Activo",
+          "muestra": "Si",
+          "cantidad_empaque": "10",
+          "descripcion": "1M1003751005101- MUESTRA MÉDICA -CAJA X 10 VIALESSIN DATODE VIDRIO TIPO IIISIN DATOINCOLORO DE CAPACIDAD DE 20 MLSIN DATOCERRADO CON TAPÓN DE GOMASIN DATOBROMOBUTÍLICO Y SELLADO CON CAPSULA DE ALUMINIO.SIN DATO",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEROPENEM TRIHIDRATO 570 MG EQUIVALENTE A MEROPENEM",
+              "cantidad": "500",
+              "unidad": "mg",
+              "referencia": "VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "20170276-3",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "10",
+          "descripcion": "PRESENTACIÓN GENÉRICA- CAJA X 10 VIALESSIN DATODE VIDRIO TIPO IIISIN DATOINCOLORO DE CAPACIDAD DE 20 MLSIN DATOCERRADO CON TAPÓN DE GOMASIN DATOBROMOBUTÍLICO Y SELLADO CON CAPSULA DE ALUMINIO.SIN DATO",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEROPENEM TRIHIDRATO 570 MG EQUIVALENTE A MEROPENEM",
+              "cantidad": "500",
+              "unidad": "mg",
+              "referencia": "VIAL"
+            }
+          ]
+        }
+      ],
+      "insertos_finales_verificados": 0,
+      "estado": "contraste documental; no habilitado",
+      "alerta": "Acta 16/2020 §3.1.9.1 pp.2–6 para este expediente; remite indicaciones/contraindicaciones a Acta24/2014 §3.3.15 no localizada. Sitio fabricante confirma 500 mg/1 g, no IPP final."
+    },
+    {
+      "expediente": "20171232",
+      "producto": "MEROPENEM 1G",
+      "registro": "INVIMA 2021M-0019993",
+      "titular": "NORSTRAY & NUART S.A.S.",
+      "estado_registro_CUM": "Vigente",
+      "forma": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "registro_octubre_vigentes": [
+        {
+          "pagina": 301,
+          "texto": "7214        20171232            MEROPENEM 1G                                                  INVIMA 2021M-0019993         Vigente      IMPORTAR Y VENDER      NORSTRAY & NUART S.A.S."
+        }
+      ],
+      "registro_octubre_temporal": [],
+      "roles": [
+        {
+          "nombre": "NORSTRAY & NUART S.A.S.",
+          "rol": "IMPORTADOR"
+        },
+        {
+          "nombre": "NORSTRAY NUART BG S.A.S.",
+          "rol": "IMPORTADOR"
+        },
+        {
+          "nombre": "SHENZHEN HAIBIN PHARMACEUTICAL CO.. LTD",
+          "rol": "FABRICANTE"
+        }
+      ],
+      "CUM": [
+        {
+          "cum": "20171232-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "1",
+          "descripcion": "CAJA POR 1 FRASCO VIAL DE VIDRIO (TIPO I) X 30 ML. CON TAPON DE GOMA DE BUTILO HALOGENADO Y TAPA DE ALUMINIO-PLASTICO CONTENIENDO POLVO PARA RECONSTITUIR X 1 G (IUM 1M1003691005101).",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEROPENEM TRIHIDRATO EQUIVALENTE A MEROPENEM",
+              "cantidad": "1",
+              "unidad": "g",
+              "referencia": "POR CADA VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "20171232-2",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "10",
+          "descripcion": "CAJA POR 10 FRASCOS VIALES DE VIDRIO (TIPO I) X 30 ML. CON TAPON DE GOMA DE BUTILO HALOGENADO Y TAPA DE ALUMINIO-PLASTICO CONTENIENDO POLVO PARA RECONSTITUIR X 1 G (IUM 1M1003691005100).",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEROPENEM TRIHIDRATO EQUIVALENTE A MEROPENEM",
+              "cantidad": "1",
+              "unidad": "g",
+              "referencia": "POR CADA VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "20171232-3",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "20",
+          "descripcion": "CAJA POR 20 FRASCO VIALES DE VIDRIO (TIPO I) X 30 ML. CON TAPON DE GOMA DE BUTILO HALOGENADO Y TAPA DE ALUMINIO-PLASTICO CONTENIENDO POLVO PARA RECONSTITUIR X 1 G (IUM 1M1003691005102).",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEROPENEM TRIHIDRATO EQUIVALENTE A MEROPENEM",
+              "cantidad": "1",
+              "unidad": "g",
+              "referencia": "POR CADA VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "20171232-4",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "25",
+          "descripcion": "CAJA POR 25 FRASCO VIALES DE VIDRIO (TIPO I) X 30 ML. CON TAPON DE GOMA DE BUTILO HALOGENADO Y TAPA DE ALUMINIO-PLASTICO CONTENIENDO POLVO PARA RECONSTITUIR X 1 G (IUM 1M1003691005104).",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEROPENEM TRIHIDRATO EQUIVALENTE A MEROPENEM",
+              "cantidad": "1",
+              "unidad": "g",
+              "referencia": "POR CADA VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "20171232-5",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "50",
+          "descripcion": "CAJA POR 50 FRASCOS VIALES DE VIDRIO (TIPO I) X 30 ML. CON TAPON DE GOMA DE BUTILO HALOGENADO Y TAPA DE ALUMINIO-PLASTICO CONTENIENDO POLVO PARA RECONSTITUIR X 1 G (IUM 1M1003691005103).",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEROPENEM TRIHIDRATO EQUIVALENTE A MEROPENEM",
+              "cantidad": "1",
+              "unidad": "g",
+              "referencia": "POR CADA VIAL"
+            }
+          ]
+        }
+      ],
+      "insertos_finales_verificados": 0,
+      "estado": "contraste documental; no habilitado"
+    },
+    {
+      "expediente": "20180947",
+      "producto": "ACUS® 500",
+      "registro": "INVIMA 2021M-0020015",
+      "titular": "MEGALABS COLOMBIA S.A.S",
+      "estado_registro_CUM": "Vigente",
+      "forma": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "registro_octubre_vigentes": [],
+      "registro_octubre_temporal": [
+        {
+          "pagina": 87,
+          "texto": "20180947              ACUS® 500                                                    INVIMA 2021M-0020015    Temp. no comerc - Vigente   FABRICAR Y VENDER       MEGALABS COLOMBIA S.A.S"
+        }
+      ],
+      "roles": [
+        {
+          "nombre": "VITALIS S.A. C.I. (PLANTA 6)",
+          "rol": "FABRICANTE"
+        },
+        {
+          "nombre": "VITALIS S.A.C.I. PLANTA 6",
+          "rol": "FABRICANTE"
+        }
+      ],
+      "CUM": [
+        {
+          "cum": "20180947-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "1",
+          "descripcion": "1M1003751004100 CAJA POR UN (1) VIAL DE VIDRIO TIPO I TRANSPARENTE CON TAPÓN DE BROMOBUTILO Y AGRAFE DE ALUMINIO /FLIP OFF AZUL OSCURO.",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEROPENEM TRIHIDRATO EQUIVALENTE A MEROPENEM BASE",
+              "cantidad": "500",
+              "unidad": "mg",
+              "referencia": "VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "20180947-2",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "10",
+          "descripcion": "1M1003751004101 CAJA POR DIEZ (10) VIALES DE VIDRIO TIPO I TRANSPARENTE CON TAPÓN DE BROMOBUTILO Y AGRAFE DE ALUMINIO /FLIP OFF AZUL OSCURO.",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEROPENEM TRIHIDRATO EQUIVALENTE A MEROPENEM BASE",
+              "cantidad": "500",
+              "unidad": "mg",
+              "referencia": "VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "20180947-3",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "50",
+          "descripcion": "1M1003751004102 CAJA POR CINCUENTA (50) VIALES DE VIDRIO TIPO I TRANSPARENTE CON TAPÓN DE BROMOBUTILO Y AGRAFE DE ALUMINIO /FLIP OFF AZUL OSCURO.",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEROPENEM TRIHIDRATO EQUIVALENTE A MEROPENEM BASE",
+              "cantidad": "500",
+              "unidad": "mg",
+              "referencia": "VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "20180947-4",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "100",
+          "descripcion": "1M1003751004103 CAJA POR CIEN (100) VIALES DE VIDRIO TIPO I TRANSPARENTE CON TAPÓN DE BROMOBUTILO Y AGRAFE DEALUMINIO /FLIP OFF AZUL OSCURO.",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEROPENEM TRIHIDRATO EQUIVALENTE A MEROPENEM BASE",
+              "cantidad": "500",
+              "unidad": "mg",
+              "referencia": "VIAL"
+            }
+          ]
+        }
+      ],
+      "insertos_finales_verificados": 0,
+      "estado": "contraste documental; no habilitado",
+      "alerta": "4 CUM activos nominales versus registro temporalmente no comercializado p.87; no elegibles hasta reconciliar; no asumir disponibilidad."
+    },
+    {
+      "expediente": "20190430",
+      "producto": "MEROPENEM 500 MG",
+      "registro": "INVIMA 2021M-0020538",
+      "titular": "NORSTRAY & NUART S.A.S.",
+      "estado_registro_CUM": "Vigente",
+      "forma": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "registro_octubre_vigentes": [
+        {
+          "pagina": 315,
+          "texto": "7536        20190430          MEROPENEM 500 MG                                                INVIMA 2021M-0020538         Vigente      IMPORTAR Y VENDER      NORSTRAY & NUART S.A.S."
+        }
+      ],
+      "registro_octubre_temporal": [],
+      "roles": [
+        {
+          "nombre": "NORSTRAY & NUART S.A.S.",
+          "rol": "IMPORTADOR"
+        },
+        {
+          "nombre": "NORSTRAY NUART BG SAS",
+          "rol": "IMPORTADOR"
+        },
+        {
+          "nombre": "SHENZHEN HAIBIN PHARMACEUTICAL CO.. LTD",
+          "rol": "FABRICANTE"
+        }
+      ],
+      "CUM": [
+        {
+          "cum": "20190430-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "1",
+          "descripcion": "1M1003751003101 - MEROPENEM 0.5 G POLVOS PARA RECONSTITUIR INTRAVENOSA (NORSTRAY NUART) VIAL 1 U / CAJA X 1 - CAJA X 1 FRASCO VIAL DE VIDRIO TIPO I. CON TAPON DE GOMA DE BUTILO HALOGENADO Y TAPA DE ALUMINIO - PLÁSTICO CONTENIENDO POLVO PARA RECONSTITUIR 0.5 G",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEROPENEM TRIHIDRATO EQUIVALENTE A MEROPENEM",
+              "cantidad": "500",
+              "unidad": "mg",
+              "referencia": "VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "20190430-2",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "10",
+          "descripcion": "1M1003751003100 -SIN DATOMEROPENEM 0.5 G POLVOS PARA RECONSTITUIR INTRAVENOSA (NORSTRAY NUART) VIAL 1 U / CAJA X 10 - CAJA X 10 FRASCOS VIAL DE VIDRIO TIPO I. CON TAPON DE GOMA DE BUTILO HALOGENADO Y TAPA DE ALUMINIO - PLÁSTICO CONTENIENDO POLVO PARA RECONSTITUIR 0.5 G",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEROPENEM TRIHIDRATO EQUIVALENTE A MEROPENEM",
+              "cantidad": "500",
+              "unidad": "mg",
+              "referencia": "VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "20190430-3",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidad_empaque": "20",
+          "descripcion": "CAJA X 20 FRASCOS VIAL DE VIDRIO TIPO I. CON TAPON DE DOMA DE BUTILO HALOGENADO Y TAPA DE ALUMINIO - PLÁSTICO CONTENIENDO POLVO PARA RECONSTITUIR 0.5G",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEROPENEM TRIHIDRATO EQUIVALENTE A MEROPENEM",
+              "cantidad": "500",
+              "unidad": "mg",
+              "referencia": "VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "20190430-4",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidad_empaque": "25",
+          "descripcion": "CAJA X 25 FRASCOS VIAL DE VIDRIO TIPO I. CON TAPON DE DOMA DE BUTILO HALOGENADO Y TAPA DE ALUMINIO - PLÁSTICO CONTENIENDO POLVO PARA RECONSTITUIR 0.5G",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEROPENEM TRIHIDRATO EQUIVALENTE A MEROPENEM",
+              "cantidad": "500",
+              "unidad": "mg",
+              "referencia": "VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "20190430-5",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "50",
+          "descripcion": "1M1003751003102 - MEROPENEM 0.5 G POLVOS PARA RECONSTITUIR INTRAVENOSA (NORSTRAY NUART) VIAL 1 U / CAJA X 50 -SIN DATOCAJA X 50FRASCOS VIAL DE VIDRIO TIPO I. CON TAPON DE GOMA DE BUTILO HALOGENADO Y TAPA DE ALUMINIO - PLÁSTICO CONTENIENDO POLVO PARA RECONSTITUIR 0.5 G",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEROPENEM TRIHIDRATO EQUIVALENTE A MEROPENEM",
+              "cantidad": "500",
+              "unidad": "mg",
+              "referencia": "VIAL"
+            }
+          ]
+        }
+      ],
+      "insertos_finales_verificados": 0,
+      "estado": "contraste documental; no habilitado"
+    },
+    {
+      "expediente": "20256325",
+      "producto": "MEROPENEM 500 MG POLVO PARA INYECCIÓN",
+      "registro": "INVIMA 2025M-0022299",
+      "titular": "HOLLAND GROUP S.A.S",
+      "estado_registro_CUM": "Vigente",
+      "forma": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "registro_octubre_vigentes": [
+        {
+          "pagina": 375,
+          "texto": "8987        20256325                                                                          INVIMA 2025M-0022299        Vigente          IMPORTAR Y VENDER            HOLLAND GROUP S.A.S"
+        }
+      ],
+      "registro_octubre_temporal": [],
+      "roles": [
+        {
+          "nombre": "BROOKS STERISCIENCE LIMITED",
+          "rol": "FABRICANTE"
+        },
+        {
+          "nombre": "HOLLAND GROUP S.A.S",
+          "rol": "IMPORTADOR"
+        }
+      ],
+      "CUM": [
+        {
+          "cum": "20256325-1",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidad_empaque": "1",
+          "descripcion": "CAJA CON 1 VIAL X 500 MG",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEROPENEM TRIHIDRATO EQUIVALENTE A MEROPENEM",
+              "cantidad": "500",
+              "unidad": "mg",
+              "referencia": "VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "20256325-2",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidad_empaque": "10",
+          "descripcion": "CAJA CON 10 VIALES X 500 MG C/U",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEROPENEM TRIHIDRATO EQUIVALENTE A MEROPENEM",
+              "cantidad": "500",
+              "unidad": "mg",
+              "referencia": "VIAL"
+            }
+          ]
+        },
+        {
+          "cum": "20256325-3",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "1",
+          "descripcion": "CAJA X 1 FRASCO VIAL DE 20 ML DE VIDRIO TIPO I. CON TAPÓN DE CAUCHO DE BROMOBUTILO GRIS RFU DE 20 MM Y AGRAFE DE ALUMINIO ESTERILIZADO F/O DE 20 MM. COLOR ROJO",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEROPENEM TRIHIDRATO EQUIVALENTE A MEROPENEM",
+              "cantidad": "500",
+              "unidad": "mg",
+              "referencia": "VIAL"
+            }
+          ]
+        }
+      ],
+      "insertos_finales_verificados": 0,
+      "estado": "contraste documental; no habilitado",
+      "alerta": "Resolución webservice enlazada devuelve HTTP404, no verificada íntegramente."
+    },
+    {
+      "expediente": "20272425",
+      "producto": "DELTAPEM®",
+      "registro": "INVIMA 2025M-0022420",
+      "titular": "LABORATORIOS DELTA S.A.S.",
+      "estado_registro_CUM": "Vigente",
+      "forma": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "registro_octubre_vigentes": [
+        {
+          "pagina": 389,
+          "texto": "9311        20272425              DELTAPEM®                                                 INVIMA 2025M-0022420         Vigente      IMPORTAR Y VENDER     LABORATORIOS DELTA S.A.S."
+        }
+      ],
+      "registro_octubre_temporal": [],
+      "roles": [
+        {
+          "nombre": "CSPC OUYI PHARMACEUTICAL CO LTD",
+          "rol": "FABRICANTE"
+        },
+        {
+          "nombre": "LABORATORIOS DELTA S.A.S.",
+          "rol": "IMPORTADOR"
+        }
+      ],
+      "CUM": [
+        {
+          "cum": "20272425-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_empaque": "10",
+          "descripcion": "CAJA POR 10 VIALES. CADA VIAL ES DE VIDRIO MOLDEADO DE 20 ML TIPO II. CON TAPÓN DE CAUCHOSIN DATOBUTÍLICO. Y TAPÓN COMBINADO DE PLÁSTICO ALUMINIO.",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "componentes": [
+            {
+              "principio_activo": "MEROPENEM TRIHIDRATO 1.1409 G EQUIVALENTE A MEROPENEM",
+              "cantidad": "1",
+              "unidad": "g",
+              "referencia": "POLVO PARA RECONSTITUIR A SOLUCIÓN INYECTABLE"
+            }
+          ]
+        }
+      ],
+      "insertos_finales_verificados": 0,
+      "estado": "contraste documental; no habilitado",
+      "alerta": "Resolución webservice enlazada devuelve HTTP404, no verificada íntegramente."
+    }
+  ],
+  "contrastes_sin_CUM": [
+    {
+      "expediente": "19973889",
+      "registros_temporales": [
+        {
+          "pagina": 23,
+          "texto": "534      19973889     MEROPENEM 500 MG INYECTABLE                                             INVIMA 2020M-0007034-R1           Temp. no comerc - Vigente            IMPORTAR, ENVASAR Y VENDER   BLAU FARMACÉUTICA COLOMBIA S.A.S."
+        }
+      ],
+      "registros_vigentes": [],
+      "observacion": "0 CUM en consulta base y contraste; no contado, no afirmar disponibilidad"
+    },
+    {
+      "expediente": "20010368",
+      "registros_temporales": [
+        {
+          "pagina": 33,
+          "texto": "767      20010368           MEROPENEM 1 G             CARBONATO DE SODIO EQUIVALENTE A       INVIMA 2020M-0010487-R1   Temp. no comerc - Vigente       FABRICAR Y VENDER                COLMED LTDA"
+        }
+      ],
+      "registros_vigentes": [],
+      "observacion": "0 CUM en consulta base y contraste; no contado, no afirmar disponibilidad"
+    },
+    {
+      "expediente": "20010478",
+      "registros_temporales": [
+        {
+          "pagina": 33,
+          "texto": "768      20010478          MEROBAC 500 MG             CARBONATO DE SODIO EQUIVALENTE A       INVIMA 2020M-0010489-R1   Temp. no comerc - Vigente       FABRICAR Y VENDER                PROCAPS S.A."
+        }
+      ],
+      "registros_vigentes": [],
+      "observacion": "0 CUM en consulta base y contraste; no contado, no afirmar disponibilidad"
+    },
+    {
+      "expediente": "20180776",
+      "registros_temporales": [
+        {
+          "pagina": 87,
+          "texto": "20180776              ACUS® 1000                                                   INVIMA 2021M-0020016    Temp. no comerc - Vigente   FABRICAR Y VENDER       MEGALABS COLOMBIA S.A.S"
+        }
+      ],
+      "registros_vigentes": [],
+      "observacion": "0 CUM en consulta base y contraste; no contado, no afirmar disponibilidad"
+    },
+    {
+      "expediente": "20179740",
+      "registros_temporales": [],
+      "registros_vigentes": [],
+      "observacion": "0 CUM en consulta base y contraste; no contado, no afirmar disponibilidad"
+    }
+  ],
+  "nota": "Consulta de vaborbactam J01DH52/ingrediente/nombre no produce filas, excepto las del expediente ACUS 500 solicitado por separado; no demuestra inexistencia de registros o acceso excepcional. Vaborbactam no es meropenem simple."
+}
