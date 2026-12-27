@@ -1,0 +1,1321 @@
+{
+  "fecha_consulta": "2026-12-26 (Colombia)",
+  "base": "851fb03bae7a66ea17b518bef2e466a5c2a2a0ff",
+  "estado": "Inventario regulatorio nominal. No prueba stock, intercambiabilidad o pauta clínica aprobada.",
+  "fuente_cum": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+  "consulta": "ATC C09DX04 / C09AA02 o texto literal SACUBITRIL / ENALAPRIL en principio activo; reconsulta exacta por los 19 expedientes; búsqueda adicional por producto ENALAPRIL, RENITEC, ENTRESTO, TEROVAN, VALATRIL, NEPRIVAS, SACUVITAE y expedientes temporales 44569 y 20028986. La búsqueda adicional no agrega registros.",
+  "filas_iniciales": 204,
+  "filas_reconsulta": 204,
+  "filas_busqueda_adicional": 192,
+  "expedientes": 19,
+  "productos": [
+    {
+      "expediente": "23186",
+      "producto": "RENITEC® 5 MG TABLETAS",
+      "titular": "ORGANON LLC",
+      "registrosanitario": "INVIMA 2021 M-007552-R4",
+      "fechaexpedicion": "01/01/1999",
+      "fechavencimiento": null,
+      "estadoregistro": "Vigente",
+      "atc": "C09AA02",
+      "viaadministracion": "ORAL",
+      "formafarmaceutica": "TABLETA",
+      "unidadreferencia": "TABLETA",
+      "ingredientes_literales": [
+        {
+          "principioactivo": "ENALAPRIL MALEATO USP",
+          "cantidad": "5",
+          "unidadmedida": "mg"
+        }
+      ],
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=4",
+      "inserto_colombia_final_verificado": false,
+      "stock_confirmado": false,
+      "pauta_aprobada": false,
+      "concepto_historico": "https://www.invima.gov.co/biblioteca/download/123416#page=98",
+      "cum": [
+        {
+          "consecutivocum": "1",
+          "cantidadcum": "50",
+          "descripcioncomercial": "CAJA DE CARTÓN PLEGADIZA X 50 TABLETAS EN BLISTER ALUMINIO/ALUMINIO.",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "ium": null
+        },
+        {
+          "consecutivocum": "2",
+          "cantidadcum": "10",
+          "descripcioncomercial": "CAJA DE CARTÓN PLEGADIZA CON 10 TABLETAS EN BLÍSTER ALUMINIO /ALUMINIO",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "ium": null
+        },
+        {
+          "consecutivocum": "3",
+          "cantidadcum": "20",
+          "descripcioncomercial": "CAJA DE CARTÓN PLEGADIZA CON 20 TABLETAS EN BLÍSTER ALUMINIO /ALUMINIO",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "ium": null
+        },
+        {
+          "consecutivocum": "4",
+          "cantidadcum": "30",
+          "descripcioncomercial": "CAJA DE CARTÓN PLEGADIZA CON 30 TABLETAS EN BLÍSTER ALUMINIO /ALUMINIO",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "ium": null
+        },
+        {
+          "consecutivocum": "5",
+          "cantidadcum": "40",
+          "descripcioncomercial": "CAJA DE CARTÓN PLEGADIZA CON 40 TABLETAS EN BLÍSTER ALUMINIO /ALUMINIO",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "ium": null
+        },
+        {
+          "consecutivocum": "7",
+          "cantidadcum": "10",
+          "descripcioncomercial": "MUESTRA MEDICA:CAJA DE CARTÓN PLEGADIZA CON 10 TABLETAS EN BLÍSTER ALUMINIO /ALUMINIO",
+          "estadocum": "Inactivo",
+          "muestramedica": "Si",
+          "ium": null
+        },
+        {
+          "consecutivocum": "8",
+          "cantidadcum": "2",
+          "descripcioncomercial": "MUESTRA MEDICA:CAJA DE CARTÓN PLEGADIZA CON 2 TABLETAS EN BLÍSTER ALUMINIO",
+          "estadocum": "Inactivo",
+          "muestramedica": "Si",
+          "ium": null
+        },
+        {
+          "consecutivocum": "9",
+          "cantidadcum": "4",
+          "descripcioncomercial": "MUESTRA MEDICA:CAJA DE CARTÓN PLEGADIZA CON 4 TABLETAS EN BLÍSTER ALUMINIO",
+          "estadocum": "Inactivo",
+          "muestramedica": "Si",
+          "ium": null
+        },
+        {
+          "consecutivocum": "10",
+          "cantidadcum": "6",
+          "descripcioncomercial": "MUESTRA MEDICA:CAJA DE CARTÓN PLEGADIZA CON 6 TABLETAS EN BLÍSTER ALUMINIO",
+          "estadocum": "Inactivo",
+          "muestramedica": "Si",
+          "ium": null
+        },
+        {
+          "consecutivocum": "11",
+          "cantidadcum": "8",
+          "descripcioncomercial": "MUESTRA MEDICA:CAJA DE CARTÓN PLEGADIZA CON 8 TABLETAS EN BLÍSTER ALUMINIO",
+          "estadocum": "Inactivo",
+          "muestramedica": "Si",
+          "ium": null
+        }
+      ]
+    },
+    {
+      "expediente": "23187",
+      "producto": "RENITEC® 20 MG TABLETAS",
+      "titular": "ORGANON LLC",
+      "registrosanitario": "INVIMA 2021M-007550-R4",
+      "fechaexpedicion": "01/01/1999",
+      "fechavencimiento": null,
+      "estadoregistro": "Vigente",
+      "atc": "C09AA02",
+      "viaadministracion": "ORAL",
+      "formafarmaceutica": "TABLETA",
+      "unidadreferencia": "TABLETA",
+      "ingredientes_literales": [
+        {
+          "principioactivo": "ENALAPRILMALEATO",
+          "cantidad": "20",
+          "unidadmedida": "mg"
+        }
+      ],
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=4",
+      "inserto_colombia_final_verificado": false,
+      "stock_confirmado": false,
+      "pauta_aprobada": false,
+      "concepto_historico": "https://www.invima.gov.co/biblioteca/download/123416#page=98",
+      "cum": [
+        {
+          "consecutivocum": "1",
+          "cantidadcum": "10",
+          "descripcioncomercial": "CAJA DE CARTÓN PLEGADIZA X 10 TABLETAS EN BLISTER ALUMINIO/ALUMINIO.",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "ium": null
+        },
+        {
+          "consecutivocum": "2",
+          "cantidadcum": "20",
+          "descripcioncomercial": "CAJA DE CARTÓN PLEGADIZA X 20 TABLETAS EN BLISTER ALUMINIO/ALUMINIO.",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "ium": null
+        },
+        {
+          "consecutivocum": "3",
+          "cantidadcum": "30",
+          "descripcioncomercial": "CAJA DE CARTÓN PLEGADIZA X 30 TABLETAS EN BLISTER ALUMINIO/ALUMINIO.",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "ium": null
+        },
+        {
+          "consecutivocum": "4",
+          "cantidadcum": "2",
+          "descripcioncomercial": "MUESTRA MEDICA: CAJA DE CARTÓN PLEGADIZA X 2 TABLETAS EN BLISTER ALUMINIO/ALUMINIO",
+          "estadocum": "Inactivo",
+          "muestramedica": "Si",
+          "ium": null
+        },
+        {
+          "consecutivocum": "5",
+          "cantidadcum": "40",
+          "descripcioncomercial": "CAJA DE CARTÓN PLEGADIZA X 40TABLETAS EN BLISTER ALUMINIO/ALUMINIO.",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "ium": null
+        },
+        {
+          "consecutivocum": "6",
+          "cantidadcum": "50",
+          "descripcioncomercial": "CAJA DE CARTÓN PLEGADIZA X 50 TABLETAS EN BLISTER ALUMINIO/ALUMINIO.",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "ium": null
+        },
+        {
+          "consecutivocum": "7",
+          "cantidadcum": "10",
+          "descripcioncomercial": "MUESTRA MEDICA: CAJA DE CARTÓN PLEGADIZA X 10 TABLETAS EN BLISTER ALU/ALU",
+          "estadocum": "Inactivo",
+          "muestramedica": "Si",
+          "ium": null
+        },
+        {
+          "consecutivocum": "8",
+          "cantidadcum": "10",
+          "descripcioncomercial": "MUESTRA MEDICA: CAJA DE CARTÓN PLEGADIZA X 10 TABLETAS EN BLISTER ALUMINIO/ALUMINIO",
+          "estadocum": "Inactivo",
+          "muestramedica": "Si",
+          "ium": null
+        },
+        {
+          "consecutivocum": "9",
+          "cantidadcum": "2",
+          "descripcioncomercial": "MUESTRA MEDICA: CAJA DE CARTÓN PLEGADIZA X 2 TABLETAS",
+          "estadocum": "Inactivo",
+          "muestramedica": "Si",
+          "ium": null
+        },
+        {
+          "consecutivocum": "10",
+          "cantidadcum": "4",
+          "descripcioncomercial": "MUESTRA MEDICA: CAJA DE CARTÓN PLEGADIZA X 4 TABLETAS",
+          "estadocum": "Inactivo",
+          "muestramedica": "Si",
+          "ium": null
+        },
+        {
+          "consecutivocum": "11",
+          "cantidadcum": "6",
+          "descripcioncomercial": "MUESTRA MEDICA: CAJA DE CARTÓN PLEGADIZA X 6 TABLETAS",
+          "estadocum": "Inactivo",
+          "muestramedica": "Si",
+          "ium": null
+        },
+        {
+          "consecutivocum": "12",
+          "cantidadcum": "8",
+          "descripcioncomercial": "MUESTRA MEDICA: CAJA DE CARTÓN PLEGADIZA X 8 TABLETAS",
+          "estadocum": "Inactivo",
+          "muestramedica": "Si",
+          "ium": null
+        }
+      ]
+    },
+    {
+      "expediente": "36123",
+      "producto": "ENALAPRIL20 MG",
+      "titular": "TECNOQUIMICAS S.A.",
+      "registrosanitario": "INVIMA 2019 M-011527-R3",
+      "fechaexpedicion": "12/30/1999",
+      "fechavencimiento": null,
+      "estadoregistro": "Vigente",
+      "atc": "C09AA02",
+      "viaadministracion": "ORAL",
+      "formafarmaceutica": "TABLETA",
+      "unidadreferencia": "TABLETA",
+      "ingredientes_literales": [
+        {
+          "principioactivo": "ENALAPRIL MALEATO",
+          "cantidad": "20",
+          "unidadmedida": "mg"
+        }
+      ],
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=14",
+      "inserto_colombia_final_verificado": false,
+      "stock_confirmado": false,
+      "pauta_aprobada": false,
+      "cum": [
+        {
+          "consecutivocum": "1",
+          "cantidadcum": "20",
+          "descripcioncomercial": "CAJA POR 20 TABLETAS EN BLÍSTER ALU/ALU POR 10 TABLETAS CADA UNO.",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "ium": null
+        },
+        {
+          "consecutivocum": "2",
+          "cantidadcum": "10",
+          "descripcioncomercial": "CAJA POR 10 TABLETAS EN BLÍSTER ALU/ALU POR 10 TABLETAS.",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "ium": null
+        },
+        {
+          "consecutivocum": "3",
+          "cantidadcum": "20",
+          "descripcioncomercial": "MUESTRA MÉDICA: CAJA POR 20 TABLETAS EN BLÍSTER ALU/ALU POR 10 TABLETAS CADA UNO.",
+          "estadocum": "Activo",
+          "muestramedica": "Si",
+          "ium": null
+        },
+        {
+          "consecutivocum": "4",
+          "cantidadcum": "150",
+          "descripcioncomercial": "CAJA POR 150 TABLETAS EN BLÍSTER ALU/ALUSIN DATOPOR 10 TABLETAS CADA UNO.",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "ium": null
+        },
+        {
+          "consecutivocum": "5",
+          "cantidadcum": "30",
+          "descripcioncomercial": "CAJA PLEGADIZA POR 30 TABLETAS EN BLÍSTER ALU/ALU. CADA BLÍSTER CONTIENE 10 TABLETAS.",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "ium": null
+        },
+        {
+          "consecutivocum": "6",
+          "cantidadcum": "10",
+          "descripcioncomercial": "MUESTRA MÉDICA. CAJA PLEGADIZA POR 10 TABLETAS EN BLÍSTER ALU/ALU.",
+          "estadocum": "Activo",
+          "muestramedica": "Si",
+          "ium": null
+        },
+        {
+          "consecutivocum": "7",
+          "cantidadcum": "30",
+          "descripcioncomercial": "MUESTRA MÉDICA. CAJA PLEGADIZA POR 30 TABLETAS EN BLÍSTER ALU/ALU. CADA BLÍSTER CONTIENE 10 TABLETAS.",
+          "estadocum": "Activo",
+          "muestramedica": "Si",
+          "ium": null
+        }
+      ]
+    },
+    {
+      "expediente": "36124",
+      "producto": "ENALAPRIL MALEATO 5 MG TABLETAS",
+      "titular": "TECNOQUIMICAS S.A.",
+      "registrosanitario": "INVIMA 2022M-011529-R3",
+      "fechaexpedicion": "12/30/1999",
+      "fechavencimiento": null,
+      "estadoregistro": "Vigente",
+      "atc": "C09AA02",
+      "viaadministracion": "ORAL",
+      "formafarmaceutica": "TABLETA",
+      "unidadreferencia": "TABLETA",
+      "ingredientes_literales": [
+        {
+          "principioactivo": "ENALAPRIL MALEATO",
+          "cantidad": "5",
+          "unidadmedida": "mg"
+        }
+      ],
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=14",
+      "inserto_colombia_final_verificado": false,
+      "stock_confirmado": false,
+      "pauta_aprobada": false,
+      "cum": [
+        {
+          "consecutivocum": "1",
+          "cantidadcum": "50",
+          "descripcioncomercial": "CAJA PLEGADIZA POR 50 TABLETAS EN BLISTER ALUMINIO/ALUMINIO",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "ium": null
+        },
+        {
+          "consecutivocum": "2",
+          "cantidadcum": "50",
+          "descripcioncomercial": "MUESTRA MEDICA CAJA PLEGADIZA POR 50 TABLETAS EN BLISTER ALUMINIO/ALUMINIO",
+          "estadocum": "Activo",
+          "muestramedica": "Si",
+          "ium": null
+        },
+        {
+          "consecutivocum": "3",
+          "cantidadcum": "150",
+          "descripcioncomercial": "CAJA PLEGADIZA X 150 TABLETAS EN BLÍSTER ALUMINIO/ALUMINIO X 10 TABLETAS CADA UNO.",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "ium": null
+        },
+        {
+          "consecutivocum": "4",
+          "cantidadcum": "30",
+          "descripcioncomercial": "CAJA PLEGADIZA POR 30 TABLETAS EN BLÍSTER ALUMINIO/ALUMINIO POR 10 TABLETAS.",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "ium": null
+        },
+        {
+          "consecutivocum": "5",
+          "cantidadcum": "10",
+          "descripcioncomercial": "MUESTRA MÉDICA: CAJA PLEGADIZA POR 10 TABLETAS EN BLÍSTER ALUMINIO/ALUMINIO POR 10 TABLETAS.",
+          "estadocum": "Activo",
+          "muestramedica": "Si",
+          "ium": null
+        },
+        {
+          "consecutivocum": "6",
+          "cantidadcum": "30",
+          "descripcioncomercial": "MUESTRA MÉDICA: CAJA PLEGADIZA POR 30 TABLETAS EN BLÍSTER ALUMINIO/ALUMINIO POR 10 TABLETAS.",
+          "estadocum": "Activo",
+          "muestramedica": "Si",
+          "ium": null
+        }
+      ]
+    },
+    {
+      "expediente": "43757",
+      "producto": "ENALAPRIL MALEATO 5 MG TABLETAS",
+      "titular": "PENTACOOP S.A.",
+      "registrosanitario": "INVIMA 2018M-012662-R3",
+      "fechaexpedicion": "11/21/1991",
+      "fechavencimiento": null,
+      "estadoregistro": "Vigente",
+      "atc": "C09AA02",
+      "viaadministracion": "ORAL",
+      "formafarmaceutica": "TABLETA",
+      "unidadreferencia": "TABLETA",
+      "ingredientes_literales": [
+        {
+          "principioactivo": "ENALAPRIL MALEATO",
+          "cantidad": "5",
+          "unidadmedida": "mg"
+        }
+      ],
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=21",
+      "inserto_colombia_final_verificado": false,
+      "stock_confirmado": false,
+      "pauta_aprobada": false,
+      "cum": [
+        {
+          "consecutivocum": "1",
+          "cantidadcum": "250",
+          "descripcioncomercial": "CAJAPOR 250 TABLLETAS EN BLISTER PVC/PVDC ALUMINIO",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "ium": null
+        },
+        {
+          "consecutivocum": "2",
+          "cantidadcum": "10",
+          "descripcioncomercial": "CAJAPOR 10SIN DATOTABLETAS EN BLISTER PVC/PVDC ALUMINIO",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "ium": null
+        },
+        {
+          "consecutivocum": "3",
+          "cantidadcum": "20",
+          "descripcioncomercial": "CAJAPOR 20 TABLETAS EN BLISTER PVC/PVDC ALUMINIO",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "ium": null
+        },
+        {
+          "consecutivocum": "4",
+          "cantidadcum": "30",
+          "descripcioncomercial": "CAJAPOR 30 TABLETAS EN BLISTER PVC/PVDC ALUMINIO",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "ium": null
+        },
+        {
+          "consecutivocum": "5",
+          "cantidadcum": "50",
+          "descripcioncomercial": "CAJA PLEGADIZA POR 50 TABLETAS EN BLÍSTER PVC/PE/PVDC BLANCO/ALUMINIO POR 10 TABLETAS CADA BLÍSTER.",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "ium": null
+        }
+      ]
+    },
+    {
+      "expediente": "19955429",
+      "producto": "ENALAPRIL TABLETAS 20 MG",
+      "titular": "ANGLOPHARMA S.A.",
+      "registrosanitario": "INVIMA 2023M-0005089-R2",
+      "fechaexpedicion": "12/16/2005",
+      "fechavencimiento": null,
+      "estadoregistro": "Vigente",
+      "atc": "C09AA02",
+      "viaadministracion": "ORAL",
+      "formafarmaceutica": "TABLETA",
+      "unidadreferencia": "CADA TABLETA",
+      "ingredientes_literales": [
+        {
+          "principioactivo": "ENALAPRIL MALEATO",
+          "cantidad": "20",
+          "unidadmedida": "mg"
+        }
+      ],
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=85",
+      "inserto_colombia_final_verificado": false,
+      "stock_confirmado": false,
+      "pauta_aprobada": false,
+      "cum": [
+        {
+          "consecutivocum": "1",
+          "cantidadcum": "10",
+          "descripcioncomercial": "CAJA POR 10 TABLETAS EN BLISTER ALUMINIO/PVC COLOR AMBAR",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "ium": null
+        },
+        {
+          "consecutivocum": "2",
+          "cantidadcum": "20",
+          "descripcioncomercial": "CAJA POR 20 TABLETAS EN BLISTER ALUMINIO/PVC COLOR AMBAR",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "ium": null
+        },
+        {
+          "consecutivocum": "3",
+          "cantidadcum": "30",
+          "descripcioncomercial": "CAJA POR 30 TABLETAS EN BLISTER ALUMINIO/PVC COLOR AMBAR",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "ium": null
+        },
+        {
+          "consecutivocum": "4",
+          "cantidadcum": "50",
+          "descripcioncomercial": "CAJA POR 50 TABLETAS EN BLISTER ALUMINIO/PVC COLOR AMBAR",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "ium": null
+        },
+        {
+          "consecutivocum": "5",
+          "cantidadcum": "250",
+          "descripcioncomercial": "CAJA POR 250 TABLETAS EN BLISTER ALUMINIO/PVC COLOR AMBAR",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "ium": null
+        }
+      ]
+    },
+    {
+      "expediente": "19999405",
+      "producto": "PRESUREN 20 MG TABLETAS",
+      "titular": "PATMAR S.A.",
+      "registrosanitario": "INVIMA 2010M-0010318",
+      "fechaexpedicion": "01/25/2010",
+      "fechavencimiento": null,
+      "estadoregistro": "Vigente",
+      "atc": "C09AA02",
+      "viaadministracion": "ORAL",
+      "formafarmaceutica": "TABLETA",
+      "unidadreferencia": "TABLETA",
+      "ingredientes_literales": [
+        {
+          "principioactivo": "ENALAPRIL MALEATO",
+          "cantidad": "20",
+          "unidadmedida": "mg"
+        }
+      ],
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=132",
+      "inserto_colombia_final_verificado": false,
+      "stock_confirmado": false,
+      "pauta_aprobada": false,
+      "cum": [
+        {
+          "consecutivocum": "1",
+          "cantidadcum": "20",
+          "descripcioncomercial": "MARCA:SIN DATOBLÍSTER DE PVC-PVDC/ALUMINIO EN CAJA POR 20 TABLETAS.",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "ium": null
+        },
+        {
+          "consecutivocum": "2",
+          "cantidadcum": "10",
+          "descripcioncomercial": "MARCA:SIN DATOBLÍSTER DE PVC-PVDC/ALUMINIO EN CAJA POR 10 TABLETAS",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "ium": null
+        },
+        {
+          "consecutivocum": "3",
+          "cantidadcum": "330",
+          "descripcioncomercial": "MARCA:SIN DATOBLÍSTER DE PVC-PVDC/ALUMINIO EN CAJA POR 330 TABLETAS.",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "ium": null
+        },
+        {
+          "consecutivocum": "4",
+          "cantidadcum": "10",
+          "descripcioncomercial": "GENÉRICO:SIN DATOBLÍSTER DE PVC-PVDC/ALUMINIO EN CAJA POR 10 TABLETAS.",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "ium": null
+        },
+        {
+          "consecutivocum": "5",
+          "cantidadcum": "20",
+          "descripcioncomercial": "GENÉRICO:SIN DATOBLÍSTER DE PVC-PVDC/ALUMINIO EN CAJA POR 20 TABLETAS.",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "ium": null
+        },
+        {
+          "consecutivocum": "6",
+          "cantidadcum": "330",
+          "descripcioncomercial": "GENÉRICO:SIN DATOBLÍSTER DE PVC-PVDC/ALUMINIO EN CAJA POR 330 TABLETAS.",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "ium": null
+        }
+      ]
+    },
+    {
+      "expediente": "20004918",
+      "producto": "DONAPRIL TABLETAS",
+      "titular": "BIOQUIFAR PHARMACEUTICA S.A.",
+      "registrosanitario": "INVIMA 2019M-0009929-R1",
+      "fechaexpedicion": "08/12/2009",
+      "fechavencimiento": null,
+      "estadoregistro": "Vigente",
+      "atc": "C09AA02",
+      "viaadministracion": "ORAL",
+      "formafarmaceutica": "TABLETA",
+      "unidadreferencia": "TABLETA",
+      "ingredientes_literales": [
+        {
+          "principioactivo": "ENALAPRIL MALEATO",
+          "cantidad": "20",
+          "unidadmedida": "mg"
+        }
+      ],
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=138",
+      "inserto_colombia_final_verificado": false,
+      "stock_confirmado": false,
+      "pauta_aprobada": false,
+      "cum": [
+        {
+          "consecutivocum": "1",
+          "cantidadcum": "10",
+          "descripcioncomercial": "CAJA CON BLISTERSIN DATOPOR 10 TABLETAS",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "ium": null
+        },
+        {
+          "consecutivocum": "2",
+          "cantidadcum": "20",
+          "descripcioncomercial": "CAJA CON 2 BLISTERSIN DATOPOR 10 TABLETAS.",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "ium": null
+        },
+        {
+          "consecutivocum": "3",
+          "cantidadcum": "30",
+          "descripcioncomercial": "CAJA CON 3 BLISTERSIN DATOPOR 10 TABLETAS.",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "ium": null
+        },
+        {
+          "consecutivocum": "4",
+          "cantidadcum": "100",
+          "descripcioncomercial": "CAJA CON 10 BLISTERSIN DATOPOR 10 TABLETAS.",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "ium": null
+        },
+        {
+          "consecutivocum": "5",
+          "cantidadcum": "250",
+          "descripcioncomercial": "CAJA CON 25SIN DATOBLISTERSIN DATOPOR 10 TABLETAS.",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "ium": null
+        },
+        {
+          "consecutivocum": "6",
+          "cantidadcum": "1000",
+          "descripcioncomercial": "USO INSTITUCIONAL: CAJA POR 1000 TABLETAS",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "ium": null
+        }
+      ]
+    },
+    {
+      "expediente": "20088574",
+      "producto": "ENTRESTO® 50 MG",
+      "titular": "NOVARTIS PHARMA AG",
+      "registrosanitario": "INVIMA 2023M-0017291-R1",
+      "fechaexpedicion": "08/31/2016",
+      "fechavencimiento": "01/01/3000",
+      "estadoregistro": "Vigente",
+      "atc": "C09DX04",
+      "viaadministracion": "ORAL",
+      "formafarmaceutica": "TABLETA CUBIERTA CON PELICULA",
+      "unidadreferencia": "COMPRIMIDO RECUBIERTO",
+      "ingredientes_literales": [
+        {
+          "principioactivo": "SACUBITRILO VALSARTÁN SÓDICO HIDRATADO 56.551 MG. EQUIVALENTE A SACUBITRILO VALSARTAN (24.3 MG DE SACUBITRILO / 25.7 MG DE VALSARTAN)",
+          "cantidad": "50",
+          "unidadmedida": "mg"
+        }
+      ],
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=222",
+      "inserto_colombia_final_verificado": false,
+      "stock_confirmado": false,
+      "pauta_aprobada": false,
+      "concepto_posologia": "https://www.invima.gov.co/biblioteca/download/123220#page=64",
+      "cum": [
+        {
+          "consecutivocum": "1",
+          "cantidadcum": "30",
+          "descripcioncomercial": "CAJA POR 30 COMPRIMIDOS RECUBIERTOS. EN BLISTER PA/AL/PVC (ALU-ALU)",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "ium": "2S1019901002100"
+        },
+        {
+          "consecutivocum": "2",
+          "cantidadcum": "14",
+          "descripcioncomercial": "MUESTRA MÉDICA: CAJA POR 14 COMPRIMIDOS RECUBIERTOS. EN BLISTER PA/AL/PVC (ALU-ALU)",
+          "estadocum": "Activo",
+          "muestramedica": "Si",
+          "ium": null
+        }
+      ]
+    },
+    {
+      "expediente": "20104455",
+      "producto": "ENTRESTO® 200 MG",
+      "titular": "NOVARTIS PHARMA AG",
+      "registrosanitario": "INVIMA 2023M-0017322-R1",
+      "fechaexpedicion": "09/13/2016",
+      "fechavencimiento": null,
+      "estadoregistro": "Vigente",
+      "atc": "C09DX04",
+      "viaadministracion": "ORAL",
+      "formafarmaceutica": "TABLETA CUBIERTA CON PELICULA",
+      "unidadreferencia": "COMPRIMIDO RECUBIERTO",
+      "ingredientes_literales": [
+        {
+          "principioactivo": "SACUBITRILO VALSARTÁN SÓDICO HIDRATADO 226.206 MG. EQUIVALENTE A SACUBITRILO VALSARTAN (97.2 MG DE SACUBITRILO / 102.8 MG DE VALSARTAN)",
+          "cantidad": "200",
+          "unidadmedida": "mg"
+        }
+      ],
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=241",
+      "inserto_colombia_final_verificado": false,
+      "stock_confirmado": false,
+      "pauta_aprobada": false,
+      "concepto_posologia": "https://www.invima.gov.co/biblioteca/download/123220#page=64",
+      "cum": [
+        {
+          "consecutivocum": "1",
+          "cantidadcum": "60",
+          "descripcioncomercial": "CAJA POR 60 COMPRIMIDOS RECUBIERTOS. EN BLISTER PA/AL/PVC (ALU-ALU)",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "ium": "2S1019941001100"
+        },
+        {
+          "consecutivocum": "2",
+          "cantidadcum": "14",
+          "descripcioncomercial": "MUESTRA MÉDICA: CAJA POR 14 COMPRIMIDOS RECUBIERTOS. EN BLISTER PA/AL/PVC (ALU-ALU)",
+          "estadocum": "Activo",
+          "muestramedica": "Si",
+          "ium": null
+        }
+      ]
+    },
+    {
+      "expediente": "20104457",
+      "producto": "ENTRESTO® 100 MG",
+      "titular": "NOVARTIS PHARMA AG",
+      "registrosanitario": "INVIMA 2023M-0017323-R1",
+      "fechaexpedicion": "09/13/2016",
+      "fechavencimiento": null,
+      "estadoregistro": "Vigente",
+      "atc": "C09DX04",
+      "viaadministracion": "ORAL",
+      "formafarmaceutica": "TABLETA CON CUBIERTA ENTERICA CON PELICULA",
+      "unidadreferencia": "TABLETA",
+      "ingredientes_literales": [
+        {
+          "principioactivo": "SACUBITRILO VALSARTÁN SÓDICO HIDRATADO 113.103 MG. EQUIVALENTE A SACUBITRILO VALSARTRAN (48.6 MG DE SACUBITRILO / 51.4 MG DE VALSARTAN)",
+          "cantidad": "100",
+          "unidadmedida": "mg"
+        }
+      ],
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=241",
+      "inserto_colombia_final_verificado": false,
+      "stock_confirmado": false,
+      "pauta_aprobada": false,
+      "concepto_posologia": "https://www.invima.gov.co/biblioteca/download/123220#page=64",
+      "nota_identidad": "Literal VALSARTRAN: contrastado composición acta 06/2025; confirmar etiqueta.",
+      "cum": [
+        {
+          "consecutivocum": "1",
+          "cantidadcum": "60",
+          "descripcioncomercial": "CAJA POR 60 COMPRIMIDOS RECUBIERTOS. EN BLISTER PA/AL/PVC (ALU-ALU)",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "ium": "2S1019931002100"
+        },
+        {
+          "consecutivocum": "2",
+          "cantidadcum": "14",
+          "descripcioncomercial": "MUESTRA MÉDICA: CAJA POR 14 COMPRIMIDOS RECUBIERTOS. EN BLISTER PA/AL/PVC (ALU-ALU)",
+          "estadocum": "Activo",
+          "muestramedica": "Si",
+          "ium": null
+        }
+      ]
+    },
+    {
+      "expediente": "20222141",
+      "producto": "VALATRIL® 200MG TABLETAS RECUBIERTAS",
+      "titular": "HETERO LABS LIMITED",
+      "registrosanitario": "INVIMA 2026M-0022680",
+      "fechaexpedicion": "04/09/2026",
+      "fechavencimiento": "04/23/2031",
+      "estadoregistro": "Vigente",
+      "atc": "C09DX04",
+      "viaadministracion": "ORAL",
+      "formafarmaceutica": "TABLETA RECUBIERTA",
+      "unidadreferencia": "TABLETA RECUBIERTA",
+      "ingredientes_literales": [
+        {
+          "principioactivo": "SACUBITRIL VALSARTAN SÓDICO EN DIOXIDO DE SILICIO COLOIDAL (97 MG DE SACUBRITIL / 103 MG DE VALSARTÁN SÓDICO",
+          "cantidad": "200",
+          "unidadmedida": "mg"
+        }
+      ],
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=348",
+      "inserto_colombia_final_verificado": false,
+      "stock_confirmado": false,
+      "pauta_aprobada": false,
+      "nota_identidad": "Literal SACUBRITIL y paréntesis incompleto; confirmar etiqueta.",
+      "cum": [
+        {
+          "consecutivocum": "1",
+          "cantidadcum": "60",
+          "descripcioncomercial": "CAJA PLEGADIZA X 60 TABLETAS. 6 BLÍSTER ALU-ALU CON DESECANTE X 10 TABLETAS CADA UNO",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "ium": null
+        },
+        {
+          "consecutivocum": "2",
+          "cantidadcum": "30",
+          "descripcioncomercial": "CAJA PLEGADIZA X 30 TABLETAS. 3 BLÍSTER ALU-ALU CON DESECANTE X 10 TABLETAS CADA UNO",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "ium": null
+        },
+        {
+          "consecutivocum": "3",
+          "cantidadcum": "10",
+          "descripcioncomercial": "M. MÉDICA: CAJA PLEGADIZA X 10 TABLETAS. BLÍSTER ALU-ALU CON DESECANTE X 10 TABLETAS",
+          "estadocum": "Activo",
+          "muestramedica": "Si",
+          "ium": null
+        }
+      ]
+    },
+    {
+      "expediente": "20230057",
+      "producto": "VALATRIL® 50 MG TABLETAS RECUBIERTAS",
+      "titular": "HETERO LABS LIMITED",
+      "registrosanitario": "INVIMA 2025M-0022344",
+      "fechaexpedicion": "10/02/2025",
+      "fechavencimiento": "10/20/2030",
+      "estadoregistro": "Vigente",
+      "atc": "C09DX04",
+      "viaadministracion": "ORAL",
+      "formafarmaceutica": "TABLETA RECUBIERTA",
+      "unidadreferencia": "TABLETAS RECUBIERTAS",
+      "ingredientes_literales": [
+        {
+          "principioactivo": "SACUBITRILO VALSARTÁN SÓDICO EN DIOXIDO DE SILICIO COLOIDAL 87.5045MG. EQUIVALENTE A SACUBITRILO VALSARTAN (24.3 MG DE SACUBITRILO / 25.7 MG DE VALSARTAN)",
+          "cantidad": "50",
+          "unidadmedida": "mg"
+        }
+      ],
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=352",
+      "inserto_colombia_final_verificado": false,
+      "stock_confirmado": false,
+      "pauta_aprobada": false,
+      "cum": [
+        {
+          "consecutivocum": "1",
+          "cantidadcum": "60",
+          "descripcioncomercial": "CAJA PLEGADIZA X 6 BLISTER EN ALU-ALU CON DESECANTE X 10 TABLETAS (60 TABLETAS)",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "ium": null
+        },
+        {
+          "consecutivocum": "2",
+          "cantidadcum": "30",
+          "descripcioncomercial": "CAJA PLEGADIZA X 3 BLISTER EN ALU-ALU CON DESECANTE X 10 TABLETAS (30 TABLETAS)",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "ium": null
+        },
+        {
+          "consecutivocum": "3",
+          "cantidadcum": "10",
+          "descripcioncomercial": "M. MÉDICA: CAJA PLEGADIZA X 1 BLISTER EN ALU-ALU CON DESECANTE X 10 TABLETAS (10 TABLETAS)",
+          "estadocum": "Activo",
+          "muestramedica": "Si",
+          "ium": null
+        }
+      ]
+    },
+    {
+      "expediente": "20230125",
+      "producto": "VALATRIL® 100 MG TABLETAS RECUBIERTAS",
+      "titular": "HETERO LABS LIMITED",
+      "registrosanitario": "INVIMA 2025M-0022345",
+      "fechaexpedicion": "10/02/2025",
+      "fechavencimiento": "10/20/2030",
+      "estadoregistro": "Vigente",
+      "atc": "C09DX04",
+      "viaadministracion": "ORAL",
+      "formafarmaceutica": "TABLETA RECUBIERTA",
+      "unidadreferencia": "TABLETA RECUBIERTA",
+      "ingredientes_literales": [
+        {
+          "principioactivo": "SACUBITRILO VALSARTÁN SÓDICO EN DIOXIDO DE SILICIO COLOIDAL 175.009MG. EQUIVALENTE A SACUBITRILO VALSARTAN (48.6 MG DE SACUBITRILO / 51.4 MG DE VALSARTAN)",
+          "cantidad": "100",
+          "unidadmedida": "mg"
+        }
+      ],
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=352",
+      "inserto_colombia_final_verificado": false,
+      "stock_confirmado": false,
+      "pauta_aprobada": false,
+      "cum": [
+        {
+          "consecutivocum": "1",
+          "cantidadcum": "60",
+          "descripcioncomercial": "CAJA PLEGADIZA X 6 BLISTER EN ALU-ALU CON DESECANTE X 10 TABLETAS (60 TABLETAS)",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "ium": null
+        },
+        {
+          "consecutivocum": "2",
+          "cantidadcum": "30",
+          "descripcioncomercial": "CAJA PLEGADIZA X 3 BLISTER EN ALU-ALU CON DESECANTE X 10 TABLETAS (30 TABLETAS)",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "ium": null
+        },
+        {
+          "consecutivocum": "3",
+          "cantidadcum": "10",
+          "descripcioncomercial": "M. MÉDICA: CAJA PLEGADIZA X 1 BLISTER EN ALU-ALU CON DESECANTE X 10 TABLETAS (10 TABLETAS)",
+          "estadocum": "Activo",
+          "muestramedica": "Si",
+          "ium": null
+        }
+      ]
+    },
+    {
+      "expediente": "20232639",
+      "producto": "TEROVAN® 50",
+      "titular": "ASOFARMA S.A.I. Y C.",
+      "registrosanitario": "INVIMA 2024M-0021535",
+      "fechaexpedicion": "06/27/2024",
+      "fechavencimiento": "07/12/2029",
+      "estadoregistro": "Vigente",
+      "atc": "C09DX04",
+      "viaadministracion": "ORAL",
+      "formafarmaceutica": "TABLETA RECUBIERTA",
+      "unidadreferencia": "TABLETA RECUBIERTA",
+      "ingredientes_literales": [
+        {
+          "principioactivo": "SACUBITRILO SÓDICO (EQUIVALENTE A 24 MG DE SACUBITRILO)",
+          "cantidad": "25.6",
+          "unidadmedida": "mg"
+        },
+        {
+          "principioactivo": "VALSARTAN DISÓDICO (EQUIVALENTE A 26 MG DE VALSARTAN)",
+          "cantidad": "28.3",
+          "unidadmedida": "mg"
+        }
+      ],
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=354",
+      "inserto_colombia_final_verificado": false,
+      "stock_confirmado": false,
+      "pauta_aprobada": false,
+      "nota_identidad": "Sales y equivalentes literales separados; no sumar masas de sales como dosis clínica; verificar IPP.",
+      "cum": [
+        {
+          "consecutivocum": "1",
+          "cantidadcum": "30",
+          "descripcioncomercial": "CAJA CON 30 TABLETAS RECUBIERTAS EN BLÍSTER ALUMINIO / PVC - PCTFE INCOLORO - BLÍSTER X 10 TABLETASSIN DATO",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "ium": "2S1019901001100"
+        },
+        {
+          "consecutivocum": "2",
+          "cantidadcum": "60",
+          "descripcioncomercial": "CAJA CON 60 TABLETAS RECUBIERTAS EN BLÍSTER ALUMINIO / PVC - PCTFE INCOLORO BLÍSTER X 10 TABLETASSIN DATO",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "ium": "2S1019901001101"
+        },
+        {
+          "consecutivocum": "3",
+          "cantidadcum": "2",
+          "descripcioncomercial": "M. MÉDICA: CAJA CON 2 TABLETAS RECUBIERTAS EN BLÍSTER ALUMINIO / PVC - PCTFE INCOLORO BLÍSTER X 2 TABLETAS",
+          "estadocum": "Activo",
+          "muestramedica": "Si",
+          "ium": "2S1019901001102"
+        },
+        {
+          "consecutivocum": "4",
+          "cantidadcum": "10",
+          "descripcioncomercial": "M.MÉDICA: CAJA CON 10 TABLETAS RECUBIERTAS EN BLÍSTER ALUMINIO / PVC - PCTFE INCOLORO BLÍSTER X 10 TABLETAS",
+          "estadocum": "Activo",
+          "muestramedica": "Si",
+          "ium": "2S1019901001103"
+        },
+        {
+          "consecutivocum": "5",
+          "cantidadcum": "15",
+          "descripcioncomercial": "M. MÉDICA: CAJA CON 15 TABLETAS RECUBIERTAS EN BLÍSTER ALUMINIO / PVC - PCTFE INCOLORO BLÍSTER X 5 TABLETAS",
+          "estadocum": "Activo",
+          "muestramedica": "Si",
+          "ium": "2S1019901001104"
+        }
+      ]
+    },
+    {
+      "expediente": "20232642",
+      "producto": "TEROVAN® 100",
+      "titular": "ASOFARMA S.A.I. Y C.",
+      "registrosanitario": "INVIMA 2024M-0021542",
+      "fechaexpedicion": "07/02/2024",
+      "fechavencimiento": "07/18/2029",
+      "estadoregistro": "Vigente",
+      "atc": "C09DX04",
+      "viaadministracion": "ORAL",
+      "formafarmaceutica": "TABLETA CUBIERTA CON PELICULA",
+      "unidadreferencia": "TABLETA RECUBIERTA",
+      "ingredientes_literales": [
+        {
+          "principioactivo": "SACUBITRILO SÓDICO (EQUIVALENTE A 49 MG DE SACUBITRILO)",
+          "cantidad": "56.5931",
+          "unidadmedida": "mg"
+        },
+        {
+          "principioactivo": "VALSARTAN DISÓDICO (EQUIVALENTE A 51 MG DE VALSARTAN)",
+          "cantidad": "51.1983",
+          "unidadmedida": "mg"
+        }
+      ],
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=354",
+      "inserto_colombia_final_verificado": false,
+      "stock_confirmado": false,
+      "pauta_aprobada": false,
+      "nota_identidad": "Sales y equivalentes literales separados; no sumar masas de sales como dosis clínica; verificar IPP.",
+      "cum": [
+        {
+          "consecutivocum": "1",
+          "cantidadcum": "30",
+          "descripcioncomercial": "CAJA CON 30 TABLETAS RECUBIERTAS EN BLÍSTER ALUMINIO / PVC - PCTFE INCOLORO - BLÍSTER X 10 TABLETAS",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "ium": "2S1019931001100"
+        },
+        {
+          "consecutivocum": "2",
+          "cantidadcum": "60",
+          "descripcioncomercial": "CAJA CON 60 TABLETAS RECUBIERTAS EN BLÍSTER ALUMINIO / PVC - PCTFE INCOLORO BLÍSTER X 10 TABLETAS",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "ium": "2S1019931001101"
+        },
+        {
+          "consecutivocum": "3",
+          "cantidadcum": "2",
+          "descripcioncomercial": "M. MÉDICA: CAJA CON 2 TABLETAS RECUBIERTAS EN BLÍSTER ALUMINIO / PVC - PCTFE INCOLORO BLÍSTER X 2 TABLETAS",
+          "estadocum": "Activo",
+          "muestramedica": "Si",
+          "ium": "2S1019931001102"
+        },
+        {
+          "consecutivocum": "4",
+          "cantidadcum": "10",
+          "descripcioncomercial": "M. MÉDICA: CAJA CON 10 TABLETAS RECUBIERTAS EN BLÍSTER ALUMINIO / PVC - PCTFE INCOLORO BLÍSTER X 10 TABLETAS",
+          "estadocum": "Activo",
+          "muestramedica": "Si",
+          "ium": "2S1019931001103"
+        },
+        {
+          "consecutivocum": "5",
+          "cantidadcum": "15",
+          "descripcioncomercial": "M. MÉDICA: CAJA CON 15 TABLETAS RECUBIERTAS EN BLÍSTER ALUMINIO / PVC - PCTFE INCOLORO BLÍSTER X 5 TABLETAS",
+          "estadocum": "Activo",
+          "muestramedica": "Si",
+          "ium": "2S1019931001104"
+        }
+      ]
+    },
+    {
+      "expediente": "20232817",
+      "producto": "TEROVAN® 200",
+      "titular": "ASOFARMA S.A.I. Y C.",
+      "registrosanitario": "INVIMA 2024M-0021536",
+      "fechaexpedicion": "06/27/2024",
+      "fechavencimiento": "07/12/2029",
+      "estadoregistro": "Vigente",
+      "atc": "C09DX04",
+      "viaadministracion": "ORAL",
+      "formafarmaceutica": "TABLETA RECUBIERTA",
+      "unidadreferencia": "TABLETA RECUBIERTA",
+      "ingredientes_literales": [
+        {
+          "principioactivo": "SACUBITRILO SÓDICO (EQUIVALENTE A 97 MG DE SACUBITRILO)",
+          "cantidad": "102.397",
+          "unidadmedida": "mg"
+        },
+        {
+          "principioactivo": "VALSARTAN DISÓDICO (EQUIVALENTE A 103 MG DE VALSARTAN)",
+          "cantidad": "113.186",
+          "unidadmedida": "mg"
+        }
+      ],
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=354",
+      "inserto_colombia_final_verificado": false,
+      "stock_confirmado": false,
+      "pauta_aprobada": false,
+      "nota_identidad": "Sales y equivalentes literales separados; no sumar masas de sales como dosis clínica; verificar IPP.",
+      "cum": [
+        {
+          "consecutivocum": "1",
+          "cantidadcum": "30",
+          "descripcioncomercial": "CAJA CON 30 TABLETAS RECUBIERTAS EN BLÍSTER ALUMINIO / PVC - PCTFE INCOLORO - BLÍSTER X 10 TABLETAS",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "ium": "2S1061901000100"
+        },
+        {
+          "consecutivocum": "2",
+          "cantidadcum": "60",
+          "descripcioncomercial": "CAJA CON 60 TABLETAS RECUBIERTAS EN BLÍSTER ALUMINIO / PVC - PCTFE INCOLORO BLÍSTER X 10 TABLETAS",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "ium": "2S1061901000104"
+        },
+        {
+          "consecutivocum": "3",
+          "cantidadcum": "2",
+          "descripcioncomercial": "M. MÉDICA: CAJA CON 2 TABLETAS RECUBIERTAS EN BLÍSTER ALUMINIO / PVC - PCTFE INCOLORO BLÍSTER X 2 TABLETAS",
+          "estadocum": "Activo",
+          "muestramedica": "Si",
+          "ium": "2S1061901000101"
+        },
+        {
+          "consecutivocum": "4",
+          "cantidadcum": "10",
+          "descripcioncomercial": "M. MÉDICA: CAJA CON 10 TABLETAS RECUBIERTAS EN BLÍSTER ALUMINIO / PVC - PCTFE INCOLORO BLÍSTER X 10 TABLETAS",
+          "estadocum": "Activo",
+          "muestramedica": "Si",
+          "ium": "2S1061901000102"
+        },
+        {
+          "consecutivocum": "5",
+          "cantidadcum": "15",
+          "descripcioncomercial": "M. MÉDICA: CAJA CON 15 TABLETAS RECUBIERTAS EN BLÍSTER ALUMINIO / PVC - PCTFE INCOLORO BLÍSTER X 5 TABLETAS",
+          "estadocum": "Activo",
+          "muestramedica": "Si",
+          "ium": "2S1061901000103"
+        }
+      ]
+    },
+    {
+      "expediente": "20240534",
+      "producto": "NEPRIVAS® 100 TABLETAS RECUBIERTAS",
+      "titular": "MSN LABORATORIES PRIVATE LIMITED",
+      "registrosanitario": "INVIMA 2026M-0022746",
+      "fechaexpedicion": "05/26/2026",
+      "fechavencimiento": "06/11/2031",
+      "estadoregistro": "Vigente",
+      "atc": "C09DX04",
+      "viaadministracion": "ORAL",
+      "formafarmaceutica": "TABLETA RECUBIERTA",
+      "unidadreferencia": "TABLETAS RECUBIERTAS",
+      "ingredientes_literales": [
+        {
+          "principioactivo": "SACUBITRIL",
+          "cantidad": "49",
+          "unidadmedida": "mg"
+        },
+        {
+          "principioactivo": "VALSARTÁN",
+          "cantidad": "51",
+          "unidadmedida": "mg"
+        }
+      ],
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=361",
+      "inserto_colombia_final_verificado": false,
+      "stock_confirmado": false,
+      "pauta_aprobada": false,
+      "cum": [
+        {
+          "consecutivocum": "1",
+          "cantidadcum": "60",
+          "descripcioncomercial": "CAJA CON FRASCO DE HDPE POR 60 TABLETAS RECUBIERTAS",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "ium": null
+        },
+        {
+          "consecutivocum": "2",
+          "cantidadcum": "60",
+          "descripcioncomercial": "M. MEDICA: CAJA CON FRASCO DE HDPE POR 60 TABLETAS RECUBIERTAS",
+          "estadocum": "Activo",
+          "muestramedica": "Si",
+          "ium": null
+        }
+      ]
+    },
+    {
+      "expediente": "20299429",
+      "producto": "SACUVITAE PLUS® 100 MG",
+      "titular": "GALENICUM HEALTH COLOMBIA S.A.S.",
+      "registrosanitario": "INVIMA 2026M-0023043",
+      "fechaexpedicion": "11/18/2026",
+      "fechavencimiento": "12/02/2031",
+      "estadoregistro": "Vigente",
+      "atc": "C09DX04",
+      "viaadministracion": "ORAL",
+      "formafarmaceutica": "TABLETA RECUBIERTA",
+      "unidadreferencia": "TABLETAS RECUBIERTAS",
+      "ingredientes_literales": [
+        {
+          "principioactivo": "SACUBITRILO",
+          "cantidad": "48.6",
+          "unidadmedida": "MG"
+        },
+        {
+          "principioactivo": "VALSARTAN",
+          "cantidad": "51.4",
+          "unidadmedida": "MG"
+        }
+      ],
+      "fuente_registro": "https://webservice.invima.gov.co/registros/202611.htm",
+      "nota_registro": "Fecha CUM 18/11/2026 posterior al listado octubre; webservice indexado confirma coincidencia, PDF resolución no verificado.",
+      "inserto_colombia_final_verificado": false,
+      "stock_confirmado": false,
+      "pauta_aprobada": false,
+      "cum": [
+        {
+          "consecutivocum": "7",
+          "cantidadcum": "1",
+          "descripcioncomercial": "CAJA PLEGADIZA DE CARTÓN POR 56 TABLETAS RECUBIERTAS. EN 4 BLISTER DE ALUMINIO-ALUMINIOPOR 14 TABLETAS C/U.",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "ium": null
+        },
+        {
+          "consecutivocum": "8",
+          "cantidadcum": "1",
+          "descripcioncomercial": "CAJA PLEGADIZA DE CARTÓN POR 28 TABLETAS RECUBIERTAS. EN 2 BLISTER DE ALUMINIO-ALUMINIOPOR 14 TABLETAS C/U.",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "ium": null
+        },
+        {
+          "consecutivocum": "9",
+          "cantidadcum": "1",
+          "descripcioncomercial": "CAJA PLEGADIZA DE CARTÓN POR 56 TABLETAS RECUBIERTAS. EN 4 BLISTER DE ALUMINIO-ALUMINIO POR 14 TABLETAS C/U. MM",
+          "estadocum": "Activo",
+          "muestramedica": "Si",
+          "ium": null
+        },
+        {
+          "consecutivocum": "10",
+          "cantidadcum": "1",
+          "descripcioncomercial": "CAJA PLEGADIZA DE CARTÓN POR 28 TABLETAS RECUBIERTAS. EN 2 BLISTER DE ALUMINIO-ALUMINIOPOR 14 TABLETAS C/U. MM",
+          "estadocum": "Activo",
+          "muestramedica": "Si",
+          "ium": null
+        }
+      ]
+    }
+  ],
+  "sin_cum_en_consulta": [
+    {
+      "expediente": "44569",
+      "producto": "ENALAPRIL 20 MG TABLETAS",
+      "registrosanitario": "INVIMA 2023M-012985-R4",
+      "estado": "Temp. no comercializado - vigente",
+      "fuente": "https://www.invima.gov.co/biblioteca/download/146368#page=4"
+    },
+    {
+      "expediente": "20028986",
+      "producto": "ENALAPRIL MALEATO 20 MG TABLETAS",
+      "registrosanitario": "INVIMA 2016M-0011950-R1",
+      "estado": "Temp. no comercializado - vigente",
+      "fuente": "https://www.invima.gov.co/biblioteca/download/146368#page=39"
+    }
+  ],
+  "cum_unicos": 93,
+  "activos_nominales": 67,
+  "inactivos": 26,
+  "muestras_activas": 24,
+  "por_atc": {
+    "C09DX04": {
+      "expedientes": 11,
+      "cum": 36,
+      "activos": 36,
+      "muestras_activas": 18
+    },
+    "C09AA02": {
+      "expedientes": 8,
+      "cum": 57,
+      "activos": 31,
+      "muestras_activas": 6
+    }
+  }
+}
