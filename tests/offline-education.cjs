@@ -31,7 +31,7 @@ const fixture={
   const source=release===0?old:root;
   if(!Object.hasOwn(files,name)||(failAsset&&name==='offline-education.js')){res.writeHead(404).end('missing');return;}
   let body=fs.readFileSync(path.join(source,name));
-  if(release===2&&name==='sw.js')body=Buffer.from(body.toString().replace('71-inventario-rutas','72-fixture'));
+  if(release===2&&name==='sw.js')body=Buffer.from(body.toString().replace('72-stroke-simulador','73-fixture'));
   if(release===2&&name==='index.html')body=Buffer.from(body.toString().replace('<body>','<body data-fixture-release="2">'));
   res.writeHead(200,{'Content-Type':files[name],'Cache-Control':'no-store'}).end(body);
  });
