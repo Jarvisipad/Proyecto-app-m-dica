@@ -1,0 +1,855 @@
+{
+  "fecha_consulta": "2026-12-26 Colombia",
+  "base": "427826fde4e3471e48f7ab2d47c17083ea6a7acf",
+  "fuente_cum": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+  "alcance": "contraste excluido de pauta IC crónica",
+  "metodo": "ATC C07AB02/C07AB12 o texto METOPROLOL/NEBIVOLOL; 441 filas /29 expedientes; 469 filas por consulta exacta, 1 combo de 56 filas /14 CUM excluido; tartrato verdadero segregado.",
+  "cum_columnas": [
+    "consecutivocum",
+    "cantidadcum",
+    "estadocum",
+    "muestramedica",
+    "descripcioncomercial",
+    "ium_lista"
+  ],
+  "estadisticas": {
+    "expedientes_con_cum": 10,
+    "expedientes_adicionales_sin_cum": 2,
+    "cum_unicos": 69,
+    "inactivos": 15,
+    "activos_nominales": 54,
+    "muestras_activas": 7,
+    "activos_con_discrepancia_regulatoria": 5,
+    "activos_por_concentracion": {}
+  },
+  "productos": [
+    {
+      "expediente": "19943526",
+      "producto": "METOPROLOL100 MG",
+      "titular": "TECNOQUIMICAS S.A.",
+      "registrosanitario": "INVIMA 2023M-0003250-R2",
+      "fechaexpedicion": "04/12/2004",
+      "fechavencimiento": null,
+      "estadoregistro": "Vigente",
+      "modalidad": "FABRICAR Y VENDER",
+      "principioactivo": "METOPROLOL TARTRATO",
+      "cantidad": "100",
+      "unidadmedida": "mg",
+      "viaadministracion": "ORAL",
+      "formafarmaceutica": "TABLETA",
+      "unidadreferencia": "TABLETA",
+      "estado_listado_octubre": "vigente",
+      "registro_coincide": true,
+      "stock_confirmado": false,
+      "inserto_colombia_final_verificado": false,
+      "pauta_aprobada": false,
+      "solo_contraste": true,
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=73",
+      "cum": [
+        [
+          "1",
+          "10",
+          "Inactivo",
+          "No",
+          "CAJA POR 10 TABLETAS",
+          null
+        ],
+        [
+          "5",
+          "100",
+          "Inactivo",
+          "No",
+          "CAJASIN DATOPOR 100 TABLETAS",
+          null
+        ],
+        [
+          "3",
+          "30",
+          "Inactivo",
+          "No",
+          "CAJA POR 30 TABLETAS",
+          null
+        ],
+        [
+          "13",
+          "10",
+          "Activo",
+          "Si",
+          "MUESTRA MÉDICA: CAJA POR 10 TABLETAS EN BLISTER PVC-ALUMINIO POR 10 TABLETAS",
+          null
+        ],
+        [
+          "12",
+          "300",
+          "Inactivo",
+          "No",
+          "CAJA PLEGADIZA POR 300 TABLETAS EN BLÍSTER PVC / ALUMINIO POR 10 TABLETAS CADA UNO",
+          null
+        ],
+        [
+          "10",
+          "50",
+          "Inactivo",
+          "No",
+          "CAJA PLEGADIZA POR 50SIN DATOTABLETAS EN BLÍSTER PVC - ALUMINIO POR 10 TABLETAS CADA UNO.",
+          null
+        ],
+        [
+          "6",
+          "30",
+          "Activo",
+          "Si",
+          "MUESTRA MÉDICA: CAJA PLEGADIZA POR 30 TABLETAS EN BLISTER PVC - ALUMINIO POR 10 TABLETAS CADA UNO.",
+          null
+        ],
+        [
+          "8",
+          "20",
+          "Inactivo",
+          "No",
+          "CAJA PLEGADIZA POR 20 TABLETAS EN BLÍSTER PVC - ALUMINIO POR 10 TABLETAS CADA UNO.",
+          null
+        ],
+        [
+          "4",
+          "50",
+          "Inactivo",
+          "No",
+          "CAJA POR 50 TABLETAS",
+          null
+        ],
+        [
+          "7",
+          "10",
+          "Inactivo",
+          "No",
+          "CAJA PLEGADIZA POR 10 TABLETAS EN BLÍSTER PVC - ALUMINIO POR 10 TABLETAS CADA UNO.",
+          null
+        ],
+        [
+          "11",
+          "100",
+          "Inactivo",
+          "No",
+          "CAJA PLEGADIZA POR 100 TABLETAS EN BLÍSTER PVC - ALUMINIO POR 10 TABLETAS CADA UNO.",
+          null
+        ],
+        [
+          "9",
+          "30",
+          "Activo",
+          "No",
+          "CAJA PLEGADIZA POR 30 TABLETAS EN BLÍSTER PVC - ALUMINIO POR 10 TABLETAS CADA UNO.",
+          null
+        ],
+        [
+          "2",
+          "20",
+          "Inactivo",
+          "No",
+          "CAJA POR 20 TABLETAS",
+          null
+        ]
+      ]
+    },
+    {
+      "expediente": "19943592",
+      "producto": "METOPROLOL 50 MG TABLETAS",
+      "titular": "TECNOQUIMICAS S.A.",
+      "registrosanitario": "INVIMA 2004M-0003219",
+      "fechaexpedicion": "03/25/2004",
+      "fechavencimiento": "12/31/3000",
+      "estadoregistro": "Vigente",
+      "modalidad": "FABRICAR Y VENDER",
+      "principioactivo": "METOPROLOL TARTRATO",
+      "cantidad": "50",
+      "unidadmedida": "mg",
+      "viaadministracion": "ORAL",
+      "formafarmaceutica": "TABLETA",
+      "unidadreferencia": "TABLETA",
+      "estado_listado_octubre": "no_hallado_en_listas_positivas_octubre; negado_septiembre_y_archivo_mayo",
+      "registro_coincide": false,
+      "stock_confirmado": false,
+      "inserto_colombia_final_verificado": false,
+      "pauta_aprobada": false,
+      "solo_contraste": true,
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146148#page=24",
+      "fuente_archivo": "https://www.invima.gov.co/biblioteca/download/144639#page=4",
+      "advertencia": "No utilizar: CUM difiere de documentos regulatorios. No afirmar vigencia, 5 activos nominales excluidos de selección.",
+      "cum": [
+        [
+          "5",
+          "100",
+          "Activo",
+          "No",
+          "CAJA PLEGADIZA CON 10 BLISTER EN PVC/ALUMINIO POR 10 TABLETAS C/U",
+          null
+        ],
+        [
+          "4",
+          "50",
+          "Activo",
+          "No",
+          "CAJA PLEGADIZA CON 5 BLISTER EN PVC/ALUMINIO POR 10 TABLETAS C/U",
+          null
+        ],
+        [
+          "3",
+          "30",
+          "Activo",
+          "No",
+          "CAJA PLEGADIZA CON 3 BLISTER EN PVC/ALUMINIO POR 10 TABLETAS C/U",
+          null
+        ],
+        [
+          "1",
+          "10",
+          "Activo",
+          "No",
+          "CAJA PLEGADIZA CON 1 BLISTER EN PVC/ALUMINIO POR 10 TABLETAS",
+          null
+        ],
+        [
+          "6",
+          "30",
+          "Inactivo",
+          "No",
+          "M.M. CAJA PLEGADIZA CON 3 BLISTER EN PVC/ALUMINIO POR 10 TABLETAS C/U",
+          null
+        ],
+        [
+          "2",
+          "20",
+          "Activo",
+          "No",
+          "CAJA PLEGADIZA CON 2 BLISTER EN PVC/ALUMINIO POR 10 TABLETAS C/U",
+          null
+        ]
+      ]
+    },
+    {
+      "expediente": "19961415",
+      "producto": "METOPROLOL TARTRATO 50 MG TABLETAS",
+      "titular": "MEMPHIS PRODUCTS S.A.",
+      "registrosanitario": "INVIMA 2016M-0005745-R1",
+      "fechaexpedicion": "05/10/2006",
+      "fechavencimiento": null,
+      "estadoregistro": "Vigente",
+      "modalidad": "FABRICAR Y VENDER",
+      "principioactivo": "METOPROLOL TARTRATO",
+      "cantidad": "50",
+      "unidadmedida": "mg",
+      "viaadministracion": "ORAL",
+      "formafarmaceutica": "TABLETA",
+      "unidadreferencia": "TABLETA",
+      "estado_listado_octubre": "vigente",
+      "registro_coincide": true,
+      "stock_confirmado": false,
+      "inserto_colombia_final_verificado": false,
+      "pauta_aprobada": false,
+      "solo_contraste": true,
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=90",
+      "cum": [
+        [
+          "10",
+          "10",
+          "Activo",
+          "Si",
+          "MUESTRA MEDICA: CAJA POR 10 TABLETAS EN BLISTER DE ALUMINIO/PVDC TRANSPARENTE",
+          null
+        ],
+        [
+          "9",
+          "4",
+          "Activo",
+          "Si",
+          "MUESTRA MEDICA: CAJA POR 4 TABLETAS EN BLISTER DE ALUMINIO /PVDC TRANSPARENTE",
+          null
+        ],
+        [
+          "3",
+          "30",
+          "Activo",
+          "No",
+          "CAJA POR 30 TABLETAS EN BLISTER DE ALUMINIOSIN DATO/ PVDC /TRANSPARENTE POR 10 TABLETAS",
+          null
+        ],
+        [
+          "5",
+          "60",
+          "Activo",
+          "No",
+          "CAJA POR 60 TABLETAS EN BLISTER DE ALUMINIOSIN DATO/ PVDC /TRANSPARENTE POR 10 TABLETAS",
+          null
+        ],
+        [
+          "7",
+          "250",
+          "Activo",
+          "No",
+          "CAJA POR 250 TABLETAS EN BLISTER DE ALUMINIOSIN DATO/ PVDC /TRANSPARENTE POR 10 TABLETAS",
+          null
+        ],
+        [
+          "8",
+          "2",
+          "Activo",
+          "Si",
+          "MUESTRA MEDICA: CAJA POR 2 TABLETAS EN BLISTER DE ALUMINIO /PVDC TRANSPARENTE",
+          null
+        ],
+        [
+          "6",
+          "100",
+          "Activo",
+          "No",
+          "CAJA POR 100 TABLETAS EN BLISTER DE ALUMINIOSIN DATO/ PVDC /TRANSPARENTE POR 10 TABLETAS",
+          null
+        ],
+        [
+          "4",
+          "50",
+          "Activo",
+          "No",
+          "CAJA POR 50 TABLETAS EN BLISTER DE ALUMINIOSIN DATO/ PVDC /TRANSPARENTE POR 10 TABLETAS",
+          null
+        ],
+        [
+          "2",
+          "20",
+          "Activo",
+          "No",
+          "CAJA POR 20 TABLETAS EN BLISTER DE ALUMINIOSIN DATO/ PVDC /TRANSPARENTE POR 10 TABLETAS",
+          null
+        ],
+        [
+          "1",
+          "10",
+          "Activo",
+          "No",
+          "CAJA POR 10 TABLETAS EN BLISTER DE ALUMINIOSIN DATO/ PVDC /TRANSPARENTE POR 10 TABLETAS",
+          null
+        ]
+      ]
+    },
+    {
+      "expediente": "19976470",
+      "producto": "METOPROLOL 50 MG TABLETAS",
+      "titular": "GENFAR S.A.",
+      "registrosanitario": "INVIMA 2023M-0007318-R1",
+      "fechaexpedicion": "09/19/2007",
+      "fechavencimiento": "01/01/3000",
+      "estadoregistro": "Vigente",
+      "modalidad": "FABRICAR Y VENDER",
+      "principioactivo": "METOPROLOL TARTRATO",
+      "cantidad": "50",
+      "unidadmedida": "mg",
+      "viaadministracion": "ORAL",
+      "formafarmaceutica": "TABLETA",
+      "unidadreferencia": "TABLETA",
+      "estado_listado_octubre": "vigente",
+      "registro_coincide": true,
+      "stock_confirmado": false,
+      "inserto_colombia_final_verificado": false,
+      "pauta_aprobada": false,
+      "solo_contraste": true,
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=106",
+      "cum": [
+        [
+          "8",
+          "900",
+          "Activo",
+          "No",
+          "CAJA POR 900 TABLETAS EN BLÍSTER PVC/PVDC TRASNPARENTE - ALUMINIO.",
+          null
+        ],
+        [
+          "7",
+          "600",
+          "Activo",
+          "No",
+          "CAJA POR 600 TABLETAS EN BLÍSTER PVC/PVDC TRASNPARENTE - ALUMINIO.",
+          null
+        ],
+        [
+          "5",
+          "100",
+          "Activo",
+          "No",
+          "CAJA POR 100 TABLETAS EN BLÍSTER PVC/PVDC TRASNPARENTE - ALUMINIO.",
+          null
+        ],
+        [
+          "3",
+          "300",
+          "Activo",
+          "No",
+          "CAJA POR 300 TABLETAS EN 10 BLÍSTER PVC/PVDC TRASNPARENTE - ALUMINIO POR 30 TABLETAS C/U.",
+          null
+        ],
+        [
+          "1",
+          "30",
+          "Activo",
+          "No",
+          "CAJA POR 30 TABLETAS EN 3 BLÍSTER PVC/PVDC TRASNPARENTE - ALUMINIO POR 10 TABLETAS C/U.",
+          null
+        ],
+        [
+          "4",
+          "10",
+          "Activo",
+          "No",
+          "CAJA POR 10 TABLETAS EN BLÍSTER PVC/PVDC TRASNPARENTE - ALUMINIO.",
+          null
+        ],
+        [
+          "6",
+          "200",
+          "Activo",
+          "No",
+          "CAJA POR 200 TABLETAS EN BLÍSTER PVC/PVDC TRASNPARENTE - ALUMINIO.",
+          null
+        ],
+        [
+          "2",
+          "30",
+          "Activo",
+          "No",
+          "CAJA POR 30 TABLETAS EN 1 BLÍSTER PVC/PVDC TRASNPARENTE - ALUMINIO POR 30 TABLETAS C/U.",
+          null
+        ]
+      ]
+    },
+    {
+      "expediente": "19992946",
+      "producto": "METOPROLOLTABLETASRECUBIERTAS 50 MG",
+      "titular": "LABORATORIO PROFESIONAL FARMACEUTICO S.A.S. - LABORATORIOS LAPROFF S.A.S.",
+      "registrosanitario": "INVIMA 2009M-0009325",
+      "fechaexpedicion": "03/03/2009",
+      "fechavencimiento": null,
+      "estadoregistro": "Vigente",
+      "modalidad": "FABRICAR Y VENDER",
+      "principioactivo": "METOPROLOL TARTRATO",
+      "cantidad": "50",
+      "unidadmedida": "mg",
+      "viaadministracion": "ORAL",
+      "formafarmaceutica": "TABLETA CON CUBIERTA ENTERICA CON PELICULA",
+      "unidadreferencia": "TABLETA RECUBIERTA",
+      "estado_listado_octubre": "vigente",
+      "registro_coincide": true,
+      "stock_confirmado": false,
+      "inserto_colombia_final_verificado": false,
+      "pauta_aprobada": false,
+      "solo_contraste": true,
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=124",
+      "cum": [
+        [
+          "5",
+          "300",
+          "Activo",
+          "No",
+          "USO INSTITUCIONAL:CAJA POR 300 TABLETAS EN BLISTER PVC/ALUMINIO POR 30 BLISTER CADA UNO. CADA BLISTER POR 10 TABLETAS",
+          null
+        ],
+        [
+          "2",
+          "30",
+          "Activo",
+          "No",
+          "CAJA POR 30 TABLETAS EN BLISTER PVC/ALUMINIO POR 10 TABLETAS CADA UNO EN BOLSA INDIVIDUAL.",
+          null
+        ],
+        [
+          "3",
+          "300",
+          "Activo",
+          "No",
+          "CAJA POR 300 TABLETAS EN BLISTER PVC/ALUMINIO POR 10 TABLETAS CADA UNO EN BOLSA INDIVIDUAL.",
+          null
+        ],
+        [
+          "1",
+          "30",
+          "Activo",
+          "No",
+          "CAJA POR 30 TABLETAS EN BLISTER PVC/ALUMINIO POR 10 TABLETAS CADA UNO.",
+          null
+        ],
+        [
+          "4",
+          "300",
+          "Activo",
+          "No",
+          "CAJA POR 300 TABLETAS EN BLISTER PVC/ALUMINIO POR 30 BLISTER CADA UNO. CADA BLISTER POR 10 TABLETAS",
+          null
+        ]
+      ]
+    },
+    {
+      "expediente": "20149724",
+      "producto": "METOPROLOL TARTRATO 5MG/5ML.",
+      "titular": "ADS PHARMA S.A.S.",
+      "registrosanitario": "INVIMA 2019M-0019459",
+      "fechaexpedicion": "11/25/2019",
+      "fechavencimiento": "01/01/3000",
+      "estadoregistro": "Vigente",
+      "modalidad": "FABRICAR Y VENDER",
+      "principioactivo": "METOPROLOL TARTRATO",
+      "cantidad": "5",
+      "unidadmedida": "mg",
+      "viaadministracion": "INTRAVENOSA",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "unidadreferencia": "5 ML. AMPOLLA",
+      "estado_listado_octubre": "vigente",
+      "registro_coincide": true,
+      "stock_confirmado": false,
+      "inserto_colombia_final_verificado": false,
+      "pauta_aprobada": false,
+      "solo_contraste": true,
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=284",
+      "cum": [
+        [
+          "1",
+          "5",
+          "Activo",
+          "No",
+          "1M1025331000100 CAJA PLEGADIZA POR 5 AMPOLLAS DESIN DATOVIDRIO TIPO ISIN DATOBLANCASIN DATOPOR 5 ML.",
+          null
+        ]
+      ]
+    },
+    {
+      "expediente": "20278182",
+      "producto": "METOPROLOL TARTRATO 5 MG/5 ML SOLUCIÓN INYECTABLE.",
+      "titular": "COMERCIAL LIFEFACTORS SAS",
+      "registrosanitario": "INVIMA 2025M-0022197",
+      "fechaexpedicion": "08/04/2025",
+      "fechavencimiento": "08/20/2030",
+      "estadoregistro": "Vigente",
+      "modalidad": "FABRICAR Y VENDER",
+      "principioactivo": "METOPROLOL TARTRATO",
+      "cantidad": "1",
+      "unidadmedida": "mg",
+      "viaadministracion": "INTRAVENOSA",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "unidadreferencia": "ML",
+      "estado_listado_octubre": "vigente",
+      "registro_coincide": true,
+      "stock_confirmado": false,
+      "inserto_colombia_final_verificado": false,
+      "pauta_aprobada": false,
+      "solo_contraste": true,
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=392",
+      "cum": [
+        [
+          "1",
+          "8",
+          "Inactivo",
+          "No",
+          "CAJA X 8 FRASCOS VIALES DE 5 ML DE VIDRIO TIPO ISIN DATOTRANSPARENTE",
+          null
+        ],
+        [
+          "2",
+          "8",
+          "Activo",
+          "No",
+          "CAJA PLEGADIZA POR 8 VIALES DE VIDRIO TIPO I TRANSPARENTE POR 5 ML CADA UNO CON TAPÓN DE CAUCHO BROMO BUTILO GRIS Y AGRAFE FLIP-OFF 20 MM DE ALUMINIO CON TAPA PLÁSTICA TRANSPARENTE",
+          null
+        ]
+      ]
+    },
+    {
+      "expediente": "39210",
+      "producto": "BETOPROLOL® 100 MG TABLETAS",
+      "titular": "ROPSOHN THERAPEUTICS S.A.S.",
+      "registrosanitario": "INVIMA 2014M-013817-R2",
+      "fechaexpedicion": "01/01/1999",
+      "fechavencimiento": "01/01/3000",
+      "estadoregistro": "Vigente",
+      "modalidad": "FABRICAR Y VENDER",
+      "principioactivo": "METOPROLOL TARTRATO",
+      "cantidad": "100",
+      "unidadmedida": "mg",
+      "viaadministracion": "ORAL",
+      "formafarmaceutica": "TABLETA",
+      "unidadreferencia": "TABLETA",
+      "estado_listado_octubre": "vigente",
+      "registro_coincide": true,
+      "stock_confirmado": false,
+      "inserto_colombia_final_verificado": false,
+      "pauta_aprobada": false,
+      "solo_contraste": true,
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=17",
+      "cum": [
+        [
+          "6",
+          "10",
+          "Activo",
+          "Si",
+          "MUESTRA MÉDICA:SIN DATOCAJA X 1SIN DATOBLISTER ALUMINIO/PVC X 10 TABLETAS",
+          null
+        ],
+        [
+          "3",
+          "20",
+          "Activo",
+          "No",
+          "CAJA X 2SIN DATOBLISTER ALUMINIO/PVC X 10 TABLETAS C/U",
+          null
+        ],
+        [
+          "5",
+          "200",
+          "Activo",
+          "No",
+          "USO INSTITUCIONAL: CAJA X 20SIN DATOBLISTER ALUMINIO/PVC X 10 TABLETAS C/U",
+          null
+        ],
+        [
+          "4",
+          "100",
+          "Activo",
+          "No",
+          "USO INSTITUCIONAL: CAJA X 10SIN DATOBLISTER ALUMINIO/PVC X 10 TABLETAS C/U",
+          null
+        ],
+        [
+          "7",
+          "30",
+          "Activo",
+          "No",
+          "USO INSTITUCIONAL: CAJA X 3 BLISTER ALUMINIO/PVC X 10 TABLETAS C/U",
+          null
+        ],
+        [
+          "2",
+          "10",
+          "Activo",
+          "No",
+          "CAJA X 1SIN DATOBLISTER ALUMINIO/PVC X 10 TABLETAS",
+          null
+        ],
+        [
+          "1",
+          "30",
+          "Activo",
+          "No",
+          "CAJA X 3 BLISTER ALUMINIO/PVC X 10 TABLETAS C/U",
+          null
+        ]
+      ]
+    },
+    {
+      "expediente": "39227",
+      "producto": "BETOPROLOL 5 MG/5/ML. AMPOULEPACK",
+      "titular": "ROPSOHN THERAPEUTICS S.A.S.",
+      "registrosanitario": "INVIMA 2012M-012597-R2",
+      "fechaexpedicion": "05/15/1991",
+      "fechavencimiento": null,
+      "estadoregistro": "Vigente",
+      "modalidad": "FABRICAR Y VENDER",
+      "principioactivo": "METOPROLOL TARTRATO",
+      "cantidad": "5",
+      "unidadmedida": "mg",
+      "viaadministracion": "INTRAVENOSA",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "unidadreferencia": "5MLDESOLUCIÓNINYECTABLE",
+      "estado_listado_octubre": "vigente",
+      "registro_coincide": true,
+      "stock_confirmado": false,
+      "inserto_colombia_final_verificado": false,
+      "pauta_aprobada": false,
+      "solo_contraste": true,
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=17",
+      "cum": [
+        [
+          "5",
+          "8",
+          "Activo",
+          "No",
+          "CAJA POR 8 AMPOULEPACK (ENVASE EN POLIETILENO DE BAJA DENSIDAD) POR 5 ML",
+          null
+        ],
+        [
+          "4",
+          "2",
+          "Activo",
+          "No",
+          "CAJA POR 2 AMPOULEPACK (ENVASE EN POLIETILENO DE BAJA DENSIDAD) POR 5 ML",
+          null
+        ],
+        [
+          "3",
+          "3",
+          "Inactivo",
+          "No",
+          "CAJA DE CARTÓN X 3 AMPOLLAS DE 5 ML CADA UNA. AMPOLLA DE VIDRIO INCOLORO TIPO I.",
+          null
+        ],
+        [
+          "7",
+          "40",
+          "Activo",
+          "No",
+          "CAJA POR 40 AMPOULEPACK (ENVASE EN POLIETILENO DE BAJA DENSIDAD) POR 5 ML",
+          null
+        ],
+        [
+          "2",
+          "1",
+          "Inactivo",
+          "No",
+          "CAJA DE CARTÓN X 1 AMPOLLA DE 5 ML. AMPOLLA DE VIDRIO INCOLORO TIPO I.",
+          null
+        ],
+        [
+          "8",
+          "2",
+          "Activo",
+          "Si",
+          "MUESTRA MEDICA: CAJA POR 2 AMPOULEPACK (ENVASE EN POLIETILENO DE BAJA DENSIDAD) POR 5 ML",
+          null
+        ],
+        [
+          "1",
+          "5",
+          "Inactivo",
+          "No",
+          "CAJA DE CARTÓN X 5 AMPOLLAS DE 5 ML CADA UNA. AMPOLLA DE VIDRIO INCOLORO TIPO I.",
+          null
+        ],
+        [
+          "6",
+          "24",
+          "Activo",
+          "No",
+          "CAJA POR 24 AMPOULEPACK (ENVASE EN POLIETILENO DE BAJA DENSIDAD) POR 5 ML",
+          null
+        ]
+      ]
+    },
+    {
+      "expediente": "50707",
+      "producto": "BETOPROLOL 50 MG TABLETAS",
+      "titular": "ROPSOHN THERAPEUTICS S.A.S",
+      "registrosanitario": "INVIMA 2016M- 003666-R2",
+      "fechaexpedicion": "12/14/1995",
+      "fechavencimiento": null,
+      "estadoregistro": "Vigente",
+      "modalidad": "FABRICAR Y VENDER",
+      "principioactivo": "METOPROLOL TARTRATO",
+      "cantidad": "50",
+      "unidadmedida": "mg",
+      "viaadministracion": "ORAL",
+      "formafarmaceutica": "TABLETA",
+      "unidadreferencia": "TABLETA",
+      "estado_listado_octubre": "vigente",
+      "registro_coincide": true,
+      "stock_confirmado": false,
+      "inserto_colombia_final_verificado": false,
+      "pauta_aprobada": false,
+      "solo_contraste": true,
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=25",
+      "cum": [
+        [
+          "2",
+          "10",
+          "Activo",
+          "No",
+          "CAJA POR 10 TABLETAS EN BLISTER FOIL DE ALUMINIO/PVC",
+          null
+        ],
+        [
+          "5",
+          "30",
+          "Activo",
+          "No",
+          "USO INSTITUCIONAL: CAJA POR 30SIN DATOTABLETAS EN BLISTER FOIL DE ALUMINIO/PVC.",
+          null
+        ],
+        [
+          "7",
+          "100",
+          "Activo",
+          "No",
+          "CAJA POR 100 TABLETAS EN BLISTER FOIL DE ALUMINIO/PVC",
+          null
+        ],
+        [
+          "9",
+          "200",
+          "Activo",
+          "No",
+          "CAJA POR 200 TABLETAS EN BLISTER FOIL DE ALUMINIO/PVC",
+          null
+        ],
+        [
+          "8",
+          "150",
+          "Activo",
+          "No",
+          "CAJA POR 150 TABLETAS EN BLISTER FOIL DE ALUMINIO/PVC",
+          null
+        ],
+        [
+          "4",
+          "200",
+          "Activo",
+          "No",
+          "USO INSTITUCIONAL: CAJA POR 200SIN DATOTABLETAS EN BLISTER FOIL DE ALUMINIO/PVC.",
+          null
+        ],
+        [
+          "1",
+          "30",
+          "Activo",
+          "No",
+          "CAJA POR 30 TABLETAS EN BLISTER FOIL DE ALUMINIO/PVC",
+          null
+        ],
+        [
+          "3",
+          "100",
+          "Activo",
+          "No",
+          "USO INSTITUCIONAL: CAJA POR 100SIN DATOTABLETAS EN BLISTER FOIL DE ALUMINIO/PVC.",
+          null
+        ],
+        [
+          "6",
+          "150",
+          "Activo",
+          "No",
+          "USO INSTITUCIONAL: CAJA POR 150SIN DATOTABLETAS EN BLISTER FOIL DE ALUMINIO/PVC.",
+          null
+        ]
+      ]
+    }
+  ],
+  "expedientes_adicionales_sin_cum": [
+    {
+      "expediente": "19924180",
+      "producto": "METOPROLOL 100 mg",
+      "registrosanitario": "2020M-0000744-R2",
+      "estado": "temporal_no_comercializado",
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146368#page=10",
+      "cum_hallados": 0,
+      "stock_confirmado": false,
+      "inserto_colombia_final_verificado": false,
+      "pauta_aprobada": false
+    },
+    {
+      "expediente": "20071992",
+      "producto": "METOPROPOL TARTRATO 100 mg",
+      "registrosanitario": "2015M-0015846",
+      "estado": "temporal_no_comercializado",
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146368#page=52",
+      "cum_hallados": 0,
+      "stock_confirmado": false,
+      "inserto_colombia_final_verificado": false,
+      "pauta_aprobada": false
+    }
+  ]
+}

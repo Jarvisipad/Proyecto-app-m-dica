@@ -1,0 +1,1501 @@
+{
+  "fecha_consulta": "2026-12-26 Colombia",
+  "base": "427826fde4e3471e48f7ab2d47c17083ea6a7acf",
+  "fuente_cum": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+  "alcance": "ficha candidata documental; no pauta autorizada",
+  "metodo": "ATC C07AB02/C07AB12 o texto METOPROLOL/NEBIVOLOL; 441 filas /29 expedientes; 469 filas por consulta exacta, 1 combo de 56 filas /14 CUM excluido; tartrato verdadero segregado.",
+  "cum_columnas": [
+    "consecutivocum",
+    "cantidadcum",
+    "estadocum",
+    "muestramedica",
+    "descripcioncomercial",
+    "ium_lista"
+  ],
+  "estadisticas": {
+    "expedientes_con_cum": 12,
+    "expedientes_adicionales_sin_cum": 3,
+    "cum_unicos": 139,
+    "activos_nominales": 98,
+    "muestras_activas": 34,
+    "inactivos": 41,
+    "activos_por_concentracion": {
+      "5 mg base nominal": 75,
+      "10 mg base nominal": 11,
+      "2.5 mg base nominal": 12
+    }
+  },
+  "productos": [
+    {
+      "expediente": "19915315",
+      "producto": "NEBILET® COMPRIMIDOS 5 MG",
+      "titular": "MENARINI INTERNATIONAL OPERATIONS LUXEMBOURG S.A.",
+      "registrosanitario": "INVIMA 2023M-0001124-R2",
+      "fechaexpedicion": "02/27/2002",
+      "fechavencimiento": null,
+      "estadoregistro": "Vigente",
+      "modalidad": "IMPORTAR Y VENDER",
+      "principioactivo": "NEBIVOLOL CLORHIDRATO 5.45 MG EQUIVALENTE A NEBIVOLOL",
+      "cantidad": "5",
+      "unidadmedida": "mg",
+      "viaadministracion": "ORAL",
+      "formafarmaceutica": "TABLETA",
+      "unidadreferencia": "COMPRIMIDO",
+      "estado_listado_octubre": "vigente",
+      "registro_coincide": true,
+      "stock_confirmado": false,
+      "inserto_colombia_final_verificado": false,
+      "pauta_aprobada": false,
+      "solo_contraste": false,
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=53",
+      "dosis_nominal_nebivolol_base_mg": "5",
+      "advertencia": "No confundir masa de hidrocloruro con dosis expresada como base; verificar fórmula e inserto.",
+      "cum": [
+        [
+          "6",
+          "14",
+          "Activo",
+          "Si",
+          "MUESTRA MEDICASIN DATOCAJA POR 14 TABLETAS EN BLISTER ALUMINIO/PVC",
+          null
+        ],
+        [
+          "2",
+          "28",
+          "Activo",
+          "No",
+          "CAJA POR 28 TABLETAS EN BLISTER ALUMINIO/PVC POR 14 TABLETAS CADA UNO.",
+          null
+        ],
+        [
+          "5",
+          "28",
+          "Activo",
+          "Si",
+          "MUESTRA MEDICA CAJA POR 28 TABLETAS EN BLISTER ALUMINIO/PVC",
+          null
+        ],
+        [
+          "8",
+          "28",
+          "Inactivo",
+          "No",
+          "USO INSTITUCIONAL:CAJA POR 28 COMPRIMIDOS EN BLISTER ALUMINIO /PVC POR 14 COMPRIMIDOS CADA UNO",
+          null
+        ],
+        [
+          "4",
+          "7",
+          "Activo",
+          "Si",
+          "MUESTRA MEDICA CAJA POR 7 TABLETAS EN BLISTER ALUMINIO/PVC POR 7 TABLETAS.",
+          null
+        ],
+        [
+          "1",
+          "14",
+          "Activo",
+          "No",
+          "CAJA POR 14 TABLETAS EN BLISTER ALUMINIO/PVC POR 14 TABLETAS CADA UNO.",
+          null
+        ],
+        [
+          "7",
+          "14",
+          "Inactivo",
+          "No",
+          "USO INSTITUCIONAL:CAJA POR 14 COMPRIMIDOS EN BLISTER ALUMINIO /PVC POR 14 COMPRIMIDOS CADA UNO",
+          null
+        ],
+        [
+          "9",
+          "56",
+          "Activo",
+          "No",
+          "CAJA POR 56 TABLETAS EN 4 BLISTER ALUMINIO/PVC DE 14TABLETAS CADA UNO.",
+          null
+        ],
+        [
+          "3",
+          "4",
+          "Activo",
+          "Si",
+          "MUESTRA MEDICA CAJA POR 4 TABLETAS EN BLISTER ALUMINIO/PVC POR 4 TABLETAS.",
+          null
+        ],
+        [
+          "10",
+          "56",
+          "Inactivo",
+          "No",
+          "USO INSTITUCIONAL:CAJA POR 56 COMPRIMIDOS EN 4 BLISTER ALUMINIO/PVC DE 14 COMPRIMIDOS CADA UNO",
+          null
+        ]
+      ]
+    },
+    {
+      "expediente": "20001377",
+      "producto": "NABILA® 5 MG COMPRIMIDOS",
+      "titular": "MONTE VERDE S.A.",
+      "registrosanitario": "INVIMA 2018M-0009439-R1",
+      "fechaexpedicion": "03/25/2009",
+      "fechavencimiento": null,
+      "estadoregistro": "Vigente",
+      "modalidad": "IMPORTAR Y VENDER",
+      "principioactivo": "NEBIVOLOL CLORHIDRATO EQUIVALENTE A NEBIVOLOL 5 MG",
+      "cantidad": "5",
+      "unidadmedida": "mg",
+      "viaadministracion": "ORAL",
+      "formafarmaceutica": "COMPRIMIDO",
+      "unidadreferencia": "CADA COMPRIMIDO",
+      "estado_listado_octubre": "vigente",
+      "registro_coincide": true,
+      "stock_confirmado": false,
+      "inserto_colombia_final_verificado": false,
+      "pauta_aprobada": false,
+      "solo_contraste": false,
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=134",
+      "dosis_nominal_nebivolol_base_mg": "5",
+      "advertencia": "No confundir masa de hidrocloruro con dosis expresada como base; verificar fórmula e inserto.",
+      "cum": [
+        [
+          "11",
+          "7",
+          "Activo",
+          "Si",
+          "MUESTRA MÉDICA: CAJA POR 7 COMPRIMIDOS EN BLISTER PVC-PVCD CRISTAL CON FILTRO UV/ALUMINIO",
+          null
+        ],
+        [
+          "3",
+          "15",
+          "Activo",
+          "No",
+          "CAJA POR 15 COMPRIMIDOS EN BLISTER PVC-PVDC CRISTAL CON FILTRO UV/ALUMINIO POR 15 TABLETAS CADA BLISTER",
+          null
+        ],
+        [
+          "10",
+          "28",
+          "Activo",
+          "Si",
+          "MUESTRA MÉDICA CAJA POR 28 COMPRIMIDOS EN BLISTER PVC-PVDC CRISTAL CON FILTRO UV/ALUMINIO",
+          null
+        ],
+        [
+          "2",
+          "14",
+          "Activo",
+          "No",
+          "CAJA POR 14 COMPRIMIDOS EN BLISTER PVC-PVDC CRISTAL CON FILTRO UV/ALUMINIO POR 14 TABLETAS CADA BLISTER",
+          null
+        ],
+        [
+          "6",
+          "30",
+          "Activo",
+          "No",
+          "CAJA POR 30 COMPRIMIDOS EN BLISTER PVC-PVDC CRISTAL CON FILTRO UV/ALUMINIO POR 15 TABLETAS CADA BLISTER",
+          null
+        ],
+        [
+          "1",
+          "10",
+          "Activo",
+          "No",
+          "CAJA POR 10 COMPRIMIDOS EN BLISTER PVC-PVDC CRISTAL CON FILTRO UV/ALUMINIO POR 10 TABLETAS CADA BLISTER",
+          null
+        ],
+        [
+          "7",
+          "56",
+          "Activo",
+          "No",
+          "CAJA POR 56 COMPRIMIDOS EN BLISTER PVC-PVDC CRISTAL CON FILTRO UV/ALUMINIO POR 14 TABLETAS CADA BLISTER",
+          null
+        ],
+        [
+          "9",
+          "1",
+          "Activo",
+          "Si",
+          "MUESTRA MÉDICA CAJA POR 1 COMPRIMIDO EN BLISTER PVC-PVDC CRISTAL CON FILTRO UV/ALUMINIO",
+          null
+        ],
+        [
+          "5",
+          "28",
+          "Activo",
+          "No",
+          "CAJA POR 28 COMPRIMIDOS EN BLISTER PVC-PVDC CRISTAL CON FILTRO UV/ALUMINIO POR 14 TABLETAS CADA BLISTER",
+          null
+        ],
+        [
+          "8",
+          "60",
+          "Activo",
+          "No",
+          "CAJA POR 60 COMPRIMIDOS EN BLISTER PVC-PVDC CRISTAL CON FILTRO UV/ALUMINIO POR 15 TABLETAS CADA BLISTER",
+          null
+        ],
+        [
+          "4",
+          "20",
+          "Activo",
+          "No",
+          "CAJA POR 20 COMPRIMIDOS EN BLISTER PVC-PVDC CRISTAL CON FILTRO UV/ALUMINIO POR 10TABLETAS CADA BLISTER",
+          null
+        ]
+      ]
+    },
+    {
+      "expediente": "20009025",
+      "producto": "NEVITEN® 5 MG TABLETAS",
+      "titular": "MEGALABS COLOMBIA S.A.S",
+      "registrosanitario": "INVIMA 2022M-0010562-R1",
+      "fechaexpedicion": "03/18/2010",
+      "fechavencimiento": null,
+      "estadoregistro": "Vigente",
+      "modalidad": "FABRICAR Y VENDER",
+      "principioactivo": "NEBIVOLOL CLORHIDRATO. EQUIVALENTE A NEBIVOLOL",
+      "cantidad": "5",
+      "unidadmedida": "mg",
+      "viaadministracion": "ORAL",
+      "formafarmaceutica": "TABLETA",
+      "unidadreferencia": "TABLETA",
+      "estado_listado_octubre": "vigente",
+      "registro_coincide": true,
+      "stock_confirmado": false,
+      "inserto_colombia_final_verificado": false,
+      "pauta_aprobada": false,
+      "solo_contraste": false,
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=144",
+      "dosis_nominal_nebivolol_base_mg": "5",
+      "advertencia": "No confundir masa de hidrocloruro con dosis expresada como base; verificar fórmula e inserto.",
+      "cum": [
+        [
+          "3",
+          "10",
+          "Activo",
+          "Si",
+          "CAJA PLEGADIZA DE PVPSIN DATOPOR 10 TABLETAS EN BLISTER DE ALUMINIO/PVDC.",
+          null
+        ],
+        [
+          "2",
+          "30",
+          "Activo",
+          "No",
+          "CAJA PLEGADIZA DE PVP POR 30 TABLETAS EN BLISTER DE ALUMINIO/PVDC.",
+          null
+        ],
+        [
+          "1",
+          "15",
+          "Activo",
+          "No",
+          "CAJA PLEGADIZA DE PVPSIN DATOPOR 15 TABLETAS EN BLISTER DE ALUMINIO/PVDC.",
+          null
+        ]
+      ]
+    },
+    {
+      "expediente": "20009035",
+      "producto": "NABILA® 10 MG COMPRIMIDOS",
+      "titular": "MONTE VERDE S.A.",
+      "registrosanitario": "INVIMA 2020M-0010517-R1",
+      "fechaexpedicion": "03/03/2010",
+      "fechavencimiento": null,
+      "estadoregistro": "Vigente",
+      "modalidad": "IMPORTAR Y VENDER",
+      "principioactivo": "NEBIVOLOL CLORHIDRATO EQUIVALENTE A NEBIVOLOL BASE 10.0 MG",
+      "cantidad": "10.9",
+      "unidadmedida": "mg",
+      "viaadministracion": "ORAL",
+      "formafarmaceutica": "TABLETA",
+      "unidadreferencia": "COMPRIMIDO",
+      "estado_listado_octubre": "vigente",
+      "registro_coincide": true,
+      "stock_confirmado": false,
+      "inserto_colombia_final_verificado": false,
+      "pauta_aprobada": false,
+      "solo_contraste": false,
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=144",
+      "dosis_nominal_nebivolol_base_mg": "10",
+      "advertencia": "No confundir masa de hidrocloruro con dosis expresada como base; verificar fórmula e inserto.",
+      "cum": [
+        [
+          "12",
+          "7",
+          "Inactivo",
+          "No",
+          "MUESTRA MÉDICA: CAJA POR 7 COMPRIMIDOS EN BLISTER PVDC-PVC/ALUMINIO CON FILTRO UV",
+          null
+        ],
+        [
+          "6",
+          "30",
+          "Activo",
+          "No",
+          "CAJA POR 30 COMPRIMIDOS EN BLISTER PVDC-PVC/ALUMINIO CON FILTRO UV",
+          null
+        ],
+        [
+          "5",
+          "28",
+          "Activo",
+          "No",
+          "CAJA POR 28 COMPRIMIDOS EN BLISTER PVDC-PVC/ALUMINIO CON FILTRO UV",
+          null
+        ],
+        [
+          "2",
+          "14",
+          "Activo",
+          "No",
+          "CAJA POR 14 COMPRIMIDOS EN BLISTER PVDC-PVC/ALUMINIO CON FILTRO UV",
+          null
+        ],
+        [
+          "11",
+          "28",
+          "Activo",
+          "Si",
+          "MUESTRA MÉDICA: CAJA POR 28 COMPRIMIDOS EN BLISTER PVDC-PVC/ALUMINIO CON FILTRO UV",
+          null
+        ],
+        [
+          "8",
+          "60",
+          "Activo",
+          "No",
+          "CAJA POR 60 COMPRIMIDOS EN BLISTER PVDC-PVC/ALUMINIO CON FILTRO UV",
+          null
+        ],
+        [
+          "4",
+          "20",
+          "Activo",
+          "No",
+          "CAJA POR 20 COMPRIMIDOS EN BLISTER PVDC-PVC/ALUMINIO CON FILTRO UV",
+          null
+        ],
+        [
+          "7",
+          "56",
+          "Activo",
+          "No",
+          "CAJA POR 56 COMPRIMIDOS EN BLISTER PVDC-PVC/ALUMINIO CON FILTRO UV",
+          null
+        ],
+        [
+          "10",
+          "14",
+          "Activo",
+          "Si",
+          "MUESTRA MÉDICA: CAJA POR 14 COMPRIMIDOS EN BLISTER PVDC-PVC/ALUMINIO CON FILTRO UV",
+          null
+        ],
+        [
+          "9",
+          "1",
+          "Activo",
+          "Si",
+          "MUESTRA MÉDICA: CAJA POR 1 COMPRIMIDOS EN BLISTER PVDC-PVC/ALUMINIO CON FILTRO UV",
+          null
+        ],
+        [
+          "1",
+          "10",
+          "Activo",
+          "No",
+          "CAJA POR 10 COMPRIMIDOS EN BLISTER PVDC-PVC/ALUMINIO CON FILTRO UV",
+          null
+        ],
+        [
+          "3",
+          "15",
+          "Activo",
+          "No",
+          "CAJA POR 15 COMPRIMIDOS EN BLISTER PVDC-PVC/ALUMINIO CON FILTRO UV",
+          null
+        ]
+      ]
+    },
+    {
+      "expediente": "20009036",
+      "producto": "NABILA® 2.5 MG COMPRIMIDOS",
+      "titular": "MONTE VERDE S.A.",
+      "registrosanitario": "INVIMA 2020M-0010516-R1",
+      "fechaexpedicion": "03/03/2010",
+      "fechavencimiento": null,
+      "estadoregistro": "Vigente",
+      "modalidad": "IMPORTAR Y VENDER",
+      "principioactivo": "NEBIVOLOL CLORHIDRATO EQUIVALENTE A NEBIVOLOL 2.5 MG",
+      "cantidad": "2.725",
+      "unidadmedida": "mg",
+      "viaadministracion": "ORAL",
+      "formafarmaceutica": "TABLETA",
+      "unidadreferencia": "COMPRIMIDO",
+      "estado_listado_octubre": "vigente",
+      "registro_coincide": true,
+      "stock_confirmado": false,
+      "inserto_colombia_final_verificado": false,
+      "pauta_aprobada": false,
+      "solo_contraste": false,
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=144",
+      "dosis_nominal_nebivolol_base_mg": "2.5",
+      "advertencia": "No confundir masa de hidrocloruro con dosis expresada como base; verificar fórmula e inserto.",
+      "cum": [
+        [
+          "12",
+          "7",
+          "Activo",
+          "No",
+          "MUESTRA MEDICA: CAJA POR 7 COMPRIMIDOS EN BLISTER PVDC-PVC/ALUMINIO CON FILTRO UV",
+          null
+        ],
+        [
+          "4",
+          "20",
+          "Activo",
+          "No",
+          "CAJA POR 20 COMPRIMIDOS EN BLISTER PVDC-PVC/ALUMINIO CON FILTRO UV",
+          null
+        ],
+        [
+          "9",
+          "1",
+          "Activo",
+          "Si",
+          "MUESTRA MEDICA: CAJA POR 1 COMPRIMIDO EN BLISTER PVDC-PVC/ALUMINIO CON FILTRO UV",
+          null
+        ],
+        [
+          "2",
+          "14",
+          "Activo",
+          "No",
+          "CAJA POR 14 COMPRIMIDOS EN BLISTER PVDC-PVC/ALUMINIO CON FILTRO UV",
+          null
+        ],
+        [
+          "3",
+          "15",
+          "Activo",
+          "No",
+          "CAJA POR 15 COMPRIMIDOS EN BLISTER PVDC-PVC/ALUMINIO CON FILTRO UV",
+          null
+        ],
+        [
+          "10",
+          "14",
+          "Activo",
+          "Si",
+          "MUESTRA MEDICA: CAJA POR 14 COMPRIMIDOS EN BLISTER PVDC-PVC/ALUMINIO CON FILTRO UV",
+          null
+        ],
+        [
+          "11",
+          "28",
+          "Activo",
+          "Si",
+          "MUESTRA MEDICA: CAJA POR 28 COMPRIMIDOS EN BLISTER PVDC-PVC/ALUMINIO CON FILTRO UV",
+          null
+        ],
+        [
+          "7",
+          "56",
+          "Activo",
+          "No",
+          "CAJA POR 56 COMPRIMIDOS EN BLISTER PVDC-PVC/ALUMINIO CON FILTRO UV",
+          null
+        ],
+        [
+          "1",
+          "10",
+          "Activo",
+          "No",
+          "CAJA POR 10 COMPRIMIDOS EN BLISTER PVDC-PVC/ALUMINIO CON FILTRO UV",
+          null
+        ],
+        [
+          "8",
+          "60",
+          "Activo",
+          "No",
+          "CAJA POR 60 COMPRIMIDOS EN BLISTER PVDC-PVC/ALUMINIO CON FILTRO UV",
+          null
+        ],
+        [
+          "5",
+          "28",
+          "Activo",
+          "No",
+          "CAJA POR 28 COMPRIMIDOS EN BLISTER PVDC-PVC/ALUMINIO CON FILTRO UV",
+          null
+        ],
+        [
+          "6",
+          "30",
+          "Activo",
+          "No",
+          "CAJA POR 30 COMPRIMIDOS EN BLISTER PVDC-PVC/ALUMINIO CON FILTRO UV",
+          null
+        ]
+      ]
+    },
+    {
+      "expediente": "20096167",
+      "producto": "NEBIVOLOL 5 MG",
+      "titular": "LABORATORIOS MKS.A.S.CARRERA 6NO. 23 - 30CALI - VALLE",
+      "registrosanitario": "INVIMA 2022M-0017055-R1",
+      "fechaexpedicion": "05/12/2016",
+      "fechavencimiento": null,
+      "estadoregistro": "Vigente",
+      "modalidad": "FABRICAR Y VENDER",
+      "principioactivo": "NEBIVOLOL CLORHIDRATO 5.45 MG EQUIVALENTE A NEBIVOLOL BASE",
+      "cantidad": "5",
+      "unidadmedida": "mg",
+      "viaadministracion": "ORAL",
+      "formafarmaceutica": "TABLETA",
+      "unidadreferencia": "TABLETARANURADA",
+      "estado_listado_octubre": "vigente",
+      "registro_coincide": true,
+      "stock_confirmado": false,
+      "inserto_colombia_final_verificado": false,
+      "pauta_aprobada": false,
+      "solo_contraste": false,
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=230",
+      "dosis_nominal_nebivolol_base_mg": "5",
+      "advertencia": "No confundir masa de hidrocloruro con dosis expresada como base; verificar fórmula e inserto.",
+      "cum": [
+        [
+          "28",
+          "90",
+          "Inactivo",
+          "No",
+          "PRESENTACIÓNSIN DATOINSTITUCIONAL :CAJA PORSIN DATO90 TABLETAS EN BLISTER PVC/PVDC/ALUMINIOSIN DATO X 10SIN DATOTABLETASSIN DATOCADA UNO.",
+          null
+        ],
+        [
+          "13",
+          "30",
+          "Activo",
+          "No",
+          "CAJA PORSIN DATO30 TABLETAS EN BLISTER PVC/PVDC/ALUMINIOSIN DATO X 10SIN DATOTABLETASSIN DATOCADA UNO.",
+          null
+        ],
+        [
+          "9",
+          "200",
+          "Inactivo",
+          "No",
+          "CAJA PORSIN DATO200 TABLETAS EN BLISTER PVC/PVDC/ALUMINIOSIN DATO X 5SIN DATOTABLETASSIN DATOCADA UNO",
+          null
+        ],
+        [
+          "22",
+          "20",
+          "Inactivo",
+          "Si",
+          "MUESTRA MÉDICA: CAJA PORSIN DATO20 TABLETAS EN BLISTER PVC/PVDC/ALUMINIOSIN DATO X 10SIN DATOTABLETAS",
+          null
+        ],
+        [
+          "10",
+          "300",
+          "Inactivo",
+          "No",
+          "CAJA PORSIN DATO300 TABLETAS EN BLISTER PVC/PVDC/ALUMINIOSIN DATO X 5SIN DATOTABLETASSIN DATOCADA UNO",
+          null
+        ],
+        [
+          "11",
+          "10",
+          "Inactivo",
+          "No",
+          "CAJA PORSIN DATO10 TABLETAS EN BLISTER PVC/PVDC/ALUMINIOSIN DATO X 10SIN DATOTABLETAS",
+          null
+        ],
+        [
+          "26",
+          "30",
+          "Activo",
+          "No",
+          "PRESENTACIÓNSIN DATOINSTITUCIONAL : CAJA PORSIN DATO30 TABLETAS EN BLISTER PVC/PVDC/ALUMINIOSIN DATO X 10SIN DATOTABLETASSIN DATOCADA UNO.",
+          null
+        ],
+        [
+          "23",
+          "30",
+          "Activo",
+          "Si",
+          "MUESTRA MÉDICA: CAJA PORSIN DATO30 TABLETAS EN BLISTER PVC/PVDC/ALUMINIOSIN DATO X 10SIN DATOTABLETAS",
+          null
+        ],
+        [
+          "19",
+          "20",
+          "Inactivo",
+          "Si",
+          "MUESTRA MÉDICA: CAJA PORSIN DATO20 TABLETAS EN BLISTER PVC/PVDC/ALUMINIOSIN DATO X 5SIN DATOTABLETASSIN DATOCADA UNO.",
+          null
+        ],
+        [
+          "5",
+          "30",
+          "Inactivo",
+          "No",
+          "CAJA PORSIN DATO30 TABLETAS EN BLISTER PVC/PVDC/ALUMINIOSIN DATO X 5SIN DATOTABLETASSIN DATOCADA UNO.",
+          null
+        ],
+        [
+          "30",
+          "200",
+          "Inactivo",
+          "No",
+          "PRESENTACIÓNSIN DATOINSTITUCIONAL : CAJA PORSIN DATO200 TABLETAS EN BLISTER PVC/PVDC/ALUMINIOSIN DATO X 10SIN DATOTABLETASSIN DATOCADA UNO",
+          null
+        ],
+        [
+          "12",
+          "20",
+          "Inactivo",
+          "No",
+          "CAJA PORSIN DATO20 TABLETAS EN BLISTER PVC/PVDC/ALUMINIOSIN DATO X 10SIN DATOTABLETASSIN DATOCADA UNO.",
+          null
+        ],
+        [
+          "16",
+          "5",
+          "Inactivo",
+          "Si",
+          "MUESTRA MÉDICA: CAJA PORSIN DATO5 TABLETAS EN BLISTER PVC/PVDC/ALUMINIOSIN DATO X 5SIN DATOTABLETAS",
+          null
+        ],
+        [
+          "34",
+          "300",
+          "Inactivo",
+          "No",
+          "CAJA PORSIN DATO300 TABLETAS EN BLISTER PVC/PVDC/ALUMINIOSIN DATO X 10SIN DATOTABLETASSIN DATOCADA UNO",
+          null
+        ],
+        [
+          "8",
+          "100",
+          "Inactivo",
+          "No",
+          "CAJA PORSIN DATO100 TABLETAS EN BLISTER PVC/PVDC/ALUMINIOSIN DATO X 5SIN DATOTABLETASSIN DATOCADA UNO",
+          null
+        ],
+        [
+          "25",
+          "20",
+          "Inactivo",
+          "No",
+          "PRESENTACIÓNSIN DATOINSTITUCIONAL : CAJA PORSIN DATO20 TABLETAS EN BLISTER PVC/PVDC/ALUMINIOSIN DATO X 10SIN DATOTABLETASSIN DATOCADA UNO.",
+          null
+        ],
+        [
+          "3",
+          "15",
+          "Inactivo",
+          "No",
+          "CAJA PORSIN DATO15 TABLETAS EN BLISTER PVC/PVDC/ALUMINIOSIN DATO X 5SIN DATOTABLETASSIN DATOCADA UNO.",
+          null
+        ],
+        [
+          "32",
+          "100",
+          "Inactivo",
+          "No",
+          "CAJA PORSIN DATO100 TABLETAS EN BLISTER PVC/PVDC/ALUMINIOSIN DATO X 10SIN DATOTABLETASSIN DATOCADA UNO",
+          null
+        ],
+        [
+          "31",
+          "300",
+          "Inactivo",
+          "No",
+          "PRESENTACIÓNSIN DATOINSTITUCIONAL :CAJA PORSIN DATO300 TABLETAS EN BLISTER PVC/PVDC/ALUMINIOSIN DATO X 10SIN DATOTABLETASSIN DATOCADA UNO",
+          null
+        ],
+        [
+          "20",
+          "30",
+          "Inactivo",
+          "Si",
+          "MUESTRA MÉDICA: CAJA PORSIN DATO30 TABLETAS EN BLISTER PVC/PVDC/ALUMINIOSIN DATO X 5SIN DATOTABLETASSIN DATOCADA UNO.",
+          null
+        ],
+        [
+          "33",
+          "200",
+          "Inactivo",
+          "No",
+          "CAJA PORSIN DATO200 TABLETAS EN BLISTER PVC/PVDC/ALUMINIOSIN DATO X 10SIN DATOTABLETASSIN DATOCADA UNO",
+          null
+        ],
+        [
+          "21",
+          "10",
+          "Activo",
+          "Si",
+          "MUESTRA MÉDICA: CAJA PORSIN DATO10 TABLETAS EN BLISTER PVC/PVDC/ALUMINIOSIN DATO X 10SIN DATOTABLETAS",
+          null
+        ],
+        [
+          "6",
+          "60",
+          "Inactivo",
+          "No",
+          "CAJA PORSIN DATO60 TABLETAS EN BLISTER PVC/PVDC/ALUMINIOSIN DATO X 5SIN DATOTABLETASSIN DATOCADA UNO.",
+          null
+        ],
+        [
+          "1",
+          "5",
+          "Inactivo",
+          "No",
+          "CAJA PORSIN DATO5 TABLETASSIN DATOEN BLISTER PVC/PVDC/ALUMINIOSIN DATO X 5SIN DATOTABLETAS .",
+          null
+        ],
+        [
+          "14",
+          "60",
+          "Inactivo",
+          "No",
+          "CAJA PORSIN DATO60 TABLETAS EN BLISTER PVC/PVDC/ALUMINIOSIN DATO X 10SIN DATOTABLETASSIN DATOCADA UNO.",
+          null
+        ],
+        [
+          "17",
+          "10",
+          "Inactivo",
+          "Si",
+          "MUESTRA MÉDICA: CAJA PORSIN DATO10 TABLETAS EN BLISTER PVC/PVDC/ALUMINIOSIN DATO X 5SIN DATOTABLETASSIN DATOCADA UNO.",
+          null
+        ],
+        [
+          "7",
+          "90",
+          "Inactivo",
+          "No",
+          "CAJA PORSIN DATO90 TABLETAS EN BLISTER PVC/PVDC/ALUMINIOSIN DATO X 5SIN DATOTABLETASSIN DATOCADA UNO.",
+          null
+        ],
+        [
+          "15",
+          "90",
+          "Inactivo",
+          "No",
+          "CAJA PORSIN DATO90 TABLETAS EN BLISTER PVC/PVDC/ALUMINIOSIN DATO X 10SIN DATOTABLETASSIN DATOCADA UNO.",
+          null
+        ],
+        [
+          "29",
+          "100",
+          "Inactivo",
+          "No",
+          "PRESENTACIÓNSIN DATOINSTITUCIONAL :CAJA PORSIN DATO100 TABLETAS EN BLISTER PVC/PVDC/ALUMINIOSIN DATO X 10SIN DATOTABLETASSIN DATOCADA UNO",
+          null
+        ],
+        [
+          "18",
+          "15",
+          "Inactivo",
+          "Si",
+          "MUESTRA MÉDICA: CAJA PORSIN DATO15 TABLETAS EN BLISTER PVC/PVDC/ALUMINIOSIN DATO X 5SIN DATOTABLETASSIN DATOCADA UNO.",
+          null
+        ],
+        [
+          "4",
+          "20",
+          "Inactivo",
+          "No",
+          "CAJA PORSIN DATO20 TABLETAS EN BLISTER PVC/PVDC/ALUMINIOSIN DATO X 5SIN DATOTABLETASSIN DATOCADA UNO.",
+          null
+        ],
+        [
+          "24",
+          "10",
+          "Inactivo",
+          "No",
+          "PRESENTACIÓNSIN DATOINSTITUCIONAL : CAJA PORSIN DATO10 TABLETAS EN BLISTER PVC/PVDC/ALUMINIOSIN DATO X 10SIN DATOTABLETAS",
+          null
+        ],
+        [
+          "27",
+          "60",
+          "Inactivo",
+          "No",
+          "PRESENTACIÓNSIN DATOINSTITUCIONAL : CAJA PORSIN DATO60 TABLETAS EN BLISTER PVC/PVDC/ALUMINIOSIN DATO X 10SIN DATOTABLETASSIN DATOCADA UNO.",
+          null
+        ],
+        [
+          "2",
+          "10",
+          "Inactivo",
+          "No",
+          "CAJA PORSIN DATO10 TABLETAS EN BLISTER PVC/PVDC/ALUMINIOSIN DATO X 5SIN DATOTABLETASSIN DATOCADA UNO",
+          null
+        ]
+      ]
+    },
+    {
+      "expediente": "20103886",
+      "producto": "NEBIVOLOL 5 MG TABLETAS.",
+      "titular": "GENFAR S.A",
+      "registrosanitario": "INVIMA 2021M-0017152-R1",
+      "fechaexpedicion": "07/06/2016",
+      "fechavencimiento": null,
+      "estadoregistro": "Vigente",
+      "modalidad": "FABRICAR Y VENDER",
+      "principioactivo": "NEBIVOLOL CLORHIDRATO 5.45 MG EQUIVALENTE A NEBIVOLOL BASE",
+      "cantidad": "5",
+      "unidadmedida": "mg",
+      "viaadministracion": "ORAL",
+      "formafarmaceutica": "TABLETA",
+      "unidadreferencia": "TABLETA",
+      "estado_listado_octubre": "vigente",
+      "registro_coincide": true,
+      "stock_confirmado": false,
+      "inserto_colombia_final_verificado": false,
+      "pauta_aprobada": false,
+      "solo_contraste": false,
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=239",
+      "dosis_nominal_nebivolol_base_mg": "5",
+      "advertencia": "No confundir masa de hidrocloruro con dosis expresada como base; verificar fórmula e inserto.",
+      "cum": [
+        [
+          "23",
+          "14",
+          "Activo",
+          "Si",
+          "MUESTRA MEDICA: CAJA X 14 TABLETAS EN DOS BLISTERSIN DATOPVC/PVDC TRANSPARENTE/ALUMINIO XSIN DATO7 TABLETAS",
+          null
+        ],
+        [
+          "9",
+          "40",
+          "Activo",
+          "No",
+          "CAJA X 40 TABLETAS EN CUATRO BLISTERSIN DATOPVC/PVDC TRANSPARENTE/ALUMINIO X 10 TABLETAS CADA UNO",
+          null
+        ],
+        [
+          "24",
+          "28",
+          "Activo",
+          "Si",
+          "MUESTRA MEDICA: CAJA X 28 TABLETAS EN CUATRO BLISTERSIN DATOPVC/PVDC TRANSPARENTE/ALUMINIO XSIN DATO7 TABLETAS",
+          null
+        ],
+        [
+          "8",
+          "30",
+          "Activo",
+          "No",
+          "CAJA X 30 TABLETAS EN UN BLISTERSIN DATOPVC/PVDC TRANSPARENTE/ALUMINIO X 30 TABLETAS",
+          null
+        ],
+        [
+          "16",
+          "2",
+          "Activo",
+          "Si",
+          "MUESTRA MEDICA: CAJA X 2 TABLETAS EN UN BLISTERSIN DATOPVC/PVDC TRANSPARENTE/ALUMINIO X 2 TABLETAS",
+          null
+        ],
+        [
+          "21",
+          "10",
+          "Activo",
+          "Si",
+          "MUESTRA MEDICA: CAJA X 10 TABLETAS EN UN BLISTERSIN DATOPVC/PVDC TRANSPARENTE/ALUMINIO X 10 TABLETAS",
+          null
+        ],
+        [
+          "20",
+          "7",
+          "Activo",
+          "Si",
+          "MUESTRA MEDICA: CAJA X 7 TABLETAS EN UN BLISTERSIN DATOPVC/PVDC TRANSPARENTE/ALUMINIO X 7 TABLETAS",
+          null
+        ],
+        [
+          "19",
+          "5",
+          "Activo",
+          "Si",
+          "MUESTRA MEDICA: CAJA X 5 TABLETAS EN UN BLISTERSIN DATOPVC/PVDC TRANSPARENTE/ALUMINIO X 5 TABLETAS",
+          null
+        ],
+        [
+          "11",
+          "60",
+          "Activo",
+          "No",
+          "CAJA X 60 TABLETAS EN SEIS BLISTERSIN DATOPVC/PVDC TRANSPARENTE/ALUMINIO X 10 TABLETAS CADA UNO",
+          null
+        ],
+        [
+          "3",
+          "14",
+          "Activo",
+          "No",
+          "CAJA X 14 TABLETAS EN DOS BLISTERSIN DATOPVC/PVDC TRANSPARENTE/ALUMINIO X 7 TABLETAS CADA UNO",
+          null
+        ],
+        [
+          "27",
+          "30",
+          "Inactivo",
+          "No",
+          "PRESENTACION INSTITUCIONAL: CAJA X 30 TABLETAS EN TRES BLISTERSIN DATOPVC/PVDC TRANSPARENTE/ALUMINIO X 10 TABLETAS CADA UNO",
+          null
+        ],
+        [
+          "10",
+          "50",
+          "Activo",
+          "No",
+          "CAJA X 50 TABLETAS EN CINCO BLISTERSIN DATOPVC/PVDC TRANSPARENTE/ALUMINIO X 10 TABLETAS CADA UNO",
+          null
+        ],
+        [
+          "12",
+          "70",
+          "Activo",
+          "No",
+          "CAJA X 70 TABLETAS EN SIETE BLISTERSIN DATOPVC/PVDC TRANSPARENTE/ALUMINIO X 10 TABLETAS CADA UNO",
+          null
+        ],
+        [
+          "25",
+          "14",
+          "Inactivo",
+          "No",
+          "PRESENTACION INSTITUCIONAL: CAJA X 14 TABLETAS EN DOS BLISTERSIN DATOPVC/PVDC TRANSPARENTE/ALUMINIO X 7 TABLETAS CADA UNO",
+          null
+        ],
+        [
+          "4",
+          "15",
+          "Activo",
+          "No",
+          "CAJA X 15 TABLETAS EN TRES BLISTERSIN DATOPVC/PVDC TRANSPARENTE/ALUMINIO X 5 TABLETAS CADA UNO",
+          null
+        ],
+        [
+          "6",
+          "28",
+          "Activo",
+          "No",
+          "CAJA X 28 TABLETAS EN CUATRO BLISTERSIN DATOPVC/PVDC TRANSPARENTE/ALUMINIO X 7 TABLETAS CADA UNO",
+          null
+        ],
+        [
+          "14",
+          "90",
+          "Activo",
+          "No",
+          "CAJA X 90 TABLETAS EN NUEVE BLISTERSIN DATOPVC/PVDC TRANSPARENTE/ALUMINIO X 10 TABLETAS CADA UNO",
+          null
+        ],
+        [
+          "30",
+          "200",
+          "Activo",
+          "No",
+          "CAJA X 200 TABLETAS EN VEINTE BLISTERSIN DATOPVC/PVDC TRANSPARENTE/ALUMINIO X 10 TABLETAS CADA UNO",
+          null
+        ],
+        [
+          "32",
+          "600",
+          "Activo",
+          "No",
+          "CAJA X 600 TABLETAS EN SESENTA BLISTERSIN DATOPVC/PVDC TRANSPARENTE/ALUMINIO X 10 TABLETAS CADA UNO",
+          null
+        ],
+        [
+          "2",
+          "10",
+          "Activo",
+          "No",
+          "CAJA X 10 TABLETAS EN UN BLISTERSIN DATOPVC/PVDC TRANSPARENTE/ALUMINIO X 10 TABLETAS",
+          null
+        ],
+        [
+          "7",
+          "30",
+          "Activo",
+          "No",
+          "CAJA X 30 TABLETAS EN TRES BLISTERSIN DATOPVC/PVDC TRANSPARENTE/ALUMINIO X 10 TABLETAS CADA UNO",
+          null
+        ],
+        [
+          "15",
+          "1",
+          "Activo",
+          "Si",
+          "MUESTRA MEDICA: CAJA X 1 TABLETA EN UN BLISTERSIN DATOPVC/PVDC TRANSPARENTE/ALUMINIO X 1TABLETA",
+          null
+        ],
+        [
+          "26",
+          "14",
+          "Inactivo",
+          "No",
+          "PRESENTACION INSTITUCIONAL: CAJA X 14 TABLETAS EN UN BLISTERSIN DATOPVC/PVDC TRANSPARENTE/ALUMINIO XSIN DATO14 TABLETAS",
+          null
+        ],
+        [
+          "5",
+          "20",
+          "Activo",
+          "No",
+          "CAJA X 20 TABLETAS EN DOS BLISTERSIN DATOPVC/PVDC TRANSPARENTE/ALUMINIO X 10 TABLETAS CADA UNO",
+          null
+        ],
+        [
+          "29",
+          "100",
+          "Activo",
+          "No",
+          "CAJA X 100 TABLETAS EN DIEZ BLISTERSIN DATOPVC/PVDC TRANSPARENTE/ALUMINIO X 10 TABLETAS CADA UNO",
+          null
+        ],
+        [
+          "17",
+          "3",
+          "Activo",
+          "Si",
+          "MUESTRA MEDICA: CAJA X 3 TABLETAS EN UN BLISTERSIN DATOPVC/PVDC TRANSPARENTE/ALUMINIO X 3 TABLETAS",
+          null
+        ],
+        [
+          "18",
+          "4",
+          "Activo",
+          "Si",
+          "MUESTRA MEDICA: CAJA X 4 TABLETAS EN UN BLISTERSIN DATOPVC/PVDC TRANSPARENTE/ALUMINIO X 4 TABLETAS",
+          null
+        ],
+        [
+          "28",
+          "30",
+          "Inactivo",
+          "No",
+          "PRESENTACION INSTITUCIONAL: CAJA X 30 TABLETAS EN UN BLISTERSIN DATOPVC/PVDC TRANSPARENTE/ALUMINIO X 30 TABLETAS",
+          null
+        ],
+        [
+          "22",
+          "14",
+          "Activo",
+          "Si",
+          "MUESTRA MEDICA: CAJA X 14 TABLETAS EN UN BLISTERSIN DATOPVC/PVDC TRANSPARENTE/ALUMINIO XSIN DATO14 TABLETAS",
+          null
+        ],
+        [
+          "33",
+          "900",
+          "Activo",
+          "No",
+          "CAJA X 900 TABLETAS EN NOVENTA BLISTERSIN DATOPVC/PVDC TRANSPARENTE/ALUMINIO X 10 TABLETAS CADA UNO",
+          null
+        ],
+        [
+          "13",
+          "80",
+          "Activo",
+          "No",
+          "CAJA X 80 TABLETAS EN OCHO BLISTERSIN DATOPVC/PVDC TRANSPARENTE/ALUMINIO X 10 TABLETAS CADA UNO",
+          null
+        ],
+        [
+          "1",
+          "7",
+          "Activo",
+          "No",
+          "CAJA X 7 TABLETAS EN UN BLISTER PVC/PVDC TRANSPARENTE/ALUMINIO X 7 TABLETAS",
+          null
+        ],
+        [
+          "31",
+          "300",
+          "Activo",
+          "No",
+          "CAJA X 300 TABLETAS EN TREINTA BLISTERSIN DATOPVC/PVDC TRANSPARENTE/ALUMINIO X 10 TABLETAS CADA UNO",
+          null
+        ]
+      ]
+    },
+    {
+      "expediente": "20106194",
+      "producto": "HETVOLOL 5 MG TABLETAS.",
+      "titular": "HETERO LABS LIMITED",
+      "registrosanitario": "INVIMA 2016M-0017466",
+      "fechaexpedicion": "11/29/2016",
+      "fechavencimiento": "01/01/3000",
+      "estadoregistro": "Vigente",
+      "modalidad": "IMPORTAR Y VENDER",
+      "principioactivo": "NEBIVOLOL CLORHIDRATO 5.5 MG EQUIVALENTE A NEBIVOLOL",
+      "cantidad": "5",
+      "unidadmedida": "mg",
+      "viaadministracion": "ORAL",
+      "formafarmaceutica": "TABLETA",
+      "unidadreferencia": "TABLETAS",
+      "estado_listado_octubre": "vigente",
+      "registro_coincide": true,
+      "stock_confirmado": false,
+      "inserto_colombia_final_verificado": false,
+      "pauta_aprobada": false,
+      "solo_contraste": false,
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=242",
+      "dosis_nominal_nebivolol_base_mg": "5",
+      "advertencia": "No confundir masa de hidrocloruro con dosis expresada como base; verificar fórmula e inserto.",
+      "cum": [
+        [
+          "8",
+          "30",
+          "Activo",
+          "Si",
+          "MUESTRA MEDICA: CAJA PLEGADIZA X 3 BLÍSTER EN PVC/PVDC-ALU X 10 TABLETASTABLETAS",
+          null
+        ],
+        [
+          "3",
+          "10",
+          "Activo",
+          "No",
+          "CAJA PLEGADIZA X 1 BLÍSTER EN ALU-ALU X 10 TABLETAS",
+          null
+        ],
+        [
+          "6",
+          "30",
+          "Activo",
+          "Si",
+          "MUESTRA MEDICA: CAJA PLEGADIZA X 3 BLÍSTER EN ALU-ALU X 10 TABLETAS",
+          null
+        ],
+        [
+          "4",
+          "10",
+          "Activo",
+          "No",
+          "CAJA PLEGADIZA X 3 BLÍSTER EN PVC/PVDC-ALU X 10 TABLETAS",
+          null
+        ],
+        [
+          "2",
+          "30",
+          "Activo",
+          "No",
+          "CAJA PLEGADIZA X 3 BLÍSTER EN ALU-ALU X 10 TABLETAS",
+          null
+        ],
+        [
+          "1",
+          "30",
+          "Inactivo",
+          "No",
+          "CAJA PLEGADIZA CON FRASCO DE POLIETILENO DE ALTA DENSIDAD BLANCO OPACO CON TAPA DE POLIPROPILENO BLANCA OPACA POR 30 TABLETAS",
+          null
+        ],
+        [
+          "9",
+          "10",
+          "Activo",
+          "Si",
+          "MUESTRA MEDICA: CAJA PLEGADIZA X 1 BLÍSTER EN PVC/PVDC-ALU X 10 TABLETAS",
+          null
+        ],
+        [
+          "5",
+          "10",
+          "Activo",
+          "No",
+          "CAJA PLEGADIZA X 1 BLÍSTER EN PVC/PVDC-ALU X 10 TABLETAS",
+          null
+        ],
+        [
+          "7",
+          "10",
+          "Activo",
+          "Si",
+          "MUESTRA MEDICA: CAJA PLEGADIZA X 1 BLÍSTER EN ALU-ALU X 10 TABLETAS",
+          null
+        ]
+      ]
+    },
+    {
+      "expediente": "20139204",
+      "producto": "NEBIVOLOL 5MG",
+      "titular": "COLMED LTDA",
+      "registrosanitario": "INVIMA 2019M-0018919",
+      "fechaexpedicion": "04/04/2019",
+      "fechavencimiento": "12/31/3000",
+      "estadoregistro": "Vigente",
+      "modalidad": "IMPORTAR Y VENDER",
+      "principioactivo": "NEBIVOLOL CLORHIDRATO 5.45 MG EQUIVALENTE A NEBIVOLOL",
+      "cantidad": "5",
+      "unidadmedida": "mg",
+      "viaadministracion": "ORAL",
+      "formafarmaceutica": "TABLETA",
+      "unidadreferencia": "TABLETA",
+      "estado_listado_octubre": "vigente",
+      "registro_coincide": true,
+      "stock_confirmado": false,
+      "inserto_colombia_final_verificado": false,
+      "pauta_aprobada": false,
+      "solo_contraste": false,
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=274",
+      "dosis_nominal_nebivolol_base_mg": "5",
+      "advertencia": "No confundir masa de hidrocloruro con dosis expresada como base; verificar fórmula e inserto.",
+      "cum": [
+        [
+          "1",
+          "28",
+          "Inactivo",
+          "No",
+          "CAJA X 28 TABLETAS EN BLISTER DE PVC/ALU X 7 TABLETAS O X 14 TABLETAS",
+          null
+        ]
+      ]
+    },
+    {
+      "expediente": "20192884",
+      "producto": "NEBIEM 5 MG",
+      "titular": "MSN LABORATORIES PRIVATE LIMITED",
+      "registrosanitario": "INVIMA 2024M-0021690",
+      "fechaexpedicion": "12/18/2024",
+      "fechavencimiento": "01/03/2030",
+      "estadoregistro": "Vigente",
+      "modalidad": "IMPORTAR Y VENDER",
+      "principioactivo": "NEBIVOLOL HCL EQUIVALENTE A NEBIVOLOL",
+      "cantidad": "5",
+      "unidadmedida": "mg",
+      "viaadministracion": "ORAL",
+      "formafarmaceutica": "TABLETA",
+      "unidadreferencia": "TABLETAS",
+      "estado_listado_octubre": "vigente",
+      "registro_coincide": true,
+      "stock_confirmado": false,
+      "inserto_colombia_final_verificado": false,
+      "pauta_aprobada": false,
+      "solo_contraste": false,
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=318",
+      "dosis_nominal_nebivolol_base_mg": "5",
+      "advertencia": "No confundir masa de hidrocloruro con dosis expresada como base; verificar fórmula e inserto.",
+      "cum": [
+        [
+          "4",
+          "4",
+          "Activo",
+          "Si",
+          "MUESTRA MÉDICA:CAJA PLEGADIZA POR CUATRO TABLETAS CON UN BLISTER DE ALU-ALU CON CUATRO TABLETAS",
+          null
+        ],
+        [
+          "5",
+          "7",
+          "Activo",
+          "Si",
+          "MUESTRA MÉDICA: CAJA PLEGADIZA POR SIETE TABLETAS CON UN BLISTER DE ALU-ALU CON SIETE TABLETAS",
+          null
+        ],
+        [
+          "2",
+          "14",
+          "Activo",
+          "No",
+          "CAJA PLEGADIZA POR CATORCE TABLETAS CON DOS BLISTER DE ALU-ALU CON SIETE TABLETAS",
+          null
+        ],
+        [
+          "3",
+          "10",
+          "Activo",
+          "No",
+          "CAJA PLEGADIZA POR DIEZ TABLETAS CON UN BLISTER DE ALU-ALU CON DIEZSIN DATOTABLETAS.",
+          null
+        ],
+        [
+          "1",
+          "7",
+          "Activo",
+          "No",
+          "CAJA PLEGADIZA POR SIETE TABLETAS CON UN BLISTER DE ALU-ALU CON SIETE TABLETAS.",
+          null
+        ]
+      ]
+    },
+    {
+      "expediente": "20232446",
+      "producto": "NEBIVITAE 5 MG",
+      "titular": "GALENICUM HEALTH COLOMBIA S.A.S.",
+      "registrosanitario": "INVIMA 2025M-0022088",
+      "fechaexpedicion": "07/02/2025",
+      "fechavencimiento": "07/17/2030",
+      "estadoregistro": "Vigente",
+      "modalidad": "IMPORTAR Y VENDER",
+      "principioactivo": "NEBIVOLOL HIDROCLORURO",
+      "cantidad": "5.45",
+      "unidadmedida": "mg",
+      "viaadministracion": "ORAL",
+      "formafarmaceutica": "TABLETA",
+      "unidadreferencia": "TABLETAS",
+      "estado_listado_octubre": "vigente",
+      "registro_coincide": true,
+      "stock_confirmado": false,
+      "inserto_colombia_final_verificado": false,
+      "pauta_aprobada": false,
+      "solo_contraste": false,
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=354",
+      "dosis_nominal_nebivolol_base_mg": "5",
+      "advertencia": "No confundir masa de hidrocloruro con dosis expresada como base; verificar fórmula e inserto.",
+      "cum": [
+        [
+          "3",
+          "14",
+          "Inactivo",
+          "Si",
+          "CAJA POR 14 TABLETAS. EN 2 BLÍSTER DE ALUMINIO/PVC POR 7 TABLETAS CADA UNO",
+          null
+        ],
+        [
+          "4",
+          "28",
+          "Activo",
+          "Si",
+          "MUESTRA MEDICA: CAJA POR 28 TABLETAS. EN 4 BLÍSTER DE ALUMINIO/PVC POR 7 TABLETAS CADA UNO",
+          null
+        ],
+        [
+          "1",
+          "28",
+          "Activo",
+          "No",
+          "CAJA POR 28 TABLETAS. EN 4 BLÍSTER DE ALUMINIO/PVC POR 7 TABLETAS CADA UNO",
+          null
+        ],
+        [
+          "2",
+          "7",
+          "Activo",
+          "Si",
+          "CAJA POR 7 TABLETAS. EN BLÍSTER DE ALUMINIO/PVC",
+          null
+        ]
+      ]
+    },
+    {
+      "expediente": "20256644",
+      "producto": "VASDILA ®5 MG TABLETAS",
+      "titular": "SALUS PHARMA LABS S.A.S.",
+      "registrosanitario": "INVIMA 2024M-0021601",
+      "fechaexpedicion": "09/13/2024",
+      "fechavencimiento": "10/03/2029",
+      "estadoregistro": "Vigente",
+      "modalidad": "FABRICAR Y VENDER",
+      "principioactivo": "NEBIVOLOL CLORHIDRATO5.450 MG EQUIVALENTE A NEBIVOLOL BASE",
+      "cantidad": "5",
+      "unidadmedida": "mg",
+      "viaadministracion": "ORAL",
+      "formafarmaceutica": "TABLETA",
+      "unidadreferencia": "TABLETAS",
+      "estado_listado_octubre": "vigente",
+      "registro_coincide": true,
+      "stock_confirmado": false,
+      "inserto_colombia_final_verificado": false,
+      "pauta_aprobada": false,
+      "solo_contraste": false,
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=375",
+      "dosis_nominal_nebivolol_base_mg": "5",
+      "advertencia": "No confundir masa de hidrocloruro con dosis expresada como base; verificar fórmula e inserto.",
+      "cum": [
+        [
+          "1",
+          "10",
+          "Activo",
+          "No",
+          "CAJA PLEGADIZA CON 1 BLISTER EN ALUMINIO -PVC /PVDC BLANCO POR 10 TABLETAS",
+          null
+        ],
+        [
+          "4",
+          "50",
+          "Activo",
+          "No",
+          "CAJA PLEGADIZA CON 5 BLISTER EN ALUMINIO -PVC /PVDC BLANCO POR 10 TABLETAS",
+          null
+        ],
+        [
+          "2",
+          "20",
+          "Activo",
+          "No",
+          "CAJA PLEGADIZA CON 2 BLISTER EN ALUMINIO -PVC /PVDC BLANCO POR 10 TABLETAS",
+          null
+        ],
+        [
+          "3",
+          "30",
+          "Activo",
+          "No",
+          "CAJA PLEGADIZA CON 3 BLISTER EN ALUMINIO -PVC /PVDC BLANCO POR 10 TABLETAS",
+          null
+        ],
+        [
+          "5",
+          "100",
+          "Activo",
+          "No",
+          "CAJA PLEGADIZA CON 10 BLISTER EN ALUMINIO -PVC /PVDC BLANCO POR 10 TABLETAS",
+          null
+        ]
+      ]
+    }
+  ],
+  "expedientes_adicionales_sin_cum": [
+    {
+      "expediente": "20248755",
+      "producto": "NEMBLOCK 10 mg",
+      "registrosanitario": "2025M-0022158",
+      "estado": "vigente",
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=368",
+      "cum_hallados": 0,
+      "stock_confirmado": false,
+      "inserto_colombia_final_verificado": false,
+      "pauta_aprobada": false
+    },
+    {
+      "expediente": "20248833",
+      "producto": "NEMBLOCK 2,5 mg",
+      "registrosanitario": "2025M-0022116",
+      "estado": "vigente",
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=368",
+      "cum_hallados": 0,
+      "stock_confirmado": false,
+      "inserto_colombia_final_verificado": false,
+      "pauta_aprobada": false
+    },
+    {
+      "expediente": "19976990",
+      "producto": "NEBILOL 5 mg",
+      "registrosanitario": "2023M-0007914-R1",
+      "estado": "temporal_no_comercializado",
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146368#page=24",
+      "cum_hallados": 0,
+      "stock_confirmado": false,
+      "inserto_colombia_final_verificado": false,
+      "pauta_aprobada": false
+    }
+  ]
+}

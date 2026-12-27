@@ -1,0 +1,807 @@
+{
+  "fecha_consulta": "2026-12-26 Colombia",
+  "base": "427826fde4e3471e48f7ab2d47c17083ea6a7acf",
+  "fuente_cum": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+  "alcance": "ficha candidata documental; no pauta autorizada",
+  "metodo": "ATC C07AB02/C07AB12 o texto METOPROLOL/NEBIVOLOL; 441 filas /29 expedientes; 469 filas por consulta exacta, 1 combo de 56 filas /14 CUM excluido; tartrato verdadero segregado.",
+  "cum_columnas": [
+    "consecutivocum",
+    "cantidadcum",
+    "estadocum",
+    "muestramedica",
+    "descripcioncomercial",
+    "ium_lista"
+  ],
+  "estadisticas": {
+    "expedientes_con_cum": 6,
+    "expedientes_adicionales_sin_cum": 1,
+    "cum_unicos": 75,
+    "inactivos": 23,
+    "activos_nominales": 52,
+    "muestras_activas": 21,
+    "activos_por_concentracion": {
+      "200 mg nominales": 4,
+      "25 mg nominales": 10,
+      "50 mg nominales": 24,
+      "100 mg nominales": 14
+    }
+  },
+  "productos": [
+    {
+      "expediente": "19901250",
+      "producto": "BETALOC ZOK® 200 MG",
+      "titular": "ASTRAZENECA COLOMBIA S.A.S.",
+      "registrosanitario": "INVIMA 2021M-013944-R2",
+      "fechaexpedicion": "01/01/1999",
+      "fechavencimiento": null,
+      "estadoregistro": "Vigente",
+      "modalidad": "IMPORTAR Y VENDER",
+      "principioactivo": "METOPROLOL SUCCINATO EQUIVALENTE A METOPROLOL TARTRATO",
+      "cantidad": "200",
+      "unidadmedida": "mg",
+      "viaadministracion": "ORAL",
+      "formafarmaceutica": "TABLETA DE LIBERACION PROLONGADA",
+      "unidadreferencia": "TABLETA DE LIBERACION CONTROLADA",
+      "estado_listado_octubre": "vigente",
+      "registro_coincide": true,
+      "stock_confirmado": false,
+      "inserto_colombia_final_verificado": false,
+      "pauta_aprobada": false,
+      "solo_contraste": false,
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=45",
+      "dosis_rotulada_equivalente_tartrato_mg": "200",
+      "advertencia": "Equivalente nominal de tartrato, no mg de succinato real ni formulación inmediata. No inferir divisibilidad.",
+      "cum": [
+        [
+          "12",
+          "30",
+          "Inactivo",
+          "No",
+          "SEGURO SOCIAL: FRASCO DE POLIETILENO CON TAPA DE POLIPROPILENO POR 30 TABLETAS",
+          null
+        ],
+        [
+          "2",
+          "20",
+          "Inactivo",
+          "No",
+          "CAJA POR 20 TABLETAS EN BLISTER DE PVC/PVDC/ALUMINIO POR 10 TABLETAS",
+          null
+        ],
+        [
+          "14",
+          "20",
+          "Activo",
+          "No",
+          "CAJA POR 20 TABLETAS EN BLISTER PVC/ALUMINIO",
+          null
+        ],
+        [
+          "17",
+          "30",
+          "Activo",
+          "Si",
+          "MUESTRA MEDICA. CAJA POR 30 TABLETAS EN BLISTER PVC / ALUMINIO",
+          null
+        ],
+        [
+          "13",
+          "30",
+          "Inactivo",
+          "No",
+          "CAJA CON FRASCO DE PEAD POR 30 TABLETAS",
+          null
+        ],
+        [
+          "9",
+          "50",
+          "Inactivo",
+          "No",
+          "FRASCO DE POLIETILENO CON TAPA DE POLIPROPILENO POR 50 TABLETAS",
+          null
+        ],
+        [
+          "1",
+          "10",
+          "Inactivo",
+          "No",
+          "CAJA POR 10 TABLETAS EN BLISTER DE PVC/PVDC/ALUMINIO POR 10 TABLETAS",
+          null
+        ],
+        [
+          "10",
+          "100",
+          "Inactivo",
+          "No",
+          "FRASCO DE POLIETILENO CON TAPA DE POLIPROPILENO POR 100 TABLETAS",
+          null
+        ],
+        [
+          "11",
+          "30",
+          "Inactivo",
+          "Si",
+          "MUESTRA MÉDICA: FRASCO DE POLIETILENO CON TAPA DE POLIPROPILENO POR 30 TABLETAS",
+          null
+        ],
+        [
+          "15",
+          "30",
+          "Activo",
+          "No",
+          "CAJA POR 30 TABLETAS EN BLISTER PVC/ALUMINIO",
+          null
+        ],
+        [
+          "4",
+          "50",
+          "Inactivo",
+          "No",
+          "CAJA POR 50 TABLETAS EN BLISTER DE PVC/PVDC/ALUMINIO POR 10 TABLETAS",
+          null
+        ],
+        [
+          "6",
+          "10",
+          "Inactivo",
+          "No",
+          "FRASCO DE POLIETILENO CON TAPA DE POLIPROPILENO POR 10 TABLETAS",
+          null
+        ],
+        [
+          "3",
+          "30",
+          "Inactivo",
+          "No",
+          "CAJA POR 30 TABLETAS EN BLISTER DE PVC/PVDC/ALUMINIO POR 10 TABLETAS",
+          null
+        ],
+        [
+          "16",
+          "4",
+          "Activo",
+          "Si",
+          "MUESTRA MEDICA: CAJA POR 4 TABLETAS EN BLISTER PVC/ALUMINIO",
+          null
+        ],
+        [
+          "7",
+          "20",
+          "Inactivo",
+          "No",
+          "FRASCO DE POLIETILENO CON TAPA DE POLIPROPILENO POR 20 TABLETAS",
+          null
+        ],
+        [
+          "5",
+          "100",
+          "Inactivo",
+          "No",
+          "CAJA POR 100 TABLETAS EN BLISTER DE PVC/PVDC/ALUMINIO POR 10 TABLETAS",
+          null
+        ],
+        [
+          "8",
+          "30",
+          "Inactivo",
+          "No",
+          "FRASCO DE POLIETILENO CON TAPA DE POLIPROPILENO POR 30 TABLETAS",
+          null
+        ]
+      ]
+    },
+    {
+      "expediente": "19927923",
+      "producto": "BETALOC ZOK® 25 MG",
+      "titular": "ASTRAZENECA COLOMBIA S.A.S",
+      "registrosanitario": "INVIMA 2021M-0002062-R2",
+      "fechaexpedicion": "11/20/2002",
+      "fechavencimiento": null,
+      "estadoregistro": "Vigente",
+      "modalidad": "IMPORTAR Y VENDER",
+      "principioactivo": "METOPROLOL SUCCINATO 23.75 MG EQUIVALENTE A METOPROLOL TARTRATO",
+      "cantidad": "25",
+      "unidadmedida": "mg",
+      "viaadministracion": "ORAL",
+      "formafarmaceutica": "TABLETA DE LIBERACION PROLONGADA",
+      "unidadreferencia": "TABLETA DE LIBERACIÓN PROLONGADA",
+      "estado_listado_octubre": "vigente",
+      "registro_coincide": true,
+      "stock_confirmado": false,
+      "inserto_colombia_final_verificado": false,
+      "pauta_aprobada": false,
+      "solo_contraste": false,
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=57",
+      "dosis_rotulada_equivalente_tartrato_mg": "25",
+      "advertencia": "Equivalente nominal de tartrato, no mg de succinato real ni formulación inmediata. No inferir divisibilidad.",
+      "cum": [
+        [
+          "4",
+          "10",
+          "Activo",
+          "No",
+          "CAJA POR 10 TABLETAS EN BLÍSTER DE PVC/ALUMINIO",
+          null
+        ],
+        [
+          "6",
+          "30",
+          "Activo",
+          "No",
+          "CAJA POR 30 TABLETAS EN BLÍSTER DE PVC/ALUMINIO",
+          null
+        ],
+        [
+          "2",
+          "14",
+          "Inactivo",
+          "Si",
+          "MUESTRA MÉDICA: CAJA X 14 TABLETAS DE LIBERACION PROLONGADA EN BLISTER PVC/PVDC/ ALUMINIO.",
+          null
+        ],
+        [
+          "12",
+          "20",
+          "Activo",
+          "No",
+          "CAJA POR 20 TABLETAS EN BLÍSTER DESIN DATOPVC/PVDC/ALUMINIO",
+          null
+        ],
+        [
+          "14",
+          "4",
+          "Activo",
+          "Si",
+          "MUESTRA MEDICA: CAJA POR 4 TABLETAS EN BLÍSTER DE PVC/PVDC/ALUMINIO.",
+          null
+        ],
+        [
+          "9",
+          "14",
+          "Inactivo",
+          "Si",
+          "MUESTRA MEDICA: CAJA POR 14 TABLETAS DE LIBERACION PROLONGADA EN BLISTER PVC/ALUMINIO",
+          null
+        ],
+        [
+          "8",
+          "14",
+          "Inactivo",
+          "No",
+          "CAJA POR 14 TABLETAS DE LIBERACION PROLONGADA EN BLISTER PVC/ALUMINIO",
+          null
+        ],
+        [
+          "11",
+          "10",
+          "Activo",
+          "No",
+          "CAJA POR 10 TABLETAS EN BLÍSTER DE PVC/PVDC/ALUMINIO",
+          null
+        ],
+        [
+          "5",
+          "20",
+          "Activo",
+          "No",
+          "CAJA POR 20 TABLETAS EN BLÍSTER DE PVC/ALUMINIO",
+          null
+        ],
+        [
+          "3",
+          "14",
+          "Inactivo",
+          "No",
+          "SEGURO SOCIAL: CAJA X 14 TABLETAS EN BLISTER PVC/PVDC/ ALUMINIO.",
+          null
+        ],
+        [
+          "1",
+          "14",
+          "Inactivo",
+          "No",
+          "CAJA X 14 TABLETAS DE LIBERACION PROLONGADA EN BLISTER PVC/PVDC/ ALUMINIO.",
+          null
+        ],
+        [
+          "13",
+          "30",
+          "Activo",
+          "No",
+          "CAJA POR 30 TABLETAS EN BLÍSTER DE PVC/PVDC/ALUMINIO",
+          null
+        ],
+        [
+          "15",
+          "10",
+          "Activo",
+          "Si",
+          "MUESTRA MEDICA: CAJA POR 10 TABLETAS EN BLÍSTER DE PVC/PVDC/ALUMINIO.",
+          null
+        ],
+        [
+          "10",
+          "10",
+          "Activo",
+          "Si",
+          "MUESTRA MEDICA: CAJA POR 10 TABLETAS EN BLÍSTER DE PVC/ALUMINIO",
+          null
+        ],
+        [
+          "7",
+          "4",
+          "Activo",
+          "Si",
+          "MUESTRA MEDICA: CAJA POR 4 TABLETAS EN BLÍSTER DE PVC/ALUMINIO",
+          null
+        ]
+      ]
+    },
+    {
+      "expediente": "200541",
+      "producto": "BETALOC ZOK® TABLETAS 50 MG",
+      "titular": "ASTRAZENECA COLOMBIA S.A.S.",
+      "registrosanitario": "INVIMA 2022M-006135-R3",
+      "fechaexpedicion": "01/22/1994",
+      "fechavencimiento": null,
+      "estadoregistro": "Vigente",
+      "modalidad": "IMPORTAR Y VENDER",
+      "principioactivo": "METOPROLOL SUCCINATO EQUIVALENTE A METOPROLOL TARTRATO",
+      "cantidad": "50",
+      "unidadmedida": "mg",
+      "viaadministracion": "ORAL",
+      "formafarmaceutica": "TABLETA DE LIBERACION PROLONGADA",
+      "unidadreferencia": "TABLETA DE LIBERACION PROLONGADA.",
+      "estado_listado_octubre": "vigente",
+      "registro_coincide": true,
+      "stock_confirmado": false,
+      "inserto_colombia_final_verificado": false,
+      "pauta_aprobada": false,
+      "solo_contraste": false,
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=31",
+      "dosis_rotulada_equivalente_tartrato_mg": "50",
+      "advertencia": "Equivalente nominal de tartrato, no mg de succinato real ni formulación inmediata. No inferir divisibilidad.",
+      "cum": [
+        [
+          "9",
+          "10",
+          "Activo",
+          "No",
+          "CAJA POR 10 TABLETAS BLISTER PVC/ALUMINIO",
+          null
+        ],
+        [
+          "18",
+          "14",
+          "Activo",
+          "Si",
+          "MUESTRA MEDICA CAJA POR 14 TABLETAS BLISTER PVC/ALUMINIO",
+          null
+        ],
+        [
+          "13",
+          "14",
+          "Activo",
+          "No",
+          "CAJA POR BLISTER PVC/ALUMINIO POR 14SIN DATOTABLETAS",
+          null
+        ],
+        [
+          "21",
+          "4",
+          "Activo",
+          "Si",
+          "MUESTRA MÉDICA CAJA POR 4 TABLETAS BLISTER PVC/PVDC/ALUMINIO",
+          null
+        ],
+        [
+          "19",
+          "28",
+          "Activo",
+          "Si",
+          "MUESTRA MEDICA CAJA POR 28 TABLETAS BLISTER PVC/ALUMINIO",
+          null
+        ],
+        [
+          "2",
+          "28",
+          "Activo",
+          "No",
+          "CAJA POR BLISTER PVC/PVCD Y ALUMINIO POR 28 TABLETAS",
+          null
+        ],
+        [
+          "17",
+          "30",
+          "Activo",
+          "No",
+          "CAJA POR BLISTER PVC/PVCD Y ALUMINIO POR 30 TABLETAS",
+          null
+        ],
+        [
+          "3",
+          "14",
+          "Activo",
+          "Si",
+          "MUESTRA MÉDICA: CAJA POR BLISTER PVC/PVCD Y ALUMINIO POR 14SIN DATOTABLETAS",
+          null
+        ],
+        [
+          "14",
+          "28",
+          "Activo",
+          "No",
+          "CAJA POR BLISTER PVC/ALUMINIO POR 28 TABLETAS",
+          null
+        ],
+        [
+          "20",
+          "30",
+          "Inactivo",
+          "Si",
+          "MUESTRA MEDICA CAJA POR 30 TABLETAS BLISTER PVC/ALUMINIO",
+          null
+        ],
+        [
+          "6",
+          "28",
+          "Inactivo",
+          "No",
+          "USO INSTITUCIONAL: CAJA POR BLISTER PVC/PVCD Y ALUMINIO POR 28SIN DATOTABLETAS",
+          null
+        ],
+        [
+          "4",
+          "28",
+          "Activo",
+          "Si",
+          "MUESTRA MEDICA: CAJA POR BLISTER PVC/PVCD Y ALUMINIO POR 28 TABLETAS",
+          null
+        ],
+        [
+          "7",
+          "100",
+          "Inactivo",
+          "No",
+          "CAJA CON FRASCO DE VIDRIO AMBAR X 100 TABLETAS.",
+          null
+        ],
+        [
+          "15",
+          "10",
+          "Activo",
+          "No",
+          "CAJA POR BLISTER PVC/PVCD Y ALUMINIO POR 10SIN DATOTABLETAS",
+          null
+        ],
+        [
+          "1",
+          "14",
+          "Activo",
+          "No",
+          "CAJA POR BLISTER PVC/PVCD Y ALUMINIO POR 14SIN DATOTABLETAS",
+          null
+        ],
+        [
+          "16",
+          "20",
+          "Activo",
+          "No",
+          "CAJA POR BLISTER PVC/PVCD Y ALUMINIO POR 20 TABLETAS",
+          null
+        ],
+        [
+          "5",
+          "14",
+          "Inactivo",
+          "No",
+          "USO INSTITUCIONAL: CAJA POR BLISTER PVC/PVCD Y ALUMINIO POR 14SIN DATOTABLETAS",
+          null
+        ],
+        [
+          "12",
+          "30",
+          "Activo",
+          "Si",
+          "MUESTRA MEDICA: CAJASIN DATOPOR 30 TABLETAS BLISTER PVC / ALUMINIO.",
+          null
+        ],
+        [
+          "22",
+          "30",
+          "Activo",
+          "Si",
+          "MUESTRA MÉDICA CAJA POR 30 TABLETAS BLISTER PVC/PVDC/ALUMINIO",
+          null
+        ],
+        [
+          "8",
+          "4",
+          "Activo",
+          "Si",
+          "MUESTRA MEDICA CAJA POR 4 TABLETAS BLISTER PVC/ALUMINIO",
+          null
+        ],
+        [
+          "23",
+          "10",
+          "Inactivo",
+          "Si",
+          "MUESTRA MÉDICA: CAJA POR 10SIN DATOTABLETAS EN BLÍSTER PVC/ALUMINIO",
+          null
+        ],
+        [
+          "11",
+          "30",
+          "Activo",
+          "No",
+          "CAJA POR 30 TABLETAS BLISTER PVC/ALUMINIO",
+          null
+        ],
+        [
+          "10",
+          "20",
+          "Activo",
+          "No",
+          "CAJA POR 20 TABLETAS BLISTER PVC/ALUMINIO",
+          null
+        ]
+      ]
+    },
+    {
+      "expediente": "20263636",
+      "producto": "METOPROLOL SUCCINATO EQUIVALENTE A METOPROLOL100 MG",
+      "titular": "LABORATORIOS MK S.A.S.",
+      "registrosanitario": "INVIMA 2025M-0021834",
+      "fechaexpedicion": "03/31/2025",
+      "fechavencimiento": "04/15/2030",
+      "estadoregistro": "Vigente",
+      "modalidad": "FABRICAR Y VENDER",
+      "principioactivo": "METOPROLOL SUCCINATO 95.3287 MG EQUIVALENTE A METOPROLOL TARTRATO",
+      "cantidad": "100",
+      "unidadmedida": "mg",
+      "viaadministracion": "ORAL",
+      "formafarmaceutica": "TABLETA DE LIBERACIÓN MODIFICADA",
+      "unidadreferencia": "TABLETA DE LIBERACION PROLONGADA",
+      "estado_listado_octubre": "vigente",
+      "registro_coincide": true,
+      "stock_confirmado": false,
+      "inserto_colombia_final_verificado": false,
+      "pauta_aprobada": false,
+      "solo_contraste": false,
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=380",
+      "dosis_rotulada_equivalente_tartrato_mg": "100",
+      "advertencia": "Equivalente nominal de tartrato, no mg de succinato real ni formulación inmediata. No inferir divisibilidad.",
+      "fuente_bioequivalencia": "https://www.invima.gov.co/biblioteca/download/144190#page=20",
+      "cum": [
+        [
+          "4",
+          "300",
+          "Activo",
+          "No",
+          "CAJA PLEGADIZA POR 300 TABLETAS DE LIBERACIÓN PROLONGADA EN BLÍSTER PVC/PVDC INCOLORO/ALUMINIO. X 10 TABLETAS CADA UNO",
+          null
+        ],
+        [
+          "5",
+          "10",
+          "Activo",
+          "Si",
+          "M. MEDICA CAJA PLEGADIZA POR 10 TABLETAS DE LIBERACIÓN PROLONGADA EN BLÍSTER PVC/PVDC INCOLORO/ALUMINIO. X 10 TABLETAS CADA UNO",
+          null
+        ],
+        [
+          "3",
+          "30",
+          "Activo",
+          "No",
+          "CAJA PLEGADIZA POR 30 TABLETAS DE LIBERACIÓN PROLONGADA EN BLÍSTER PVC/PVDC INCOLORO/ALUMINIO. X 10 TABLETAS CADA UNO",
+          null
+        ],
+        [
+          "2",
+          "20",
+          "Activo",
+          "No",
+          "CAJA PLEGADIZA POR 20 TABLETAS DE LIBERACIÓN PROLONGADA EN BLÍSTER PVC/PVDC INCOLORO/ALUMINIO. X 10 TABLETAS CADA UNO",
+          null
+        ],
+        [
+          "6",
+          "30",
+          "Activo",
+          "Si",
+          "M. MEDICA CAJA PLEGADIZA POR 30 TABLETAS DE LIBERACIÓN PROLONGADA EN BLÍSTER PVC/PVDC INCOLORO/ALUMINIO. X 10 TABLETAS CADA UNO",
+          null
+        ],
+        [
+          "1",
+          "10",
+          "Activo",
+          "No",
+          "CAJA PLEGADIZA POR 10 TABLETAS DE LIBERACIÓN PROLONGADA EN BLÍSTER PVC/PVDC INCOLORO/ALUMINIO",
+          null
+        ]
+      ]
+    },
+    {
+      "expediente": "20263856",
+      "producto": "METOPROLOL SUCCINATO EQUIVALENTE A 50 MG DE METOPROLOL TARTRATO",
+      "titular": "LABORATORIOS MK S.A.S.",
+      "registrosanitario": "INVIMA 2025M-0021828",
+      "fechaexpedicion": "03/27/2025",
+      "fechavencimiento": "04/11/2030",
+      "estadoregistro": "Vigente",
+      "modalidad": "FABRICAR Y VENDER",
+      "principioactivo": "METOPROLOL SUCCINATO 44.6644 MG EQUIVALENTE A METOPROLOL TARTRATO",
+      "cantidad": "50",
+      "unidadmedida": "mg",
+      "viaadministracion": "ORAL",
+      "formafarmaceutica": "TABLETA DE LIBERACION PROLONGADA",
+      "unidadreferencia": "TABLETA DE LIBERACIÓN PROLONGADA",
+      "estado_listado_octubre": "vigente",
+      "registro_coincide": true,
+      "stock_confirmado": false,
+      "inserto_colombia_final_verificado": false,
+      "pauta_aprobada": false,
+      "solo_contraste": false,
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=381",
+      "dosis_rotulada_equivalente_tartrato_mg": "50",
+      "advertencia": "Equivalente nominal de tartrato, no mg de succinato real ni formulación inmediata. No inferir divisibilidad.",
+      "fuente_bioequivalencia": "https://www.invima.gov.co/biblioteca/download/144190#page=20",
+      "cum": [
+        [
+          "4",
+          "300",
+          "Activo",
+          "No",
+          "CAJA PLEGADIZA POR 300 TABLETAS DE LIBERACIÓN PROLONGADA EN BLÍSTER PVC/PVDC TRANSPARENTE - ALUMINIO POR 10 TABLETAS C/U.",
+          null
+        ],
+        [
+          "2",
+          "20",
+          "Activo",
+          "No",
+          "CAJA PLEGADIZA POR 20 TABLETAS DE LIBERACIÓN PROLONGADA EN BLÍSTER PVC/PVDC TRANSPARENTE - ALUMINIO POR 10 TABLETAS C/U.",
+          null
+        ],
+        [
+          "1",
+          "10",
+          "Activo",
+          "No",
+          "CAJA PLEGADIZA POR 10 TABLETAS DE LIBERACIÓN PROLONGADA EN BLÍSTER PVC/PVDC TRANSPARENTE - ALUMINIO POR 10 TABLETAS.",
+          null
+        ],
+        [
+          "3",
+          "30",
+          "Activo",
+          "No",
+          "CAJA PLEGADIZA POR 30 TABLETAS DE LIBERACIÓN PROLONGADA EN BLÍSTER PVC/PVDC TRANSPARENTE - ALUMINIO POR 10 TABLETAS C/U.",
+          null
+        ],
+        [
+          "5",
+          "10",
+          "Activo",
+          "Si",
+          "MUESTRA MÉDICA: CAJA PLEGADIZA POR 10 TABLETAS DE LIBERACIÓN PROLONGADA EN BLÍSTER PVC/PVDC TRANSPARENTE - ALUMINIO POR 10 TABLETAS.",
+          null
+        ],
+        [
+          "6",
+          "30",
+          "Activo",
+          "Si",
+          "MUESTRA MÉDICA: CAJA PLEGADIZA POR 30 TABLETAS DE LIBERACIÓN PROLONGADA EN BLÍSTER PVC/PVDC TRANSPARENTE - ALUMINIO POR 10 TABLETAS C/U.",
+          null
+        ]
+      ]
+    },
+    {
+      "expediente": "33788",
+      "producto": "BETALOC ZOK® 100 MG TABLETAS",
+      "titular": "ASTRAZENECA COLOMBIA S.A.S",
+      "registrosanitario": "INVIMA 2021M-010775 - R3",
+      "fechaexpedicion": "03/21/1999",
+      "fechavencimiento": null,
+      "estadoregistro": "Vigente",
+      "modalidad": "IMPORTAR Y VENDER",
+      "principioactivo": "METOPROLOL SUCCINATO EQUIVALENTE A METOPROLOL TARTRATO",
+      "cantidad": "100",
+      "unidadmedida": "mg",
+      "viaadministracion": "ORAL",
+      "formafarmaceutica": "TABLETA DE LIBERACION PROLONGADA",
+      "unidadreferencia": "TABLETA DE LIBERACIÓN PROLONGADA",
+      "estado_listado_octubre": "vigente",
+      "registro_coincide": true,
+      "stock_confirmado": false,
+      "inserto_colombia_final_verificado": false,
+      "pauta_aprobada": false,
+      "solo_contraste": false,
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/146366#page=11",
+      "dosis_rotulada_equivalente_tartrato_mg": "100",
+      "advertencia": "Equivalente nominal de tartrato, no mg de succinato real ni formulación inmediata. No inferir divisibilidad.",
+      "cum": [
+        [
+          "7",
+          "20",
+          "Activo",
+          "No",
+          "CAJA DE CARTÓN POR 20 TABLETAS DE LIBERACIÓN PROLONGADA EN BLÍSTER DE PVC/ALUMINIO",
+          null
+        ],
+        [
+          "1",
+          "14",
+          "Activo",
+          "No",
+          "CAJA DE CARTÓN POR 14 TABLETAS DE LIBERACION PROLONGADA EN BLÍSTER DE PVC/ALUMINIO",
+          null
+        ],
+        [
+          "5",
+          "4",
+          "Activo",
+          "Si",
+          "MUESTRA MÉDICA:SIN DATOCAJA DE CARTÓN POR 4 TABLETAS DE LIBERACION PROLONGADA EN BLÍSTER DE PVC/ALUMINIO",
+          null
+        ],
+        [
+          "2",
+          "28",
+          "Activo",
+          "No",
+          "CAJA DE CARTÓN POR 28 TABLETAS DE LIBERACION PROLONGADA EN BLÍSTER DE PVC/ALUMINIO",
+          null
+        ],
+        [
+          "3",
+          "10",
+          "Activo",
+          "No",
+          "CAJA DE CARTÓN POR 10 TABLETAS DE LIBERACION PROLONGADA EN BLÍSTER DE PVC/ALUMINIO",
+          null
+        ],
+        [
+          "4",
+          "30",
+          "Activo",
+          "No",
+          "CAJA DE CARTÓN POR 30 TABLETAS DE LIBERACION PROLONGADA EN BLÍSTER DE PVC/ALUMINIO",
+          null
+        ],
+        [
+          "8",
+          "10",
+          "Activo",
+          "Si",
+          "MUESTRA MÉDICA:SIN DATOCAJA DE CARTÓN POR 10 TABLETAS DE LIBERACION PROLONGADA EN BLÍSTER DE PVC/ALUMINIO",
+          null
+        ],
+        [
+          "6",
+          "14",
+          "Activo",
+          "Si",
+          "MUESTRA MÉDICA:SIN DATOCAJA DE CARTÓN POR 14 TABLETAS DE LIBERACION PROLONGADA EN BLÍSTER DE PVC/ALUMINIO",
+          null
+        ]
+      ]
+    }
+  ],
+  "expedientes_adicionales_sin_cum": [
+    {
+      "expediente": "20056444",
+      "producto": "CARPROL L.S. 25/50/100 mg (histórico)",
+      "estado": "acta_2013_sin_coincidencia_en_listas_consultadas",
+      "fuente_registro": "https://www.invima.gov.co/biblioteca/download/124313#page=2",
+      "cum_hallados": 0,
+      "stock_confirmado": false,
+      "inserto_colombia_final_verificado": false,
+      "pauta_aprobada": false
+    }
+  ]
+}
