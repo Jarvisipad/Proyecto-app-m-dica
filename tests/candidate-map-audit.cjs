@@ -15,7 +15,8 @@ const matrices = [
   {name:'neumonia-comunidad-candidato-integrado-v1',entry:'NC01',expected:24,header:'| ID | Evaluación/acción propuesta | Decisión |'},
   {name:'cistitis-no-complicada-candidato-integrado-v1',entry:'CI01',expected:23,header:'| ID | Evaluación/acción propuesta | Decisión |'},
   {name:'pielonefritis-candidato-integrado-v1',entry:'PI01',expected:24,header:'| ID | Evaluación/acción propuesta | Decisión |'},
-  {name:'trastornos-hipertensivos-embarazo-candidato-integrado-v1',entry:'OB01',expected:25,header:'| ID | Evaluación/acción propuesta | Decisión |'}
+  {name:'trastornos-hipertensivos-embarazo-candidato-integrado-v1',entry:'OB01',expected:25,header:'| ID | Evaluación/acción propuesta | Decisión |'},
+  {name:'hemorragia-posparto-candidato-integrado-v1',entry:'HP01',expected:26,header:'| ID | Evaluación/acción propuesta | Decisión |'}
 ];
 function graphFromTable(doc, header) {
   const lines = doc.split(/\r?\n/);
@@ -115,7 +116,7 @@ for(const conf of matrices){
 const hic=read('hemorragia-intracerebral-candidato-20261227');
 total+=auditMermaid(hic);
 console.log('hemorragia intracerebral: 17/17 IDs explícitos alcanzables');
-assert.equal(total,221);
+assert.equal(total,247);
 // Casos negativos: referencias inválidas, duplicado, rango invertido, huérfano,
 // contrato eliminado, cruce a alta, y destino Mermaid no declarado.
 const as=read(matrices[0].name), cfg=matrices[0];
@@ -143,4 +144,8 @@ const ob=read(matrices[8].name), ocfg=matrices[8];
 reject(()=>auditTable(ob.replace('OB02. |','OB99. |'),ocfg));
 reject(()=>auditTable(ob.replace('| OB25 |','| OB24 |'),ocfg));
 reject(()=>auditTable(ob.replaceAll('OB25 si puerperio','Fin si puerperio').replace('OB25 después','Fin después'),ocfg));
-console.log('19 mutaciones negativas rechazadas; 221 nodos documentales, 10 matrices/diagramas, no prueba clínica ni navegador.');
+const hpp=read(matrices[9].name), hcfg=matrices[9];
+reject(()=>auditTable(hpp.replace('HP02. |','HP99. |'),hcfg));
+reject(()=>auditTable(hpp.replace('| HP26 |','| HP25 |'),hcfg));
+reject(()=>auditTable(hpp.replace('HP26 si disposición individual segura.','Fin si disposición individual segura.').replace('HP26 si disposición individual segura.','Fin si disposición individual segura.'),hcfg));
+console.log('22 mutaciones negativas rechazadas; 247 nodos documentales, 11 matrices/diagramas, no prueba clínica ni navegador.');
