@@ -1,0 +1,126 @@
+'use strict';
+// Auditoría estructural de borradores: no interpreta ni ejecuta decisiones clínicas.
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const path = require('node:path');
+const root = path.resolve(__dirname, '..');
+const read = name => fs.readFileSync(path.join(root, 'docs/revision-clinica', name + '.md'), 'utf8');
+
+const matrices = [
+  {name:'crisis-asmatica-candidato-integrado-v1', entry:'AS01', expected:20, header:'| ID | Evaluación o acción propuesta | Siguiente decisión |', shared:['AS20']},
+  {name:'epoc-exacerbacion-candidato-integrado-v1', entry:'EO01', expected:22, header:'| ID | Evaluación/acción propuesta | Decisión |'},
+  {name:'crisis-hiperglucemicas-candidato-integrado-v1',entry:'C01',expected:22,header:'| Nodo | Acción o decisión candidata | Destinos |'},
+  {name:'sangrado-digestivo-alto-candidato-integrado-v2',entry:'N01',expected:20,header:'| Nodo | Pregunta o acción para revisión | Salidas |'},
+  {name:'sepsis-y-choque-septico-candidato-integrado-v2',entry:'A0',expected:24,header:'| Nodo | Acción o pregunta candidata | Transición |'}
+];
+function graphFromTable(doc, header) {
+  const lines = doc.split(/\r?\n/);
+  const starts = lines.flatMap((line,i)=>line.trim()===header?[i]:[]);
+  assert.equal(starts.length,1,'tabla de nodos ausente o ambigua: '+header);
+  const rows = new Map();
+  for (let i=starts[0]+2; i<lines.length && lines[i].startsWith('|'); i++) {
+    const cols=lines[i].split('|').slice(1,-1).map(x=>x.trim());
+    assert.equal(cols.length,3,'fila con columnas inesperadas');
+    assert.match(cols[0],/^[A-Z]{1,2}\d{1,2}$/);
+    assert(!rows.has(cols[0]),'ID duplicado: '+cols[0]);
+    assert(cols[1] && cols[2],'nodo o salida sin texto: '+cols[0]);
+    rows.set(cols[0],{action:cols[1],next:cols[2]});
+  }
+  return rows;
+}
+function explicitRefs(next) {
+  // Estos rangos son únicamente posibles referencias, nunca transiciones incondicionales.
+  const expanded=next.replace(/\b([A-Z]{1,2})(\d{1,2})[–—-](?:\1)?(\d{1,2})\b/g,(_,prefix,a,b)=>{
+    assert(Number(a)<=Number(b) && Number(b)-Number(a)<=100,'rango invertido o excesivo');
+    return Array.from({length:Number(b)-Number(a)+1},(_,i)=>prefix+String(Number(a)+i).padStart(a.length,'0')).join(' ');
+  });
+  return [...new Set(expanded.match(/\b[A-Z]{1,2}\d{1,2}\b/g)||[])];
+}
+function reachability(edges,entry) {
+  assert(edges.has(entry),'entrada desconocida');
+  for (const [id,targets] of edges) for(const target of targets) assert(edges.has(target),id+' apunta a '+target+' inexistente');
+  const visited=new Set(), pending=[entry];
+  while(pending.length){
+    const id=pending.pop();
+    if(visited.has(id))continue;
+    visited.add(id);
+    pending.push(...edges.get(id));
+  }
+  return [...edges.keys()].filter(x=>!visited.has(x));
+}
+function auditTable(doc,conf){
+  const rows=graphFromTable(doc,conf.header);
+  assert.equal(rows.size,conf.expected,'número de nodos cambió: revisar explícitamente');
+  const edges=new Map([...rows].map(([id,row])=>[id,explicitRefs(row.next)]));
+  const orphan=reachability(edges,conf.entry);
+  assert.deepEqual(orphan.sort(),(conf.shared||[]).slice().sort(),'nodos sin acceso explícito no declarados; no inventar aristas');
+  return {rows,edges,orphan};
+}
+function asthmaContract(doc,result){
+  // Contrato documental de una lista transversal; no es un motor de decisión.
+  const markers=[
+    ['Lista transversal','AS20'],
+    ['Contextos documentados de remisión','AS04, AS08, AS11, AS15, AS16'],
+    ['Continuidad sin remisión activada','AS17, AS18, AS19']
+  ];
+  for (const [label,values] of markers){
+    const m=doc.split(/\r?\n/).filter(l=>l.startsWith('- '+label+': '));
+    assert.deepEqual(m,['- '+label+': '+values+'.'],'contrato ausente o distinto: '+label);
+    for(const id of explicitRefs(values)) assert(result.rows.has(id),'ID ajeno a esta matriz: '+id);
+  }
+  assert(result.rows.get('AS20').action.startsWith('Remisión:'),'AS20 no conserva la lista esperada');
+  assert(result.orphan.includes('AS20'));
+  const context=['AS04','AS08','AS11','AS15','AS16'];
+  const continuation=['AS17','AS18','AS19'];
+  assert(context.every(id=>!continuation.includes(id)));
+  assert(context.every(id=>/traslado|remisi[oó]n|recepci[oó]n/i.test(result.rows.get(id).action+' '+result.rows.get(id).next)));
+  assert(continuation.every(id=>!result.edges.get(id).includes('AS20')));
+  assert(doc.includes('cuando la remisión ya esté activada'));
+  assert(doc.includes('no activan la lista por sí solos'));
+}
+function auditMermaid(doc) {
+  const m=[...doc.matchAll(/```mermaid\s*\n([\s\S]*?)\n```/g)];
+  assert.equal(m.length,1,'diagrama HIC ausente o múltiple');
+  const lines=m[0][1].trim().split(/\r?\n/);
+  assert.equal(lines.shift().trim(),'flowchart TD');
+  const declared=new Set(), links=[];
+  // El subconjunto usado aquí es letra única, etiqueta opcional y una arista por línea.
+  // Un cambio de sintaxis exige ampliar conscientemente el parser.
+  for(const raw of lines){
+    const x=raw.trim().match(/^([A-Z])(?:\["[^"]*"\]|\{"[^"]*"\})?\s*-->\s*(?:\|[^|]*\|\s*)?([A-Z])(?:\["[^"]*"\]|\{"[^"]*"\})?$/);
+    assert(x,'sintaxis del diagrama no reconocida: '+raw);
+    for(const label of raw.matchAll(/\b([A-Z])(?:\["[^"]*"\]|\{"[^"]*"\})/g)){
+      assert(!declared.has(label[1]),'ID declarado dos veces: '+label[1]);
+      declared.add(label[1]);
+    }
+    links.push([x[1],x[2]]);
+  }
+  const edges=new Map([...declared].map(id=>[id,[]]));
+  for(const [a,b] of links){assert(edges.has(a),'origen no declarado: '+a);edges.get(a).push(b);}
+  assert.equal(edges.size,17);
+  assert.deepEqual(reachability(edges,'A'),[]);
+  return edges.size;
+}
+let total=0;
+for(const conf of matrices){
+  const doc=read(conf.name), r=auditTable(doc,conf);
+  if(conf.shared)asthmaContract(doc,r);
+  total+=r.rows.size;
+  console.log(conf.name+': '+(r.rows.size-r.orphan.length)+'/'+r.rows.size+' alcanzables por referencias; listas transversales '+(r.orphan.join(', ')||'ninguna'));
+}
+const hic=read('hemorragia-intracerebral-candidato-20261227');
+total+=auditMermaid(hic);
+console.log('hemorragia intracerebral: 17/17 IDs explícitos alcanzables');
+assert.equal(total,125);
+// Casos negativos: referencias inválidas, duplicado, rango invertido, huérfano,
+// contrato eliminado, cruce a alta, y destino Mermaid no declarado.
+const as=read(matrices[0].name), cfg=matrices[0];
+function reject(fn){assert.throws(fn,assert.AssertionError);}
+reject(()=>auditTable(as.replace('AS02–03 en paralelo','AS99 en paralelo'),cfg));
+reject(()=>auditTable(as.replace('| AS03 |','| AS02 |'),cfg));
+reject(()=>auditTable(as.replace('AS02–03 en paralelo','AS03–02 en paralelo'),cfg));
+reject(()=>auditTable(as.replace('AS18 o AS16.','AS16.'),cfg));
+reject(()=>asthmaContract(as.replace('- Lista transversal: AS20.',''),auditTable(as,cfg)));
+reject(()=>asthmaContract(as.replace('AS18 o AS16.','AS18 o AS16 o AS20.'),auditTable(as.replace('AS18 o AS16.','AS18 o AS16 o AS20.'),cfg)));
+reject(()=>auditMermaid(hic.replace('F --> Q','F --> Z')));
+console.log('7 mutaciones negativas rechazadas; 125 nodos documentales, 6 matrices/diagramas, no prueba clínica ni navegador.');

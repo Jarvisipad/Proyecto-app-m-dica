@@ -81,3 +81,13 @@ Véase [bronchodilatadores inhalados Colombia](crisis-broncodilatadores-20261227
 ## Reconciliación corticoide oral (27-12-2026, 20:15 Colombia)
 
 ASMA06: véanse [prednisona/prednisolona oral](crisis-corticoides-orales-20261227.md) y [registro documental](vademecum-productos-prednisona-prednisolona-oral.json). Once hallazgos GC01–11, 13 expedientes/94 CUM nacionales (72 nominalmente activos, 21 muestras), prednisona recuperada solo 50 mg, prednisolona 5 mg/soluciones 1 y 3 mg/mL; Prednimax 20 mg únicamente exportación. No partir 50 mg a 40 mg sin evidencia ni confundir concentraciones. Acta21/2016 pp77–80 recomienda retirada gradual y contiene contraindicaciones/precauciones superpuestas; ESE/Endocrine Society R2.1 distingue curso corto aislado de uso previo prolongado; conciliar inserto vigente, riesgos metabólicos, exposición a Strongyloides, función hepatorrenal y uso crónico antes de habilitar. No se cambia pauta actual ni se declara validación.
+
+## Contrato de integración del mapa (27-12-2026, 21:15 Colombia; borrador)
+
+AS20 es una **lista transversal de entrega**, no un paso clínico secuencial que deba completarse antes de estabilizar o remitir. El mapa original ya describe remisión en AS04, AS08, AS11 y AS15, y AS16 contempla remisión cuando la capacidad no permite observación. No se cambia ninguna de esas condiciones. La propuesta de interfaz es mostrar AS20 cuando la remisión ya esté activada, mantenerla visible durante espera/transporte y cerrar su registro al documentar la recepción; nunca usar que falten casillas para bloquear asistencia o traslado. AS17–AS19 (alta y seguimiento) no activan la lista por sí solos. Si desde AS16 se decide observar o desde otro nodo no se ha activado remisión, no mostrarla como obligación. No extender esto a una referencia ambulatoria genérica de AS19.
+
+- Lista transversal: AS20.
+- Contextos documentados de remisión: AS04, AS08, AS11, AS15, AS16.
+- Continuidad sin remisión activada: AS17, AS18, AS19.
+
+Esto explica que AS20 no tenga arista entrante en la tabla; se debe comprobar como lista compartida y no reparar añadiendo aristas clínicas incondicionales. Antes de integrar, validar con Emiro la presentación y el vínculo al estado de remisión; las pruebas del documento no prueban todavía el comportamiento del navegador, la ruta asistencial o la recepción efectiva. No se modificó el simulador ni se habilitó pauta.
