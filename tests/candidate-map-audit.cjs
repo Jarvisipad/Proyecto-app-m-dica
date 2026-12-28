@@ -17,7 +17,8 @@ const matrices = [
   {name:'pielonefritis-candidato-integrado-v1',entry:'PI01',expected:24,header:'| ID | Evaluación/acción propuesta | Decisión |'},
   {name:'trastornos-hipertensivos-embarazo-candidato-integrado-v1',entry:'OB01',expected:25,header:'| ID | Evaluación/acción propuesta | Decisión |'},
   {name:'hemorragia-posparto-candidato-integrado-v1',entry:'HP01',expected:26,header:'| ID | Evaluación/acción propuesta | Decisión |'},
-  {name:'convulsiones-candidato-integrado-v1',entry:'EP01',expected:26,header:'| ID | Evaluación/acción propuesta | Decisión |'}
+  {name:'convulsiones-candidato-integrado-v1',entry:'EP01',expected:26,header:'| ID | Evaluación/acción propuesta | Decisión |'},
+  {name:'dolor-toracico-sca-candidato-integrado-v1',entry:'SC01',expected:27,header:'| ID | Evaluación/acción propuesta | Decisión |'}
 ];
 function graphFromTable(doc, header) {
   const lines = doc.split(/\r?\n/);
@@ -117,7 +118,7 @@ for(const conf of matrices){
 const hic=read('hemorragia-intracerebral-candidato-20261227');
 total+=auditMermaid(hic);
 console.log('hemorragia intracerebral: 17/17 IDs explícitos alcanzables');
-assert.equal(total,273);
+assert.equal(total,300);
 // Casos negativos: referencias inválidas, duplicado, rango invertido, huérfano,
 // contrato eliminado, cruce a alta, y destino Mermaid no declarado.
 const as=read(matrices[0].name), cfg=matrices[0];
@@ -153,4 +154,8 @@ const ep=read(matrices[10].name), ecfg=matrices[10];
 reject(()=>auditTable(ep.replace('EP02. |','EP99. |'),ecfg));
 reject(()=>auditTable(ep.replace('| EP26 |','| EP25 |'),ecfg));
 reject(()=>auditTable(ep.replaceAll('EP26 una vez','Fin una vez').replace('EP26 en nivel receptor','Fin en nivel receptor'),ecfg));
-console.log('25 mutaciones negativas rechazadas; 273 nodos documentales, 12 matrices/diagramas, no prueba clínica ni navegador.');
+const sc=read(matrices[11].name), scfg=matrices[11];
+reject(()=>auditTable(sc.replace('SC02 y SC04 en paralelo.','SC99 y SC04 en paralelo.'),scfg));
+reject(()=>auditTable(sc.replace('| SC27 |','| SC26 |'),scfg));
+reject(()=>auditTable(sc.replace('SC27. |','Fin. |'),scfg));
+console.log('28 mutaciones negativas rechazadas; 300 nodos documentales, 13 matrices/diagramas, no prueba clínica ni navegador.');
