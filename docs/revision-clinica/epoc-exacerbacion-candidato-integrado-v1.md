@@ -79,3 +79,7 @@ No metilxantinas IV (GOLD p.114, riesgo y ausencia de beneficio). No regimen de 
 | EPOC14 | Vademécum incompleto. | Revisión INVIMA pendiente de corticoides, antibióticos, HFNT/VMNI según IPS, tromboprofilaxis por riesgo. No cerrado ni aprobado. |
 
 Pruebas: auditoría sintética del índice existente, ejercicio de límites de la fuente (no clasificador médico), 22 nodos y 14 hallazgos; pruebas de regresión asma/ACV. No prueba de paciente, navegador, equipos, stock, ni eficacia. No cambio a index.html ni sw.js, no publicación. Próximo paso: reconciliación oral prednisona/prednisolona y antibióticos según IPS, posteriormente resolver divergencias con Emiro.
+
+## Reconciliación corticoide oral (27-12-2026, 20:15 Colombia)
+
+EPOC06: véanse [prednisona/prednisolona oral](crisis-corticoides-orales-20261227.md) y [registro documental](vademecum-productos-prednisona-prednisolona-oral.json). Once hallazgos GC01–11, 13 expedientes/94 CUM nacionales (72 nominalmente activos, 21 muestras), prednisona recuperada solo 50 mg, prednisolona 5 mg/soluciones 1 y 3 mg/mL; Prednimax 20 mg únicamente exportación. No partir 50 mg a 40 mg sin evidencia ni confundir concentraciones. Acta21/2016 pp77–80 recomienda retirada gradual y contiene contraindicaciones/precauciones superpuestas; ESE/Endocrine Society R2.1 distingue curso corto aislado de uso previo prolongado; conciliar inserto vigente, riesgos metabólicos, exposición a Strongyloides, función hepatorrenal y uso crónico antes de habilitar. No se cambia pauta actual ni se declara validación.
