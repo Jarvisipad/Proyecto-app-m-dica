@@ -19,7 +19,8 @@ const matrices = [
   {name:'hemorragia-posparto-candidato-integrado-v1',entry:'HP01',expected:26,header:'| ID | Evaluación/acción propuesta | Decisión |'},
   {name:'convulsiones-candidato-integrado-v1',entry:'EP01',expected:26,header:'| ID | Evaluación/acción propuesta | Decisión |'},
   {name:'dolor-toracico-sca-candidato-integrado-v1',entry:'SC01',expected:27,header:'| ID | Evaluación/acción propuesta | Decisión |'},
-  {name:'arritmias-candidato-integrado-v1',entry:'AR01',expected:26,header:'| ID | Evaluación/acción propuesta | Decisión |'}
+  {name:'arritmias-candidato-integrado-v1',entry:'AR01',expected:26,header:'| ID | Evaluación/acción propuesta | Decisión |'},
+  {name:'disnea-aguda-tep-candidato-integrado-v1',entry:'TP01',expected:26,header:'| ID | Evaluación/acción propuesta | Decisión |'}
 ];
 function graphFromTable(doc, header) {
   const lines = doc.split(/\r?\n/);
@@ -119,7 +120,7 @@ for(const conf of matrices){
 const hic=read('hemorragia-intracerebral-candidato-20261227');
 total+=auditMermaid(hic);
 console.log('hemorragia intracerebral: 17/17 IDs explícitos alcanzables');
-assert.equal(total,326);
+assert.equal(total,352);
 // Casos negativos: referencias inválidas, duplicado, rango invertido, huérfano,
 // contrato eliminado, cruce a alta, y destino Mermaid no declarado.
 const as=read(matrices[0].name), cfg=matrices[0];
@@ -163,4 +164,8 @@ const ar=read(matrices[12].name), acfg=matrices[12];
 reject(()=>auditTable(ar.replace('AR02. |','AR99. |'),acfg));
 reject(()=>auditTable(ar.replace('| AR26 |','| AR25 |'),acfg));
 reject(()=>auditTable(ar.replace('AR03 sin pulso; AR04 con pulso.','AR04 con pulso.'),acfg));
-console.log('31 mutaciones negativas rechazadas; 326 nodos documentales, 14 matrices/diagramas, no prueba clínica ni navegador.');
+const tp=read(matrices[13].name), tcfg=matrices[13];
+reject(()=>auditTable(tp.replace('TP02. |','TP99. |'),tcfg));
+reject(()=>auditTable(tp.replace('| TP26 |','| TP25 |'),tcfg));
+reject(()=>auditTable(tp.replace('TP26. |','Fin. |'),tcfg));
+console.log('34 mutaciones negativas rechazadas; 352 nodos documentales, 15 matrices/diagramas, no prueba clínica ni navegador.');
