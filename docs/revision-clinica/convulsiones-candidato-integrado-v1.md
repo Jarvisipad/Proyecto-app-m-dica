@@ -81,3 +81,7 @@
 ## Validación y límites
 
 26 nodos, 16 hallazgos candidatos. La ruta ya contiene un borrador educativo `seizure24`, no se modifica la aplicación o el algoritmo operativo. Contraste documental y pruebas sintéticas; quedan conciliación de producto/IPP, dosis máximas/dilución/velocidad compatibles, poblaciones especiales, revisión médica y capacidad real de IPS; no usar con pacientes ni publicar.
+
+### Conciliación benzodiacepinas, 28/12/2026 (complemento de EEC02–06 y EEC16)
+
+[Detalle documental BZD01–10](benzodiacepinas-estado-epileptico-20261228.md), [CUM parenterales](vademecum-productos-benzodiacepinas-parenterales.json) y [contrastes oral/oromucosal](vademecum-productos-benzodiacepinas-contraste.json). La consulta posterior al error 503 completó 430 filas deduplicadas en 110 CUM/24 expedientes, incluidos 20 expedientes/89 CUM/53 activos nominales de midazolam y diazepam parenterales, más 4 expedientes/21 CUM de contraste. No se identificó lorazepam IV. Midazolam 1 y 5 mg/mL, dos expedientes sólo IV, volumen real de ampolla y presentación oromucosal separados. Diazepam etiqueta internacional no diluir, 30 mg no se traslada a protocolo de dos dosis. La conciliación no cambia EP09–15 ni propone administración automática: faltan IPP colombiano, validación clínica, equipo/stock IPS. 
