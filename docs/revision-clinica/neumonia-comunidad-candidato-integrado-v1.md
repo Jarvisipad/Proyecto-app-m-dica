@@ -53,7 +53,7 @@ Las dosis se conservan como datos de recomendaciones, no como tabla ejecutable. 
 
 | Contexto / opción | Pauta de referencia | Salvaguarda y dato por cerrar |
 |---|---|---|
-| Ambulatorio sin riesgo resistente, amoxicilina | ACIN R11 VO 1 g c/8h; tabla 7 y HUN 500 mg–1 g c/8h. ATS/IDSA 2019 1 g c/8h sin comorbilidades. | VO sin dilución si tableta/cápsula; alergia y ajuste renal. Elegir dosis según población y presentación tras cotejo INVIMA; no prescribir suspensión por mL sin concentración. |
+| Ambulatorio sin riesgo resistente, amoxicilina | ACIN R11 VO 1 g c/8h; tabla 7 y HUN 500 mg–1 g c/8h. ATS/IDSA 2019 1 g c/8h sin comorbilidades. | [AMX01–12](amoxicilina-oral-nac-20261228.md): 500/1000 mg sólidos candidatos; Acta 07/2021 confirma intervalo, GFR 10–30 máximo 500 mg c/12h y <10 máximo 500 mg/día; 30 exacto incluido. No generar orden automática renal/diálisis. No convertir sal a base, 875 a 1000 ni líquidos por volumen del frasco; IPP/IPS pendientes. VO sólida sin dilución IV, confirmar producto y alergia. |
 | Alternativa doxiciclina | ACIN R11 VO 100 mg c/12h; tabla 7 menciona carga 200 mg; HUN tabla 6 igual. ATS/IDSA 2019 no exige carga. | [DOX01–10](doxiciclina-respiratoria-20261227.md): aclarar si carga reemplaza primera toma, no sumar; no copiar esquema EPOC. Hiclina/Etidoxina CUM no confirma oferta; 100 mg base, no sal; agua/erguido, cationes, retinoides, INR, contraindicaciones y riñón/hígado según inserto. |
 | Claritromicina ambulatoria selectiva / componente grave | ACIN R11 500 mg VO c/12h, R13 complemento grave; ATS/IDSA 2019 limita monoterapia a resistencia neumocócica local <25%. | No usar monoterapia por falta de antibiograma, QT, interacciones CYP3A4, función renal (tabla 7 ajuste <30 mL/min), hepática; no asumir equivalencia de liberación modificada o vía IV. |
 | Comorbilidad ambulatoria y continuación VO tras ampicilina/sulbactam | ATS/IDSA 2019: amox/clav 500/125 c/8h o 875/125 c/12h o 2000/125 c/12h más doxi 100 mg c/12h o macrólido. ACIN tabla 7 875/125–1000/125 c/12h para continuación VO; HUN c/8h. | [AMC01–12](amoxicilina-clavulanato-respiratorio-20261227.md): no recuperar 1000/125 ni 2000/125 tableta local; 1G suele ser 875+125; dos 500/125 no equivalen a 1000/125. CrCl 10–30 y <10 esquema 4:1 diferente, 7:1 evitar <30, frontera 30 a resolver. No usar si contraindicación por alergia o hepatotoxicidad previa. La GPC ACIN R11 no especifica elección para todas las comorbilidades: no generalizar monoterapia ni importar combinación automáticamente. |
@@ -77,14 +77,14 @@ Duración: ACIN R17.1 y HUN p.38, 5 días no grave si estabilidad; ACIN R17.2 gr
 | NAC05 | No criterios graves explícitos. | ACIN tabla5/HUN tabla5: mayor o ≥3 menores, datos completos; no confundir con CURB ni esperar puntuación. |
 | NAC06 | Profesionales rurales pueden interpretar score bajo como alta. | HUN p37 y ACIN R10: hipoxemia, apoyo, tolerancia y comorbilidades prevalecen. |
 | NAC07 | No microbiología ni PCT dirigida. | ACIN R4–9, R23; no cultivos indiscriminados ni decidir antibióticos por PCT aislada. Estudios según gravedad/riesgo y recursos. |
-| NAC08 | Ambulatorio dosis antigua sin resistencia o comorbilidades completas. | ACIN R11 vs ATS 2019 tabla3, DOX/AMC revisados; aclarar carga, formulación y alternativas con PROA. |
+| NAC08 | Ambulatorio dosis antigua sin resistencia o comorbilidades completas. | ACIN R11 vs ATS 2019 tabla3, AMX/DOX/AMC revisados; aclarar carga, formulación y alternativas con PROA. |
 | NAC09 | Tratamiento hospital no grave ausente. | ACIN R12 monoterapia vs ATS/IDSA 2019 combinación, HUN manejo institucional; decidir política local con evidencias y fichas. |
 | NAC10 | NAC grave y resistencia sin rama. | ACIN R13–15, cultivos/desescalamiento, soporte; no ampliar por mera hospitalización previa ni sumar anaerobicida salvo complicación. |
 | NAC11 | Virus positivo no especificado. | ACIN R20–21 vs ATS P2 y discrepancia IDSA; influenza antiviral, COVID separado; decisión clínica no binaria. |
 | NAC12 | Sin duración verificada. | ACIN cinco días estables vs ATS mínimo tres seleccionados no graves; grave individualizar y ≥5 según ATS. Revisar tolerancia, estabilidad y barreras. |
 | NAC13 | Sin indicación/contraindicaciones de corticoides diferenciada. | ACIN R18 vs ATS P4: grave selecta no influenza, no grave en contra. Conciliar producto/dosis y control glucemia. |
 | NAC14 | Sin precisión de vigilancia ni cambio de vía. | ACIN R16 p204 y R22–23; revisión IV 48 h, estabilidad, signos retorno y disposición clínica. |
-| NAC15 | Sin ficha integral medicación NAC. | Confirmar amoxicilina, ampicilina/sulbactam, claritromicina, cefepime, vancomicina/linezolid, oseltamivir, hidrocortisona; completar insertos locales de doxi/AMC/ceftriaxona/PTZ, ajuste, preparación, velocidad y stock. No marcar cerrada. |
+| NAC15 | Sin ficha integral medicación NAC. | Conciliaciones AMX/AMS documentadas, insertos específicos pendientes; confirmar claritromicina, cefepime, vancomicina/linezolid, oseltamivir, hidrocortisona; completar insertos locales de doxi/AMC/ceftriaxona/PTZ, ajuste, preparación, velocidad y stock. No marcar cerrada. |
 
 ## Registro de validación
 
