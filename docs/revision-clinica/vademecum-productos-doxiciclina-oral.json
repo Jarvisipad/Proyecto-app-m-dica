@@ -1,0 +1,1782 @@
+{
+  "fecha_colombia": "2026-12-27",
+  "fuente": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+  "consulta": "atc='J01AA02' OR upper(principioactivo) like '%DOXICICLINA%' OR upper(producto) like '%DOXICICLINA%'; hidratacion por expediente",
+  "registro_vigente": "https://www.invima.gov.co/biblioteca/download/146366",
+  "listado_temporal": "https://www.invima.gov.co/biblioteca/download/146368",
+  "disponibilidad": "https://www.invima.gov.co/biblioteca/download/146334",
+  "filas": 101,
+  "expedientes": 15,
+  "cum_unicos": 92,
+  "incluidos": {
+    "expedientes": 14,
+    "cum": 89,
+    "activos_nominales": 47,
+    "muestras_activas": 9
+  },
+  "contraste_excluido": {
+    "expedientes": 1,
+    "cum": 3,
+    "activos_nominales": 3,
+    "muestras_activas": 1
+  },
+  "aprobado": false,
+  "productos": [
+    {
+      "expediente": "19914382",
+      "catalogo": {
+        "producto": [
+          "HICLINA®100 MGCAPSULAS"
+        ],
+        "titular": [
+          "PHARMADERM S.A."
+        ],
+        "registrosanitario": [
+          "INVIMA 2023M-0000274-R3"
+        ],
+        "estadoregistro": [
+          "Vigente"
+        ],
+        "modalidad": [
+          "FABRICAR Y VENDER"
+        ],
+        "atc": [
+          "J01AA02"
+        ],
+        "principioactivo": [
+          "DOXICICLINA HYCLATO EQUIVALENTE A DOXICICLINA BASE"
+        ],
+        "cantidad": [
+          "100"
+        ],
+        "unidadmedida": [
+          "mg"
+        ],
+        "unidadreferencia": [
+          "CAPSULA"
+        ],
+        "viaadministracion": [
+          "ORAL"
+        ],
+        "formafarmaceutica": [
+          "CAPSULA DURA"
+        ]
+      },
+      "octubre_2026_paginas": [
+        52
+      ],
+      "no_comercializacion_temporal_paginas": [],
+      "estado_revision": "pendiente_inserto_y_validacion",
+      "alcance": "oral_100mg_candidato_documental",
+      "cum": [
+        {
+          "cum": "19914382-1",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "descripcioncomercial": "CAJA DE CARTÓN POR UN BLISTER PVC ÁMBAR / ALUMINIO X 10 CÁPSULAS.",
+          "cantidadcum": "10",
+          "unidad": "U",
+          "roles": [
+            "FABRICANTE: COASPHARMA S.A.S."
+          ]
+        },
+        {
+          "cum": "19914382-2",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "descripcioncomercial": "CAJA PLAGADIZA DE CARTON POR 1 BLISTER. BLISTER PVC AMBAR/ALUMINIO POR 5 CAPSULAS.",
+          "cantidadcum": "5",
+          "unidad": "U",
+          "roles": [
+            "FABRICANTE: COASPHARMA S.A.S."
+          ]
+        },
+        {
+          "cum": "19914382-3",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "descripcioncomercial": "COMERCIAL: CAJA DE CARTÓN POR UN BLISTER PVC ÁMBAR / ALUMINIO X 10 CÁPSULAS.",
+          "cantidadcum": "10",
+          "unidad": "U",
+          "roles": [
+            "FABRICANTE: COASPHARMA S.A.S."
+          ]
+        },
+        {
+          "cum": "19914382-4",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "descripcioncomercial": "CAJA PLAGADIZA DE CARTON POR 2 BLISTER. BLISTER PVC AMBAR/ALUMINIO POR 10 CAPSULAS C/U.",
+          "cantidadcum": "20",
+          "unidad": "U",
+          "roles": [
+            "FABRICANTE: COASPHARMA S.A.S."
+          ]
+        },
+        {
+          "cum": "19914382-5",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "descripcioncomercial": "CAJA PLAGADIZA DE CARTON POR 3 BLISTER. BLISTER PVC AMBAR/ALUMINIO POR 10 CAPSULAS C/U.",
+          "cantidadcum": "30",
+          "unidad": "U",
+          "roles": [
+            "FABRICANTE: COASPHARMA S.A.S."
+          ]
+        },
+        {
+          "cum": "19914382-6",
+          "estadocum": "Inactivo",
+          "muestramedica": "Si",
+          "descripcioncomercial": "MUESTRA MEDICA: CAJA PLAGADIZA DE CARTON POR 1 BLISTER. BLISTER PVC AMBAR/ALUMINIO POR 3 CAPSULAS",
+          "cantidadcum": "3",
+          "unidad": "U",
+          "roles": [
+            "FABRICANTE: COASPHARMA S.A.S."
+          ]
+        },
+        {
+          "cum": "19914382-7",
+          "estadocum": "Inactivo",
+          "muestramedica": "Si",
+          "descripcioncomercial": "MUESTRA MEDICA: PLAGADIZA DE CARTON POR 1 BLISTER. BLISBLISTER PVC AMBAR/ALUMINIO POR 5 CAPSULAS.",
+          "cantidadcum": "5",
+          "unidad": "U",
+          "roles": [
+            "FABRICANTE: COASPHARMA S.A.S."
+          ]
+        },
+        {
+          "cum": "19914382-8",
+          "estadocum": "Activo",
+          "muestramedica": "Si",
+          "descripcioncomercial": "MUESTRA MEDICA CAJA DE CARTÓN POR UN BLISTER PVC ÁMBAR / ALUMINIO X 10 CÁPSULAS.",
+          "cantidadcum": "10",
+          "unidad": "U",
+          "roles": [
+            "FABRICANTE: COASPHARMA S.A.S."
+          ]
+        }
+      ]
+    },
+    {
+      "expediente": "19930858",
+      "catalogo": {
+        "producto": [
+          "DOXICICLINA 100 MG TABLETAS"
+        ],
+        "titular": [
+          "LABORATORIOS LA SANTÉ S.A."
+        ],
+        "registrosanitario": [
+          "INVIMA 2020M-0001874-R2"
+        ],
+        "estadoregistro": [
+          "Vigente"
+        ],
+        "modalidad": [
+          "FABRICAR Y VENDER"
+        ],
+        "atc": [
+          "J01AA02"
+        ],
+        "principioactivo": [
+          "DOXICICLINA HICLATO. EQUIVALENTE A DOXICICLINA"
+        ],
+        "cantidad": [
+          "100"
+        ],
+        "unidadmedida": [
+          "mg"
+        ],
+        "unidadreferencia": [
+          "TABLETA"
+        ],
+        "viaadministracion": [
+          "ORAL"
+        ],
+        "formafarmaceutica": [
+          "TABLETA"
+        ]
+      },
+      "octubre_2026_paginas": [
+        60
+      ],
+      "no_comercializacion_temporal_paginas": [],
+      "estado_revision": "pendiente_inserto_y_validacion",
+      "alcance": "oral_100mg_candidato_documental",
+      "cum": [
+        {
+          "cum": "19930858-1",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "descripcioncomercial": "CAJA PLEGADIZA POR 10 TABLETAS EN BLISTER DE PVC INCOLORO/ALUMINIO (1 BLISTER POR 10 TABLETAS).",
+          "cantidadcum": "10",
+          "unidad": "U",
+          "roles": [
+            "FABRICANTE: LABORATORIOS LA SANTÉ S.A."
+          ]
+        },
+        {
+          "cum": "19930858-2",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "descripcioncomercial": "CAJA PLEGADIZA POR 20 TABLETAS EN BLISTER DE PVC INCOLORO/ALUMINIO (2 BLISTER POR 10 TABLETAS).",
+          "cantidadcum": "20",
+          "unidad": "U",
+          "roles": [
+            "FABRICANTE: LABORATORIOS LA SANTÉ S.A."
+          ]
+        },
+        {
+          "cum": "19930858-3",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "descripcioncomercial": "CAJA PLEGADIZA POR 30 TABLETAS EN BLISTER DE PVC INCOLORO/ALUMINIO (3 BLISTER POR 10 TABLETAS).",
+          "cantidadcum": "30",
+          "unidad": "U",
+          "roles": [
+            "FABRICANTE: LABORATORIOS LA SANTÉ S.A."
+          ]
+        },
+        {
+          "cum": "19930858-4",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "descripcioncomercial": "CAJA POR 60 TABLETAS EN BLISTER PVC INCOLORO / ALUMINIO (6 BLISTER X 10 TABLETAS)",
+          "cantidadcum": "60",
+          "unidad": "U",
+          "roles": [
+            "FABRICANTE: LABORATORIOS LA SANTÉ S.A."
+          ]
+        },
+        {
+          "cum": "19930858-5",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "descripcioncomercial": "CAJA PLEGADIZA POR 50 TABLETAS EN BLÍSTER PVC INCOLORO/ALUMINIO POR 10 TABLETAS CADA UNO",
+          "cantidadcum": "50",
+          "unidad": "U",
+          "roles": [
+            "FABRICANTE: LABORATORIOS LA SANTÉ S.A."
+          ]
+        }
+      ]
+    },
+    {
+      "expediente": "19950177",
+      "catalogo": {
+        "producto": [
+          "DOXICICLINA 100 MG TABLETAS"
+        ],
+        "titular": [
+          "GENFAR S.A."
+        ],
+        "registrosanitario": [
+          "INVIMA 2021M-0004678-R2"
+        ],
+        "estadoregistro": [
+          "Vigente"
+        ],
+        "modalidad": [
+          "FABRICAR Y VENDER"
+        ],
+        "atc": [
+          "J01AA02"
+        ],
+        "principioactivo": [
+          "DOXICICLINA MONOHIDRATO 105.270 EQUIVALENTE A DOXICICLINA"
+        ],
+        "cantidad": [
+          "100"
+        ],
+        "unidadmedida": [
+          "mg"
+        ],
+        "unidadreferencia": [
+          "TABLETA"
+        ],
+        "viaadministracion": [
+          "ORAL"
+        ],
+        "formafarmaceutica": [
+          "TABLETA RECUBIERTA"
+        ]
+      },
+      "octubre_2026_paginas": [
+        79
+      ],
+      "no_comercializacion_temporal_paginas": [],
+      "estado_revision": "pendiente_inserto_y_validacion",
+      "alcance": "oral_100mg_candidato_documental",
+      "cum": [
+        {
+          "cum": "19950177-1",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "descripcioncomercial": "CAJA PLEGADIZA POR 10 TABLETAS EN 1 BLISTER PVC ÁMBAR / ALUMINIO",
+          "cantidadcum": "10",
+          "unidad": "U",
+          "roles": [
+            "FABRICANTE: GENFAR DESARROLLO Y MANUFACTURA S.A"
+          ]
+        },
+        {
+          "cum": "19950177-2",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "descripcioncomercial": "CAJA PLEGADIZA POR 20 TABLETAS EN BLISTER PVC ÁMBAR / ALUMINIO EN 2 BLISTER. CADA BLISTER POR 10 TABLETAS",
+          "cantidadcum": "20",
+          "unidad": "U",
+          "roles": [
+            "FABRICANTE: GENFAR DESARROLLO Y MANUFACTURA S.A"
+          ]
+        },
+        {
+          "cum": "19950177-3",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "descripcioncomercial": "CAJA PLEGADIZA POR 100 TABLETAS EN BLISTER PVC ÁMBAR / ALUMINIO EN 10 BLISTER. CADA BLISTER POR 10 TABLETAS",
+          "cantidadcum": "100",
+          "unidad": "U",
+          "roles": [
+            "FABRICANTE: GENFAR DESARROLLO Y MANUFACTURA S.A"
+          ]
+        },
+        {
+          "cum": "19950177-4",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "descripcioncomercial": "CAJA PLEGADIZA POR 15 TABLETAS EN 1 BLISTER PVC ÁMBAR /ALUMINIO",
+          "cantidadcum": "15",
+          "unidad": "U",
+          "roles": [
+            "FABRICANTE: GENFAR DESARROLLO Y MANUFACTURA S.A"
+          ]
+        },
+        {
+          "cum": "19950177-5",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "descripcioncomercial": "CAJA PLEGADIZA POR 50 TABLETAS EN BLISTER PVC ÁMBAR /ALUMINIO EN 5 BLISTER. CADA BLISTER POR 10SIN DATOTABLETAS",
+          "cantidadcum": "50",
+          "unidad": "U",
+          "roles": [
+            "FABRICANTE: GENFAR DESARROLLO Y MANUFACTURA S.A"
+          ]
+        },
+        {
+          "cum": "19950177-6",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "descripcioncomercial": "CAJA PLEGADIZA POR 200 TABLETAS EN BLISTER PVC ÁMBAR /ALUMINIO EN 20 BLISTER. CADA BLISTER POR 10 TABLETAS",
+          "cantidadcum": "200",
+          "unidad": "U",
+          "roles": [
+            "FABRICANTE: GENFAR DESARROLLO Y MANUFACTURA S.A"
+          ]
+        },
+        {
+          "cum": "19950177-7",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "descripcioncomercial": "CAJA PLEGADIZA POR 300 TABLETAS EN BLISTER PVC ÁMBAR /ALUMINIO EN 30 BLISTER. CADA BLISTER POR 10 TABLETAS",
+          "cantidadcum": "300",
+          "unidad": "U",
+          "roles": [
+            "FABRICANTE: GENFAR DESARROLLO Y MANUFACTURA S.A"
+          ]
+        },
+        {
+          "cum": "19950177-8",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "descripcioncomercial": "CAJA PLEGADIZA POR 600 TABLETAS EN BLISTER PVC ÁMBAR /ALUMINIO EN 60 BLISTER. CADA BLISTER POR 10 TABLETAS",
+          "cantidadcum": "600",
+          "unidad": "U",
+          "roles": [
+            "FABRICANTE: GENFAR DESARROLLO Y MANUFACTURA S.A"
+          ]
+        },
+        {
+          "cum": "19950177-9",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "descripcioncomercial": "CAJA PLEGADIZA POR 900 TABLETAS EN BLISTER PVC ÁMBAR /ALUMINIO EN 90 BLISTER. CADA BLISTER POR 10 TABLETAS",
+          "cantidadcum": "900",
+          "unidad": "U",
+          "roles": [
+            "FABRICANTE: GENFAR DESARROLLO Y MANUFACTURA S.A"
+          ]
+        },
+        {
+          "cum": "19950177-10",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "descripcioncomercial": "USO INSTITUCIONAL - CAJA POR 100 TABLETAS EN 10 BLISTER PVC ÁMBAR / ALUMINIO POR 10 TABLETAS CADA UNO",
+          "cantidadcum": "100",
+          "unidad": "U",
+          "roles": [
+            "FABRICANTE: GENFAR DESARROLLO Y MANUFACTURA S.A"
+          ]
+        },
+        {
+          "cum": "19950177-11",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "descripcioncomercial": "CAJA PLEGADIZA POR 10 TABLETAS EN 1 BLÍSTER PVC TRANSPARENTE / ALUMINIO",
+          "cantidadcum": "10",
+          "unidad": "U",
+          "roles": [
+            "FABRICANTE: GENFAR DESARROLLO Y MANUFACTURA S.A"
+          ]
+        },
+        {
+          "cum": "19950177-12",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "descripcioncomercial": "CAJA PLEGADIZA POR 15 TABLETAS EN 1 BLÍSTER PVC TRANSPARENTE/ ALUMINIO",
+          "cantidadcum": "15",
+          "unidad": "U",
+          "roles": [
+            "FABRICANTE: GENFAR DESARROLLO Y MANUFACTURA S.A"
+          ]
+        },
+        {
+          "cum": "19950177-13",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "descripcioncomercial": "CAJA POR 20 TABLETAS EN 2 BLÍSTER PVC TRANSPARENTE/ ALUMINIO POR 10 TABLETAS CADA UNO.",
+          "cantidadcum": "20",
+          "unidad": "U",
+          "roles": [
+            "FABRICANTE: GENFAR DESARROLLO Y MANUFACTURA S.A"
+          ]
+        },
+        {
+          "cum": "19950177-14",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "descripcioncomercial": "CAJA POR 50 TABLETAS EN 5 BLÍSTER PVC TRANSPARENTE / ALUMINIO POR 10 TABLETAS CADA UNO.",
+          "cantidadcum": "50",
+          "unidad": "U",
+          "roles": [
+            "FABRICANTE: GENFAR DESARROLLO Y MANUFACTURA S.A"
+          ]
+        },
+        {
+          "cum": "19950177-15",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "descripcioncomercial": "CAJA POR 100 TABLETAS EN 10 BLÍSTER PVC TRANSPARENTE/ ALUMINIO POR 10 TABLETAS CADA UNO.",
+          "cantidadcum": "100",
+          "unidad": "U",
+          "roles": [
+            "FABRICANTE: GENFAR DESARROLLO Y MANUFACTURA S.A"
+          ]
+        },
+        {
+          "cum": "19950177-16",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "descripcioncomercial": "CAJA POR 200 TABLETAS EN 20 BLÍSTER PVC TRANSPARENTE / ALUMINIO POR 10 TABLETAS CADA UNO.",
+          "cantidadcum": "200",
+          "unidad": "U",
+          "roles": [
+            "FABRICANTE: GENFAR DESARROLLO Y MANUFACTURA S.A"
+          ]
+        },
+        {
+          "cum": "19950177-17",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "descripcioncomercial": "CAJA POR 300 TABLETAS EN 30 BLÍSTER PVC TRANSPARENTE / ALUMINIO POR 10 TABLETAS CADA UNO.",
+          "cantidadcum": "300",
+          "unidad": "U",
+          "roles": [
+            "FABRICANTE: GENFAR DESARROLLO Y MANUFACTURA S.A"
+          ]
+        },
+        {
+          "cum": "19950177-18",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "descripcioncomercial": "CAJA POR 600 TABLETAS EN 60 BLÍSTER PVC TRANSPARENTE/ ALUMINIO POR 10 TABLETAS CADA UNO.",
+          "cantidadcum": "600",
+          "unidad": "U",
+          "roles": [
+            "FABRICANTE: GENFAR DESARROLLO Y MANUFACTURA S.A"
+          ]
+        },
+        {
+          "cum": "19950177-19",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "descripcioncomercial": "CAJA POR 900 TABLETAS EN 90 BLÍSTER PVC TRANSPARENTE/ ALUMINIO POR 10 TABLETAS CADA UNO.",
+          "cantidadcum": "900",
+          "unidad": "U",
+          "roles": [
+            "FABRICANTE: GENFAR DESARROLLO Y MANUFACTURA S.A"
+          ]
+        }
+      ]
+    },
+    {
+      "expediente": "19964165",
+      "catalogo": {
+        "producto": [
+          "DOXICICLINA 100 MG"
+        ],
+        "titular": [
+          "MEMPHIS PRODUCTS S.A."
+        ],
+        "registrosanitario": [
+          "INVIMA 2023M-0006011-R2"
+        ],
+        "estadoregistro": [
+          "Vigente"
+        ],
+        "modalidad": [
+          "FABRICAR Y VENDER"
+        ],
+        "atc": [
+          "J01AA02"
+        ],
+        "principioactivo": [
+          "DOXICICLINA HICLATO 115.0 MGEQUIVALENTE A DOXICICLINA BASE"
+        ],
+        "cantidad": [
+          "100"
+        ],
+        "unidadmedida": [
+          "mg"
+        ],
+        "unidadreferencia": [
+          "CÁPSULA"
+        ],
+        "viaadministracion": [
+          "ORAL"
+        ],
+        "formafarmaceutica": [
+          "CAPSULA DURA"
+        ]
+      },
+      "octubre_2026_paginas": [
+        93
+      ],
+      "no_comercializacion_temporal_paginas": [],
+      "estado_revision": "pendiente_inserto_y_validacion",
+      "alcance": "oral_100mg_candidato_documental",
+      "cum": [
+        {
+          "cum": "19964165-1",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "descripcioncomercial": "CAJA POR 10 CÁPSULAS EN BLISTER PVC TRANSPARENTE/ALUMINIO POR 10 CÁPSULASSIN DATOCADA UNO.",
+          "cantidadcum": "10",
+          "unidad": "U",
+          "roles": [
+            "FABRICANTE: COLOMPACK S.A."
+          ]
+        },
+        {
+          "cum": "19964165-2",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "descripcioncomercial": "CAJA POR 20 CÁPSULAS EN BLISTER PVC TRANSPARENTE/ALUMINIO POR 10 CÁPSULASSIN DATOCADA UNO.",
+          "cantidadcum": "20",
+          "unidad": "U",
+          "roles": [
+            "FABRICANTE: COLOMPACK S.A."
+          ]
+        },
+        {
+          "cum": "19964165-3",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "descripcioncomercial": "CAJA POR 30 CÁPSULAS EN BLISTER PVC TRANSPARENTE/ALUMINIO POR 10 CÁPSULASSIN DATOCADA UNO.",
+          "cantidadcum": "30",
+          "unidad": "U",
+          "roles": [
+            "FABRICANTE: COLOMPACK S.A."
+          ]
+        },
+        {
+          "cum": "19964165-4",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "descripcioncomercial": "CAJA POR 50 CÁPSULAS EN BLISTER PVC TRANSPARENTE/ALUMINIO POR 10 CÁPSULASSIN DATOCADA UNO.",
+          "cantidadcum": "50",
+          "unidad": "U",
+          "roles": [
+            "FABRICANTE: COLOMPACK S.A."
+          ]
+        },
+        {
+          "cum": "19964165-5",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "descripcioncomercial": "CAJA POR 100SIN DATOCÁPSULAS EN BLISTER PVC TRANSPARENTE/ALUMINIO POR 10 CÁPSULASSIN DATOCADA UNO.",
+          "cantidadcum": "100",
+          "unidad": "U",
+          "roles": [
+            "FABRICANTE: COLOMPACK S.A."
+          ]
+        },
+        {
+          "cum": "19964165-6",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "descripcioncomercial": "CAJA POR 250 CÁPSULAS EN BLISTER PVC TRANSPARENTE/ALUMINIO POR 10 CÁPSULASSIN DATOCADA UNO.",
+          "cantidadcum": "250",
+          "unidad": "U",
+          "roles": [
+            "FABRICANTE: COLOMPACK S.A."
+          ]
+        },
+        {
+          "cum": "19964165-7",
+          "estadocum": "Activo",
+          "muestramedica": "Si",
+          "descripcioncomercial": "CAJA POR 2 CAPSULAS. ( MUESTRA MÉDICA)",
+          "cantidadcum": "2",
+          "unidad": "U",
+          "roles": [
+            "FABRICANTE: COLOMPACK S.A."
+          ]
+        },
+        {
+          "cum": "19964165-8",
+          "estadocum": "Activo",
+          "muestramedica": "Si",
+          "descripcioncomercial": "CAJA POR 6 CAPSULAS. ( MUESTRA MÉDICA)",
+          "cantidadcum": "6",
+          "unidad": "U",
+          "roles": [
+            "FABRICANTE: COLOMPACK S.A."
+          ]
+        },
+        {
+          "cum": "19964165-9",
+          "estadocum": "Activo",
+          "muestramedica": "Si",
+          "descripcioncomercial": "CAJA POR 10 CAPSULAS. ( MUESTRA MÉDICA)",
+          "cantidadcum": "10",
+          "unidad": "U",
+          "roles": [
+            "FABRICANTE: COLOMPACK S.A."
+          ]
+        }
+      ]
+    },
+    {
+      "expediente": "19965101",
+      "catalogo": {
+        "producto": [
+          "LAROSIN 100 MG"
+        ],
+        "titular": [
+          "INVERSIONES COMERFAR LTDA."
+        ],
+        "registrosanitario": [
+          "INVIMA 2022M-0006308-R2"
+        ],
+        "estadoregistro": [
+          "Vigente"
+        ],
+        "modalidad": [
+          "FABRICAR Y VENDER"
+        ],
+        "atc": [
+          "J01AA02"
+        ],
+        "principioactivo": [
+          "DOXICICLINA HICLATO EQUIVALENTE A DOXICICLINA BASE"
+        ],
+        "cantidad": [
+          "100"
+        ],
+        "unidadmedida": [
+          "mg"
+        ],
+        "unidadreferencia": [
+          "CAPSULA"
+        ],
+        "viaadministracion": [
+          "ORAL"
+        ],
+        "formafarmaceutica": [
+          "CAPSULA DURA"
+        ]
+      },
+      "octubre_2026_paginas": [
+        94
+      ],
+      "no_comercializacion_temporal_paginas": [],
+      "estado_revision": "pendiente_inserto_y_validacion",
+      "alcance": "oral_100mg_candidato_documental",
+      "cum": [
+        {
+          "cum": "19965101-1",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "descripcioncomercial": "CAJA X 10 CAPSULAS EN BLISTER PVC/ ALUMINIO",
+          "cantidadcum": "10",
+          "unidad": "U",
+          "roles": [
+            "FABRICANTE: COASPHARMA S.A.S. PLANTA PALOQUEMAO"
+          ]
+        }
+      ]
+    },
+    {
+      "expediente": "19965102",
+      "catalogo": {
+        "producto": [
+          "DOXICICLINA 100 MG CAPSULA"
+        ],
+        "titular": [
+          "PENTACOOP S.A."
+        ],
+        "registrosanitario": [
+          "INVIMA 2022M-0006227-R2"
+        ],
+        "estadoregistro": [
+          "Vigente"
+        ],
+        "modalidad": [
+          "FABRICAR Y VENDER"
+        ],
+        "atc": [
+          "J01AA02"
+        ],
+        "principioactivo": [
+          "DOXICICLINA HICLATO EQUIVALENTE A DOXICICLINA BASE"
+        ],
+        "cantidad": [
+          "100"
+        ],
+        "unidadmedida": [
+          "mg"
+        ],
+        "unidadreferencia": [
+          "CAPSULA DURA"
+        ],
+        "viaadministracion": [
+          "ORAL"
+        ],
+        "formafarmaceutica": [
+          "CAPSULA DURA"
+        ]
+      },
+      "octubre_2026_paginas": [
+        95
+      ],
+      "no_comercializacion_temporal_paginas": [],
+      "estado_revision": "pendiente_inserto_y_validacion",
+      "alcance": "oral_100mg_candidato_documental",
+      "cum": [
+        {
+          "cum": "19965102-1",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "descripcioncomercial": "CAJA PLEGADIZA X 10 CÁPSULASSIN DATODURAS EN 1SIN DATOBLISTER PVC TRANSPARENTE/ALUMINIOSIN DATOX 10 CÁPSULAS",
+          "cantidadcum": "10",
+          "unidad": "U",
+          "roles": [
+            "FABRICANTE: COASPHARMA S.A.S"
+          ]
+        },
+        {
+          "cum": "19965102-2",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "descripcioncomercial": "CAJA PLEGADIZA X 100 CÁPSULASSIN DATODURAS EN 10SIN DATOBLISTER PVC TRANSPARENTE/ALUMINIOSIN DATOX 10 CÁPSULAS CADA UNO.",
+          "cantidadcum": "100",
+          "unidad": "U",
+          "roles": [
+            "FABRICANTE: COASPHARMA S.A.S"
+          ]
+        },
+        {
+          "cum": "19965102-3",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "descripcioncomercial": "CAJA PLEGADIZA X 250 CÁPSULASSIN DATODURAS ENSIN DATO25 BLISTER PVC TRANSPARENTE/ALUMINIOSIN DATOX 10 CÁPSULAS CADA UNO",
+          "cantidadcum": "250",
+          "unidad": "U",
+          "roles": [
+            "FABRICANTE: COASPHARMA S.A.S"
+          ]
+        }
+      ]
+    },
+    {
+      "expediente": "19965104",
+      "catalogo": {
+        "producto": [
+          "FUCIDOX 100 MG CAPSULAS"
+        ],
+        "titular": [
+          "FARMACOOP"
+        ],
+        "registrosanitario": [
+          "INVIMA 2021M-0007190-R1"
+        ],
+        "estadoregistro": [
+          "Vigente"
+        ],
+        "modalidad": [
+          "FABRICAR Y VENDER"
+        ],
+        "atc": [
+          "A01AB22"
+        ],
+        "principioactivo": [
+          "DOXICICLINA HICLATO EQUIVALENTE A DOXICICLINA BASE"
+        ],
+        "cantidad": [
+          "100"
+        ],
+        "unidadmedida": [
+          "mg"
+        ],
+        "unidadreferencia": [
+          "CAPSULA"
+        ],
+        "viaadministracion": [
+          "ORAL"
+        ],
+        "formafarmaceutica": [
+          "CAPSULA DURA"
+        ]
+      },
+      "octubre_2026_paginas": [
+        95
+      ],
+      "no_comercializacion_temporal_paginas": [],
+      "estado_revision": "pendiente_inserto_y_validacion",
+      "alcance": "oral_100mg_candidato_documental",
+      "cum": [
+        {
+          "cum": "19965104-1",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "descripcioncomercial": "PLEGADIZA X 10 CAPSULAS. 1 BLISTER PVC-FOIL ALUMINIO X 10 CAPSULAS.",
+          "cantidadcum": "10",
+          "unidad": "U",
+          "roles": [
+            "FABRICANTE: COASPHARMA S.A.S."
+          ]
+        }
+      ]
+    },
+    {
+      "expediente": "20018396",
+      "catalogo": {
+        "producto": [
+          "DOXICICLINA 100 MG."
+        ],
+        "titular": [
+          "TECNOQUIMICAS S.A."
+        ],
+        "registrosanitario": [
+          "INVIMA 2022M-0011191-R2"
+        ],
+        "estadoregistro": [
+          "Vigente"
+        ],
+        "modalidad": [
+          "FABRICAR Y VENDER"
+        ],
+        "atc": [
+          "J01AA02"
+        ],
+        "principioactivo": [
+          "DOXICICLINA HICLATO EQUIVALENTE A DOXICICLINA"
+        ],
+        "cantidad": [
+          "100"
+        ],
+        "unidadmedida": [
+          "mg"
+        ],
+        "unidadreferencia": [
+          "TABLETA CUBIERTA"
+        ],
+        "viaadministracion": [
+          "ORAL"
+        ],
+        "formafarmaceutica": [
+          "TABLETA CUBIERTA CON PELICULA"
+        ]
+      },
+      "octubre_2026_paginas": [
+        154
+      ],
+      "no_comercializacion_temporal_paginas": [],
+      "estado_revision": "pendiente_inserto_y_validacion",
+      "alcance": "oral_100mg_candidato_documental",
+      "cum": [
+        {
+          "cum": "20018396-1",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "descripcioncomercial": "CAJA POR 5 TABLETAS CUBIERTAS EN BLISTER PVC/PE/PVDC - ALUMINIO POR 5 TABLETAS CUBIERTAS",
+          "cantidadcum": "5",
+          "unidad": "U",
+          "roles": [
+            "FABRICANTE: TECNOQUIMICAS S.A. PLANTA JAMUNDI"
+          ]
+        },
+        {
+          "cum": "20018396-2",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "descripcioncomercial": "CAJA POR 10 TABLETAS CUBIERTAS EN BLISTER PVC/PE/PVDC - ALUMINIO POR 5 TABLETAS CUBIERTASSIN DATOC/U",
+          "cantidadcum": "10",
+          "unidad": "U",
+          "roles": [
+            "FABRICANTE: TECNOQUIMICAS S.A. PLANTA JAMUNDI"
+          ]
+        },
+        {
+          "cum": "20018396-3",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "descripcioncomercial": "CAJA POR 15 TABLETAS CUBIERTAS EN BLISTER PVC/PE/PVDC - ALUMINIO POR 5 TABLETAS CUBIERTASSIN DATOC/U",
+          "cantidadcum": "15",
+          "unidad": "U",
+          "roles": [
+            "FABRICANTE: TECNOQUIMICAS S.A. PLANTA JAMUNDI"
+          ]
+        },
+        {
+          "cum": "20018396-4",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "descripcioncomercial": "CAJA POR 20 TABLETAS CUBIERTAS EN BLISTER PVC/PE/PVDC - ALUMINIO POR 5 TABLETAS CUBIERTASSIN DATOC/U",
+          "cantidadcum": "20",
+          "unidad": "U",
+          "roles": [
+            "FABRICANTE: TECNOQUIMICAS S.A. PLANTA JAMUNDI"
+          ]
+        },
+        {
+          "cum": "20018396-5",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "descripcioncomercial": "CAJA POR 25 TABLETAS CUBIERTAS EN BLISTER PVC/PE/PVDC - ALUMINIO POR 5 TABLETAS CUBIERTASSIN DATOC/U",
+          "cantidadcum": "25",
+          "unidad": "U",
+          "roles": [
+            "FABRICANTE: TECNOQUIMICAS S.A. PLANTA JAMUNDI"
+          ]
+        },
+        {
+          "cum": "20018396-6",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "descripcioncomercial": "CAJA POR 30 TABLETAS CUBIERTAS EN BLISTER PVC/PE/PVDC - ALUMINIO POR 5 TABLETAS CUBIERTASSIN DATOC/U",
+          "cantidadcum": "30",
+          "unidad": "U",
+          "roles": [
+            "FABRICANTE: TECNOQUIMICAS S.A. PLANTA JAMUNDI"
+          ]
+        },
+        {
+          "cum": "20018396-7",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "descripcioncomercial": "CAJA POR 40 TABLETAS CUBIERTAS EN BLISTER PVC/PE/PVDC - ALUMINIO POR 5 TABLETAS CUBIERTASSIN DATOC/U",
+          "cantidadcum": "40",
+          "unidad": "U",
+          "roles": [
+            "FABRICANTE: TECNOQUIMICAS S.A. PLANTA JAMUNDI"
+          ]
+        },
+        {
+          "cum": "20018396-8",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "descripcioncomercial": "CAJA POR 50 TABLETAS CUBIERTAS EN BLISTER PVC/PE/PVDC - ALUMINIO POR 5 TABLETAS CUBIERTASSIN DATOC/U",
+          "cantidadcum": "50",
+          "unidad": "U",
+          "roles": [
+            "FABRICANTE: TECNOQUIMICAS S.A. PLANTA JAMUNDI"
+          ]
+        },
+        {
+          "cum": "20018396-9",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "descripcioncomercial": "CAJA POR 7 TABLETAS CUBIERTAS EN BLISTER PVC/PE/PVDC - ALUMINIO POR 7 TABLETAS CUBIERTAS",
+          "cantidadcum": "7",
+          "unidad": "U",
+          "roles": [
+            "FABRICANTE: TECNOQUIMICAS S.A. PLANTA JAMUNDI"
+          ]
+        },
+        {
+          "cum": "20018396-10",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "descripcioncomercial": "CAJA POR 14 TABLETAS CUBIERTAS EN BLISTER PVC/PE/PVDC - ALUMINIO POR 7 TABLETAS CUBIERTASSIN DATOC/U",
+          "cantidadcum": "14",
+          "unidad": "U",
+          "roles": [
+            "FABRICANTE: TECNOQUIMICAS S.A. PLANTA JAMUNDI"
+          ]
+        },
+        {
+          "cum": "20018396-11",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "descripcioncomercial": "CAJA POR 21 TABLETAS CUBIERTAS EN BLISTER PVC/PE/PVDC - ALUMINIO POR 7 TABLETAS CUBIERTASSIN DATOC/U",
+          "cantidadcum": "21",
+          "unidad": "U",
+          "roles": [
+            "FABRICANTE: TECNOQUIMICAS S.A. PLANTA JAMUNDI"
+          ]
+        },
+        {
+          "cum": "20018396-12",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "descripcioncomercial": "CAJA POR 28 TABLETAS CUBIERTAS EN BLISTER PVC/PE/PVDC - ALUMINIO POR 7 TABLETAS CUBIERTASSIN DATOC/U",
+          "cantidadcum": "28",
+          "unidad": "U",
+          "roles": [
+            "FABRICANTE: TECNOQUIMICAS S.A. PLANTA JAMUNDI"
+          ]
+        },
+        {
+          "cum": "20018396-13",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "descripcioncomercial": "CAJA POR 10 TABLETAS CUBIERTAS EN BLISTER PVC/PE/PVDC - ALUMINIO POR 10 TABLETAS CUBIERTAS",
+          "cantidadcum": "10",
+          "unidad": "U",
+          "roles": [
+            "FABRICANTE: TECNOQUIMICAS S.A. PLANTA JAMUNDI"
+          ]
+        },
+        {
+          "cum": "20018396-14",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "descripcioncomercial": "CAJA POR 20 TABLETAS CUBIERTAS EN BLISTER PVC/PE/PVDC - ALUMINIO POR 10 TABLETAS CUBIERTAS C/U",
+          "cantidadcum": "20",
+          "unidad": "U",
+          "roles": [
+            "FABRICANTE: TECNOQUIMICAS S.A. PLANTA JAMUNDI"
+          ]
+        },
+        {
+          "cum": "20018396-15",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "descripcioncomercial": "CAJA POR 30 TABLETAS CUBIERTAS EN BLISTER PVC/PE/PVDC - ALUMINIO POR 10 TABLETAS CUBIERTAS C/U",
+          "cantidadcum": "30",
+          "unidad": "U",
+          "roles": [
+            "FABRICANTE: TECNOQUIMICAS S.A. PLANTA JAMUNDI"
+          ]
+        },
+        {
+          "cum": "20018396-16",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "descripcioncomercial": "CAJA POR 40 TABLETAS CUBIERTAS EN BLISTER PVC/PE/PVDC - ALUMINIO POR 10 TABLETAS CUBIERTAS C/U",
+          "cantidadcum": "40",
+          "unidad": "U",
+          "roles": [
+            "FABRICANTE: TECNOQUIMICAS S.A. PLANTA JAMUNDI"
+          ]
+        },
+        {
+          "cum": "20018396-17",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "descripcioncomercial": "CAJA POR 50 TABLETAS CUBIERTAS EN BLISTER PVC/PE/PVDC - ALUMINIO POR 10 TABLETAS CUBIERTAS C/U",
+          "cantidadcum": "50",
+          "unidad": "U",
+          "roles": [
+            "FABRICANTE: TECNOQUIMICAS S.A. PLANTA JAMUNDI"
+          ]
+        },
+        {
+          "cum": "20018396-18",
+          "estadocum": "Inactivo",
+          "muestramedica": "Si",
+          "descripcioncomercial": "MUESTRA MEDICA: CAJA POR 2 TABLETAS CUBIERTAS EN BLISTER PVC/PE/PVDC - ALUMINIO POR 2 TABLETAS CUBIERTAS",
+          "cantidadcum": "2",
+          "unidad": "U",
+          "roles": [
+            "FABRICANTE: TECNOQUIMICAS S.A. PLANTA JAMUNDI"
+          ]
+        },
+        {
+          "cum": "20018396-19",
+          "estadocum": "Inactivo",
+          "muestramedica": "Si",
+          "descripcioncomercial": "MUESTRA MEDICA: CAJA POR 5 TABLETAS CUBIERTAS EN BLISTER PVC/PE/PVDC - ALUMINIO POR 5 TABLETAS CUBIERTAS",
+          "cantidadcum": "5",
+          "unidad": "U",
+          "roles": [
+            "FABRICANTE: TECNOQUIMICAS S.A. PLANTA JAMUNDI"
+          ]
+        },
+        {
+          "cum": "20018396-20",
+          "estadocum": "Inactivo",
+          "muestramedica": "Si",
+          "descripcioncomercial": "MUESTRA MEDICA: CAJA POR 7 TABLETAS CUBIERTAS EN BLISTER PVC/PE/PVDC - ALUMINIO POR 7 TABLETAS CUBIERTAS",
+          "cantidadcum": "7",
+          "unidad": "U",
+          "roles": [
+            "FABRICANTE: TECNOQUIMICAS S.A. PLANTA JAMUNDI"
+          ]
+        },
+        {
+          "cum": "20018396-21",
+          "estadocum": "Inactivo",
+          "muestramedica": "Si",
+          "descripcioncomercial": "MUESTRA MEDICA: CAJA POR 14 TABLETAS CUBIERTAS EN BLISTER PVC/PE/PVDC - ALUMINIO POR 7 TABLETAS CUBIERTAS C/U",
+          "cantidadcum": "14",
+          "unidad": "U",
+          "roles": [
+            "FABRICANTE: TECNOQUIMICAS S.A. PLANTA JAMUNDI"
+          ]
+        },
+        {
+          "cum": "20018396-22",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "descripcioncomercial": "PRESENTACION INSTITUCIONAL: CAJA POR 90 TABLETAS CUBIERTAS EN BLISTER PVC/PE/PVDC - ALUMINIO POR 10 TABLETAS CUBIERTAS C/U",
+          "cantidadcum": "90",
+          "unidad": "U",
+          "roles": [
+            "FABRICANTE: TECNOQUIMICAS S.A. PLANTA JAMUNDI"
+          ]
+        },
+        {
+          "cum": "20018396-23",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "descripcioncomercial": "PRESENTACION INSTITUCIONAL: CAJA POR 100 TABLETAS CUBIERTAS EN BLISTER PVC/PE/PVDC - ALUMINIO POR 10 TABLETAS CUBIERTAS C/U",
+          "cantidadcum": "100",
+          "unidad": "U",
+          "roles": [
+            "FABRICANTE: TECNOQUIMICAS S.A. PLANTA JAMUNDI"
+          ]
+        },
+        {
+          "cum": "20018396-24",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "descripcioncomercial": "CAJA POR 15 TABLETAS CUBIERTAS EN BLISTER PVC/PE/PVDC - ALUMINIO POR 15 TABLETAS CUBIERTAS.",
+          "cantidadcum": "15",
+          "unidad": "U",
+          "roles": [
+            "FABRICANTE: TECNOQUIMICAS S.A. PLANTA JAMUNDI"
+          ]
+        },
+        {
+          "cum": "20018396-25",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "descripcioncomercial": "CAJA POR 60 TABLETAS CUBIERTAS EN BLÍSTER PVC/PE/PVDC - ALUMINIO POR 10 TABLETAS CUBIERTAS.",
+          "cantidadcum": "60",
+          "unidad": "U",
+          "roles": [
+            "FABRICANTE: TECNOQUIMICAS S.A. PLANTA JAMUNDI"
+          ]
+        },
+        {
+          "cum": "20018396-26",
+          "estadocum": "Activo",
+          "muestramedica": "Si",
+          "descripcioncomercial": "MUESTRA MÉDICA: CAJA X 15 TABLETAS RECUBIERTAS EN BLISTER X 15 TABLETAS RECUBIERTAS.",
+          "cantidadcum": "15",
+          "unidad": "U",
+          "roles": [
+            "FABRICANTE: TECNOQUIMICAS S.A. PLANTA JAMUNDI"
+          ]
+        }
+      ]
+    },
+    {
+      "expediente": "20044823",
+      "catalogo": {
+        "producto": [
+          "ETIDOXINA ® CAPSULAS"
+        ],
+        "titular": [
+          "EUROETIKA SAS"
+        ],
+        "registrosanitario": [
+          "INVIMA 2023M-0013203-R2"
+        ],
+        "estadoregistro": [
+          "Vigente"
+        ],
+        "modalidad": [
+          "IMPORTAR. SEMIELABORAR Y VENDER"
+        ],
+        "atc": [
+          "J01AA02"
+        ],
+        "principioactivo": [
+          "DOXICICLINABASE"
+        ],
+        "cantidad": [
+          "100"
+        ],
+        "unidadmedida": [
+          "mg"
+        ],
+        "unidadreferencia": [
+          "POR CAPSULA"
+        ],
+        "viaadministracion": [
+          "ORAL"
+        ],
+        "formafarmaceutica": [
+          "CAPSULA DURA"
+        ]
+      },
+      "octubre_2026_paginas": [
+        178
+      ],
+      "no_comercializacion_temporal_paginas": [],
+      "estado_revision": "pendiente_inserto_y_validacion",
+      "alcance": "oral_100mg_candidato_documental",
+      "cum": [
+        {
+          "cum": "20044823-1",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "descripcioncomercial": "CAJA PLEGADIZA CON EMPAQUE BLISTER PVDC/ALUMINIO POR 10 CÁPSULAS.",
+          "cantidadcum": "10",
+          "unidad": "U",
+          "roles": [
+            "FABRICANTE: ATHENA DRUG DELIVERY SOLUTIONS LIMITED",
+            "FABRICANTE: CLARIPACK S.A.",
+            "IMPORTADOR: EUROETIKA SAS"
+          ]
+        },
+        {
+          "cum": "20044823-2",
+          "estadocum": "Activo",
+          "muestramedica": "Si",
+          "descripcioncomercial": "MEDICA: CAJA PLEGADIZA CON EMPAQUE BLISTER PVDC/ALUMINIO POR 2 CÁPSULAS",
+          "cantidadcum": "2",
+          "unidad": "U",
+          "roles": [
+            "FABRICANTE: ATHENA DRUG DELIVERY SOLUTIONS LIMITED",
+            "FABRICANTE: CLARIPACK S.A.",
+            "IMPORTADOR: EUROETIKA SAS"
+          ]
+        },
+        {
+          "cum": "20044823-3",
+          "estadocum": "Activo",
+          "muestramedica": "Si",
+          "descripcioncomercial": "MUESTRA MEDICA: CAJA PLEGADIZA CON EMPAQUE BLISTER PVDC/ ALUMINIO POR 10 CÁPSULAS.",
+          "cantidadcum": "10",
+          "unidad": "U",
+          "roles": [
+            "FABRICANTE: ATHENA DRUG DELIVERY SOLUTIONS LIMITED",
+            "FABRICANTE: CLARIPACK S.A.",
+            "IMPORTADOR: EUROETIKA SAS"
+          ]
+        }
+      ]
+    },
+    {
+      "expediente": "20067176",
+      "catalogo": {
+        "producto": [
+          "ORACEA ® CAPSULAS DE LIBERACION MODIFICADA"
+        ],
+        "titular": [
+          "GALDERMA S.A."
+        ],
+        "registrosanitario": [
+          "INVIMA 2015M-0016283"
+        ],
+        "estadoregistro": [
+          "Vigente"
+        ],
+        "modalidad": [
+          "IMPORTAR Y VENDER"
+        ],
+        "atc": [
+          "J01AA02"
+        ],
+        "principioactivo": [
+          "DOXICICLINA MONOHIDRATO 41.62 MG EQUIVALENTEA DOXICICLINA BASE"
+        ],
+        "cantidad": [
+          "40"
+        ],
+        "unidadmedida": [
+          "mg"
+        ],
+        "unidadreferencia": [
+          "CADA CÁPSULA DE LIBERACIÓN MODIFICADA"
+        ],
+        "viaadministracion": [
+          "ORAL"
+        ],
+        "formafarmaceutica": [
+          "CAPSULA DE LIBERACION PROLONGADA"
+        ]
+      },
+      "octubre_2026_paginas": [
+        202
+      ],
+      "no_comercializacion_temporal_paginas": [],
+      "estado_revision": "pendiente_inserto_y_validacion",
+      "alcance": "contraste_excluido_40mg_liberacion_modificada",
+      "cum": [
+        {
+          "cum": "20067176-1",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "descripcioncomercial": "CAJA POR 14 CAPSULAS EN BLISTER ALUMINIO/PVC/ACLAR",
+          "cantidadcum": "14",
+          "unidad": "U",
+          "roles": [
+            "FABRICANTE: CATALENT PHARMA SOLUTIONS LLC",
+            "IMPORTADOR: GALDERMA DE COLOMBIA S.A."
+          ]
+        },
+        {
+          "cum": "20067176-2",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "descripcioncomercial": "CAJA POR 28 CAPSULAS EN BLISTER ALUMINIO/PVC/ACLAR",
+          "cantidadcum": "28",
+          "unidad": "U",
+          "roles": [
+            "FABRICANTE: CATALENT PHARMA SOLUTIONS LLC",
+            "IMPORTADOR: GALDERMA DE COLOMBIA S.A."
+          ]
+        },
+        {
+          "cum": "20067176-3",
+          "estadocum": "Activo",
+          "muestramedica": "Si",
+          "descripcioncomercial": "MUESTRA MEDICA:CAJA POR 14 CAPSULAS EN BLISTER ALUMINIO/ PVC/ACLAR",
+          "cantidadcum": "14",
+          "unidad": "U",
+          "roles": [
+            "FABRICANTE: CATALENT PHARMA SOLUTIONS LLC",
+            "IMPORTADOR: GALDERMA DE COLOMBIA S.A."
+          ]
+        }
+      ]
+    },
+    {
+      "expediente": "20098978",
+      "catalogo": {
+        "producto": [
+          "DOXITRIN F 100MG CAPSULAS."
+        ],
+        "titular": [
+          "BIOQUIMICO PHARMAS.A."
+        ],
+        "registrosanitario": [
+          "INVIMA 2022M-0017076-R1"
+        ],
+        "estadoregistro": [
+          "Vigente"
+        ],
+        "modalidad": [
+          "FABRICAR Y VENDER"
+        ],
+        "atc": [
+          "J01AA02"
+        ],
+        "principioactivo": [
+          "DOXICICLINA HICLATO EQUIVALENTE A DOXICICLINA BASE"
+        ],
+        "cantidad": [
+          "100"
+        ],
+        "unidadmedida": [
+          "mg"
+        ],
+        "unidadreferencia": [
+          "CAPSULA"
+        ],
+        "viaadministracion": [
+          "ORAL"
+        ],
+        "formafarmaceutica": [
+          "CAPSULA DURA"
+        ]
+      },
+      "octubre_2026_paginas": [
+        233
+      ],
+      "no_comercializacion_temporal_paginas": [],
+      "estado_revision": "pendiente_inserto_y_validacion",
+      "alcance": "oral_100mg_candidato_documental",
+      "cum": [
+        {
+          "cum": "20098978-1",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "descripcioncomercial": "IUM 1D1010721006100: DOXICICLINA 100.0000 MG CAPSULAS DE LIBERACION NO MODIFICADA ORAL (DOXITRIN F) CAPSULA 1.0000U / CAJA POR 10. CAJA PLEGADIZA POR 10 CÁPSULAS EN BLÍSTER ALUMINIO/ PVC.",
+          "cantidadcum": "10",
+          "unidad": "U",
+          "roles": [
+            "FABRICANTE: COASPHARMA S.A.S."
+          ]
+        },
+        {
+          "cum": "20098978-2",
+          "estadocum": "Inactivo",
+          "muestramedica": "Si",
+          "descripcioncomercial": "MUESTRA MÉDICA: CAJA PLEGADIZA POR 4 CÁPSULAS EN BLÍSTER ALUMINIO/ PVC.",
+          "cantidadcum": "4",
+          "unidad": "U",
+          "roles": [
+            "FABRICANTE: COASPHARMA S.A.S."
+          ]
+        }
+      ]
+    },
+    {
+      "expediente": "20139015",
+      "catalogo": {
+        "producto": [
+          "KENCYCAPS®CAPSULAS 100MG"
+        ],
+        "titular": [
+          "TRIDEX FARMACEUTICA S.A"
+        ],
+        "registrosanitario": [
+          "INVIMA 2019M-0019240"
+        ],
+        "estadoregistro": [
+          "Vigente"
+        ],
+        "modalidad": [
+          "FABRICAR Y VENDER"
+        ],
+        "atc": [
+          "J01AA02"
+        ],
+        "principioactivo": [
+          "DOXICICLINA HICLATO EQUIVALENTE A DOXICICLINA BASE 100 MG"
+        ],
+        "cantidad": [
+          "100"
+        ],
+        "unidadmedida": [
+          "mg"
+        ],
+        "unidadreferencia": [
+          "CÁPSULA"
+        ],
+        "viaadministracion": [
+          "ORAL"
+        ],
+        "formafarmaceutica": [
+          "CAPSULA DURA"
+        ]
+      },
+      "octubre_2026_paginas": [
+        273
+      ],
+      "no_comercializacion_temporal_paginas": [],
+      "estado_revision": "pendiente_inserto_y_validacion",
+      "alcance": "oral_100mg_candidato_documental",
+      "cum": [
+        {
+          "cum": "20139015-1",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "descripcioncomercial": "CAJA X 10SIN DATOCAPSULAS EN BLISTER DE PVC / FOIL ALUMINIO",
+          "cantidadcum": "10",
+          "unidad": "U",
+          "roles": [
+            "FABRICANTE: COASPHARMA S.A.S."
+          ]
+        },
+        {
+          "cum": "20139015-2",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "descripcioncomercial": "CAJA XSIN DATO250 CAPSULAS EN BLISTER DE PVC / FOIL ALUMINIO",
+          "cantidadcum": "250",
+          "unidad": "U",
+          "roles": [
+            "FABRICANTE: COASPHARMA S.A.S."
+          ]
+        },
+        {
+          "cum": "20139015-3",
+          "estadocum": "Activo",
+          "muestramedica": "Si",
+          "descripcioncomercial": "MUESTRA MEDICA CAJA X 10SIN DATOCAPSULAS EN BLISTER DE PVC / FOIL ALUMINIO",
+          "cantidadcum": "10",
+          "unidad": "U",
+          "roles": [
+            "FABRICANTE: COASPHARMA S.A.S."
+          ]
+        }
+      ]
+    },
+    {
+      "expediente": "20161860",
+      "catalogo": {
+        "producto": [
+          "VIBRADOX® CAPSULAS"
+        ],
+        "titular": [
+          "LABQUIFAR LTDA."
+        ],
+        "registrosanitario": [
+          "INVIMA 2020M-0019596"
+        ],
+        "estadoregistro": [
+          "Vigente"
+        ],
+        "modalidad": [
+          "FABRICAR Y VENDER"
+        ],
+        "atc": [
+          "J01AA02"
+        ],
+        "principioactivo": [
+          "DOXICICLINA HICLATO 115.41 EQUIVALENTE A DOXICLINA"
+        ],
+        "cantidad": [
+          "100"
+        ],
+        "unidadmedida": [
+          "mg"
+        ],
+        "unidadreferencia": [
+          "CÁPSULA DURA"
+        ],
+        "viaadministracion": [
+          "ORAL"
+        ],
+        "formafarmaceutica": [
+          "CAPSULA DURA"
+        ]
+      },
+      "octubre_2026_paginas": [
+        294
+      ],
+      "no_comercializacion_temporal_paginas": [],
+      "estado_revision": "pendiente_inserto_y_validacion",
+      "alcance": "oral_100mg_candidato_documental",
+      "cum": [
+        {
+          "cum": "20161860-1",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "descripcioncomercial": "1D1010721005100. DOXICICLINA 100.0000 MG CAPSULAS DE LIBERACION NO MODIFICADA ORAL (VIBRADOX) CAPSULA 1.0000U / CAJA X 14. (CAJA X 14SIN DATOCÁPSULAS EN BLISTER DE PVC TRANSPARENTE / ALUMINIO X 14 CAPSULAS).",
+          "cantidadcum": "14",
+          "unidad": "U",
+          "roles": [
+            "FABRICANTE: SERVICIO TECNICO GONHER FARMACEUTICA LTDA"
+          ]
+        },
+        {
+          "cum": "20161860-2",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "descripcioncomercial": "1D1010721005101. DOXICICLINA 100.0000 MG CAPSULAS DE LIBERACION NO MODIFICADA ORAL (VIBRADOX) CAPSULA 1.0000U / CAJA X 250. (CAJA X 250 CÁPSULAS EN 25 BLISTER DE PVC TRANSPARENTE / ALUMINIO X 10 CAPSULAS C/U.)",
+          "cantidadcum": "250",
+          "unidad": "U",
+          "roles": [
+            "FABRICANTE: SERVICIO TECNICO GONHER FARMACEUTICA LTDA"
+          ]
+        }
+      ]
+    },
+    {
+      "expediente": "20198505",
+      "catalogo": {
+        "producto": [
+          "DIXILINA® 100 MG TABLETAS"
+        ],
+        "titular": [
+          "COOPERATIVA NACIONAL DE DROGUISTAS DETALLISTAS - COOPIDROGAS"
+        ],
+        "registrosanitario": [
+          "INVIMA 2023M-0020855"
+        ],
+        "estadoregistro": [
+          "Vigente"
+        ],
+        "modalidad": [
+          "FABRICAR Y VENDER"
+        ],
+        "atc": [
+          "J01AA02"
+        ],
+        "principioactivo": [
+          "DOXICICLINA HICLATO 115.43 MG EQUIVALENTE A DOXICICLINA BASE"
+        ],
+        "cantidad": [
+          "100"
+        ],
+        "unidadmedida": [
+          "mg"
+        ],
+        "unidadreferencia": [
+          "TABLETAS"
+        ],
+        "viaadministracion": [
+          "ORAL"
+        ],
+        "formafarmaceutica": [
+          "TABLETA"
+        ]
+      },
+      "octubre_2026_paginas": [
+        325
+      ],
+      "no_comercializacion_temporal_paginas": [],
+      "estado_revision": "pendiente_inserto_y_validacion",
+      "alcance": "oral_100mg_candidato_documental",
+      "cum": [
+        {
+          "cum": "20198505-1",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "descripcioncomercial": "1D1037551000100DOXICICLINA 100.0000 MG TABLETAS DE LIBERACION NO MODIFICADA ORAL (DIXILINA) TABLETA 1.0000U / CAJA X 1. CAJA PLEGADIZA POR 10 TABLETAS EN 1 BLÍSTER PVC/PVDC TRANSPARENTE CON FOIL DE ALUMINIO.",
+          "cantidadcum": "10",
+          "unidad": "U",
+          "roles": [
+            "FABRICANTE: QUIBI S.A. EN REESTRUCTURACION"
+          ]
+        },
+        {
+          "cum": "20198505-2",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "descripcioncomercial": "1D1037551000101DOXICICLINA 100.0000 MG TABLETAS DE LIBERACION NO MODIFICADA ORAL (DIXILINA) TABLETA 1.0000U / CAJA X 15. CAJA PLEGADIZA POR 15 TABLETAS EN 1 BLÍSTER PVC/PVDC TRANSPARENTE CON FOIL DE ALUMINIO",
+          "cantidadcum": "15",
+          "unidad": "U",
+          "roles": [
+            "FABRICANTE: QUIBI S.A. EN REESTRUCTURACION"
+          ]
+        },
+        {
+          "cum": "20198505-3",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "descripcioncomercial": "1D1037551000102DOXICICLINA 100.0000 MG TABLETAS DE LIBERACION NO MODIFICADA ORAL (DIXILINA) TABLETA 1.0000U / CAJA X 20. CAJA PLEGADIZA POR 20 TABLETAS EN 2 BLÍSTER PVC/PVDC TRANSPARENTE CON FOIL DE ALUMINIO. CADA BLÍSTER CONTIENE 10 TABLETAS",
+          "cantidadcum": "20",
+          "unidad": "U",
+          "roles": [
+            "FABRICANTE: QUIBI S.A. EN REESTRUCTURACION"
+          ]
+        },
+        {
+          "cum": "20198505-4",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "descripcioncomercial": "1D1037551000103DOXICICLINA 100.0000 MG TABLETAS DE LIBERACION NO MODIFICADA ORAL (DIXILINA) TABLETA 1.0000U / CAJA X 30. CAJA PLEGADIZA POR 30 TABLETAS EN 3 BLÍSTER PVC/PVDC TRANSPARENTE CON FOIL DE ALUMINIO. CADA BLÍSTER CONTIENE 10 TABLETAS",
+          "cantidadcum": "30",
+          "unidad": "U",
+          "roles": [
+            "FABRICANTE: QUIBI S.A. EN REESTRUCTURACION"
+          ]
+        }
+      ]
+    },
+    {
+      "expediente": "39817",
+      "catalogo": {
+        "producto": [
+          "DOXICLOR® CAPSULAS"
+        ],
+        "titular": [
+          "PATMAR S.A."
+        ],
+        "registrosanitario": [
+          "INVIMA 2019M-004025-R4"
+        ],
+        "estadoregistro": [
+          "Vigente"
+        ],
+        "modalidad": [
+          "FABRICAR Y VENDER"
+        ],
+        "atc": [
+          "J01AA02"
+        ],
+        "principioactivo": [
+          "DOXICICLINAHICLATOEQUIVALENTE A DOXICICLINA BASE"
+        ],
+        "cantidad": [
+          "100"
+        ],
+        "unidadmedida": [
+          "mg"
+        ],
+        "unidadreferencia": [
+          "CAPSULA"
+        ],
+        "viaadministracion": [
+          "ORAL"
+        ],
+        "formafarmaceutica": [
+          "CAPSULA DURA"
+        ]
+      },
+      "octubre_2026_paginas": [
+        18
+      ],
+      "no_comercializacion_temporal_paginas": [],
+      "estado_revision": "pendiente_inserto_y_validacion",
+      "alcance": "oral_100mg_candidato_documental",
+      "cum": [
+        {
+          "cum": "39817-1",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "descripcioncomercial": "CAJA PLEGADIZA POR 10 CÁPSULAS EN BLISTER PVC TRANSPARENTE - ALUMINIO.",
+          "cantidadcum": "10",
+          "unidad": "U",
+          "roles": [
+            "FABRICANTE: COASPHARMA S.A.S."
+          ]
+        },
+        {
+          "cum": "39817-2",
+          "estadocum": "Activo",
+          "muestramedica": "Si",
+          "descripcioncomercial": "MUESTA MÉDICA: CAJA PLEGADIZA POR 4 CÁPSULAS EN BLISTER PVC TRANSPARENTE - ALUMINIO.",
+          "cantidadcum": "4",
+          "unidad": "U",
+          "roles": [
+            "FABRICANTE: COASPHARMA S.A.S."
+          ]
+        },
+        {
+          "cum": "39817-3",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "descripcioncomercial": ": CAJA PLEGADIZA POR 30 CÁPSULAS. TRES (3) BLISTER PVC TRANSPARENTE - ALUMINIO CADA UNO POR 10 CÁPSULAS.",
+          "cantidadcum": "30",
+          "unidad": "U",
+          "roles": [
+            "FABRICANTE: COASPHARMA S.A.S."
+          ]
+        }
+      ]
+    }
+  ]
+}
