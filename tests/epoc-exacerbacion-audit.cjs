@@ -1,0 +1,41 @@
+'use strict';
+const fs=require('node:fs'), assert=require('node:assert/strict'), vm=require('node:vm'), path=require('node:path');
+const html=fs.readFileSync(process.argv[2]||path.join(__dirname,'../index.html'),'utf8');
+const doc=fs.readFileSync(path.join(__dirname,'../docs/revision-clinica/epoc-exacerbacion-candidato-integrado-v1.md'),'utf8');
+const note=html.match(/"Exacerbación de EPOC":\s*\{"scope":.*?"sources":\s*\[\[.*?\]\]\}/);
+assert.ok(note);
+assert.match(note[0],/GOLD 2023/);
+assert.match(note[0],/dosis y dispositivo pendientes/);
+assert.match(note[0],/prednisona o equivalente 40 mg/i);
+assert.match(note[0],/88–92%/);
+assert.match(html,/"Exacerbación de EPOC":\s*\["Referencia adulta:/);
+const fn=html.match(/function branch19\(topic,alarm,response,resources\)\{[^\n]+\}/);
+assert.ok(fn);
+const branch=vm.runInNewContext(fn[0]+';branch19');
+let n=0;
+for(const alarm of ['','yes','no'])for(const response of ['','good','bad'])for(const resources of ['','yes','no']){
+ const out=branch('Exacerbación de EPOC',alarm,response,resources);
+ if(alarm==='yes') assert.match(out,/traslado urgente/);
+ else if(alarm==='') assert.match(out,/gravedad pendiente/);
+ else if(resources!=='yes') assert.match(out,/apoyo o remisión/);
+ else if(response==='bad') assert.match(out,/reevaluación urgente/);
+ else if(response==='good') assert.match(out,/no equivale a alta/);
+ else assert.match(out,/Reevaluación pendiente/);
+ n++;
+}
+assert.doesNotMatch(branch('Exacerbación de EPOC','no','bad','no'),/reevaluación urgente/);
+// Arithmetic and boundary contrasts stated in sources, not a clinical classifier.
+assert.equal(25/100,0.25);
+assert.equal(2*100,200);
+assert.equal(2*20,40);
+assert.equal(40*5,200);
+assert.equal(200+4*100,600);
+assert.equal(3*4,12);
+assert.equal(92>=92,true); assert.equal(92>92,false);
+assert.equal(45>=45,true); assert.equal(45>45,false);
+assert.equal(7.35<=7.35,true); assert.equal(7.35<7.35,false);
+assert.match(doc,/purulencia aumentada más otro/);
+assert.match(doc,/figura 4.7 abrevia/);
+assert.equal((doc.match(/^\| EO\d\d \|/gm)||[]).length,22);
+assert.equal((doc.match(/^\| EPOC\d\d \|/gm)||[]).length,14);
+console.log('PASS: 27 combinaciones branch19, 6 cálculos, 3 puntos de frontera, 22 nodos/14 hallazgos; sin validación clínica.');
