@@ -12,7 +12,8 @@ const matrices = [
   {name:'crisis-hiperglucemicas-candidato-integrado-v1',entry:'C01',expected:22,header:'| Nodo | Acción o decisión candidata | Destinos |'},
   {name:'sangrado-digestivo-alto-candidato-integrado-v2',entry:'N01',expected:20,header:'| Nodo | Pregunta o acción para revisión | Salidas |'},
   {name:'sepsis-y-choque-septico-candidato-integrado-v2',entry:'A0',expected:24,header:'| Nodo | Acción o pregunta candidata | Transición |'},
-  {name:'neumonia-comunidad-candidato-integrado-v1',entry:'NC01',expected:24,header:'| ID | Evaluación/acción propuesta | Decisión |'}
+  {name:'neumonia-comunidad-candidato-integrado-v1',entry:'NC01',expected:24,header:'| ID | Evaluación/acción propuesta | Decisión |'},
+  {name:'cistitis-no-complicada-candidato-integrado-v1',entry:'CI01',expected:23,header:'| ID | Evaluación/acción propuesta | Decisión |'}
 ];
 function graphFromTable(doc, header) {
   const lines = doc.split(/\r?\n/);
@@ -112,7 +113,7 @@ for(const conf of matrices){
 const hic=read('hemorragia-intracerebral-candidato-20261227');
 total+=auditMermaid(hic);
 console.log('hemorragia intracerebral: 17/17 IDs explícitos alcanzables');
-assert.equal(total,149);
+assert.equal(total,172);
 // Casos negativos: referencias inválidas, duplicado, rango invertido, huérfano,
 // contrato eliminado, cruce a alta, y destino Mermaid no declarado.
 const as=read(matrices[0].name), cfg=matrices[0];
@@ -128,4 +129,8 @@ const nac=read(matrices[5].name), ncfg=matrices[5];
 reject(()=>auditTable(nac.replace('NC02 si amenaza','NC99 si amenaza'),ncfg));
 reject(()=>auditTable(nac.replace('| NC24 |','| NC23 |'),ncfg));
 reject(()=>auditTable(nac.replace('NC24. |','Fin. |'),ncfg));
-console.log('10 mutaciones negativas rechazadas; 149 nodos documentales, 7 matrices/diagramas, no prueba clínica ni navegador.');
+const cyst=read(matrices[6].name), ccfg=matrices[6];
+reject(()=>auditTable(cyst.replace('CI03 si sistémica/alarma','CI99 si sistémica/alarma'),ccfg));
+reject(()=>auditTable(cyst.replace('| CI23 |','| CI22 |'),ccfg));
+reject(()=>auditTable(cyst.replaceAll('CI22 si','Fin si').replaceAll('CI22 ante','Fin ante').replaceAll('CI22 remisión','Fin remisión'),ccfg));
+console.log('13 mutaciones negativas rechazadas; 172 nodos documentales, 8 matrices/diagramas, no prueba clínica ni navegador.');
