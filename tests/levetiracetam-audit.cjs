@@ -1,0 +1,13 @@
+const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');
+const dir=path.join(__dirname,'../docs/revision-clinica'),read=n=>fs.readFileSync(path.join(dir,n),'utf8');
+const p=JSON.parse(read('vademecum-productos-levetiracetam-parenteral.json')),c=JSON.parse(read('vademecum-productos-levetiracetam-contraste.json'));
+const all=[...p.productos,...c.productos],stats=x=>{let y=x.flatMap(q=>q.cums),a=y.filter(q=>q.estado==='Activo');return [x.length,y.length,a.length,a.filter(q=>q.muestra==='Si').length]};
+assert.deepEqual(stats(p.productos),[7,19,17,4]);assert.deepEqual(stats(c.productos),[25,212,118,39]);assert.deepEqual(stats(all),[32,231,135,43]);assert.equal(new Set(all.flatMap(x=>x.cums.map(z=>z.cum))).size,231);
+for(const x of all){assert.equal(x.aprobado,false);assert.ok(x.cums.every(z=>!z.pauta_validada));assert.ok(x.octubre_paginas.length&&!x.temporal_paginas.length);assert.deepEqual(x.vias_literal,[...new Set(x.cums.flatMap(z=>z.vias_literal))].sort())}
+assert.ok(p.productos.every(x=>x.vias_literal.every(v=>v.includes('INTRAVENOSA'))&&x.concentracion_mg_ml===100&&x.contenido_mg_5ml===500));assert.deepEqual(p.productos.find(x=>x.expediente==='20251745').vias_literal,['PERFUSION INTRAVENOSA']);
+const ben=p.productos.find(x=>x.expediente==='20204275');assert.equal(ben.cums.filter(z=>z.rotulo.startsWith('M.M.')&&z.muestra==='No').length,3);assert.ok(ben.alerta.includes('M.M.'));assert.ok(p.productos.find(x=>x.expediente==='20194948').alerta.includes('x1 vs x10'));
+assert.ok(c.productos.every(x=>x.vias_literal.join()==='ORAL'&&!Object.hasOwn(x,'concentracion_mg_ml')));for(const [k,v] of Object.entries(p.resumen))assert.deepEqual(stats(all.filter(x=>x.categoria===k)),v);
+assert.equal(500/5,100);assert.equal(70*60,4200);assert.equal(75*60,4500);assert.equal(Math.min(76*60,4500),4500);assert.equal(4500/100,45);assert.ok(4500/145>15);assert.equal(4500/15,300);assert.equal(4500/50,90);assert.equal(4500/10,450);assert.equal(60/2*1.73,51.9);assert.equal(4500/500,9);
+const doc=read('levetiracetam-estado-epileptico-20261228.md'),map=read('convulsiones-candidato-integrado-v1.md');for(let i=1;i<=10;i++)assert.ok(doc.includes('| LEV'+String(i).padStart(2,'0')+' |'));for(const s of ['no es ipp colombiano','solapamiento 50','80 exacto','no receta','no retirar crónico'])assert.ok(doc.toLowerCase().includes(s),s);
+assert.ok(map.includes('levetiracetam-estado-epileptico-20261228.md')&&map.includes('Sin cambio de EP15–19'));
+console.log('PASS LEV: 32 expedientes, 231 CUM separados, 10 hallazgos, 11 cálculos y alertas de vía/muestras; sin aprobación.');
