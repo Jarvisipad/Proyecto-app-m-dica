@@ -1,0 +1,108 @@
+{
+  "fecha_colombia": "2026-12-28",
+  "fuente": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+  "consultas": {
+    "combined": {
+      "query": "atc in ('G02AB01','G02AB02','G02AB03','G02AD04') or upper(principioactivo) like '%ERGOMETR%' or upper(principioactivo) like '%ERGONOV%' or upper(principioactivo) like '%CARBOPROST%'",
+      "rows": 0,
+      "unique_cum": 0,
+      "expedientes": [],
+      "records": []
+    },
+    "historical": {
+      "query": "expediente='37193'",
+      "rows": 0,
+      "unique_cum": 0,
+      "expedientes": [],
+      "records": []
+    },
+    "name": {
+      "query": "upper(producto) like '%METHERGIN%' or upper(producto) like '%HEMABATE%' or upper(producto) like '%ERGOMETR%' or upper(producto) like '%ERGONOV%' or upper(producto) like '%CARBOPROST%' or upper(producto) like '%SYNTOMETR%' or upper(producto) like '%SINTOMETR%'",
+      "rows": 0,
+      "unique_cum": 0,
+      "expedientes": [],
+      "records": []
+    },
+    "combination": {
+      "query": "atc like 'G02AC%'",
+      "rows": 0,
+      "unique_cum": 0,
+      "expedientes": [],
+      "records": []
+    },
+    "control": {
+      "query": "atc='H01BB02'",
+      "rows": 50,
+      "unique_cum": 14,
+      "expedientes": [
+        "19969337",
+        "20065030",
+        "20165915",
+        "20166276",
+        "33903"
+      ],
+      "records": []
+    }
+  },
+  "resultado": {
+    "expedientes": 0,
+    "cum": 0,
+    "activos_nominales": 0,
+    "muestras_activas": 0
+  },
+  "expediente_historico": {
+    "id": "37193",
+    "registro": "2017M-003421-R4",
+    "acto_perdida_fuerza": "2025025485",
+    "fecha": "2025-06-20",
+    "incluido_en_totales": false
+  },
+  "mvnd": [
+    {
+      "agente": "ergometrina",
+      "entrada": 106,
+      "pagina_pdf": 7,
+      "presentacion": "0.2 mg/1 mL",
+      "acta": "11/2025 segunda parte"
+    },
+    {
+      "agente": "metilergometrina",
+      "entrada": 220,
+      "pagina_pdf": 13,
+      "presentacion": "0.2 mg/mL",
+      "acta": "08/2025 primera parte"
+    }
+  ],
+  "importacion_historica": {
+    "agente": "ergometrina",
+    "fecha_autorizacion_reportada": "2025-11-27",
+    "importador": "SICMAFARMA S.A.S.",
+    "cajas": 500,
+    "ampollas_por_caja": 100,
+    "unidades": 50000,
+    "stock_verificado": false,
+    "marca_lote_ipp_verificados": false
+  },
+  "carboprost": {
+    "cum_encontrado": false,
+    "mvnd_encontrado": false,
+    "norma_retirados_marzo_2026": [
+      "0,332 mg vial",
+      "3,32 mg vial"
+    ],
+    "ipp_colombia_verificado": false,
+    "via_contraste": "IM exclusiva",
+    "dosis_hpp_maxima_mg_contraste": 2,
+    "aprobado": false
+  },
+  "fuentes": {
+    "octubre": "https://www.invima.gov.co/biblioteca/download/146366",
+    "temporal": "https://www.invima.gov.co/biblioteca/download/146368",
+    "noviembre": "https://www.invima.gov.co/biblioteca/download/146334#page=92",
+    "mvnd": "https://www.invima.gov.co/biblioteca/download/146189",
+    "acta8": "https://www.invima.gov.co/biblioteca/download/124095",
+    "acta11": "https://www.invima.gov.co/biblioteca/download/124144",
+    "norma": "https://www.invima.gov.co/biblioteca/download/144530"
+  },
+  "aprobado": false
+}
