@@ -1,0 +1,1514 @@
+{
+  "fecha_colombia": "2026-12-29",
+  "padre": "b4c9268c694813f6622b3c75c36dd25a4e688af6",
+  "metodo": "Expedientes explícitos en campos o claves estructurados, no cifras narrativas. Comparación octubre dos listados, noviembre siete; ausencia no acredita estado. Titular_linea solo fragmento de la misma fila, no puede resolver titular por sí solo.",
+  "columnas_fila": [
+    "expediente",
+    "octubre",
+    "noviembre"
+  ],
+  "columnas_evidencia": [
+    "documento_INVIMA",
+    "pagina_PDF",
+    "consecutivo",
+    "estado_listado",
+    "registro_normalizado",
+    "fragmento_titular_misma_linea"
+  ],
+  "archivos_origen": [
+    {
+      "path": "docs/revision-clinica/vademecum-antivenenos-ofidicos.json",
+      "sha": "c149a8eb922f90e1164d378392d4c76593ae889b",
+      "ids": [
+        "20043702",
+        "20114361"
+      ]
+    },
+    {
+      "path": "docs/revision-clinica/vademecum-naloxona.json",
+      "sha": "ff002faf9acda800d2b431235789f0cc79f20eb6",
+      "ids": [
+        "19960975",
+        "20010336",
+        "20019592",
+        "20027611",
+        "20069787",
+        "20138479",
+        "205247",
+        "24284",
+        "98182"
+      ]
+    },
+    {
+      "path": "docs/revision-clinica/vademecum-octreotido-toxicologia.json",
+      "sha": "b931cb406642117ce0439da8b35a74f69f4af22e",
+      "ids": [
+        "19928405",
+        "20192710"
+      ]
+    },
+    {
+      "path": "docs/revision-clinica/vademecum-productos-acetazolamida-hidroclorotiazida.json",
+      "sha": "ad40ad8c8793a93d44d5dcd329e88815066a2ec4",
+      "ids": [
+        "19957313",
+        "19961676",
+        "19973358",
+        "20037309",
+        "20062635",
+        "20072968",
+        "212764",
+        "34162",
+        "52468",
+        "9813"
+      ]
+    },
+    {
+      "path": "docs/revision-clinica/vademecum-productos-acido-tranexamico.json",
+      "sha": "7b53f83527abbd9529c09d679c3f0141ca7552b2",
+      "ids": [
+        "19983141",
+        "20072679",
+        "20093424",
+        "20105871",
+        "20108229",
+        "20119728",
+        "20124854",
+        "20131282",
+        "20138452",
+        "20138453",
+        "20145093",
+        "20162036",
+        "20187927",
+        "20198134",
+        "20203819",
+        "20221421",
+        "20232276",
+        "54615"
+      ]
+    },
+    {
+      "path": "docs/revision-clinica/vademecum-productos-adrenalina.json",
+      "sha": "d9dd36c20d69f25a27049d7c1418df16f4633973",
+      "ids": [
+        "19930286",
+        "20032463",
+        "20036851",
+        "20309019",
+        "42849"
+      ]
+    },
+    {
+      "path": "docs/revision-clinica/vademecum-productos-amoxicilina-1000-y-contraste-solidos.json",
+      "sha": "932bd815fd6b19f4a2b1878e633a11558e6b2e3c",
+      "ids": [
+        "19908092",
+        "19909128",
+        "20063504",
+        "20086048",
+        "20135836",
+        "20169707",
+        "20216035",
+        "20252421",
+        "35816"
+      ]
+    },
+    {
+      "path": "docs/revision-clinica/vademecum-productos-amoxicilina-500.json",
+      "sha": "a3e4dcdfc1453b57296829ace0c36a9483f568ee",
+      "ids": [
+        "19951098",
+        "19956138",
+        "19956278",
+        "19974084",
+        "19985590",
+        "19986267",
+        "20004301",
+        "20005326",
+        "20034334",
+        "20037246",
+        "20047999",
+        "20048559",
+        "20066350",
+        "20081161",
+        "20083462",
+        "20086565",
+        "20099719",
+        "20121771",
+        "20125193",
+        "20151888",
+        "20186526",
+        "20198689",
+        "20199249",
+        "20220133",
+        "20223411",
+        "20252412",
+        "20275461",
+        "20288998",
+        "22606",
+        "29698",
+        "33496",
+        "36575",
+        "52239"
+      ]
+    },
+    {
+      "path": "docs/revision-clinica/vademecum-productos-amoxicilina-clavulanato-contraste.json",
+      "sha": "7d8fc3ad464e1613a807ad664adeff6946b7ba25",
+      "ids": [
+        "19936071",
+        "19949513",
+        "19949514",
+        "19995583",
+        "20004922",
+        "20045158",
+        "20071139",
+        "20077763",
+        "20079039",
+        "20121189",
+        "20124922",
+        "20127528",
+        "20131066",
+        "20133770",
+        "20133790",
+        "20139323",
+        "20147981",
+        "20151834",
+        "20189193",
+        "20198141",
+        "20204579",
+        "20212437",
+        "20219442",
+        "20219444",
+        "20219748",
+        "20269594",
+        "20269970",
+        "20269996",
+        "20270531",
+        "20277085",
+        "20283228",
+        "223133",
+        "224493"
+      ]
+    },
+    {
+      "path": "docs/revision-clinica/vademecum-productos-amoxicilina-clavulanato-tabletas.json",
+      "sha": "7d9f11de9ec0016fad76f3ffa491ce2537d9ad9d",
+      "ids": [
+        "20004817",
+        "20004819",
+        "20032447",
+        "20044975",
+        "20077740",
+        "20109747",
+        "20121023",
+        "20122253",
+        "20131977",
+        "20137563",
+        "20138975",
+        "20143321",
+        "20192258",
+        "20208299",
+        "20210183",
+        "20212209",
+        "20248098",
+        "20254509",
+        "20261084",
+        "20268339",
+        "20274001",
+        "20274413",
+        "209244",
+        "32566"
+      ]
+    },
+    {
+      "path": "docs/revision-clinica/vademecum-productos-amoxicilina-contraste-liquidos.json",
+      "sha": "54a1a52939473e4f74f38f172d88c907d7f90de3",
+      "ids": [
+        "19908091",
+        "19927018",
+        "19953234",
+        "19953235",
+        "19959433",
+        "19981079",
+        "19984153",
+        "19986266",
+        "19992898",
+        "20005325",
+        "20028549",
+        "20034332",
+        "20048777",
+        "20050605",
+        "20051970",
+        "20074012",
+        "20102583",
+        "20121277",
+        "20121772",
+        "20125150",
+        "20125206",
+        "20131947",
+        "20159060",
+        "20168494",
+        "20188646",
+        "20199242",
+        "20219277",
+        "212856",
+        "216979",
+        "29343",
+        "33492"
+      ]
+    },
+    {
+      "path": "docs/revision-clinica/vademecum-productos-ampicilina-sulbactam-contraste.json",
+      "sha": "01a7b308ce2103b72750c75d6b846857c7e77ab4",
+      "ids": [
+        "20139334",
+        "20166599",
+        "27256"
+      ]
+    },
+    {
+      "path": "docs/revision-clinica/vademecum-productos-ampicilina-sulbactam-iv.json",
+      "sha": "4ae005b7d28b766806cb24d4651d694fb8ea5585",
+      "ids": [
+        "19931216",
+        "19991580",
+        "20036512",
+        "20054693",
+        "20125217",
+        "20162322",
+        "20166596",
+        "20166599",
+        "218004",
+        "27256",
+        "27259"
+      ]
+    },
+    {
+      "path": "docs/revision-clinica/vademecum-productos-antagonistas-mineralocorticoides.json",
+      "sha": "8e4931307faa0e0955a05b3661ac8c7ac44998a5",
+      "ids": [
+        "19933407",
+        "19942429",
+        "19944004",
+        "19963165",
+        "19963166",
+        "19973061",
+        "19975836",
+        "20015631",
+        "20035401",
+        "20047198",
+        "20093384",
+        "20098329",
+        "20139404",
+        "20139405",
+        "20202924",
+        "20202931",
+        "20222234",
+        "20224013",
+        "20248216",
+        "20266485",
+        "20266689",
+        "20275104",
+        "20275406",
+        "29282",
+        "49664"
+      ]
+    },
+    {
+      "path": "docs/revision-clinica/vademecum-productos-arni-enalapril.json",
+      "sha": "237ff6efb1cb60408264996a53490853d0426de0",
+      "ids": [
+        "19955429",
+        "19999405",
+        "20004918",
+        "20028986",
+        "20088574",
+        "20104455",
+        "20104457",
+        "20222141",
+        "20230057",
+        "20230125",
+        "20232639",
+        "20232642",
+        "20232817",
+        "20240534",
+        "20299429",
+        "23186",
+        "23187",
+        "36123",
+        "36124",
+        "43757",
+        "44569"
+      ]
+    },
+    {
+      "path": "docs/revision-clinica/vademecum-productos-benzodiacepinas-contraste.json",
+      "sha": "681a31ba1476507f87dbd926afb3c161b330c5f9",
+      "ids": [
+        "19902389",
+        "19914657",
+        "20234092",
+        "227599"
+      ]
+    },
+    {
+      "path": "docs/revision-clinica/vademecum-productos-benzodiacepinas-parenterales.json",
+      "sha": "76c0cb3109aba62f3ec2f8dca3a20fcbc5ef3b24",
+      "ids": [
+        "103795",
+        "19920365",
+        "19940108",
+        "19964024",
+        "19969030",
+        "19972420",
+        "19972421",
+        "20019151",
+        "20043279",
+        "20057389",
+        "20070851",
+        "20163498",
+        "20198997",
+        "20209565",
+        "20209974",
+        "20211113",
+        "20244997",
+        "20297138",
+        "20304555",
+        "35430"
+      ]
+    },
+    {
+      "path": "docs/revision-clinica/vademecum-productos-bisoprolol.json",
+      "sha": "88202852e497c27fd43af1f0161afb29ce8cf1c2",
+      "ids": [
+        "19908191",
+        "19908192",
+        "20094212",
+        "20094213",
+        "20096371",
+        "20102484",
+        "20106279",
+        "20106305",
+        "20132020",
+        "20132472",
+        "20224148",
+        "20224982",
+        "20225179",
+        "20248290",
+        "20248296",
+        "20248306",
+        "20275994",
+        "34016",
+        "34017"
+      ]
+    },
+    {
+      "path": "docs/revision-clinica/vademecum-productos-broncodilatadores-inhalados.json",
+      "sha": "de545c75f0de4084328039a1e66611425b123b85",
+      "ids": [
+        "1980804",
+        "19900625",
+        "19919760",
+        "19925053",
+        "19931241",
+        "19939433",
+        "19945555",
+        "19949049",
+        "19959586",
+        "19980448",
+        "19983467",
+        "19983468",
+        "19988817",
+        "19992496",
+        "19992498",
+        "19994006",
+        "20001675",
+        "20011983",
+        "20012634",
+        "20013129",
+        "20052121",
+        "20066836",
+        "20083667",
+        "20093180",
+        "20118098",
+        "20118146",
+        "20139945",
+        "20148245",
+        "20167253",
+        "20275741",
+        "20294553",
+        "33250",
+        "34540",
+        "54889"
+      ]
+    },
+    {
+      "path": "docs/revision-clinica/vademecum-productos-candesartan.json",
+      "sha": "976caa8aac18e0ae2677a087dcdc22e45ed6173c",
+      "ids": [
+        "19932060",
+        "19961419",
+        "19995394",
+        "19995395",
+        "20022576",
+        "20036200",
+        "20080460",
+        "20080461",
+        "20267336",
+        "226042"
+      ]
+    },
+    {
+      "path": "docs/revision-clinica/vademecum-productos-carvedilol.json",
+      "sha": "403b185671de07c51eb990957a4639e0c16294ba",
+      "ids": [
+        "19969274",
+        "19972152",
+        "20005109",
+        "20005748",
+        "20086950",
+        "20086955",
+        "20099612",
+        "20099616",
+        "20105963",
+        "20195368",
+        "20195369",
+        "20207796",
+        "20207799",
+        "20207808",
+        "20224647",
+        "20224669",
+        "20224680",
+        "218019",
+        "218021",
+        "40526"
+      ]
+    },
+    {
+      "path": "docs/revision-clinica/vademecum-productos-ceftriaxona-iv.json",
+      "sha": "8ab88044de4f041f43ee2c48984d1194a810fdb0",
+      "ids": [
+        "19914040",
+        "19919587",
+        "19981442",
+        "19985517",
+        "20028604",
+        "20055495",
+        "20104687",
+        "20125717",
+        "20139692",
+        "20142863",
+        "20160174",
+        "20166360",
+        "20208606",
+        "20210307",
+        "20266106",
+        "208231",
+        "42669"
+      ]
+    },
+    {
+      "path": "docs/revision-clinica/vademecum-productos-ciprofloxacino-contraste.json",
+      "sha": "346b45ea7dc1915e5a8e172c123ccf5da04d6e8b",
+      "ids": [
+        "19900981",
+        "19919130",
+        "19943525",
+        "19954783",
+        "19955026",
+        "19955847",
+        "19961840",
+        "19975980",
+        "19980871",
+        "19992226",
+        "20004823",
+        "20018305",
+        "20019255",
+        "20051453",
+        "20056012",
+        "20056954",
+        "20063316",
+        "20122426",
+        "20196936",
+        "20200288",
+        "230335"
+      ]
+    },
+    {
+      "path": "docs/revision-clinica/vademecum-productos-ciprofloxacino-iv.json",
+      "sha": "71b1cad1cc31fff9e057cf5644bcdae6b7210cb8",
+      "ids": [
+        "19929589",
+        "19954690",
+        "19955382",
+        "20013311",
+        "20026284",
+        "20092482",
+        "20104186",
+        "20131345",
+        "40499"
+      ]
+    },
+    {
+      "path": "docs/revision-clinica/vademecum-productos-ciprofloxacino-oral.json",
+      "sha": "f3205a515e0fe6b751baf83ad787104796e72670",
+      "ids": [
+        "19914656",
+        "19945267",
+        "19960663",
+        "19960664",
+        "19960665",
+        "19995068",
+        "20020095",
+        "20031521",
+        "20048529",
+        "20054318",
+        "20068314",
+        "20072017",
+        "20082918",
+        "20117922",
+        "20121505",
+        "20196884",
+        "20269583",
+        "30435",
+        "35644",
+        "36276",
+        "39916",
+        "40290",
+        "51066"
+      ]
+    },
+    {
+      "path": "docs/revision-clinica/vademecum-productos-cloruro-potasio.json",
+      "sha": "0e624674ee866c117c9447fdb4ffc1de0b14db82",
+      "ids": [
+        "1980597",
+        "19939225",
+        "19990900",
+        "19992186",
+        "20039730",
+        "211363"
+      ]
+    },
+    {
+      "path": "docs/revision-clinica/vademecum-productos-dextrosa-rescate.json",
+      "sha": "f5b0d8f3ecc97908e6cab5e60e1092d8e0c15d71",
+      "ids": [
+        "1982214",
+        "19947844",
+        "19947845",
+        "19983524",
+        "19989105",
+        "20023188",
+        "20025907",
+        "20103166",
+        "20189991",
+        "211533",
+        "29517"
+      ]
+    },
+    {
+      "path": "docs/revision-clinica/vademecum-productos-doxiciclina-oral.json",
+      "sha": "2572b5839fcb838b8f608a2242a8bbd42f96497a",
+      "ids": [
+        "19914382",
+        "19930858",
+        "19950177",
+        "19964165",
+        "19965101",
+        "19965102",
+        "19965104",
+        "20018396",
+        "20044823",
+        "20067176",
+        "20098978",
+        "20139015",
+        "20161860",
+        "20198505",
+        "39817"
+      ]
+    },
+    {
+      "path": "docs/revision-clinica/vademecum-productos-empagliflozina.json",
+      "sha": "99daeb5776b7732730ff28c0bb8a19a20af0d983",
+      "ids": [
+        "20061998",
+        "20073367",
+        "20101182",
+        "20101206",
+        "20108712",
+        "20126285",
+        "20254199",
+        "20254544",
+        "20269227",
+        "20299901",
+        "20299906"
+      ]
+    },
+    {
+      "path": "docs/revision-clinica/vademecum-productos-falla-aguda.json",
+      "sha": "879f2cd4b98d64f667cf014876329548cafcc6ed",
+      "ids": [
+        "1981018",
+        "19914227",
+        "19935545",
+        "19941379",
+        "19942779",
+        "19950159",
+        "19966226",
+        "19967634",
+        "19973360",
+        "19996392",
+        "20011388",
+        "20067799",
+        "20068276",
+        "20087310",
+        "20089372",
+        "20096467",
+        "20228695",
+        "20251733",
+        "20308699",
+        "20325256",
+        "208477",
+        "230147",
+        "23947",
+        "27407",
+        "42216",
+        "46040",
+        "55012"
+      ]
+    },
+    {
+      "path": "docs/revision-clinica/vademecum-productos-fenitoina-contraste.json",
+      "sha": "303c0cd8a8ed6b91f10089ac7278612474afff42",
+      "ids": [
+        "20040082",
+        "20097693",
+        "30051"
+      ]
+    },
+    {
+      "path": "docs/revision-clinica/vademecum-productos-fenitoina-parenteral.json",
+      "sha": "70155cedff6650e1ff2a9facdd9c8d85f2be21f8",
+      "ids": [
+        "19956452",
+        "19990588",
+        "20019155",
+        "20028809"
+      ]
+    },
+    {
+      "path": "docs/revision-clinica/vademecum-productos-fosfomicina-contraste.json",
+      "sha": "b05f41909f20ac62b66dd05adb60d2c61bfa944c",
+      "ids": [
+        "20071230",
+        "20071649",
+        "20084157",
+        "20168261"
+      ]
+    },
+    {
+      "path": "docs/revision-clinica/vademecum-productos-fosfomicina-trometamol-oral.json",
+      "sha": "e7128f9d13f6f5f02a4b1c61a7cd78330e7331cd",
+      "ids": [
+        "19943837",
+        "20023694",
+        "20059406",
+        "20084157",
+        "20150573",
+        "20168261"
+      ]
+    },
+    {
+      "path": "docs/revision-clinica/vademecum-productos-glucagon.json",
+      "sha": "6305ba14562758c7dcf66b4204a0fc13c8df8a92",
+      "ids": [
+        "208565"
+      ]
+    },
+    {
+      "path": "docs/revision-clinica/vademecum-productos-gluconato-calcio.json",
+      "sha": "fdd9e567fd2d367554500ff2e3fb3eeac11138cb",
+      "ids": [
+        "19900905",
+        "19997831",
+        "20002038",
+        "20039073"
+      ]
+    },
+    {
+      "path": "docs/revision-clinica/vademecum-productos-heparinas.json",
+      "sha": "d587f8646c68250d45981f0214b954b32e9685a0",
+      "ids": [
+        "19942878",
+        "19950452",
+        "19960639",
+        "19960640",
+        "19960641",
+        "19960642",
+        "19970942",
+        "19995297",
+        "20007986",
+        "20029707",
+        "20084685",
+        "20084686",
+        "20084687",
+        "20084690",
+        "20158775",
+        "20222858",
+        "20270894",
+        "20274482",
+        "206903",
+        "36240",
+        "36241",
+        "56400",
+        "56401"
+      ]
+    },
+    {
+      "path": "docs/revision-clinica/vademecum-productos-hidralazina-nifedipino.json",
+      "sha": "823accf42a9b86a6fed26f9bb281a590611b9bb2",
+      "ids": [
+        "19938609",
+        "19938610",
+        "20019956",
+        "20025310",
+        "20061399",
+        "20217730",
+        "20222399"
+      ]
+    },
+    {
+      "path": "docs/revision-clinica/vademecum-productos-hierro-iv-ic.json",
+      "sha": "80dae2628785a218000473edc8028247be28cb0e",
+      "ids": [
+        "13358",
+        "19949577",
+        "19954863",
+        "20037853",
+        "20042955",
+        "20043426",
+        "20109030",
+        "20120320",
+        "20121570",
+        "20201425",
+        "20235717",
+        "20251804",
+        "20285101",
+        "20300149"
+      ]
+    },
+    {
+      "path": "docs/revision-clinica/vademecum-productos-ibp-iv.json",
+      "sha": "bba8ad1aa14e71fd6760d023099fe240b1e24a13",
+      "ids": [
+        "19922566",
+        "19986854",
+        "19989805",
+        "20039985",
+        "20044344",
+        "20062744",
+        "20194118",
+        "20199295",
+        "20200408",
+        "20211124",
+        "20212743",
+        "20220123",
+        "20228311",
+        "20286244"
+      ]
+    },
+    {
+      "path": "docs/revision-clinica/vademecum-productos-idarucizumab.json",
+      "sha": "5fddfc01464412eec1ff5c35d33b5139b34c1489",
+      "ids": [
+        "20102557"
+      ]
+    },
+    {
+      "path": "docs/revision-clinica/vademecum-productos-insulina-regular.json",
+      "sha": "48f23881ab3210278c4946b333d1dea4a6148a9f",
+      "ids": [
+        "20013207",
+        "20021159",
+        "20061250",
+        "20061253"
+      ]
+    },
+    {
+      "path": "docs/revision-clinica/vademecum-productos-labetalol.json",
+      "sha": "bab5559785e2fd720d3c6b93018c35165a7b9622",
+      "ids": [
+        "20004699",
+        "20068280",
+        "20087030",
+        "20090031",
+        "20104881"
+      ]
+    },
+    {
+      "path": "docs/revision-clinica/vademecum-productos-levetiracetam-contraste.json",
+      "sha": "089945e72513b7856a87bf7ff76fb6b967fa7c8d",
+      "ids": [
+        "19936411",
+        "19936412",
+        "19975838",
+        "20007895",
+        "20007896",
+        "20020763",
+        "20058621",
+        "20078014",
+        "20087268",
+        "20087493",
+        "20098490",
+        "20107174",
+        "20107900",
+        "20115342",
+        "20115343",
+        "20122152",
+        "20156587",
+        "20188484",
+        "20190497",
+        "20195010",
+        "20203837",
+        "20204628",
+        "20215278",
+        "20264054",
+        "20266473"
+      ]
+    },
+    {
+      "path": "docs/revision-clinica/vademecum-productos-levetiracetam-parenteral.json",
+      "sha": "d0ceb2381c4aba050cf13cbb8cc1cc3d5b2ca8c0",
+      "ids": [
+        "19999765",
+        "20194948",
+        "20204275",
+        "20232966",
+        "20251745",
+        "20266907",
+        "20278152"
+      ]
+    },
+    {
+      "path": "docs/revision-clinica/vademecum-productos-losartan.json",
+      "sha": "f7fad89d5caf89a4f81aba94c7a18491f181b3b6",
+      "ids": [
+        "19929989",
+        "19931835",
+        "19932984",
+        "19940171",
+        "19944682",
+        "19965332",
+        "19965499",
+        "19975017",
+        "19980115",
+        "19996998",
+        "19998202",
+        "20003175",
+        "20010197",
+        "20027707",
+        "20032072",
+        "20032566",
+        "20032631",
+        "20042807",
+        "20045848",
+        "20049336",
+        "20049373",
+        "20051543",
+        "20059016",
+        "20062603",
+        "20062604",
+        "20068256",
+        "20102676",
+        "20119982",
+        "20123643",
+        "20123645",
+        "20156689",
+        "20159121",
+        "20189581",
+        "20190175",
+        "20206146",
+        "20211791",
+        "20216320",
+        "20216324",
+        "20220081",
+        "20221051",
+        "20244612",
+        "224830",
+        "59605",
+        "59606"
+      ]
+    },
+    {
+      "path": "docs/revision-clinica/vademecum-productos-meropenem.json",
+      "sha": "fa6f9b572678de8c747b288f843f2942123e2883",
+      "ids": [
+        "19942150",
+        "19942152",
+        "19961388",
+        "19973889",
+        "19978219",
+        "19981441",
+        "19987994",
+        "20010367",
+        "20010368",
+        "20010477",
+        "20010478",
+        "20085484",
+        "20087663",
+        "20087664",
+        "20113369",
+        "201199",
+        "201200",
+        "20125165",
+        "20125407",
+        "20159905",
+        "20170276",
+        "20171232",
+        "20179740",
+        "20180776",
+        "20180947",
+        "20190430",
+        "20256325",
+        "20272425"
+      ]
+    },
+    {
+      "path": "docs/revision-clinica/vademecum-productos-metoprolol-succinato.json",
+      "sha": "083e144a6cda8a210965082793364099b1e446c7",
+      "ids": [
+        "19901250",
+        "19927923",
+        "200541",
+        "20056444",
+        "20263636",
+        "20263856",
+        "33788"
+      ]
+    },
+    {
+      "path": "docs/revision-clinica/vademecum-productos-metoprolol-tartrato-contraste.json",
+      "sha": "4633982c50db7a6fde8873ee873404d10d57dd70",
+      "ids": [
+        "19924180",
+        "19943526",
+        "19943592",
+        "19961415",
+        "19976470",
+        "19992946",
+        "20071992",
+        "20149724",
+        "20278182",
+        "39210",
+        "39227",
+        "50707"
+      ]
+    },
+    {
+      "path": "docs/revision-clinica/vademecum-productos-misoprostol.json",
+      "sha": "fa0777c279ce821e671e745b2601cd45eb945dc6",
+      "ids": [
+        "19914260",
+        "20010043",
+        "20012577",
+        "20156906",
+        "20189624"
+      ]
+    },
+    {
+      "path": "docs/revision-clinica/vademecum-productos-nebivolol.json",
+      "sha": "a934cc5327f82309785c161270b9e2a47b8d0ab7",
+      "ids": [
+        "19915315",
+        "19976990",
+        "20001377",
+        "20009025",
+        "20009035",
+        "20009036",
+        "20096167",
+        "20103886",
+        "20106194",
+        "20139204",
+        "20192884",
+        "20232446",
+        "20248755",
+        "20248833",
+        "20256644"
+      ]
+    },
+    {
+      "path": "docs/revision-clinica/vademecum-productos-nitrofurantoina-contraste.json",
+      "sha": "8882342c2edf0b9c914b4cf394698fdb37cac6ca",
+      "ids": [
+        "19985876"
+      ]
+    },
+    {
+      "path": "docs/revision-clinica/vademecum-productos-nitrofurantoina-oral.json",
+      "sha": "10532057602897ce250316378b816110d7b1378c",
+      "ids": [
+        "20017424",
+        "20029519",
+        "20097896",
+        "20242335",
+        "20251866",
+        "20297574",
+        "20297934"
+      ]
+    },
+    {
+      "path": "docs/revision-clinica/vademecum-productos-noradrenalina.json",
+      "sha": "ff8dbd12f2484f67fd412f10d6df86287de14428",
+      "ids": [
+        "19940783",
+        "20056358",
+        "20273430"
+      ]
+    },
+    {
+      "path": "docs/revision-clinica/vademecum-productos-oxitocina.json",
+      "sha": "ec329644c5673a542f674e0c6f5376793f2e7ddc",
+      "ids": [
+        "19969337",
+        "20065030",
+        "20165915",
+        "20166276",
+        "33903"
+      ]
+    },
+    {
+      "path": "docs/revision-clinica/vademecum-productos-piperacilina-tazobactam.json",
+      "sha": "fb482029fb7d04a0e95423e6795ce9fee1169971",
+      "ids": [
+        "19969105",
+        "19974254",
+        "19988366",
+        "20005168",
+        "20005170",
+        "20010839",
+        "20025675",
+        "20057245",
+        "20059801",
+        "20082710",
+        "20089767",
+        "20104180",
+        "20106909",
+        "20110801",
+        "20152991",
+        "20218987",
+        "20224803",
+        "20239556",
+        "203143"
+      ]
+    },
+    {
+      "path": "docs/revision-clinica/vademecum-productos-prednisona-prednisolona-oral.json",
+      "sha": "ce4293b653f2d3123de679b974e0d213cb6083af",
+      "ids": [
+        "19906237",
+        "19912759",
+        "19936154",
+        "19953438",
+        "19967591",
+        "19974253",
+        "19982087",
+        "19984620",
+        "19990437",
+        "19990590",
+        "19997234",
+        "20009756",
+        "20011084",
+        "20036053",
+        "20071241",
+        "20084373",
+        "20093741",
+        "20100049",
+        "20103606",
+        "20107499",
+        "20113595",
+        "20118914",
+        "20128952",
+        "20128975",
+        "20136180",
+        "20136274",
+        "20176203",
+        "20179194",
+        "20179246",
+        "20216528",
+        "20243338",
+        "20261910",
+        "202762",
+        "20600",
+        "230341",
+        "34501",
+        "46144"
+      ]
+    },
+    {
+      "path": "docs/revision-clinica/vademecum-productos-procineticos-iv-contraste.json",
+      "sha": "9e793de8e2e486981242022a0054b333637b08f7",
+      "ids": [
+        "1980019",
+        "19909576",
+        "19927476",
+        "19930423",
+        "19931879",
+        "19932174",
+        "19933831",
+        "19941418",
+        "19943882",
+        "19951449",
+        "19955371",
+        "19956045",
+        "19956364",
+        "19962961",
+        "19964640",
+        "19969624",
+        "19993923",
+        "19995047",
+        "19998587",
+        "20005687",
+        "200107",
+        "20023524",
+        "20035539",
+        "20043363",
+        "20050909",
+        "20077703",
+        "20099136",
+        "20158221",
+        "20162259",
+        "230145",
+        "25798",
+        "34403"
+      ]
+    },
+    {
+      "path": "docs/revision-clinica/vademecum-productos-protamina.json",
+      "sha": "15e1ad87b41e3a56f0d3bc239be0be7e4471bf59",
+      "ids": [
+        "20079687"
+      ]
+    },
+    {
+      "path": "docs/revision-clinica/vademecum-productos-sulfato-magnesio.json",
+      "sha": "fbf1a2d1c56c0d9d4dd7715f8cc6b07a65cd84a2",
+      "ids": [
+        "19910142",
+        "19935299",
+        "33519"
+      ]
+    },
+    {
+      "path": "docs/revision-clinica/vademecum-productos-tmp-smx-contraste.json",
+      "sha": "1663b0fc64b623e1b9c1be2e4bb8f437bbe16671",
+      "ids": [
+        "1983899",
+        "19968293",
+        "19987851",
+        "20046655",
+        "35036",
+        "41192",
+        "51064"
+      ]
+    },
+    {
+      "path": "docs/revision-clinica/vademecum-productos-tmp-smx-iv.json",
+      "sha": "c603ef1a582dcfdcbf3edc607b0c741841c22535",
+      "ids": [
+        "1983899",
+        "19968293",
+        "19995087",
+        "20007755",
+        "20012960",
+        "20030944",
+        "20046655",
+        "32695",
+        "35036",
+        "41192",
+        "51064"
+      ]
+    },
+    {
+      "path": "docs/revision-clinica/vademecum-productos-tmp-smx-oral.json",
+      "sha": "4ec9aa1c5d0d87e5835524fbb5e5be1ae0f7a364",
+      "ids": [
+        "1983899",
+        "19904212",
+        "19939728",
+        "19940672",
+        "19942964",
+        "19943616",
+        "19951050",
+        "19951051",
+        "19968217",
+        "19968222",
+        "19968293",
+        "19979552",
+        "19985112",
+        "20007872",
+        "20046655",
+        "20050101",
+        "20075237",
+        "20077704",
+        "20078492",
+        "20107318",
+        "20119862",
+        "20128171",
+        "20128365",
+        "20291789",
+        "20678",
+        "20679",
+        "26915",
+        "34239",
+        "35036",
+        "38360",
+        "38361",
+        "41192",
+        "42580",
+        "43640",
+        "44232",
+        "51063",
+        "51064",
+        "54071",
+        "54532",
+        "56152"
+      ]
+    },
+    {
+      "path": "docs/revision-clinica/vademecum-productos-valsartan.json",
+      "sha": "85661ba3c55af1132936cbf7fc5ced23f39253df",
+      "ids": [
+        "19930410",
+        "19930412",
+        "19937175",
+        "19942323",
+        "19942801",
+        "19942802",
+        "19965195",
+        "19975970",
+        "19975971",
+        "19978105",
+        "20037717",
+        "20039358",
+        "20039359",
+        "20044090",
+        "20047166",
+        "20048817",
+        "20097760",
+        "20157346"
+      ]
+    },
+    {
+      "path": "docs/revision-clinica/vademecum-productos-vasoactivos-variceales.json",
+      "sha": "ea60f5e73a8c54bd98ccabfd2977048488059693",
+      "ids": [
+        "19979420",
+        "20007947",
+        "20131527",
+        "20215015",
+        "228254",
+        "228256"
+      ]
+    },
+    {
+      "path": "docs/revision-clinica/acido-tranexamico-control-documental.json",
+      "sha": "fc9a2d2111b8284beb22198aefd32603f7ae64f7",
+      "ids": []
+    },
+    {
+      "path": "docs/revision-clinica/antimalaricos-orales-cum-20261228.json",
+      "sha": "77bf5a6d8e6c672ab94090d5f2c54f9cb9086903",
+      "ids": [
+        "19943341",
+        "19973372",
+        "20134036",
+        "20175128",
+        "20239141",
+        "20305885"
+      ]
+    },
+    {
+      "path": "docs/revision-clinica/antimalaricos-parenterales-cum-20261228.json",
+      "sha": "82c4381203a38746c19e157e97fd6101b2863b8f",
+      "ids": [
+        "20005913",
+        "20012776"
+      ]
+    },
+    {
+      "path": "docs/revision-clinica/falla-aguda-conciliacion-regulatoria-20261226.json",
+      "sha": "44bdc1b5c5edcd9aa842280a1ad51d932baacb51",
+      "ids": [
+        "1981018",
+        "19935545",
+        "19940783",
+        "19941379",
+        "19942779",
+        "19950159",
+        "19966226",
+        "19967634",
+        "19996392",
+        "20011388",
+        "20056358",
+        "20067799",
+        "20068276",
+        "20087310",
+        "20089372",
+        "20096467",
+        "20228695",
+        "20251733",
+        "20273430",
+        "20308699",
+        "20325256",
+        "230147",
+        "23947",
+        "27407",
+        "42216",
+        "55012"
+      ]
+    },
+    {
+      "path": "docs/revision-clinica/gluconato-calcio-control-documental.json",
+      "sha": "59f5454b24ff49a083860c31fa2fc7e08be71b86",
+      "ids": []
+    },
+    {
+      "path": "docs/revision-clinica/insuficiencia-cardiaca-aguda-control-documental.json",
+      "sha": "73cb38ad18ebe3538561d4b10432f95ade11a56f",
+      "ids": []
+    },
+    {
+      "path": "docs/revision-clinica/misoprostol-control-documental.json",
+      "sha": "d4f9708118c1c98d210829b1f66d6dee471448a5",
+      "ids": []
+    },
+    {
+      "path": "docs/revision-clinica/oxitocina-control-documental.json",
+      "sha": "b376e7cca1134ffb3b2c8261cd17a4d4bb0f1a47",
+      "ids": []
+    },
+    {
+      "path": "docs/revision-clinica/uterotonicos-rescate-control-documental.json",
+      "sha": "bf903dcc89067e192d5c20699750d80af80011f7",
+      "ids": [
+        "19969337",
+        "20065030",
+        "20165915",
+        "20166276",
+        "33903"
+      ]
+    }
+  ],
+  "excluidos_administrativos": [
+    "docs/revision-clinica/vademecum-inventario-rutas.json",
+    "docs/revision-clinica/vademecum-kit-obstetrico-3280.json",
+    "docs/revision-clinica/vademecum-marco-normativo.json"
+  ],
+  "fuentes": [
+    {
+      "corte": "oct",
+      "estado": "vigente",
+      "documento": "146366",
+      "sha256": "ae82ff132c489d3b4db2f96526bc2c2d532f5363cc8f36e0136c44207c2f05c8",
+      "paginas": 397,
+      "filas_coincidentes": 793,
+      "expedientes_coincidentes": 793,
+      "rechazadas": []
+    },
+    {
+      "corte": "oct",
+      "estado": "temporal",
+      "documento": "146368",
+      "sha256": "a03c973eacd81203f92180bb5b5719c40e0106d9b3dace12efb309098af91911",
+      "paginas": 108,
+      "filas_coincidentes": 56,
+      "expedientes_coincidentes": 46,
+      "rechazadas": []
+    },
+    {
+      "corte": "nov",
+      "estado": "vigente",
+      "documento": "146422",
+      "sha256": "0b742c8bd9f05ac5ba26f3695651e4e39a0a26f7c10b5b1c388c51f888f3a5df",
+      "paginas": 454,
+      "filas_coincidentes": 795,
+      "expedientes_coincidentes": 795,
+      "rechazadas": []
+    },
+    {
+      "corte": "nov",
+      "estado": "temporal",
+      "documento": "146420",
+      "sha256": "94424386285d63f28865ac9d41f95d26c2ff84ec7ba007f3a79bdb58f97ebaf5",
+      "paginas": 84,
+      "filas_coincidentes": 71,
+      "expedientes_coincidentes": 71,
+      "rechazadas": []
+    },
+    {
+      "corte": "nov",
+      "estado": "negado",
+      "documento": "146418",
+      "sha256": "bc9a632b03d6bf6622b687e31751aea3e29139af0558c1de1ec1675b0ef13ed4",
+      "paginas": 160,
+      "filas_coincidentes": 5,
+      "expedientes_coincidentes": 5,
+      "rechazadas": []
+    },
+    {
+      "corte": "nov",
+      "estado": "vencido",
+      "documento": "146421",
+      "sha256": "3251fc304ca0ba9b2ba822fe688b22d092f1881101c5aa15a5083a1a37acb653",
+      "paginas": 1109,
+      "filas_coincidentes": 4,
+      "expedientes_coincidentes": 4,
+      "rechazadas": []
+    },
+    {
+      "corte": "nov",
+      "estado": "cancelado",
+      "documento": "146416",
+      "sha256": "762d6ef57fa1beabd2cb37502ca131a8b0943fcf7f2a027a906f958041a7e7f6",
+      "paginas": 59,
+      "filas_coincidentes": 0,
+      "expedientes_coincidentes": 0,
+      "rechazadas": []
+    },
+    {
+      "corte": "nov",
+      "estado": "renovacion",
+      "documento": "146417",
+      "sha256": "97dcc1f685310391ae887c46038560e82c1ab3e30ac9ee98f8574fde7b4a52f6",
+      "paginas": 5,
+      "filas_coincidentes": 10,
+      "expedientes_coincidentes": 10,
+      "rechazadas": []
+    },
+    {
+      "corte": "nov",
+      "estado": "suspendido",
+      "documento": "146419",
+      "sha256": "0d6b487758e0ef33dfa5a8b5261ed6dbea0c56ee95b954b22d16b55119b2856d",
+      "paginas": 2,
+      "filas_coincidentes": 0,
+      "expedientes_coincidentes": 0,
+      "rechazadas": []
+    }
+  ],
+  "conteos": {
+    "mismo_estado": 826,
+    "solo_noviembre": 50,
+    "solo_octubre": 4,
+    "cambia_estado_listado": 9,
+    "sin_coincidencia_en_ambos": 9,
+    "titular_linea_distinta": 13
+  },
+  "expedientes_unicos": 898,
+  "expedientes_noviembre": 885,
+  "aprobacion_asistencial": false,
+  "stock_ips_confirmado": false,
+  "cambia_pauta_activa": false
+}
