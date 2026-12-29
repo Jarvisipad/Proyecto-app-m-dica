@@ -1,0 +1,95 @@
+{
+  "fecha_colombia": "2026-12-29",
+  "fuente": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+  "consulta": "upper(principioactivo) like '%GLUCAGON%' OR upper(principioactivo) like '%GLUCAGÓN%' OR upper(producto) like '%GLUCAGEN%' OR upper(producto) like '%BAQSIMI%' OR upper(producto) like '%GVOKE%' OR upper(producto) like '%ZEGALOGUE%' OR upper(atc) like 'H04AA%' OR expediente='208565'",
+  "filas": 18,
+  "cum_unicos": 3,
+  "expedientes": 1,
+  "activos_nominales": 3,
+  "muestras_activas": 1,
+  "productos": [
+    {
+      "expediente": "208565",
+      "consecutivo": "1",
+      "producto": "GLUCAGEN INYECTABLE",
+      "registro": "INVIMA 2018MBT-006303-R2",
+      "estado_registro": "Vigente",
+      "estado_cum": "Activo",
+      "muestra": false,
+      "mg_vial": 1.0,
+      "presentacion": "CAJA CON FRASCO VIAL CON POLVO LIOFILIZADO + VIAL CON SOLVENTE.",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA",
+        "SUBCUTANEA"
+      ],
+      "filas": 6,
+      "fecha_activo": "11/10/2006",
+      "rol": [
+        "FABRICANTE",
+        "IMPORTADOR"
+      ],
+      "stock_ips": null,
+      "ipp_colombia_final_verificado": false,
+      "uso_asistencial_aprobado": false
+    },
+    {
+      "expediente": "208565",
+      "consecutivo": "2",
+      "producto": "GLUCAGEN INYECTABLE",
+      "registro": "INVIMA 2018MBT-006303-R2",
+      "estado_registro": "Vigente",
+      "estado_cum": "Activo",
+      "muestra": true,
+      "mg_vial": 1.0,
+      "presentacion": "MUESTRA MEDICA: CAJA POR 1 VIALSIN DATODE POLVO LIOFILIZADO + VIAL DE SOLVENTE",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA",
+        "SUBCUTANEA"
+      ],
+      "filas": 6,
+      "fecha_activo": "05/03/2018",
+      "rol": [
+        "FABRICANTE",
+        "IMPORTADOR"
+      ],
+      "stock_ips": null,
+      "ipp_colombia_final_verificado": false,
+      "uso_asistencial_aprobado": false
+    },
+    {
+      "expediente": "208565",
+      "consecutivo": "3",
+      "producto": "GLUCAGEN INYECTABLE",
+      "registro": "INVIMA 2018MBT-006303-R2",
+      "estado_registro": "Vigente",
+      "estado_cum": "Activo",
+      "muestra": false,
+      "mg_vial": 1.0,
+      "presentacion": "CAJA POR 1 VIAL DE VIDRIO TIPO I Y JERINGA PRELLENADA DE 1.1 ML DE SOLVENTE (AGUA ESTÉRIL) (HYPOKIT®)",
+      "vias_cum": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA",
+        "SUBCUTANEA"
+      ],
+      "filas": 6,
+      "fecha_activo": "12/01/2026",
+      "rol": [
+        "FABRICANTE",
+        "IMPORTADOR"
+      ],
+      "stock_ips": null,
+      "ipp_colombia_final_verificado": false,
+      "uso_asistencial_aprobado": false
+    }
+  ],
+  "formas_extranjeras_sin_cum_en_consulta": [
+    "Baqsimi",
+    "Gvoke",
+    "Zegalogue"
+  ],
+  "no_inferir_disponibilidad": true,
+  "infusion_glucagen_bloqueada_en_candidato": true,
+  "referencia_acta": "https://www.invima.gov.co/biblioteca/preview/124130#page=106"
+}
