@@ -23,7 +23,8 @@ const matrices = [
   {name:'disnea-aguda-tep-candidato-integrado-v1',entry:'TP01',expected:26,header:'| ID | Evaluación/acción propuesta | Decisión |'},
   {name:'sincope-candidato-integrado-v1',entry:'SI01',expected:26,header:'| ID | Evaluación/acción propuesta | Decisión |'},
   {name:'dengue-candidato-integrado-v1',entry:'DG01',expected:27,header:'| ID | Evaluación/acción propuesta | Decisión |'},
-  {name:'malaria-candidato-integrado-v1',entry:'ML01',expected:27,header:'| ID | Evaluación/acción propuesta | Decisión |'}
+  {name:'malaria-candidato-integrado-v1',entry:'ML01',expected:27,header:'| ID | Evaluación/acción propuesta | Decisión |'},
+  {name:'anafilaxia-candidato-integrado-v1',entry:'AN01',expected:25,header:'| ID | Evaluación/acción propuesta | Decisión |'}
 ];
 function graphFromTable(doc, header) {
   const lines = doc.split(/\r?\n/);
@@ -123,7 +124,7 @@ for(const conf of matrices){
 const hic=read('hemorragia-intracerebral-candidato-20261227');
 total+=auditMermaid(hic);
 console.log('hemorragia intracerebral: 17/17 IDs explícitos alcanzables');
-assert.equal(total,432);
+assert.equal(total,457);
 // Casos negativos: referencias inválidas, duplicado, rango invertido, huérfano,
 // contrato eliminado, cruce a alta, y destino Mermaid no declarado.
 const as=read(matrices[0].name), cfg=matrices[0];
@@ -183,4 +184,8 @@ const ml=read(matrices[16].name), mcfg=matrices[16];
 reject(()=>auditTable(ml.replace('ML02 evaluación clínica; ML25 registro territorial si corresponde.','ML99 evaluación clínica; ML25 registro territorial si corresponde.'),mcfg));
 reject(()=>auditTable(ml.replace('| ML27 |','| ML26 |'),mcfg));
 reject(()=>auditTable(ml.replace('ML02 evaluación clínica; ML25 registro territorial si corresponde.','ML02 evaluación clínica.'),mcfg));
-console.log('43 mutaciones negativas rechazadas; 432 nodos documentales, 18 matrices/diagramas, no prueba clínica ni navegador.');
+const an=read(matrices[17].name), ancfg=matrices[17];
+reject(()=>auditTable(an.replace('AN02. |','AN99. |'),ancfg));
+reject(()=>auditTable(an.replace('| AN25 |','| AN24 |'),ancfg));
+reject(()=>auditTable(an.replace('AN25 si todo verificado; AN22 si falta reevaluación; AN23 si no hay capacidad.','AN22 si falta reevaluación; AN23 si no hay capacidad.'),ancfg));
+console.log('46 mutaciones negativas rechazadas; 457 nodos documentales, 19 matrices/diagramas, no prueba clínica ni navegador.');
