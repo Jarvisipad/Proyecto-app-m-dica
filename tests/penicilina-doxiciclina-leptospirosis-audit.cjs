@@ -1,0 +1,29 @@
+'use strict';
+const a=require('node:assert/strict'),fs=require('node:fs'),p=require('node:path');
+const dir=p.resolve(__dirname,'../docs/revision-clinica'),r=n=>fs.readFileSync(p.join(dir,n),'utf8');
+const m=JSON.parse(r('vademecum-penicilina-g-doxiciclina-leptospirosis.json')),doc=r('penicilina-g-doxiciclina-leptospirosis-colombia-20261229.md'),le=r('leptospirosis-candidato-integrado-v1.md'),d=r('doxiciclina-respiratoria-20261227.md');
+function contract(x,s,l,d){
+ a.deepEqual([x.raw_filas,x.hydrate_filas,x.expedientes,x.cum_unicos,x.aprobado],[309,309,31,209,false]);
+ const pen=x.penicilina_nueva,dx=x.doxiciclina_reutilizada,c=x.contraste;
+ a.deepEqual(pen.map(i=>i.expediente),['218000','220027','20046872','20046873']);
+ a.equal(new Set([...pen,...dx,...c].map(i=>i.expediente)).size,31);
+ a.deepEqual(pen.map(i=>[i.cantidad,i.cum.length,i.cum.filter(j=>j.estado==='Activo').length,i.registro_noviembre.pagina,i.registro_noviembre.fila]),[['5000000',14,4,41,846],['1000000',18,8,42,866],['5000000',2,2,204,4261],['1000000',2,2,204,4262]]);
+ for(const i of [...pen,...dx,...c]){a.equal(i.activacion,false);a.equal(i.inserto_final_local_verificado,false);a.equal(i.registro_noviembre.id,'146422');a.ok(i.registro_noviembre.linea.includes(i.expediente));}
+ for(const i of pen){a.equal(i.atc,'J01CE01');a.deepEqual(i.vias,['INTRAMUSCULAR','INTRAVENOSA']);a.ok(i.forma.includes('SOLUCION'));a.ok(i.cum.every(j=>j.muestra==='No'));a.ok(i.principio.includes('SODICA')||i.principio.includes('SÓDICA'));a.equal(i.cum.reduce((t,j)=>t+j.filas,0),i.filas);}
+ a.equal(new Set(pen.flatMap(i=>i.cum.map(j=>i.expediente+'-'+j.consecutivo))).size,36);
+ a.equal(dx.length,15);a.equal(dx.reduce((n,i)=>n+i.cum_reutilizados,0),92);a.ok(dx.every(i=>i.referencia_matriz==='vademecum-productos-doxiciclina-oral.json'&&!Object.hasOwn(i,'cum')));
+ const dx100=dx.filter(i=>i.grupo==='doxiciclina_reutilizada');a.deepEqual([dx100.length,dx100.reduce((t,i)=>t+i.cum_reutilizados,0),dx100.reduce((t,i)=>t+i.activos_nominales,0)],[13,88,46]);a.ok(dx100.every(i=>i.cantidad==='100'&&i.atc==='J01AA02'&&i.vias[0]==='ORAL'));
+ a.equal(dx.find(i=>i.expediente==='19965104').grupo,'fucidox_atc_dental');a.equal(dx.find(i=>i.expediente==='19965104').atc,'A01AB22');a.equal(dx.find(i=>i.expediente==='20067176').grupo,'oracea_40');a.equal(dx.find(i=>i.expediente==='20067176').cantidad,'40');
+ a.equal(c.find(i=>i.expediente==='20146885').cantidad,'240000');a.equal(c.find(i=>i.expediente==='20146885').grupo,'benzatinica');
+ for(const i of c.filter(j=>j.grupo==='benzatinica'||j.grupo==='procaina'))a.deepEqual(i.vias,['INTRAMUSCULAR']);
+ a.deepEqual(x.resumen,{doxiciclina_reutilizada:[13,94,88,46,9],procaina:[2,37,25,17,0],penicilina_sodica:[4,72,36,16,0],benzatinica:[8,94,51,33,0],fucidox_atc_dental:[1,1,1,1,0],penicilina_v:[2,5,5,5,0],oracea_40:[1,6,3,3,1]});
+ const v=x.vibramicina_historica;a.deepEqual([v.expediente,v.estado,v.fecha_vencimiento,v.registro_noviembre.id,v.registro_noviembre.pagina,v.registro_noviembre.fila,v.cum_en_consulta,v.activacion],['19968640','vencido','2023-07-13','146421',891,17816,0,false]);
+ a.equal((s.match(/^\| PD\d\d \|/gm)||[]).length,13);
+ for(const [id,phrase] of Object.entries({PD01:'No usar esquema EPOC',PD02:'No presentar Vibramicina como producto vigente',PD03:'No recalcular dosis por masa de sal',PD04:'no hay CUM IV en consulta',PD05:'No asumir que todo IPP colombiano cambió',PD07:'No fusionar las dosis',PD08:'nunca administrar suspensión depot por vía IV',PD09:'No dividir por volumen de solvente agregado',PD10:'No inferir concentración final',PD11:'ni interpolar CrCl=10',PD12:'No atribuir deterioro a reacción benigna',PD13:'No inferir existencias'}))a.ok(s.split('\n').find(l=>l.startsWith('| '+id+' |'))?.includes(phrase),id+' '+phrase);
+ a.ok(l.includes('no activar diluciones extranjeras ni ajustar por masa de sal'));a.ok(l.includes('Ninguna modificación al motor ni aprobación clínica'));a.ok(d.includes('vencido 13/07/2023'));a.ok(d.includes('no traslada pauta de EPOC o NAC'));
+}
+contract(m,doc,le,d);
+for(const f of [x=>x.penicilina_nueva[0].cantidad='1000000',x=>x.penicilina_nueva[0].vias=['INTRAMUSCULAR'],x=>x.penicilina_nueva[0].activacion=true,x=>x.penicilina_nueva[0].inserto_final_local_verificado=true,x=>x.doxiciclina_reutilizada[0].cum=[],x=>x.doxiciclina_reutilizada.find(i=>i.expediente==='20067176').cantidad='100',x=>x.doxiciclina_reutilizada.find(i=>i.expediente==='19965104').grupo='doxiciclina_reutilizada',x=>x.contraste.find(i=>i.expediente==='20146885').cantidad='2400000',x=>x.contraste.find(i=>i.grupo==='benzatinica').vias.push('INTRAVENOSA'),x=>x.vibramicina_historica.estado='vigente',x=>x.vibramicina_historica.activacion=true]){const y=JSON.parse(JSON.stringify(m));f(y);a.throws(()=>contract(y,doc,le,d),a.AssertionError);}
+for(const [x,y] of [['No usar esquema EPOC','Usar esquema EPOC'],['No presentar Vibramicina como producto vigente','Presentar Vibramicina como producto vigente'],['nunca administrar suspensión depot por vía IV','administrar suspensión depot por vía IV'],['No dividir por volumen de solvente agregado','Dividir por volumen de solvente agregado'],['ni interpolar CrCl=10','interpolar CrCl=10'],['No atribuir deterioro a reacción benigna','Atribuir deterioro a reacción benigna']]){const v=doc.replace(x,y);a.notEqual(v,doc);a.throws(()=>contract(m,v,le,d),a.AssertionError);}
+a.equal(2*7,14);a.equal(1.5*4,6);a.equal(2*4,8);a.equal(4*4,16);a.equal(5000000/500000,10);a.equal(5000000/1000000,5);a.equal(1500000/500000,3);a.equal(1500000/1000000,1.5);a.equal((1.68*6).toFixed(2),'10.08');a.equal((1.68*8).toFixed(2),'13.44');a.equal((1.68*16).toFixed(2),'26.88');
+console.log('PASS penicilina/doxiciclina: 36 CUM nuevos, 92 reutilizados, 13 hallazgos, 17 mutantes rechazados, 11 comprobaciones aritméticas; sin validación clínica.');

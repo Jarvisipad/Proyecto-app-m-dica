@@ -59,3 +59,6 @@
 
 ## Validación pendiente
 Conciliar esquema adulto, preparación, producto colombiano, contraindicaciones y ajustes específicos; ruta pediátrica/obstétrica diferenciada fuera del alcance; capacidad de soporte/remisión, laboratorio territorial y flujo de notificación. Revisión por Emiro antes de uso. Ninguna modificación al motor ni aprobación clínica. No publica ni certifica atención real.
+
+### Conciliación posterior (29/12/2026, 17:15 Colombia)
+Ver [penicilina G sódica y doxiciclina](penicilina-g-doxiciclina-leptospirosis-colombia-20261229.md), PD01–PD13, y [matriz](vademecum-penicilina-g-doxiciclina-leptospirosis.json). Cuatro expedientes sódicos, 36 CUM nuevos, 16 activos nominales; no equivalencia con benzatínica/procaínica. Doxiciclina 92 CUM reutilizados, 13 expedientes de 100 mg J01AA02, Fucidox ATC dental en contraste y Oracea 40 mg excluida. Vibramicina exp19968640 figura vencida 13/07/2023 en listado noviembre. Diferencias de dosis y preparación por sal y producto; no activar diluciones extranjeras ni ajustar por masa de sal. Conciliar IPP y función renal antes de una pauta; no demorar estabilización/remisión por duda documental. Ninguna modificación al motor ni aprobación clínica.
