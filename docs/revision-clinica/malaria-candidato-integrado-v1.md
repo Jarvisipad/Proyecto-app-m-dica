@@ -84,3 +84,6 @@ Kit descrito 60 mg: bicarbonato 5% 1 mL y después SSN 0,9% 5 mL IV (10 mg/mL) o
 | MAL18 | Artículo actual de malaria30 trata especie desconocida como solicitud de apoyo; OMS cobertura falciparum. | Separar confirmado sin especie de ausencia confirmación; no cambiar motor sin validación. |
 
 No se cambian dosis ni pantallas activas. Productos exactos, inserto colombiano, protocolo IPS, adaptación por población, versionado de OMS 2026 y revisión médica siguen sin cierre.
+
+### Actualización documental del 28/12/2026, lote de las 23:15
+Se localizó y leyó el lineamiento MinSalud julio 2026 V1 de G6PD, primaquina alta y tafenoquina, 65 páginas. La nueva conciliación privada [antimaláricos orales y G6PD](antimalaricos-orales-g6pd-20261228.md) documenta alcance piloto, dos registros de tafenoquina no comercializados temporalmente, límites de G6PD y discrepancias de formulación. Sustituye la incertidumbre previa sobre existencia del lineamiento nacional, pero no modifica pautas activas ni confirma disponibilidad local. Para ML17–ML19, verificar resultado numérico y método; no activar altas dosis ni tafenoquina por un resultado categórico «normal» sin elegibilidad confirmada. Mantener tratamiento sanguíneo y reevaluación.
