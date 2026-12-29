@@ -22,7 +22,8 @@ const matrices = [
   {name:'arritmias-candidato-integrado-v1',entry:'AR01',expected:26,header:'| ID | Evaluación/acción propuesta | Decisión |'},
   {name:'disnea-aguda-tep-candidato-integrado-v1',entry:'TP01',expected:26,header:'| ID | Evaluación/acción propuesta | Decisión |'},
   {name:'sincope-candidato-integrado-v1',entry:'SI01',expected:26,header:'| ID | Evaluación/acción propuesta | Decisión |'},
-  {name:'dengue-candidato-integrado-v1',entry:'DG01',expected:27,header:'| ID | Evaluación/acción propuesta | Decisión |'}
+  {name:'dengue-candidato-integrado-v1',entry:'DG01',expected:27,header:'| ID | Evaluación/acción propuesta | Decisión |'},
+  {name:'malaria-candidato-integrado-v1',entry:'ML01',expected:27,header:'| ID | Evaluación/acción propuesta | Decisión |'}
 ];
 function graphFromTable(doc, header) {
   const lines = doc.split(/\r?\n/);
@@ -122,7 +123,7 @@ for(const conf of matrices){
 const hic=read('hemorragia-intracerebral-candidato-20261227');
 total+=auditMermaid(hic);
 console.log('hemorragia intracerebral: 17/17 IDs explícitos alcanzables');
-assert.equal(total,405);
+assert.equal(total,432);
 // Casos negativos: referencias inválidas, duplicado, rango invertido, huérfano,
 // contrato eliminado, cruce a alta, y destino Mermaid no declarado.
 const as=read(matrices[0].name), cfg=matrices[0];
@@ -178,4 +179,8 @@ const dg=read(matrices[15].name), dcfg=matrices[15];
 reject(()=>auditTable(dg.replace('DG02 evaluación clínica; DG25 registro territorial si corresponde.','DG99 evaluación clínica; DG25 registro territorial si corresponde.'),dcfg));
 reject(()=>auditTable(dg.replace('| DG27 |','| DG26 |'),dcfg));
 reject(()=>auditTable(dg.replace('DG02 evaluación clínica; DG25 registro territorial si corresponde.','DG02 evaluación clínica.'),dcfg));
-console.log('40 mutaciones negativas rechazadas; 405 nodos documentales, 17 matrices/diagramas, no prueba clínica ni navegador.');
+const ml=read(matrices[16].name), mcfg=matrices[16];
+reject(()=>auditTable(ml.replace('ML02 evaluación clínica; ML25 registro territorial si corresponde.','ML99 evaluación clínica; ML25 registro territorial si corresponde.'),mcfg));
+reject(()=>auditTable(ml.replace('| ML27 |','| ML26 |'),mcfg));
+reject(()=>auditTable(ml.replace('ML02 evaluación clínica; ML25 registro territorial si corresponde.','ML02 evaluación clínica.'),mcfg));
+console.log('43 mutaciones negativas rechazadas; 432 nodos documentales, 18 matrices/diagramas, no prueba clínica ni navegador.');
