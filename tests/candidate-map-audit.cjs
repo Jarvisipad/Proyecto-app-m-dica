@@ -28,7 +28,8 @@ const matrices = [
   {name:'hipoglucemia-candidato-integrado-v1',entry:'HG01',expected:25,header:'| ID | Evaluación/acción propuesta | Decisión |'},
   {name:'accidente-ofidico-candidato-integrado-v1',entry:'OF01',expected:27,header:'| ID | Evaluación/acción propuesta | Decisión |'},
   {name:'intoxicacion-opioides-candidato-integrado-v1',entry:'OP01',expected:26,header:'| ID | Evaluación/acción propuesta | Decisión |'},
-  {name:'intoxicacion-colinergica-candidato-integrado-v1',entry:'OC01',expected:27,header:'| ID | Evaluación/acción propuesta | Decisión |'}
+  {name:'intoxicacion-colinergica-candidato-integrado-v1',entry:'OC01',expected:27,header:'| ID | Evaluación/acción propuesta | Decisión |'},
+  {name:'cefalea-aguda-candidato-integrado-v1',entry:'CF01',expected:27,header:'| ID | Evaluación/acción propuesta | Decisión |'}
 ];
 function graphFromTable(doc, header) {
   const lines = doc.split(/\r?\n/);
@@ -128,7 +129,7 @@ for(const conf of matrices){
 const hic=read('hemorragia-intracerebral-candidato-20261227');
 total+=auditMermaid(hic);
 console.log('hemorragia intracerebral: 17/17 IDs explícitos alcanzables');
-assert.equal(total,562);
+assert.equal(total,589);
 // Casos negativos: referencias inválidas, duplicado, rango invertido, huérfano,
 // contrato eliminado, cruce a alta, y destino Mermaid no declarado.
 const as=read(matrices[0].name), cfg=matrices[0];
@@ -208,4 +209,8 @@ const oc=read(matrices[21].name), occfg=matrices[21];
 reject(()=>auditTable(oc.replace('OC02. |','OC99. |'),occfg));
 reject(()=>auditTable(oc.replace('| OC27 |','| OC26 |'),occfg));
 reject(()=>auditTable(oc.replace('OC27 si disposición médica segura; ',''),occfg));
-console.log('58 mutaciones negativas rechazadas; 562 nodos documentales, 23 matrices/diagramas, no prueba clínica ni navegador.');
+const cf=read(matrices[22].name), cfcfg=matrices[22];
+reject(()=>auditTable(cf.replace('CF02. |','CF99. |'),cfcfg));
+reject(()=>auditTable(cf.replace('| CF27 |','| CF26 |'),cfcfg));
+reject(()=>auditTable(cf.replace('CF27 si disposición médica segura; ',''),cfcfg));
+console.log('61 mutaciones negativas rechazadas; 589 nodos documentales, 24 matrices/diagramas, no prueba clínica ni navegador.');
