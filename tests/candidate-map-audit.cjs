@@ -20,7 +20,8 @@ const matrices = [
   {name:'convulsiones-candidato-integrado-v1',entry:'EP01',expected:26,header:'| ID | Evaluación/acción propuesta | Decisión |'},
   {name:'dolor-toracico-sca-candidato-integrado-v1',entry:'SC01',expected:27,header:'| ID | Evaluación/acción propuesta | Decisión |'},
   {name:'arritmias-candidato-integrado-v1',entry:'AR01',expected:26,header:'| ID | Evaluación/acción propuesta | Decisión |'},
-  {name:'disnea-aguda-tep-candidato-integrado-v1',entry:'TP01',expected:26,header:'| ID | Evaluación/acción propuesta | Decisión |'}
+  {name:'disnea-aguda-tep-candidato-integrado-v1',entry:'TP01',expected:26,header:'| ID | Evaluación/acción propuesta | Decisión |'},
+  {name:'sincope-candidato-integrado-v1',entry:'SI01',expected:26,header:'| ID | Evaluación/acción propuesta | Decisión |'}
 ];
 function graphFromTable(doc, header) {
   const lines = doc.split(/\r?\n/);
@@ -120,7 +121,7 @@ for(const conf of matrices){
 const hic=read('hemorragia-intracerebral-candidato-20261227');
 total+=auditMermaid(hic);
 console.log('hemorragia intracerebral: 17/17 IDs explícitos alcanzables');
-assert.equal(total,352);
+assert.equal(total,378);
 // Casos negativos: referencias inválidas, duplicado, rango invertido, huérfano,
 // contrato eliminado, cruce a alta, y destino Mermaid no declarado.
 const as=read(matrices[0].name), cfg=matrices[0];
@@ -168,4 +169,8 @@ const tp=read(matrices[13].name), tcfg=matrices[13];
 reject(()=>auditTable(tp.replace('TP02. |','TP99. |'),tcfg));
 reject(()=>auditTable(tp.replace('| TP26 |','| TP25 |'),tcfg));
 reject(()=>auditTable(tp.replace('TP26. |','Fin. |'),tcfg));
-console.log('34 mutaciones negativas rechazadas; 352 nodos documentales, 15 matrices/diagramas, no prueba clínica ni navegador.');
+const si=read(matrices[14].name), sicfg=matrices[14];
+reject(()=>auditTable(si.replace('SI02. |','SI99. |'),sicfg));
+reject(()=>auditTable(si.replace('| SI26 |','| SI25 |'),sicfg));
+reject(()=>auditTable(si.replace('SI26. |','Fin. |'),sicfg));
+console.log('37 mutaciones negativas rechazadas; 378 nodos documentales, 16 matrices/diagramas, no prueba clínica ni navegador.');
