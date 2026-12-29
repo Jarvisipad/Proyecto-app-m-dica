@@ -67,3 +67,6 @@ Cifras de estudios y guías para conciliación, no habilitan dosis. Verificar fo
  
 ## Registro de validación
 Pendientes específicos: conciliación metoclopramida, AINE y demás formulaciones por CUM, estado INVIMA, inserto vigente, concentraciones/diluciones, dosis ajustadas y recursos de IPS; contraste consenso ACN completo. Asegurar acceso a TC/lectura, laboratorio, traslado y especialista según IPS. Revisión y firma clínica por Emiro antes de implementación. Ninguna modificación al motor ni aprobación clínica. Pruebas documentales no equivalen a seguridad asistencial ni a prueba en HP/iPad.
+
+### Conciliación farmacológica posterior (29/12/2026, 13:15 Colombia)
+Ver [metoclopramida y ketorolaco: conciliación colombiana](metoclopramida-ketorolaco-conciliacion-colombia-20261229.md), MK01–MK13 y [matriz de productos](vademecum-metoclopramida-ketorolaco.json) para CF19, CF20, CFI10 y CFI11. Incluye 46 CUM IV de metoclopramida ya contrastados por SDA (no elegibles en SDA) y 3 CUM IV/IM nuevos de ketorolaco. No habilitar pauta por concepto histórico ni por etiqueta extranjera; no inferir ketorolaco 60 mg IV. Diferenciar bolsa de ampolla, sal/base y producto con autorización local de exportación. Ninguna modificación al motor ni aprobación clínica.

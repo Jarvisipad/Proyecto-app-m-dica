@@ -1,0 +1,2866 @@
+{
+  "fecha": "2026-12-29",
+  "padre": "7fbcb56875f02be2390643d6786286ae3bc8ea2f",
+  "fuente_cum": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+  "consulta": "upper(principioactivo) like '%METOCLOPRAM%' or upper(principioactivo) like '%KETOROLAC%' or upper(producto) like '%METOCLOPRAM%' or upper(producto) like '%KETOROLAC%' or upper(producto) like '%PRIMPERAN%' or atc in ('A03FA01','M01AB15','S01BC05','M01AE03')",
+  "raw_sha256": "956e9362ef283b10b572d311b342107872b050057013defa07583fb5c73560e4",
+  "hydrate_sha256": "b6598ac3614564ad5dc6899cda7a05eaf13fffc1ed03d7929803e55eeca7b991",
+  "raw_filas": 385,
+  "raw_cum": 228,
+  "raw_expedientes": 39,
+  "hidratado_filas": 267,
+  "hidratado_cum": 189,
+  "hidratado_expedientes": 31,
+  "objetivo": {
+    "expedientes": 9,
+    "cum": 49,
+    "activo_nominal": 33,
+    "muestras_activas": 2,
+    "reutilizado_SDA": {
+      "expedientes": 7,
+      "cum": 46,
+      "activo_nominal": 30
+    },
+    "nuevo_ketorolaco": {
+      "expedientes": 2,
+      "cum": 3,
+      "activo_nominal": 3
+    }
+  },
+  "temporales_sin_cum": [
+    {
+      "expediente": "46667",
+      "producto": "KERADOL TABLETAS 10 MG",
+      "pagina": 4,
+      "fila": 66,
+      "estado": "temporal no comercializado vigente"
+    },
+    {
+      "expediente": "1990415",
+      "producto": "KETRON 30 MG INYECTABLE",
+      "pagina": 7,
+      "fila": 128,
+      "estado": "temporal no comercializado vigente"
+    },
+    {
+      "expediente": "19903576",
+      "producto": "METOCLOPRAMIDA 10 MG/2 ML SANDERSON",
+      "pagina": 7,
+      "fila": 136,
+      "estado": "temporal no comercializado vigente"
+    },
+    {
+      "expediente": "20140243",
+      "producto": "TORAKET 15",
+      "pagina": 52,
+      "fila": 1138,
+      "estado": "temporal no comercializado vigente"
+    },
+    {
+      "expediente": "20140244",
+      "producto": "TORAKET 30",
+      "pagina": 52,
+      "fila": 1139,
+      "estado": "temporal no comercializado vigente"
+    }
+  ],
+  "productos": [
+    {
+      "expediente": "53287",
+      "producto": "KETOROLACO INYECTABLE 30 MG/ML",
+      "registro": "INVIMA 2021M-001675-R3",
+      "titular": "GENFAR S.A",
+      "modalidad": "FABRICAR Y VENDER",
+      "clasificacion": "objetivo",
+      "principios": [
+        "KETOROLACO TROMETAMINA APIROGENA"
+      ],
+      "cantidad": "30",
+      "unidad_medida": "mg",
+      "unidad_referencia": "1 ML DE SOLUCIÓN INYECTABLE",
+      "forma": "INYECTABLES",
+      "filas": 4,
+      "cum": [
+        {
+          "cum": "53287-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": "11/18/2020",
+          "descripcion": "CAJA PLEGADIZA POR 5 AMPOLLAS ÁMBAR DE VIDRIO TIPO I POR 1 ML",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 2
+        },
+        {
+          "cum": "53287-2",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "CAJA PLEGADIZA POR 10 AMPOLLAS AMBAR DE VIDRIO TIPO I POR 1 ML.",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 2
+        }
+      ],
+      "registro_noviembre": {
+        "id": "146422",
+        "pagina": 31,
+        "fila": 631,
+        "estado": "vigente"
+      },
+      "reutilizado_contraste_SDA": false,
+      "activacion": false,
+      "inserto_final_local_verificado": false
+    },
+    {
+      "expediente": "230145",
+      "producto": "METOCLOPRAMIDA 10MG/2ML",
+      "registro": "INVIMA 2019M-012181-R2",
+      "titular": "LABORATORIOS RYAN DE COLOMBIA S.A.S",
+      "modalidad": "FABRICAR Y VENDER",
+      "clasificacion": "objetivo",
+      "principios": [
+        "METOCLOPRAMIDA CLORHIDRATO MONOHIDRATOEQUIVALENTE A METOCLOPRAMIDA BASE ANHIDRA."
+      ],
+      "cantidad": "10",
+      "unidad_medida": "mg",
+      "unidad_referencia": "AMPOLLA DE 2 ML.",
+      "forma": "SOLUCION INYECTABLE",
+      "filas": 8,
+      "cum": [
+        {
+          "cum": "230145-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "AMPOLLA DE VIDRIO TIPO I POR 2 ML EN CAJA POR 6 AMPOLLAS",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 2
+        },
+        {
+          "cum": "230145-2",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "AMPOLLA DE VIDRIO TIPO I POR 2 ML EN CAJA POR 50 AMPOLLAS.",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 2
+        },
+        {
+          "cum": "230145-3",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "AMPOLLA DE VIDRIO TIPO I POR 2 ML EN CAJA POR 100 AMPOLLAS.",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 2
+        },
+        {
+          "cum": "230145-4",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "AMPOLLA DE VIDRIO TIPO I POR 2 ML EN CAJA POR 10 AMPOLLAS.",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 2
+        }
+      ],
+      "registro_noviembre": {
+        "id": "146422",
+        "pagina": 47,
+        "fila": 964,
+        "estado": "vigente"
+      },
+      "reutilizado_contraste_SDA": true,
+      "activacion": false,
+      "inserto_final_local_verificado": false
+    },
+    {
+      "expediente": "1980019",
+      "producto": "METOCLOPRAMIDA 10 MG TABLETAS",
+      "registro": "INVIMA 2020M-14670-R3",
+      "titular": "PENTACOOP S.A.",
+      "modalidad": "FABRICAR Y VENDER",
+      "clasificacion": "contraste_no_parenteral",
+      "principios": [
+        "METOCLOPRAMIDA CLORHIDRATO EQUIVALENTE A METOCLOPRAMIDA BASE"
+      ],
+      "cantidad": "10",
+      "unidad_medida": "mg",
+      "unidad_referencia": "TABLETA",
+      "forma": "TABLETA",
+      "filas": 3,
+      "cum": [
+        {
+          "cum": "1980019-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "CAJA POR 30 TABLETAS EN BLISTER PVC/ALUMINIO",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "1980019-2",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "CAJA POR100 TABLETAS EN BLISTER PVC/ALUMINIO",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "1980019-3",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "CAJA POR 250 TABLETAS EN BLISTER PVC/ALUMINIO",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        }
+      ]
+    },
+    {
+      "expediente": "19909576",
+      "producto": "METOCLOPRAMIDA 10 MG TABLETAS",
+      "registro": "INVIMA 2022M-014551-R3",
+      "titular": "AMERICAN GENERICS S.A.S.",
+      "modalidad": "FABRICAR Y VENDER",
+      "clasificacion": "contraste_no_parenteral",
+      "principios": [
+        "METOCLOPRAMIDA CLORHIDRATO MONOHIDRATO 11.820 MG EQUIVALENTE A METOCLOPRAMIDA BASE"
+      ],
+      "cantidad": "10",
+      "unidad_medida": "mg",
+      "unidad_referencia": "TABLETA",
+      "forma": "TABLETA",
+      "filas": 4,
+      "cum": [
+        {
+          "cum": "19909576-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": "01/01/1900",
+          "descripcion": "CAJA POR 20 TABLETAS EN BLISTER PVC INCOLORO / ALUMINIO POR 10 TABLETAS",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "19909576-2",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": "01/01/1900",
+          "descripcion": "CAJA POR 30 TABLETAS EN BLISTER PVC INCOLORO / ALUMINIO POR 10 TABLETAS",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "19909576-3",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": "01/01/1900",
+          "descripcion": "CAJA POR 300 TABLETAS EN BLISTER PVC INCOLORO / ALUMINIO POR 10 TABLETAS",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "19909576-4",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": "01/01/1900",
+          "descripcion": "CAJA POR 100 TABLETAS EN BLISTER PVC INCOLORO / ALUMINIO POR 10 TABLETAS",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        }
+      ]
+    },
+    {
+      "expediente": "19927476",
+      "producto": "PLASIL® INYECTABLE",
+      "registro": "INVIMA 2020M-0001222-R2",
+      "titular": "LABORATORIOS BUSSIE S.A",
+      "modalidad": "FABRICAR Y VENDER",
+      "clasificacion": "objetivo",
+      "principios": [
+        "METOCLOPRAMIDA CLORHIDRATO MONOHIDRATO EQUIVALENTE A METOCLOPRAMIDA CLORHIDRATO"
+      ],
+      "cantidad": "10",
+      "unidad_medida": "mg",
+      "unidad_referencia": "AMPOLLA X 2 ML",
+      "forma": "SOLUCION INYECTABLE",
+      "filas": 16,
+      "cum": [
+        {
+          "cum": "19927476-1",
+          "estado": "Activo",
+          "muestra": "Si",
+          "fecha_inactivo": null,
+          "descripcion": "MUESTRA MEDICA CAJA POR UNA AMPOLLASIN DATOVIDRIO INCOLORO TIPO ISIN DATOX 2 ML.",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 2
+        },
+        {
+          "cum": "19927476-2",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "AMPOLLA DESIN DATOVIDRIO INCOLORO TIPO ISIN DATO X 2 ML.SIN DATOCAJA POR 5 AMPOLLAS.",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 2
+        },
+        {
+          "cum": "19927476-3",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "AMPOLLA DESIN DATOVIDRIO INCOLORO TIPO ISIN DATO X 2 ML. CAJA POR 100 AMPOLLAS.",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 2
+        },
+        {
+          "cum": "19927476-4",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "CAJA POR UNA AMPOLLA DESIN DATOVIDRIO INCOLORO TIPO ISIN DATOX 2 ML.",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 2
+        },
+        {
+          "cum": "19927476-5",
+          "estado": "Activo",
+          "muestra": "Si",
+          "fecha_inactivo": null,
+          "descripcion": "MUESTRA MÉDICA: CAJA POR 5 AMPOLLAS X 2 ML.",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 2
+        },
+        {
+          "cum": "19927476-6",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "fecha_inactivo": "04/24/2020",
+          "descripcion": "USO INSTITUCIONAL:AMPOLLA DESIN DATOVIDRIO INCOLORO TIPO ISIN DATO POR 2 ML.SIN DATOCAJA POR 5 AMPOLLAS.",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 2
+        },
+        {
+          "cum": "19927476-7",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "fecha_inactivo": "04/24/2020",
+          "descripcion": "USO INSTITUCIONAL:AMPOLLA DESIN DATOVIDRIO INCOLORO TIPO ISIN DATO POR 2 ML.SIN DATOCAJA POR 100 AMPOLLAS",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 2
+        },
+        {
+          "cum": "19927476-8",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "fecha_inactivo": "04/24/2020",
+          "descripcion": "USO INSITUCIONAL:CAJA POR UNA AMPOLLA DESIN DATOVIDRIO INCOLORO TIPO ISIN DATOPOR 2 ML.",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 2
+        }
+      ],
+      "registro_noviembre": {
+        "id": "146422",
+        "pagina": 64,
+        "fila": 1333,
+        "estado": "vigente"
+      },
+      "reutilizado_contraste_SDA": true,
+      "activacion": false,
+      "inserto_final_local_verificado": false
+    },
+    {
+      "expediente": "19930423",
+      "producto": "METOCLOPRAMIDA 4 MG / ML GOTAS",
+      "registro": "INVIMA 2020M-0001687-R2",
+      "titular": "LABORATORIOS BUSSIÉ S.A.",
+      "modalidad": "FABRICAR Y VENDER",
+      "clasificacion": "contraste_no_parenteral",
+      "principios": [
+        "METOCLOPRAMIDA CLORHIDRATO MONOHIDRATO EQUIVALENTE A METOCLOPRAMIDA BASE"
+      ],
+      "cantidad": "4",
+      "unidad_medida": "mg",
+      "unidad_referencia": "ML (20 GOTAS)",
+      "forma": "SOLUCION ORAL",
+      "filas": 4,
+      "cum": [
+        {
+          "cum": "19930423-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "FRASCO GOTERO DE POLIETILENO DE BAJA DENSIDAD X 15 ML.",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "19930423-2",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "FRASCO GOTERO DE POLIETILENO DE BAJA DENSIDAD X 30 ML.",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "19930423-3",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "USO INSTITUCIONAL: FRASCO GOTERO DE POLIETILENO DE BAJA DENSIDAD X 15 ML.",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "19930423-4",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "USO INSTITUCIONAL: FRASCO GOTERO DE POLIETILENO DE BAJA DENSIDAD X 30 ML.",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        }
+      ]
+    },
+    {
+      "expediente": "19931879",
+      "producto": "METOCLOPRAMIDA 10MG /2ML",
+      "registro": "INVIMA 2020M-0002205-R2",
+      "titular": "LABORATORIO BIOSANO S.A.",
+      "modalidad": "IMPORTAR Y VENDER",
+      "clasificacion": "objetivo",
+      "principios": [
+        "METOCLOPRAMIDA CLORHIDRATO MONOHIDRATO 11.8MGEQUIVALENTE A METOCLOPRAMIDA"
+      ],
+      "cantidad": "10",
+      "unidad_medida": "mg",
+      "unidad_referencia": "AMPOLLA DE 2 ML",
+      "forma": "SOLUCION INYECTABLE",
+      "filas": 24,
+      "cum": [
+        {
+          "cum": "19931879-1",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "CAJA DE CARTÓN ETIQUETADA O IMPRESA POR 5 AMPOLLAS DE VIDRIO BOROSILICATO ÁMBAR TIPO I. ROTULADA. CONTENIENDO 2ML DE SOLUCIÓN INYECTABLE. DENTRO O NO DE UN BLISTERPACK DE PAPEL PVC O TERMOFORMADO TRANSPARENTE",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 6
+        },
+        {
+          "cum": "19931879-2",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "CAJA DE CARTÓN ETIQUETADA O IMPRESA POR 10 AMPOLLAS DE VIDRIO BOROSILICATO ÁMBAR TIPO I. ROTULADA. CONTENIENDO 2ML DE SOLUCIÓN INYECTABLE. DENTRO O NO DE UN BLISTERPACK DE PAPEL PVC O TERMOFORMADO TRANSPARENTE",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 6
+        },
+        {
+          "cum": "19931879-3",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "CAJA DE CARTÓN ETIQUETADA O IMPRESA POR 20 AMPOLLAS DE VIDRIO BOROSILICATO ÁMBAR TIPO I. ROTULADA. CONTENIENDO 2ML DE SOLUCIÓN INYECTABLE. DENTRO O NO DE UN BLISTERPACK DE PAPEL PVC O TERMOFORMADO TRANSPARENTE",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 6
+        },
+        {
+          "cum": "19931879-4",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "CAJA DE CARTÓN ETIQUETADA O IMPRESA POR 100 AMPOLLAS DE VIDRIO BOROSILICATO ÁMBAR TIPO I. ROTULADA. CONTENIENDO 2ML DE SOLUCIÓN INYECTABLE. DENTRO O NO DE UN BLISTERPACK DE PAPEL PVC O TERMOFORMADO TRANSPARENTE",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 6
+        }
+      ],
+      "registro_noviembre": {
+        "id": "146422",
+        "pagina": 69,
+        "fila": 1436,
+        "estado": "vigente"
+      },
+      "reutilizado_contraste_SDA": true,
+      "activacion": false,
+      "inserto_final_local_verificado": false
+    },
+    {
+      "expediente": "19932174",
+      "producto": "PLASIL®10 MG.",
+      "registro": "INVIMA 2020M-0001972-R2",
+      "titular": "LABORATORIOS BUSSIE S.A",
+      "modalidad": "FABRICAR Y VENDER",
+      "clasificacion": "contraste_no_parenteral",
+      "principios": [
+        "METOCLOPRAMIDA CLORHIDRATO MONOHIDRATADO 11.817 MG (EQUIVALENTE A METOCLOPRAMIDA)"
+      ],
+      "cantidad": "10",
+      "unidad_medida": "mg",
+      "unidad_referencia": "TABLETA",
+      "forma": "TABLETA",
+      "filas": 7,
+      "cum": [
+        {
+          "cum": "19932174-1",
+          "estado": "Activo",
+          "muestra": "Si",
+          "fecha_inactivo": null,
+          "descripcion": "MUESTRA MEDICA: CAJA XSIN DATO6 TABLETAS EN BLISTER DE PVC/ALUMINIO. CADA BLISTER X 6 TABLETAS",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "19932174-2",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "CAJA XSIN DATO20 TABLETAS EN BLISTER DE PVC/ALUMINIO. CADA BLISTER X 10 TABLETAS",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "19932174-3",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "CAJA XSIN DATO30 TABLETAS EN BLISTER DE PVC/ALUMINIO.CADA BLISTER X 10 TABLETAS",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "19932174-4",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "CAJA XSIN DATO36 TABLETAS EN BLISTER DE PVC/ALUMINIO. CADA BLISTER X 10 TABLETAS",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "19932174-5",
+          "estado": "Activo",
+          "muestra": "Si",
+          "fecha_inactivo": null,
+          "descripcion": "MUESTRA MEDICA CAJA XSIN DATO3 TABLETAS EN BLISTER DE PVC/ALUMINIO. CADA BLISTER POR 3 TABLETAS",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "19932174-6",
+          "estado": "Activo",
+          "muestra": "Si",
+          "fecha_inactivo": null,
+          "descripcion": "MUESTRA MEDICA: CAJA XSIN DATO30 TABLETAS EN BLISTER DE PVC/ALUMINIO. CADA BLISTER X 10 TABLETAS",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "19932174-7",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "CAJA X 10 TABLETAS EN BLÍSTER EN PVC/ALUMINIO. CADA BLÍSTER POR 10 TABLETAS",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        }
+      ]
+    },
+    {
+      "expediente": "19933831",
+      "producto": "METOCLOPRAMIDA 4 MG/ML GOTAS",
+      "registro": "INVIMA 2018M-0002256-R2",
+      "titular": "PENTACOOP S.A.",
+      "modalidad": "FABRICAR Y VENDER",
+      "clasificacion": "contraste_no_parenteral",
+      "principios": [
+        "METOCLOPRAMIDA CLORHIDRATO EQUIVALENTE A METOCLOPRAMIDA BASE"
+      ],
+      "cantidad": "4",
+      "unidad_medida": "mg",
+      "unidad_referencia": "1 ML",
+      "forma": "SOLUCION ORAL",
+      "filas": 1,
+      "cum": [
+        {
+          "cum": "19933831-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "CAJA PLEGADIZA CON UN FRASCO PEBD X 30 ML",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        }
+      ]
+    },
+    {
+      "expediente": "19935718",
+      "producto": "KERADOL®INYECTABLE",
+      "registro": "RSM-EXP-2021-0002367-R2",
+      "titular": "LABORATORIOS CHALVER DE COLOMBIA S.A.S.",
+      "modalidad": "FABRICAR Y EXPORTAR",
+      "clasificacion": "contraste_exportacion",
+      "principios": [
+        "KETOROLACO TROMETAMINA"
+      ],
+      "cantidad": "30",
+      "unidad_medida": "mg",
+      "unidad_referencia": "AMPOLLA DE 1 ML",
+      "forma": "SOLUCION INYECTABLE",
+      "filas": 9,
+      "cum": [
+        {
+          "cum": "19935718-1",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "fecha_inactivo": "09/10/2021",
+          "descripcion": "CAJA POR 1 AMPOLLA DE VIDRIO TIPO I COLOR AMBAR POR 2 ML CON JERINGASIN DATODESECHABLESIN DATOCON REGISTRO SANITARIO NO. INVIMA 005V-0003063",
+          "vias": [
+            "INTRAMUSCULAR"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "19935718-2",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "fecha_inactivo": "05/02/2013",
+          "descripcion": "CAJA POR 3 AMPOLLASIN DATOPOR 2 ML CON JERINGASIN DATODESECHABLE YUSHOU CON REGISTRO SANITARIO Nº.:INVIMA 2005V-0003063",
+          "vias": [
+            "INTRAMUSCULAR"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "19935718-3",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "fecha_inactivo": "05/02/2013",
+          "descripcion": "CAJA POR 100SIN DATOAMPOLLASIN DATOPOR 2 ML CON JERINGASIN DATODESECHABLE YUSHOU CON REGISTRO SANITARIO Nº.:INVIMA 2005V-0003063",
+          "vias": [
+            "INTRAMUSCULAR"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "19935718-4",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": "01/01/1900",
+          "descripcion": "CAJA POR 1 AMPOLLASIN DATODE VIDRIO TIPO I COLOR AMBAR POR 2 ML",
+          "vias": [
+            "INTRAMUSCULAR"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "19935718-5",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": "01/01/1900",
+          "descripcion": "CAJA POR 25SIN DATOAMPOLLAS DE VIDRIO TIPO I COLOR AMBAR POR 2ML",
+          "vias": [
+            "INTRAMUSCULAR"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "19935718-6",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": "01/01/1900",
+          "descripcion": "CAJA POR 1 AMPOLLA DE VIDRIO TIPO I COLOR AMBAR POR 2 ML CON JERINGASIN DATODESECHABLE",
+          "vias": [
+            "INTRAMUSCULAR"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "19935718-7",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": "09/10/2021",
+          "descripcion": "CAJA POR 1 AMPOLLASIN DATODE VIDRIO TIPO I COLOR AMBAR POR 1 ML",
+          "vias": [
+            "INTRAMUSCULAR"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "19935718-8",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "CAJA POR 1 AMPOLLA DE VIDRIO TIPO I COLOR AMBAR POR 1 ML CON JERINGASIN DATODESECHABLESIN DATO",
+          "vias": [
+            "INTRAMUSCULAR"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "19935718-9",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "CAJA POR 100 AMPOLLASSIN DATODE VIDRIO TIPO I COLOR AMBAR POR 1 ML",
+          "vias": [
+            "INTRAMUSCULAR"
+          ],
+          "filas": 1
+        }
+      ]
+    },
+    {
+      "expediente": "19941418",
+      "producto": "METOCLOPRAMIDA10 MG",
+      "registro": "INVIMA 2020M-0002998-R2",
+      "titular": "LABORATORIO PROFESIONAL FARMACEUTICO S.A.S. - LABORATORIOS LAPROFF S.A.S.",
+      "modalidad": "FABRICAR Y VENDER",
+      "clasificacion": "contraste_no_parenteral",
+      "principios": [
+        "METOCLOPRAMIDA CLORHIDRATO MONOHIDRATO EQUIVALENTE A METOCLOPRAMIDA BASE"
+      ],
+      "cantidad": "10",
+      "unidad_medida": "mg",
+      "unidad_referencia": "TABLETA",
+      "forma": "TABLETA",
+      "filas": 7,
+      "cum": [
+        {
+          "cum": "19941418-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "CAJA X 30 TABLETAS MINIPACKSIN DATOEN BLISTER PVC - ALUMINIO X 30 TABLETAS",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "19941418-2",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "CAJA X 400 TABLETAS EN BLISTER PVC - ALUMINIO X 10 TABLETAS",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "19941418-3",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "fecha_inactivo": "08/25/2014",
+          "descripcion": "CAJA PLEGADIZA X 400 TABLETAS EMPACADO EN BOLSA INDIVIDUAL CADA BLISTER POR 10 TABLETAS CADA UNO",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "19941418-4",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "CAJA X 300 TABLETAS MINIPACK EN BLISTER PVC - ALUMINIO X 30 TABLETAS",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "19941418-5",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "fecha_inactivo": "03/05/2020",
+          "descripcion": "USO INSTITUCIONAL: CAJA X 30 TABLETAS MINIPACKSIN DATOEN BLISTER PVC - ALUMINIO X 30 TABLETAS",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "19941418-6",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "fecha_inactivo": "03/05/2020",
+          "descripcion": "USO INSTITUCIONAL: CAJA X 300 TABLETAS MINIPACK EN BLISTER PVC - ALUMINIO X 30 TABLETAS",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "19941418-7",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "fecha_inactivo": "03/05/2020",
+          "descripcion": "USO INSTITUCIONAL: CAJA X 400 TABLETAS EN BLISTER PVC - ALUMINIO X 10 TABLETAS",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        }
+      ]
+    },
+    {
+      "expediente": "19951449",
+      "producto": "ENZIMARTABLETAS",
+      "registro": "INVIMA 2021M-0004597-R2",
+      "titular": "LABORATORIOS ARMOFAR LIMITADA - ARMOFAR LTDA.",
+      "modalidad": "FABRICAR Y VENDER",
+      "clasificacion": "contraste_no_parenteral",
+      "principios": [
+        "METOCLOPRAMIDA CLORHIDRATO MONOHIDRATO 11.22 MG EQUIVALENTE A METOCLOPRAMIDA BASE"
+      ],
+      "cantidad": "10",
+      "unidad_medida": "mg",
+      "unidad_referencia": "TABLETA",
+      "forma": "TABLETA",
+      "filas": 2,
+      "cum": [
+        {
+          "cum": "19951449-1",
+          "estado": "Activo",
+          "muestra": "Si",
+          "fecha_inactivo": null,
+          "descripcion": "MUESTRA MÉDICA: CAJA CON 1 BLISTER X 6 TABLETAS",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "19951449-2",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "CAJA CON 3 BLISTER X 10 TABLETAS CADA UNO.",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        }
+      ]
+    },
+    {
+      "expediente": "19954740",
+      "producto": "ACULAR LS®",
+      "registro": "INVIMA 2022M-0005349-R2",
+      "titular": "ABBVIE INC",
+      "modalidad": "IMPORTAR Y VENDER",
+      "clasificacion": "contraste_no_parenteral",
+      "principios": [
+        "KETOROLACODETROMETAMINA"
+      ],
+      "cantidad": "4",
+      "unidad_medida": "mg",
+      "unidad_referencia": "CADA 1ML ( APROXIMAD.27GOTAS)DE SOLUCIÓN OFTÁLMICA ESTÉRIL",
+      "forma": "SOLUCION OFTALMICA",
+      "filas": 16,
+      "cum": [
+        {
+          "cum": "19954740-1",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "fecha_inactivo": "06/20/2018",
+          "descripcion": "CAJA DE CARTÓN CON FRASCO OPACOSIN DATOBLANCO DE POLIETILENO DE BAJA DENSIDAD CON TAPA DE POLIESTIRENO BLANCA Y PUNTA GOTERO DE POLIETILENO DE BAJA DENSIDAD POR 2.5 ML.",
+          "vias": [
+            "OFTÁLMICA"
+          ],
+          "filas": 2
+        },
+        {
+          "cum": "19954740-2",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "CAJA DE CARTÓN CON FRASCO OPACOSIN DATOBLANCO DE POLIETILENO DE BAJA DENSIDAD CON TAPA DE POLIESTIRENO BLANCA Y PUNTA GOTERO DE POLIETILENO DE BAJA DENSIDAD POR 5.0 ML.",
+          "vias": [
+            "OFTÁLMICA"
+          ],
+          "filas": 2
+        },
+        {
+          "cum": "19954740-3",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "fecha_inactivo": "06/20/2018",
+          "descripcion": "CAJA DE CARTÓN CON FRASCO OPACOSIN DATOBLANCO DE POLIETILENO DE BAJA DENSIDAD CON TAPA DE POLIESTIRENO BLANCA Y PUNTA GOTERO DE POLIETILENO DE BAJA DENSIDAD POR 10.0 ML.",
+          "vias": [
+            "OFTÁLMICA"
+          ],
+          "filas": 2
+        },
+        {
+          "cum": "19954740-4",
+          "estado": "Activo",
+          "muestra": "Si",
+          "fecha_inactivo": null,
+          "descripcion": "MUESTRA MEDICA: CAJA DE CARTÓN CON FRASCO OPACOSIN DATOBLANCO DE POLIETILENO DE BAJA DENSIDAD CON TAPA DE POLIESTIRENO BLANCA Y PUNTA GOTERO DE POLIETILENO DE BAJA DENSIDAD POR 2.5 ML.",
+          "vias": [
+            "OFTÁLMICA"
+          ],
+          "filas": 2
+        },
+        {
+          "cum": "19954740-5",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "fecha_inactivo": "06/20/2018",
+          "descripcion": "USO INSTITUCIONAL: CAJA DE CARTÓN CON FRASCO OPACOSIN DATOBLANCO DE POLIETILENO DE BAJA DENSIDAD CON TAPA DE POLIESTIRENO BLANCA Y PUNTA GOTERO DE POLIETILENO DE BAJA DENSIDAD POR 2.5 ML.",
+          "vias": [
+            "OFTÁLMICA"
+          ],
+          "filas": 2
+        },
+        {
+          "cum": "19954740-6",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "USO INSTITUCIONAL: CAJA DE CARTÓN CON FRASCO OPACOSIN DATOBLANCO DE POLIETILENO DE BAJA DENSIDAD CON TAPA DE POLIESTIRENO BLANCA Y PUNTA GOTERO DE POLIETILENO DE BAJA DENSIDAD POR 5.0 ML.",
+          "vias": [
+            "OFTÁLMICA"
+          ],
+          "filas": 2
+        },
+        {
+          "cum": "19954740-7",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "USO INSTITUCIONAL: CAJA DE CARTÓN CON FRASCO OPACOSIN DATOBLANCO DE POLIETILENO DE BAJA DENSIDAD CON TAPA DE POLIESTIRENO BLANCA Y PUNTA GOTERO DE POLIETILENO DE BAJA DENSIDAD POR 10.0 ML.",
+          "vias": [
+            "OFTÁLMICA"
+          ],
+          "filas": 2
+        },
+        {
+          "cum": "19954740-8",
+          "estado": "Activo",
+          "muestra": "Si",
+          "fecha_inactivo": null,
+          "descripcion": "MUESTRA MEDICA: CAJA DE CARTÓN CON FRASCO OPACO BLANCO DE POLIETILENO DE BAJA DENSIDAD CON TAPA DE POLIESTIRENO BLANCA Y PUNTA GOTERO DE POLIETILENO DE BAJA DENSIDAD POR 5 ML",
+          "vias": [
+            "OFTÁLMICA"
+          ],
+          "filas": 2
+        }
+      ]
+    },
+    {
+      "expediente": "19955371",
+      "producto": "METOCLOPRAMIDA 10 MG TABLETAS",
+      "registro": "INVIMA 2017M-0005184-R1",
+      "titular": "LABORATORIO INTERNACIONAL DE COLOMBIA S.A.S LABINCO S.A.S.",
+      "modalidad": "FABRICAR Y VENDER",
+      "clasificacion": "contraste_no_parenteral",
+      "principios": [
+        "12.170 MG DE METOCLOPRAMIDA CLORHIDRATO MONOHIDRATO EQUIVALENTE A METOCLOPRAMIDA BASE"
+      ],
+      "cantidad": "10",
+      "unidad_medida": "mg",
+      "unidad_referencia": "TABLETA",
+      "forma": "TABLETA",
+      "filas": 7,
+      "cum": [
+        {
+          "cum": "19955371-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "CAJA X 36 TABLETAS EN 2SIN DATOBLISTER PVC/ALUMINIO POR 18 TABLETAS .",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "19955371-2",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "CAJA X 270 TABLETAS EN 15 BLISTER PVC/ALUMINIO POR 18 TABLETAS .",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "19955371-3",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "PRESENTACION INSTITUCIONAL: CAJA X 36 TABLETAS EN 2 BLISTER PVC/ALUMINIO POR 18 TABLETAS.",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "19955371-4",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "PRESENTACION INSTITUCIONAL: CAJA X 270 TABLETAS ENSIN DATO15 BLISTER PVC/ALUMINIO POR 18 TABLETAS .",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "19955371-5",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "CAJA X 30 TABLETAS EN BLISTER PVC/ALUMINIO",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "19955371-6",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "CAJA X 300 TABLETAS EN BLISTER PVC/ALUMINIO",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "19955371-7",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "CAJA X 400 TABLETAS EN BLISTER PVC/ALUMINIO",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        }
+      ]
+    },
+    {
+      "expediente": "19955848",
+      "producto": "KENALGESIC",
+      "registro": "INVIMA 2023M-0004985-R2",
+      "titular": "OFTALMOQUIMICA S.A.",
+      "modalidad": "FABRICAR Y VENDER",
+      "clasificacion": "contraste_no_parenteral",
+      "principios": [
+        "KETOROLACO TROMETAMINA"
+      ],
+      "cantidad": "5",
+      "unidad_medida": "mg",
+      "unidad_referencia": "MLSOLUCIÓN OFTÁLMICA",
+      "forma": "SOLUCION OFTALMICA",
+      "filas": 2,
+      "cum": [
+        {
+          "cum": "19955848-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "FRASCO EN PEBD COLOR BLANCO CON SUBTAPA CAPILAR COLORSIN DATOSIN DATOSIN DATOSIN DATOSIN DATOSIN DATOSIN DATOSIN DATONATURAL Y TAPA CON ANILLO DE SEGURIDAD EN PP COLOR BLANCA PORSIN DATOSIN DATOSIN DATOSIN DATO 5 ML.",
+          "vias": [
+            "CONJUNTIVAL"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "19955848-2",
+          "estado": "Activo",
+          "muestra": "Si",
+          "fecha_inactivo": null,
+          "descripcion": "MUESTRA MEDICA: FRASCO EN PEBD COLOR BLANCO CON SUBTAPA CAPILAR COLOR NATURAL Y TAPA CON ANILLO DE SEGURIDAD EN PP COLOR BLANCA POR 5 ML.",
+          "vias": [
+            "CONJUNTIVAL"
+          ],
+          "filas": 1
+        }
+      ]
+    },
+    {
+      "expediente": "19956364",
+      "producto": "ENZIMAR GOTAS PEDIATRICAS",
+      "registro": "INVIMA 2017M-0005391-R1",
+      "titular": "LABORATORIOS ARMOFAR LIMITADA - ARMOFAR LTDA.",
+      "modalidad": "FABRICAR Y VENDER",
+      "clasificacion": "contraste_no_parenteral",
+      "principios": [
+        "METOCLOPRAMIDA CLORHIDRATO EQUIVALENTE A 4.74 MG METOCLOPRAMIDA BASE"
+      ],
+      "cantidad": "4",
+      "unidad_medida": "mg",
+      "unidad_referencia": "1MLDESOLUCIÓN ORAL",
+      "forma": "SOLUCION ORAL",
+      "filas": 3,
+      "cum": [
+        {
+          "cum": "19956364-1",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "fecha_inactivo": "03/13/2022",
+          "descripcion": "MUESTRA MÉDICA: CAJA CON UN FRASCO X 20 ML.",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "19956364-2",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": "03/13/2022",
+          "descripcion": "CAJA PLEGADIZA CON UN FRASCO GOTERO PEBD POR 30 ML",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "19956364-3",
+          "estado": "Activo",
+          "muestra": "Si",
+          "fecha_inactivo": "03/13/2022",
+          "descripcion": "MUESTRA MEDICA: CAJA PLEGADIZA CON UN FRASCO GOTERO PEBD POR 30 ML",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        }
+      ]
+    },
+    {
+      "expediente": "19969624",
+      "producto": "METOCLOPRAMIDA 10MG/2ML SOLUCION INYECTABLE",
+      "registro": "INVIMA 2023M-0006490-R2",
+      "titular": "GENFAR S.A",
+      "modalidad": "FABRICAR Y VENDER",
+      "clasificacion": "objetivo",
+      "principios": [
+        "METOCLOPRAMIDA CLORHIDRATO MONOHIDRATO 10.56 MG EQUIVALENTE A METOCLOPRAMIDA BASE"
+      ],
+      "cantidad": "10",
+      "unidad_medida": "mg",
+      "unidad_referencia": "AMPOLLA 2ML",
+      "forma": "SOLUCION INYECTABLE",
+      "filas": 8,
+      "cum": [
+        {
+          "cum": "19969624-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "CAJA POR 5 AMPOLLAS POR 2 ML",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 2
+        },
+        {
+          "cum": "19969624-2",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "CAJA POR 20 AMPOLLAS POR 2 ML",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 2
+        },
+        {
+          "cum": "19969624-3",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "CAJA POR 50 AMPOLLAS POR 2 ML",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 2
+        },
+        {
+          "cum": "19969624-4",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "CAJA POR 10 AMPOLLAS POR 2 ML",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 2
+        }
+      ],
+      "registro_noviembre": {
+        "id": "146422",
+        "pagina": 113,
+        "fila": 2362,
+        "estado": "vigente"
+      },
+      "reutilizado_contraste_SDA": true,
+      "activacion": false,
+      "inserto_final_local_verificado": false
+    },
+    {
+      "expediente": "19976551",
+      "producto": "OPHTHAKER®",
+      "registro": "INVIMA 2020M-0007237-R1",
+      "titular": "ESPECIALIDADES OFTALMOLOGICAS S.A.",
+      "modalidad": "FABRICAR Y VENDER",
+      "clasificacion": "contraste_no_parenteral",
+      "principios": [
+        "KETOROLACO TROMETAMINA"
+      ],
+      "cantidad": "5",
+      "unidad_medida": "mg",
+      "unidad_referencia": "1 ML (APROX. 20 GOTAS)",
+      "forma": "SOLUCION OFTALMICA",
+      "filas": 5,
+      "cum": [
+        {
+          "cum": "19976551-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "CAJA PLEGADIZA CON UN FRASCO GOTERO DE POLIETILENO DE BAJA DENSIDAD PEBD POR 5 ML. CON SUBTAPA CAPILAR INCOLORA Y TAPA DE POLIPROPILENO PP DE COLOR NARANJA.",
+          "vias": [
+            "TÓPICA OCULAR"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "19976551-2",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "fecha_inactivo": "12/16/2019",
+          "descripcion": "CAJA POR SEIS (6) FRASCOS GOTERO DE POLIETILENO DE BAJA DENSIDAD POR 5 ML.",
+          "vias": [
+            "TÓPICA OCULAR"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "19976551-3",
+          "estado": "Activo",
+          "muestra": "Si",
+          "fecha_inactivo": null,
+          "descripcion": "MUESTRA MEDICA: CAJA PLEGADIZA CON UN FRASCO GOTERO DE POLIETILENO DE BAJA DENSIDAD PEBD POR 1.5 ML. CON SUBTAPA CAPILAR INCOLORA Y TAPA DE POLIPROPILENO PP DE COLOR NARANJA.",
+          "vias": [
+            "TÓPICA OCULAR"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "19976551-4",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "FRASCO GOTERO DE POLIETILENO DE BAJA DENSIDAD PEBD POR 5ML. CON SUBTAPA CAPILAR INCOLORA Y TAPA DE POLIPROPILENO PP DE COLOR NARANJA. EN CAJA PLEGADIZA INDIVIDUAL. CONTENIDA EN CAJA DISPLAY POR 6 UNIDADES.",
+          "vias": [
+            "TÓPICA OCULAR"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "19976551-5",
+          "estado": "Activo",
+          "muestra": "Si",
+          "fecha_inactivo": null,
+          "descripcion": "FRASCO GOTERO DE POLIETILENO DE BAJA DENSIDAD PEBD POR 1.5 ML. CON SUBTAPA CAPILAR INCOLORA Y TAPA DE POLIPROPILENO PP DE COLOR NARANJA. EN CAJA PLEGADIZA INDIVIDUAL. CONTENIDA EN CAJA DISPLAY POR 6 UNIDADES.",
+          "vias": [
+            "TÓPICA OCULAR"
+          ],
+          "filas": 1
+        }
+      ]
+    },
+    {
+      "expediente": "19993923",
+      "producto": "METOCLOPRAMIDA 10 MG/2ML SOLUCION INYECTABLE",
+      "registro": "INVIMA 2020M-0009120-R1",
+      "titular": "PRODUCTORA DE CAPSULAS DE GELATINA S.A.. PROCAPS S.A.",
+      "modalidad": "FABRICAR Y VENDER",
+      "clasificacion": "objetivo",
+      "principios": [
+        "METOCLOPRAMIDA CLORHIDRATO11.22 MG EQUIVALENTE A METOCLOPRAMIDA BASE"
+      ],
+      "cantidad": "10",
+      "unidad_medida": "mg",
+      "unidad_referencia": "AMPOLLA DE 2 ML DE SOLUCIÓN INYECTABLE",
+      "forma": "SOLUCION INYECTABLE",
+      "filas": 36,
+      "cum": [
+        {
+          "cum": "19993923-1",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "fecha_inactivo": "07/21/2020",
+          "descripcion": "CAJA X 1 AMPOLLA DE VIDRIO BLANCO TRANSPARENTE TIPO I X 2 ML CADA UNA",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 2
+        },
+        {
+          "cum": "19993923-2",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "fecha_inactivo": "07/21/2020",
+          "descripcion": "CAJA X 3 AMPOLLAS DE VIDRIO BLANCO TRANSPARENTE TIPO I X 2 ML CADA UNA",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 2
+        },
+        {
+          "cum": "19993923-3",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "fecha_inactivo": "07/21/2020",
+          "descripcion": "CAJA X 5 AMPOLLAS DE VIDRIO BLANCO TRANSPARENTE TIPO I X 2 ML CADA UNA",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 2
+        },
+        {
+          "cum": "19993923-4",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "fecha_inactivo": "07/21/2020",
+          "descripcion": "CAJA X 10 AMPOLLAS DE VIDRIO BLANCO TRANSPARENTE TIPO I X 2 ML CADA UNA",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 2
+        },
+        {
+          "cum": "19993923-5",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "fecha_inactivo": "07/21/2020",
+          "descripcion": "CAJA X 50SIN DATOAMPOLLAS DE VIDRIO BLANCO TRANSPARENTE TIPO I X 2 ML CADA UNA",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 2
+        },
+        {
+          "cum": "19993923-6",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "fecha_inactivo": "07/21/2020",
+          "descripcion": "CAJA X 100 AMPOLLAS DE VIDRIO BLANCO TRANSPARENTE TIPO I X 2 ML CADA UNA",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 2
+        },
+        {
+          "cum": "19993923-7",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "fecha_inactivo": "07/21/2020",
+          "descripcion": "CAJA POR 1 AMPOLLA DE VIDRIO BLANCO TRANSPARENTE TIPO I POR 2 ML CADA UNA + 1 JERINGA DE 3 ML 3 PARTES LUER LOCK",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 2
+        },
+        {
+          "cum": "19993923-8",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "fecha_inactivo": "07/21/2020",
+          "descripcion": "CAJA POR 5 AMPOLLA DE VIDRIO BLANCO TRANSPARENTE TIPO I POR 2 ML CADA UNA + 5 JERINGA DE 3 ML 3 PARTES LUER LOCK.",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 2
+        },
+        {
+          "cum": "19993923-9",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "fecha_inactivo": "07/21/2020",
+          "descripcion": "CAJA POR 10 AMPOLLA DE VIDRIO BLANCO TRANSPARENTE TIPO I POR 2 ML CADA UNA + 10 JERINGA DE 3 ML 3 PARTES LUER LOCK.",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 2
+        },
+        {
+          "cum": "19993923-10",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "CAJA POR 1 AMPOLLA DE VIDRIO TRANSPARENTE TIPO I POR 2 ML",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 2
+        },
+        {
+          "cum": "19993923-11",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "CAJA POR 3 AMPOLLAS DE VIDRIO TRANSPARENTE TIPO I POR 2 ML CADA UNA",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 2
+        },
+        {
+          "cum": "19993923-12",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "CAJA POR 5 AMPOLLAS DE VIDRIO TRANSPARENTE TIPO I POR 2 ML CADA UNA",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 2
+        },
+        {
+          "cum": "19993923-13",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "CAJA POR 10 AMPOLLAS DE VIDRIO TRANSPARENTE TIPO I POR 2 ML CADA UNA",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 2
+        },
+        {
+          "cum": "19993923-14",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "CAJA POR 50 AMPOLLAS DE VIDRIO TRANSPARENTE TIPO I POR 2 ML CADA UNA",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 2
+        },
+        {
+          "cum": "19993923-15",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "CAJA POR 100 AMPOLLAS DE VIDRIO TRANSPARENTE TIPO I POR 2 ML CADA UNA",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 2
+        },
+        {
+          "cum": "19993923-16",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "CAJA POR 1 AMPOLLA DE VIDRIO TRANSPARENTE TIPO I POR 2 ML + 1 JERINGA DE 3 ML 3 PARTES LUER LOCK",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 2
+        },
+        {
+          "cum": "19993923-17",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "CAJA POR 5 AMPOLLAS DE VIDRIO TRANSPARENTE TIPO I POR 2 ML CADA UNA + 5 JERINGAS DE 3 ML 3 PARTES LUER LOCK",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 2
+        },
+        {
+          "cum": "19993923-18",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "CAJA POR 10 AMPOLLAS DE VIDRIO TRANSPARENTE TIPO I POR 2 ML CADA UNA + 10 JERINGAS DE 3 ML 3 PARTES LUER LOCK",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 2
+        }
+      ],
+      "registro_noviembre": {
+        "id": "146422",
+        "pagina": 142,
+        "fila": 2967,
+        "estado": "vigente"
+      },
+      "reutilizado_contraste_SDA": true,
+      "activacion": false,
+      "inserto_final_local_verificado": false
+    },
+    {
+      "expediente": "19995047",
+      "producto": "METOCLOPRAMIDA 10 MG. TABLETAS",
+      "registro": "INVIMA 2021M-0009047-R1",
+      "titular": "LABORATORIOS LA SANTÉ S.A.",
+      "modalidad": "FABRICAR Y VENDER",
+      "clasificacion": "contraste_no_parenteral",
+      "principios": [
+        "METOCLOPRAMIDA CLORHIDRATO. EQUIVALENTE A METOCLOPRAMIDA BASE"
+      ],
+      "cantidad": "10",
+      "unidad_medida": "mg.",
+      "unidad_referencia": "TABLETA",
+      "forma": "TABLETA",
+      "filas": 2,
+      "cum": [
+        {
+          "cum": "19995047-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "CAJA PLEGADIZA DE CARTON POR 10 TABLETAS EN BLISTER PVCSIN DATOTRANSPARENTE/ALUMINIO + INSERTO.",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "19995047-2",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "CAJA PLEGADIZA DE CARTON POR30 TABLETAS EN BLISTER PVC TRANSPARENTE/ALUMINIO + INSERTO..",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        }
+      ]
+    },
+    {
+      "expediente": "19998587",
+      "producto": "REFLUFIN® PLUS SUSPENSION",
+      "registro": "INVIMA 2021M-0009555-R1",
+      "titular": "FARMASER S.A.S.",
+      "modalidad": "FABRICAR Y VENDER",
+      "clasificacion": "contraste_combinacion",
+      "principios": [
+        "METOCLOPRAMIDA CLORHIDRATO",
+        "SIMETICONAAL 30 % EQUIVALENTE A SIMETICONA"
+      ],
+      "cantidad": "500",
+      "unidad_medida": "mg",
+      "unidad_referencia": "100 ML DE SUSPENSIÓN ORAL",
+      "forma": "SUSPENSION ORAL",
+      "filas": 6,
+      "cum": [
+        {
+          "cum": "19998587-1",
+          "estado": "Activo",
+          "muestra": "Si",
+          "fecha_inactivo": "05/22/2021",
+          "descripcion": "MUESTRA MEDICA: FRASCO PEAD BLANCO X 60ML CON TAPA DE SEGURIDAD Nº 28 BLANCA DE POLIPROPILENO CON CIERRE DE SEGURIDAD Y LINNER EVA (DARAFORM AZUL)",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 2
+        },
+        {
+          "cum": "19998587-2",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "FRASCO PEAD BLANCO X 240ML CON TAPA DE SEGURIDAD Nº 38 BLANCA DE POLIPROPILENO CON CIERRE DE SEGURIDAD Y LINNER INCORPORADO",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 2
+        },
+        {
+          "cum": "19998587-3",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "FRASCO PEAD BLANCO POR 360 ML CON TAPA DE SEGURIDAD N° 38",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 2
+        }
+      ]
+    },
+    {
+      "expediente": "20035539",
+      "producto": "METROPRASIL 10 MG TABLETAS",
+      "registro": "INVIMA 2021M-0014686-R1",
+      "titular": "COOPERATIVA NACIONAL DE DROGUISTAS DETALLISTAS - COOPIDROGAS",
+      "modalidad": "FABRICAR Y VENDER",
+      "clasificacion": "contraste_no_parenteral",
+      "principios": [
+        "METOCLOPRAMIDA CLORHIDRATO. EQUIVALENTE A METOCLOPRAMIDA BASE"
+      ],
+      "cantidad": "10",
+      "unidad_medida": "mg",
+      "unidad_referencia": "TABLETA",
+      "forma": "TABLETA",
+      "filas": 2,
+      "cum": [
+        {
+          "cum": "20035539-1",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "CAJA POR 10 TABLETAS EN BLISTER DE PVC TRANSPARENTE / ALUMINIO.",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "20035539-2",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "CAJA POR 30 TABLETAS EN BLISTER DE PVC TRANSPARENTE / ALUMINIO.",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        }
+      ]
+    },
+    {
+      "expediente": "20043363",
+      "producto": "METOCLOPRAMIDA INFUSION 10 MG / 100 ML DE SODIO CLORURO AL 0.9 %",
+      "registro": "INVIMA 2020M-0013930-R1",
+      "titular": "LABORATORIOS MEDIFARMA S.A.S",
+      "modalidad": "FABRICAR Y VENDER",
+      "clasificacion": "objetivo",
+      "principios": [
+        "METOCLOPRAMIDA CLORHIDRATO MONHIDRATO 11.82MG EQUIVALENTE A METOCLOPRAMIDA BASE"
+      ],
+      "cantidad": "10",
+      "unidad_medida": "mg",
+      "unidad_referencia": "CADA 100ML CONTIENEN:",
+      "forma": "SOLUCION INYECTABLE",
+      "filas": 4,
+      "cum": [
+        {
+          "cum": "20043363-1",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "fecha_inactivo": "12/29/2024",
+          "descripcion": "-BOLSA DE POLIETILENO ATOXICO DE BAJA DENSIDAD (PEBD) POR 100 ML. CON TAPA TIPO EURO CON ANILLO DE DESGARRE DE PEBD. LA CUAL POSEE UN DISCO DE CAUCHO NATURAL. EN CAJA CORRUGADA POR 84 UNIDADES.",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "20043363-2",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "fecha_inactivo": "12/29/2024",
+          "descripcion": "BOLSA DE POLIETILENO ATOXICO DE BAJA DENSIDAD (PEBD) POR 100 ML.CON TAPA CABEZA EURO CON FOIL. EN CAJA CORRUGADA POR 84 UNIDADES.",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "20043363-3",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "BOLSA PEBD CON TAPA CABEZA EURO CON FOIL POR 100 ML",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "20043363-4",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "BOLSA PEBD CON TAPA CABEZA EURO POR 100 ML",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "filas": 1
+        }
+      ],
+      "registro_noviembre": {
+        "id": "146422",
+        "pagina": 200,
+        "fila": 4194,
+        "estado": "vigente"
+      },
+      "reutilizado_contraste_SDA": true,
+      "activacion": false,
+      "inserto_final_local_verificado": false
+    },
+    {
+      "expediente": "20050909",
+      "producto": "DIGESPAR®10MG TABLETAS",
+      "registro": "INVIMA 2021M-0013901-R1",
+      "titular": "NOVAMED S.A.S.",
+      "modalidad": "FABRICAR Y VENDER",
+      "clasificacion": "contraste_no_parenteral",
+      "principios": [
+        "METOCLOPRAMIDA CLORHIDRATO MONOHIDRATO"
+      ],
+      "cantidad": "10",
+      "unidad_medida": "mg",
+      "unidad_referencia": "TABLETA",
+      "forma": "TABLETA",
+      "filas": 55,
+      "cum": [
+        {
+          "cum": "20050909-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "MARCA:CAJA POR 10 TABLETAS .BLISTER DE PVC TRANSPARENTE FOIL DE ALUMINIO POR 10 TBL C/U",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "20050909-2",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "MARCA: CAJA POR 15 TABLETAS .BLISTER DE PVC TRANSPARENTE FOIL DE ALUMINIO POR 15 TBL C/U",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "20050909-3",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "MARCA: CAJA POR 20 TABLETAS .BLISTER DE PVC TRANSPARENTE FOIL DE ALUMINIO 2 POR 10 TBL C/U",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "20050909-4",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "MARCA: CAJA POR 30 TBL .2 BLISTER DE PVC TRANSPARENTE FOIL DE ALUMINIO POR 15 TBL C/U",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "20050909-5",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "MARCA: CAJA POR 40 TBL .4 BLISTER DE PVC TRANSPARENTE FOIL DE ALUMINIO POR 10SIN DATO TBL C/U",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "20050909-6",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "MARCA: CAJA POR 50 TBL . 5 BLISTER DE PVC TRANSPARENTE FOIL DE ALUMINIO POR 10SIN DATOTBL C/U",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "20050909-7",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "MARCA:CAJA POR 60 TBL . 4 BLISTER DE PVC TRANSPARENTE FOIL DE ALUMINIO PORSIN DATO15 TBL C/U",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "20050909-8",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "MARCA: CAJA POR 70 TBL . 7 BLISTER DE PVC TRANSPARENTE FOIL DE ALUMINIO POR 10SIN DATOTBL C/U",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "20050909-9",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "MARCA: CAJA POR 80 TBL . 8 BLISTER DE PVC TRANSPARENTE FOIL DE ALUMINIO POR 10SIN DATOTBL C/U",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "20050909-10",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "MARCA: CAJA POR 90 TBL . 6 BLISTER DE PVC TRANSPARENTE FOIL DE ALUMINIO POR 15 TBL C/U",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "20050909-11",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "MARCA: CAJA POR 100 TBL . 10 BLISTER DE PVC TRANSPARENTE FOIL DE ALUMINIO POR 10 TBL C/U",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "20050909-12",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "MUESTRA MÉDICA MARCA: CAJA POR 1 TBL .1 BLISTER DE PVC TRANSPARENTE FOIL DE ALUMINIO POR 1 TBL",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "20050909-13",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "MUESTRA MÉDICA MARCA: CAJA POR 2 TBL . 1 BLISTER DE PVC TRANSPARENTE FOIL DE ALUMINIO POR 2 TBL",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "20050909-14",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "COMERCIAL: CAJA POR 300 TBL .BLISTER DE PVC TRANSPARENTE FOIL DE ALUMINIO POR 10SIN DATOO 15 TBL C/U",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "20050909-15",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "COMERCIAL: CAJA POR 600 TBL .BLISTER DE PVC TRANSPARENTE FOIL DE ALUMINIO POR 10SIN DATOO 15 TBL C/U",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "20050909-16",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "COMERCIAL CAJA POR 900 TBL .BLISTER DE PVC TRANSPARENTE FOIL DE ALUMINIO POR 10SIN DATOO 15 TBL C/U",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "20050909-17",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "COMERCIAL: CAJA POR 1000 TBL .BLISTER DE PVC TRANSPARENTE FOIL DE ALUMINIO POR 10SIN DATOO 15 TBL C/U",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "20050909-18",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "INSTITUCIONAL : CAJA POR 300 TBL .BLISTER DE PVC TRANSPARENTE FOIL DE ALUMINIO POR 10SIN DATOO 15 TBL C/U",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "20050909-19",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "INSTITUCIONAL : CAJA POR 600 TBL .BLISTER DE PVC TRANSPARENTE FOIL DE ALUMINIO POR 10SIN DATOO 15 TBL C/U",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "20050909-20",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "INSTITUCIONAL : CAJA POR 900 TBL .BLISTER DE PVC TRANSPARENTE FOIL DE ALUMINIO POR 10SIN DATOO 15 TBL C/U",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "20050909-21",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "INSTITUCIONAL : CAJA POR 1000 TBL .BLISTER DE PVC TRANSPARENTE FOIL DE ALUMINIO POR 10SIN DATOO 15 TBL C/U",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "20050909-22",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "PROGRAMA SATME : CAJA POR 10 TBL .BLISTER DE PVC TRANSPARENTE FOIL DE ALUMINIO",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "20050909-23",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "PROGRAMA SATME : CAJA POR 20 TBL .BLISTER DE PVC TRANSPARENTE FOIL DE ALUMINIO",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "20050909-24",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "GENERICO: CAJA POR 10 TABLETAS .BLISTER DE PVC TRANSPARENTE FOIL DE ALUMINIO POR 10 TBL C/U",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "20050909-25",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "GENERICO: CAJA POR 15 TABLETAS . 1 BLISTER DE PVC TRANSPARENTE FOIL DE ALUMINIO POR 15 TBL C/U",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "20050909-26",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "GENERICO: CAJA POR 20 TABLETAS . 2 BLISTER DE PVC TRANSPARENTE FOIL DE ALUMINIO POR 10 TBL C/U",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "20050909-27",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "GENERICO: CAJA POR 30 TABLETAS . 2 BLISTER DE PVC TRANSPARENTE FOIL DE ALUMINIO POR 15 TBL C/U",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "20050909-28",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "GENERICO: CAJA POR 40 TABLETAS .4 BLISTER DE PVC TRANSPARENTE FOIL DE ALUMINIO POR 10SIN DATOTBL C/U",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "20050909-29",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "GENERICO: CAJA POR 50 TABLETAS .5 BLISTER DE PVC TRANSPARENTE FOIL DE ALUMINIO POR 10 TBL C/U",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "20050909-30",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "GENERICO: CAJA POR 60 TABLETAS . 4 BLISTER DE PVC TRANSPARENTE FOIL DE ALUMINIO POR 15 TBL C/U",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "20050909-31",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "GENERICO: CAJA POR 70 TABLETAS . 7 BLISTER DE PVC TRANSPARENTE FOIL DE ALUMINIO POR 10SIN DATOTBL C/U",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "20050909-32",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "GENERICO: CAJA POR 80 TABLETAS . 8 BLISTER DE PVC TRANSPARENTE FOIL DE ALUMINIO POR 10SIN DATOTBL C/U",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "20050909-33",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "GENERICO: CAJA POR 90 TABLETAS . 6 BLISTER DE PVC TRANSPARENTE FOIL DE ALUMINIO POR 15 TBL C/U",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "20050909-34",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "GENERICO: CAJA POR 100 TABLETAS . 10 BLISTER DE PVC TRANSPARENTE FOIL DE ALUMINIO POR 10SIN DATOTBL C/U",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "20050909-35",
+          "estado": "Activo",
+          "muestra": "Si",
+          "fecha_inactivo": null,
+          "descripcion": "MUESTRA MEDICA GENERICO: CAJA POR 1 TBL .1 BLISTER DE PVC TRANSPARENTE FOIL DE ALUMINIO POR 1 TABLETA",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "20050909-36",
+          "estado": "Activo",
+          "muestra": "Si",
+          "fecha_inactivo": null,
+          "descripcion": "MUESTRA MÉDICA GENERICO: CAJA POR 2 TBL . 1 BLISTER DE PVC TRANSPARENTE FOIL DE ALUMINIO PR 2 TABLETAS",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "20050909-37",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "INSTITUCIONALSIN DATOPROHIBIDA VENTA GENERICO: CAJA POR 300 TABLETAS .BLISTER DE PVC TRANSPARENTE FOIL DE ALUMINIO POR 10SIN DATOO 15 TBL C/U",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "20050909-38",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "INSTITUCIONALSIN DATOPROHIBIDA VENTA GENERICO: CAJA POR 600 TABLETAS .BLISTER DE PVC TRANSPARENTE FOIL DE ALUMINIO POR 10SIN DATOO 15 TBL C/U",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "20050909-39",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "INSTITUCIONALSIN DATOPROHIBIDA VENTA GENERICO: CAJA POR 900 TABLETAS .BLISTER DE PVC TRANSPARENTE FOIL DE ALUMINIO POR 10SIN DATOO 15 TBL C/U",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "20050909-40",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "INSTITUCIONALSIN DATOPROHIBIDA VENTA GENERICO: CAJA POR 1000 TABLETAS .BLISTER DE PVC TRANSPARENTE FOIL DE ALUMINIO POR 10SIN DATOO 15 TBL C/U",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "20050909-41",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "INSTITUCIONALSIN DATOGENERICO: CAJA POR 300 TABLETAS .BLISTER DE PVC TRANSPARENTE FOIL DE ALUMINIO POR 10SIN DATOO 15 TBL C/U",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "20050909-42",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "INSTITUCIONALSIN DATOGENERICO: CAJA POR 600 TABLETAS .BLISTER DE PVC TRANSPARENTE FOIL DE ALUMINIO POR 10SIN DATOO 15 TBL C/U",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "20050909-43",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "INSTITUCIONALSIN DATOGENERICO: CAJA POR 900 TABLETAS .BLISTER DE PVC TRANSPARENTE FOIL DE ALUMINIO POR 10SIN DATOO 15 TBL C/U",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "20050909-44",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "INSTITUCIONALSIN DATOGENERICO: CAJA POR 1000 TABLETAS .BLISTER DE PVC TRANSPARENTE FOIL DE ALUMINIO POR 10SIN DATOO 15 TBL C/U",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "20050909-45",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "PROGRAMA SATME-SIN DATOGENERICO: CAJA POR 10 TABLETAS .BLISTER DE PVC TRANSPARENTE FOIL DE ALUMINIO",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "20050909-46",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "PROGRAMA SATME-SIN DATOGENERICO: CAJA POR 20 TABLETAS .BLISTER DE PVC TRANSPARENTE FOIL DE ALUMINIO",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "20050909-47",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "MARCA:CAJA POR 60 TBL . 6 BLISTER DE PVC TRANSPARENTE FOIL DE ALUMINIO PORSIN DATO10 TBL",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "20050909-48",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "MARCA: CAJA POR 90 TBL . 9SIN DATOBLISTER DE PVC TRANSPARENTE FOIL DE ALUMINIO POR 10 TBL C/U",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "20050909-49",
+          "estado": "Activo",
+          "muestra": "Si",
+          "fecha_inactivo": null,
+          "descripcion": "MUESTRA MEDICA MARCA: CAJA POR 10 TBL . 1 BLISTER DE PVC TRANSPARENTE FOIL DE ALUMINIO PORSIN DATO10 TBL",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "20050909-50",
+          "estado": "Activo",
+          "muestra": "Si",
+          "fecha_inactivo": null,
+          "descripcion": "MUESTRA MEDICA MARCA: CAJA POR 20 TBL . 2 BLISTER DE PVC TRANSPARENTE FOIL DE ALUMINIO PORSIN DATO10 TBL",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "20050909-51",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "GENERICO: CAJA POR 30 TBL . 3 BLISTER DE PVC TRANSPARENTE FOIL DE ALUMINIO PORSIN DATO10 TBL",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "20050909-52",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "GENERICO: CAJA POR 60 TABLETAS . 6 BLISTER DE PVC TRANSPARENTE FOIL DE ALUMINIO POR 10 TBL C/U",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "20050909-53",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "GENERICO: CAJA POR 90 TABLETAS . 9 BLISTER DE PVC TRANSPARENTE FOIL DE ALUMINIO POR 10 TBL C/U",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "20050909-55",
+          "estado": "Activo",
+          "muestra": "Si",
+          "fecha_inactivo": null,
+          "descripcion": "MUESTRA MÉDICA GENERICO: CAJA POR 10 TBL . 1 BLISTER DE PVC TRANSPARENTE FOIL DE ALUMINIO POR 10 TABLETAS",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "20050909-56",
+          "estado": "Activo",
+          "muestra": "Si",
+          "fecha_inactivo": null,
+          "descripcion": "MUESTRA MÉDICA GENERICO: CAJA POR 20 TBL . 2 BLISTER DE PVC TRANSPARENTE FOIL DE ALUMINIO POR 10 TABLETAS",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        }
+      ]
+    },
+    {
+      "expediente": "20052475",
+      "producto": "KETOROLACO TROMETAMINA 30 MG TABLETASUBLINGUAL",
+      "registro": "INVIMA 2022M-0014056-R1",
+      "titular": "LABORATORIOS LA SANTÉ S.A.",
+      "modalidad": "FABRICAR Y VENDER",
+      "clasificacion": "contraste_no_parenteral",
+      "principios": [
+        "KETOROLACOTROMETAMINA"
+      ],
+      "cantidad": "30",
+      "unidad_medida": "mg",
+      "unidad_referencia": "TABLETA SUBLINGUAL",
+      "forma": "TABLETA SUBLINGUAL",
+      "filas": 5,
+      "cum": [
+        {
+          "cum": "20052475-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "CAJA DE CARTÓNSIN DATOXSIN DATO2 TABLETAS SUBLINGUALESSIN DATOEN BLISTER TRIFLEX II (PP/AL/PVC/PVDC/ALUMINIO).",
+          "vias": [
+            "SUBLINGUAL"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "20052475-2",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "CAJA DE CARTÓNSIN DATOXSIN DATO4 TABLETAS SUBLINGUALESSIN DATOEN BLISTER TRIFLEX II ( PP /AL/PVC/PVDC/ ALUMINIO)",
+          "vias": [
+            "SUBLINGUAL"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "20052475-3",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "CAJA DE CARTÓNSIN DATOXSIN DATO8 TABLETAS SUBLINGUALESSIN DATOEN BLISTER TRIFLEX II ( PP /AL/PVC/PVDC/ ALUMINIO)",
+          "vias": [
+            "SUBLINGUAL"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "20052475-4",
+          "estado": "Inactivo",
+          "muestra": "Si",
+          "fecha_inactivo": "07/11/2025",
+          "descripcion": "MUESTRA MÉDICA : CAJA DE CARTÓNSIN DATOXSIN DATO1 TABLETA SUBLINGUALSIN DATOEN BLISTER TRIFLEX II ( PP /AL/PVC/PVDC/ ALUMINIO)",
+          "vias": [
+            "SUBLINGUAL"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "20052475-5",
+          "estado": "Activo",
+          "muestra": "Si",
+          "fecha_inactivo": "11/12/2021",
+          "descripcion": "MUESTRA MÉDICA : CAJA DE CARTÓNSIN DATOXSIN DATO2 TABLETAS SUBLINGUALESSIN DATOEN BLISTER TRIFLEX II ( PP /AL/PVC/PVDC/ ALUMINIO)",
+          "vias": [
+            "SUBLINGUAL"
+          ],
+          "filas": 1
+        }
+      ],
+      "registro_noviembre": {
+        "id": "146422",
+        "pagina": 211,
+        "fila": 4408,
+        "estado": "vigente"
+      }
+    },
+    {
+      "expediente": "20077703",
+      "producto": "BONADOXINA®4MG/ML",
+      "registro": "INVIMA 2015M-0016136",
+      "titular": "GLOBAL INTERNATIONAL MEDICINE S.A.S. GIMED S.A.S.",
+      "modalidad": "FABRICAR Y VENDER",
+      "clasificacion": "contraste_no_parenteral",
+      "principios": [
+        "METOCLOPRAMIDA CLORHIDRATO 4.73 MG EQUIVALENTE A METOCLOPRAMIDA BASE"
+      ],
+      "cantidad": "4",
+      "unidad_medida": "mg",
+      "unidad_referencia": "ML DE SOLUCION ORAL",
+      "forma": "SOLUCION ORAL",
+      "filas": 2,
+      "cum": [
+        {
+          "cum": "20077703-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "FRASCO PEBD X 30 ML (CON TAPA POLIPROPILENO BLANCA).",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 2
+        }
+      ]
+    },
+    {
+      "expediente": "20146407",
+      "producto": "KERADOL INY 30 MG / ML",
+      "registro": "RSM-EXP20190019117",
+      "titular": "LABORATORIOS CHALVER DE COLOMBIA S.A.S",
+      "modalidad": "FABRICAR Y EXPORTAR",
+      "clasificacion": "contraste_exportacion",
+      "principios": [
+        "KETOROLACO TROMETAMINA"
+      ],
+      "cantidad": "30",
+      "unidad_medida": "mg",
+      "unidad_referencia": "SOLUCIÓN INYECTABLE",
+      "forma": "SOLUCION INYECTABLE",
+      "filas": 6,
+      "cum": [
+        {
+          "cum": "20146407-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "CAJA X 1 AMPOLLA",
+          "vias": [
+            "INTRACAVERNOSA",
+            "INTRAMUSCULAR"
+          ],
+          "filas": 2
+        },
+        {
+          "cum": "20146407-2",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "CAJA X1 AMPOLLA + JERINGA DESECHABLE",
+          "vias": [
+            "INTRACAVERNOSA",
+            "INTRAMUSCULAR"
+          ],
+          "filas": 2
+        },
+        {
+          "cum": "20146407-3",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "CAJA X 100 AMPOLLAS",
+          "vias": [
+            "INTRACAVERNOSA",
+            "INTRAMUSCULAR"
+          ],
+          "filas": 2
+        }
+      ],
+      "registro_noviembre": {
+        "id": "146422",
+        "pagina": 318,
+        "fila": 6671,
+        "estado": "vigente"
+      }
+    },
+    {
+      "expediente": "20148430",
+      "producto": "ANAXER®",
+      "registro": "INVIMA 2020M-0019623",
+      "titular": "SUIPHAR INTERNATIONAL S.A",
+      "modalidad": "FABRICAR Y VENDER",
+      "clasificacion": "contraste_no_parenteral",
+      "principios": [
+        "KETOROLACO"
+      ],
+      "cantidad": "10",
+      "unidad_medida": "mg",
+      "unidad_referencia": "TABLETAS RECUBIERTAS",
+      "forma": "TABLETA RECUBIERTA",
+      "filas": 6,
+      "cum": [
+        {
+          "cum": "20148430-1",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "fecha_inactivo": "09/03/2025",
+          "descripcion": "1K1025921000100 CAJA PLEGADIZA CON 1 BLÍSTER PVC - PVDC / ALUMINIOSIN DATOX 4 TABLETAS",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "20148430-2",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "fecha_inactivo": "09/03/2025",
+          "descripcion": "1K1025921000101 CAJA PLEGADIZA CON 1 BLÍSTER PVC - PVDC / ALUMINIOSIN DATOX 10 TABLETAS",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "20148430-3",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "fecha_inactivo": "09/03/2025",
+          "descripcion": "1K1025921000102 CAJA PLEGADIZA CON 2 BLÍSTER PVC - PVDC / ALUMINIOSIN DATOX 20 TABLETAS",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "20148430-4",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "fecha_inactivo": "09/03/2025",
+          "descripcion": "1K1025921000103 CAJA PLEGADIZA CON 3 BLÍSTER PVC - PVDC / ALUMINIOSIN DATOX 30 TABLETAS",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "20148430-5",
+          "estado": "Inactivo",
+          "muestra": "Si",
+          "fecha_inactivo": "09/03/2025",
+          "descripcion": "MUESTRA MEDICA: 1K1025921000104 CAJA PLEGADIZA CON 1 BLÍSTER PVC - PVDC / ALUMINIOSIN DATOX 2 TABLETAS",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        },
+        {
+          "cum": "20148430-6",
+          "estado": "Inactivo",
+          "muestra": "Si",
+          "fecha_inactivo": "09/03/2025",
+          "descripcion": "MUESTRA MEDICA: 1K1025921000105 CAJA PLEGADIZA CON 1 BLÍSTER PVC - PVDC / ALUMINIOSIN DATOX 4 TABLETAS",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        }
+      ],
+      "registro_noviembre": {
+        "id": "146422",
+        "pagina": 320,
+        "fila": 6709,
+        "estado": "vigente"
+      }
+    },
+    {
+      "expediente": "20158221",
+      "producto": "HEMETIL",
+      "registro": "INVIMA 2019M-0019098",
+      "titular": "LABQUIFAR LTDA.",
+      "modalidad": "FABRICAR Y VENDER",
+      "clasificacion": "contraste_no_parenteral",
+      "principios": [
+        "METOCLOPRAMIDA CLORHIDRATO 4.730 MG MONOHIDRATO"
+      ],
+      "cantidad": "4",
+      "unidad_medida": "mg",
+      "unidad_referencia": "1 ML DE SOLUCION ORAL",
+      "forma": "SOLUCION ORAL",
+      "filas": 1,
+      "cum": [
+        {
+          "cum": "20158221-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "CAJA PLEGADIZA CON UN FRASCO PEAD GOTERO BLANCO POR 30 ML",
+          "vias": [
+            "ORAL"
+          ],
+          "filas": 1
+        }
+      ]
+    },
+    {
+      "expediente": "20162259",
+      "producto": "METOCLOPRAMIDA 10 MG/2 ML",
+      "registro": "INVIMA 2021M-0020010",
+      "titular": "VITALIS S.A.C.I.",
+      "modalidad": "FABRICAR Y VENDER",
+      "clasificacion": "objetivo",
+      "principios": [
+        "METOCLOPRAMIDA CLORHIDRATO MONOHIDRATO. 11.817 MG. EQUIVALENTE A METOCLOPRAMIDA BASE"
+      ],
+      "cantidad": "10",
+      "unidad_medida": "mg",
+      "unidad_referencia": "AMPOLLA POR 2 ML",
+      "forma": "SOLUCION INYECTABLE",
+      "filas": 8,
+      "cum": [
+        {
+          "cum": "20162259-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "CAJA POR UNA (1) AMPOLLA DE VIDRIO TIPO I INCOLORA. POR 2 ML. INCLUYE INSERTO",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 2
+        },
+        {
+          "cum": "20162259-2",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "CAJA POR DIEZ (10) AMPOLLAS DE VIDRIO TIPO I INCOLORAS. POR 2 ML C/U. INCLUYE INSERTO",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 2
+        },
+        {
+          "cum": "20162259-3",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "CAJA POR (50) AMPOLLAS DE VIDRIO TIPO I INCOLORAS. DE 2 ML C/U. INCLUYE INSERTO",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 2
+        },
+        {
+          "cum": "20162259-4",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "CAJA POR (100) AMPOLLAS DE VIDRIO TIPO I INCOLORAS. DE 2 ML C/U. INCLUYE INSERTO",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 2
+        }
+      ],
+      "registro_noviembre": {
+        "id": "146422",
+        "pagina": 334,
+        "fila": 7003,
+        "estado": "vigente"
+      },
+      "reutilizado_contraste_SDA": true,
+      "activacion": false,
+      "inserto_final_local_verificado": false
+    },
+    {
+      "expediente": "20273008",
+      "producto": "ONEMER®",
+      "registro": "INVIMA 2026M-0022890",
+      "titular": "PISA FARMACEUTICA DE COLOMBIA S.A.",
+      "modalidad": "IMPORTAR Y VENDER",
+      "clasificacion": "objetivo",
+      "principios": [
+        "KETOROLACO TROMETAMINA"
+      ],
+      "cantidad": "30",
+      "unidad_medida": "mg",
+      "unidad_referencia": "CADA AMPOLLETA",
+      "forma": "SOLUCION INYECTABLE",
+      "filas": 4,
+      "cum": [
+        {
+          "cum": "20273008-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "fecha_inactivo": null,
+          "descripcion": "CAJA DE CARTÓN CON 3 AMPOLLETAS DE VIDRIO TIPO I TRANSPARENTE INCOLORO CON 1 ML. (30 MG /1 ML).",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 4
+        }
+      ],
+      "registro_noviembre": {
+        "id": "146422",
+        "pagina": 440,
+        "fila": 9236,
+        "estado": "vigente"
+      },
+      "reutilizado_contraste_SDA": false,
+      "activacion": false,
+      "inserto_final_local_verificado": false
+    }
+  ],
+  "consulta_directa_temporales_y_primperan": {
+    "expedientes": [
+      "46667",
+      "1990415",
+      "19903576",
+      "20140243",
+      "20140244",
+      "36629"
+    ],
+    "filas": 0,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  }
+}
