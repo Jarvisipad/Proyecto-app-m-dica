@@ -77,3 +77,6 @@
 | HYP16 | Registro y prevención. | Dosis/horas, causa, educación, seguimiento y apoyo. |
 
 No se cambia contenido publicado ni motor. Pendiente ficha colombiana por producto, decisión IPS y validación clínica.
+
+### Reconciliación posterior, 29/12 03:15 Colombia
+[Dextrosa por producto, DEX01–14](dextrosa-rescate-revision-parcial.md): nueve expedientes IV D10/D50, 46 CUM (38 activos nominales, cuatro muestras); dos registros temporales adicionales sin CUM. No se encontró D20/D25 en la búsqueda ni norma §10.2.0.0.N10 p215; no presumir disponibilidad ni generar dilución. Baxter 29517 D50 confirma 50 g hidratada = 45,5 g anhidra/100 mL, mientras otros productos expresan 50 g equivalente anhidra; D10 también tiene bases distintas. En HG10/HG17, no generar cálculo de dosis ni intercambiar volumen, concentración, etiqueta o acceso automáticamente sin IPP final y protocolo IPS. El candidato mantiene la referencia clínica, no autoriza una receta. Bolsa D50 de 500 mL no equivale a dosis; no infundir la bolsa completa. 

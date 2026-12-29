@@ -1,0 +1,534 @@
+{
+  "fecha_colombia": "2026-12-29",
+  "fuente": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+  "consulta": "upper(principioactivo) like '%DEXTROSA%' OR upper(principioactivo) like '%GLUCOSA%' OR upper(producto) like '%DEXTROSA%' OR upper(producto) like '%GLUCOSA%' OR atc in ('B05CX01','B05BA03','V06DC01','V06DC02')",
+  "filas_consulta_amplia": 2637,
+  "cum_amplios": 1520,
+  "expedientes_amplios": 109,
+  "filas_objetivo": 50,
+  "cum_objetivo": 46,
+  "expedientes_objetivo": 9,
+  "activos_nominales": 38,
+  "muestras_activas": 4,
+  "productos": [
+    {
+      "expediente": "1982214",
+      "producto": "DEXTROSA AL 10%",
+      "titular": "LABORATORIOS BAXTER S.A.",
+      "registro": "INVIMA 2019M-000785-R4",
+      "registro_octubre": "Vigente",
+      "pagina_octubre": 43,
+      "nominal_pct": 10,
+      "atc": "B05BA03",
+      "via": "INTRAVENOSA",
+      "principio_activo_literal": "DEXTROSA HIDRATADA",
+      "cantidad_literal": "10",
+      "unidad_literal": "g",
+      "referencia_literal": "100 ML",
+      "base_declarada": "hidratada_literal",
+      "ipp_final_colombia_verificada": false,
+      "stock_ips": null,
+      "cum": [
+        {
+          "cum": "1982214-1",
+          "estado": "Activo",
+          "muestra": false,
+          "descripcion": "BOLSA PLÁSTICA INCOLORA DE PVC GRADO MÉDICO. DE DOS SALIDAS. CON SOBREBOLSA INCOLORA DE PEAD. POR 250ML.",
+          "filas": 1
+        },
+        {
+          "cum": "1982214-2",
+          "estado": "Activo",
+          "muestra": false,
+          "descripcion": "BOLSA PLÁSTICA INCOLORA DE PVC GRADO MÉDICO. DE DOS SALIDAS. CON SOBREBOLSA INCOLORA DE PEAD. POR 500ML",
+          "filas": 1
+        },
+        {
+          "cum": "1982214-3",
+          "estado": "Activo",
+          "muestra": false,
+          "descripcion": "BOLSA PLÁSTICA INCOLORA DE PVC GRADO MÉDICO. DE DOS SALIDAS. CON SOBREBOLSA INCOLORA DE PEAD. POR 1000ML",
+          "filas": 1
+        }
+      ]
+    },
+    {
+      "expediente": "19947844",
+      "producto": "DEXTROSA AL 10%",
+      "titular": "FRESENIUS KABI COLOMBIA S.A.S.",
+      "registro": "INVIMA 2021M-0003945-R2",
+      "registro_octubre": "Vigente",
+      "pagina_octubre": 77,
+      "nominal_pct": 10,
+      "atc": "B05CX01",
+      "via": "INTRAVENOSA",
+      "principio_activo_literal": "GLUCOSA MONOHIDRATO",
+      "cantidad_literal": "10",
+      "unidad_literal": "g",
+      "referencia_literal": "100 ML",
+      "base_declarada": "hidratada_literal",
+      "ipp_final_colombia_verificada": false,
+      "stock_ips": null,
+      "cum": [
+        {
+          "cum": "19947844-1",
+          "estado": "Activo",
+          "muestra": false,
+          "descripcion": "BOLSA DE PVC. POR 100 ML CON PUERTO DE INYECCIÒN DE POLICARBONATO Y BOLSA EXTERNA DE PE",
+          "filas": 1
+        },
+        {
+          "cum": "19947844-2",
+          "estado": "Activo",
+          "muestra": false,
+          "descripcion": "BOLSA DE PVC. POR 250 ML CON PUERTO DE INYECCIÒN DE POLICARBONATO Y BOLSA EXTERNA DE PE",
+          "filas": 1
+        },
+        {
+          "cum": "19947844-3",
+          "estado": "Activo",
+          "muestra": false,
+          "descripcion": "BOLSA DE PVC. POR 500 ML CON PUERTO DE INYECCIÒN DE POLICARBONATO Y BOLSA EXTERNA DE PE",
+          "filas": 1
+        },
+        {
+          "cum": "19947844-4",
+          "estado": "Activo",
+          "muestra": false,
+          "descripcion": "BOLSA DE PVC. POR 1000 ML CON PUERTO DE INYECCIÒN DE POLICARBONATO Y BOLSA EXTERNA DE PE",
+          "filas": 1
+        },
+        {
+          "cum": "19947844-5",
+          "estado": "Activo",
+          "muestra": false,
+          "descripcion": "BOLSA DE PP POR 100 ML CON PUERTO DE INYECCIÒN DE POLICARBONATO Y BOLSA EXTERNA DE PE",
+          "filas": 1
+        },
+        {
+          "cum": "19947844-6",
+          "estado": "Activo",
+          "muestra": false,
+          "descripcion": "BOLSA DE PP POR 250 ML CON PUERTO DE INYECCIÒN DE POLICARBONATO Y BOLSA EXTERNA DE PE",
+          "filas": 1
+        },
+        {
+          "cum": "19947844-7",
+          "estado": "Activo",
+          "muestra": false,
+          "descripcion": "BOLSA DE PP POR 500 ML CON PUERTO DE INYECCIÒN DE POLICARBONATO Y BOLSA EXTERNA DE PE",
+          "filas": 1
+        },
+        {
+          "cum": "19947844-8",
+          "estado": "Activo",
+          "muestra": false,
+          "descripcion": "BOLSA DE PP POR 1000 ML CON PUERTO DE INYECCIÒN DE POLICARBONATO Y BOLSA EXTERNA DE PE",
+          "filas": 1
+        },
+        {
+          "cum": "19947844-9",
+          "estado": "Activo",
+          "muestra": false,
+          "descripcion": "BOLSA EN PP CON CONECTOR TWIST OFF QUE CONTIENE 500 ML DE DEXTROSA AL 10%.",
+          "filas": 1
+        },
+        {
+          "cum": "19947844-10",
+          "estado": "Activo",
+          "muestra": true,
+          "descripcion": "MUESTRA MÉDICA: BOLSA DE PVC. POR 500 ML CON PUERTO DE INYECCIÓN DE POLICARBONATO Y BOLSA EXTERNA DE PE.",
+          "filas": 1
+        },
+        {
+          "cum": "19947844-11",
+          "estado": "Activo",
+          "muestra": true,
+          "descripcion": "MUESTRA MÉDICA: BOLSA EN PP CON CONECTOR TWIST OFF QUE CONTIENE 500 ML DE DEXTROSA AL 10%",
+          "filas": 1
+        }
+      ]
+    },
+    {
+      "expediente": "19947845",
+      "producto": "DEXTROSA AL 50%",
+      "titular": "FRESENIUS KABI COLOMBIA S.A.S.",
+      "registro": "INVIMA 2022M-0003926-R2",
+      "registro_octubre": "Vigente",
+      "pagina_octubre": 77,
+      "nominal_pct": 50,
+      "atc": "B05BA03",
+      "via": "INTRAVENOSA",
+      "principio_activo_literal": "GLUCOSA MONOHIDRATO",
+      "cantidad_literal": "50",
+      "unidad_literal": "g",
+      "referencia_literal": "100 ML",
+      "base_declarada": "hidratada_literal",
+      "ipp_final_colombia_verificada": false,
+      "stock_ips": null,
+      "cum": [
+        {
+          "cum": "19947845-1",
+          "estado": "Activo",
+          "muestra": false,
+          "descripcion": "BOLSA DE PVC POR 100 ML CON PUERTO DE INYECCION DE POLICARBONATO Y TAPON DE SILIPRENE. CONECTOR DE POLIPROPILENO Y TAPA. CON BOLSA EXTERNA DE POLIETILENO.",
+          "filas": 1
+        },
+        {
+          "cum": "19947845-2",
+          "estado": "Activo",
+          "muestra": false,
+          "descripcion": "BOLSA DE PVC POR 250 ML CON PUERTO DE INYECCION DE POLICARBONATO Y TAPON DE SILIPRENE. CONECTOR DE POLIPROPILENO Y TAPA. CON BOLSA EXTERNA DE POLIETILENO.",
+          "filas": 1
+        },
+        {
+          "cum": "19947845-3",
+          "estado": "Activo",
+          "muestra": false,
+          "descripcion": "BOLSA DE PVC POR 500ML CON PUERTO DE INYECCION DE POLICARBONATO Y TAPON DE SILIPRENE. CONECTOR DE POLIPROPILENO Y TAPA. CON BOLSA EXTERNA DE POLIETILENO.",
+          "filas": 1
+        },
+        {
+          "cum": "19947845-4",
+          "estado": "Activo",
+          "muestra": false,
+          "descripcion": "BOLSA DE PVC POR 1000ML CON PUERTO DE INYECCION DE POLICARBONATO Y TAPON DE SILIPRENE. CONECTOR DE POLIPROPILENO Y TAPA. CON BOLSA EXTERNA DE POLIETILENO.",
+          "filas": 1
+        },
+        {
+          "cum": "19947845-5",
+          "estado": "Activo",
+          "muestra": false,
+          "descripcion": "BOLSA DE POLIPROPILENO POR 100ML CON PUERTO DE INYECCION DE POLICARBONATO Y TAPON DE SILIPRENE. CONECTOR TWIST OFF DE POLIPROPILENO. CON BOLSA EXTERNA DE POLIETILENO.",
+          "filas": 1
+        },
+        {
+          "cum": "19947845-6",
+          "estado": "Activo",
+          "muestra": false,
+          "descripcion": "BOLSA DE POLIPROPILENO POR 250ML CON PUERTO DE INYECCION DE POLICARBONATO Y TAPON DE SILIPRENE. CONECTOR TWIST OFF DE POLIPROPILENO. CON BOLSA EXTERNA DE POLIETILENO.",
+          "filas": 1
+        },
+        {
+          "cum": "19947845-7",
+          "estado": "Activo",
+          "muestra": false,
+          "descripcion": "BOLSA DE POLIPROPILENO POR 500ML CON PUERTO DE INYECCION DE POLICARBONATO Y TAPON DE SILIPRENE. CONECTOR TWIST OFF DE POLIPROPILENO. CON BOLSA EXTERNA DE POLIETILENO.",
+          "filas": 1
+        },
+        {
+          "cum": "19947845-8",
+          "estado": "Activo",
+          "muestra": false,
+          "descripcion": "BOLSA DE POLIPROPILENO POR 1000ML CON PUERTO DE INYECCION DE POLICARBONATO Y TAPON DE SILIPRENE. CONECTOR TWIST OFF DE POLIPROPILENO. CON BOLSA EXTERNA DE POLIETILENO.",
+          "filas": 1
+        },
+        {
+          "cum": "19947845-9",
+          "estado": "Activo",
+          "muestra": true,
+          "descripcion": "MUESTRA MÉDICA: BOLSA DE PVC POR 500 ML CON PUERTO DE INYECCIÓN DE POLICARBONATO Y TAPÓN DE SILIPRENE. CONECTOR DE POLIPROPILENO Y TAPA. CON BOLSA EXTERNA DE POLIETILENO.",
+          "filas": 1
+        },
+        {
+          "cum": "19947845-10",
+          "estado": "Activo",
+          "muestra": true,
+          "descripcion": "MUESTRA MÉDICA: BOLSA DE POLIPROPILENO POR 500 ML CON PUERTO DE INYECCIÓN DE POLICARBONATO Y TAPÓN DE SILIPRENE. CONECTOR TWIST OFF DE POLIPROPILENO. CON BOLSA EXTERNA DE POLIETILENO.",
+          "filas": 1
+        }
+      ]
+    },
+    {
+      "expediente": "19983524",
+      "producto": "SOLUCION DX-10.",
+      "titular": "LABORATORIOS PISA S.A. DE C.V.",
+      "registro": "INVIMA 2019M-0007578-R1",
+      "registro_octubre": "Vigente",
+      "pagina_octubre": 113,
+      "nominal_pct": 10,
+      "atc": "B05CX01",
+      "via": "INTRAVENOSA",
+      "principio_activo_literal": "GLUCOSA MONOHIDRATO (EQUIVALENTE A GLUCOSA ANHIDRA)",
+      "cantidad_literal": "0.1",
+      "unidad_literal": "g.",
+      "referencia_literal": "ML:",
+      "base_declarada": "equivalente_anhidra_literal",
+      "ipp_final_colombia_verificada": false,
+      "stock_ips": null,
+      "cum": [
+        {
+          "cum": "19983524-1",
+          "estado": "Activo",
+          "muestra": false,
+          "descripcion": "FRASCO EN PEBD POR 500 ML.",
+          "filas": 3
+        },
+        {
+          "cum": "19983524-2",
+          "estado": "Activo",
+          "muestra": false,
+          "descripcion": "FRASCO EN PEBD POR 1000 ML.",
+          "filas": 3
+        }
+      ]
+    },
+    {
+      "expediente": "20023188",
+      "producto": "DEXTROSA EN AGUA DESTILADA 10%",
+      "titular": "QUIBI S.A. EN REESTRUCTURACION",
+      "registro": "INVIMA 2016M-0011314-R1",
+      "registro_octubre": "Vigente",
+      "pagina_octubre": 160,
+      "nominal_pct": 10,
+      "atc": "B05CX01",
+      "via": "INTRAVENOSA",
+      "principio_activo_literal": "DEXTROSA MONOHIDRATO",
+      "cantidad_literal": "10",
+      "unidad_literal": "g",
+      "referencia_literal": "100 ML DE SOLUCION",
+      "base_declarada": "hidratada_literal",
+      "ipp_final_colombia_verificada": false,
+      "stock_ips": null,
+      "cum": [
+        {
+          "cum": "20023188-1",
+          "estado": "Activo",
+          "muestra": false,
+          "descripcion": "BOLSA PVC POR 1000 ML.",
+          "filas": 1
+        },
+        {
+          "cum": "20023188-2",
+          "estado": "Activo",
+          "muestra": false,
+          "descripcion": "FRASCO DE VIDRIO TIPO II POR 500 ML.",
+          "filas": 1
+        },
+        {
+          "cum": "20023188-4",
+          "estado": "Activo",
+          "muestra": false,
+          "descripcion": "BOLSA PVC POR 100 ML.",
+          "filas": 1
+        },
+        {
+          "cum": "20023188-5",
+          "estado": "Activo",
+          "muestra": false,
+          "descripcion": "BOLSA PVC POR 250 ML.",
+          "filas": 1
+        },
+        {
+          "cum": "20023188-6",
+          "estado": "Activo",
+          "muestra": false,
+          "descripcion": "BOLSA PVC POR 500 ML.",
+          "filas": 1
+        }
+      ]
+    },
+    {
+      "expediente": "20025907",
+      "producto": "DEXTROSA 50 % EN AGUA DESTILADA",
+      "titular": "BIOFLUIDOS & FARMA S.A.S.",
+      "registro": "INVIMA 2022M-0012531-R2",
+      "registro_octubre": "Vigente",
+      "pagina_octubre": 162,
+      "nominal_pct": 50,
+      "atc": "B05CX01",
+      "via": "INTRAVENOSA",
+      "principio_activo_literal": "DEXTROSA MONOHIDRATO",
+      "cantidad_literal": "50",
+      "unidad_literal": "g",
+      "referencia_literal": "100 ML.",
+      "base_declarada": "hidratada_literal",
+      "ipp_final_colombia_verificada": false,
+      "stock_ips": null,
+      "cum": [
+        {
+          "cum": "20025907-1",
+          "estado": "Activo",
+          "muestra": false,
+          "descripcion": "BOLSA PLASTICA DE PVC POR 500 ML EN SOBREBOLSA DE POLIETILENO DE ALTA DENSIDAD.",
+          "filas": 1
+        },
+        {
+          "cum": "20025907-2",
+          "estado": "Inactivo",
+          "muestra": false,
+          "descripcion": "BOLSA DE PVC POR 1000 ML.",
+          "filas": 1
+        }
+      ]
+    },
+    {
+      "expediente": "20103166",
+      "producto": "DEXTROSA AL 10%",
+      "titular": "LABORATORIOS MEDIFARMA S.A.S",
+      "registro": "INVIMA 2022M-0017462-R1",
+      "registro_octubre": "Vigente",
+      "pagina_octubre": 238,
+      "nominal_pct": 10,
+      "atc": "B05CX01",
+      "via": "INTRAVENOSA",
+      "principio_activo_literal": "DEXTROSA HIDRATADA EQUIVALENTE A DEXTROSAANHIDRA",
+      "cantidad_literal": "10",
+      "unidad_literal": "g",
+      "referencia_literal": "100 ML DE SOLUCION INYECTABLE",
+      "base_declarada": "equivalente_anhidra_literal",
+      "ipp_final_colombia_verificada": false,
+      "stock_ips": null,
+      "cum": [
+        {
+          "cum": "20103166-1",
+          "estado": "Inactivo",
+          "muestra": false,
+          "descripcion": "IUM 1D1040371000101: DEXTROSA 100.0000 MG OTRAS SOLUCIONES INTRAVENOSA (CORPAUL) BOLSA 250.0000ML / BOLSA X 1. BOLSA DE PEBD. CON TAPA EURO DE PEBD CON DISCO DE CAUCHO NATURAL Y ARO DE DESGARRE PEBD PORSIN DATO250 ML.",
+          "filas": 1
+        },
+        {
+          "cum": "20103166-2",
+          "estado": "Activo",
+          "muestra": false,
+          "descripcion": "IUM 1D1040371000100: DEXTROSA 100.0000 MG OTRAS SOLUCIONES INTRAVENOSA (CORPAUL) BOLSA 500.0000ML / BOLSA X 1. BOLSA DE PEBD. CON TAPA EURO DE PEBD CON DISCO DE CAUCHO NATURAL Y ARO DE DESGARRE PEBD PORSIN DATO500 ML.",
+          "filas": 1
+        },
+        {
+          "cum": "20103166-3",
+          "estado": "Inactivo",
+          "muestra": false,
+          "descripcion": "IUM 1D1040371000101: DEXTROSA 100.0000 MG OTRAS SOLUCIONES INTRAVENOSA (CORPAUL) BOLSA 250.0000ML / BOLSA X 1. BOLSA DE POLIETILENO ATÓXICO DE BAJA DENSIDAD (PEBD). CON TAPA CABEZA DE EURO CON FOIL POR 250 ML.",
+          "filas": 1
+        },
+        {
+          "cum": "20103166-4",
+          "estado": "Activo",
+          "muestra": false,
+          "descripcion": "IUM 1D1040371000100: DEXTROSA 100.0000 MG OTRAS SOLUCIONES INTRAVENOSA (CORPAUL) BOLSA 500.0000ML / BOLSA X 1. BOLSA DE POLIETILENO ATÓXICO DE BAJA DENSIDAD (PEBD). CON TAPA CABEZA DE EURO CON FOIL POR 500 ML.",
+          "filas": 1
+        }
+      ]
+    },
+    {
+      "expediente": "211533",
+      "producto": "SOLUCION DEXTROSA AL 50%",
+      "titular": "LABORATORIOS MEDIFARMA S.A.S",
+      "registro": "INVIMA 2020M-010660-R2",
+      "registro_octubre": "Vigente",
+      "pagina_octubre": 35,
+      "nominal_pct": 50,
+      "atc": "B05BA03",
+      "via": "INTRAVENOSA",
+      "principio_activo_literal": "DEXTROSA MONOHIDRATO EQUIVALENTES A DEXTROSA ANHIDRA",
+      "cantidad_literal": "50",
+      "unidad_literal": "g",
+      "referencia_literal": "CADA 100 ML CONTINE",
+      "base_declarada": "equivalente_anhidra_literal",
+      "ipp_final_colombia_verificada": false,
+      "stock_ips": null,
+      "cum": [
+        {
+          "cum": "211533-1",
+          "estado": "Inactivo",
+          "muestra": false,
+          "descripcion": "BOLSA EN POLIETILENO ATOXICO DE BAJA DENSIDAD POR 500 ML. EN CAJA POR 24 UNIDADES",
+          "filas": 1
+        },
+        {
+          "cum": "211533-2",
+          "estado": "Inactivo",
+          "muestra": false,
+          "descripcion": "BOLSA EN POLIETILENO ATOXICO DE BAJA DENSIDAD POR 1000 ML. EN CAJA POR 16 UNIDADES",
+          "filas": 1
+        },
+        {
+          "cum": "211533-3",
+          "estado": "Inactivo",
+          "muestra": false,
+          "descripcion": "BOLSA EN POLIETILENO ATOXICO DE BAJA DENSIDAD POR 500 ML EN CAJA POR 35 UNIDADES",
+          "filas": 1
+        },
+        {
+          "cum": "211533-4",
+          "estado": "Inactivo",
+          "muestra": false,
+          "descripcion": "BOLSA EN POLIETILENO ATOXICO DE BAJA DENSIDAD POR 1000 ML EN CAJA POR 24 UNIDADES",
+          "filas": 1
+        },
+        {
+          "cum": "211533-5",
+          "estado": "Activo",
+          "muestra": false,
+          "descripcion": "BOLSA EN POLIETILENO ATOXICO DE BAJA DENSIDAD (PEBD) POR 500 ML CON TAPA. CON ANILLO DE DESGARRE DE PEBD Y DISCO DE CAUCHO NATURAL.",
+          "filas": 1
+        },
+        {
+          "cum": "211533-6",
+          "estado": "Activo",
+          "muestra": false,
+          "descripcion": "BOLSA EN POLIETILENO ATOXICO DE BAJA DENSIDAD (PEBD)SIN DATOPOR 500 ML CON TAPA. CABEZA EURO CON FOIL.",
+          "filas": 1
+        },
+        {
+          "cum": "211533-7",
+          "estado": "Activo",
+          "muestra": false,
+          "descripcion": "BOLSA DE POLIPROPILENO COEXTRUIDO CON SOBRE BOLSA EN PEAD POR 500ML",
+          "filas": 1
+        }
+      ]
+    },
+    {
+      "expediente": "29517",
+      "producto": "DEXTROSA AL 50%",
+      "titular": "LABORATORIOS BAXTER S.A",
+      "registro": "INVIMA 2020M-000885-R4",
+      "registro_octubre": "Vigente",
+      "pagina_octubre": 7,
+      "nominal_pct": 50,
+      "atc": "B05BA03",
+      "via": "INTRAVENOSA",
+      "principio_activo_literal": "DEXTROSA HIDRATADA 50 G EQUIVALENTE ADEXTROSA ANHIDRA",
+      "cantidad_literal": "45.5",
+      "unidad_literal": "g",
+      "referencia_literal": "100 ML.",
+      "base_declarada": "anhidra_explicita_45_5",
+      "ipp_final_colombia_verificada": false,
+      "stock_ips": null,
+      "cum": [
+        {
+          "cum": "29517-1",
+          "estado": "Activo",
+          "muestra": false,
+          "descripcion": "BOLSA PLASTICA EN PVC (PLASTICO GRADO MEDICO) DE DOS SALIDAS CON BOLSA EXTERNA DE POLIETILENO DE ALTA DENSIDAD POR 500 ML.",
+          "filas": 1
+        },
+        {
+          "cum": "29517-2",
+          "estado": "Inactivo",
+          "muestra": false,
+          "descripcion": "BOLSA PLASTICA EN PVC (PLASTICO GRADO MEDICO) DE DOS SALIDAS CON BOLSA EXTERNA DE POLIETILENO DE ALTA DENSIDAD POR 1000 ML.",
+          "filas": 1
+        }
+      ]
+    }
+  ],
+  "registro_temporal_sin_cum": [
+    {
+      "expediente": "20189991",
+      "producto": "SOLUCION DX-50 PISA®",
+      "registro": "2022M-0020707",
+      "pagina": 88
+    },
+    {
+      "expediente": "19989105",
+      "producto": "GLUCOSA INFUSION INTRAVENOSA 10%",
+      "registro": "2023M-0008523-R2",
+      "pagina": 26
+    }
+  ],
+  "formulaciones_20_25_cum_localizadas": false,
+  "no_equivalencia_automatica": true,
+  "uso_asistencial_aprobado": false
+}
