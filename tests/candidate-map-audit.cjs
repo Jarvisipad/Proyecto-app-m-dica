@@ -24,7 +24,8 @@ const matrices = [
   {name:'sincope-candidato-integrado-v1',entry:'SI01',expected:26,header:'| ID | Evaluación/acción propuesta | Decisión |'},
   {name:'dengue-candidato-integrado-v1',entry:'DG01',expected:27,header:'| ID | Evaluación/acción propuesta | Decisión |'},
   {name:'malaria-candidato-integrado-v1',entry:'ML01',expected:27,header:'| ID | Evaluación/acción propuesta | Decisión |'},
-  {name:'anafilaxia-candidato-integrado-v1',entry:'AN01',expected:25,header:'| ID | Evaluación/acción propuesta | Decisión |'}
+  {name:'anafilaxia-candidato-integrado-v1',entry:'AN01',expected:25,header:'| ID | Evaluación/acción propuesta | Decisión |'},
+  {name:'hipoglucemia-candidato-integrado-v1',entry:'HG01',expected:25,header:'| ID | Evaluación/acción propuesta | Decisión |'}
 ];
 function graphFromTable(doc, header) {
   const lines = doc.split(/\r?\n/);
@@ -124,7 +125,7 @@ for(const conf of matrices){
 const hic=read('hemorragia-intracerebral-candidato-20261227');
 total+=auditMermaid(hic);
 console.log('hemorragia intracerebral: 17/17 IDs explícitos alcanzables');
-assert.equal(total,457);
+assert.equal(total,482);
 // Casos negativos: referencias inválidas, duplicado, rango invertido, huérfano,
 // contrato eliminado, cruce a alta, y destino Mermaid no declarado.
 const as=read(matrices[0].name), cfg=matrices[0];
@@ -188,4 +189,8 @@ const an=read(matrices[17].name), ancfg=matrices[17];
 reject(()=>auditTable(an.replace('AN02. |','AN99. |'),ancfg));
 reject(()=>auditTable(an.replace('| AN25 |','| AN24 |'),ancfg));
 reject(()=>auditTable(an.replace('AN25 si todo verificado; AN22 si falta reevaluación; AN23 si no hay capacidad.','AN22 si falta reevaluación; AN23 si no hay capacidad.'),ancfg));
-console.log('46 mutaciones negativas rechazadas; 457 nodos documentales, 19 matrices/diagramas, no prueba clínica ni navegador.');
+const hg=read(matrices[18].name), hgcfg=matrices[18];
+reject(()=>auditTable(hg.replace('HG02. |','HG99. |'),hgcfg));
+reject(()=>auditTable(hg.replace('| HG25 |','| HG24 |'),hgcfg));
+reject(()=>auditTable(hg.replace('HG25. |','Fin. |'),hgcfg));
+console.log('49 mutaciones negativas rechazadas; 482 nodos documentales, 20 matrices/diagramas, no prueba clínica ni navegador.');
