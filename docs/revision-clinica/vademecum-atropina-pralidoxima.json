@@ -1,0 +1,1010 @@
+{
+  "ruta": [
+    "Urgencias",
+    "Intoxicaciones y exposiciones",
+    "Intoxicación aguda"
+  ],
+  "nodos": [
+    "OC13",
+    "OC16",
+    "OC18",
+    "OC19"
+  ],
+  "fecha": "2026-12-29",
+  "dataset": {
+    "id": "i7cb-raxc",
+    "actualizacion_filas_utc": "2026-12-16T12:15:04Z",
+    "consulta_inicial": "upper(principioactivo) like '%ATROPIN%' OR upper(producto) like '%ATROPIN%' OR upper(principioactivo) like '%PRALIDOX%' OR upper(producto) like '%PRALIDOX%' OR upper(producto) like '%PROTOPAM%' OR upper(principioactivo) like '%OBIDOX%' OR atc in ('A03BA01','S01FA01','V03AB04')",
+    "consulta_hidratacion": "expediente in ('19930287','19940877','20028845','19937803','94321','20240762','20002218') OR atc in ('V03AB04','V03AB13') OR upper(producto) like '%CONTRATHION%' OR upper(principioactivo) like '%PRALIDOX%' OR upper(principioactivo) like '%OBIDOX%'",
+    "limite": 50000,
+    "filas_iniciales": 203,
+    "cum_iniciales": 49,
+    "expedientes_iniciales": 12,
+    "filas_hidratadas": 143,
+    "cum_hidratados": 25,
+    "filas_objetivo": 111,
+    "cum_objetivo": 15,
+    "activos_nominales_objetivo": 7,
+    "muestras_objetivo": 0,
+    "expedientes_objetivo": 3,
+    "filas_oftalmicas": 8,
+    "cum_oftalmicos": 4,
+    "filas_combinacion": 24,
+    "cum_combinacion": 6,
+    "filas_somatropina_excluidas": 72,
+    "cum_somatropina_excluidos": 24,
+    "pralidoxima_cum_localizados": 0,
+    "obidoxima_cum_localizados": 0,
+    "hash_raw_json": "f0a20e997ae59124d55cc8393e9d046acb0224e1eb7c9a2e5af90ecdd22cdad1",
+    "hash_hidratacion_json": "aaaafe3be669959e5b90784bad7ef61e6786fdf6df7a52e3f23ea6d2f06951e8"
+  },
+  "productos": {
+    "94321": {
+      "presentaciones": [
+        {
+          "producto": "ATROPINA 1%",
+          "titular": "ALCON LABORATORIES INC.",
+          "registrosanitario": "INVIMA 2016M-07416-R3",
+          "estadoregistro": "Vigente",
+          "cantidadcum": "5",
+          "descripcioncomercial": "CAJA POR UN FRASCO GOTERO. EN POLIETILENO DE BAJA DENSIDAD. COLOR NATURAL. TAPA EN PP Y BANDA DE SEGURIDAD. POR 5 ML.",
+          "estadocum": "Activo",
+          "fechaactivo": "11/10/2006",
+          "fechainactivo": "04/01/2021",
+          "muestramedica": "No",
+          "unidad": "ml",
+          "atc": "S01FA01",
+          "principioactivo": "ATROPINA SULFATO MONOHIDRATO",
+          "unidadmedida": "mg",
+          "cantidad": "10",
+          "unidadreferencia": "1 ML DE SOLUCIÓN OFTÁLMICA",
+          "formafarmaceutica": "SOLUCION OFTALMICA",
+          "ium": null,
+          "cum": "94321-1",
+          "filas": 2,
+          "vias_nominales": [
+            "CONJUNTIVAL"
+          ],
+          "roles": [
+            "FABRICANTE: NOVARTIS MANUFACTURING NV",
+            "IMPORTADOR: LABORATORIOS ALCON DE COLOMBIA S.A"
+          ]
+        },
+        {
+          "producto": "ATROPINA 1%",
+          "titular": "ALCON LABORATORIES INC.",
+          "registrosanitario": "INVIMA 2016M-07416-R3",
+          "estadoregistro": "Vigente",
+          "cantidadcum": "5",
+          "descripcioncomercial": "MUESTRA MEDICA:CAJA POR UN FRASCO GOTERO. EN POLIETILENO DE BAJA DENSIDAD. COLOR NATURAL. TAPA EN PP Y BANDA DE SEGURIDAD. POR 5 ML.",
+          "estadocum": "Activo",
+          "fechaactivo": "01/12/2016",
+          "fechainactivo": "04/01/2021",
+          "muestramedica": "Si",
+          "unidad": "ml",
+          "atc": "S01FA01",
+          "principioactivo": "ATROPINA SULFATO MONOHIDRATO",
+          "unidadmedida": "mg",
+          "cantidad": "10",
+          "unidadreferencia": "1 ML DE SOLUCIÓN OFTÁLMICA",
+          "formafarmaceutica": "SOLUCION OFTALMICA",
+          "ium": null,
+          "cum": "94321-2",
+          "filas": 2,
+          "vias_nominales": [
+            "CONJUNTIVAL"
+          ],
+          "roles": [
+            "FABRICANTE: NOVARTIS MANUFACTURING NV",
+            "IMPORTADOR: LABORATORIOS ALCON DE COLOMBIA S.A"
+          ]
+        }
+      ],
+      "ipp_final_verificado": false,
+      "clasificacion": "excluido_oftalmico",
+      "registro_noviembre": {
+        "documento": 146422,
+        "pagina": 35,
+        "fila": 726,
+        "estado": "Vigente"
+      }
+    },
+    "19930287": {
+      "presentaciones": [
+        {
+          "producto": "ATROPINA SULFATO 1MG/ 1ML SOLUCION INYECTABLE",
+          "titular": "LABORATORIOS SANDERSON S.A.",
+          "registrosanitario": "INVIMA 2020M-0001745-R2",
+          "estadoregistro": "Vigente",
+          "cantidadcum": "100",
+          "descripcioncomercial": "CAJA XSIN DATO100 AMPOLLAS DE VIDRIO ÁMBAR TIPO ISIN DATOX 1 ML.",
+          "estadocum": "Activo",
+          "fechaactivo": "11/10/2006",
+          "fechainactivo": null,
+          "muestramedica": "No",
+          "unidad": "U",
+          "atc": "A03BA01",
+          "principioactivo": "ATROPINASULFATO",
+          "unidadmedida": "mg",
+          "cantidad": "1",
+          "unidadreferencia": "AMPOLLA",
+          "formafarmaceutica": "SOLUCION INYECTABLE",
+          "ium": null,
+          "cum": "19930287-1",
+          "filas": 6,
+          "vias_nominales": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA",
+            "SUBCUTANEA"
+          ],
+          "roles": [
+            "FABRICANTE: LABORATORIOS SANDERSON S.A.",
+            "IMPORTADOR: LABORATORIOS MEDIFARMA S.A.S"
+          ]
+        },
+        {
+          "producto": "ATROPINA SULFATO 1MG/ 1ML SOLUCION INYECTABLE",
+          "titular": "LABORATORIOS SANDERSON S.A.",
+          "registrosanitario": "INVIMA 2020M-0001745-R2",
+          "estadoregistro": "Vigente",
+          "cantidadcum": "100",
+          "descripcioncomercial": "CAJA XSIN DATO100 AMPOLLAS DE VIDRIO ÁMBAR TIPO I X 1 ML EN BLISTER PACK C/U",
+          "estadocum": "Activo",
+          "fechaactivo": "08/02/2012",
+          "fechainactivo": null,
+          "muestramedica": "No",
+          "unidad": "U",
+          "atc": "A03BA01",
+          "principioactivo": "ATROPINASULFATO",
+          "unidadmedida": "mg",
+          "cantidad": "1",
+          "unidadreferencia": "AMPOLLA",
+          "formafarmaceutica": "SOLUCION INYECTABLE",
+          "ium": null,
+          "cum": "19930287-2",
+          "filas": 6,
+          "vias_nominales": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA",
+            "SUBCUTANEA"
+          ],
+          "roles": [
+            "FABRICANTE: LABORATORIOS SANDERSON S.A.",
+            "IMPORTADOR: LABORATORIOS MEDIFARMA S.A.S"
+          ]
+        }
+      ],
+      "ipp_final_verificado": false,
+      "clasificacion": "inyectable_objetivo",
+      "registro_noviembre": {
+        "documento": 146422,
+        "pagina": 67,
+        "fila": 1388,
+        "estado": "Vigente"
+      }
+    },
+    "19940877": {
+      "presentaciones": [
+        {
+          "producto": "ATROPINA SULFATO SOLUCION INYECTABLE 1 MG / ML",
+          "titular": "LABORATORIOS RYAN DE COLOMBIA S.A.S",
+          "registrosanitario": "INVIMA 2018M-0002942-R2",
+          "estadoregistro": "Vigente",
+          "cantidadcum": "25",
+          "descripcioncomercial": "CAJA PORSIN DATO25SIN DATOAMPOLLETAS BLANCAS DE VIDRIO TIPO I PORSIN DATO1 ML.",
+          "estadocum": "Activo",
+          "fechaactivo": "11/10/2006",
+          "fechainactivo": null,
+          "muestramedica": "No",
+          "unidad": "U",
+          "atc": "A03BA01",
+          "principioactivo": "ATROPINA SULFATO",
+          "unidadmedida": "mg",
+          "cantidad": "1",
+          "unidadreferencia": "1 ML. DE SOLUCION INYECTABLE",
+          "formafarmaceutica": "SOLUCION INYECTABLE",
+          "ium": null,
+          "cum": "19940877-1",
+          "filas": 3,
+          "vias_nominales": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA",
+            "SUBCUTANEA"
+          ],
+          "roles": [
+            "FABRICANTE: LABORATORIOS RYAN DE COLOMBIA S.A.S."
+          ]
+        },
+        {
+          "producto": "ATROPINA SULFATO SOLUCION INYECTABLE 1 MG / ML",
+          "titular": "LABORATORIOS RYAN DE COLOMBIA S.A.S",
+          "registrosanitario": "INVIMA 2018M-0002942-R2",
+          "estadoregistro": "Vigente",
+          "cantidadcum": "100",
+          "descripcioncomercial": "CAJA POR 100SIN DATOAMPOLLETAS BLANCAS DE VIDRIO TIPO I PORSIN DATO1 ML.",
+          "estadocum": "Activo",
+          "fechaactivo": "11/10/2006",
+          "fechainactivo": null,
+          "muestramedica": "No",
+          "unidad": "U",
+          "atc": "A03BA01",
+          "principioactivo": "ATROPINA SULFATO",
+          "unidadmedida": "mg",
+          "cantidad": "1",
+          "unidadreferencia": "1 ML. DE SOLUCION INYECTABLE",
+          "formafarmaceutica": "SOLUCION INYECTABLE",
+          "ium": "1A1015921000100",
+          "cum": "19940877-2",
+          "filas": 3,
+          "vias_nominales": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA",
+            "SUBCUTANEA"
+          ],
+          "roles": [
+            "FABRICANTE: LABORATORIOS RYAN DE COLOMBIA S.A.S."
+          ]
+        },
+        {
+          "producto": "ATROPINA SULFATO SOLUCION INYECTABLE 1 MG / ML",
+          "titular": "LABORATORIOS RYAN DE COLOMBIA S.A.S",
+          "registrosanitario": "INVIMA 2018M-0002942-R2",
+          "estadoregistro": "Vigente",
+          "cantidadcum": "10",
+          "descripcioncomercial": "CAJA POR 10SIN DATOAMPOLLETAS BLANCAS DE VIDRIO TIPO I PORSIN DATO1 ML.",
+          "estadocum": "Activo",
+          "fechaactivo": "01/24/2007",
+          "fechainactivo": null,
+          "muestramedica": "No",
+          "unidad": "U",
+          "atc": "A03BA01",
+          "principioactivo": "ATROPINA SULFATO",
+          "unidadmedida": "mg",
+          "cantidad": "1",
+          "unidadreferencia": "1 ML. DE SOLUCION INYECTABLE",
+          "formafarmaceutica": "SOLUCION INYECTABLE",
+          "ium": null,
+          "cum": "19940877-3",
+          "filas": 3,
+          "vias_nominales": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA",
+            "SUBCUTANEA"
+          ],
+          "roles": [
+            "FABRICANTE: LABORATORIOS RYAN DE COLOMBIA S.A.S."
+          ]
+        }
+      ],
+      "ipp_final_verificado": false,
+      "clasificacion": "inyectable_objetivo",
+      "registro_noviembre": {
+        "documento": 146422,
+        "pagina": 79,
+        "fila": 1642,
+        "estado": "Vigente"
+      }
+    },
+    "20002218": {
+      "presentaciones": [
+        {
+          "producto": "LOMOTIL® TABLETAS",
+          "titular": "PFIZER S.A.S.",
+          "registrosanitario": "INVIMA 2019M-0009518-R1",
+          "estadoregistro": "Vigente",
+          "cantidadcum": "16",
+          "descripcioncomercial": "CAJA POR 16 TABLETAS ENSIN DATOBLISTER PVC/LDPE/PVDC/ALU",
+          "estadocum": "Activo",
+          "fechaactivo": "02/20/2009",
+          "fechainactivo": null,
+          "muestramedica": "No",
+          "unidad": "U",
+          "atc": "A07DA01",
+          "principioactivo": [
+            "ATROPINA SULFATO",
+            "DIFENOXILATO HIDROCLORURO"
+          ],
+          "unidadmedida": "mg",
+          "cantidad": [
+            "0.025",
+            "2.5"
+          ],
+          "unidadreferencia": [
+            "SIN DATO",
+            "TABLETA"
+          ],
+          "formafarmaceutica": "TABLETA",
+          "ium": "2A1045361000101",
+          "cum": "20002218-1",
+          "filas": 4,
+          "vias_nominales": [
+            "ORAL"
+          ],
+          "roles": [
+            "FABRICANTE: TECNANDINA S.A.",
+            "IMPORTADOR: PFIZER S.A.S."
+          ]
+        },
+        {
+          "producto": "LOMOTIL® TABLETAS",
+          "titular": "PFIZER S.A.S.",
+          "registrosanitario": "INVIMA 2019M-0009518-R1",
+          "estadoregistro": "Vigente",
+          "cantidadcum": "4",
+          "descripcioncomercial": "CAJA POR 4 TABLETAS ENSIN DATOBLISTER PVC/LDPE/PVDC/ALU",
+          "estadocum": "Activo",
+          "fechaactivo": "11/23/2010",
+          "fechainactivo": null,
+          "muestramedica": "No",
+          "unidad": "U",
+          "atc": "A07DA01",
+          "principioactivo": [
+            "ATROPINA SULFATO",
+            "DIFENOXILATO HIDROCLORURO"
+          ],
+          "unidadmedida": "mg",
+          "cantidad": [
+            "0.025",
+            "2.5"
+          ],
+          "unidadreferencia": [
+            "SIN DATO",
+            "TABLETA"
+          ],
+          "formafarmaceutica": "TABLETA",
+          "ium": "2A1045361000102",
+          "cum": "20002218-2",
+          "filas": 4,
+          "vias_nominales": [
+            "ORAL"
+          ],
+          "roles": [
+            "FABRICANTE: TECNANDINA S.A.",
+            "IMPORTADOR: PFIZER S.A.S."
+          ]
+        },
+        {
+          "producto": "LOMOTIL® TABLETAS",
+          "titular": "PFIZER S.A.S.",
+          "registrosanitario": "INVIMA 2019M-0009518-R1",
+          "estadoregistro": "Vigente",
+          "cantidadcum": "48",
+          "descripcioncomercial": "CAJA POR 48 TABLETAS QUE CONTIENE 12 CAJAS C/U POR 4 TABLETAS EN BLISTER PVC/LDPE/PVDC/ALU",
+          "estadocum": "Activo",
+          "fechaactivo": "11/23/2010",
+          "fechainactivo": null,
+          "muestramedica": "No",
+          "unidad": "U",
+          "atc": "A07DA01",
+          "principioactivo": [
+            "ATROPINA SULFATO",
+            "DIFENOXILATO HIDROCLORURO"
+          ],
+          "unidadmedida": "mg",
+          "cantidad": [
+            "0.025",
+            "2.5"
+          ],
+          "unidadreferencia": [
+            "SIN DATO",
+            "TABLETA"
+          ],
+          "formafarmaceutica": "TABLETA",
+          "ium": "2A1045361000100",
+          "cum": "20002218-3",
+          "filas": 4,
+          "vias_nominales": [
+            "ORAL"
+          ],
+          "roles": [
+            "FABRICANTE: TECNANDINA S.A.",
+            "IMPORTADOR: PFIZER S.A.S."
+          ]
+        },
+        {
+          "producto": "LOMOTIL® TABLETAS",
+          "titular": "PFIZER S.A.S.",
+          "registrosanitario": "INVIMA 2019M-0009518-R1",
+          "estadoregistro": "Vigente",
+          "cantidadcum": "10",
+          "descripcioncomercial": "MUESTRA MEDICA: CAJA POR 10 TABLETAS ENSIN DATOBLISTER PVC/LDPE/PVDC/ALU",
+          "estadocum": "Activo",
+          "fechaactivo": "11/23/2010",
+          "fechainactivo": null,
+          "muestramedica": "Si",
+          "unidad": "U",
+          "atc": "A07DA01",
+          "principioactivo": [
+            "ATROPINA SULFATO",
+            "DIFENOXILATO HIDROCLORURO"
+          ],
+          "unidadmedida": "mg",
+          "cantidad": [
+            "0.025",
+            "2.5"
+          ],
+          "unidadreferencia": [
+            "SIN DATO",
+            "TABLETA"
+          ],
+          "formafarmaceutica": "TABLETA",
+          "ium": "2A1045361000103",
+          "cum": "20002218-4",
+          "filas": 4,
+          "vias_nominales": [
+            "ORAL"
+          ],
+          "roles": [
+            "FABRICANTE: TECNANDINA S.A.",
+            "IMPORTADOR: PFIZER S.A.S."
+          ]
+        },
+        {
+          "producto": "LOMOTIL® TABLETAS",
+          "titular": "PFIZER S.A.S.",
+          "registrosanitario": "INVIMA 2019M-0009518-R1",
+          "estadoregistro": "Vigente",
+          "cantidadcum": "4",
+          "descripcioncomercial": "MUESTRA MEDICA: CAJA POR 4 TABLETAS ENSIN DATOBLISTER PVC/LDPE/PVDC/ALU",
+          "estadocum": "Activo",
+          "fechaactivo": "11/23/2010",
+          "fechainactivo": null,
+          "muestramedica": "Si",
+          "unidad": "U",
+          "atc": "A07DA01",
+          "principioactivo": [
+            "ATROPINA SULFATO",
+            "DIFENOXILATO HIDROCLORURO"
+          ],
+          "unidadmedida": "mg",
+          "cantidad": [
+            "0.025",
+            "2.5"
+          ],
+          "unidadreferencia": [
+            "SIN DATO",
+            "TABLETA"
+          ],
+          "formafarmaceutica": "TABLETA",
+          "ium": "2A1045361000104",
+          "cum": "20002218-5",
+          "filas": 4,
+          "vias_nominales": [
+            "ORAL"
+          ],
+          "roles": [
+            "FABRICANTE: TECNANDINA S.A.",
+            "IMPORTADOR: PFIZER S.A.S."
+          ]
+        },
+        {
+          "producto": "LOMOTIL® TABLETAS",
+          "titular": "PFIZER S.A.S.",
+          "registrosanitario": "INVIMA 2019M-0009518-R1",
+          "estadoregistro": "Vigente",
+          "cantidadcum": "16",
+          "descripcioncomercial": "MUESTRA MEDICA: CAJA POR 16 TABLETAS ENSIN DATOBLISTER PVC/LDPE/PVDC/ALU",
+          "estadocum": "Activo",
+          "fechaactivo": "09/03/2014",
+          "fechainactivo": null,
+          "muestramedica": "Si",
+          "unidad": "U",
+          "atc": "A07DA01",
+          "principioactivo": [
+            "ATROPINA SULFATO",
+            "DIFENOXILATO HIDROCLORURO"
+          ],
+          "unidadmedida": "mg",
+          "cantidad": [
+            "0.025",
+            "2.5"
+          ],
+          "unidadreferencia": [
+            "SIN DATO",
+            "TABLETA"
+          ],
+          "formafarmaceutica": "TABLETA",
+          "ium": "2A1045361000105",
+          "cum": "20002218-6",
+          "filas": 4,
+          "vias_nominales": [
+            "ORAL"
+          ],
+          "roles": [
+            "FABRICANTE: TECNANDINA S.A.",
+            "IMPORTADOR: PFIZER S.A.S."
+          ]
+        }
+      ],
+      "ipp_final_verificado": false,
+      "clasificacion": "excluido_combinacion_oral",
+      "registro_noviembre": {
+        "documento": 146422,
+        "pagina": 154,
+        "fila": 3211,
+        "estado": "Vigente"
+      }
+    },
+    "20028845": {
+      "presentaciones": [
+        {
+          "producto": "ATROPINA SULFATO SOLUCION INYECTABLE 1MG/ML",
+          "titular": "LABORATORIO BIOSANO S.A.",
+          "registrosanitario": "INVIMA 2023M-0012276-R2",
+          "estadoregistro": "Vigente",
+          "cantidadcum": "1",
+          "descripcioncomercial": "CAJA POR 1 AMPOLLASIN DATODE VIDRIO BOROSILICATO TIPO I. TRANSPARENTE ROTULADOS POR 1 ML. DE SOLUCION.",
+          "estadocum": "Inactivo",
+          "fechaactivo": "04/19/2011",
+          "fechainactivo": "10/31/2016",
+          "muestramedica": "No",
+          "unidad": "U",
+          "atc": "A03BA01",
+          "principioactivo": "ATROPINA SULFATO",
+          "unidadmedida": "mg",
+          "cantidad": "1",
+          "unidadreferencia": "AMPOLLA POR 1 ML.",
+          "formafarmaceutica": "SOLUCION INYECTABLE",
+          "ium": null,
+          "cum": "20028845-1",
+          "filas": 9,
+          "vias_nominales": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA",
+            "SUBCUTANEA"
+          ],
+          "roles": [
+            "FABRICANTE: LABORATORIO BIOSANO S.A.",
+            "IMPORTADOR: DISTRIBUIDORA SICMAFARMA S.A.S.",
+            "IMPORTADOR: PHARMA TRADING COLOMBIA ZF SAS"
+          ]
+        },
+        {
+          "producto": "ATROPINA SULFATO SOLUCION INYECTABLE 1MG/ML",
+          "titular": "LABORATORIO BIOSANO S.A.",
+          "registrosanitario": "INVIMA 2023M-0012276-R2",
+          "estadoregistro": "Vigente",
+          "cantidadcum": "3",
+          "descripcioncomercial": "CAJA POR 3 AMPOLLAS DE VIDRIO BOROSILICATO TIPO I. TRANSPARENTE ROTULADOS POR 1 ML. DE SOLUCION.",
+          "estadocum": "Inactivo",
+          "fechaactivo": "06/15/2011",
+          "fechainactivo": "10/31/2016",
+          "muestramedica": "No",
+          "unidad": "U",
+          "atc": "A03BA01",
+          "principioactivo": "ATROPINA SULFATO",
+          "unidadmedida": "mg",
+          "cantidad": "1",
+          "unidadreferencia": "AMPOLLA POR 1 ML.",
+          "formafarmaceutica": "SOLUCION INYECTABLE",
+          "ium": null,
+          "cum": "20028845-2",
+          "filas": 9,
+          "vias_nominales": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA",
+            "SUBCUTANEA"
+          ],
+          "roles": [
+            "FABRICANTE: LABORATORIO BIOSANO S.A.",
+            "IMPORTADOR: DISTRIBUIDORA SICMAFARMA S.A.S.",
+            "IMPORTADOR: PHARMA TRADING COLOMBIA ZF SAS"
+          ]
+        },
+        {
+          "producto": "ATROPINA SULFATO SOLUCION INYECTABLE 1MG/ML",
+          "titular": "LABORATORIO BIOSANO S.A.",
+          "registrosanitario": "INVIMA 2023M-0012276-R2",
+          "estadoregistro": "Vigente",
+          "cantidadcum": "5",
+          "descripcioncomercial": "CAJA POR 5 AMPOLLAS DE VIDRIO BOROSILICATO TIPO I. TRANSPARENTE ROTULADOS POR 1 ML. DE SOLUCION.",
+          "estadocum": "Inactivo",
+          "fechaactivo": "06/15/2011",
+          "fechainactivo": "10/31/2016",
+          "muestramedica": "No",
+          "unidad": "U",
+          "atc": "A03BA01",
+          "principioactivo": "ATROPINA SULFATO",
+          "unidadmedida": "mg",
+          "cantidad": "1",
+          "unidadreferencia": "AMPOLLA POR 1 ML.",
+          "formafarmaceutica": "SOLUCION INYECTABLE",
+          "ium": null,
+          "cum": "20028845-3",
+          "filas": 9,
+          "vias_nominales": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA",
+            "SUBCUTANEA"
+          ],
+          "roles": [
+            "FABRICANTE: LABORATORIO BIOSANO S.A.",
+            "IMPORTADOR: DISTRIBUIDORA SICMAFARMA S.A.S.",
+            "IMPORTADOR: PHARMA TRADING COLOMBIA ZF SAS"
+          ]
+        },
+        {
+          "producto": "ATROPINA SULFATO SOLUCION INYECTABLE 1MG/ML",
+          "titular": "LABORATORIO BIOSANO S.A.",
+          "registrosanitario": "INVIMA 2023M-0012276-R2",
+          "estadoregistro": "Vigente",
+          "cantidadcum": "10",
+          "descripcioncomercial": "CAJA POR 10 AMPOLLAS DE VIDRIO TIPO 1. INCOLORA. ROTULADA. CONTENIENDO 1 ML DE SOLUCIÓN INYECTABLE. DENTRO O NO DE BLISTERPACK DE PAPEL PVC O TERMOFORMADO. EMPACADO DENTRO DE ESTUCHE DE CARTULINA O CAJA DE CARTÓN ETIQUETADA O IMPRESA.",
+          "estadocum": "Activo",
+          "fechaactivo": "06/15/2011",
+          "fechainactivo": "08/24/2023",
+          "muestramedica": "No",
+          "unidad": "U",
+          "atc": "A03BA01",
+          "principioactivo": "ATROPINA SULFATO",
+          "unidadmedida": "mg",
+          "cantidad": "1",
+          "unidadreferencia": "AMPOLLA POR 1 ML.",
+          "formafarmaceutica": "SOLUCION INYECTABLE",
+          "ium": "1A1015921003101",
+          "cum": "20028845-4",
+          "filas": 9,
+          "vias_nominales": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA",
+            "SUBCUTANEA"
+          ],
+          "roles": [
+            "FABRICANTE: LABORATORIO BIOSANO S.A.",
+            "IMPORTADOR: DISTRIBUIDORA SICMAFARMA S.A.S.",
+            "IMPORTADOR: PHARMA TRADING COLOMBIA ZF SAS"
+          ]
+        },
+        {
+          "producto": "ATROPINA SULFATO SOLUCION INYECTABLE 1MG/ML",
+          "titular": "LABORATORIO BIOSANO S.A.",
+          "registrosanitario": "INVIMA 2023M-0012276-R2",
+          "estadoregistro": "Vigente",
+          "cantidadcum": "15",
+          "descripcioncomercial": "CAJA POR 15 AMPOLLAS DE VIDRIO BOROSILICATO TIPO I. TRANSPARENTE ROTULADOS POR 1 ML. DE SOLUCION.",
+          "estadocum": "Inactivo",
+          "fechaactivo": "06/15/2011",
+          "fechainactivo": "10/31/2016",
+          "muestramedica": "No",
+          "unidad": "U",
+          "atc": "A03BA01",
+          "principioactivo": "ATROPINA SULFATO",
+          "unidadmedida": "mg",
+          "cantidad": "1",
+          "unidadreferencia": "AMPOLLA POR 1 ML.",
+          "formafarmaceutica": "SOLUCION INYECTABLE",
+          "ium": null,
+          "cum": "20028845-5",
+          "filas": 9,
+          "vias_nominales": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA",
+            "SUBCUTANEA"
+          ],
+          "roles": [
+            "FABRICANTE: LABORATORIO BIOSANO S.A.",
+            "IMPORTADOR: DISTRIBUIDORA SICMAFARMA S.A.S.",
+            "IMPORTADOR: PHARMA TRADING COLOMBIA ZF SAS"
+          ]
+        },
+        {
+          "producto": "ATROPINA SULFATO SOLUCION INYECTABLE 1MG/ML",
+          "titular": "LABORATORIO BIOSANO S.A.",
+          "registrosanitario": "INVIMA 2023M-0012276-R2",
+          "estadoregistro": "Vigente",
+          "cantidadcum": "20",
+          "descripcioncomercial": "CAJA POR 20 AMPOLLAS DE VIDRIO BOROSILICATO TIPO I. TRANSPARENTE ROTULADOS POR 1 ML. DE SOLUCION.",
+          "estadocum": "Inactivo",
+          "fechaactivo": "06/15/2011",
+          "fechainactivo": "10/31/2016",
+          "muestramedica": "No",
+          "unidad": "U",
+          "atc": "A03BA01",
+          "principioactivo": "ATROPINA SULFATO",
+          "unidadmedida": "mg",
+          "cantidad": "1",
+          "unidadreferencia": "AMPOLLA POR 1 ML.",
+          "formafarmaceutica": "SOLUCION INYECTABLE",
+          "ium": null,
+          "cum": "20028845-6",
+          "filas": 9,
+          "vias_nominales": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA",
+            "SUBCUTANEA"
+          ],
+          "roles": [
+            "FABRICANTE: LABORATORIO BIOSANO S.A.",
+            "IMPORTADOR: DISTRIBUIDORA SICMAFARMA S.A.S.",
+            "IMPORTADOR: PHARMA TRADING COLOMBIA ZF SAS"
+          ]
+        },
+        {
+          "producto": "ATROPINA SULFATO SOLUCION INYECTABLE 1MG/ML",
+          "titular": "LABORATORIO BIOSANO S.A.",
+          "registrosanitario": "INVIMA 2023M-0012276-R2",
+          "estadoregistro": "Vigente",
+          "cantidadcum": "25",
+          "descripcioncomercial": "CAJA POR 25 AMPOLLAS DE VIDRIO BOROSILICATO TIPO I. TRANSPARENTE ROTULADOS POR 1 ML. DE SOLUCION.",
+          "estadocum": "Inactivo",
+          "fechaactivo": "06/15/2011",
+          "fechainactivo": "10/31/2016",
+          "muestramedica": "No",
+          "unidad": "U",
+          "atc": "A03BA01",
+          "principioactivo": "ATROPINA SULFATO",
+          "unidadmedida": "mg",
+          "cantidad": "1",
+          "unidadreferencia": "AMPOLLA POR 1 ML.",
+          "formafarmaceutica": "SOLUCION INYECTABLE",
+          "ium": null,
+          "cum": "20028845-7",
+          "filas": 9,
+          "vias_nominales": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA",
+            "SUBCUTANEA"
+          ],
+          "roles": [
+            "FABRICANTE: LABORATORIO BIOSANO S.A.",
+            "IMPORTADOR: DISTRIBUIDORA SICMAFARMA S.A.S.",
+            "IMPORTADOR: PHARMA TRADING COLOMBIA ZF SAS"
+          ]
+        },
+        {
+          "producto": "ATROPINA SULFATO SOLUCION INYECTABLE 1MG/ML",
+          "titular": "LABORATORIO BIOSANO S.A.",
+          "registrosanitario": "INVIMA 2023M-0012276-R2",
+          "estadoregistro": "Vigente",
+          "cantidadcum": "50",
+          "descripcioncomercial": "CAJA POR 50 AMPOLLAS DE VIDRIO BOROSILICATO TIPO I. TRANSPARENTE ROTULADOS POR 1 ML. DE SOLUCION.",
+          "estadocum": "Inactivo",
+          "fechaactivo": "06/15/2011",
+          "fechainactivo": "10/31/2016",
+          "muestramedica": "No",
+          "unidad": "U",
+          "atc": "A03BA01",
+          "principioactivo": "ATROPINA SULFATO",
+          "unidadmedida": "mg",
+          "cantidad": "1",
+          "unidadreferencia": "AMPOLLA POR 1 ML.",
+          "formafarmaceutica": "SOLUCION INYECTABLE",
+          "ium": null,
+          "cum": "20028845-8",
+          "filas": 9,
+          "vias_nominales": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA",
+            "SUBCUTANEA"
+          ],
+          "roles": [
+            "FABRICANTE: LABORATORIO BIOSANO S.A.",
+            "IMPORTADOR: DISTRIBUIDORA SICMAFARMA S.A.S.",
+            "IMPORTADOR: PHARMA TRADING COLOMBIA ZF SAS"
+          ]
+        },
+        {
+          "producto": "ATROPINA SULFATO SOLUCION INYECTABLE 1MG/ML",
+          "titular": "LABORATORIO BIOSANO S.A.",
+          "registrosanitario": "INVIMA 2023M-0012276-R2",
+          "estadoregistro": "Vigente",
+          "cantidadcum": "100",
+          "descripcioncomercial": "CAJA POR 100 AMPOLLAS DE VIDRIO TIPO 1. INCOLORA. ROTULADA. CONTENIENDO 1 ML DE SOLUCIÓN INYECTABLE. DENTRO O NO DE BLISTERPACK DE PAPEL PVC O TERMOFORMADO. EMPACADO DENTRO DE ESTUCHE DE CARTULINA O CAJA DE CARTÓN ETIQUETADA O IMPRESA.",
+          "estadocum": "Activo",
+          "fechaactivo": "06/15/2011",
+          "fechainactivo": "08/24/2023",
+          "muestramedica": "No",
+          "unidad": "U",
+          "atc": "A03BA01",
+          "principioactivo": "ATROPINA SULFATO",
+          "unidadmedida": "mg",
+          "cantidad": "1",
+          "unidadreferencia": "AMPOLLA POR 1 ML.",
+          "formafarmaceutica": "SOLUCION INYECTABLE",
+          "ium": "1A1015921003100",
+          "cum": "20028845-9",
+          "filas": 9,
+          "vias_nominales": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA",
+            "SUBCUTANEA"
+          ],
+          "roles": [
+            "FABRICANTE: LABORATORIO BIOSANO S.A.",
+            "IMPORTADOR: DISTRIBUIDORA SICMAFARMA S.A.S.",
+            "IMPORTADOR: PHARMA TRADING COLOMBIA ZF SAS"
+          ]
+        },
+        {
+          "producto": "ATROPINA SULFATO SOLUCION INYECTABLE 1MG/ML",
+          "titular": "LABORATORIO BIOSANO S.A.",
+          "registrosanitario": "INVIMA 2023M-0012276-R2",
+          "estadoregistro": "Vigente",
+          "cantidadcum": "100",
+          "descripcioncomercial": "PRESENTACIÓN INSTITUCIONAL: 100 AMPOLLAS DE VIDRIO TIPO I. INCOLORA. ROTULADA. CONTENIENDO 1 ML DE SOLUCIÓN INYECTABLE. DENTRO O NO DE BLISTERPACK DE PAPEL PVC O TERMOFORMADO. EMPACADO DENTRO DE ESTUCHE DE CARTULINA O CAJA DE CARTÓN ETIQUETADA O IMPRESA",
+          "estadocum": "Inactivo",
+          "fechaactivo": "10/31/2016",
+          "fechainactivo": null,
+          "muestramedica": "No",
+          "unidad": "U",
+          "atc": "A03BA01",
+          "principioactivo": "ATROPINA SULFATO",
+          "unidadmedida": "mg",
+          "cantidad": "1",
+          "unidadreferencia": "AMPOLLA POR 1 ML.",
+          "formafarmaceutica": "SOLUCION INYECTABLE",
+          "ium": null,
+          "cum": "20028845-10",
+          "filas": 9,
+          "vias_nominales": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA",
+            "SUBCUTANEA"
+          ],
+          "roles": [
+            "FABRICANTE: LABORATORIO BIOSANO S.A.",
+            "IMPORTADOR: DISTRIBUIDORA SICMAFARMA S.A.S.",
+            "IMPORTADOR: PHARMA TRADING COLOMBIA ZF SAS"
+          ]
+        }
+      ],
+      "ipp_final_verificado": false,
+      "clasificacion": "inyectable_objetivo",
+      "registro_noviembre": {
+        "documento": 146422,
+        "pagina": 188,
+        "fila": 3925,
+        "estado": "Vigente"
+      }
+    },
+    "20240762": {
+      "presentaciones": [
+        {
+          "producto": "ALLEANCE OFTENO®",
+          "titular": "LABORATORIOS SOPHIA S.A. DE C.V.",
+          "registrosanitario": "INVIMA 2025M-0022043",
+          "estadoregistro": "Vigente",
+          "cantidadcum": "5",
+          "descripcioncomercial": "CAJA CON FRASCO GOTERO DE POLIETILENO DE BAJA DENSIDAD CON 5 ML",
+          "estadocum": "Activo",
+          "fechaactivo": "12/04/2023",
+          "fechainactivo": null,
+          "muestramedica": "No",
+          "unidad": "ml",
+          "atc": "S01FA01",
+          "principioactivo": "SULFATO DE ATROPINA MONOHIDRATADA EQUIVALENTE A SULFATO DE ATROPINA",
+          "unidadmedida": "mg",
+          "cantidad": "0.5",
+          "unidadreferencia": "FRASCO GOTERODE 5 ML",
+          "formafarmaceutica": "SOLUCION OFTALMICA",
+          "ium": null,
+          "cum": "20240762-1",
+          "filas": 2,
+          "vias_nominales": [
+            "OFTÁLMICA"
+          ],
+          "roles": [
+            "FABRICANTE: LABORATORIOS SOPHIA S.A. DE C.V.",
+            "IMPORTADOR: LABORATORIOS SOPHIA DE COLOMBIA LTDA."
+          ]
+        },
+        {
+          "producto": "ALLEANCE OFTENO®",
+          "titular": "LABORATORIOS SOPHIA S.A. DE C.V.",
+          "registrosanitario": "INVIMA 2025M-0022043",
+          "estadoregistro": "Vigente",
+          "cantidadcum": "5",
+          "descripcioncomercial": "MUESTRA MÈDICA: CAJA CON FRASCO GOTERO DE POLIETILENO DE BAJA DENSIDAD CON 5 ML",
+          "estadocum": "Activo",
+          "fechaactivo": "05/19/2025",
+          "fechainactivo": null,
+          "muestramedica": "Si",
+          "unidad": "ml",
+          "atc": "S01FA01",
+          "principioactivo": "SULFATO DE ATROPINA MONOHIDRATADA EQUIVALENTE A SULFATO DE ATROPINA",
+          "unidadmedida": "mg",
+          "cantidad": "0.5",
+          "unidadreferencia": "FRASCO GOTERODE 5 ML",
+          "formafarmaceutica": "SOLUCION OFTALMICA",
+          "ium": null,
+          "cum": "20240762-2",
+          "filas": 2,
+          "vias_nominales": [
+            "OFTÁLMICA"
+          ],
+          "roles": [
+            "FABRICANTE: LABORATORIOS SOPHIA S.A. DE C.V.",
+            "IMPORTADOR: LABORATORIOS SOPHIA DE COLOMBIA LTDA."
+          ]
+        }
+      ],
+      "ipp_final_verificado": false,
+      "clasificacion": "excluido_oftalmico",
+      "registro_noviembre": {
+        "documento": 146422,
+        "pagina": 410,
+        "fila": 8587,
+        "estado": "Vigente"
+      }
+    }
+  },
+  "registro_temporal_sin_cum": {
+    "expediente": "19937803",
+    "producto": "CONTRATHION® 2%",
+    "registro": "2015M-0002968-R1",
+    "titular": "LABORATORIOS SERB",
+    "estado": "Temp. no comerc - Vigente",
+    "documento_noviembre": 146420,
+    "pagina": 10,
+    "fila": 197,
+    "documento_octubre": 146368,
+    "pagina_octubre": 13,
+    "fila_octubre": 292,
+    "composicion_literal": "METIL SULFATO DE PRALIDOXIMA 3.225 MG EQUIVALENTE A PRALIDOXIMA",
+    "acta_2014_literal": "3.225mg de Metil Sulfato de Pralidoxima equivalente a 0.2 g de Pralidoxima",
+    "ipp_final_verificado": false,
+    "concentracion_local_mg_ml": null
+  },
+  "contraste_francia": {
+    "fuente": "https://base-donnees-publique.medicaments.gouv.fr/medicament/65724318/extrait",
+    "fecha_rcp": "2026-02-13",
+    "sal": "metilsulfato",
+    "sal_g_100ml": 3.225,
+    "pralidoxima_g_100ml": 2,
+    "volumen_solvente_ml": 10,
+    "sal_mg_vial_derivado": 322.5,
+    "pralidoxima_mg_vial_derivado": 200,
+    "concentracion_pralidoxima_mg_ml": 20,
+    "mantenimiento_mg_h_max": 400,
+    "uso_inmediato": true,
+    "mezclar_con_otros_medicamentos": false
+  },
+  "contraste_eeuu": {
+    "sal": "cloruro",
+    "mg_vial": 1000,
+    "volumen_agua_esteril_ml": 20,
+    "mg_ml_reconstituido": 50,
+    "mg_ml_diluido": [
+      10,
+      20
+    ],
+    "no_bolo_aha": true
+  },
+  "suministro_atropina": {
+    "documento": 146334,
+    "pagina": 7,
+    "fila": 47,
+    "fecha": "2026-11-30",
+    "estado": "En monitorización",
+    "sanderson_umd": [
+      0,
+      0,
+      90650,
+      90650
+    ],
+    "biosano_umd": [
+      414000,
+      361000,
+      331000,
+      301000
+    ],
+    "periodos": [
+      "2026-11",
+      "2026-12",
+      "2027-01",
+      "2027-02"
+    ],
+    "ryan_sin_respuesta_identificada": true
+  },
+  "mvnd_atropina_excluido": {
+    "documento": 146189,
+    "pagina": 22,
+    "fila": 28,
+    "acta": "Acta 4 de 2023 Segunda parte SEM"
+  },
+  "pralidoxima_mvnd_localizada": false,
+  "equivalencia_sal_base_local_confirmada": false,
+  "intercambio_automatico": false,
+  "uso_asistencial_aprobado": false,
+  "stock_ips": null
+}
