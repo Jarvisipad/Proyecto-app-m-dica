@@ -1,0 +1,174 @@
+{
+  "ruta": [
+    "Urgencias",
+    "Intoxicaciones y exposiciones",
+    "Accidente ofídico"
+  ],
+  "nodos": [
+    "OF16",
+    "OF17",
+    "OF21"
+  ],
+  "fecha": "2026-12-29",
+  "consulta_cum": {
+    "dataset": "i7cb-raxc",
+    "atc": "J06AA03",
+    "expedientes": [
+      "20043702",
+      "20114361"
+    ],
+    "terminos": [
+      "antiofid",
+      "antiofíd",
+      "anticoral",
+      "antiveneno",
+      "faboter",
+      "antivipm",
+      "bothrops",
+      "crotalus",
+      "micrurus",
+      "lachesis",
+      "antivenom"
+    ],
+    "filas": 2,
+    "unicos": 1,
+    "activos": 1,
+    "muestras": 0
+  },
+  "productos": {
+    "SAP": {
+      "expediente": "20043702",
+      "cum": "20043702-1",
+      "registro": "2019M-0013350-R1",
+      "estado": "Vigente",
+      "forma": "solucion",
+      "via": "IV",
+      "viales_caja": 2,
+      "ml_vial": 10,
+      "neutralizacion_mg_vial": {
+        "Bothrops": 70,
+        "Crotalus": 10
+      },
+      "micrurus": false,
+      "referencia": "VI06 2020-09",
+      "lotes_documentales": [
+        {
+          "id": "26SAP01",
+          "liberacion": "2026-06-10",
+          "unidades": 8122,
+          "vence": "2030-04",
+          "certificado": "PR-202600585-D1"
+        }
+      ]
+    },
+    "TRI": {
+      "expediente": "20114361",
+      "cum": null,
+      "registro": "2023M-0021095",
+      "estado": "Temp. no comerc - Vigente",
+      "forma": "liofilizado",
+      "ml_referencia": 10,
+      "neutralizacion_mg_vial": {
+        "Bothrops": 30,
+        "Crotalus": 15,
+        "Lachesis": 15
+      },
+      "ipp_final_verificado": false
+    },
+    "AAP": {
+      "cum": null,
+      "registro_confirmado": false,
+      "forma": "solucion",
+      "ml_vial": 10,
+      "viales_caja": 1,
+      "version": "VI03 2023-12",
+      "neutralizacion_mg_vial": {
+        "M. dumerilii": 2,
+        "M. mipartitus": 2,
+        "M. isozonus": 2,
+        "M. surinamensis": 2
+      },
+      "historico_vi00": {
+        "M. dumerilii": 3,
+        "M. mipartitus": 8,
+        "M. isozonus": 20,
+        "M. surinamensis": 3
+      },
+      "viperidae": false,
+      "lote_actual_verificado": false
+    }
+  },
+  "mvnd": {
+    "incluidos": {
+      "86": "SAP 10+70 mg/vial",
+      "87": "SAP 100+700 mg/100mL",
+      "132": "F(ab')2 30+15+15 mg/10mL",
+      "323": "anticoral surinamensis/spixii/lemniscatus"
+    },
+    "exclusion_historica": 278,
+    "equivale_autorizacion_lote": false
+  },
+  "stock_ips": null,
+  "intercambio_automatico": false,
+  "uso_asistencial_aprobado": false,
+  "cum_filas_origen": [
+    {
+      "expediente": "20043702",
+      "producto": "SUERO ANTIOFIDICO POLIVALENTE.",
+      "titular": "INSTITUTO NACIONAL DE SALUD",
+      "registrosanitario": "INVIMA 2019M-0013350-R1",
+      "fechaexpedicion": "07/13/2012",
+      "fechavencimiento": "01/01/3000",
+      "estadoregistro": "Vigente",
+      "expedientecum": "20043702",
+      "consecutivocum": "1",
+      "cantidadcum": "2",
+      "descripcioncomercial": "CAJA CON DOS VIALES DE VIDRIO TIPO I DE 10 ML CON TAPON DE BROMOBUTILO Y AGRAFE DE ALUMINIO",
+      "estadocum": "Activo",
+      "fechaactivo": "03/26/2012",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "J06AA03",
+      "descripcionatc": "SUERO ANTIOFÍDICO",
+      "viaadministracion": "INTRAVENOSA",
+      "concentracion": "S",
+      "principioactivo": "INMUNOGLOBULINAS ESPECIFICAS NEUTRALIZANTES DEL VENENO DEL GENERO BOTHROPS (MINIMO)",
+      "unidadmedida": "mg",
+      "cantidad": "70",
+      "unidadreferencia": "10ML",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "nombrerol": "INSTITUTO NACIONAL DE SALUD",
+      "tiporol": "FABRICANTE",
+      "modalidad": "FABRICAR Y VENDER"
+    },
+    {
+      "expediente": "20043702",
+      "producto": "SUERO ANTIOFIDICO POLIVALENTE.",
+      "titular": "INSTITUTO NACIONAL DE SALUD",
+      "registrosanitario": "INVIMA 2019M-0013350-R1",
+      "fechaexpedicion": "07/13/2012",
+      "fechavencimiento": "01/01/3000",
+      "estadoregistro": "Vigente",
+      "expedientecum": "20043702",
+      "consecutivocum": "1",
+      "cantidadcum": "2",
+      "descripcioncomercial": "CAJA CON DOS VIALES DE VIDRIO TIPO I DE 10 ML CON TAPON DE BROMOBUTILO Y AGRAFE DE ALUMINIO",
+      "estadocum": "Activo",
+      "fechaactivo": "03/26/2012",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "J06AA03",
+      "descripcionatc": "SUERO ANTIOFÍDICO",
+      "viaadministracion": "INTRAVENOSA",
+      "concentracion": "S",
+      "principioactivo": "INMUNOGLOBULINAS ESPECIFICAS NEUTRALIZANTES DEL VENENO DEL GENERO CROTALUS (MINIMO)",
+      "unidadmedida": "mg",
+      "cantidad": "10",
+      "unidadreferencia": "10ML",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "nombrerol": "INSTITUTO NACIONAL DE SALUD",
+      "tiporol": "FABRICANTE",
+      "modalidad": "FABRICAR Y VENDER"
+    }
+  ]
+}
