@@ -1,0 +1,257 @@
+{
+  "fechaColombia": "2026-12-28",
+  "fuente": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+  "filas": 36,
+  "expedientes": 2,
+  "cum": 9,
+  "activosNominales": 9,
+  "muestras": 0,
+  "cumParenterales": 0,
+  "disponibilidadIPS": "no confirmada",
+  "aprobado": false,
+  "datos": [
+    {
+      "expediente": "20005913",
+      "cum": "1",
+      "producto": "COARTEM® TABLETAS DISPERSABLES 20/120MG",
+      "registro": "INVIMA 2009M-0010072",
+      "estadoRegistro": "Vigente",
+      "estadoCUM": "Activo",
+      "muestra": "No",
+      "via": "ORAL",
+      "forma": "TABLETA DISPERSABLE",
+      "presentacion": "CAJA POR 16 TABLETAS DISPERSABLES. EN BLISTER LAMINADO PVC/PVDC/DUPLEXSIN DATOLAMINADO/PVC/PE/PVDC TRIPLEX.",
+      "atc": "P01BE52",
+      "componentes": [
+        {
+          "nombre": "ARTEMETERO",
+          "cantidad": "20",
+          "unidad": "mg"
+        },
+        {
+          "nombre": "LUMEFANTRINA",
+          "cantidad": "120",
+          "unidad": "mg"
+        }
+      ],
+      "filas": 4,
+      "uso": "solo-contraste-oral"
+    },
+    {
+      "expediente": "20005913",
+      "cum": "2",
+      "producto": "COARTEM® TABLETAS DISPERSABLES 20/120MG",
+      "registro": "INVIMA 2009M-0010072",
+      "estadoRegistro": "Vigente",
+      "estadoCUM": "Activo",
+      "muestra": "No",
+      "via": "ORAL",
+      "forma": "TABLETA DISPERSABLE",
+      "presentacion": "CAJA POR 216 TABLETAS (BLISTER POR 6 TABLETAS. 36 BLISTER POR CAJA) EN EL MATERIAL APROBADO DUPLEX ÓSIN DATOTRIPLEX + INSERTO",
+      "atc": "P01BE52",
+      "componentes": [
+        {
+          "nombre": "ARTEMETERO",
+          "cantidad": "20",
+          "unidad": "mg"
+        },
+        {
+          "nombre": "LUMEFANTRINA",
+          "cantidad": "120",
+          "unidad": "mg"
+        }
+      ],
+      "filas": 4,
+      "uso": "solo-contraste-oral"
+    },
+    {
+      "expediente": "20005913",
+      "cum": "3",
+      "producto": "COARTEM® TABLETAS DISPERSABLES 20/120MG",
+      "registro": "INVIMA 2009M-0010072",
+      "estadoRegistro": "Vigente",
+      "estadoCUM": "Activo",
+      "muestra": "No",
+      "via": "ORAL",
+      "forma": "TABLETA DISPERSABLE",
+      "presentacion": "CAJA DE CARTÓN POR 12 COMPRIMIDOS RECUBIERTOS EN BLÍSTER PVC/PE/PVDC (2 BLÍSTER POR 6 COMPRIMIDOS CADA UNO)",
+      "atc": "P01BE52",
+      "componentes": [
+        {
+          "nombre": "ARTEMETERO",
+          "cantidad": "20",
+          "unidad": "mg"
+        },
+        {
+          "nombre": "LUMEFANTRINA",
+          "cantidad": "120",
+          "unidad": "mg"
+        }
+      ],
+      "filas": 4,
+      "uso": "solo-contraste-oral"
+    },
+    {
+      "expediente": "20005913",
+      "cum": "4",
+      "producto": "COARTEM® TABLETAS DISPERSABLES 20/120MG",
+      "registro": "INVIMA 2009M-0010072",
+      "estadoRegistro": "Vigente",
+      "estadoCUM": "Activo",
+      "muestra": "No",
+      "via": "ORAL",
+      "forma": "TABLETA DISPERSABLE",
+      "presentacion": "CAJA DE CARTÓN POR 6 COMPRIMIDOS RECUBIERTOS EN BLÍSTER PVC/PE/PVDC.",
+      "atc": "P01BE52",
+      "componentes": [
+        {
+          "nombre": "ARTEMETERO",
+          "cantidad": "20",
+          "unidad": "mg"
+        },
+        {
+          "nombre": "LUMEFANTRINA",
+          "cantidad": "120",
+          "unidad": "mg"
+        }
+      ],
+      "filas": 4,
+      "uso": "solo-contraste-oral"
+    },
+    {
+      "expediente": "20012776",
+      "cum": "1",
+      "producto": "COARTEM® 20/120 COMPRIMIDOS",
+      "registro": "INVIMA 2010M-0010909",
+      "estadoRegistro": "Vigente",
+      "estadoCUM": "Activo",
+      "muestra": "No",
+      "via": "ORAL",
+      "forma": "TABLETA CUBIERTA CON PELICULA",
+      "presentacion": "CAJA DE CARTÓN X 16 COMPRIMIDOS RECUBIERTOS EN BLISTER PVC/PE/PVDC /ALUMINIO. BLISTER XSIN DATO8 COMPRIMIDOS",
+      "atc": "P01BE52",
+      "componentes": [
+        {
+          "nombre": "ARTEMETERO",
+          "cantidad": "20",
+          "unidad": "mg"
+        },
+        {
+          "nombre": "LUMENFANTRINA",
+          "cantidad": "120",
+          "unidad": "mg"
+        }
+      ],
+      "filas": 4,
+      "uso": "solo-contraste-oral"
+    },
+    {
+      "expediente": "20012776",
+      "cum": "2",
+      "producto": "COARTEM® 20/120 COMPRIMIDOS",
+      "registro": "INVIMA 2010M-0010909",
+      "estadoRegistro": "Vigente",
+      "estadoCUM": "Activo",
+      "muestra": "No",
+      "via": "ORAL",
+      "forma": "TABLETA CUBIERTA CON PELICULA",
+      "presentacion": "FRASCOSIN DATOHDPESIN DATOXSIN DATO24SIN DATOCOMPRIMIDOS RECUBIERTOS",
+      "atc": "P01BE52",
+      "componentes": [
+        {
+          "nombre": "ARTEMETERO",
+          "cantidad": "20",
+          "unidad": "mg"
+        },
+        {
+          "nombre": "LUMENFANTRINA",
+          "cantidad": "120",
+          "unidad": "mg"
+        }
+      ],
+      "filas": 4,
+      "uso": "solo-contraste-oral"
+    },
+    {
+      "expediente": "20012776",
+      "cum": "3",
+      "producto": "COARTEM® 20/120 COMPRIMIDOS",
+      "registro": "INVIMA 2010M-0010909",
+      "estadoRegistro": "Vigente",
+      "estadoCUM": "Activo",
+      "muestra": "No",
+      "via": "ORAL",
+      "forma": "TABLETA CUBIERTA CON PELICULA",
+      "presentacion": "PRESENTACIÓN HOSPITALARIA : CAJA DE CARTÓN X 400SIN DATO COMPRIMIDOS",
+      "atc": "P01BE52",
+      "componentes": [
+        {
+          "nombre": "ARTEMETERO",
+          "cantidad": "20",
+          "unidad": "mg"
+        },
+        {
+          "nombre": "LUMENFANTRINA",
+          "cantidad": "120",
+          "unidad": "mg"
+        }
+      ],
+      "filas": 4,
+      "uso": "solo-contraste-oral"
+    },
+    {
+      "expediente": "20012776",
+      "cum": "4",
+      "producto": "COARTEM® 20/120 COMPRIMIDOS",
+      "registro": "INVIMA 2010M-0010909",
+      "estadoRegistro": "Vigente",
+      "estadoCUM": "Activo",
+      "muestra": "No",
+      "via": "ORAL",
+      "forma": "TABLETA CUBIERTA CON PELICULA",
+      "presentacion": "CAJA DE CARTÓN POR 24 COMPRIMIDOS RECUBIERTOS EN BLÍSTER PVC/PE/PVDC/ALUMINIO (4 BLÍSTER POR 6 COMPRIMIDOS CADA UNO)",
+      "atc": "P01BE52",
+      "componentes": [
+        {
+          "nombre": "ARTEMETERO",
+          "cantidad": "20",
+          "unidad": "mg"
+        },
+        {
+          "nombre": "LUMENFANTRINA",
+          "cantidad": "120",
+          "unidad": "mg"
+        }
+      ],
+      "filas": 4,
+      "uso": "solo-contraste-oral"
+    },
+    {
+      "expediente": "20012776",
+      "cum": "5",
+      "producto": "COARTEM® 20/120 COMPRIMIDOS",
+      "registro": "INVIMA 2010M-0010909",
+      "estadoRegistro": "Vigente",
+      "estadoCUM": "Activo",
+      "muestra": "No",
+      "via": "ORAL",
+      "forma": "TABLETA CUBIERTA CON PELICULA",
+      "presentacion": "CAJA DE CARTÓN POR 18 COMPRIMIDOS RECUBIERTOS EN BLÍSTER PVC/PE/PVDC/ALUMINIO (3 BLÍSTER POR 6 COMPRIMIDOS CADA UNO)",
+      "atc": "P01BE52",
+      "componentes": [
+        {
+          "nombre": "ARTEMETERO",
+          "cantidad": "20",
+          "unidad": "mg"
+        },
+        {
+          "nombre": "LUMENFANTRINA",
+          "cantidad": "120",
+          "unidad": "mg"
+        }
+      ],
+      "filas": 4,
+      "uso": "solo-contraste-oral"
+    }
+  ]
+}
