@@ -1,0 +1,21 @@
+{
+  "fecha": "2026-12-29",
+  "estado": "referencia documental; pendiente validación clínica",
+  "ruta": ["Urgencias","Endocrino y metabólico","Hipoglucemia"],
+  "nodos": ["HG18","HG21"],
+  "origen": "vademecum-productos-vasoactivos-variceales.json",
+  "filas_cum": 20,
+  "expedientes_cum": 4,
+  "cum_unicos": 5,
+  "cum_accion_corta_compartidos": ["20007947-1","20007947-2"],
+  "cum_adicionales": 0,
+  "concentracion_base_microgramos_ml": 100,
+  "vias_nominales": ["INTRAVENOSA","SUBCUTANEA"],
+  "excluidos": {"228254-1":"LAR","228256-2":"LAR","20215015-1":"diagnostico"},
+  "registros_temporales_sin_cum": {"19928405":{"nombre":"OCTRIDE","registro":"2021M-0001356-R2","pagina":11},"20192710":{"nombre":"TRIDETOC 20/30","registro":"2025M-0022126","pagina":89,"liberacion":"prolongada"}},
+  "unirs": {"fecha_version":"2026-06-25","sha256_zip":"0f22a1c1271bada196bfadd71bb2910c5988b17896d5800b1439a12dbe15856c","filas_hoja":1182,"coincidencias":[{"fila":852,"principio":"NIFEDIPINO","contexto":"neonatal hiperinsulinemica"}],"indicacion_toxicologia_localizada":false,"version_posterior_confirmada":false},
+  "ipp_final_colombia_verificado": false,
+  "indicacion_toxicologia_colombia_confirmada": false,
+  "stock_ips": null,
+  "uso_asistencial_aprobado": false
+}
