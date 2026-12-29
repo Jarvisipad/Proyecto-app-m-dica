@@ -30,7 +30,8 @@ const matrices = [
   {name:'intoxicacion-opioides-candidato-integrado-v1',entry:'OP01',expected:26,header:'| ID | Evaluación/acción propuesta | Decisión |'},
   {name:'intoxicacion-colinergica-candidato-integrado-v1',entry:'OC01',expected:27,header:'| ID | Evaluación/acción propuesta | Decisión |'},
   {name:'cefalea-aguda-candidato-integrado-v1',entry:'CF01',expected:27,header:'| ID | Evaluación/acción propuesta | Decisión |'},
-  {name:'fiebre-aguda-candidato-integrado-v1',entry:'FE01',expected:28,header:'| ID | Evaluación/acción propuesta | Decisión |'}
+  {name:'fiebre-aguda-candidato-integrado-v1',entry:'FE01',expected:28,header:'| ID | Evaluación/acción propuesta | Decisión |'},
+  {name:'leptospirosis-candidato-integrado-v1',entry:'LE01',expected:26,header:'| ID | Evaluación/acción propuesta | Decisión |'}
 ];
 function graphFromTable(doc, header) {
   const lines = doc.split(/\r?\n/);
@@ -130,7 +131,7 @@ for(const conf of matrices){
 const hic=read('hemorragia-intracerebral-candidato-20261227');
 total+=auditMermaid(hic);
 console.log('hemorragia intracerebral: 17/17 IDs explícitos alcanzables');
-assert.equal(total,617);
+assert.equal(total,643);
 // Casos negativos: referencias inválidas, duplicado, rango invertido, huérfano,
 // contrato eliminado, cruce a alta, y destino Mermaid no declarado.
 const as=read(matrices[0].name), cfg=matrices[0];
@@ -218,4 +219,8 @@ const fe=read(matrices[23].name), fecfg=matrices[23];
 reject(()=>auditTable(fe.replace('FE02. |','FE99. |'),fecfg));
 reject(()=>auditTable(fe.replace('| FE28 |','| FE27 |'),fecfg));
 reject(()=>auditTable(fe.replace('FE28 si disposición médica segura; ',''),fecfg));
-console.log('64 mutaciones negativas rechazadas; 617 nodos documentales, 25 matrices/diagramas, no prueba clínica ni navegador.');
+const le=read(matrices[24].name), lecfg=matrices[24];
+reject(()=>auditTable(le.replace('LE02 si sintomática','LE99 si sintomática'),lecfg));
+reject(()=>auditTable(le.replace('| LE26 |','| LE25 |'),lecfg));
+reject(()=>auditTable(le.replace('LE23 si muerte probable/confirmada; ',''),lecfg));
+console.log('67 mutaciones negativas rechazadas; 643 nodos documentales, 26 matrices/diagramas, no prueba clínica ni navegador.');
