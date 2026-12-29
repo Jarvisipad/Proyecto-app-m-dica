@@ -83,3 +83,6 @@ La entrada territorial es DG25 y su secuencia propia DG25–27; no iniciar DG01 
 | DEN17 | Laboratorio y evidencia fuera de conducta; rama sin evaluación no equivale a A. | Verificar destinos, texto clínico y rama de remisión. |
 
 Sin reforma de tratamiento asistencial activo, IPP por producto ni aprobación. Validación clínica/farmacéutica y capacidad de IPS pendientes; no publicar.
+
+### Conciliación antipirética transversal (29/12/2026, 15:15 Colombia)
+Ver [acetaminofén y dipirona orales, AP01–AP15](antipireticos-orales-conciliacion-colombia-20261229.md). Conservar vigilancia de dengue antes de tratar síntomas: no trasladar sin IPP los máximos extranjeros o históricos, no sumar acetaminofén duplicado, no utilizar AINE/ASA para arbovirosis sospechada. Ante síntomas compatibles con agranulocitosis durante o tras dipirona, suspender inmediatamente y evaluar con hemograma diferencial urgente; no esperar resultado. No habilita nuevos tratamientos ni modifica ruta clínica.

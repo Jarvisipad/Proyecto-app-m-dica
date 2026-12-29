@@ -66,3 +66,6 @@
 
 ## Validación pendiente
 Conciliar productos y preparaciones de acetaminofén/dipirona por presentación y vigencia, verificar función renal y hepática, diferenciar manejo de fiebre amarilla. Guía local y protocolo IPS actual; revisión y validación por Emiro. Ninguna modificación al motor ni aprobación clínica. Evaluación documental no equivale a validación asistencial ni dispositivo.
+
+### Conciliación farmacológica posterior (29/12/2026, 15:15 Colombia)
+Ver [acetaminofén y dipirona orales](antipireticos-orales-conciliacion-colombia-20261229.md), AP01–AP15, y [matriz](vademecum-antipireticos-orales.json) para FE22/23 y FEI13–15. El concepto nacional histórico de acetaminofén 500 mg/toma y máximo 3 g/día no coincide con el máximo internacional de 4 g y dosis de 1 g; no trasladar sin verificar IPP. La agranulocitosis por dipirona puede presentarse incluso con uso previo tolerado; fiebre nueva/persistente con signos compatibles, escalofrío, odinofagia o lesiones mucosas durante o poco después de uso: suspender inmediatamente, hemograma con diferencial y atención urgente, sin esperar resultado; no reexponer si confirmada. No usar hemograma rutinario como garantía de prevención ni reducir dosis en lugar de suspender. No activar 8 g/día de dipirona ni convertir 50 mg/mL en 500 mg/mL; no transferir vía IV. Ninguna modificación al motor ni aprobación clínica.
