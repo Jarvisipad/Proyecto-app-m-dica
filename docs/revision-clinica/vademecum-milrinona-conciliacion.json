@@ -1,0 +1,817 @@
+{
+  "fecha_colombia": "2026-12-30",
+  "padre": "1f619304321ca24c90cd0a3bc3b68ac47acdea2c",
+  "fuente": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+  "consulta_where": "atc='C01CE02' or upper(principioactivo) like '%MILRINON%' or upper(producto) like '%MILRINON%' or upper(producto) like '%PRIMACOR%'",
+  "consulta": {
+    "filas": 24,
+    "expedientes": 5,
+    "cums_unicos": 17,
+    "activos_nominales": 16,
+    "muestras_activas": 0,
+    "historicos_cums": 0
+  },
+  "aprobado": false,
+  "rutas": [
+    [
+      "Urgencias",
+      "Cardiovascular",
+      "Choque cardiogénico"
+    ],
+    [
+      "Urgencias",
+      "Cardiovascular",
+      "Insuficiencia cardíaca aguda"
+    ]
+  ],
+  "grupos": [
+    {
+      "expediente": "40198",
+      "registro": "INVIMA 2023M-012898-R4",
+      "producto": "COROTROPE® 10 MG",
+      "titular": "SANOFI-AVENTIS DE COLOMBIA S.A.",
+      "pagina_registro_146422": 20,
+      "via_literal": "INTRAVENOSA",
+      "principio_literal": "LACTATO DE MILRINONA EQUIVALENTE A MILRINONA",
+      "nominal_mg_ml_activos": 1,
+      "nominal_mg_base_unidad": 10,
+      "sal_mg_unidad": null,
+      "ipp_vigente_verificada": false,
+      "stock_verificado": false,
+      "dosis_activada": false,
+      "aprobado": false,
+      "dilucion_operativa": null,
+      "velocidad_operativa": null,
+      "cums": [
+        {
+          "consecutivocum": "1",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "descripcioncomercial": "CAJA CON VIAL POR 50 ML PRESENTACIÓN INACTIVADA POR EL TITULAR)",
+          "cantidadcum": "50",
+          "unidad": "ml",
+          "cantidad": "10",
+          "unidadmedida": "mg",
+          "unidadreferencia": "POR VIAL",
+          "viaadministracion": "INTRAVENOSA",
+          "principioactivo": "LACTATO DE MILRINONA EQUIVALENTE A MILRINONA",
+          "roles": [
+            {
+              "nombre": "DELPHARM DIJON QUETIGNY",
+              "tipo": "FABRICANTE"
+            },
+            {
+              "nombre": "SANOFI-AVENTIS DE COLOMBIA S.A.",
+              "tipo": "IMPORTADOR"
+            }
+          ],
+          "nominal_mg_ml": null,
+          "volumen_unitario_ml": null
+        },
+        {
+          "consecutivocum": "2",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "descripcioncomercial": "CAJA POR 1 AMPOLLA DE VIDRIO INCOLORO TIPO I POR 10 ML",
+          "cantidadcum": "1",
+          "unidad": "U",
+          "cantidad": "10",
+          "unidadmedida": "mg",
+          "unidadreferencia": "POR VIAL",
+          "viaadministracion": "INTRAVENOSA",
+          "principioactivo": "LACTATO DE MILRINONA EQUIVALENTE A MILRINONA",
+          "roles": [
+            {
+              "nombre": "DELPHARM DIJON QUETIGNY",
+              "tipo": "FABRICANTE"
+            },
+            {
+              "nombre": "SANOFI-AVENTIS DE COLOMBIA S.A.",
+              "tipo": "IMPORTADOR"
+            }
+          ],
+          "nominal_mg_ml": 1,
+          "volumen_unitario_ml": 10
+        },
+        {
+          "consecutivocum": "3",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "descripcioncomercial": "CAJA POR 10 AMPOLLAS DE VIDRIO INCOLORO TIPO I POR 10 ML CADA UNA",
+          "cantidadcum": "10",
+          "unidad": "U",
+          "cantidad": "10",
+          "unidadmedida": "mg",
+          "unidadreferencia": "POR VIAL",
+          "viaadministracion": "INTRAVENOSA",
+          "principioactivo": "LACTATO DE MILRINONA EQUIVALENTE A MILRINONA",
+          "roles": [
+            {
+              "nombre": "DELPHARM DIJON QUETIGNY",
+              "tipo": "FABRICANTE"
+            },
+            {
+              "nombre": "SANOFI-AVENTIS DE COLOMBIA S.A.",
+              "tipo": "IMPORTADOR"
+            }
+          ],
+          "nominal_mg_ml": 1,
+          "volumen_unitario_ml": 10
+        }
+      ]
+    },
+    {
+      "expediente": "20003652",
+      "registro": "INVIMA 2009M-0009853",
+      "producto": "MILRINONA 10 MG / 10 ML SOLUCION INYECTABLE. VIAL POR 10 ML",
+      "titular": "MEDYSEH LTDA.",
+      "pagina_registro_146422": 155,
+      "via_literal": "INTRAVENOSA",
+      "principio_literal": "MILRINONA LACTATO EQUIVALENTE A MILRINONA",
+      "nominal_mg_ml_activos": 1,
+      "nominal_mg_base_unidad": 10,
+      "sal_mg_unidad": null,
+      "ipp_vigente_verificada": false,
+      "stock_verificado": false,
+      "dosis_activada": false,
+      "aprobado": false,
+      "dilucion_operativa": null,
+      "velocidad_operativa": null,
+      "cums": [
+        {
+          "consecutivocum": "1",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "descripcioncomercial": "CAJA POR 1 FRASCO DE VIDRIO TIPO I POR 10 ML",
+          "cantidadcum": "10",
+          "unidad": "ml",
+          "cantidad": "10",
+          "unidadmedida": "mg",
+          "unidadreferencia": "VIAL POR 10 ML",
+          "viaadministracion": "INTRAVENOSA",
+          "principioactivo": "MILRINONA LACTATO EQUIVALENTE A MILRINONA",
+          "roles": [
+            {
+              "nombre": "ADS PHARMA S.A.S.",
+              "tipo": "FABRICANTE"
+            }
+          ],
+          "nominal_mg_ml": 1,
+          "volumen_unitario_ml": 10
+        },
+        {
+          "consecutivocum": "2",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "descripcioncomercial": "CAJA POR 10 FRASCOS DE VIDRIO TIPO I POR 10 ML",
+          "cantidadcum": "100",
+          "unidad": "ml",
+          "cantidad": "10",
+          "unidadmedida": "mg",
+          "unidadreferencia": "VIAL POR 10 ML",
+          "viaadministracion": "INTRAVENOSA",
+          "principioactivo": "MILRINONA LACTATO EQUIVALENTE A MILRINONA",
+          "roles": [
+            {
+              "nombre": "ADS PHARMA S.A.S.",
+              "tipo": "FABRICANTE"
+            }
+          ],
+          "nominal_mg_ml": 1,
+          "volumen_unitario_ml": 10
+        },
+        {
+          "consecutivocum": "3",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "descripcioncomercial": "CAJA POR 25 FRASCOS DE VIDRIO TIPO I POR 10 ML",
+          "cantidadcum": "250",
+          "unidad": "ml",
+          "cantidad": "10",
+          "unidadmedida": "mg",
+          "unidadreferencia": "VIAL POR 10 ML",
+          "viaadministracion": "INTRAVENOSA",
+          "principioactivo": "MILRINONA LACTATO EQUIVALENTE A MILRINONA",
+          "roles": [
+            {
+              "nombre": "ADS PHARMA S.A.S.",
+              "tipo": "FABRICANTE"
+            }
+          ],
+          "nominal_mg_ml": 1,
+          "volumen_unitario_ml": 10
+        },
+        {
+          "consecutivocum": "4",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "descripcioncomercial": "CAJA POR 50 FRASCOS DE VIDRIO TIPO I POR 10 ML",
+          "cantidadcum": "500",
+          "unidad": "ml",
+          "cantidad": "10",
+          "unidadmedida": "mg",
+          "unidadreferencia": "VIAL POR 10 ML",
+          "viaadministracion": "INTRAVENOSA",
+          "principioactivo": "MILRINONA LACTATO EQUIVALENTE A MILRINONA",
+          "roles": [
+            {
+              "nombre": "ADS PHARMA S.A.S.",
+              "tipo": "FABRICANTE"
+            }
+          ],
+          "nominal_mg_ml": 1,
+          "volumen_unitario_ml": 10
+        }
+      ]
+    },
+    {
+      "expediente": "20047729",
+      "registro": "INVIMA 2019M-0013683-R1",
+      "producto": "MILRINONA 10 MG/10 ML",
+      "titular": "LABORARTORIOS RYAN DE COLOMBIA S.A.S",
+      "pagina_registro_146422": 205,
+      "via_literal": "INTRAVENOSA",
+      "principio_literal": "MILRINONA LACTATO 14.27 MGEQUIVALENTE A MILRINONA BASE",
+      "nominal_mg_ml_activos": 1,
+      "nominal_mg_base_unidad": 10,
+      "sal_mg_unidad": 14.27,
+      "ipp_vigente_verificada": false,
+      "stock_verificado": false,
+      "dosis_activada": false,
+      "aprobado": false,
+      "dilucion_operativa": null,
+      "velocidad_operativa": null,
+      "cums": [
+        {
+          "consecutivocum": "1",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "descripcioncomercial": "CAJA POR 1 VIAL DE VIDRIO BLANCO TIPO I PIROGRABADO. TAPON DE CAUCHO. AGRAFE FLIP OFF AZUL DE ALUM.. POR 10 ML DE SOLUCION.",
+          "cantidadcum": "1",
+          "unidad": "U",
+          "cantidad": "10",
+          "unidadmedida": "mg",
+          "unidadreferencia": "VIAL POR 10 ML",
+          "viaadministracion": "INTRAVENOSA",
+          "principioactivo": "MILRINONA LACTATO 14.27 MGEQUIVALENTE A MILRINONA BASE",
+          "roles": [
+            {
+              "nombre": "LABORATORIOS RYAN DE COLOMBIA S.A.S",
+              "tipo": "FABRICANTE"
+            }
+          ],
+          "nominal_mg_ml": 1,
+          "volumen_unitario_ml": 10
+        },
+        {
+          "consecutivocum": "2",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "descripcioncomercial": "CAJA POR 5 VIALES DE VIDRIO BLANCO TIPO I PIROGRABADO. TAPON DE CAUCHO. AGRAFE FLIP OFF AZUL DE ALUM.. POR 10 ML DE SOLUCION.",
+          "cantidadcum": "5",
+          "unidad": "U",
+          "cantidad": "10",
+          "unidadmedida": "mg",
+          "unidadreferencia": "VIAL POR 10 ML",
+          "viaadministracion": "INTRAVENOSA",
+          "principioactivo": "MILRINONA LACTATO 14.27 MGEQUIVALENTE A MILRINONA BASE",
+          "roles": [
+            {
+              "nombre": "LABORATORIOS RYAN DE COLOMBIA S.A.S",
+              "tipo": "FABRICANTE"
+            }
+          ],
+          "nominal_mg_ml": 1,
+          "volumen_unitario_ml": 10
+        },
+        {
+          "consecutivocum": "3",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "descripcioncomercial": "CAJA POR 10 VIALES DE VIDRIO BLANCO TIPO I PIROGRABADO. TAPON DE CAUCHO. AGRAFE FLIP OFF AZUL DE ALUM.. POR 10 ML DE SOLUCION.",
+          "cantidadcum": "10",
+          "unidad": "U",
+          "cantidad": "10",
+          "unidadmedida": "mg",
+          "unidadreferencia": "VIAL POR 10 ML",
+          "viaadministracion": "INTRAVENOSA",
+          "principioactivo": "MILRINONA LACTATO 14.27 MGEQUIVALENTE A MILRINONA BASE",
+          "roles": [
+            {
+              "nombre": "LABORATORIOS RYAN DE COLOMBIA S.A.S",
+              "tipo": "FABRICANTE"
+            }
+          ],
+          "nominal_mg_ml": 1,
+          "volumen_unitario_ml": 10
+        },
+        {
+          "consecutivocum": "4",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "descripcioncomercial": "CAJA POR 1 VIAL DE VIDRIO BLANCO TIPO I. TAPÓN DE CAUCHO. AGRAFE FLIP OFF AZUL DE ALUM.. POR 10 ML DE SOLUCIÓN. CON ETIQUETA AUTOADHESIVA.",
+          "cantidadcum": "1",
+          "unidad": "U",
+          "cantidad": "10",
+          "unidadmedida": "mg",
+          "unidadreferencia": "VIAL POR 10 ML",
+          "viaadministracion": "INTRAVENOSA",
+          "principioactivo": "MILRINONA LACTATO 14.27 MGEQUIVALENTE A MILRINONA BASE",
+          "roles": [
+            {
+              "nombre": "LABORATORIOS RYAN DE COLOMBIA S.A.S",
+              "tipo": "FABRICANTE"
+            }
+          ],
+          "nominal_mg_ml": 1,
+          "volumen_unitario_ml": 10
+        },
+        {
+          "consecutivocum": "6",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "descripcioncomercial": "CAJA POR 5 VIALES DE VIDRIO BLANCO TIPO I. TAPÓN DE CAUCHO. AGRAFE FLIP OFF AZUL DE ALUM.. POR 10 ML DE SOLUCIÓN. CON ETIQUETA AUTOADHESIVA.",
+          "cantidadcum": "5",
+          "unidad": "U",
+          "cantidad": "10",
+          "unidadmedida": "mg",
+          "unidadreferencia": "VIAL POR 10 ML",
+          "viaadministracion": "INTRAVENOSA",
+          "principioactivo": "MILRINONA LACTATO 14.27 MGEQUIVALENTE A MILRINONA BASE",
+          "roles": [
+            {
+              "nombre": "LABORATORIOS RYAN DE COLOMBIA S.A.S",
+              "tipo": "FABRICANTE"
+            }
+          ],
+          "nominal_mg_ml": 1,
+          "volumen_unitario_ml": 10
+        },
+        {
+          "consecutivocum": "7",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "descripcioncomercial": "CAJA POR 10 VIALES DE VIDRIO BLANCO TIPO I. TAPÓN DE CAUCHO. AGRAFE FLIP OFF AZUL DE ALUM.. POR 10 ML DE SOLUCIÓN. CON ETIQUETA AUTOADHESIVA.",
+          "cantidadcum": "10",
+          "unidad": "U",
+          "cantidad": "10",
+          "unidadmedida": "mg",
+          "unidadreferencia": "VIAL POR 10 ML",
+          "viaadministracion": "INTRAVENOSA",
+          "principioactivo": "MILRINONA LACTATO 14.27 MGEQUIVALENTE A MILRINONA BASE",
+          "roles": [
+            {
+              "nombre": "LABORATORIOS RYAN DE COLOMBIA S.A.S",
+              "tipo": "FABRICANTE"
+            }
+          ],
+          "nominal_mg_ml": 1,
+          "volumen_unitario_ml": 10
+        }
+      ]
+    },
+    {
+      "expediente": "20060004",
+      "registro": "INVIMA 2023M-0014347-R1",
+      "producto": "MILRINONA 10MG/10ML",
+      "titular": "PROCLIN PHARMA S.A.",
+      "pagina_registro_146422": 220,
+      "via_literal": "INTRAVENOSA",
+      "principio_literal": "MILRINONA",
+      "nominal_mg_ml_activos": 1,
+      "nominal_mg_base_unidad": 10,
+      "sal_mg_unidad": null,
+      "ipp_vigente_verificada": false,
+      "stock_verificado": false,
+      "dosis_activada": false,
+      "aprobado": false,
+      "dilucion_operativa": null,
+      "velocidad_operativa": null,
+      "cums": [
+        {
+          "consecutivocum": "1",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "descripcioncomercial": "CAJA POR 10 AMPOLLAS DE VIDRIO TRANSPARENTE TIPO I. CON ARO DE RUPTURA. PIROGRABADAS. CADA AMPOLLA POR 10 ML",
+          "cantidadcum": "10",
+          "unidad": "U",
+          "cantidad": "10",
+          "unidadmedida": "mg",
+          "unidadreferencia": "AMPOLLA DE 10ML",
+          "viaadministracion": "INTRAVENOSA",
+          "principioactivo": "MILRINONA",
+          "roles": [
+            {
+              "nombre": "ARBOFARMA S.A.S.",
+              "tipo": "FABRICANTE"
+            },
+            {
+              "nombre": "VIDRIO TÉCNICO DE COLOMBIA S.A. VITECO S.A.",
+              "tipo": "FABRICANTE"
+            }
+          ],
+          "nominal_mg_ml": 1,
+          "volumen_unitario_ml": 10
+        },
+        {
+          "consecutivocum": "2",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "descripcioncomercial": "CAJA POR 25 AMPOLLAS DE VIDRIO TRANSPARENTE TIPO I. CON ARO DE RUPTURA. PIROGRABADAS. CADA AMPOLLA POR 10 ML",
+          "cantidadcum": "25",
+          "unidad": "U",
+          "cantidad": "10",
+          "unidadmedida": "mg",
+          "unidadreferencia": "AMPOLLA DE 10ML",
+          "viaadministracion": "INTRAVENOSA",
+          "principioactivo": "MILRINONA",
+          "roles": [
+            {
+              "nombre": "ARBOFARMA S.A.S.",
+              "tipo": "FABRICANTE"
+            },
+            {
+              "nombre": "VIDRIO TÉCNICO DE COLOMBIA S.A. VITECO S.A.",
+              "tipo": "FABRICANTE"
+            }
+          ],
+          "nominal_mg_ml": 1,
+          "volumen_unitario_ml": 10
+        },
+        {
+          "consecutivocum": "3",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "descripcioncomercial": "CAJA POR 100 AMPOLLAS DE VIDRIO TRANSPARENTE TIPO I. CON ARO DE RUPTURA. PIROGRABADAS. CADA AMPOLLA POR 10 ML",
+          "cantidadcum": "100",
+          "unidad": "U",
+          "cantidad": "10",
+          "unidadmedida": "mg",
+          "unidadreferencia": "AMPOLLA DE 10ML",
+          "viaadministracion": "INTRAVENOSA",
+          "principioactivo": "MILRINONA",
+          "roles": [
+            {
+              "nombre": "ARBOFARMA S.A.S.",
+              "tipo": "FABRICANTE"
+            },
+            {
+              "nombre": "VIDRIO TÉCNICO DE COLOMBIA S.A. VITECO S.A.",
+              "tipo": "FABRICANTE"
+            }
+          ],
+          "nominal_mg_ml": 1,
+          "volumen_unitario_ml": 10
+        }
+      ]
+    },
+    {
+      "expediente": "20297478",
+      "registro": "INVIMA 2026M-0023054",
+      "producto": "MILRINONA 10 MG/10ML SOLUCIÓN INYECTABLE",
+      "titular": "HUMAX PHARMACEUTICAL S.A.",
+      "pagina_registro_146422": 451,
+      "via_literal": "INTRAVENOSA",
+      "principio_literal": "MILRINONA",
+      "nominal_mg_ml_activos": 1,
+      "nominal_mg_base_unidad": 10,
+      "sal_mg_unidad": null,
+      "ipp_vigente_verificada": false,
+      "stock_verificado": false,
+      "dosis_activada": false,
+      "aprobado": false,
+      "dilucion_operativa": null,
+      "velocidad_operativa": null,
+      "cums": [
+        {
+          "consecutivocum": "1",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "descripcioncomercial": "CAJA POR UNA AMPOLLA DE VIDRIO TRANSPARENTE POR 10 ML DE SOLUCIÓN INYECTABLE",
+          "cantidadcum": "1",
+          "unidad": "U",
+          "cantidad": "10",
+          "unidadmedida": "mg",
+          "unidadreferencia": "AMPOLLA",
+          "viaadministracion": "INTRAVENOSA",
+          "principioactivo": "MILRINONA",
+          "roles": [
+            {
+              "nombre": "HUMAX PHARMACEUTICAL S.A.",
+              "tipo": "IMPORTADOR"
+            },
+            {
+              "nombre": "LABORATORIOS GROSSMAN S.A.",
+              "tipo": "FABRICANTE"
+            }
+          ],
+          "nominal_mg_ml": 1,
+          "volumen_unitario_ml": 10
+        }
+      ]
+    }
+  ],
+  "historicos": [
+    {
+      "expediente": "20048046",
+      "estado": "temporal_no_comercializado",
+      "listado": "146420",
+      "pagina": 30,
+      "linea_registro": "645       20048046                                                                              INVIMA 2019M-0013665-R1            Temp. no comerc - Vigente            FABRICAR Y VENDER        SALUSPHARMA LABS S.A.S",
+      "cuenta_cum": 0
+    },
+    {
+      "expediente": "20200726",
+      "estado": "temporal_no_comercializado",
+      "listado": "146420",
+      "pagina": 69,
+      "linea_registro": "1511      20200726                                                    MILRINONA                 INVIMA 2021M-0020472    Temp. no comerc - Vigente   IMPORTAR Y VENDER             FARMATECH S.A.",
+      "cuenta_cum": 0
+    },
+    {
+      "expediente": "39807",
+      "estado": "vencido",
+      "listado": "146421",
+      "pagina": 152,
+      "linea_registro": "3029       39807        MODERIN 10 MG TABLETAS              MILRINONA                 M-006585              Vencido        2007-06-04   FABRICAR Y VENDER",
+      "cuenta_cum": 0
+    },
+    {
+      "expediente": "43235",
+      "estado": "vencido",
+      "listado": "146421",
+      "pagina": 206,
+      "linea_registro": "4116       43235          CARDIOPLUS 7.5 MG                      MILRINONA                          M-014556                 Vencido        2005-01-11   FABRICAR Y VENDER             NOVAMED S.A.",
+      "cuenta_cum": 0
+    },
+    {
+      "expediente": "43236",
+      "estado": "vencido",
+      "listado": "146421",
+      "pagina": 207,
+      "linea_registro": "4117       43236            CARDIOPLUS 10 MG                       MILRINONA                       M-014557            Vencido        2005-01-11   FABRICAR Y VENDER           NOVAMED S.A.",
+      "cuenta_cum": 0
+    },
+    {
+      "expediente": "43237",
+      "estado": "vencido",
+      "listado": "146421",
+      "pagina": 207,
+      "linea_registro": "4118       43237           CARDIOPLUS 2.5 MG                       MILRINONA                       M-014558            Vencido        2005-01-11   FABRICAR Y VENDER          NOVAMED S.A.S.",
+      "cuenta_cum": 0
+    },
+    {
+      "expediente": "45079",
+      "estado": "vencido",
+      "listado": "146421",
+      "pagina": 247,
+      "linea_registro": "4919       45079     MILRINONA MK 2,5 MG CAPSULAS                   MILRINONA                          M-013972                 Vencido        2003-03-18       FABRICAR Y VENDER                TECNOQUIMICAS S.A.",
+      "cuenta_cum": 0
+    },
+    {
+      "expediente": "45080",
+      "estado": "vencido",
+      "listado": "146421",
+      "pagina": 247,
+      "linea_registro": "4920       45080      MILRINONA MK 5 MG CAPSULAS                    MILRINONA                          M-013969                 Vencido        2003-03-18       FABRICAR Y VENDER",
+      "cuenta_cum": 0
+    },
+    {
+      "expediente": "45895",
+      "estado": "vencido",
+      "listado": "146421",
+      "pagina": 262,
+      "linea_registro": "5230       45895        BREBLOCK 5 MG. CAPSULAS                     MILRINONA                     INVIMA M-004333          Vencido        2006-02-28   FABRICAR Y VENDER        CALOX DE COLOMBIA S.A.",
+      "cuenta_cum": 0
+    },
+    {
+      "expediente": "45896",
+      "estado": "vencido",
+      "listado": "146421",
+      "pagina": 262,
+      "linea_registro": "5231       45896       BREBLOCK 2.5 MG. CAPSULAS                    MILRINONA                        M-013982              Vencido        2003-03-18   FABRICAR Y VENDER        CALOX DE COLOMBIA S.A.",
+      "cuenta_cum": 0
+    },
+    {
+      "expediente": "50356",
+      "estado": "vencido",
+      "listado": "146421",
+      "pagina": 332,
+      "linea_registro": "6622       50356       MILRINONA INYECTABLE                                                        INVIMA M-014835         Vencido        2010-12-22   FABRICAR Y VENDER       NOBEL FARMACEUTICA S.A.S.",
+      "cuenta_cum": 0
+    },
+    {
+      "expediente": "50411",
+      "estado": "vencido",
+      "listado": "146421",
+      "pagina": 334,
+      "linea_registro": "6663       50411      MILRINONA 7.5 MG TABLETAS                   MILRINONA                         M-014730            Vencido        2005-01-11   FABRICAR Y VENDER       NOBEL FARMACEUTICA S.A.S.",
+      "cuenta_cum": 0
+    },
+    {
+      "expediente": "19960132",
+      "estado": "vencido",
+      "listado": "146421",
+      "pagina": 864,
+      "linea_registro": "17270     19960132     MILRINONE LACTATE INJECTION                                                   INVIMA 2006M-0005559          Vencido        2016-04-25   IMPORTAR Y VENDER",
+      "cuenta_cum": 0
+    },
+    {
+      "expediente": "20032545",
+      "estado": "vencido",
+      "listado": "146421",
+      "pagina": 1022,
+      "linea_registro": "20427     20032545    INOCARD SOLUCION INYECTABLE                                               INVIMA 2012M-0013006          Vencido        2017-04-02      FABRICAR Y VENDER",
+      "cuenta_cum": 0
+    },
+    {
+      "expediente": "20051350",
+      "estado": "vencido",
+      "listado": "146421",
+      "pagina": 1049,
+      "linea_registro": "20974     20051350   CONIFERIN SOLUCION INYECTABLE                   MILRINONA BASE                   INVIMA 2013M-0013948        Vencido        2018-02-07       FABRICAR Y VENDER              BASS FARMACEUTICA S.A.",
+      "cuenta_cum": 0
+    },
+    {
+      "expediente": "20065257",
+      "estado": "vencido",
+      "listado": "146421",
+      "pagina": 1068,
+      "linea_registro": "21351     20065257        MILRINONA10MG/10ML                          MILRINONA                     INVIMA 2015M-0015716        Vencido        2021-10-01    FABRICAR Y VENDER",
+      "cuenta_cum": 0
+    },
+    {
+      "expediente": "20091135",
+      "estado": "vencido",
+      "listado": "146421",
+      "pagina": 1087,
+      "linea_registro": "21731     20091135                                                   MILRINONA                     INVIMA 2016M-0016958        Vencido        2021-10-01   IMPORTAR Y VENDER",
+      "cuenta_cum": 0
+    },
+    {
+      "expediente": "20093553",
+      "estado": "vencido",
+      "listado": "146421",
+      "pagina": 1089,
+      "linea_registro": "21772     20093553                                                                                    INVIMA 2016M-0017074        Vencido        2021-10-01   FABRICAR Y VENDER             MEDYSEH LTDA.",
+      "cuenta_cum": 0
+    },
+    {
+      "expediente": "20105408",
+      "estado": "vencido",
+      "listado": "146421",
+      "pagina": 1100,
+      "linea_registro": "21978     20105408       MILRINONA INYECTABLE                                                   INVIMA 2018M-0018242        Vencido        2023-07-03   IMPORTAR Y VENDER            FCV-PHARMA S.A.S",
+      "cuenta_cum": 0
+    },
+    {
+      "expediente": "20113120",
+      "estado": "vencido",
+      "listado": "146421",
+      "pagina": 1104,
+      "linea_registro": "22062     20113120        MILRINONA 10 MG/ 10 ML                       MILRINONA                     INVIMA 2018M-0018162        Vencido        2023-05-11   IMPORTAR Y VENDER              PROCAPS S.A.",
+      "cuenta_cum": 0
+    }
+  ],
+  "contraste": {
+    "solo_documental": true,
+    "acta10_2015": {
+      "expediente": "40198",
+      "paginas": [
+        274,
+        275,
+        276
+      ],
+      "pediatria_manejo_bajo_gasto_posoperatorio": true,
+      "prevencion_solicitada_no_aprobada": true,
+      "htpprn_evidencia_adicional": true,
+      "choque_pediatrico_refractario_evidencia_adicional": true,
+      "ipp_requerida": true
+    },
+    "acta18_2015": {
+      "expediente": "40198",
+      "paginas": [
+        38,
+        39
+      ],
+      "version": "CCDS V7.0 LRC 2 junio 2015",
+      "requiere_ajuste_indicaciones": true
+    },
+    "acta09_2014": {
+      "expediente": "20065257",
+      "estado": "vencido",
+      "paginas": [
+        89,
+        90
+      ]
+    },
+    "acc_2025": {
+      "mcg_kg_min": [
+        0.125,
+        0.5
+      ]
+    },
+    "aemps_dailymed": {
+      "carga_mcg_kg": 50,
+      "minutos_carga": 10,
+      "mantenimiento_mcg_kg_min": [
+        0.375,
+        0.75
+      ],
+      "max_mg_kg_dia": 1.13,
+      "renal_ml_min_1_73m2": [
+        5,
+        10,
+        20,
+        30,
+        40,
+        50
+      ],
+      "renal_mcg_kg_min": [
+        0.2,
+        0.23,
+        0.28,
+        0.33,
+        0.38,
+        0.43
+      ],
+      "diluyentes": [
+        "NaCl 0.45%",
+        "NaCl 0.9%",
+        "D5W"
+      ],
+      "bicarbonato": false,
+      "mezcla_furosemida_bumetanida": false
+    },
+    "hikma": {
+      "concentracion_final_mcg_ml": 200,
+      "volumen_medicamento_ml": [
+        10,
+        20
+      ],
+      "volumen_diluyente_ml": [
+        40,
+        80
+      ],
+      "volumen_final_ml": [
+        50,
+        100
+      ],
+      "premix_mcg_ml": 200,
+      "premix_carga": false
+    },
+    "doremi": {
+      "n": 192,
+      "compuesto_pct": [
+        49,
+        54
+      ],
+      "rr": 0.9,
+      "ic95": [
+        0.69,
+        1.19
+      ],
+      "p": 0.47,
+      "carga": false
+    },
+    "optime": {
+      "n": 951,
+      "hipotension_pct": [
+        10.7,
+        3.2
+      ],
+      "arritmia_atrial_pct": [
+        4.6,
+        1.5
+      ]
+    },
+    "suministro": {
+      "listado": "146334",
+      "pagina": 84,
+      "numero": 247,
+      "fecha_estado": "2026-03-26",
+      "estado": "No desabastecido",
+      "stock_ips": false
+    }
+  },
+  "hallazgos": [
+    "MIL01",
+    "MIL02",
+    "MIL03",
+    "MIL04",
+    "MIL05",
+    "MIL06",
+    "MIL07",
+    "MIL08",
+    "MIL09",
+    "MIL10",
+    "MIL11",
+    "MIL12",
+    "MIL13",
+    "MIL14",
+    "MIL15",
+    "MIL16",
+    "MIL17",
+    "MIL18"
+  ]
+}
