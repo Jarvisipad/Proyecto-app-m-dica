@@ -1,0 +1,189 @@
+{
+  "fecha": "2026-12-30",
+  "padre": "71618a2fd7aed520b991aed33d820c22b7160731",
+  "ruta": [
+    "Urgencias",
+    "Pediatría",
+    "Fiebre en niños"
+  ],
+  "rama": "MN17–MN23/MNI10",
+  "estado": "Pendiente de validación clínica por Emiro",
+  "aprobado": false,
+  "referencia_inventario": {
+    "ruta": "vademecum-penicilina-g-doxiciclina-leptospirosis.json",
+    "sha_git": "4dc340722eaaca39b6267233f80ca3aace2f5a06",
+    "consulta_actual": "ATC J01CE01 o expedientes conocidos",
+    "sha256_raw": "d820ced57fe7bee11d89514cf33c76f5c95159e3a8ef7cd4e0d12f009e2edba1",
+    "filas": 72,
+    "reutilizados": 36,
+    "activos_nominales": 16,
+    "muestras_activas": 0,
+    "expedientes": 4,
+    "nuevos": 0,
+    "coincidencia_estado_muestra": true
+  },
+  "grupos": [
+    {
+      "expediente": "218000",
+      "registro": "INVIMA 2022M-010624-R2",
+      "ui_por_vial": 5000000,
+      "mg_sal_explicitos": null,
+      "cums_reutilizados": 14,
+      "activos_nominales": 4,
+      "muestras_activas": 0,
+      "identidades_cum": [
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18"
+      ],
+      "ipp_vigente_verificado": false,
+      "stock_verificado": false,
+      "dosis_activada": false,
+      "aprobado": false,
+      "dilucion": null,
+      "velocidad": null,
+      "intervalo": null
+    },
+    {
+      "expediente": "220027",
+      "registro": "INVIMA 2022M-011500-R2",
+      "ui_por_vial": 1000000,
+      "mg_sal_explicitos": null,
+      "cums_reutilizados": 18,
+      "activos_nominales": 8,
+      "muestras_activas": 0,
+      "identidades_cum": [
+        "11",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20",
+        "21",
+        "22",
+        "23",
+        "24",
+        "25",
+        "26",
+        "27",
+        "28",
+        "29"
+      ],
+      "ipp_vigente_verificado": false,
+      "stock_verificado": false,
+      "dosis_activada": false,
+      "aprobado": false,
+      "dilucion": null,
+      "velocidad": null,
+      "intervalo": null
+    },
+    {
+      "expediente": "20046872",
+      "registro": "INVIMA 2023M-0014212-R2",
+      "ui_por_vial": 5000000,
+      "mg_sal_explicitos": 3000,
+      "cums_reutilizados": 2,
+      "activos_nominales": 2,
+      "muestras_activas": 0,
+      "identidades_cum": [
+        "1",
+        "2"
+      ],
+      "ipp_vigente_verificado": false,
+      "stock_verificado": false,
+      "dosis_activada": false,
+      "aprobado": false,
+      "dilucion": null,
+      "velocidad": null,
+      "intervalo": null
+    },
+    {
+      "expediente": "20046873",
+      "registro": "INVIMA 2023M-0014213-R2",
+      "ui_por_vial": 1000000,
+      "mg_sal_explicitos": 600,
+      "cums_reutilizados": 2,
+      "activos_nominales": 2,
+      "muestras_activas": 0,
+      "identidades_cum": [
+        "1",
+        "2"
+      ],
+      "ipp_vigente_verificado": false,
+      "stock_verificado": false,
+      "dosis_activada": false,
+      "aprobado": false,
+      "dilucion": null,
+      "velocidad": null,
+      "intervalo": null
+    }
+  ],
+  "contraste": {
+    "nice_2026": {
+      "mg_kg_dosis": 50,
+      "intervalo_h": 12,
+      "dias_min": 14,
+      "genta_mg_kg_dosis_inicial": 5,
+      "genta_intervalo_inicial_h": 36,
+      "genta_dias": 5
+    },
+    "aap_2019_historico_errata": {
+      "dias_posnatales_frontera": 7,
+      "hasta_ui_kg_dosis": 150000,
+      "hasta_intervalo_h": 8,
+      "despues_ui_kg_dosis": 125000,
+      "despues_intervalo_h": 6,
+      "reafirmacion_verificada": false
+    },
+    "red_book_2024_27": {
+      "dias_gbs": 14,
+      "mg_kg_dosis": null
+    },
+    "neomedq_2025": {
+      "mg_kg_dosis": 90,
+      "hasta_pma_dias": 238,
+      "hasta_dia_vida": 7,
+      "intervalo_h_hasta_ambas": 12,
+      "intervalo_h_resto": 8
+    },
+    "anmf_2024": {
+      "mg_kg_dosis": 90,
+      "pma_dias_menor_que": 259,
+      "hasta_dia_vida": 7,
+      "intervalo_h_hasta_ambas": 12,
+      "intervalo_h_resto": 8
+    },
+    "solo_documental": true
+  },
+  "hallazgos": [
+    "PGN01",
+    "PGN02",
+    "PGN03",
+    "PGN04",
+    "PGN05",
+    "PGN06",
+    "PGN07",
+    "PGN08",
+    "PGN09",
+    "PGN10",
+    "PGN11",
+    "PGN12",
+    "PGN13",
+    "PGN14",
+    "PGN15"
+  ]
+}
