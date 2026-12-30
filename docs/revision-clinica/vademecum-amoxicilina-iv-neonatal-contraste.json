@@ -1,0 +1,274 @@
+{
+  "fecha": "2026-12-30",
+  "padre": "3462055711093fcfb8a17f3ff3a8162d3d2b005d",
+  "ruta": [
+    "Urgencias",
+    "Pediatría",
+    "Fiebre en niños"
+  ],
+  "rama": "MN17–MN23/MNI10–13",
+  "estado": "Pendiente de validación clínica por Emiro",
+  "aprobado": false,
+  "consulta": {
+    "filas": 1328,
+    "expedientes": 130,
+    "cums_unicos": 579,
+    "cums_iv": 0,
+    "nuevos": 0,
+    "historicos_consulta_directa_cums": 0,
+    "raw_sha256": "bd46f4f0440326f581c83e9ad46b4b3af1c2e9cf753f499586bbc5bf8230381a"
+  },
+  "grupos": [
+    {
+      "atc": "J01CA04",
+      "filas": 400,
+      "expedientes": 73,
+      "cum_unicos": 325,
+      "activos_nominales": 243,
+      "muestras_activas": 25,
+      "vias": [
+        "ORAL"
+      ],
+      "coincidencia_estado_muestra": true,
+      "nuevos": 0
+    },
+    {
+      "atc": "J01CR02",
+      "filas": 928,
+      "expedientes": 57,
+      "cum_unicos": 254,
+      "activos_nominales": 182,
+      "muestras_activas": 61,
+      "vias": [
+        "ORAL"
+      ],
+      "coincidencia_estado_muestra": true,
+      "nuevos": 0
+    }
+  ],
+  "matrices_previas": [
+    {
+      "archivo": "vademecum-productos-amoxicilina-1000-y-contraste-solidos.json",
+      "blob": "932bd815fd6b19f4a2b1878e633a11558e6b2e3c",
+      "atc": "J01CA04"
+    },
+    {
+      "archivo": "vademecum-productos-amoxicilina-500.json",
+      "blob": "a3e4dcdfc1453b57296829ace0c36a9483f568ee",
+      "atc": "J01CA04"
+    },
+    {
+      "archivo": "vademecum-productos-amoxicilina-contraste-liquidos.json",
+      "blob": "54a1a52939473e4f74f38f172d88c907d7f90de3",
+      "atc": "J01CA04"
+    },
+    {
+      "archivo": "vademecum-productos-amoxicilina-clavulanato-contraste.json",
+      "blob": "7d8fc3ad464e1613a807ad664adeff6946b7ba25",
+      "atc": "J01CR02"
+    },
+    {
+      "archivo": "vademecum-productos-amoxicilina-clavulanato-tabletas.json",
+      "blob": "7d9f11de9ec0016fad76f3ffa491ce2537d9ad9d",
+      "atc": "J01CR02"
+    }
+  ],
+  "historicos": [
+    {
+      "expediente": "218008",
+      "documento": 146416,
+      "pagina": 10,
+      "fila": 229,
+      "estado": "cancelado",
+      "composicion": "mono_literal",
+      "activado": false
+    },
+    {
+      "expediente": "39176",
+      "documento": 146421,
+      "pagina": 144,
+      "fila": 2861,
+      "estado": "vencido",
+      "composicion": "mono_literal",
+      "activado": false
+    },
+    {
+      "expediente": "48201",
+      "documento": 146421,
+      "pagina": 300,
+      "fila": 5981,
+      "estado": "vencido",
+      "composicion": "mono_literal",
+      "activado": false
+    },
+    {
+      "expediente": "19921760",
+      "documento": 146416,
+      "pagina": 20,
+      "fila": 474,
+      "estado": "cancelado",
+      "composicion": "no_confirmado",
+      "activado": false
+    },
+    {
+      "expediente": "19965741",
+      "documento": 146416,
+      "pagina": 36,
+      "fila": 876,
+      "estado": "cancelado",
+      "composicion": "no_confirmado",
+      "activado": false
+    },
+    {
+      "expediente": "19965742",
+      "documento": 146416,
+      "pagina": 36,
+      "fila": 877,
+      "estado": "cancelado",
+      "composicion": "no_confirmado",
+      "activado": false
+    },
+    {
+      "expediente": "224172",
+      "documento": 146421,
+      "pagina": 591,
+      "fila": 11805,
+      "estado": "vencido",
+      "composicion": "no_confirmado",
+      "activado": false
+    },
+    {
+      "expediente": "19919892",
+      "documento": 146421,
+      "pagina": 730,
+      "fila": 14586,
+      "estado": "vencido",
+      "composicion": "no_confirmado",
+      "activado": false
+    },
+    {
+      "expediente": "19994561",
+      "documento": 146421,
+      "pagina": 939,
+      "fila": 18766,
+      "estado": "vencido",
+      "composicion": "combinacion",
+      "activado": false
+    },
+    {
+      "expediente": "20046434",
+      "documento": 146421,
+      "pagina": 1042,
+      "fila": 20817,
+      "estado": "vencido",
+      "composicion": "no_confirmado",
+      "activado": false
+    },
+    {
+      "expediente": "20057255",
+      "documento": 146421,
+      "pagina": 1058,
+      "fila": 21148,
+      "estado": "vencido",
+      "composicion": "combinacion",
+      "activado": false
+    },
+    {
+      "expediente": "20088576",
+      "documento": 146421,
+      "pagina": 1085,
+      "fila": 21690,
+      "estado": "vencido",
+      "composicion": "no_confirmado",
+      "activado": false
+    },
+    {
+      "expediente": "20088656",
+      "documento": 146421,
+      "pagina": 1085,
+      "fila": 21691,
+      "estado": "vencido",
+      "composicion": "no_confirmado",
+      "activado": false
+    },
+    {
+      "expediente": "20014766",
+      "documento": 146420,
+      "pagina": 25,
+      "fila": 528,
+      "estado": "temporal_no_comercializado",
+      "composicion": "combinacion",
+      "activado": false
+    },
+    {
+      "expediente": "20014767",
+      "documento": 146420,
+      "pagina": 25,
+      "fila": 529,
+      "estado": "temporal_no_comercializado",
+      "composicion": "combinacion",
+      "activado": false
+    },
+    {
+      "expediente": "20192952",
+      "documento": 146420,
+      "pagina": 65,
+      "fila": 1423,
+      "estado": "temporal_no_comercializado",
+      "composicion": "combinacion",
+      "activado": false
+    }
+  ],
+  "producto_iv_local": null,
+  "ipp_iv_local_verificado": false,
+  "stock_verificado": false,
+  "dosis_activada": false,
+  "dilucion": null,
+  "velocidad": null,
+  "intervalo": null,
+  "contrastes": {
+    "neomedq_2025": {
+      "mg_kg_dosis": 100,
+      "d0_6_h": 12,
+      "d7_28_h": 8,
+      "d29_mas_h": 6
+    },
+    "anmf_v4": {
+      "mg_kg_dosis": 100,
+      "max_mg_kg_dia": 300,
+      "estratifica_pma_pna": true
+    },
+    "aemps": {
+      "neonato_ge4kg_mg_kg_dia": 150,
+      "prematuro_lt4kg_mg_kg_dia": 100
+    },
+    "alternativa_chq_2026": "ampicilina IV o amoxicilina IV junto con cefotaxima IV, <1 mes, contexto empírico CHQ",
+    "equivalencia_automatica": false,
+    "solo_documental": true,
+    "aiepi_historico": {
+      "pagina_pdf": 51,
+      "sha256": "dbef67a4a062e368a3b4322f8cbe74428e44022efcd681db1fc00466f9a940fd",
+      "encabezado_mg_kg_dosis": 50,
+      "fila_2kg_mg": 200,
+      "nota_meningitis_mg_kg_dia": [
+        200,
+        300
+      ],
+      "tabla_coherente": false
+    }
+  },
+  "hallazgos": [
+    "AMIV01",
+    "AMIV02",
+    "AMIV03",
+    "AMIV04",
+    "AMIV05",
+    "AMIV06",
+    "AMIV07",
+    "AMIV08",
+    "AMIV09",
+    "AMIV10",
+    "AMIV11",
+    "AMIV12"
+  ]
+}
