@@ -72,3 +72,6 @@ Ver [acetaminofén y dipirona orales](antipireticos-orales-conciliacion-colombia
 
 ### Puente a leptospirosis (29/12/2026, 16:15 Colombia)
 Ver [candidato específico](leptospirosis-candidato-integrado-v1.md) en la identidad existente Salud territorial / Zoonosis y exposiciones / Leptospirosis. FE17/FE21 conservan la atención clínica; definición de vigilancia INS 455, muestras, antibiótico y remisión diferenciados. Divergencias de penicilina G/ceftriaxona entre circular histórica y CDC/OPS requieren conciliación por producto. No activar tratamiento ni profilaxis automática. Ninguna modificación al motor ni aprobación clínica.
+
+### Puente específico a fiebre amarilla (29/12/2026, 19:15 Colombia)
+Ver [candidato fiebre amarilla](fiebre-amarilla-candidato-integrado-v1.md) de Salud territorial / Vectores / Fiebre amarilla. FE17/FE20: OPS 2026 ahora recomienda hospitalizar toda sospecha, no usar esquema agresivo de dengue, añade LDH; transaminasas normales/NS1 positivo no excluyen. Colombia A/B/C vs cuadro3 OPS: criterios y recursos distintos. No convertir cuadro clínico o vacunación en barrera de notificación. Diferencias acetaminofén/dipirona, esteroides, plasma/plaquetas y ácido tranexámico se mantienen pendientes de validación; no activar 8 g/día de dipirona. Ninguna modificación al motor ni aprobación clínica.
