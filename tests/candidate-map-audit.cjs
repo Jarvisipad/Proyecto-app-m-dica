@@ -34,7 +34,8 @@ const matrices = [
   {name:'leptospirosis-candidato-integrado-v1',entry:'LE01',expected:26,header:'| ID | Evaluación/acción propuesta | Decisión |'},
   {name:'fiebre-amarilla-candidato-integrado-v1',entry:'FA01',expected:29,header:'| ID | Evaluación/acción propuesta | Decisión |'},
   {name:'deshidratacion-pediatrica-candidato-integrado-v1',entry:'DP01',expected:28,header:'| ID | Evaluación/acción propuesta | Decisión |'},
-  {name:'dificultad-respiratoria-pediatrica-candidato-integrado-v1',entry:'DR01',expected:28,header:'| ID | Evaluación/acción propuesta | Decisión |'}
+  {name:'dificultad-respiratoria-pediatrica-candidato-integrado-v1',entry:'DR01',expected:28,header:'| ID | Evaluación/acción propuesta | Decisión |'},
+  {name:'fiebre-pediatrica-candidato-integrado-v1',entry:'FN01',expected:30,header:'| ID | Evaluación/acción propuesta | Decisión |'}
 ];
 function graphFromTable(doc, header) {
   const lines = doc.split(/\r?\n/);
@@ -134,7 +135,7 @@ for(const conf of matrices){
 const hic=read('hemorragia-intracerebral-candidato-20261227');
 total+=auditMermaid(hic);
 console.log('hemorragia intracerebral: 17/17 IDs explícitos alcanzables');
-assert.equal(total,728);
+assert.equal(total,758);
 // Casos negativos: referencias inválidas, duplicado, rango invertido, huérfano,
 // contrato eliminado, cruce a alta, y destino Mermaid no declarado.
 const as=read(matrices[0].name), cfg=matrices[0];
@@ -238,4 +239,8 @@ const dr=read(matrices[27].name), drcfg=matrices[27];
 reject(()=>auditTable(dr.replace('DR02. |','DR99. |'),drcfg));
 reject(()=>auditTable(dr.replace('| DR28 |','| DR27 |'),drcfg));
 reject(()=>auditTable(dr.replace('DR27 si seguro; ',''),drcfg));
-console.log('76 mutaciones negativas rechazadas; 728 nodos documentales, 29 matrices/diagramas, no prueba clínica ni navegador.');
+const fn=read(matrices[28].name), fncfg=matrices[28];
+reject(()=>auditTable(fn.replace('FN02. |','FN99. |'),fncfg));
+reject(()=>auditTable(fn.replace('| FN30 |','| FN29 |'),fncfg));
+reject(()=>auditTable(fn.replace('FN30 si disposición médica segura; ',''),fncfg));
+console.log('79 mutaciones negativas rechazadas; 758 nodos documentales, 30 matrices/diagramas, no prueba clínica ni navegador.');
