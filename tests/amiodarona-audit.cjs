@@ -1,0 +1,35 @@
+'use strict';
+const fs=require('node:fs'),path=require('node:path'),a=require('node:assert/strict');
+const root=path.resolve(__dirname,'..'),p=path.join(root,'docs/revision-clinica'),doc=fs.readFileSync(path.join(p,'amiodarona-colombia-20261230.md'),'utf8'),m=JSON.parse(fs.readFileSync(path.join(p,'vademecum-amiodarona-conciliacion.json'),'utf8'));
+const script=fs.readFileSync(path.join(__dirname,'inventory-final.cjs'),'utf8'),prefix=script.slice(0,script.indexOf("const rows=run('integralRows'),status="));
+const rows=JSON.parse(JSON.stringify(new Function('require','__dirname',prefix+"\nreturn run('integralRows');")(require,__dirname)));
+a.equal(rows.length,94);
+const names=['Paro cardiorrespiratorio','Taquicardia con pulso','Fibrilación auricular','Arritmias'];for(const n of names)a.equal(rows.filter(r=>r.area==='Urgencias'&&r.group==='Cardiovascular'&&r.name===n).length,1);
+const expected={'52271':['inyectable','INTRAVENOSA',1,1,0,30,true],'19992832':['inyectable','PARENTERAL',5,5,0,140,false],'20220132':['inyectable','INTRAVENOSA',5,5,0,393,false],'45892':['oral','ORAL',9,3,2,25,false],'52270':['oral','ORAL',3,3,0,30,false],'20043928':['oral','ORAL',3,3,0,201,false]};
+const guards={AMI01:'No administrar carga de paro a paciente con pulso',AMI02:'No habilitar amiodarona para FA preexcitada',AMI03:'No inferir autorización IO por CUM',AMI04:'No usar lote afectado o solución con partículas',AMI05:'No confundir 150 mg/mL con 50 mg/mL',AMI06:'No calcular volumen final por inferencia',AMI07:'No extrapolar excepción periférica a perfusión habitual',AMI08:'No sumar dosis fija y por peso',AMI09:'No mezclar esquema AHA/ERC',AMI10:'No usar SSN como diluyente',AMI11:'No trasladar excepción de contraindicaciones',AMI12:'No administrar infusión sin ECG y PA continua',AMI13:'No extrapolar pauta adulta',AMI14:'No sustituir rescate IV por tableta',AMI15:'No contar muestras como inventario',AMI16:'No afirmar beneficio probado de supervivencia global'};
+function contract(x,s){
+ a.equal(x.aprobado,false);a.deepEqual(x.consulta,{filas:36,expedientes:6,cums_unicos:26,activos_nominales:20,muestras_activas:2,historicos_cums:0});a.deepEqual(x.rutas,names.map(n=>['Urgencias','Cardiovascular',n]));
+ const seen=new Set(),gids=new Set();let inj=0,oral=0,act=0,sam=0;
+ for(const g of x.grupos){const ex=expected[g.expediente];a.ok(ex);a.ok(!gids.has(g.expediente));gids.add(g.expediente);const [f,v,n,ac,sa,pg,ipp]=ex;a.equal(g.forma,f);a.equal(g.via_literal,v);a.equal(g.cums.length,n);a.equal(g.pagina_registro_146422,pg);a.equal(g.ipp_publica_historica,ipp);a.equal(g.nominal_clorhidrato_mg_unidad,f==='oral'?200:150);a.equal(g.nominal_mg_ml,f==='oral'?null:50);a.equal(g.volumen_ampolla_ml,f==='oral'?null:3);
+  for(const k of ['ipp_vigente_verificada','stock_verificado','dosis_activada','aprobado'])a.equal(g[k],false);
+  for(const k of ['dilucion_operativa','velocidad_operativa'])a.equal(g[k],null);
+  const active=g.cums.filter(c=>c.estadocum==='Activo'),samples=active.filter(c=>c.muestramedica==='Si');a.equal(active.length,ac);a.equal(samples.length,sa);act+=ac;sam+=sa;if(f==='oral')oral+=n;else inj+=n;
+  for(const c of g.cums){const id=g.expediente+'-'+c.consecutivocum;a.ok(!seen.has(id));seen.add(id);a.equal(c.viaadministracion,v);a.equal(Number(c.cantidad),g.nominal_clorhidrato_mg_unidad);a.equal(c.unidadmedida,'mg');a.ok(c.roles.length);}
+ }
+ a.equal(gids.size,6);a.deepEqual([inj,oral,act,sam],[11,15,20,2]);a.equal(x.historicos.length,24);a.equal(x.historicos.filter(h=>h.estado==='vencido').length,21);a.equal(x.historicos.filter(h=>h.estado==='negado').length,2);a.equal(x.historicos.filter(h=>h.estado==='cancelado').length,1);a.equal(x.historicos.find(h=>h.expediente==='20047170').estado,'vencido');
+ const c=x.contraste;a.equal(c.solo_documental,true);
+ a.deepEqual(c.aha_paro,{dosis_mg:[300,150],vias:['IV','IO'],primer_tras_descarga:3});a.deepEqual(c.erc_paro,{dosis_mg:[300,150],descargas:[3,5],via:'IV'});
+ a.deepEqual(c.aha_taquicardia_estable,{carga_mg:150,minutos:10,mantenimiento_mg_min:1,primeras_h:6});a.deepEqual(c.erc_taquicardia_con_pulso,{carga_mg:300,minutos_inestable_refractaria:[10,20],minutos_seleccion_estable:[10,60],mantenimiento_mg_24h:900});
+ a.deepEqual(c.cordarone_2019,{version:'CCDS-V21-LRC-21-Diciembre-2018; marzo/septiembre 2019',registro:'2015M-007030-R3',paginas:[63,64,65,66,88,89],paro_mg:[300,150],alternativa_mg_kg:[5,2.5],texto_dextrosa_ml:20,dextrosa_pct:5,min_concentracion_mg_l:600,carga_no_paro_mg_kg:5,carga_no_paro_min:[20,120],mantenimiento_mg_kg_dia:[10,20],max_mantenimiento_mg_dia:1200,no_paro_directa_min:3,repeticion_no_paro_min:15,central_salvo_fv_refractaria:true,io_verificada:false});
+ a.equal(c.alertas.ads.length,16);a.ok(c.alertas.ads.includes('ADS90AC18'));a.deepEqual(c.alertas.kwality,['GN6622','GN6927','GN6841']);a.equal(c.alertas.kwality_expediente,null);
+ a.deepEqual(c.alps,{n:3026,supervivencia_pct:[24.4,23.7,21],dif_pp_amio_placebo:3.2,ic95:[-0.4,7],p:0.08});
+ a.deepEqual(x.hallazgos,Object.keys(guards));a.equal((s.match(/^\| AMI\d\d \|/gm)||[]).length,16);for(const [k,v] of Object.entries(guards))a.ok(s.split('\n').find(l=>l.startsWith('| '+k+' |'))?.includes(v),k);
+ a.ok(s.includes('Ninguna modificación al motor ni aprobación clínica'));
+}
+contract(m,doc);
+let n=0;
+for(const mutate of [x=>x.aprobado=true,x=>x.grupos[1].dosis_activada=true,x=>x.grupos[1].ipp_vigente_verificada=true,x=>x.grupos[1].stock_verificado=true,x=>x.grupos[1].nominal_mg_ml=150,x=>x.grupos[1].dilucion_operativa=20,x=>x.grupos[1].velocidad_operativa=10,x=>x.grupos[2].forma='oral',x=>x.grupos.find(g=>g.expediente==='19992832').via_literal='INTRAVENOSA',x=>x.grupos[0].cums[0].estadocum='Activo',x=>x.historicos.find(h=>h.expediente==='20047170').estado='vigente',x=>x.contraste.aha_paro.dosis_mg[0]=150,x=>x.contraste.erc_paro.descargas[1]=4,x=>x.contraste.aha_taquicardia_estable.minutos=1,x=>x.contraste.erc_taquicardia_con_pulso.carga_mg=150,x=>x.contraste.cordarone_2019.io_verificada=true,x=>x.contraste.cordarone_2019.central_salvo_fv_refractaria=false,x=>x.contraste.cordarone_2019.min_concentracion_mg_l=60,x=>x.contraste.cordarone_2019.dextrosa_pct=0,x=>x.contraste.alertas.kwality_expediente='52271',x=>x.contraste.alps.p=0.008]){const y=structuredClone(m);mutate(y);a.throws(()=>contract(y,doc),a.AssertionError);n++;}
+for(const phrase of Object.values(guards)){const v=doc.replace('| '+Object.keys(guards).find(k=>guards[k]===phrase)+' |','| eliminado |');a.throws(()=>contract(m,v),a.AssertionError);n++;}
+// Arithmetic contrasts only; not preparation instructions.
+a.equal(150/3,50);a.equal(300/150,2);a.equal(300+150,450);a.equal(150/10,15);a.equal(1*60*6,360);a.equal(900/24,37.5);a.equal(600/1000,0.6);a.equal(300/20,15);a.ok(300/(20+6)<15);a.equal(300/(20+6)!==300/20,true);a.equal(5*60,300);a.equal(5*80,400);a.equal(2.5*80,200);a.equal(10*80,800);a.equal(20*80,1600);a.ok(1600>1200);a.equal(24.4-21>3,true);
+console.log('PASS amiodarona: 6 expedientes/26 CUM (11 inyectables; 15 orales), 24 antecedentes, 16 hallazgos, '+n+' mutaciones rechazadas, 17 contrastes aritméticos. Sin validación clínica.');

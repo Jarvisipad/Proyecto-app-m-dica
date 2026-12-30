@@ -1,0 +1,1082 @@
+{
+  "fecha_colombia": "2026-12-30",
+  "padre": "19ade72b4908fec906ab0d8d97ce19b952d2cd5d",
+  "aprobado": false,
+  "fuente": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+  "consulta": {
+    "filas": 36,
+    "expedientes": 6,
+    "cums_unicos": 26,
+    "activos_nominales": 20,
+    "muestras_activas": 2,
+    "historicos_cums": 0
+  },
+  "rutas": [
+    [
+      "Urgencias",
+      "Cardiovascular",
+      "Paro cardiorrespiratorio"
+    ],
+    [
+      "Urgencias",
+      "Cardiovascular",
+      "Taquicardia con pulso"
+    ],
+    [
+      "Urgencias",
+      "Cardiovascular",
+      "Fibrilación auricular"
+    ],
+    [
+      "Urgencias",
+      "Cardiovascular",
+      "Arritmias"
+    ]
+  ],
+  "grupos": [
+    {
+      "expediente": "45892",
+      "registro": "INVIMA 2020M-013975-R3",
+      "titular": "TECNOQUIMICAS S.A.",
+      "producto": "AMIODARONA 200MG TABLETA",
+      "forma": "oral",
+      "nominal_clorhidrato_mg_unidad": 200,
+      "nominal_mg_ml": null,
+      "volumen_ampolla_ml": null,
+      "via_literal": "ORAL",
+      "pagina_registro_146422": 25,
+      "ipp_publica_historica": false,
+      "ipp_vigente_verificada": false,
+      "stock_verificado": false,
+      "dosis_activada": false,
+      "aprobado": false,
+      "dilucion_operativa": null,
+      "velocidad_operativa": null,
+      "cums": [
+        {
+          "consecutivocum": "1",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "cantidadcum": "30",
+          "descripcioncomercial": "CAJA POR 30 TABLETAS EN BLISTER PVC/ALUMINIO POR 10 TABLETAS CADA BLISTER",
+          "viaadministracion": "ORAL",
+          "cantidad": "200",
+          "unidadmedida": "mg",
+          "unidadreferencia": "TABLETA",
+          "formafarmaceutica": "TABLETA",
+          "principioactivo": "AMIODARONA CLORHIDRATO",
+          "fechaactivo": "11/10/2006",
+          "fechainactivo": "08/31/2026",
+          "roles": [
+            [
+              "FABRICANTE",
+              "TECNOQUIMICAS S.A. (PLANTA JAMUNDI)"
+            ]
+          ]
+        },
+        {
+          "consecutivocum": "2",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "cantidadcum": "10",
+          "descripcioncomercial": "CAJA POR 10 TABLETAS EN BLISTER PVC/ALUMINIO POR 10 TABLETAS CADA BLISTER",
+          "viaadministracion": "ORAL",
+          "cantidad": "200",
+          "unidadmedida": "mg",
+          "unidadreferencia": "TABLETA",
+          "formafarmaceutica": "TABLETA",
+          "principioactivo": "AMIODARONA CLORHIDRATO",
+          "fechaactivo": "11/10/2006",
+          "fechainactivo": "03/13/2026",
+          "roles": [
+            [
+              "FABRICANTE",
+              "TECNOQUIMICAS S.A. (PLANTA JAMUNDI)"
+            ]
+          ]
+        },
+        {
+          "consecutivocum": "3",
+          "estadocum": "Inactivo",
+          "muestramedica": "Si",
+          "cantidadcum": "10",
+          "descripcioncomercial": "MUESTRA MEDICA: CAJA POR 10 TABLETAS EN BLISTER PVC/ALUMINIO POR 10 TABLETAS CADA BLISTER",
+          "viaadministracion": "ORAL",
+          "cantidad": "200",
+          "unidadmedida": "mg",
+          "unidadreferencia": "TABLETA",
+          "formafarmaceutica": "TABLETA",
+          "principioactivo": "AMIODARONA CLORHIDRATO",
+          "fechaactivo": "07/12/2012",
+          "fechainactivo": "08/31/2026",
+          "roles": [
+            [
+              "FABRICANTE",
+              "TECNOQUIMICAS S.A. (PLANTA JAMUNDI)"
+            ]
+          ]
+        },
+        {
+          "consecutivocum": "4",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "cantidadcum": "20",
+          "descripcioncomercial": "CAJA POR 20 TABLETAS EN BLISTER PVC/ALUMINIO POR 10 TABLETAS CADA BLISTER.",
+          "viaadministracion": "ORAL",
+          "cantidad": "200",
+          "unidadmedida": "mg",
+          "unidadreferencia": "TABLETA",
+          "formafarmaceutica": "TABLETA",
+          "principioactivo": "AMIODARONA CLORHIDRATO",
+          "fechaactivo": "09/30/2019",
+          "fechainactivo": "03/13/2026",
+          "roles": [
+            [
+              "FABRICANTE",
+              "TECNOQUIMICAS S.A. (PLANTA JAMUNDI)"
+            ]
+          ]
+        },
+        {
+          "consecutivocum": "5",
+          "estadocum": "Inactivo",
+          "muestramedica": "Si",
+          "cantidadcum": "20",
+          "descripcioncomercial": "MUESTRA MÉDICA: CAJA POR 20 TABLETAS EN BLISTER PVC/ALUMINIO POR 10 TABLETAS CADA BLISTER.",
+          "viaadministracion": "ORAL",
+          "cantidad": "200",
+          "unidadmedida": "mg",
+          "unidadreferencia": "TABLETA",
+          "formafarmaceutica": "TABLETA",
+          "principioactivo": "AMIODARONA CLORHIDRATO",
+          "fechaactivo": "09/30/2019",
+          "fechainactivo": "03/13/2026",
+          "roles": [
+            [
+              "FABRICANTE",
+              "TECNOQUIMICAS S.A. (PLANTA JAMUNDI)"
+            ]
+          ]
+        },
+        {
+          "consecutivocum": "6",
+          "estadocum": "Inactivo",
+          "muestramedica": "Si",
+          "cantidadcum": "30",
+          "descripcioncomercial": "MUESTRA MEDICA: CAJA POR 30 TABLETAS EN BLISTER PVC/ALUMINIO POR 10 TABLETAS CADA BLISTER",
+          "viaadministracion": "ORAL",
+          "cantidad": "200",
+          "unidadmedida": "mg",
+          "unidadreferencia": "TABLETA",
+          "formafarmaceutica": "TABLETA",
+          "principioactivo": "AMIODARONA CLORHIDRATO",
+          "fechaactivo": "03/13/2026",
+          "fechainactivo": "08/31/2026",
+          "roles": [
+            [
+              "FABRICANTE",
+              "TECNOQUIMICAS S.A. (PLANTA JAMUNDI)"
+            ]
+          ]
+        },
+        {
+          "consecutivocum": "7",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "30",
+          "descripcioncomercial": "CAJA POR 30 TABLETAS EN BLISTER PVC/ PVDC TRANSPARENTE - ALUMINIO POR 10 TABLETAS CADA BLISTER",
+          "viaadministracion": "ORAL",
+          "cantidad": "200",
+          "unidadmedida": "mg",
+          "unidadreferencia": "TABLETA",
+          "formafarmaceutica": "TABLETA",
+          "principioactivo": "AMIODARONA CLORHIDRATO",
+          "fechaactivo": "08/31/2026",
+          "fechainactivo": null,
+          "roles": [
+            [
+              "FABRICANTE",
+              "TECNOQUIMICAS S.A. (PLANTA JAMUNDI)"
+            ]
+          ]
+        },
+        {
+          "consecutivocum": "8",
+          "estadocum": "Activo",
+          "muestramedica": "Si",
+          "cantidadcum": "10",
+          "descripcioncomercial": "MUESTRA MEDICA: CAJA POR 10 TABLETAS EN BLISTER PVC/ PVDC TRANSPARENTE - ALUMINIO POR 10 TABLETAS CADA BLISTER",
+          "viaadministracion": "ORAL",
+          "cantidad": "200",
+          "unidadmedida": "mg",
+          "unidadreferencia": "TABLETA",
+          "formafarmaceutica": "TABLETA",
+          "principioactivo": "AMIODARONA CLORHIDRATO",
+          "fechaactivo": "08/31/2026",
+          "fechainactivo": null,
+          "roles": [
+            [
+              "FABRICANTE",
+              "TECNOQUIMICAS S.A. (PLANTA JAMUNDI)"
+            ]
+          ]
+        },
+        {
+          "consecutivocum": "9",
+          "estadocum": "Activo",
+          "muestramedica": "Si",
+          "cantidadcum": "30",
+          "descripcioncomercial": "MUESTRA MEDICA: CAJA POR 30 TABLETAS EN BLISTER PVC/ PVDC TRANSPARENTE - ALUMINIO POR 10 TABLETAS CADA BLISTER",
+          "viaadministracion": "ORAL",
+          "cantidad": "200",
+          "unidadmedida": "mg",
+          "unidadreferencia": "TABLETA",
+          "formafarmaceutica": "TABLETA",
+          "principioactivo": "AMIODARONA CLORHIDRATO",
+          "fechaactivo": "08/31/2026",
+          "fechainactivo": null,
+          "roles": [
+            [
+              "FABRICANTE",
+              "TECNOQUIMICAS S.A. (PLANTA JAMUNDI)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "expediente": "52270",
+      "registro": "INVIMA 2020M-007029-R4",
+      "titular": "SANOFI-AVENTIS DE COLOMBIA S.A.",
+      "producto": "CORDARONE® 200 MG TABLETA",
+      "forma": "oral",
+      "nominal_clorhidrato_mg_unidad": 200,
+      "nominal_mg_ml": null,
+      "volumen_ampolla_ml": null,
+      "via_literal": "ORAL",
+      "pagina_registro_146422": 30,
+      "ipp_publica_historica": false,
+      "ipp_vigente_verificada": false,
+      "stock_verificado": false,
+      "dosis_activada": false,
+      "aprobado": false,
+      "dilucion_operativa": null,
+      "velocidad_operativa": null,
+      "cums": [
+        {
+          "consecutivocum": "1",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "10",
+          "descripcioncomercial": "CAJA POR 10 TABLETAS EN BLISTER PVC/ALUMINIO",
+          "viaadministracion": "ORAL",
+          "cantidad": "200",
+          "unidadmedida": "mg",
+          "unidadreferencia": "POR TABLETA",
+          "formafarmaceutica": "TABLETA",
+          "principioactivo": "AMIODARONA CLORHIDRATO",
+          "fechaactivo": "11/10/2006",
+          "fechainactivo": null,
+          "roles": [
+            [
+              "FABRICANTE",
+              "SANOFI AVENTIS S.A. - RIELLS"
+            ],
+            [
+              "IMPORTADOR",
+              "SANOFI-AVENTIS DE COLOMBIA S.A."
+            ]
+          ]
+        },
+        {
+          "consecutivocum": "2",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "20",
+          "descripcioncomercial": "CAJA POR 30 TABLETAS EN BLISTER PVC/ALUMINIO",
+          "viaadministracion": "ORAL",
+          "cantidad": "200",
+          "unidadmedida": "mg",
+          "unidadreferencia": "POR TABLETA",
+          "formafarmaceutica": "TABLETA",
+          "principioactivo": "AMIODARONA CLORHIDRATO",
+          "fechaactivo": "07/21/2009",
+          "fechainactivo": null,
+          "roles": [
+            [
+              "FABRICANTE",
+              "SANOFI AVENTIS S.A. - RIELLS"
+            ],
+            [
+              "IMPORTADOR",
+              "SANOFI-AVENTIS DE COLOMBIA S.A."
+            ]
+          ]
+        },
+        {
+          "consecutivocum": "3",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "30",
+          "descripcioncomercial": "CAJA POR 60 TABLETAS EN BLISTER PVC/ALUMINIO",
+          "viaadministracion": "ORAL",
+          "cantidad": "200",
+          "unidadmedida": "mg",
+          "unidadreferencia": "POR TABLETA",
+          "formafarmaceutica": "TABLETA",
+          "principioactivo": "AMIODARONA CLORHIDRATO",
+          "fechaactivo": "07/21/2009",
+          "fechainactivo": null,
+          "roles": [
+            [
+              "FABRICANTE",
+              "SANOFI AVENTIS S.A. - RIELLS"
+            ],
+            [
+              "IMPORTADOR",
+              "SANOFI-AVENTIS DE COLOMBIA S.A."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "expediente": "52271",
+      "registro": "INVIMA 2015 M-007030-R3",
+      "titular": "SANOFI-AVENTIS DE COLOMBIA S.A.",
+      "producto": "CORDARONE INYECTABLE",
+      "forma": "inyectable",
+      "nominal_clorhidrato_mg_unidad": 150,
+      "nominal_mg_ml": 50,
+      "volumen_ampolla_ml": 3,
+      "via_literal": "INTRAVENOSA",
+      "pagina_registro_146422": 30,
+      "ipp_publica_historica": true,
+      "ipp_vigente_verificada": false,
+      "stock_verificado": false,
+      "dosis_activada": false,
+      "aprobado": false,
+      "dilucion_operativa": null,
+      "velocidad_operativa": null,
+      "cums": [
+        {
+          "consecutivocum": "1",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "6",
+          "descripcioncomercial": "CAJA POR 6 AMPOLLAS DE 3ML EN VIDRIO INCOLORO TIPO I",
+          "viaadministracion": "INTRAVENOSA",
+          "cantidad": "150",
+          "unidadmedida": "mg",
+          "unidadreferencia": "AMPOLLA",
+          "formafarmaceutica": "SOLUCION INYECTABLE",
+          "principioactivo": "AMIODARONA CLORHIDRATO",
+          "fechaactivo": "11/10/2006",
+          "fechainactivo": null,
+          "roles": [
+            [
+              "FABRICANTE",
+              "SANOFI S.R.L."
+            ],
+            [
+              "FABRICANTE",
+              "SANOFI WINTHROP INDUSTRIE"
+            ],
+            [
+              "IMPORTADOR",
+              "SANOFI-AVENTIS DE COLOMBIA S.A."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "expediente": "19992832",
+      "registro": "INVIMA 2008M-0008550",
+      "titular": "ADS PHARMA S.A.S.",
+      "producto": "AMIODARONA CLORHIDRATO150 MG/3ML",
+      "forma": "inyectable",
+      "nominal_clorhidrato_mg_unidad": 150,
+      "nominal_mg_ml": 50,
+      "volumen_ampolla_ml": 3,
+      "via_literal": "PARENTERAL",
+      "pagina_registro_146422": 140,
+      "ipp_publica_historica": false,
+      "ipp_vigente_verificada": false,
+      "stock_verificado": false,
+      "dosis_activada": false,
+      "aprobado": false,
+      "dilucion_operativa": null,
+      "velocidad_operativa": null,
+      "cums": [
+        {
+          "consecutivocum": "1",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "15",
+          "descripcioncomercial": "CAJA POR 5 AMPOLLAS BLANCO DE VIDRIO TIPO I POR 3 ML.",
+          "viaadministracion": "PARENTERAL",
+          "cantidad": "150",
+          "unidadmedida": "mg",
+          "unidadreferencia": "3 ML DE SOLUCION INYECTABLE",
+          "formafarmaceutica": "SOLUCION INYECTABLE",
+          "principioactivo": "AMIODARONA CLORHIDRATO",
+          "fechaactivo": "07/18/2008",
+          "fechainactivo": "01/01/3000",
+          "roles": [
+            [
+              "FABRICANTE",
+              "ADS PHARMA S.A.S."
+            ],
+            [
+              "FABRICANTE",
+              "VIDRIO TÉCNICO DE COLOMBIA S.A. VITECO S.A."
+            ]
+          ]
+        },
+        {
+          "consecutivocum": "2",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "30",
+          "descripcioncomercial": "CAJA POR 10 AMPOLLAS BLANCO DE VIDRIO TIPO I POR 3 ML.",
+          "viaadministracion": "PARENTERAL",
+          "cantidad": "150",
+          "unidadmedida": "mg",
+          "unidadreferencia": "3 ML DE SOLUCION INYECTABLE",
+          "formafarmaceutica": "SOLUCION INYECTABLE",
+          "principioactivo": "AMIODARONA CLORHIDRATO",
+          "fechaactivo": "07/18/2008",
+          "fechainactivo": "01/01/3000",
+          "roles": [
+            [
+              "FABRICANTE",
+              "ADS PHARMA S.A.S."
+            ],
+            [
+              "FABRICANTE",
+              "VIDRIO TÉCNICO DE COLOMBIA S.A. VITECO S.A."
+            ]
+          ]
+        },
+        {
+          "consecutivocum": "3",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "75",
+          "descripcioncomercial": "CAJA POR 25 AMPOLLAS BLANCO DE VIDRIO TIPO I POR 3 ML.",
+          "viaadministracion": "PARENTERAL",
+          "cantidad": "150",
+          "unidadmedida": "mg",
+          "unidadreferencia": "3 ML DE SOLUCION INYECTABLE",
+          "formafarmaceutica": "SOLUCION INYECTABLE",
+          "principioactivo": "AMIODARONA CLORHIDRATO",
+          "fechaactivo": "07/18/2008",
+          "fechainactivo": "01/01/3000",
+          "roles": [
+            [
+              "FABRICANTE",
+              "ADS PHARMA S.A.S."
+            ],
+            [
+              "FABRICANTE",
+              "VIDRIO TÉCNICO DE COLOMBIA S.A. VITECO S.A."
+            ]
+          ]
+        },
+        {
+          "consecutivocum": "4",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "150",
+          "descripcioncomercial": "CAJA POR 50 AMPOLLAS BLANCO DE VIDRIO TIPO I POR 3 ML.",
+          "viaadministracion": "PARENTERAL",
+          "cantidad": "150",
+          "unidadmedida": "mg",
+          "unidadreferencia": "3 ML DE SOLUCION INYECTABLE",
+          "formafarmaceutica": "SOLUCION INYECTABLE",
+          "principioactivo": "AMIODARONA CLORHIDRATO",
+          "fechaactivo": "07/18/2008",
+          "fechainactivo": "01/01/3000",
+          "roles": [
+            [
+              "FABRICANTE",
+              "ADS PHARMA S.A.S."
+            ],
+            [
+              "FABRICANTE",
+              "VIDRIO TÉCNICO DE COLOMBIA S.A. VITECO S.A."
+            ]
+          ]
+        },
+        {
+          "consecutivocum": "5",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "300",
+          "descripcioncomercial": "CAJA POR 100 AMPOLLAS BLANCO DE VIDRIO TIPO I POR 3 ML.",
+          "viaadministracion": "PARENTERAL",
+          "cantidad": "150",
+          "unidadmedida": "mg",
+          "unidadreferencia": "3 ML DE SOLUCION INYECTABLE",
+          "formafarmaceutica": "SOLUCION INYECTABLE",
+          "principioactivo": "AMIODARONA CLORHIDRATO",
+          "fechaactivo": "07/18/2008",
+          "fechainactivo": "01/01/3000",
+          "roles": [
+            [
+              "FABRICANTE",
+              "ADS PHARMA S.A.S."
+            ],
+            [
+              "FABRICANTE",
+              "VIDRIO TÉCNICO DE COLOMBIA S.A. VITECO S.A."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "expediente": "20043928",
+      "registro": "INVIMA 2012M-0013364",
+      "titular": "LABORATORIOS LA SANTÉ S.A.",
+      "producto": "AMIODARONA 200MG TABLETAS",
+      "forma": "oral",
+      "nominal_clorhidrato_mg_unidad": 200,
+      "nominal_mg_ml": null,
+      "volumen_ampolla_ml": null,
+      "via_literal": "ORAL",
+      "pagina_registro_146422": 201,
+      "ipp_publica_historica": false,
+      "ipp_vigente_verificada": false,
+      "stock_verificado": false,
+      "dosis_activada": false,
+      "aprobado": false,
+      "dilucion_operativa": null,
+      "velocidad_operativa": null,
+      "cums": [
+        {
+          "consecutivocum": "1",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "10",
+          "descripcioncomercial": "CAJA POR 10 TABLETAS EN BLISTER PVC /PVDCTRANSPARENTE/ALUMINIO",
+          "viaadministracion": "ORAL",
+          "cantidad": "200",
+          "unidadmedida": "mg",
+          "unidadreferencia": "TABLETA",
+          "formafarmaceutica": "TABLETA",
+          "principioactivo": "AMIODARONA CLORHIDRATO",
+          "fechaactivo": "05/16/2012",
+          "fechainactivo": "07/31/2017",
+          "roles": [
+            [
+              "FABRICANTE",
+              "LABORATORIOS LA SANTÉ S.A."
+            ]
+          ]
+        },
+        {
+          "consecutivocum": "2",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "20",
+          "descripcioncomercial": "CAJA PORSIN DATO20 TABLETAS EN BLISTER PVC /PVDCTRANSPARENTE/ALUMINIO",
+          "viaadministracion": "ORAL",
+          "cantidad": "200",
+          "unidadmedida": "mg",
+          "unidadreferencia": "TABLETA",
+          "formafarmaceutica": "TABLETA",
+          "principioactivo": "AMIODARONA CLORHIDRATO",
+          "fechaactivo": "05/16/2012",
+          "fechainactivo": "07/31/2017",
+          "roles": [
+            [
+              "FABRICANTE",
+              "LABORATORIOS LA SANTÉ S.A."
+            ]
+          ]
+        },
+        {
+          "consecutivocum": "3",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "30",
+          "descripcioncomercial": "CAJA POR 30 TABLETAS EN BLISTER PVC/PVDCSIN DATOTRANSPARENTE/ALUMINIO",
+          "viaadministracion": "ORAL",
+          "cantidad": "200",
+          "unidadmedida": "mg",
+          "unidadreferencia": "TABLETA",
+          "formafarmaceutica": "TABLETA",
+          "principioactivo": "AMIODARONA CLORHIDRATO",
+          "fechaactivo": "05/16/2012",
+          "fechainactivo": "07/31/2017",
+          "roles": [
+            [
+              "FABRICANTE",
+              "LABORATORIOS LA SANTÉ S.A."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "expediente": "20220132",
+      "registro": "INVIMA 2023M-0020942",
+      "titular": "LABORATORIOS RYAN DE COLOMBIA S.A.S",
+      "producto": "AMIODARONA CLORHIDRATO SOLUCIÓN INYECTABLE 150 MG / 3 ML",
+      "forma": "inyectable",
+      "nominal_clorhidrato_mg_unidad": 150,
+      "nominal_mg_ml": 50,
+      "volumen_ampolla_ml": 3,
+      "via_literal": "INTRAVENOSA",
+      "pagina_registro_146422": 393,
+      "ipp_publica_historica": false,
+      "ipp_vigente_verificada": false,
+      "stock_verificado": false,
+      "dosis_activada": false,
+      "aprobado": false,
+      "dilucion_operativa": null,
+      "velocidad_operativa": null,
+      "cums": [
+        {
+          "consecutivocum": "1",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "25",
+          "descripcioncomercial": "1A1014821000100 AMIODARONA 50.0000 MG OTRAS SOLUCIONES INTRAVENOSA (RYAN) AMPOLLA 3.0000ML / CAJA X 25. CAJA PLEGADIZA CON 25 AMPOLLAS DE VIDRIO INCOLORO TIPO I POR 3 ML CADA UNA + INSERTO.",
+          "viaadministracion": "INTRAVENOSA",
+          "cantidad": "150",
+          "unidadmedida": "mg",
+          "unidadreferencia": "CADA AMPOLLA POR 3 ML CONTIENE",
+          "formafarmaceutica": "SOLUCION INYECTABLE",
+          "principioactivo": "AMIODARONA CLORHIDRATO",
+          "fechaactivo": "12/14/2022",
+          "fechainactivo": null,
+          "roles": [
+            [
+              "FABRICANTE",
+              "LABORATORIOS RYAN DE COLOMBIA S.A.S."
+            ]
+          ]
+        },
+        {
+          "consecutivocum": "2",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "100",
+          "descripcioncomercial": "1A1014821000101 AMIODARONA 50.0000 MG OTRAS SOLUCIONES INTRAVENOSA (RYAN) AMPOLLA 3.0000ML / CAJA X 100. CAJA PLEGADIZA CON 100 AMPOLLAS DE VIDRIO INCOLORO TIPO I POR 3 ML CADA UNA + INSERTO",
+          "viaadministracion": "INTRAVENOSA",
+          "cantidad": "150",
+          "unidadmedida": "mg",
+          "unidadreferencia": "CADA AMPOLLA POR 3 ML CONTIENE",
+          "formafarmaceutica": "SOLUCION INYECTABLE",
+          "principioactivo": "AMIODARONA CLORHIDRATO",
+          "fechaactivo": "02/15/2023",
+          "fechainactivo": null,
+          "roles": [
+            [
+              "FABRICANTE",
+              "LABORATORIOS RYAN DE COLOMBIA S.A.S."
+            ]
+          ]
+        },
+        {
+          "consecutivocum": "3",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "50",
+          "descripcioncomercial": "1A1014821000102 AMIODARONA 50.0000 MG OTRAS SOLUCIONES INTRAVENOSA (RYAN) AMPOLLA 3.0000ML / CAJA X 50. CAJA PLEGADIZA CON 50 AMPOLLAS DE VIDRIO INCOLORO TIPO I POR 3 ML CADA UNA + INSERTO.",
+          "viaadministracion": "INTRAVENOSA",
+          "cantidad": "150",
+          "unidadmedida": "mg",
+          "unidadreferencia": "CADA AMPOLLA POR 3 ML CONTIENE",
+          "formafarmaceutica": "SOLUCION INYECTABLE",
+          "principioactivo": "AMIODARONA CLORHIDRATO",
+          "fechaactivo": "02/15/2023",
+          "fechainactivo": null,
+          "roles": [
+            [
+              "FABRICANTE",
+              "LABORATORIOS RYAN DE COLOMBIA S.A.S."
+            ]
+          ]
+        },
+        {
+          "consecutivocum": "4",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "5",
+          "descripcioncomercial": "1A1014821000103 AMIODARONA 50.0000 MG OTRAS SOLUCIONES INTRAVENOSA (RYAN) AMPOLLA 3.0000ML / CAJA X 5. CAJA PLEGADIZA CON 5 AMPOLLAS DE VIDRIO INCOLORO TIPO I POR 3 ML CADA UNA + INSERTO",
+          "viaadministracion": "INTRAVENOSA",
+          "cantidad": "150",
+          "unidadmedida": "mg",
+          "unidadreferencia": "CADA AMPOLLA POR 3 ML CONTIENE",
+          "formafarmaceutica": "SOLUCION INYECTABLE",
+          "principioactivo": "AMIODARONA CLORHIDRATO",
+          "fechaactivo": "02/15/2023",
+          "fechainactivo": null,
+          "roles": [
+            [
+              "FABRICANTE",
+              "LABORATORIOS RYAN DE COLOMBIA S.A.S."
+            ]
+          ]
+        },
+        {
+          "consecutivocum": "5",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "10",
+          "descripcioncomercial": "1A1014821000104 AMIODARONA 50.0000 MG OTRAS SOLUCIONES INTRAVENOSA (RYAN) AMPOLLA 3.0000ML / CAJA X 10. CAJA PLEGADIZA CON 10 AMPOLLAS DE VIDRIO INCOLORO TIPO I POR 3 ML CADA UNA + INSERTO.",
+          "viaadministracion": "INTRAVENOSA",
+          "cantidad": "150",
+          "unidadmedida": "mg",
+          "unidadreferencia": "CADA AMPOLLA POR 3 ML CONTIENE",
+          "formafarmaceutica": "SOLUCION INYECTABLE",
+          "principioactivo": "AMIODARONA CLORHIDRATO",
+          "fechaactivo": "02/15/2023",
+          "fechainactivo": null,
+          "roles": [
+            [
+              "FABRICANTE",
+              "LABORATORIOS RYAN DE COLOMBIA S.A.S."
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "historicos": [
+    {
+      "documento": 146416,
+      "pagina": 25,
+      "consecutivo": "605",
+      "expediente": "19935330",
+      "literal": "605         19935330                                            AMIODARONA CLORHIDRATO          INVIMA 2003M-0002323         Cancelado     FABRICAR Y VENDER",
+      "estado": "cancelado"
+    },
+    {
+      "documento": 146418,
+      "pagina": 14,
+      "consecutivo": "239",
+      "expediente": "19929035",
+      "literal": "239      19929035                                                  AMIODARONA CLORHIDRATO                   Negado       FABRICAR Y VENDER              PENTACOOP S.A.",
+      "estado": "negado"
+    },
+    {
+      "documento": 146418,
+      "pagina": 24,
+      "consecutivo": "412",
+      "expediente": "19943177",
+      "literal": "412      19943177                                                AMIODARONA CLORHIDRATO                 Negado       FABRICAR Y VENDER",
+      "estado": "negado"
+    },
+    {
+      "documento": 146421,
+      "pagina": 262,
+      "consecutivo": "5229",
+      "expediente": "45893",
+      "literal": "5229       45893              AMIODARONA                     AMIODARONA CLORHIDRATO               INVIMA M-004328          Vencido        2006-02-28   FABRICAR Y VENDER          TECNOQUIMICAS S.A.",
+      "estado": "vencido"
+    },
+    {
+      "documento": 146421,
+      "pagina": 266,
+      "consecutivo": "5304",
+      "expediente": "46053",
+      "literal": "5304       46053         ONTAR 200 MG TABLETAS             AMIODARONA CLORHIDRATO                     M-014111               Vencido        2003-04-20   FABRICAR Y VENDER",
+      "estado": "vencido"
+    },
+    {
+      "documento": 146421,
+      "pagina": 266,
+      "consecutivo": "5305",
+      "expediente": "46054",
+      "literal": "5305       46054       ONTAR 150 MG INYECTABLE.            AMIODARONA CLORHIDRATO                     M-014103               Vencido        2003-04-20   FABRICAR Y VENDER",
+      "estado": "vencido"
+    },
+    {
+      "documento": 146421,
+      "pagina": 271,
+      "consecutivo": "5412",
+      "expediente": "46318",
+      "literal": "5412       46318       CORABET 150 MG INYECTABLE             AMIODARONA CLORHIDRATO                    M-013977                Vencido        2003-03-18   FABRICAR Y VENDER",
+      "estado": "vencido"
+    },
+    {
+      "documento": 146421,
+      "pagina": 271,
+      "consecutivo": "5413",
+      "expediente": "46319",
+      "literal": "5413       46319        CORABET 200 MG TABLETAS              AMIODARONA CLORHIDRATO                    M-014132                Vencido        2003-04-30   FABRICAR Y VENDER",
+      "estado": "vencido"
+    },
+    {
+      "documento": 146421,
+      "pagina": 312,
+      "consecutivo": "6236",
+      "expediente": "49234",
+      "literal": "6236       49234         AMIODARONA TABLETAS                CLORHIDRATO DE AMIODARONA              INVIMA M-003497             Vencido        2005-11-28   IMPORTAR Y VENDER        LABORATORIOS ERON S.A.",
+      "estado": "vencido"
+    },
+    {
+      "documento": 146421,
+      "pagina": 316,
+      "consecutivo": "6305",
+      "expediente": "49324",
+      "literal": "6305       49324       AMIODARONA 200 TABLETAS              CLORHIDRATO DE AMIODARONA                   M-014457              Vencido        2005-01-11   IMPORTAR Y VENDER     EXPORTADORA DE PRODUCTOS",
+      "estado": "vencido"
+    },
+    {
+      "documento": 146421,
+      "pagina": 387,
+      "consecutivo": "7735",
+      "expediente": "53354",
+      "literal": "7735       53354         BLOCARIT COMPRIMIDOS                 AMIODARONA CLORHIDRATO                 INVIMA M-001427             Vencido        2005-06-05   FABRICAR Y VENDER        FARMA DE COLOMBIA S.A.S",
+      "estado": "vencido"
+    },
+    {
+      "documento": 146421,
+      "pagina": 501,
+      "consecutivo": "10009",
+      "expediente": "60022",
+      "literal": "10009      60022       AMIODARONA 200 MG TABLETAS             AMIODARONA CLORHIDRATO                INVIMA M-003989             Vencido        2006-02-02   IMPORTAR Y VENDER",
+      "estado": "vencido"
+    },
+    {
+      "documento": 146421,
+      "pagina": 512,
+      "consecutivo": "10219",
+      "expediente": "200356",
+      "literal": "10219     200356        DARONAL TABLETAS 200 MG                AMIODARONA CLORHIDRATO              INVIMA 2006M-004943-R1          Vencido        2016-08-11   FABRICAR Y VENDER      LABORATORIOS HEIMDALL S.A.",
+      "estado": "vencido"
+    },
+    {
+      "documento": 146421,
+      "pagina": 522,
+      "consecutivo": "10426",
+      "expediente": "202350",
+      "literal": "10426     202350         AMIODARONA 150 MG/ 3 ML               AMIODARONA CLORHIDRATO                INVIMA M-005125            Vencido        2006-06-26   IMPORTAR Y VENDER",
+      "estado": "vencido"
+    },
+    {
+      "documento": 146421,
+      "pagina": 567,
+      "consecutivo": "11331",
+      "expediente": "215275",
+      "literal": "11331     215275                                                AMIODARONA CLORHIDRATO                INVIMA M- 010085        Vencido        2008-02-03   IMPORTAR Y VENDER       LABORATORIO CHILE S.A",
+      "estado": "vencido"
+    },
+    {
+      "documento": 146421,
+      "pagina": 660,
+      "consecutivo": "13187",
+      "expediente": "19900904",
+      "literal": "13187     19900904                                             AMIODARONA CLORHIDRATO                INVIMA M-012720        Vencido        2009-04-26       IMPORTAR Y VENDER          LABORATORIOS SANDERSON S.A.",
+      "estado": "vencido"
+    },
+    {
+      "documento": 146421,
+      "pagina": 671,
+      "consecutivo": "13401",
+      "expediente": "19903280",
+      "literal": "13401     19903280   AMIODARONA HCL 200 MG TABLETAS                      AMIODARONA                        INVIMA M-13803              Vencido        2009-11-09   IMPORTAR Y VENDER       BOEHRINGER INGELHEIM S. A.",
+      "estado": "vencido"
+    },
+    {
+      "documento": 146421,
+      "pagina": 692,
+      "consecutivo": "13830",
+      "expediente": "19907311",
+      "literal": "13830     19907311        BLOCARIT INYECTABLE               AMIODARONA CLORHIDRATO                  INVIMA M-014471             Vencido        2010-06-16   IMPORTAR Y VENDER        FARMA DE COLOMBIA S.A.S.",
+      "estado": "vencido"
+    },
+    {
+      "documento": 146421,
+      "pagina": 747,
+      "consecutivo": "14927",
+      "expediente": "19927021",
+      "literal": "14927     19927021    AMIODARONA 200 MG TABLETAS              AMIODARONA CLORHIDRATO               INVIMA 2002M-0001072          Vencido        2012-02-28   FABRICAR Y VENDER      LABORATORIOS LA SANTÉ S.A.",
+      "estado": "vencido"
+    },
+    {
+      "documento": 146421,
+      "pagina": 769,
+      "consecutivo": "15371",
+      "expediente": "19931611",
+      "literal": "15371     19931611    AMIODARONA 200 MG TABLETAS           AMIODARONA CLORHIDRATO              INVIMA 2002M-0002107          Vencido        2013-01-30   IMPORTAR, ENVASAR Y VENDER              MERCK S.A.",
+      "estado": "vencido"
+    },
+    {
+      "documento": 146421,
+      "pagina": 978,
+      "consecutivo": "19545",
+      "expediente": "20013691",
+      "literal": "19545     20013691                                             AMIODARONA CLORHIDRATO               INVIMA 2010M-0011670          Vencido        2015-12-20   FABRICAR Y VENDER              GENFAR S.A.",
+      "estado": "vencido"
+    },
+    {
+      "documento": 146421,
+      "pagina": 1010,
+      "consecutivo": "20190",
+      "expediente": "20025925",
+      "literal": "20190     20025925                                            AMIODARONA CLORHIDRATO             INVIMA 2011M-0012607          Vencido        2016-12-01      FABRICAR Y VENDER                  CARLON S.A.",
+      "estado": "vencido"
+    },
+    {
+      "documento": 146421,
+      "pagina": 1042,
+      "consecutivo": "20834",
+      "expediente": "20047170",
+      "literal": "20834     20047170                                           AMIODARONA CLORHIDRATO               INVIMA 2012M-0013633          Vencido        2017-10-03    FABRICAR Y VENDER",
+      "estado": "vencido"
+    },
+    {
+      "documento": 146421,
+      "pagina": 1043,
+      "consecutivo": "20844",
+      "expediente": "20047527",
+      "literal": "20844     20047527     AMIODARONA 200 MG TABLETAS             AMIODARONA CLORHIDRATO              INVIMA 2012M-0013477        Vencido        2017-08-15   FABRICAR Y VENDER      LABORATORIOS LA SANTÉ S.A.",
+      "estado": "vencido"
+    }
+  ],
+  "contraste": {
+    "solo_documental": true,
+    "aha_paro": {
+      "dosis_mg": [
+        300,
+        150
+      ],
+      "vias": [
+        "IV",
+        "IO"
+      ],
+      "primer_tras_descarga": 3
+    },
+    "erc_paro": {
+      "dosis_mg": [
+        300,
+        150
+      ],
+      "descargas": [
+        3,
+        5
+      ],
+      "via": "IV"
+    },
+    "aha_taquicardia_estable": {
+      "carga_mg": 150,
+      "minutos": 10,
+      "mantenimiento_mg_min": 1,
+      "primeras_h": 6
+    },
+    "erc_taquicardia_con_pulso": {
+      "carga_mg": 300,
+      "minutos_inestable_refractaria": [
+        10,
+        20
+      ],
+      "minutos_seleccion_estable": [
+        10,
+        60
+      ],
+      "mantenimiento_mg_24h": 900
+    },
+    "cordarone_2019": {
+      "version": "CCDS-V21-LRC-21-Diciembre-2018; marzo/septiembre 2019",
+      "registro": "2015M-007030-R3",
+      "paginas": [
+        63,
+        64,
+        65,
+        66,
+        88,
+        89
+      ],
+      "paro_mg": [
+        300,
+        150
+      ],
+      "alternativa_mg_kg": [
+        5,
+        2.5
+      ],
+      "texto_dextrosa_ml": 20,
+      "dextrosa_pct": 5,
+      "min_concentracion_mg_l": 600,
+      "carga_no_paro_mg_kg": 5,
+      "carga_no_paro_min": [
+        20,
+        120
+      ],
+      "mantenimiento_mg_kg_dia": [
+        10,
+        20
+      ],
+      "max_mantenimiento_mg_dia": 1200,
+      "no_paro_directa_min": 3,
+      "repeticion_no_paro_min": 15,
+      "central_salvo_fv_refractaria": true,
+      "io_verificada": false
+    },
+    "alertas": {
+      "ads": [
+        "ADS90AC18",
+        "ADS110AC19",
+        "ADS111AC19",
+        "ADS112AC20",
+        "ADS113AC20",
+        "ADS114AC19",
+        "ADS115AC19",
+        "ADS116AC20",
+        "ADS117AC20",
+        "ADS118AC20",
+        "ADS1191AC20",
+        "ADS120AC20",
+        "ADS1222AC20",
+        "ADS123AC20",
+        "ADS124AC20",
+        "ADS125AC20"
+      ],
+      "kwality": [
+        "GN6622",
+        "GN6927",
+        "GN6841"
+      ],
+      "kwality_expediente": null
+    },
+    "alps": {
+      "n": 3026,
+      "supervivencia_pct": [
+        24.4,
+        23.7,
+        21.0
+      ],
+      "dif_pp_amio_placebo": 3.2,
+      "ic95": [
+        -0.4,
+        7.0
+      ],
+      "p": 0.08
+    }
+  },
+  "hallazgos": [
+    "AMI01",
+    "AMI02",
+    "AMI03",
+    "AMI04",
+    "AMI05",
+    "AMI06",
+    "AMI07",
+    "AMI08",
+    "AMI09",
+    "AMI10",
+    "AMI11",
+    "AMI12",
+    "AMI13",
+    "AMI14",
+    "AMI15",
+    "AMI16"
+  ]
+}
