@@ -1,0 +1,486 @@
+{
+  "fecha": "2026-12-30",
+  "padre": "c3e912a87f3c6315852b1aa121b20deefae86a64",
+  "ruta": [
+    "Urgencias",
+    "Pediatría",
+    "Fiebre en niños"
+  ],
+  "rama": "MN16/MN19/MN20/MNI14",
+  "estado": "Pendiente de validación clínica por Emiro",
+  "aprobado": false,
+  "consulta": {
+    "filas": 617,
+    "expedientes": 64,
+    "cums_unicos": 539,
+    "vias": {
+      "TÓPICA OCULAR": 4,
+      "ORAL": 455,
+      "VAGINAL": 3,
+      "TOPICA (EXTERNA)": 66,
+      "INTRAVENOSA": 11
+    },
+    "excluidos": 520,
+    "consulta_historicos_cums": 0
+  },
+  "grupos": [
+    {
+      "expediente": "19945134",
+      "registro": "INVIMA 2022M-0003840-R2",
+      "producto": "ACICLOVIR250 MG POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "titular": "VITALIS S.A.C.I.",
+      "via": "IV",
+      "nominal_base_mg_vial": 250,
+      "nominal_oral_mg_ml": null,
+      "sal_mg_vial": 274.41,
+      "registro_noviembre": {
+        "documento": 146422,
+        "pagina": 85,
+        "consecutivo": 1774
+      },
+      "cums": [
+        {
+          "consecutivocum": "1",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "descripcioncomercial": "CAJA PLEGADIZA POR 1 VIAL DE VIDRIO TIPO I COLOR AMBAR. TAPON GRIS DE BROMOBUTILO Y AGRAFE DE ALUMINIO TIPO CEBRA.",
+          "principioactivo": "ACICLOVIR SODICO 274.41 MG EQUIVALENTE A ACLICLOVIR BASE:",
+          "cantidad": "250",
+          "unidadmedida": "mg",
+          "unidadreferencia": "FRASCO VIAL",
+          "formafarmaceutica": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+          "viaadministracion": "INTRAVENOSA"
+        },
+        {
+          "consecutivocum": "2",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "descripcioncomercial": "CAJA PLEGADIZA EN CARTULINA POR 2 VIALES DE VIDRIO TIPO I COLOR AMBAR.",
+          "principioactivo": "ACICLOVIR SODICO 274.41 MG EQUIVALENTE A ACLICLOVIR BASE:",
+          "cantidad": "250",
+          "unidadmedida": "mg",
+          "unidadreferencia": "FRASCO VIAL",
+          "formafarmaceutica": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+          "viaadministracion": "INTRAVENOSA"
+        },
+        {
+          "consecutivocum": "3",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "descripcioncomercial": "CAJA PLEGADIZA EN CARTULINA POR 3 VIALES DE VIDRIO TIPO I COLOR AMBAR.",
+          "principioactivo": "ACICLOVIR SODICO 274.41 MG EQUIVALENTE A ACLICLOVIR BASE:",
+          "cantidad": "250",
+          "unidadmedida": "mg",
+          "unidadreferencia": "FRASCO VIAL",
+          "formafarmaceutica": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+          "viaadministracion": "INTRAVENOSA"
+        },
+        {
+          "consecutivocum": "4",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "descripcioncomercial": "CAJA PLEGADIZA EN CARTULINA POR 5 VIALES DE VIDRIO TIPO I COLOR AMBAR.",
+          "principioactivo": "ACICLOVIR SODICO 274.41 MG EQUIVALENTE A ACLICLOVIR BASE:",
+          "cantidad": "250",
+          "unidadmedida": "mg",
+          "unidadreferencia": "FRASCO VIAL",
+          "formafarmaceutica": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+          "viaadministracion": "INTRAVENOSA"
+        },
+        {
+          "consecutivocum": "5",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "descripcioncomercial": "CAJA PLEGADIZA POR 10 VIALES DE VIDRIO TIPO I COLOR AMBAR. TAPON GRIS DE BROMOBUTILO Y AGRAFE DE ALUMINIO TIPO CEBRA.",
+          "principioactivo": "ACICLOVIR SODICO 274.41 MG EQUIVALENTE A ACLICLOVIR BASE:",
+          "cantidad": "250",
+          "unidadmedida": "mg",
+          "unidadreferencia": "FRASCO VIAL",
+          "formafarmaceutica": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+          "viaadministracion": "INTRAVENOSA"
+        },
+        {
+          "consecutivocum": "6",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "descripcioncomercial": "CAJA PLEGADIZA EN CARTULINA POR 20 VIALES DE VIDRIO TIPO I COLOR AMBAR.",
+          "principioactivo": "ACICLOVIR SODICO 274.41 MG EQUIVALENTE A ACLICLOVIR BASE:",
+          "cantidad": "250",
+          "unidadmedida": "mg",
+          "unidadreferencia": "FRASCO VIAL",
+          "formafarmaceutica": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+          "viaadministracion": "INTRAVENOSA"
+        },
+        {
+          "consecutivocum": "7",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "descripcioncomercial": "CAJA PLEGADIZA EN CARTULINA POR 25 VIALES DE VIDRIO TIPO I COLOR AMBAR.",
+          "principioactivo": "ACICLOVIR SODICO 274.41 MG EQUIVALENTE A ACLICLOVIR BASE:",
+          "cantidad": "250",
+          "unidadmedida": "mg",
+          "unidadreferencia": "FRASCO VIAL",
+          "formafarmaceutica": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+          "viaadministracion": "INTRAVENOSA"
+        },
+        {
+          "consecutivocum": "8",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "descripcioncomercial": "CAJA PLEGADIZA POR 50 VIALES DE VIDRIO TIPO I COLOR AMBAR. TAPON GRIS DE BROMOBUTILO Y AGRAFE DE ALUMINIO TIPO CEBRA.",
+          "principioactivo": "ACICLOVIR SODICO 274.41 MG EQUIVALENTE A ACLICLOVIR BASE:",
+          "cantidad": "250",
+          "unidadmedida": "mg",
+          "unidadreferencia": "FRASCO VIAL",
+          "formafarmaceutica": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+          "viaadministracion": "INTRAVENOSA"
+        },
+        {
+          "consecutivocum": "9",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "descripcioncomercial": "CAJA PLEGADIZA POR 100 VIALES DE VIDRIO TIPO I COLOR AMBAR. TAPON GRIS DE BROMOBUTILO Y AGRAFE DE ALUMINIO TIPO CEBRA.",
+          "principioactivo": "ACICLOVIR SODICO 274.41 MG EQUIVALENTE A ACLICLOVIR BASE:",
+          "cantidad": "250",
+          "unidadmedida": "mg",
+          "unidadreferencia": "FRASCO VIAL",
+          "formafarmaceutica": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+          "viaadministracion": "INTRAVENOSA"
+        },
+        {
+          "consecutivocum": "10",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "descripcioncomercial": "CAJA PLEGADIZA EN CARTULINA POR 500 VIALES DE VIDRIO TIPO I COLOR AMBAR.",
+          "principioactivo": "ACICLOVIR SODICO 274.41 MG EQUIVALENTE A ACLICLOVIR BASE:",
+          "cantidad": "250",
+          "unidadmedida": "mg",
+          "unidadreferencia": "FRASCO VIAL",
+          "formafarmaceutica": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+          "viaadministracion": "INTRAVENOSA"
+        },
+        {
+          "consecutivocum": "11",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "descripcioncomercial": "CAJA PLEGADIZA EN CARTULINA POR 1000 VIALES DE VIDRIO TIPO I COLOR AMBAR.",
+          "principioactivo": "ACICLOVIR SODICO 274.41 MG EQUIVALENTE A ACLICLOVIR BASE:",
+          "cantidad": "250",
+          "unidadmedida": "mg",
+          "unidadreferencia": "FRASCO VIAL",
+          "formafarmaceutica": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+          "viaadministracion": "INTRAVENOSA"
+        }
+      ],
+      "ipp_vigente_verificado": false,
+      "stock_verificado": false,
+      "concentracion_final_iv_mg_ml": null,
+      "dilucion": null,
+      "velocidad": null,
+      "intervalo_neonatal": null,
+      "dosis_activada": false,
+      "aprobado": false
+    },
+    {
+      "expediente": "51862",
+      "registro": "INVIMA 2016M-003061-R2",
+      "producto": "ACICLOVIR POLVO PARA SUSPENSION 100 MG / 5 ML",
+      "titular": "GENFAR S.A.",
+      "via": "oral",
+      "nominal_base_mg_vial": null,
+      "nominal_oral_mg_ml": 20,
+      "sal_mg_vial": null,
+      "registro_noviembre": {
+        "documento": 146422,
+        "pagina": 29,
+        "consecutivo": 603
+      },
+      "cums": [
+        {
+          "consecutivocum": "1",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "descripcioncomercial": "CAJA CON UN FRASCO EN VIDRIO ÁMBAR CON 40 G. DE POLVO PARA RECONSTITUIR A 120 ML + TAPA PILFER IMPRESA METÁLICA EN ALUMINIO BLANCA CON LINER ESPUMADO IMPRESO.",
+          "principioactivo": "ACICLOVIR MICRONIZADO. EQUIVALENTE A ACICLOVIR",
+          "cantidad": "2",
+          "unidadmedida": "g",
+          "unidadreferencia": "CADA 33.33 G. DE POLVO PARA RECONSTITUIR A 100 ML DE SUSPENSION",
+          "formafarmaceutica": "POLVO PARA RECONSTITUIR A SUSPENSION ORAL",
+          "viaadministracion": "ORAL"
+        },
+        {
+          "consecutivocum": "2",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "descripcioncomercial": "CAJA CON UN FRASCO EN VIDRIO ÁMBAR CON 30 G. DE POLVO PARA RECONSTITUIR A 90 ML + TAPA PILFER IMPRESA METÁLICA EN ALUMINIO BLANCA CON LINER ESPUMADO IMPRESO.",
+          "principioactivo": "ACICLOVIR MICRONIZADO. EQUIVALENTE A ACICLOVIR",
+          "cantidad": "2",
+          "unidadmedida": "g",
+          "unidadreferencia": "CADA 33.33 G. DE POLVO PARA RECONSTITUIR A 100 ML DE SUSPENSION",
+          "formafarmaceutica": "POLVO PARA RECONSTITUIR A SUSPENSION ORAL",
+          "viaadministracion": "ORAL"
+        }
+      ],
+      "ipp_vigente_verificado": false,
+      "stock_verificado": false,
+      "concentracion_final_iv_mg_ml": null,
+      "dilucion": null,
+      "velocidad": null,
+      "intervalo_neonatal": null,
+      "dosis_activada": false,
+      "aprobado": false
+    },
+    {
+      "expediente": "19940740",
+      "registro": "INVIMA 2020M-0003021-R2",
+      "producto": "ACICLOVIR POLVO PARA SUSPENSION 200 MG /5ML",
+      "titular": "ANGLOPHARMA S.A.",
+      "via": "oral",
+      "nominal_base_mg_vial": null,
+      "nominal_oral_mg_ml": 40,
+      "sal_mg_vial": null,
+      "registro_noviembre": {
+        "documento": 146422,
+        "pagina": 79,
+        "consecutivo": 1638
+      },
+      "cums": [
+        {
+          "consecutivocum": "1",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "descripcioncomercial": "CAJA DE CARTULINA CON FRASCO DE VIDRIO TIPO III X 30 G. DE POLVO PARA RECONSTITUÖR A VOLUMEN DE 90 ML.",
+          "principioactivo": "ACICLOVIR",
+          "cantidad": "4",
+          "unidadmedida": "g",
+          "unidadreferencia": "33.33G DE POLVO PARA RECONSTITUIR A 100ML (200 MG /5ML)CONTIENE ACICLOVIR 4.00G",
+          "formafarmaceutica": "POLVO PARA RECONSTITUIR A SUSPENSION ORAL",
+          "viaadministracion": "ORAL"
+        },
+        {
+          "consecutivocum": "2",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "descripcioncomercial": "CAJA DE CARTULINA CON FRASCO PLÁSTICO PEAD COLOR BLANCO CON TAPA PLÁSTICA DE POLIPROPILENO POR 30 G. DE POLVO PARA RECONSTITUIR A UN VOLUMEN DE 90 ML + CUCHARA DOSIFICADORA.",
+          "principioactivo": "ACICLOVIR",
+          "cantidad": "4",
+          "unidadmedida": "g",
+          "unidadreferencia": "33.33G DE POLVO PARA RECONSTITUIR A 100ML (200 MG /5ML)CONTIENE ACICLOVIR 4.00G",
+          "formafarmaceutica": "POLVO PARA RECONSTITUIR A SUSPENSION ORAL",
+          "viaadministracion": "ORAL"
+        }
+      ],
+      "ipp_vigente_verificado": false,
+      "stock_verificado": false,
+      "concentracion_final_iv_mg_ml": null,
+      "dilucion": null,
+      "velocidad": null,
+      "intervalo_neonatal": null,
+      "dosis_activada": false,
+      "aprobado": false
+    },
+    {
+      "expediente": "20252992",
+      "registro": "INVIMA 2025M-0021891",
+      "producto": "ACICLOVIR 200MG / 5 ML SUSPENSION ORAL",
+      "titular": "LABORATORIOS MK S.A.S.",
+      "via": "oral",
+      "nominal_base_mg_vial": null,
+      "nominal_oral_mg_ml": 40,
+      "sal_mg_vial": null,
+      "registro_noviembre": {
+        "documento": 146422,
+        "pagina": 419,
+        "consecutivo": 8789
+      },
+      "cums": [
+        {
+          "consecutivocum": "1",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "descripcioncomercial": "CAJA PLEGADIZA CON FRASCO PET ÁMBAR POR 125 ML. TAPA PUSH DOWN BLANCA. JERINGA DOSIFICADORA POR 10 ML MÁS TAPÓN DE SEGURIDAD E INSTRUCTIVO DE USO.",
+          "principioactivo": "ACICLOVIR",
+          "cantidad": "4",
+          "unidadmedida": "g",
+          "unidadreferencia": "CADA 100 ML DE SUSPENSION ORAL",
+          "formafarmaceutica": "SUSPENSION ORAL",
+          "viaadministracion": "ORAL"
+        },
+        {
+          "consecutivocum": "2",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "descripcioncomercial": "CAJA PLEGADIZA CON FRASCO PET ÁMBAR POR 60 ML. TAPA PUSH DOWN BLANCA. JERINGA DOSIFICADORA POR 10 ML MÁS TAPÓN DE SEGURIDAD E INSTRUCTIVO DE USO.",
+          "principioactivo": "ACICLOVIR",
+          "cantidad": "4",
+          "unidadmedida": "g",
+          "unidadreferencia": "CADA 100 ML DE SUSPENSION ORAL",
+          "formafarmaceutica": "SUSPENSION ORAL",
+          "viaadministracion": "ORAL"
+        },
+        {
+          "consecutivocum": "3",
+          "estadocum": "Activo",
+          "muestramedica": "Si",
+          "descripcioncomercial": "M. MÉDICA: CAJA PLEGADIZA CON FRASCO PET ÁMBAR POR 125 ML. TAPA PUSH DOWN BLANCA. JERINGA DOSIFICADORA POR 10 ML MÁS TAPÓN DE SEGURIDAD E INSTRUCTIVO DE USO.",
+          "principioactivo": "ACICLOVIR",
+          "cantidad": "4",
+          "unidadmedida": "g",
+          "unidadreferencia": "CADA 100 ML DE SUSPENSION ORAL",
+          "formafarmaceutica": "SUSPENSION ORAL",
+          "viaadministracion": "ORAL"
+        },
+        {
+          "consecutivocum": "4",
+          "estadocum": "Activo",
+          "muestramedica": "Si",
+          "descripcioncomercial": "M. MÉDICA: CAJA PLEGADIZA CON FRASCO PET ÁMBAR POR 60 ML. TAPA PUSH DOWN BLANCA. JERINGA DOSIFICADORA POR 10 ML MÁS TAPÓN DE SEGURIDAD E INSTRUCTIVO DE USO.",
+          "principioactivo": "ACICLOVIR",
+          "cantidad": "4",
+          "unidadmedida": "g",
+          "unidadreferencia": "CADA 100 ML DE SUSPENSION ORAL",
+          "formafarmaceutica": "SUSPENSION ORAL",
+          "viaadministracion": "ORAL"
+        }
+      ],
+      "ipp_vigente_verificado": false,
+      "stock_verificado": false,
+      "concentracion_final_iv_mg_ml": null,
+      "dilucion": null,
+      "velocidad": null,
+      "intervalo_neonatal": null,
+      "dosis_activada": false,
+      "aprobado": false
+    }
+  ],
+  "historicos": [
+    {
+      "expediente": "28855",
+      "estado": "suspendido",
+      "documento": 146419,
+      "pagina": 1,
+      "consecutivo": 2
+    },
+    {
+      "expediente": "20225192",
+      "estado": "negado",
+      "documento": 146418,
+      "pagina": 144,
+      "consecutivo": 2585
+    },
+    {
+      "expediente": "19618",
+      "estado": "vencido",
+      "documento": 146421,
+      "pagina": 31,
+      "consecutivo": 614
+    },
+    {
+      "expediente": "46741",
+      "estado": "vencido",
+      "documento": 146421,
+      "pagina": 277,
+      "consecutivo": 5526
+    },
+    {
+      "expediente": "49064",
+      "estado": "vencido",
+      "documento": 146421,
+      "pagina": 310,
+      "consecutivo": 6183
+    },
+    {
+      "expediente": "224907",
+      "estado": "vencido",
+      "documento": 146421,
+      "pagina": 596,
+      "consecutivo": 11899
+    },
+    {
+      "expediente": "224995",
+      "estado": "vencido",
+      "documento": 146421,
+      "pagina": 597,
+      "consecutivo": 11921
+    },
+    {
+      "expediente": "224996",
+      "estado": "vencido",
+      "documento": 146421,
+      "pagina": 597,
+      "consecutivo": 11922
+    },
+    {
+      "expediente": "19936621",
+      "estado": "vencido",
+      "documento": 146421,
+      "pagina": 788,
+      "consecutivo": 15745
+    },
+    {
+      "expediente": "19970364",
+      "estado": "vencido",
+      "documento": 146421,
+      "pagina": 896,
+      "consecutivo": 17904
+    }
+  ],
+  "contraste": {
+    "acta_2025_neonatal": {
+      "mg_kg_dosis": 10,
+      "intervalo_h": 8,
+      "dias": 10,
+      "dosis_altas_no_conciliadas": [
+        15,
+        20
+      ]
+    },
+    "cdc_2021": {
+      "mg_kg_dosis": 20,
+      "intervalo_h": 8,
+      "dias_sem": 14,
+      "dias_snc_diseminado": 21
+    },
+    "dailymed_2024": {
+      "pma_frontera_semanas": 34,
+      "antes_h": 12,
+      "desde_h": 8,
+      "dias": 21
+    },
+    "neomedq_2024": {
+      "pma_frontera_semanas": 30,
+      "antes_h": 12,
+      "desde_h": 8
+    },
+    "oral_ensayo_2011": {
+      "mg_m2_dosis": 300,
+      "tomas_dia": 3,
+      "meses": 6
+    },
+    "solo_documental": true
+  },
+  "total": {
+    "expedientes": 4,
+    "cums": 19,
+    "activos_nominales": 11,
+    "muestras_activas": 2
+  },
+  "hallazgos": [
+    "ACN01",
+    "ACN02",
+    "ACN03",
+    "ACN04",
+    "ACN05",
+    "ACN06",
+    "ACN07",
+    "ACN08",
+    "ACN09",
+    "ACN10",
+    "ACN11",
+    "ACN12",
+    "ACN13",
+    "ACN14",
+    "ACN15",
+    "ACN16"
+  ]
+}
