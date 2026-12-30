@@ -1,0 +1,1929 @@
+{
+  "fecha_colombia": "2026-12-30",
+  "padre": "a6e5cf0400c8a90ec87dae71d4b48542e5e4bf9e",
+  "fuente": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+  "aprobado": false,
+  "consulta": {
+    "filas_literal": 971,
+    "filas_hidratadas": 1376,
+    "expedientes": 44,
+    "cums_unicos": 352,
+    "activos_nominales": 227,
+    "muestras_activas": 68,
+    "C01BB01_cums": 17,
+    "C01BB01_IV_cums": 13,
+    "IV_explicita_cums": 30,
+    "contraste_parenteral_cums": 3,
+    "excluidos_cums": 319
+  },
+  "rutas": [
+    [
+      "Urgencias",
+      "Cardiovascular",
+      "Paro cardiorrespiratorio"
+    ],
+    [
+      "Urgencias",
+      "Cardiovascular",
+      "Taquicardia con pulso"
+    ],
+    [
+      "Urgencias",
+      "Cardiovascular",
+      "Arritmias"
+    ]
+  ],
+  "grupos": [
+    {
+      "expediente": "43735",
+      "producto": "ROXICAINA® 1% SIMPLE . SOLUCION INYECTABLE",
+      "registro": "INVIMA 2008 M-010298 R1",
+      "titular": "ROPSOHN THERAPEUTICS S.A.S",
+      "clasificacion": "contraste_parenteral_no_IV",
+      "atc": [
+        "N01BB02"
+      ],
+      "vias": [
+        "PARENTERAL"
+      ],
+      "pagina_146422": 23,
+      "nominal_mg_ml": 10,
+      "volumen_activo_principal_ml": null,
+      "ipp_vigente_verificada": false,
+      "indicacion_antiarritmica_producto_verificada": false,
+      "stock_verificado": false,
+      "dosis_activada": false,
+      "aprobado": false,
+      "dilucion_operativa": null,
+      "velocidad_operativa": null,
+      "cums": [
+        {
+          "consecutivocum": "3",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "240",
+          "descripcioncomercial": "CAJA X 24 AMPOULE-PACK X 10 ML",
+          "cantidad": "10",
+          "unidadmedida": "mg",
+          "unidadreferencia": "MILILITRO",
+          "principioactivo": "LIDOCAINA CLORHIDRATO",
+          "formafarmaceutica": "SOLUCION INYECTABLE",
+          "concentracion": "A",
+          "fechaactivo": "11/10/2006",
+          "fechainactivo": null,
+          "atc": [
+            "N01BB02"
+          ],
+          "vias": [
+            "PARENTERAL"
+          ],
+          "roles": [
+            [
+              "FABRICANTE",
+              "ROPSOHN LABORATORIOSS.A.S. (PLANTA INYECTABLES)"
+            ]
+          ]
+        },
+        {
+          "consecutivocum": "4",
+          "estadocum": "Activo",
+          "muestramedica": "Si",
+          "cantidadcum": "240",
+          "descripcioncomercial": "MUESTRA MEDICA: CAJA PORSIN DATO24 AMPOULEPACKS POR 4ML C/U",
+          "cantidad": "10",
+          "unidadmedida": "mg",
+          "unidadreferencia": "MILILITRO",
+          "principioactivo": "LIDOCAINA CLORHIDRATO",
+          "formafarmaceutica": "SOLUCION INYECTABLE",
+          "concentracion": "A",
+          "fechaactivo": "05/23/2017",
+          "fechainactivo": null,
+          "atc": [
+            "N01BB02"
+          ],
+          "vias": [
+            "PARENTERAL"
+          ],
+          "roles": [
+            [
+              "FABRICANTE",
+              "ROPSOHN LABORATORIOSS.A.S. (PLANTA INYECTABLES)"
+            ]
+          ]
+        },
+        {
+          "consecutivocum": "5",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "240",
+          "descripcioncomercial": "USO INSTITUCIONAL: CAJA PORSIN DATO24 AMPOULEPACKS POR 4ML C/U",
+          "cantidad": "10",
+          "unidadmedida": "mg",
+          "unidadreferencia": "MILILITRO",
+          "principioactivo": "LIDOCAINA CLORHIDRATO",
+          "formafarmaceutica": "SOLUCION INYECTABLE",
+          "concentracion": "A",
+          "fechaactivo": "05/23/2017",
+          "fechainactivo": null,
+          "atc": [
+            "N01BB02"
+          ],
+          "vias": [
+            "PARENTERAL"
+          ],
+          "roles": [
+            [
+              "FABRICANTE",
+              "ROPSOHN LABORATORIOSS.A.S. (PLANTA INYECTABLES)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "expediente": "52038",
+      "producto": "ROXICAINA® 2% SIMPLE LIBRE DE PRESERVANTES",
+      "registro": "INVIMA 2015M-014881-R2",
+      "titular": "ROPSOHN THERAPEUTICS S.A.S.",
+      "clasificacion": "IV_ATC_anestesia",
+      "atc": [
+        "N01BB02"
+      ],
+      "vias": [
+        "EPIDURAL",
+        "INTRADERMAL",
+        "INTRAVENOSA",
+        "PERINEURAL",
+        "SUBCUTANEA"
+      ],
+      "pagina_146422": 30,
+      "nominal_mg_ml": 20,
+      "volumen_activo_principal_ml": 10,
+      "ipp_vigente_verificada": false,
+      "indicacion_antiarritmica_producto_verificada": false,
+      "stock_verificado": false,
+      "dosis_activada": false,
+      "aprobado": false,
+      "dilucion_operativa": null,
+      "velocidad_operativa": null,
+      "cums": [
+        {
+          "consecutivocum": "1",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "cantidadcum": "800",
+          "descripcioncomercial": "CAJA POR 40 AMPOULEPACK POR 20ML.",
+          "cantidad": "200",
+          "unidadmedida": "mg",
+          "unidadreferencia": "AMPOULEPACK EN POLIETILENO DE BAJA DENSIDAD POR 10 ML",
+          "principioactivo": "LIDOCAINA CLORHIDRATO MONOHIDRATO 213.30 MGEQUIVALENTE A LIDOCAINA",
+          "formafarmaceutica": "SOLUCION INYECTABLE",
+          "concentracion": "A",
+          "fechaactivo": "11/10/2006",
+          "fechainactivo": "03/09/2015",
+          "atc": [
+            "N01BB02"
+          ],
+          "vias": [
+            "EPIDURAL",
+            "INTRADERMAL",
+            "INTRAVENOSA",
+            "PERINEURAL",
+            "SUBCUTANEA"
+          ],
+          "roles": [
+            [
+              "FABRICANTE",
+              "ROPSOHN LABORATORIOS S.A.S. (PLANTA INYECTABLES)"
+            ]
+          ]
+        },
+        {
+          "consecutivocum": "2",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "cantidadcum": "30",
+          "descripcioncomercial": "CAJA POR 3 AMPOULEPACK POR 10ML.",
+          "cantidad": "200",
+          "unidadmedida": "mg",
+          "unidadreferencia": "AMPOULEPACK EN POLIETILENO DE BAJA DENSIDAD POR 10 ML",
+          "principioactivo": "LIDOCAINA CLORHIDRATO MONOHIDRATO 213.30 MGEQUIVALENTE A LIDOCAINA",
+          "formafarmaceutica": "SOLUCION INYECTABLE",
+          "concentracion": "A",
+          "fechaactivo": "11/10/2006",
+          "fechainactivo": "03/09/2015",
+          "atc": [
+            "N01BB02"
+          ],
+          "vias": [
+            "EPIDURAL",
+            "INTRADERMAL",
+            "INTRAVENOSA",
+            "PERINEURAL",
+            "SUBCUTANEA"
+          ],
+          "roles": [
+            [
+              "FABRICANTE",
+              "ROPSOHN LABORATORIOS S.A.S. (PLANTA INYECTABLES)"
+            ]
+          ]
+        },
+        {
+          "consecutivocum": "3",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "24",
+          "descripcioncomercial": "CAJA POR 24 AMPOULEPACK EN POLIETILENO DE BAJA DENSIDAD POR 10 ML C/U.",
+          "cantidad": "200",
+          "unidadmedida": "mg",
+          "unidadreferencia": "AMPOULEPACK EN POLIETILENO DE BAJA DENSIDAD POR 10 ML",
+          "principioactivo": "LIDOCAINA CLORHIDRATO MONOHIDRATO 213.30 MGEQUIVALENTE A LIDOCAINA",
+          "formafarmaceutica": "SOLUCION INYECTABLE",
+          "concentracion": "A",
+          "fechaactivo": "11/10/2006",
+          "fechainactivo": null,
+          "atc": [
+            "N01BB02"
+          ],
+          "vias": [
+            "EPIDURAL",
+            "INTRADERMAL",
+            "INTRAVENOSA",
+            "PERINEURAL",
+            "SUBCUTANEA"
+          ],
+          "roles": [
+            [
+              "FABRICANTE",
+              "ROPSOHN LABORATORIOS S.A.S. (PLANTA INYECTABLES)"
+            ]
+          ]
+        },
+        {
+          "consecutivocum": "4",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "cantidadcum": "60",
+          "descripcioncomercial": "CAJA POR 3 AMPOULEPACK POR 20ML.",
+          "cantidad": "200",
+          "unidadmedida": "mg",
+          "unidadreferencia": "AMPOULEPACK EN POLIETILENO DE BAJA DENSIDAD POR 10 ML",
+          "principioactivo": "LIDOCAINA CLORHIDRATO MONOHIDRATO 213.30 MGEQUIVALENTE A LIDOCAINA",
+          "formafarmaceutica": "SOLUCION INYECTABLE",
+          "concentracion": "A",
+          "fechaactivo": "11/10/2006",
+          "fechainactivo": "03/09/2015",
+          "atc": [
+            "N01BB02"
+          ],
+          "vias": [
+            "EPIDURAL",
+            "INTRADERMAL",
+            "INTRAVENOSA",
+            "PERINEURAL",
+            "SUBCUTANEA"
+          ],
+          "roles": [
+            [
+              "FABRICANTE",
+              "ROPSOHN LABORATORIOS S.A.S. (PLANTA INYECTABLES)"
+            ]
+          ]
+        },
+        {
+          "consecutivocum": "5",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "cantidadcum": "200",
+          "descripcioncomercial": "CAJA POR 10 AMPOULEPACK POR 20ML.",
+          "cantidad": "200",
+          "unidadmedida": "mg",
+          "unidadreferencia": "AMPOULEPACK EN POLIETILENO DE BAJA DENSIDAD POR 10 ML",
+          "principioactivo": "LIDOCAINA CLORHIDRATO MONOHIDRATO 213.30 MGEQUIVALENTE A LIDOCAINA",
+          "formafarmaceutica": "SOLUCION INYECTABLE",
+          "concentracion": "A",
+          "fechaactivo": "11/10/2006",
+          "fechainactivo": "03/09/2015",
+          "atc": [
+            "N01BB02"
+          ],
+          "vias": [
+            "EPIDURAL",
+            "INTRADERMAL",
+            "INTRAVENOSA",
+            "PERINEURAL",
+            "SUBCUTANEA"
+          ],
+          "roles": [
+            [
+              "FABRICANTE",
+              "ROPSOHN LABORATORIOS S.A.S. (PLANTA INYECTABLES)"
+            ]
+          ]
+        },
+        {
+          "consecutivocum": "6",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "2",
+          "descripcioncomercial": "CAJA POR 2 AMPOULEPACK EN POLIETILENO DE BAJA DENSIDAD POR 10 ML C/U.",
+          "cantidad": "200",
+          "unidadmedida": "mg",
+          "unidadreferencia": "AMPOULEPACK EN POLIETILENO DE BAJA DENSIDAD POR 10 ML",
+          "principioactivo": "LIDOCAINA CLORHIDRATO MONOHIDRATO 213.30 MGEQUIVALENTE A LIDOCAINA",
+          "formafarmaceutica": "SOLUCION INYECTABLE",
+          "concentracion": "A",
+          "fechaactivo": "03/09/2015",
+          "fechainactivo": null,
+          "atc": [
+            "N01BB02"
+          ],
+          "vias": [
+            "EPIDURAL",
+            "INTRADERMAL",
+            "INTRAVENOSA",
+            "PERINEURAL",
+            "SUBCUTANEA"
+          ],
+          "roles": [
+            [
+              "FABRICANTE",
+              "ROPSOHN LABORATORIOS S.A.S. (PLANTA INYECTABLES)"
+            ]
+          ]
+        },
+        {
+          "consecutivocum": "7",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "8",
+          "descripcioncomercial": "CAJA POR 8 AMPOULEPACK EN POLIETILENO DE BAJA DENSIDAD POR 10 ML C/U.",
+          "cantidad": "200",
+          "unidadmedida": "mg",
+          "unidadreferencia": "AMPOULEPACK EN POLIETILENO DE BAJA DENSIDAD POR 10 ML",
+          "principioactivo": "LIDOCAINA CLORHIDRATO MONOHIDRATO 213.30 MGEQUIVALENTE A LIDOCAINA",
+          "formafarmaceutica": "SOLUCION INYECTABLE",
+          "concentracion": "A",
+          "fechaactivo": "03/09/2015",
+          "fechainactivo": null,
+          "atc": [
+            "N01BB02"
+          ],
+          "vias": [
+            "EPIDURAL",
+            "INTRADERMAL",
+            "INTRAVENOSA",
+            "PERINEURAL",
+            "SUBCUTANEA"
+          ],
+          "roles": [
+            [
+              "FABRICANTE",
+              "ROPSOHN LABORATORIOS S.A.S. (PLANTA INYECTABLES)"
+            ]
+          ]
+        },
+        {
+          "consecutivocum": "8",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "16",
+          "descripcioncomercial": "CAJA POR 16 AMPOULEPACK EN POLIETILENO DE BAJA DENSIDAD POR 10 ML C/U.",
+          "cantidad": "200",
+          "unidadmedida": "mg",
+          "unidadreferencia": "AMPOULEPACK EN POLIETILENO DE BAJA DENSIDAD POR 10 ML",
+          "principioactivo": "LIDOCAINA CLORHIDRATO MONOHIDRATO 213.30 MGEQUIVALENTE A LIDOCAINA",
+          "formafarmaceutica": "SOLUCION INYECTABLE",
+          "concentracion": "A",
+          "fechaactivo": "03/09/2015",
+          "fechainactivo": null,
+          "atc": [
+            "N01BB02"
+          ],
+          "vias": [
+            "EPIDURAL",
+            "INTRADERMAL",
+            "INTRAVENOSA",
+            "PERINEURAL",
+            "SUBCUTANEA"
+          ],
+          "roles": [
+            [
+              "FABRICANTE",
+              "ROPSOHN LABORATORIOS S.A.S. (PLANTA INYECTABLES)"
+            ]
+          ]
+        },
+        {
+          "consecutivocum": "9",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "40",
+          "descripcioncomercial": "CAJA POR 40 AMPOULEPACK EN POLIETILENO DE BAJA DENSIDAD POR 10 ML C/U.",
+          "cantidad": "200",
+          "unidadmedida": "mg",
+          "unidadreferencia": "AMPOULEPACK EN POLIETILENO DE BAJA DENSIDAD POR 10 ML",
+          "principioactivo": "LIDOCAINA CLORHIDRATO MONOHIDRATO 213.30 MGEQUIVALENTE A LIDOCAINA",
+          "formafarmaceutica": "SOLUCION INYECTABLE",
+          "concentracion": "A",
+          "fechaactivo": "03/09/2015",
+          "fechainactivo": null,
+          "atc": [
+            "N01BB02"
+          ],
+          "vias": [
+            "EPIDURAL",
+            "INTRADERMAL",
+            "INTRAVENOSA",
+            "PERINEURAL",
+            "SUBCUTANEA"
+          ],
+          "roles": [
+            [
+              "FABRICANTE",
+              "ROPSOHN LABORATORIOS S.A.S. (PLANTA INYECTABLES)"
+            ]
+          ]
+        },
+        {
+          "consecutivocum": "10",
+          "estadocum": "Activo",
+          "muestramedica": "Si",
+          "cantidadcum": "2",
+          "descripcioncomercial": "MUESTRA MEDICA: CAJA POR 2 AMPOULEPACK EN POLIETILENO DE BAJA DENSIDAD POR 10 ML C/U.",
+          "cantidad": "200",
+          "unidadmedida": "mg",
+          "unidadreferencia": "AMPOULEPACK EN POLIETILENO DE BAJA DENSIDAD POR 10 ML",
+          "principioactivo": "LIDOCAINA CLORHIDRATO MONOHIDRATO 213.30 MGEQUIVALENTE A LIDOCAINA",
+          "formafarmaceutica": "SOLUCION INYECTABLE",
+          "concentracion": "A",
+          "fechaactivo": "03/09/2015",
+          "fechainactivo": null,
+          "atc": [
+            "N01BB02"
+          ],
+          "vias": [
+            "EPIDURAL",
+            "INTRADERMAL",
+            "INTRAVENOSA",
+            "PERINEURAL",
+            "SUBCUTANEA"
+          ],
+          "roles": [
+            [
+              "FABRICANTE",
+              "ROPSOHN LABORATORIOS S.A.S. (PLANTA INYECTABLES)"
+            ]
+          ]
+        },
+        {
+          "consecutivocum": "11",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "24",
+          "descripcioncomercial": "USO INSTITUCIONAL CAJA POR 24 AMPOULEPACK EN POLIETILENO DE BAJA DENSIDAD POR 10 ML C/U.",
+          "cantidad": "200",
+          "unidadmedida": "mg",
+          "unidadreferencia": "AMPOULEPACK EN POLIETILENO DE BAJA DENSIDAD POR 10 ML",
+          "principioactivo": "LIDOCAINA CLORHIDRATO MONOHIDRATO 213.30 MGEQUIVALENTE A LIDOCAINA",
+          "formafarmaceutica": "SOLUCION INYECTABLE",
+          "concentracion": "A",
+          "fechaactivo": "06/02/2017",
+          "fechainactivo": null,
+          "atc": [
+            "N01BB02"
+          ],
+          "vias": [
+            "EPIDURAL",
+            "INTRADERMAL",
+            "INTRAVENOSA",
+            "PERINEURAL",
+            "SUBCUTANEA"
+          ],
+          "roles": [
+            [
+              "FABRICANTE",
+              "ROPSOHN LABORATORIOS S.A.S. (PLANTA INYECTABLES)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "expediente": "19966576",
+      "producto": "LIDOCAINA CLORHIDRATO AL 2%",
+      "registro": "INVIMA 2019M-0006568-R1",
+      "titular": "LABORATORIOS MEDIFARMA S.A.S",
+      "clasificacion": "IV_ATC_anestesia",
+      "atc": [
+        "N01BB02"
+      ],
+      "vias": [
+        "INTRADERMAL",
+        "INTRAVENOSA",
+        "PERINEURAL",
+        "SUBCUTANEA"
+      ],
+      "pagina_146422": 109,
+      "nominal_mg_ml": 20,
+      "volumen_activo_principal_ml": 10,
+      "ipp_vigente_verificada": false,
+      "indicacion_antiarritmica_producto_verificada": false,
+      "stock_verificado": false,
+      "dosis_activada": false,
+      "aprobado": false,
+      "dilucion_operativa": null,
+      "velocidad_operativa": null,
+      "cums": [
+        {
+          "consecutivocum": "1",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "10",
+          "descripcioncomercial": "AMPOLLA POR 10 ML EN POLIETILENO ATÓXICO DE BAJA DENSIDAD. EN CAJA DE CARTÓN LISO POR 10 UNIDADES",
+          "cantidad": "20",
+          "unidadmedida": "mg",
+          "unidadreferencia": "CADA ML CONTIENE",
+          "principioactivo": "LIDOCAINA CLORHIDRATO MONOHIDRATOEQUIVALENTE A LIDOCAINA CLORHIDRATO",
+          "formafarmaceutica": "SOLUCION INYECTABLE",
+          "concentracion": "C",
+          "fechaactivo": "08/15/2007",
+          "fechainactivo": null,
+          "atc": [
+            "N01BB02"
+          ],
+          "vias": [
+            "INTRADERMAL",
+            "INTRAVENOSA",
+            "PERINEURAL",
+            "SUBCUTANEA"
+          ],
+          "roles": [
+            [
+              "FABRICANTE",
+              "LABORATORIOS MEDIFARMA S.A.S."
+            ]
+          ]
+        },
+        {
+          "consecutivocum": "2",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "25",
+          "descripcioncomercial": "AMPOLLA POR 10 ML EN POLIETILENO ATÓXICO DE BAJA DENSIDAD. EN CAJA DE CARTÓN LISO POR 25 UNIDADES",
+          "cantidad": "20",
+          "unidadmedida": "mg",
+          "unidadreferencia": "CADA ML CONTIENE",
+          "principioactivo": "LIDOCAINA CLORHIDRATO MONOHIDRATOEQUIVALENTE A LIDOCAINA CLORHIDRATO",
+          "formafarmaceutica": "SOLUCION INYECTABLE",
+          "concentracion": "C",
+          "fechaactivo": "08/15/2007",
+          "fechainactivo": null,
+          "atc": [
+            "N01BB02"
+          ],
+          "vias": [
+            "INTRADERMAL",
+            "INTRAVENOSA",
+            "PERINEURAL",
+            "SUBCUTANEA"
+          ],
+          "roles": [
+            [
+              "FABRICANTE",
+              "LABORATORIOS MEDIFARMA S.A.S."
+            ]
+          ]
+        },
+        {
+          "consecutivocum": "3",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "50",
+          "descripcioncomercial": "AMPOLLA POR 10 ML EN POLIETILENO ATÓXICO DE BAJA DENSIDAD. EN CAJA DE CARTÓN LISO PORSIN DATO50 UNIDADES",
+          "cantidad": "20",
+          "unidadmedida": "mg",
+          "unidadreferencia": "CADA ML CONTIENE",
+          "principioactivo": "LIDOCAINA CLORHIDRATO MONOHIDRATOEQUIVALENTE A LIDOCAINA CLORHIDRATO",
+          "formafarmaceutica": "SOLUCION INYECTABLE",
+          "concentracion": "C",
+          "fechaactivo": "08/15/2007",
+          "fechainactivo": null,
+          "atc": [
+            "N01BB02"
+          ],
+          "vias": [
+            "INTRADERMAL",
+            "INTRAVENOSA",
+            "PERINEURAL",
+            "SUBCUTANEA"
+          ],
+          "roles": [
+            [
+              "FABRICANTE",
+              "LABORATORIOS MEDIFARMA S.A.S."
+            ]
+          ]
+        },
+        {
+          "consecutivocum": "4",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "cantidadcum": "4200",
+          "descripcioncomercial": "BOLSA POR 50 ML EN POLIETILENO ATÓXICO DE BAJA DENSIDAD. EN CAJA CORRUDGADAS POR 84 UNIDADES",
+          "cantidad": "20",
+          "unidadmedida": "mg",
+          "unidadreferencia": "CADA ML CONTIENE",
+          "principioactivo": "LIDOCAINA CLORHIDRATO MONOHIDRATOEQUIVALENTE A LIDOCAINA CLORHIDRATO",
+          "formafarmaceutica": "SOLUCION INYECTABLE",
+          "concentracion": "C",
+          "fechaactivo": "08/15/2007",
+          "fechainactivo": "05/24/2019",
+          "atc": [
+            "N01BB02"
+          ],
+          "vias": [
+            "INTRADERMAL",
+            "INTRAVENOSA",
+            "PERINEURAL",
+            "SUBCUTANEA"
+          ],
+          "roles": [
+            [
+              "FABRICANTE",
+              "LABORATORIOS MEDIFARMA S.A.S."
+            ]
+          ]
+        },
+        {
+          "consecutivocum": "5",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "24",
+          "descripcioncomercial": "AMPOLLA POR 10 ML EN POLIETILENO ATÓXICO DE BAJA DENSIDAD. EN CAJA DE CARTÓN LISO POR 24 UNIDADES.",
+          "cantidad": "20",
+          "unidadmedida": "mg",
+          "unidadreferencia": "CADA ML CONTIENE",
+          "principioactivo": "LIDOCAINA CLORHIDRATO MONOHIDRATOEQUIVALENTE A LIDOCAINA CLORHIDRATO",
+          "formafarmaceutica": "SOLUCION INYECTABLE",
+          "concentracion": "C",
+          "fechaactivo": "09/11/2026",
+          "fechainactivo": null,
+          "atc": [
+            "N01BB02"
+          ],
+          "vias": [
+            "INTRADERMAL",
+            "INTRAVENOSA",
+            "PERINEURAL",
+            "SUBCUTANEA"
+          ],
+          "roles": [
+            [
+              "FABRICANTE",
+              "LABORATORIOS MEDIFARMA S.A.S."
+            ]
+          ]
+        },
+        {
+          "consecutivocum": "6",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "48",
+          "descripcioncomercial": "AMPOLLA POR 10 ML EN POLIETILENO ATÓXICO DE BAJA DENSIDAD. EN CAJA DE CARTÓN LISO POR 48 UNIDADES.",
+          "cantidad": "20",
+          "unidadmedida": "mg",
+          "unidadreferencia": "CADA ML CONTIENE",
+          "principioactivo": "LIDOCAINA CLORHIDRATO MONOHIDRATOEQUIVALENTE A LIDOCAINA CLORHIDRATO",
+          "formafarmaceutica": "SOLUCION INYECTABLE",
+          "concentracion": "C",
+          "fechaactivo": "09/11/2026",
+          "fechainactivo": null,
+          "atc": [
+            "N01BB02"
+          ],
+          "vias": [
+            "INTRADERMAL",
+            "INTRAVENOSA",
+            "PERINEURAL",
+            "SUBCUTANEA"
+          ],
+          "roles": [
+            [
+              "FABRICANTE",
+              "LABORATORIOS MEDIFARMA S.A.S."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "expediente": "20251096",
+      "producto": "LIDOCLOX® 40MG/2ML (2%) SOLUCIÓN INYECTABLE",
+      "registro": "INVIMA 2026M-0022565",
+      "titular": "ASPIRO PHARMA LIMITED",
+      "clasificacion": "IV_ATC_mixta",
+      "atc": [
+        "C01BB01",
+        "N01BB02"
+      ],
+      "vias": [
+        "INTRAVENOSA"
+      ],
+      "pagina_146422": 418,
+      "nominal_mg_ml": 20,
+      "volumen_activo_principal_ml": 2,
+      "ipp_vigente_verificada": false,
+      "indicacion_antiarritmica_producto_verificada": false,
+      "stock_verificado": false,
+      "dosis_activada": false,
+      "aprobado": false,
+      "dilucion_operativa": null,
+      "velocidad_operativa": null,
+      "cums": [
+        {
+          "consecutivocum": "1",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "1",
+          "descripcioncomercial": "CAJA PLEGADIZA X 1 VIAL DE VIDRIO TUBULAR TRANSPARENTE TIPO I CON 2 ML DE SOLUCIÓN INYECTABLE MÁS TAPÓN DE CAUCHO GRIS DE BROMOBUTILO Y SELLO FLIP-OFF COLOR AZUL OSCURO",
+          "cantidad": "40",
+          "unidadmedida": "mg",
+          "unidadreferencia": "VIAL DE 2 ML",
+          "principioactivo": "LIDOCAINA CLORHIDRATO MONOHIDRATO EQUIVALENTE A LIDOCAINA CLORHIDRATO",
+          "formafarmaceutica": "SOLUCION INYECTABLE",
+          "concentracion": "A",
+          "fechaactivo": "07/05/2024",
+          "fechainactivo": null,
+          "atc": [
+            "C01BB01",
+            "N01BB02"
+          ],
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "roles": [
+            [
+              "FABRICANTE",
+              "ASPIRO PHARMA LIMITED"
+            ],
+            [
+              "IMPORTADOR",
+              "SEVEN PHARMA COLOMBIA S.A.S."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "expediente": "20320004",
+      "producto": "LIDOJECT® 2% AMPOLLA X 10 ML SIN PRESERVANTE",
+      "registro": "INVIMA 2026M-0022604",
+      "titular": "VITALIS S.A.C.I.",
+      "clasificacion": "IV_ATC_cardiaca",
+      "atc": [
+        "C01BB01"
+      ],
+      "vias": [
+        "EPIDURAL",
+        "INTRADERMAL",
+        "INTRAVENOSA",
+        "PERINEURAL",
+        "SUBCUTANEA"
+      ],
+      "pagina_146422": 453,
+      "nominal_mg_ml": 20,
+      "volumen_activo_principal_ml": 10,
+      "ipp_vigente_verificada": false,
+      "indicacion_antiarritmica_producto_verificada": false,
+      "stock_verificado": false,
+      "dosis_activada": false,
+      "aprobado": false,
+      "dilucion_operativa": null,
+      "velocidad_operativa": null,
+      "cums": [
+        {
+          "consecutivocum": "1",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "1",
+          "descripcioncomercial": "CAJA PLEGADIZA X 1 AMPOLLA DE VIDRIO TIPO I INCOLORA X 10 ML.",
+          "cantidad": "20",
+          "unidadmedida": "mg",
+          "unidadreferencia": "ML",
+          "principioactivo": "LIDOCAÍNA CLORHIDRATO MONOHIDRATO 21.33 MG EQUIVALENTE A LIDOCAÍNA CLORHIDRATO",
+          "formafarmaceutica": "SOLUCION INYECTABLE",
+          "concentracion": "C",
+          "fechaactivo": "11/20/2025",
+          "fechainactivo": null,
+          "atc": [
+            "C01BB01"
+          ],
+          "vias": [
+            "EPIDURAL",
+            "INTRADERMAL",
+            "INTRAVENOSA",
+            "PERINEURAL",
+            "SUBCUTANEA"
+          ],
+          "roles": [
+            [
+              "FABRICANTE",
+              "VITALIS S.A.C.I. PLANTA . NO.8"
+            ]
+          ]
+        },
+        {
+          "consecutivocum": "2",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "10",
+          "descripcioncomercial": "CAJA PLEGADIZA X 10 AMPOLLAS DE VIDRIO TIPO I INCOLORA X 10 ML C/U.",
+          "cantidad": "20",
+          "unidadmedida": "mg",
+          "unidadreferencia": "ML",
+          "principioactivo": "LIDOCAÍNA CLORHIDRATO MONOHIDRATO 21.33 MG EQUIVALENTE A LIDOCAÍNA CLORHIDRATO",
+          "formafarmaceutica": "SOLUCION INYECTABLE",
+          "concentracion": "C",
+          "fechaactivo": "02/10/2026",
+          "fechainactivo": null,
+          "atc": [
+            "C01BB01"
+          ],
+          "vias": [
+            "EPIDURAL",
+            "INTRADERMAL",
+            "INTRAVENOSA",
+            "PERINEURAL",
+            "SUBCUTANEA"
+          ],
+          "roles": [
+            [
+              "FABRICANTE",
+              "VITALIS S.A.C.I. PLANTA . NO.8"
+            ]
+          ]
+        },
+        {
+          "consecutivocum": "3",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "50",
+          "descripcioncomercial": "CAJA PLEGADIZA X 50 AMPOLLAS DE VIDRIO TIPO I INCOLORA X 10 ML C/U.",
+          "cantidad": "20",
+          "unidadmedida": "mg",
+          "unidadreferencia": "ML",
+          "principioactivo": "LIDOCAÍNA CLORHIDRATO MONOHIDRATO 21.33 MG EQUIVALENTE A LIDOCAÍNA CLORHIDRATO",
+          "formafarmaceutica": "SOLUCION INYECTABLE",
+          "concentracion": "C",
+          "fechaactivo": "02/10/2026",
+          "fechainactivo": null,
+          "atc": [
+            "C01BB01"
+          ],
+          "vias": [
+            "EPIDURAL",
+            "INTRADERMAL",
+            "INTRAVENOSA",
+            "PERINEURAL",
+            "SUBCUTANEA"
+          ],
+          "roles": [
+            [
+              "FABRICANTE",
+              "VITALIS S.A.C.I. PLANTA . NO.8"
+            ]
+          ]
+        },
+        {
+          "consecutivocum": "4",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "100",
+          "descripcioncomercial": "CAJA PLEGADIZA X 100 AMPOLLAS DE VIDRIO TIPO I INCOLORA X 10 ML C/U.",
+          "cantidad": "20",
+          "unidadmedida": "mg",
+          "unidadreferencia": "ML",
+          "principioactivo": "LIDOCAÍNA CLORHIDRATO MONOHIDRATO 21.33 MG EQUIVALENTE A LIDOCAÍNA CLORHIDRATO",
+          "formafarmaceutica": "SOLUCION INYECTABLE",
+          "concentracion": "C",
+          "fechaactivo": "02/10/2026",
+          "fechainactivo": null,
+          "atc": [
+            "C01BB01"
+          ],
+          "vias": [
+            "EPIDURAL",
+            "INTRADERMAL",
+            "INTRAVENOSA",
+            "PERINEURAL",
+            "SUBCUTANEA"
+          ],
+          "roles": [
+            [
+              "FABRICANTE",
+              "VITALIS S.A.C.I. PLANTA . NO.8"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "expediente": "20320011",
+      "producto": "LIDOJECT®1% AMPOLLA X 10 ML SIN PRESERVANTE",
+      "registro": "INVIMA 2026M-0022605",
+      "titular": "VITALIS S.A.C.I.",
+      "clasificacion": "IV_ATC_cardiaca_conflicto_1pct",
+      "atc": [
+        "C01BB01"
+      ],
+      "vias": [
+        "EPIDURAL",
+        "INTRADERMAL",
+        "INTRAVENOSA",
+        "PERINEURAL",
+        "SUBCUTANEA"
+      ],
+      "pagina_146422": 453,
+      "nominal_mg_ml": 10,
+      "volumen_activo_principal_ml": 10,
+      "ipp_vigente_verificada": false,
+      "indicacion_antiarritmica_producto_verificada": false,
+      "stock_verificado": false,
+      "dosis_activada": false,
+      "aprobado": false,
+      "dilucion_operativa": null,
+      "velocidad_operativa": null,
+      "cums": [
+        {
+          "consecutivocum": "1",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "1",
+          "descripcioncomercial": "CAJA PLEGADIZA X 1 AMPOLLA DE VIDRIO TIPO I INCOLORA X 10 ML.",
+          "cantidad": "10",
+          "unidadmedida": "mg",
+          "unidadreferencia": "ML",
+          "principioactivo": "LIDOCAÍNA CLORHIDRATO MONOHIDRATO 106.65 MG EQUIVALENTE ALIDOCAÍNA CLORHIDRATO",
+          "formafarmaceutica": "SOLUCION INYECTABLE",
+          "concentracion": "C",
+          "fechaactivo": "11/23/2025",
+          "fechainactivo": null,
+          "atc": [
+            "C01BB01"
+          ],
+          "vias": [
+            "EPIDURAL",
+            "INTRADERMAL",
+            "INTRAVENOSA",
+            "PERINEURAL",
+            "SUBCUTANEA"
+          ],
+          "roles": [
+            [
+              "FABRICANTE",
+              "VITALIS S.A.C.I. PLANTA . NO.8"
+            ]
+          ]
+        },
+        {
+          "consecutivocum": "2",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "10",
+          "descripcioncomercial": "CAJA PLEGADIZA X 10 AMPOLLAS DE VIDRIO TIPO I INCOLORA X 10 ML C/U.",
+          "cantidad": "10",
+          "unidadmedida": "mg",
+          "unidadreferencia": "ML",
+          "principioactivo": "LIDOCAÍNA CLORHIDRATO MONOHIDRATO 106.65 MG EQUIVALENTE ALIDOCAÍNA CLORHIDRATO",
+          "formafarmaceutica": "SOLUCION INYECTABLE",
+          "concentracion": "C",
+          "fechaactivo": "02/10/2026",
+          "fechainactivo": null,
+          "atc": [
+            "C01BB01"
+          ],
+          "vias": [
+            "EPIDURAL",
+            "INTRADERMAL",
+            "INTRAVENOSA",
+            "PERINEURAL",
+            "SUBCUTANEA"
+          ],
+          "roles": [
+            [
+              "FABRICANTE",
+              "VITALIS S.A.C.I. PLANTA . NO.8"
+            ]
+          ]
+        },
+        {
+          "consecutivocum": "3",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "50",
+          "descripcioncomercial": "CAJA PLEGADIZA X 50 AMPOLLAS DE VIDRIO TIPO I INCOLORA X 10 ML C/U.",
+          "cantidad": "10",
+          "unidadmedida": "mg",
+          "unidadreferencia": "ML",
+          "principioactivo": "LIDOCAÍNA CLORHIDRATO MONOHIDRATO 106.65 MG EQUIVALENTE ALIDOCAÍNA CLORHIDRATO",
+          "formafarmaceutica": "SOLUCION INYECTABLE",
+          "concentracion": "C",
+          "fechaactivo": "02/10/2026",
+          "fechainactivo": null,
+          "atc": [
+            "C01BB01"
+          ],
+          "vias": [
+            "EPIDURAL",
+            "INTRADERMAL",
+            "INTRAVENOSA",
+            "PERINEURAL",
+            "SUBCUTANEA"
+          ],
+          "roles": [
+            [
+              "FABRICANTE",
+              "VITALIS S.A.C.I. PLANTA . NO.8"
+            ]
+          ]
+        },
+        {
+          "consecutivocum": "4",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "100",
+          "descripcioncomercial": "CAJA PLEGADIZA X 100 AMPOLLAS DE VIDRIO TIPO I INCOLORA X 10 ML C/U.",
+          "cantidad": "10",
+          "unidadmedida": "mg",
+          "unidadreferencia": "ML",
+          "principioactivo": "LIDOCAÍNA CLORHIDRATO MONOHIDRATO 106.65 MG EQUIVALENTE ALIDOCAÍNA CLORHIDRATO",
+          "formafarmaceutica": "SOLUCION INYECTABLE",
+          "concentracion": "C",
+          "fechaactivo": "02/10/2026",
+          "fechainactivo": null,
+          "atc": [
+            "C01BB01"
+          ],
+          "vias": [
+            "EPIDURAL",
+            "INTRADERMAL",
+            "INTRAVENOSA",
+            "PERINEURAL",
+            "SUBCUTANEA"
+          ],
+          "roles": [
+            [
+              "FABRICANTE",
+              "VITALIS S.A.C.I. PLANTA . NO.8"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "expediente": "20325287",
+      "producto": "LIDOJECT 2% VIAL X 20 ML SIN PRESERVANTE",
+      "registro": "INVIMA 2026M-0022737",
+      "titular": "VITALIS S.A.C.I.",
+      "clasificacion": "IV_ATC_mixta",
+      "atc": [
+        "C01BB01",
+        "N01BB02"
+      ],
+      "vias": [
+        "EPIDURAL",
+        "INTRADERMAL",
+        "INTRAVENOSA",
+        "PERINEURAL",
+        "SUBCUTANEA"
+      ],
+      "pagina_146422": 453,
+      "nominal_mg_ml": 20,
+      "volumen_activo_principal_ml": 20,
+      "ipp_vigente_verificada": false,
+      "indicacion_antiarritmica_producto_verificada": false,
+      "stock_verificado": false,
+      "dosis_activada": false,
+      "aprobado": false,
+      "dilucion_operativa": null,
+      "velocidad_operativa": null,
+      "cums": [
+        {
+          "consecutivocum": "1",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "1",
+          "descripcioncomercial": "CAJA POR 1 VIAL INCOLORO DE VIDRIO TIPO I CON TAPÓN DE BROMOBUTILO GRIS Y AGRAFE DE ALUMINIO CON FLIP-OFF DE POLIPROPILENO X 20 ML",
+          "cantidad": "20",
+          "unidadmedida": "mg",
+          "unidadreferencia": "ML",
+          "principioactivo": "LIDOCAÍNA CLORHIDRATO",
+          "formafarmaceutica": "SOLUCION INYECTABLE",
+          "concentracion": "C",
+          "fechaactivo": "03/10/2026",
+          "fechainactivo": null,
+          "atc": [
+            "C01BB01",
+            "N01BB02"
+          ],
+          "vias": [
+            "EPIDURAL",
+            "INTRADERMAL",
+            "INTRAVENOSA",
+            "PERINEURAL",
+            "SUBCUTANEA"
+          ],
+          "roles": [
+            [
+              "FABRICANTE",
+              "VITALIS S.A.C.I."
+            ]
+          ]
+        },
+        {
+          "consecutivocum": "2",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "10",
+          "descripcioncomercial": "CAJA POR 10 VIALES INCOLOROS DE VIDRIO TIPO I CON TAPÓN DE BROMOBUTILO GRIS Y AGRAFE DE ALUMINIO CON FLIP-OFF DE POLIPROPILENO X 20 ML C/U",
+          "cantidad": "20",
+          "unidadmedida": "mg",
+          "unidadreferencia": "ML",
+          "principioactivo": "LIDOCAÍNA CLORHIDRATO",
+          "formafarmaceutica": "SOLUCION INYECTABLE",
+          "concentracion": "C",
+          "fechaactivo": "05/06/2026",
+          "fechainactivo": null,
+          "atc": [
+            "C01BB01",
+            "N01BB02"
+          ],
+          "vias": [
+            "EPIDURAL",
+            "INTRADERMAL",
+            "INTRAVENOSA",
+            "PERINEURAL",
+            "SUBCUTANEA"
+          ],
+          "roles": [
+            [
+              "FABRICANTE",
+              "VITALIS S.A.C.I."
+            ]
+          ]
+        },
+        {
+          "consecutivocum": "3",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "50",
+          "descripcioncomercial": "CAJA POR 50 VIALES INCOLOROS DE VIDRIO TIPO I CON TAPÓN DE BROMOBUTILO GRIS Y AGRAFE DE ALUMINIO CON FLIP-OFF DE POLIPROPILENO X 20 ML C/U",
+          "cantidad": "20",
+          "unidadmedida": "mg",
+          "unidadreferencia": "ML",
+          "principioactivo": "LIDOCAÍNA CLORHIDRATO",
+          "formafarmaceutica": "SOLUCION INYECTABLE",
+          "concentracion": "C",
+          "fechaactivo": "05/06/2026",
+          "fechainactivo": null,
+          "atc": [
+            "C01BB01",
+            "N01BB02"
+          ],
+          "vias": [
+            "EPIDURAL",
+            "INTRADERMAL",
+            "INTRAVENOSA",
+            "PERINEURAL",
+            "SUBCUTANEA"
+          ],
+          "roles": [
+            [
+              "FABRICANTE",
+              "VITALIS S.A.C.I."
+            ]
+          ]
+        },
+        {
+          "consecutivocum": "4",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "cantidadcum": "100",
+          "descripcioncomercial": "CAJA POR 100 VIALES INCOLOROS DE VIDRIO TIPO I CON TAPÓN DE BROMOBUTILO GRIS Y AGRAFE DE ALUMINIO CON FLIP-OFF DE POLIPROPILENO X 20 ML C/U",
+          "cantidad": "20",
+          "unidadmedida": "mg",
+          "unidadreferencia": "ML",
+          "principioactivo": "LIDOCAÍNA CLORHIDRATO",
+          "formafarmaceutica": "SOLUCION INYECTABLE",
+          "concentracion": "C",
+          "fechaactivo": "05/06/2026",
+          "fechainactivo": null,
+          "atc": [
+            "C01BB01",
+            "N01BB02"
+          ],
+          "vias": [
+            "EPIDURAL",
+            "INTRADERMAL",
+            "INTRAVENOSA",
+            "PERINEURAL",
+            "SUBCUTANEA"
+          ],
+          "roles": [
+            [
+              "FABRICANTE",
+              "VITALIS S.A.C.I."
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "excluidos": [
+    {
+      "expediente": "22916",
+      "producto": "PROCTO-GLYVENOL CREMA",
+      "atc": [
+        "C05AX05"
+      ],
+      "vias": [
+        "RECTAL"
+      ],
+      "cums": 4,
+      "activos_nominales": 4,
+      "muestras_activas": 2,
+      "motivo": "sin_via_IV_o_formulacion_no_cardiaca"
+    },
+    {
+      "expediente": "31540",
+      "producto": "ROXICAINA® 2% SIMPLE",
+      "atc": [
+        "N01BB02"
+      ],
+      "vias": [
+        "INFILTRATIVA - BLOQUEOS"
+      ],
+      "cums": 8,
+      "activos_nominales": 4,
+      "muestras_activas": 2,
+      "motivo": "sin_via_IV_o_formulacion_no_cardiaca"
+    },
+    {
+      "expediente": "32258",
+      "producto": "XYLOPROCTO ® UNGÛENTO",
+      "atc": [
+        "C05AA01",
+        "C05AD01",
+        "D02AB99"
+      ],
+      "vias": [
+        "RECTAL"
+      ],
+      "cums": 3,
+      "activos_nominales": 3,
+      "muestras_activas": 2,
+      "motivo": "sin_via_IV_o_formulacion_no_cardiaca"
+    },
+    {
+      "expediente": "37785",
+      "producto": "LIDOCAINA 2% E-80 CON EPINEFRINA 1:80000",
+      "atc": [
+        "N01BB52"
+      ],
+      "vias": [
+        "INFILTRATIVA - LOCAL"
+      ],
+      "cums": 31,
+      "activos_nominales": 12,
+      "muestras_activas": 4,
+      "motivo": "sin_via_IV_o_formulacion_no_cardiaca"
+    },
+    {
+      "expediente": "37786",
+      "producto": "LIDOCAINA AL 2%",
+      "atc": [
+        "N01BB02"
+      ],
+      "vias": [
+        "INFILTRATIVA - LOCAL"
+      ],
+      "cums": 30,
+      "activos_nominales": 4,
+      "muestras_activas": 2,
+      "motivo": "sin_via_IV_o_formulacion_no_cardiaca"
+    },
+    {
+      "expediente": "39002",
+      "producto": "ROXICAINA® JALEA AL 2%",
+      "atc": [
+        "N01BB02"
+      ],
+      "vias": [
+        "TOPICA (EXTERNA)"
+      ],
+      "cums": 3,
+      "activos_nominales": 2,
+      "muestras_activas": 1,
+      "motivo": "sin_via_IV_o_formulacion_no_cardiaca"
+    },
+    {
+      "expediente": "39005",
+      "producto": "ROXICAINA® POMADA",
+      "atc": [
+        "N01BB02"
+      ],
+      "vias": [
+        "TOPICA (EXTERNA)"
+      ],
+      "cums": 6,
+      "activos_nominales": 4,
+      "muestras_activas": 2,
+      "motivo": "sin_via_IV_o_formulacion_no_cardiaca"
+    },
+    {
+      "expediente": "39224",
+      "producto": "ROXICAINA ® VISCOSA",
+      "atc": [
+        "N01BB02"
+      ],
+      "vias": [
+        "TOPICA (EXTERNA)"
+      ],
+      "cums": 3,
+      "activos_nominales": 3,
+      "muestras_activas": 1,
+      "motivo": "sin_via_IV_o_formulacion_no_cardiaca"
+    },
+    {
+      "expediente": "39293",
+      "producto": "LIDOPROCTO® SUPOSITORIOS",
+      "atc": [
+        "N01BB52"
+      ],
+      "vias": [
+        "RECTAL"
+      ],
+      "cums": 3,
+      "activos_nominales": 2,
+      "muestras_activas": 1,
+      "motivo": "sin_via_IV_o_formulacion_no_cardiaca"
+    },
+    {
+      "expediente": "50709",
+      "producto": "ROXICAINA® ATOMIZADOR",
+      "atc": [
+        "N01BB02"
+      ],
+      "vias": [
+        "TOPICA (EXTERNA)"
+      ],
+      "cums": 4,
+      "activos_nominales": 3,
+      "muestras_activas": 1,
+      "motivo": "sin_via_IV_o_formulacion_no_cardiaca"
+    },
+    {
+      "expediente": "218965",
+      "producto": "ANESTECIN® CREMA",
+      "atc": [
+        "N01BB52"
+      ],
+      "vias": [
+        "TOPICA (EXTERNA)"
+      ],
+      "cums": 5,
+      "activos_nominales": 2,
+      "muestras_activas": 1,
+      "motivo": "sin_via_IV_o_formulacion_no_cardiaca"
+    },
+    {
+      "expediente": "225311",
+      "producto": "OTIRILIN SOLUCIÓN ÓTICA",
+      "atc": [
+        "N01BB52"
+      ],
+      "vias": [
+        "OTICO AURICULAR"
+      ],
+      "cums": 3,
+      "activos_nominales": 3,
+      "muestras_activas": 2,
+      "motivo": "sin_via_IV_o_formulacion_no_cardiaca"
+    },
+    {
+      "expediente": "227028",
+      "producto": "PROCTO - GLYVENOL® SUPOSITORIOS",
+      "atc": [
+        "N01BB52"
+      ],
+      "vias": [
+        "RECTAL"
+      ],
+      "cums": 2,
+      "activos_nominales": 2,
+      "muestras_activas": 1,
+      "motivo": "sin_via_IV_o_formulacion_no_cardiaca"
+    },
+    {
+      "expediente": "19914040",
+      "producto": "AXTAR®1G POLVO ESTERIL PARA INYECCION",
+      "atc": [
+        "J01DD54"
+      ],
+      "vias": [
+        "INTRAMUSCULAR"
+      ],
+      "cums": 3,
+      "activos_nominales": 3,
+      "muestras_activas": 1,
+      "motivo": "sin_via_IV_o_formulacion_no_cardiaca"
+    },
+    {
+      "expediente": "19927232",
+      "producto": "NEWCAINA® 2% E80",
+      "atc": [
+        "N01BB52"
+      ],
+      "vias": [
+        "INFILTRATIVA - LOCAL"
+      ],
+      "cums": 24,
+      "activos_nominales": 12,
+      "muestras_activas": 4,
+      "motivo": "sin_via_IV_o_formulacion_no_cardiaca"
+    },
+    {
+      "expediente": "19929371",
+      "producto": "LIDOCAINA 2% E-100",
+      "atc": [
+        "N01BB52"
+      ],
+      "vias": [
+        "INTRADERMAL",
+        "PERINEURAL",
+        "SUBCUTANEA"
+      ],
+      "cums": 58,
+      "activos_nominales": 24,
+      "muestras_activas": 8,
+      "motivo": "sin_via_IV_o_formulacion_no_cardiaca"
+    },
+    {
+      "expediente": "19935632",
+      "producto": "B-VIT HT",
+      "atc": [
+        "A11DA01"
+      ],
+      "vias": [
+        "INTRAMUSCULAR"
+      ],
+      "cums": 10,
+      "activos_nominales": 10,
+      "muestras_activas": 2,
+      "motivo": "sin_via_IV_o_formulacion_no_cardiaca"
+    },
+    {
+      "expediente": "19975980",
+      "producto": "TRICLIMBAC SOLUCION OTICA",
+      "atc": [
+        "S01BA06",
+        "S02DA01",
+        "S03AA07"
+      ],
+      "vias": [
+        "OTICO AURICULAR"
+      ],
+      "cums": 2,
+      "activos_nominales": 1,
+      "muestras_activas": 0,
+      "motivo": "sin_via_IV_o_formulacion_no_cardiaca"
+    },
+    {
+      "expediente": "19980849",
+      "producto": "LIDOCAINA HCL 2% JALEA ESTERIL",
+      "atc": [
+        "R02AD02"
+      ],
+      "vias": [
+        "TOPICA (EXTERNA)",
+        "URETRAL"
+      ],
+      "cums": 1,
+      "activos_nominales": 1,
+      "muestras_activas": 0,
+      "motivo": "sin_via_IV_o_formulacion_no_cardiaca"
+    },
+    {
+      "expediente": "19982562",
+      "producto": "VERSATIS® 5% PARCHES",
+      "atc": [
+        "N01BB02"
+      ],
+      "vias": [
+        "TOPICA (EXTERNA)"
+      ],
+      "cums": 9,
+      "activos_nominales": 9,
+      "muestras_activas": 3,
+      "motivo": "sin_via_IV_o_formulacion_no_cardiaca"
+    },
+    {
+      "expediente": "19985549",
+      "producto": "TORCREMA PROCTOLOGICA",
+      "atc": [
+        "C05AA09"
+      ],
+      "vias": [
+        "RECTAL"
+      ],
+      "cums": 3,
+      "activos_nominales": 3,
+      "muestras_activas": 0,
+      "motivo": "sin_via_IV_o_formulacion_no_cardiaca"
+    },
+    {
+      "expediente": "19986087",
+      "producto": "NENEDENT® GOTAS",
+      "atc": [
+        "N01BB02"
+      ],
+      "vias": [
+        "BUCAL"
+      ],
+      "cums": 4,
+      "activos_nominales": 4,
+      "muestras_activas": 1,
+      "motivo": "sin_via_IV_o_formulacion_no_cardiaca"
+    },
+    {
+      "expediente": "20006939",
+      "producto": "PANOTIL®ß",
+      "atc": [
+        "A01AB08",
+        "A07AA05",
+        "A07EA04",
+        "C01BB01"
+      ],
+      "vias": [
+        "OTICO AURICULAR"
+      ],
+      "cums": 4,
+      "activos_nominales": 2,
+      "muestras_activas": 1,
+      "motivo": "ótico_combination_ATC_erróneo_o_no_específico"
+    },
+    {
+      "expediente": "20021553",
+      "producto": "LIDOMAX®",
+      "atc": [
+        "N01BB02"
+      ],
+      "vias": [
+        "TOPICA (EXTERNA)"
+      ],
+      "cums": 15,
+      "activos_nominales": 10,
+      "muestras_activas": 4,
+      "motivo": "sin_via_IV_o_formulacion_no_cardiaca"
+    },
+    {
+      "expediente": "20050067",
+      "producto": "INSTILLAGEL®",
+      "atc": [
+        "N01BB52"
+      ],
+      "vias": [
+        "TOPICA (EXTERNA)"
+      ],
+      "cums": 9,
+      "activos_nominales": 9,
+      "muestras_activas": 1,
+      "motivo": "sin_via_IV_o_formulacion_no_cardiaca"
+    },
+    {
+      "expediente": "20078109",
+      "producto": "OTICAINA FORTE SOLUCION OTICA",
+      "atc": [
+        "S03CA06"
+      ],
+      "vias": [
+        "OTICO AURICULAR"
+      ],
+      "cums": 3,
+      "activos_nominales": 3,
+      "muestras_activas": 1,
+      "motivo": "sin_via_IV_o_formulacion_no_cardiaca"
+    },
+    {
+      "expediente": "20101039",
+      "producto": "CHIQUIDENT® GOTAS",
+      "atc": [
+        "N01BB02"
+      ],
+      "vias": [
+        "BUCAL"
+      ],
+      "cums": 16,
+      "activos_nominales": 16,
+      "muestras_activas": 4,
+      "motivo": "sin_via_IV_o_formulacion_no_cardiaca"
+    },
+    {
+      "expediente": "20101043",
+      "producto": "MEBUCAINA® FORTE",
+      "atc": [
+        "N01BB52"
+      ],
+      "vias": [
+        "BUCAL"
+      ],
+      "cums": 8,
+      "activos_nominales": 8,
+      "muestras_activas": 1,
+      "motivo": "sin_via_IV_o_formulacion_no_cardiaca"
+    },
+    {
+      "expediente": "20102660",
+      "producto": "FIXAMICIN DOL®",
+      "atc": [
+        "S03CA06"
+      ],
+      "vias": [
+        "TOPICA (EXTERNA)"
+      ],
+      "cums": 4,
+      "activos_nominales": 4,
+      "muestras_activas": 2,
+      "motivo": "sin_via_IV_o_formulacion_no_cardiaca"
+    },
+    {
+      "expediente": "20139622",
+      "producto": "LIDOCAINA HIDROCORTISONA UNGÜENTO.",
+      "atc": [
+        "N01BB52"
+      ],
+      "vias": [
+        "RECTAL"
+      ],
+      "cums": 4,
+      "activos_nominales": 4,
+      "muestras_activas": 2,
+      "motivo": "sin_via_IV_o_formulacion_no_cardiaca"
+    },
+    {
+      "expediente": "20139767",
+      "producto": "DOL B VIT",
+      "atc": [
+        "M01AB05"
+      ],
+      "vias": [
+        "INTRAMUSCULAR"
+      ],
+      "cums": 3,
+      "activos_nominales": 3,
+      "muestras_activas": 1,
+      "motivo": "sin_via_IV_o_formulacion_no_cardiaca"
+    },
+    {
+      "expediente": "20161880",
+      "producto": "NEWCAINA SP 100",
+      "atc": [
+        "N01BB52"
+      ],
+      "vias": [
+        "INFILTRATIVA - LOCAL"
+      ],
+      "cums": 20,
+      "activos_nominales": 12,
+      "muestras_activas": 4,
+      "motivo": "sin_via_IV_o_formulacion_no_cardiaca"
+    },
+    {
+      "expediente": "20192008",
+      "producto": "EVIDOL",
+      "atc": [
+        "M01AB05"
+      ],
+      "vias": [
+        "INTRAMUSCULAR"
+      ],
+      "cums": 3,
+      "activos_nominales": 3,
+      "muestras_activas": 1,
+      "motivo": "sin_via_IV_o_formulacion_no_cardiaca"
+    },
+    {
+      "expediente": "20195590",
+      "producto": "B- VIT DOBLE CAMARA INYECTABLE",
+      "atc": [
+        "B03BA51"
+      ],
+      "vias": [
+        "INTRAMUSCULAR"
+      ],
+      "cums": 5,
+      "activos_nominales": 5,
+      "muestras_activas": 2,
+      "motivo": "sin_via_IV_o_formulacion_no_cardiaca"
+    },
+    {
+      "expediente": "20231452",
+      "producto": "EMLA® CREMA",
+      "atc": [
+        "N01BB52"
+      ],
+      "vias": [
+        "TOPICA (EXTERNA)"
+      ],
+      "cums": 2,
+      "activos_nominales": 2,
+      "muestras_activas": 1,
+      "motivo": "sin_via_IV_o_formulacion_no_cardiaca"
+    },
+    {
+      "expediente": "20234151",
+      "producto": "VENISCIN UNGÜENTO",
+      "atc": [
+        "N01BB52"
+      ],
+      "vias": [
+        "TOPICA (EXTERNA)"
+      ],
+      "cums": 2,
+      "activos_nominales": 1,
+      "muestras_activas": 0,
+      "motivo": "sin_via_IV_o_formulacion_no_cardiaca"
+    },
+    {
+      "expediente": "20265430",
+      "producto": "AXIFER FARMET ®",
+      "atc": [
+        "N01BB52"
+      ],
+      "vias": [
+        "RECTAL"
+      ],
+      "cums": 2,
+      "activos_nominales": 2,
+      "muestras_activas": 0,
+      "motivo": "sin_via_IV_o_formulacion_no_cardiaca"
+    }
+  ],
+  "historicos_selectivos": [
+    {
+      "expediente": "31539",
+      "estado": "temporal_no_comercializado",
+      "doc": 146420,
+      "pagina": 2
+    },
+    {
+      "expediente": "20251088",
+      "estado": "temporal_no_comercializado",
+      "doc": 146420,
+      "pagina": 82
+    }
+  ],
+  "contraste": {
+    "solo_documental": true,
+    "acta_2018_2pct": {
+      "mg_ml": 20,
+      "carga_mg_kg": [
+        1,
+        1.5
+      ],
+      "carga_literal_mg": [
+        50,
+        100
+      ],
+      "velocidad_mg_min": [
+        25,
+        50
+      ],
+      "repeticion_min": [
+        5,
+        10
+      ],
+      "max_literal_mg_h": 300,
+      "max_aprox_mg_kg": 3,
+      "infusion_mcg_kg_min": [
+        15,
+        55
+      ],
+      "infusion_mg_min": [
+        1,
+        4
+      ],
+      "volumen_literal_ml_min": [
+        0.5,
+        2
+      ],
+      "concentracion_final_explicita": false
+    },
+    "acta_2023_metilparabeno": {
+      "mg_ml": [
+        10,
+        20
+      ],
+      "no_IV": true,
+      "no_epidural": true
+    },
+    "acta_2025_1pct": {
+      "mg_ml": 10,
+      "indicacion": "Anestésico Local",
+      "expediente": "43735",
+      "antiarritmica_explicita": false
+    },
+    "aha_2025_paro": {
+      "dosis_mg_kg": [
+        [
+          1,
+          1.5
+        ],
+        [
+          0.5,
+          0.75
+        ]
+      ],
+      "vias": [
+        "IV",
+        "IO"
+      ]
+    },
+    "erc_2025_paro": {
+      "dosis_mg": [
+        100,
+        50
+      ],
+      "descarga_adicional": 5
+    },
+    "last_no_lidocaina": true,
+    "ropsohn_link_errado_registro": "2023M-0021154",
+    "aemps_2021": {
+      "bolos_mg_kg": [
+        1,
+        1.5
+      ],
+      "repeticion_mg_kg": [
+        0.5,
+        0.75
+      ],
+      "intervalo_min": [
+        5,
+        10
+      ],
+      "max_mg_h": [
+        200,
+        300
+      ],
+      "infusion_mcg_kg_min": [
+        20,
+        50
+      ],
+      "infusion_mg_min": [
+        1,
+        4
+      ]
+    },
+    "dailymed": {
+      "bolos_mg": [
+        50,
+        100
+      ],
+      "velocidad_mg_min": [
+        25,
+        50
+      ],
+      "repeticion_min": 5,
+      "max_mg_h": [
+        200,
+        300
+      ],
+      "infusion_mg_min": [
+        1,
+        4
+      ]
+    }
+  },
+  "hallazgos": [
+    "LID01",
+    "LID02",
+    "LID03",
+    "LID04",
+    "LID05",
+    "LID06",
+    "LID07",
+    "LID08",
+    "LID09",
+    "LID10",
+    "LID11",
+    "LID12",
+    "LID13",
+    "LID14",
+    "LID15",
+    "LID16",
+    "LID17",
+    "LID18"
+  ]
+}
