@@ -1,0 +1,673 @@
+{
+  "solo_documental": true,
+  "aprobado": false,
+  "dosis_activada": false,
+  "motor_modificado": false,
+  "base": "3adb3153a12c72a0339a1bdefc76c508e97516cc",
+  "base_hipercalemia": "c388734901f8da971b47b1608a1a17aa46351a08",
+  "base_gluconato": "b261970d09e565835efd5e60ceeece037c9f48f2",
+  "rutas": [
+    [
+      "Urgencias",
+      "Endocrino y metabólico",
+      "Hipercalemia"
+    ],
+    [
+      "Urgencias",
+      "Cardiovascular",
+      "Paro cardiorrespiratorio"
+    ],
+    [
+      "Urgencias",
+      "Endocrino y metabólico",
+      "Alteraciones de electrolitos"
+    ],
+    [
+      "Urgencias",
+      "Ginecoobstetricia",
+      "Trastornos hipertensivos del embarazo"
+    ],
+    [
+      "Urgencias",
+      "Intoxicaciones y exposiciones",
+      "Intoxicación aguda"
+    ]
+  ],
+  "conteos": {
+    "filas_raw": 730,
+    "expedientes_excluidos": 45,
+    "filas_hidratadas": 5582,
+    "cum_excluidos": 502,
+    "cum_monocomponente": 0,
+    "atc_B05XA07": 0,
+    "control_filas": 36,
+    "control_expediente": "19979159",
+    "insertos_colombianos_finales": 0,
+    "grupos_nuevos_con_cum": 0
+  },
+  "productos_excluidos": [
+    {
+      "expediente": "19900234",
+      "producto": "BERIPLAST® P 3 ML",
+      "atc": "B02BD07",
+      "via": "INTRALESIONAL",
+      "componentes_distintos": 5,
+      "filas": 30,
+      "cum": 3,
+      "excluido": true
+    },
+    {
+      "expediente": "19900235",
+      "producto": "BERIPLAST®1 ML",
+      "atc": "B02BC30",
+      "via": "INTRALESIONAL",
+      "componentes_distintos": 5,
+      "filas": 10,
+      "cum": 1,
+      "excluido": true
+    },
+    {
+      "expediente": "19927200",
+      "producto": "CAPD/DPCA 2 SOLUCIÓN PARA DIÁLISIS PERITONEAL",
+      "atc": "B05DA99",
+      "via": "INTRAPERITONEAL",
+      "componentes_distintos": 5,
+      "filas": 115,
+      "cum": 23,
+      "excluido": true
+    },
+    {
+      "expediente": "19927201",
+      "producto": "CAPD/DPCA 3 SOLUCION ESTERIL PARA DIALISIS PERITONEAL",
+      "atc": "B05DB99",
+      "via": "INTRAPERITONEAL",
+      "componentes_distintos": 5,
+      "filas": 90,
+      "cum": 18,
+      "excluido": true
+    },
+    {
+      "expediente": "19927203",
+      "producto": "CAPD/DPCA 4 SOLUCIÓN PARA DIÁLISIS PERITONEAL",
+      "atc": "B05DB99",
+      "via": "INTRAPERITONEAL",
+      "componentes_distintos": 5,
+      "filas": 85,
+      "cum": 17,
+      "excluido": true
+    },
+    {
+      "expediente": "19942561",
+      "producto": "LACTATO DE RINGER SOLUCION INYECTABLE (SOLUCION HARTMANN)",
+      "atc": "B05XA30",
+      "via": "INTRAVENOSA",
+      "componentes_distintos": 4,
+      "filas": 44,
+      "cum": 11,
+      "excluido": true
+    },
+    {
+      "expediente": "19950325",
+      "producto": "SOLUCIONDP PISA 1.5 %",
+      "atc": "B05BB01",
+      "via": "INTRAPERITONEAL",
+      "componentes_distintos": 5,
+      "filas": 40,
+      "cum": 4,
+      "excluido": true
+    },
+    {
+      "expediente": "19963240",
+      "producto": "SOLUCION LACTATO DE RINGER",
+      "atc": "B05XA30",
+      "via": "INTRAVENOSA",
+      "componentes_distintos": 4,
+      "filas": 8,
+      "cum": 2,
+      "excluido": true
+    },
+    {
+      "expediente": "19963605",
+      "producto": "EXTRANEAL",
+      "atc": "B05DA92",
+      "via": "INTRAPERITONEAL",
+      "componentes_distintos": 5,
+      "filas": 60,
+      "cum": 4,
+      "excluido": true
+    },
+    {
+      "expediente": "19979159",
+      "producto": "SOLUCION HT PISA (CLORURO CALCIO DIHIDRATO 0.02 G + CLORURO DE POTASIO 0.03 G + CLORURO DE SODIO 0.60 G + LACTATO DE SODIO 0.31 G POR CADA 100 ML DE SOLUCION INYECTABLE)",
+      "atc": "B05BB01",
+      "via": "INTRAVENOSA",
+      "componentes_distintos": 4,
+      "filas": 36,
+      "cum": 3,
+      "excluido": true
+    },
+    {
+      "expediente": "19993863",
+      "producto": "ELECTROLIT®",
+      "atc": "A07CA99",
+      "via": "ORAL",
+      "componentes_distintos": 6,
+      "filas": 1128,
+      "cum": 94,
+      "excluido": true
+    },
+    {
+      "expediente": "20002144",
+      "producto": "TISSEEL® CONGELADO",
+      "atc": "B02BC30",
+      "via": "INTRALESIONAL",
+      "componentes_distintos": 4,
+      "filas": 72,
+      "cum": 9,
+      "excluido": true
+    },
+    {
+      "expediente": "20002154",
+      "producto": "TISSEEL LYO",
+      "atc": "B02BC30",
+      "via": "INTRALESIONAL",
+      "componentes_distintos": 4,
+      "filas": 36,
+      "cum": 3,
+      "excluido": true
+    },
+    {
+      "expediente": "20005003",
+      "producto": "ISOFUNDIN® SOLUCION INYECTABLE",
+      "atc": "B05BB01",
+      "via": "INTRAVENOSA",
+      "componentes_distintos": 6,
+      "filas": 60,
+      "cum": 10,
+      "excluido": true
+    },
+    {
+      "expediente": "20009963",
+      "producto": "DIANEAL BAJOCALCIO CON DEXTROSA AL 4.25%",
+      "atc": "B05DA99",
+      "via": "INTRAPERITONEAL",
+      "componentes_distintos": 5,
+      "filas": 120,
+      "cum": 24,
+      "excluido": true
+    },
+    {
+      "expediente": "20009964",
+      "producto": "DIANEAL BAJO CALCIO CON DEXTROSA AL 1.5%",
+      "atc": "B05DA99",
+      "via": "INTRAPERITONEAL",
+      "componentes_distintos": 5,
+      "filas": 120,
+      "cum": 24,
+      "excluido": true
+    },
+    {
+      "expediente": "20009965",
+      "producto": "DIANEAL BAJO CALCIO CON DEXTROSA AL 2.5%.",
+      "atc": "B05DA99",
+      "via": "INTRAPERITONEAL",
+      "componentes_distintos": 5,
+      "filas": 50,
+      "cum": 10,
+      "excluido": true
+    },
+    {
+      "expediente": "20020814",
+      "producto": "SOLUCION DE RINGER CON LACTATO",
+      "atc": "B05XA30",
+      "via": "INTRAVENOSA",
+      "componentes_distintos": 4,
+      "filas": 40,
+      "cum": 5,
+      "excluido": true
+    },
+    {
+      "expediente": "20022622",
+      "producto": "NUTRIFLEXLIPID SPECIAL",
+      "atc": "B05BA10",
+      "via": "INTRAVENOSA",
+      "componentes_distintos": 27,
+      "filas": 378,
+      "cum": 7,
+      "excluido": true
+    },
+    {
+      "expediente": "20022732",
+      "producto": "SOLUCIÓN SALINABALANCEADA ESTÉRIL",
+      "atc": "V07AB98",
+      "via": "INTRAOCULAR",
+      "componentes_distintos": 6,
+      "filas": 12,
+      "cum": 2,
+      "excluido": true
+    },
+    {
+      "expediente": "20029060",
+      "producto": "SOLUCIÓN SALINA BALANCEADA",
+      "atc": "V07AB98",
+      "via": "INTRAOCULAR",
+      "componentes_distintos": 6,
+      "filas": 6,
+      "cum": 1,
+      "excluido": true
+    },
+    {
+      "expediente": "20029994",
+      "producto": "GELOFUSINE® ISO 4%",
+      "atc": "B05AA06",
+      "via": "INTRAVENOSA",
+      "componentes_distintos": 6,
+      "filas": 36,
+      "cum": 3,
+      "excluido": true
+    },
+    {
+      "expediente": "20033258",
+      "producto": "OLIMEL N9 E",
+      "atc": "B05BA10",
+      "via": "INTRAVENOSA",
+      "componentes_distintos": 24,
+      "filas": 240,
+      "cum": 5,
+      "excluido": true
+    },
+    {
+      "expediente": "20033290",
+      "producto": "PERIOLIMEL N 4 E",
+      "atc": "B05BA10",
+      "via": "INTRAVENOSA",
+      "componentes_distintos": 24,
+      "filas": 240,
+      "cum": 5,
+      "excluido": true
+    },
+    {
+      "expediente": "20042629",
+      "producto": "PEDIASOL® 30",
+      "atc": "B05BB02",
+      "via": "ORAL",
+      "componentes_distintos": 6,
+      "filas": 72,
+      "cum": 12,
+      "excluido": true
+    },
+    {
+      "expediente": "20055559",
+      "producto": "LACTATO DE RINGER (SOLUCION HARTMANN)",
+      "atc": "B05BB01",
+      "via": "INTRAVENOSA",
+      "componentes_distintos": 4,
+      "filas": 72,
+      "cum": 18,
+      "excluido": true
+    },
+    {
+      "expediente": "20057807",
+      "producto": "NUMETA® G 19% E",
+      "atc": "B05BA10",
+      "via": "INTRAVENOSA",
+      "componentes_distintos": 27,
+      "filas": 54,
+      "cum": 1,
+      "excluido": true
+    },
+    {
+      "expediente": "20061748",
+      "producto": "SMOFKABIVEN® PERIFERICO EMULSION PARA INFUSION",
+      "atc": "B05BA10",
+      "via": "PARENTERAL",
+      "componentes_distintos": 27,
+      "filas": 486,
+      "cum": 9,
+      "excluido": true
+    },
+    {
+      "expediente": "20118686",
+      "producto": "NUMETA G 13% E.",
+      "atc": "B05BA10",
+      "via": "INTRAVENOSA",
+      "componentes_distintos": 29,
+      "filas": 116,
+      "cum": 2,
+      "excluido": true
+    },
+    {
+      "expediente": "20144685",
+      "producto": "PEDIASOL® 30 ZINC",
+      "atc": "B05BB02",
+      "via": "ORAL",
+      "componentes_distintos": 8,
+      "filas": 128,
+      "cum": 16,
+      "excluido": true
+    },
+    {
+      "expediente": "20160183",
+      "producto": "LACTATO DE RINGER",
+      "atc": "B05CB99",
+      "via": "INFUSIÓN INTRAVENOSA",
+      "componentes_distintos": 4,
+      "filas": 8,
+      "cum": 2,
+      "excluido": true
+    },
+    {
+      "expediente": "20196076",
+      "producto": "HIDRASOL® 30 MEQ CON ZINC",
+      "atc": "B05BB02",
+      "via": "ORAL",
+      "componentes_distintos": 9,
+      "filas": 99,
+      "cum": 11,
+      "excluido": true
+    },
+    {
+      "expediente": "20216935",
+      "producto": "NUTRIFLEX® OMEGA PERI",
+      "atc": "B05BA01",
+      "via": "PERFUSION INTRAVENOSA",
+      "componentes_distintos": 28,
+      "filas": 168,
+      "cum": 3,
+      "excluido": true
+    },
+    {
+      "expediente": "20216947",
+      "producto": "NUTRIFLEX® OMEGA SPECIAL NOVO",
+      "atc": "B05BA02",
+      "via": "PERFUSION INTRAVENOSA",
+      "componentes_distintos": 28,
+      "filas": 504,
+      "cum": 9,
+      "excluido": true
+    },
+    {
+      "expediente": "20229839",
+      "producto": "HIDRAPLEN®",
+      "atc": "B05BB02",
+      "via": "ORAL",
+      "componentes_distintos": 7,
+      "filas": 14,
+      "cum": 2,
+      "excluido": true
+    },
+    {
+      "expediente": "20264068",
+      "producto": "SOLUCIÓN DE REHIDRATACIÓN ORAL 30 MEQ",
+      "atc": "A07CA99",
+      "via": "ORAL",
+      "componentes_distintos": 7,
+      "filas": 56,
+      "cum": 8,
+      "excluido": true
+    },
+    {
+      "expediente": "20264721",
+      "producto": "SOLUCIÓN DE REHIDRATACIÓN ORAL 30 MEQ",
+      "atc": "B05BB02",
+      "via": "ORAL",
+      "componentes_distintos": 6,
+      "filas": 48,
+      "cum": 8,
+      "excluido": true
+    },
+    {
+      "expediente": "206795",
+      "producto": "RINGER Y LACTATO DE SODIO PARA IRRIGACION",
+      "atc": "B05XA30",
+      "via": "TOPICA (EXTERNA)",
+      "componentes_distintos": 4,
+      "filas": 16,
+      "cum": 4,
+      "excluido": true
+    },
+    {
+      "expediente": "23282",
+      "producto": "DIANEAL PD- 2 CON DEXTROSAAL 2.5%",
+      "atc": "B05DA99",
+      "via": "INTRAPERITONEAL",
+      "componentes_distintos": 5,
+      "filas": 175,
+      "cum": 35,
+      "excluido": true
+    },
+    {
+      "expediente": "24068",
+      "producto": "BALANCED SALT SOLUTION B.S.S. ®",
+      "atc": "B05CB01",
+      "via": "INTRAOCULAR",
+      "componentes_distintos": 6,
+      "filas": 84,
+      "cum": 7,
+      "excluido": true
+    },
+    {
+      "expediente": "24281",
+      "producto": "DIANEAL PD-2 CON DEXTROSA AL 1.5%.",
+      "atc": "B05DA99",
+      "via": "INTRAPERITONEAL",
+      "componentes_distintos": 5,
+      "filas": 150,
+      "cum": 30,
+      "excluido": true
+    },
+    {
+      "expediente": "24283",
+      "producto": "DIANEAL PD-2 CON DEXTROSA AL 4.25% SOLUCION PARA DIALISIS PERITONEAL",
+      "atc": "B05DA99",
+      "via": "INTRAPERITONEAL",
+      "componentes_distintos": 5,
+      "filas": 90,
+      "cum": 18,
+      "excluido": true
+    },
+    {
+      "expediente": "27858",
+      "producto": "OQ-BALANS",
+      "atc": "B05CB10",
+      "via": "INTRAOCULAR",
+      "componentes_distintos": 6,
+      "filas": 168,
+      "cum": 14,
+      "excluido": true
+    },
+    {
+      "expediente": "32606",
+      "producto": "INYECCION DE LACTATO DE RINGER",
+      "atc": "B05XA30",
+      "via": "INTRAVENOSA",
+      "componentes_distintos": 4,
+      "filas": 12,
+      "cum": 3,
+      "excluido": true
+    },
+    {
+      "expediente": "32611",
+      "producto": "SOLUCION RINGER USP",
+      "atc": "B05XA30",
+      "via": "INTRAVENOSA",
+      "componentes_distintos": 3,
+      "filas": 6,
+      "cum": 2,
+      "excluido": true
+    }
+  ],
+  "norma": {
+    "pagina": 215,
+    "atc": "B05XA07",
+    "mg_sal": 1000,
+    "ml": 10,
+    "hidratacion_confirmada": false
+  },
+  "contrastes": {
+    "ukka": {
+      "mmol": 6.8,
+      "cloruro_ml": 10,
+      "cloruro_min": 5,
+      "gluconato_ml": 30,
+      "gluconato_min": 10,
+      "revaloracion_min": 5,
+      "grado_16_2a": "2C",
+      "grado_16_2b": "1C"
+    },
+    "di": {
+      "mg_ml": 100,
+      "ml": 10,
+      "masa_molar": 147.02
+    },
+    "hexa": {
+      "mg_ml": 100,
+      "ml": 10,
+      "masa_molar": 219.08,
+      "meq_10ml": 9.13
+    },
+    "uk14_7": {
+      "porcentaje": 14.7,
+      "mmol_10ml": 10,
+      "diluyente_volumen_min": 4,
+      "mmol_min_max": 1
+    },
+    "us": {
+      "mg_ml": 100,
+      "ca_elemental_mg_ml": 27,
+      "meq_ml": 1.4,
+      "ml_min_max": 1,
+      "adulto_mg": [
+        200,
+        1000
+      ],
+      "renal_inicio_mg": 200,
+      "pediatrico_mg_kg": [
+        2.7,
+        5
+      ],
+      "pediatrico_renal_mg_kg": 2.7,
+      "dispositivo_min_mg": 200,
+      "ceftriaxona_neonato_dias_max": 28
+    },
+    "rcuk_paro": {
+      "cloruro_ml": 10,
+      "bicarbonato_mmol": 50,
+      "separar_lineas_o_lavado": true
+    },
+    "coca": {
+      "n_aleatorizado": 397,
+      "n_analizado": 391,
+      "grupos": [
+        193,
+        198
+      ],
+      "retorno": [
+        37,
+        53
+      ],
+      "rr": 0.72,
+      "ic": [
+        0.49,
+        1.03
+      ],
+      "p": 0.09,
+      "detenido_precoz": true,
+      "excluye_indicacion_especifica": true
+    }
+  },
+  "barreras": {
+    "equivalencia_por_porcentaje": false,
+    "equivalencia_por_ampolla": false,
+    "calculo_ejecutable": false,
+    "stock_confirmado": false,
+    "presentacion_local_confirmada": false,
+    "dilucion_generica": false,
+    "velocidad_transferida": false,
+    "reinicio_extravasacion": false,
+    "repeticion_fija": false,
+    "paro_rutinario": false,
+    "paro_activado": false,
+    "mezcla_bicarbonato": false,
+    "ceftriaxona_simultanea": false,
+    "extrapolacion_pediatrica": false,
+    "pauta_digitálicos": false,
+    "pauta_hipocalcemia": false,
+    "sustitucion_obstetrica": false,
+    "otra_indicacion": false
+  },
+  "hallazgos": [
+    {
+      "id": "CC01",
+      "barrera": "No pauta única para todos los escenarios"
+    },
+    {
+      "id": "CC02",
+      "barrera": "No equivalencia por porcentaje"
+    },
+    {
+      "id": "CC03",
+      "barrera": "No equivalencia por ampolla"
+    },
+    {
+      "id": "CC04",
+      "barrera": "No conversión automática"
+    },
+    {
+      "id": "CC05",
+      "barrera": "No inventar presentación local"
+    },
+    {
+      "id": "CC06",
+      "barrera": "No usar mezclas como sustituto"
+    },
+    {
+      "id": "CC07",
+      "barrera": "No trasladar velocidad entre indicaciones"
+    },
+    {
+      "id": "CC08",
+      "barrera": "No dilución genérica"
+    },
+    {
+      "id": "CC09",
+      "barrera": "No reiniciar por vía lesionada"
+    },
+    {
+      "id": "CC10",
+      "barrera": "No repetición automática"
+    },
+    {
+      "id": "CC11",
+      "barrera": "No calcio rutinario"
+    },
+    {
+      "id": "CC12",
+      "barrera": "No activar pauta de paro"
+    },
+    {
+      "id": "CC13",
+      "barrera": "No mezcla calcio-bicarbonato"
+    },
+    {
+      "id": "CC14",
+      "barrera": "No extrapolar pauta pediátrica"
+    },
+    {
+      "id": "CC15",
+      "barrera": "No tratamiento de intoxicación digitálica por regla"
+    },
+    {
+      "id": "CC16",
+      "barrera": "No pauta de hipocalcemia predefinida"
+    },
+    {
+      "id": "CC17",
+      "barrera": "No reemplazar antídoto obstétrico por cloruro"
+    },
+    {
+      "id": "CC18",
+      "barrera": "No dosis de otra indicación ni población"
+    }
+  ]
+}
