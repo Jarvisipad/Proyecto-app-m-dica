@@ -1,0 +1,1404 @@
+{
+  "version": 1,
+  "fecha": "2026-12-31",
+  "padre": "de6be07b3c9f0079bb593520375ed2a759f24c09",
+  "base_html": "20f0fa216eacd877463931d62d762bc5723aef22",
+  "solo_documental": true,
+  "aprobado": false,
+  "dosis_activadas": false,
+  "motor_modificado": false,
+  "rutas": [
+    [
+      "Urgencias",
+      "Digestivo y urinario",
+      "Dolor abdominal"
+    ],
+    [
+      "Urgencias",
+      "Infecciones",
+      "Fiebre aguda"
+    ]
+  ],
+  "contraste": [
+    [
+      "Urgencias",
+      "Infecciones",
+      "Dengue"
+    ],
+    [
+      "Urgencias",
+      "Neurológico",
+      "Cefalea aguda"
+    ],
+    [
+      "Salud territorial",
+      "Vectores",
+      "Fiebre amarilla"
+    ]
+  ],
+  "matriz_anterior_blob": "c82a035925aae67f2db70e7f1e3f99107afe4a2d",
+  "conteo": {
+    "filas": 58,
+    "expedientes": 10,
+    "cum": 34,
+    "activos": 26,
+    "muestras": 5,
+    "control_filas": 58,
+    "reclasificados": [
+      10,
+      34,
+      26,
+      5
+    ],
+    "nuevos_acumulado": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "nominal10": [
+      9,
+      31,
+      23,
+      4
+    ],
+    "concentrado": [
+      1,
+      3,
+      3,
+      1
+    ],
+    "historicos_filas": 0
+  },
+  "query_sha256": {
+    "raw": "8b15bd751ddd690cd8ff0713bf7dc73724d213e9276ec2f3ddd5c817be765e3e",
+    "hydrate": "22e36bfb637f2c95c8eb844160f8a3142533672be34b47b1ab3b003c9844ae23",
+    "control": "8b15bd751ddd690cd8ff0713bf7dc73724d213e9276ec2f3ddd5c817be765e3e",
+    "historical": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  "productos": [
+    {
+      "expediente": "20025495",
+      "producto": "TRAUCET®",
+      "registro": "INVIMA 2023M-0012054-R2",
+      "titular": "LABORATORIOS MEDIFARMA S.A.S",
+      "forma_literal": "SOLUCION INYECTABLE",
+      "literal": [
+        "10",
+        "mg",
+        "ML DE SOLUCION INYECTABLE"
+      ],
+      "vias": [
+        "INTRAVENOSA"
+      ],
+      "grupo": "nominal_10mg_ml",
+      "mg_ml_nominal": 10,
+      "ipp_verificado": false,
+      "preparacion_verificada": false,
+      "registro_noviembre": {
+        "pagina": 184,
+        "fila": 3849
+      },
+      "reutilizado": true,
+      "resumen": [
+        10,
+        10,
+        5,
+        0
+      ],
+      "cum": [
+        {
+          "id": "20025495-1",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "presentacion": "CAJA CON 1 FRASCO VIAL POR 100 ML EN VIDRIO TIPO I CON TAPON DE CAUCHO . AGRAFE DE ALUMINIO Y SELLO FLIP-OFF CON EQUIPO DE VENOC",
+          "volumen_envase_ml": 100,
+          "mg_envase_nominal": 1000,
+          "filas": 1,
+          "roles": [
+            "LABORATORIOS MEDIFARMA S.A.S."
+          ],
+          "stock_ips": null,
+          "habilitado": false
+        },
+        {
+          "id": "20025495-2",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "presentacion": "BOLSA PLASTICA DE POLIPROPILENO COEXTRUIDO X 50 ML EMPACADO EN FOIL DE ALUMINIO",
+          "volumen_envase_ml": 50,
+          "mg_envase_nominal": 500,
+          "filas": 1,
+          "roles": [
+            "LABORATORIOS MEDIFARMA S.A.S."
+          ],
+          "stock_ips": null,
+          "habilitado": false
+        },
+        {
+          "id": "20025495-3",
+          "estado": "Activo",
+          "muestra": "No",
+          "presentacion": "BOLSA PLASTICA DE POLIPROPILENO COEXTRUIDO X 100 ML EMPACADO EN FOIL DE ALUMINIO",
+          "volumen_envase_ml": 100,
+          "mg_envase_nominal": 1000,
+          "filas": 1,
+          "roles": [
+            "LABORATORIOS MEDIFARMA S.A.S."
+          ],
+          "stock_ips": null,
+          "habilitado": false
+        },
+        {
+          "id": "20025495-4",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "presentacion": "PRESENTACION COMERCIAL: CAJA POR 24 FRASCOS VIAL POR 100ML EN VIDRIO TIPO I. CON TAPON DE CAUCHO. AGRAFE DE ALUMINIO Y SELLOSIN DATOFLIP-OFF EMPACADO EN CAJA INDIVIDUAL CON EQUIPO DE VENOCLISIS.",
+          "volumen_envase_ml": 100,
+          "mg_envase_nominal": 1000,
+          "filas": 1,
+          "roles": [
+            "LABORATORIOS MEDIFARMA S.A.S."
+          ],
+          "stock_ips": null,
+          "habilitado": false
+        },
+        {
+          "id": "20025495-5",
+          "estado": "Activo",
+          "muestra": "No",
+          "presentacion": "PRESENTACION COMERCIAL: CAJA POR 24 ·BOLSAS PLÁSTICA EN POLIPROPILENO COEXTRUIDO EMPACADO EN FOIL DE ALUMINIO POR 100ML",
+          "volumen_envase_ml": 100,
+          "mg_envase_nominal": 1000,
+          "filas": 1,
+          "roles": [
+            "LABORATORIOS MEDIFARMA S.A.S."
+          ],
+          "stock_ips": null,
+          "habilitado": false
+        },
+        {
+          "id": "20025495-6",
+          "estado": "Activo",
+          "muestra": "No",
+          "presentacion": "PRESENTACION COMERCIAL: CAJA POR 48 ·BOLSAS PLÁSTICA EN POLIPROPILENO COEXTRUIDO EMPACADO EN FOIL DE ALUMINIO POR 100ML",
+          "volumen_envase_ml": 100,
+          "mg_envase_nominal": 1000,
+          "filas": 1,
+          "roles": [
+            "LABORATORIOS MEDIFARMA S.A.S."
+          ],
+          "stock_ips": null,
+          "habilitado": false
+        },
+        {
+          "id": "20025495-7",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "presentacion": "PRESENTACION COMERCIAL: CAJA POR 24 BOLSAS PLÁSTICA EN POLIPROPILENO COEXTRUIDO EMPACADO EN FOIL DE ALUMINIO POR 50ML",
+          "volumen_envase_ml": 50,
+          "mg_envase_nominal": 500,
+          "filas": 1,
+          "roles": [
+            "LABORATORIOS MEDIFARMA S.A.S."
+          ],
+          "stock_ips": null,
+          "habilitado": false
+        },
+        {
+          "id": "20025495-8",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "presentacion": "PRESENTACION COMERCIAL: CAJA POR 48 BOLSAS PLÁSTICA EN POLIPROPILENO COEXTRUIDO EMPACADO EN FOIL DE ALUMINIO POR 50ML",
+          "volumen_envase_ml": 50,
+          "mg_envase_nominal": 500,
+          "filas": 1,
+          "roles": [
+            "LABORATORIOS MEDIFARMA S.A.S."
+          ],
+          "stock_ips": null,
+          "habilitado": false
+        },
+        {
+          "id": "20025495-9",
+          "estado": "Activo",
+          "muestra": "No",
+          "presentacion": "BOLSA DE POLIETILENO ATOXICO DE BAJA DENSIDAD (PEBD) X 100 ML",
+          "volumen_envase_ml": 100,
+          "mg_envase_nominal": 1000,
+          "filas": 1,
+          "roles": [
+            "LABORATORIOS MEDIFARMA S.A.S."
+          ],
+          "stock_ips": null,
+          "habilitado": false
+        },
+        {
+          "id": "20025495-10",
+          "estado": "Activo",
+          "muestra": "No",
+          "presentacion": "BOLSA DE POLIETILENO ATÓXICO DE BAJA DENSIDAD (PEBD) X 100 ML. CONTENIDA EN CAJA INDIVIDUAL DE CARTÓN LISO.",
+          "volumen_envase_ml": 100,
+          "mg_envase_nominal": 1000,
+          "filas": 1,
+          "roles": [
+            "LABORATORIOS MEDIFARMA S.A.S."
+          ],
+          "stock_ips": null,
+          "habilitado": false
+        }
+      ]
+    },
+    {
+      "expediente": "20039397",
+      "producto": "PARACETAMOLSOLUCION INYECTABLE 500MG / 50ML",
+      "registro": "INVIMA 2023M-0017542-R1",
+      "titular": "FRESENIUS KABI DEUTSCHLAND GMBH",
+      "forma_literal": "SOLUCION INYECTABLE",
+      "literal": [
+        "500",
+        "mg",
+        "FRASCO POR 50ML DE SOLUCIÓN INYECTABLE"
+      ],
+      "vias": [
+        "INTRAVENOSA"
+      ],
+      "grupo": "nominal_10mg_ml",
+      "mg_ml_nominal": 10,
+      "ipp_verificado": false,
+      "preparacion_verificada": false,
+      "registro_noviembre": {
+        "pagina": 196,
+        "fila": 4113
+      },
+      "reutilizado": true,
+      "resumen": [
+        8,
+        4,
+        4,
+        2
+      ],
+      "cum": [
+        {
+          "id": "20039397-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "presentacion": "PRESENTACIÓN COMERCIAL:SIN DATOCAJA POR UN FRASCO DE VIDRIO TIPO II INCOLORO POR 50ML CON TAPÓN DE HALOBUTILO.",
+          "volumen_envase_ml": 50,
+          "mg_envase_nominal": 500,
+          "filas": 2,
+          "roles": [
+            "FRESENIUS KABI AUSTRIA GMBH",
+            "FRESENIUS KABI COLOMBIA S.A.S."
+          ],
+          "stock_ips": null,
+          "habilitado": false
+        },
+        {
+          "id": "20039397-2",
+          "estado": "Activo",
+          "muestra": "No",
+          "presentacion": "PRESENTACIÓN COMERCIAL: CAJA POR 10 FRASCOS DE VIDRIO TIPO II INCOLORO POR 50 ML CON TAPÓN DE HALOBUTILO.",
+          "volumen_envase_ml": 50,
+          "mg_envase_nominal": 500,
+          "filas": 2,
+          "roles": [
+            "FRESENIUS KABI AUSTRIA GMBH",
+            "FRESENIUS KABI COLOMBIA S.A.S."
+          ],
+          "stock_ips": null,
+          "habilitado": false
+        },
+        {
+          "id": "20039397-3",
+          "estado": "Activo",
+          "muestra": "Si",
+          "presentacion": "MUESTRA MEDICA: CAJA POR UN FRASCO DE VIDRIO TIPO II INCOLORO POR 50ML CON TAPÓN DE HALOBUTILO.",
+          "volumen_envase_ml": 50,
+          "mg_envase_nominal": 500,
+          "filas": 2,
+          "roles": [
+            "FRESENIUS KABI AUSTRIA GMBH",
+            "FRESENIUS KABI COLOMBIA S.A.S."
+          ],
+          "stock_ips": null,
+          "habilitado": false
+        },
+        {
+          "id": "20039397-4",
+          "estado": "Activo",
+          "muestra": "Si",
+          "presentacion": "MUESTRA MEDICA: CAJA POR 10 FRASCOS DE VIDRIO TIPO II INCOLORO POR 50 ML CON TAPÓN DE HALOBUTILO.",
+          "volumen_envase_ml": 50,
+          "mg_envase_nominal": 500,
+          "filas": 2,
+          "roles": [
+            "FRESENIUS KABI AUSTRIA GMBH",
+            "FRESENIUS KABI COLOMBIA S.A.S."
+          ],
+          "stock_ips": null,
+          "habilitado": false
+        }
+      ]
+    },
+    {
+      "expediente": "20048683",
+      "producto": "PARACETAMOL (ACETAMINOFEN) 1G/100ML SOLUCION PARA INFUSION",
+      "registro": "INVIMA 2020M-0014218-R1",
+      "titular": "FRESENIUS KABI DEUTSCHLAND GMBH",
+      "forma_literal": "SOLUCION INYECTABLE",
+      "literal": [
+        "1",
+        "g",
+        "VIAL POR 100ML"
+      ],
+      "vias": [
+        "INTRAVENOSA"
+      ],
+      "grupo": "nominal_10mg_ml",
+      "mg_ml_nominal": 10,
+      "ipp_verificado": false,
+      "preparacion_verificada": false,
+      "registro_noviembre": {
+        "pagina": 206,
+        "fila": 4316
+      },
+      "reutilizado": true,
+      "resumen": [
+        12,
+        4,
+        4,
+        2
+      ],
+      "cum": [
+        {
+          "id": "20048683-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "presentacion": "COMERCIAL: FRASCO DE VIDRIO TIPO II POR 100 ML CON TAPON DE HALOBUTILO",
+          "volumen_envase_ml": 100,
+          "mg_envase_nominal": 1000,
+          "filas": 3,
+          "roles": [
+            "FRESENIUS KABI AUSTRIA GMBH",
+            "FRESENIUS KABI COLOMBIA S.A.S",
+            "FRESENIUS KABI DEUTSCHLAND GMBH"
+          ],
+          "stock_ips": null,
+          "habilitado": false
+        },
+        {
+          "id": "20048683-2",
+          "estado": "Activo",
+          "muestra": "Si",
+          "presentacion": "M. MEDICA: FRASCO DE VIDRIO TIPO II POR 100 ML CON TAPON DE HALOBUTILO",
+          "volumen_envase_ml": 100,
+          "mg_envase_nominal": 1000,
+          "filas": 3,
+          "roles": [
+            "FRESENIUS KABI AUSTRIA GMBH",
+            "FRESENIUS KABI COLOMBIA S.A.S",
+            "FRESENIUS KABI DEUTSCHLAND GMBH"
+          ],
+          "stock_ips": null,
+          "habilitado": false
+        },
+        {
+          "id": "20048683-3",
+          "estado": "Activo",
+          "muestra": "No",
+          "presentacion": "CAJA X 10 FRASCOS DE VIDRIO TIPO II POR 100 ML CON TAPÓN DE HALOBULITO.",
+          "volumen_envase_ml": 100,
+          "mg_envase_nominal": 1000,
+          "filas": 3,
+          "roles": [
+            "FRESENIUS KABI AUSTRIA GMBH",
+            "FRESENIUS KABI COLOMBIA S.A.S",
+            "FRESENIUS KABI DEUTSCHLAND GMBH"
+          ],
+          "stock_ips": null,
+          "habilitado": false
+        },
+        {
+          "id": "20048683-4",
+          "estado": "Activo",
+          "muestra": "Si",
+          "presentacion": "MUESTRA MÉDICA: CAJA X 10 FRASCOS DE VIDRIO TIPO II POR 100 ML CON TAPÓN DE HALOBULITO",
+          "volumen_envase_ml": 100,
+          "mg_envase_nominal": 1000,
+          "filas": 3,
+          "roles": [
+            "FRESENIUS KABI AUSTRIA GMBH",
+            "FRESENIUS KABI COLOMBIA S.A.S",
+            "FRESENIUS KABI DEUTSCHLAND GMBH"
+          ],
+          "stock_ips": null,
+          "habilitado": false
+        }
+      ]
+    },
+    {
+      "expediente": "20099563",
+      "producto": "PARACETAMOL 10 MG/ML SOLUCION INYECTABLE PARA PERFUSION INTRAVENOSA",
+      "registro": "INVIMA 2023M-0017613-R1",
+      "titular": "B. BRAUN MELSULGEN AG",
+      "forma_literal": "SUSPENSION INYECTABLE",
+      "literal": [
+        "10",
+        "mg",
+        "1 ML DE SOLUCION INYECTABLE PARA PERFUSION INTRAVENOSA"
+      ],
+      "vias": [
+        "PERFUSION INTRAVENOSA"
+      ],
+      "grupo": "nominal_10mg_ml",
+      "mg_ml_nominal": 10,
+      "ipp_verificado": false,
+      "preparacion_verificada": false,
+      "registro_noviembre": {
+        "pagina": 266,
+        "fila": 5572
+      },
+      "reutilizado": true,
+      "resumen": [
+        8,
+        4,
+        2,
+        0
+      ],
+      "cum": [
+        {
+          "id": "20099563-1",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "presentacion": "CAJA POR 10 FRASCOS EN POLIETILENO DE BAJA DENSIDAD POR 100 ML",
+          "volumen_envase_ml": 100,
+          "mg_envase_nominal": 1000,
+          "filas": 2,
+          "roles": [
+            "B BRAUN MEDICAL S.A",
+            "B.BRAUN MEDICAL S.A."
+          ],
+          "stock_ips": null,
+          "habilitado": false
+        },
+        {
+          "id": "20099563-2",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "presentacion": "FRASCO POR 50 ML",
+          "volumen_envase_ml": 50,
+          "mg_envase_nominal": 500,
+          "filas": 2,
+          "roles": [
+            "B BRAUN MEDICAL S.A",
+            "B.BRAUN MEDICAL S.A."
+          ],
+          "stock_ips": null,
+          "habilitado": false
+        },
+        {
+          "id": "20099563-3",
+          "estado": "Activo",
+          "muestra": "No",
+          "presentacion": "CAJA PLEGADIZA POR 10 FRASCOS DE POLIETILENO DE BAJA DENSIDAD POR 100 ML.",
+          "volumen_envase_ml": 100,
+          "mg_envase_nominal": 1000,
+          "filas": 2,
+          "roles": [
+            "B BRAUN MEDICAL S.A",
+            "B.BRAUN MEDICAL S.A."
+          ],
+          "stock_ips": null,
+          "habilitado": false
+        },
+        {
+          "id": "20099563-4",
+          "estado": "Activo",
+          "muestra": "No",
+          "presentacion": "CAJA PLEGADIZA POR 10 FRASCOS DE POLIETILENO DE BAJA DENSIDAD POR 50 ML.",
+          "volumen_envase_ml": 50,
+          "mg_envase_nominal": 500,
+          "filas": 2,
+          "roles": [
+            "B BRAUN MEDICAL S.A",
+            "B.BRAUN MEDICAL S.A."
+          ],
+          "stock_ips": null,
+          "habilitado": false
+        }
+      ]
+    },
+    {
+      "expediente": "20146942",
+      "producto": "OCTALGINA 1% SOLUCIÓN INYECTABLE - ACETAMINOFÉN 1% SOLUCIÓN INYECTABLE",
+      "registro": "INVIMA 2019M-0019202",
+      "titular": "BIOFLUIDOS & FARMA S.A.S.",
+      "forma_literal": "SOLUCIÓN PARA INFUSIÓN",
+      "literal": [
+        "1",
+        "g",
+        "100 ML."
+      ],
+      "vias": [
+        "INFUSIÓN INTRAVENOSA"
+      ],
+      "grupo": "nominal_10mg_ml",
+      "mg_ml_nominal": 10,
+      "ipp_verificado": false,
+      "preparacion_verificada": false,
+      "registro_noviembre": {
+        "pagina": 319,
+        "fila": 6681
+      },
+      "reutilizado": true,
+      "resumen": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "cum": [
+        {
+          "id": "20146942-1",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "presentacion": "1P1004431007100SIN DATOCAJA CON UN FRASCO DE VIDRIO TIPO I X 100 ML.. TAPON GRIS DE BROMOBUTILO Y AGRAFE DE ALUMINIO.SIN DATO",
+          "volumen_envase_ml": 100,
+          "mg_envase_nominal": 1000,
+          "filas": 1,
+          "roles": [
+            "QUIBI S.A. EN REESTRUCTURACION"
+          ],
+          "stock_ips": null,
+          "habilitado": false
+        }
+      ]
+    },
+    {
+      "expediente": "20179253",
+      "producto": "LESPYREN®",
+      "registro": "INVIMA 2020M-0019865",
+      "titular": "SOLMEDICAL S.A.S.",
+      "forma_literal": "SOLUCION INYECTABLE",
+      "literal": [
+        "1",
+        "g",
+        "AMPOLLA"
+      ],
+      "vias": [
+        "INTRAVENOSA"
+      ],
+      "grupo": "concentrado_1000mg_6_7ml",
+      "mg_ml_nominal": null,
+      "ipp_verificado": false,
+      "preparacion_verificada": false,
+      "registro_noviembre": {
+        "pagina": 350,
+        "fila": 7345
+      },
+      "reutilizado": true,
+      "resumen": [
+        3,
+        3,
+        3,
+        1
+      ],
+      "cum": [
+        {
+          "id": "20179253-2",
+          "estado": "Activo",
+          "muestra": "Si",
+          "presentacion": "MUESTRA MÉDICA: CAJA ESMALTADA DE CARTÓN MAULLE FARMACÉUTICO X 1 AMPOLLA DE VIDRIO TIPO I COLOR AMBAR 6.7 ML",
+          "volumen_envase_ml": 6.7,
+          "mg_envase_nominal": 1000,
+          "filas": 1,
+          "roles": [
+            "ARBOFARMA S.A.S."
+          ],
+          "stock_ips": null,
+          "habilitado": false
+        },
+        {
+          "id": "20179253-3",
+          "estado": "Activo",
+          "muestra": "No",
+          "presentacion": "CAJA ESMALTADA DE CARTÓN MAULLE FARMACÉUTICO X 1 AMPOLLA DE VIDRIO TIPO I COLOR AMBAR 6.7 ML",
+          "volumen_envase_ml": 6.7,
+          "mg_envase_nominal": 1000,
+          "filas": 1,
+          "roles": [
+            "ARBOFARMA S.A.S."
+          ],
+          "stock_ips": null,
+          "habilitado": false
+        },
+        {
+          "id": "20179253-4",
+          "estado": "Activo",
+          "muestra": "No",
+          "presentacion": "CAJA ESMALTADA DE CARTÓN MAULLE FARMACÉUTICO X 12 AMPOLLAS DE VIDRIO TIPO I COLOR AMBAR 6.7 ML",
+          "volumen_envase_ml": 6.7,
+          "mg_envase_nominal": 1000,
+          "filas": 1,
+          "roles": [
+            "ARBOFARMA S.A.S."
+          ],
+          "stock_ips": null,
+          "habilitado": false
+        }
+      ]
+    },
+    {
+      "expediente": "20198205",
+      "producto": "PARACETAMOL 1% INFUSION INTRAVENOSA",
+      "registro": "INVIMA 2021M-0020338",
+      "titular": "OTSUKA PHARMACEUTICAL INDIA PRIVATE LIMITED",
+      "forma_literal": "SOLUCIÓN CONCENTRADA PARA INFUSIÓN",
+      "literal": [
+        "1",
+        "g",
+        "100 ML DE SOLUCION"
+      ],
+      "vias": [
+        "INTRAVENOSA"
+      ],
+      "grupo": "nominal_10mg_ml",
+      "mg_ml_nominal": 10,
+      "ipp_verificado": false,
+      "preparacion_verificada": false,
+      "registro_noviembre": {
+        "pagina": 369,
+        "fila": 7726
+      },
+      "reutilizado": true,
+      "resumen": [
+        2,
+        1,
+        1,
+        0
+      ],
+      "cum": [
+        {
+          "id": "20198205-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "presentacion": "1P1004431008100 BOLSA NON PVC POR 100ML EN CAJA",
+          "volumen_envase_ml": 100,
+          "mg_envase_nominal": 1000,
+          "filas": 2,
+          "roles": [
+            "FARMALOGICA S.A.",
+            "OTSUKA PHARMACEUTICAL INDIA PRIVATE LIMITED"
+          ],
+          "stock_ips": null,
+          "habilitado": false
+        }
+      ]
+    },
+    {
+      "expediente": "20208549",
+      "producto": "PARACETAMOL 1 G SOLUCIÓN PARA INFUSIÓN INTRAVENOSA",
+      "registro": "INVIMA 2022M-0020637",
+      "titular": "ATABAY KIMYA SANAYI VE TIC A.S",
+      "forma_literal": "SOLUCION INYECTABLE",
+      "literal": [
+        "1",
+        "g",
+        "VIAL"
+      ],
+      "vias": [
+        "INTRAVENOSA"
+      ],
+      "grupo": "nominal_10mg_ml",
+      "mg_ml_nominal": 10,
+      "ipp_verificado": false,
+      "preparacion_verificada": false,
+      "registro_noviembre": {
+        "pagina": 380,
+        "fila": 7971
+      },
+      "reutilizado": true,
+      "resumen": [
+        6,
+        3,
+        3,
+        0
+      ],
+      "cum": [
+        {
+          "id": "20208549-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "presentacion": "1P1004431009100 PARACETAMOL 10.0000 MG OTRAS SOLUCIONES INTRAVENOSA (NEXT PHARMA) VIAL 100.0000ML / CAJA X 12 VIALES DE VIDRIO TIPO II. TAPÓN DE BROMOBUTILO CON AGRAFE DE ALUMINIO CON FLIPP OFF AZUL POR 100 ML.",
+          "volumen_envase_ml": 100,
+          "mg_envase_nominal": 1000,
+          "filas": 2,
+          "roles": [
+            "ATABAY KIMYA SANAYI VE TICARET A.S",
+            "NEXT PHARMA SOURCING SAS"
+          ],
+          "stock_ips": null,
+          "habilitado": false
+        },
+        {
+          "id": "20208549-2",
+          "estado": "Activo",
+          "muestra": "No",
+          "presentacion": "CAJA POR 12 VIALES DE VIDRIO TIPO II. TAPÓN DE BROMOBUTILO CON AGRAFE DE ALUMINIO CON FLIPP OFF ROJO POR 100 ML.",
+          "volumen_envase_ml": 100,
+          "mg_envase_nominal": 1000,
+          "filas": 2,
+          "roles": [
+            "ATABAY KIMYA SANAYI VE TICARET A.S",
+            "NEXT PHARMA SOURCING SAS"
+          ],
+          "stock_ips": null,
+          "habilitado": false
+        },
+        {
+          "id": "20208549-3",
+          "estado": "Activo",
+          "muestra": "No",
+          "presentacion": "PAQUETE (PACK) X 12 VIALES DE VIDRIO TIPO II. TAPÓN DE BROMOBUTILO CON AGRAFE DE ALUMINIO CON FLIPP OFF AZUL Y/O FLIPP OFF ROJO POR 100ML.",
+          "volumen_envase_ml": 100,
+          "mg_envase_nominal": 1000,
+          "filas": 2,
+          "roles": [
+            "ATABAY KIMYA SANAYI VE TICARET A.S",
+            "NEXT PHARMA SOURCING SAS"
+          ],
+          "stock_ips": null,
+          "habilitado": false
+        }
+      ]
+    },
+    {
+      "expediente": "20215293",
+      "producto": "PARACETAMOL 10MG/ML - SOLUCIÓN INYECTABLE PARA INFUSIÓN INTRAVENOSA",
+      "registro": "INVIMA 2023M-0020921",
+      "titular": "GPC PHARMA S.A.S.",
+      "forma_literal": "SOLUCION INYECTABLE",
+      "literal": [
+        "10",
+        "mg",
+        "ML"
+      ],
+      "vias": [
+        "INTRAVENOSA"
+      ],
+      "grupo": "nominal_10mg_ml",
+      "mg_ml_nominal": 10,
+      "ipp_verificado": false,
+      "preparacion_verificada": false,
+      "registro_noviembre": {
+        "pagina": 388,
+        "fila": 8139
+      },
+      "reutilizado": true,
+      "resumen": [
+        2,
+        1,
+        1,
+        0
+      ],
+      "cum": [
+        {
+          "id": "20215293-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "presentacion": "1P1004431011100 - PARACETAMOL 10 MG OTRAS SOLUCIONES INTRAVENOSA (GPC PHARMA) FRASCO 100ML / CAJA X 30 FRASCOS DE PP CON TAPON DE CAUCHO Y SELLO DE ALUMINIO- X 100 ML",
+          "volumen_envase_ml": 100,
+          "mg_envase_nominal": 1000,
+          "filas": 2,
+          "roles": [
+            "GPC PHARMA S.A.S.",
+            "S.A.L.F. S.P.A. LABORATORIO FARMACOLÓGICO"
+          ],
+          "stock_ips": null,
+          "habilitado": false
+        }
+      ]
+    },
+    {
+      "expediente": "20219510",
+      "producto": "FIEMOL® INFUSION 10MG/ML",
+      "registro": "INVIMA 2023M-0021067",
+      "titular": "ADVANOV PHARMA PVT. LTD",
+      "forma_literal": "SOLUCION INYECTABLE",
+      "literal": [
+        "10",
+        "mg",
+        "ML"
+      ],
+      "vias": [
+        "INTRAVENOSA"
+      ],
+      "grupo": "nominal_10mg_ml",
+      "mg_ml_nominal": 10,
+      "ipp_verificado": false,
+      "preparacion_verificada": false,
+      "registro_noviembre": {
+        "pagina": 392,
+        "fila": 8211
+      },
+      "reutilizado": true,
+      "resumen": [
+        6,
+        3,
+        3,
+        0
+      ],
+      "cum": [
+        {
+          "id": "20219510-3",
+          "estado": "Activo",
+          "muestra": "No",
+          "presentacion": "CAJA PLEGADIZA X 1 VIAL DE VIDRIO TIPO I TRANSPARENTESIN DATOX 100 ML. CON TAPON DE CAUCHO -AGRAFE FLIP-OFF",
+          "volumen_envase_ml": 100,
+          "mg_envase_nominal": 1000,
+          "filas": 2,
+          "roles": [
+            "DISTRIBUIDORA SICMAFARMA S.A.S",
+            "JODAS EXPOIM PRIVATE LIMITED"
+          ],
+          "stock_ips": null,
+          "habilitado": false
+        },
+        {
+          "id": "20219510-4",
+          "estado": "Activo",
+          "muestra": "No",
+          "presentacion": "CAJA PLEGADIZA X 4 VIAL DE VIDRIO TIPO I TRANSPARENTESIN DATOX 100 ML. CON TAPON DE CAUCHO -AGRAFE FLIP-OFF",
+          "volumen_envase_ml": 100,
+          "mg_envase_nominal": 1000,
+          "filas": 2,
+          "roles": [
+            "DISTRIBUIDORA SICMAFARMA S.A.S",
+            "JODAS EXPOIM PRIVATE LIMITED"
+          ],
+          "stock_ips": null,
+          "habilitado": false
+        },
+        {
+          "id": "20219510-5",
+          "estado": "Activo",
+          "muestra": "No",
+          "presentacion": "CAJA PLEGADIZA X 10 VIAL DE VIDRIO TIPO I TRANSPARENTESIN DATOX 100 ML. CON TAPON DE CAUCHO -AGRAFE FLIP-OFF",
+          "volumen_envase_ml": 100,
+          "mg_envase_nominal": 1000,
+          "filas": 2,
+          "roles": [
+            "DISTRIBUIDORA SICMAFARMA S.A.S",
+            "JODAS EXPOIM PRIVATE LIMITED"
+          ],
+          "stock_ips": null,
+          "habilitado": false
+        }
+      ]
+    }
+  ],
+  "registros_sin_cum": [
+    {
+      "expediente": "20141985",
+      "estado": "temporal no comercializado",
+      "documento": 146420,
+      "pagina": 53,
+      "cum_vigentes": 0
+    },
+    {
+      "expediente": "20058824",
+      "estado": "negado",
+      "documento": 146418,
+      "pagina": 92,
+      "cum_vigentes": 0
+    },
+    {
+      "expediente": "20095793",
+      "estado": "negado",
+      "documento": 146418,
+      "pagina": 106,
+      "cum_vigentes": 0
+    },
+    {
+      "expediente": "20122425",
+      "estado": "negado",
+      "documento": 146418,
+      "pagina": 117,
+      "cum_vigentes": 0
+    },
+    {
+      "expediente": "20017324",
+      "estado": "vencido",
+      "documento": 146421,
+      "pagina": 987,
+      "cum_vigentes": 0
+    },
+    {
+      "expediente": "20096678",
+      "estado": "vencido",
+      "documento": 146421,
+      "pagina": 1092,
+      "cum_vigentes": 0
+    },
+    {
+      "expediente": "20096681",
+      "estado": "vencido",
+      "documento": 146421,
+      "pagina": 1092,
+      "cum_vigentes": 0
+    }
+  ],
+  "comparadores": {
+    "acta2019_06_mg": 500,
+    "acta2019_06_max_mg": 3000,
+    "acta2019_20_propuesta_mg": [
+      500,
+      1000
+    ],
+    "acta2019_20_max_mg": 3000,
+    "acta2023_exp": "20141985",
+    "acta2023_adulto_mayor_kg": 50,
+    "acta2023_mg": 500,
+    "acta2023_max_mg": 3000,
+    "acta2023_min_h": 4,
+    "acta2023_infusion_min": 15,
+    "acta2023_crcl_texto_menor": 30,
+    "acta2023_crcl_advertencia_menor_igual": 30,
+    "concentrado_mg": 1000,
+    "concentrado_ml": 6.7,
+    "concentrado_diluyente_historico_ml": 100,
+    "aemps_mg_kg": 15,
+    "aemps_max_mg_kg": 60,
+    "aemps_max_bajo_peso_mg": 3000,
+    "aemps_mayor_kg": 50,
+    "aemps_riesgo_max_mg": 3000,
+    "aemps_sin_riesgo_max_mg": 4000,
+    "us_igual_mayor_kg": 50,
+    "us_max_mg_kg": 75,
+    "us_max_mg": 4000,
+    "aemps_crcl_solapado": 50,
+    "ahs_nivel": "C no ofrecer"
+  },
+  "fuentes": {
+    "CUM": {
+      "titulo": "Datos abiertos CUM vigentes; consulta 31/12/2026, filtro IV más formas y nombres, control ATC",
+      "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+      "criterio": "58 filas, 34 CUM, 10 expedientes; mismo resultado control N02BE01 y vía INTRAVEN. No stock.",
+      "consulta": "2026-12-31"
+    },
+    "REG": {
+      "titulo": "INVIMA registros vigentes noviembre 2026 generado 03/12/2026, pp. 184,196,206,266,319,350,369,380,388,392",
+      "url": "https://www.invima.gov.co/biblioteca/download/146422",
+      "criterio": "10 registros nominales, diferencias de forma y presentación.",
+      "consulta": "2026-12-31"
+    },
+    "TEMP": {
+      "titulo": "INVIMA temporales noviembre, p. 53 #1149",
+      "url": "https://www.invima.gov.co/biblioteca/download/146420",
+      "criterio": "20141985 temporal no comercializado vigente, no CUM en consulta directa.",
+      "consulta": "2026-12-31"
+    },
+    "DENY": {
+      "titulo": "INVIMA negados noviembre, pp. 92,106,117",
+      "url": "https://www.invima.gov.co/biblioteca/download/146418",
+      "criterio": "20058824, 20095793, 20122425, antecedentes no activos.",
+      "consulta": "2026-12-31"
+    },
+    "OLD": {
+      "titulo": "INVIMA vencidos noviembre, pp. 987 y 1092",
+      "url": "https://www.invima.gov.co/biblioteca/download/146421",
+      "criterio": "20017324, 20096678, 20096681, no reactivar.",
+      "consulta": "2026-12-31"
+    },
+    "NORM": {
+      "titulo": "INVIMA normas farmacológicas septiembre 2026, documento publicado diciembre p.338",
+      "url": "https://www.invima.gov.co/biblioteca/download/145976",
+      "criterio": "10 mg/mL, 150 mg/mL, 300 mg/mL y 1 g/6,7 mL; inconsistencias ATC N02BE02 para algunas, no inferir producto ni intercambiar vías.",
+      "consulta": "2026-12-31"
+    },
+    "SUP": {
+      "titulo": "INVIMA disponibilidad noviembre p.53 #363, declaración 17/04/2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146334",
+      "criterio": "Octalgina 1% en monitorización, titular reportó desabastecido y cero unidades abril–julio; no stock actual de todo el principio.",
+      "consulta": "2026-12-31"
+    },
+    "ACT23": {
+      "titulo": "INVIMA Acta16/2023 SEM §3.1.9.5, pp.32–44, exp.20141985, rad.20221279714, inserto M080671/00 CO",
+      "url": "https://www.invima.gov.co/biblioteca/download/90811#page=33",
+      "criterio": "Recomienda aprobar 500 mg por toma >50 kg, máximo 3 g/día, intervalo ≥4h, 15 min; vial 100mL >33kg, 50mL <33kg; no resolución/IPP final localizada. Exp temporal, no extrapolar a otros Kabi.",
+      "consulta": "2026-12-31"
+    },
+    "ACT06": {
+      "titulo": "INVIMA Acta06/2019 SEM §3.1.9.18, p.411 y siguientes, exp.20048683",
+      "url": "https://mesagil.invima.gov.co/biblioteca/download/124050#page=411",
+      "criterio": "500 mg por toma en >50 kg, 3 g/día, intervalo ≥4 h, luego solicitud de aclaración.",
+      "consulta": "2026-12-31"
+    },
+    "ACT20": {
+      "titulo": "INVIMA Acta20/2019 SEM §3.4.4 pp.356–357, exp.20048683",
+      "url": "https://mesagil.invima.gov.co/biblioteca/download/123625#page=356",
+      "criterio": "Solicitud reproduce 1 g hasta4g/día; concepto pide proponer 500–1000 mg máximo3 g/día, excepciones con criterio médico. No confundir solicitud con concepto ni aprobación final.",
+      "consulta": "2026-12-31"
+    },
+    "ACT13": {
+      "titulo": "INVIMA Acta18/2013 §3.1.6.4 pp.16–19, exp.20058824",
+      "url": "https://www.invima.gov.co/invima_website/static/attachments/medicamentos_sala_especializada_medicamentos_sintesis/Acta_20No_20_2018_20de_202013_20REVISADA.pdf#page=18",
+      "criterio": "Concepto histórico 1 g/6,7 mL diluido, única indicación analgesia si no vía oral; expediente negado distinto de Lespyren. No transferir a producto vigente.",
+      "consulta": "2026-12-31"
+    },
+    "KABI50": {
+      "titulo": "INVIMA trámites mayo2023, exp.20039397, resolución 2023021237",
+      "url": "https://webservice.invima.gov.co/registros/202305.htm",
+      "criterio": "Fila pública con registro; PDF enlazado 16294365_2023021237.pdf devolvió 404. No confirma prospecto ni población.",
+      "consulta": "2026-12-31"
+    },
+    "FRES": {
+      "titulo": "AEMPS Paracetamol Fresenius 10mg/mL FT91361, §§2,4.1–4.6,6.6",
+      "url": "https://cima.aemps.es/cima/dochtml/ft/91361/FT_91361.html",
+      "criterio": ">33 a ≤50 kg 15mg/kg máximo60mg/kg/día o 3g; >50 con/sin riesgo 3/4g, 15min, máximo4 dosis/24h. CrCl ≥50 vs 10–50 solapa 50. Otro registro y país.",
+      "consulta": "2026-12-31"
+    },
+    "BRAUN": {
+      "titulo": "AEMPS información de prevención de riesgos, paracetamol 10 mg/mL solución para perfusión, p.1",
+      "url": "https://cima.aemps.es/cima/DocsPub/15/3567",
+      "criterio": "mg y mL, concentraciones y peso, dilución según producto. No receta colombiana.",
+      "consulta": "2026-12-31"
+    },
+    "US": {
+      "titulo": "DailyMed acetaminophen injection IV §2.2 y §§4–5, etiqueta extranjera",
+      "url": "https://www.dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=f80b6f72-f280-4b4a-a6a9-e6490b94705b&type=display",
+      "criterio": "≥50 kg 1g/6h o 650mg/4h máximo4g; <50kg máximo75mg/kg/día; todas vías. No adoptar al contexto local.",
+      "consulta": "2026-12-31"
+    },
+    "WHO": {
+      "titulo": "OMS 2025 manejo clínico arbovirosis §4.2.1 tablas4.2–4.3",
+      "url": "https://iris.who.int/bitstream/handle/10665/381804/9789240111110-eng.pdf",
+      "criterio": "Referencia de analgesia/fiebre, límites acumulados, no autoriza IV automática ni tratar fiebre amarilla con pauta general.",
+      "consulta": "2026-12-31"
+    },
+    "AHS": {
+      "titulo": "AHS actualización 2025 publicada 2026, DOI 10.1111/head.70016, tabla3 y recomendaciones",
+      "url": "https://headachejournal.onlinelibrary.wiley.com/doi/10.1111/head.70016",
+      "criterio": "Paracetamol IV no ofrecer (nivel C) para migraña aguda en urgencias; no extrapolar a todas cefaleas.",
+      "consulta": "2026-12-31"
+    },
+    "RCT": {
+      "titulo": "Furyk et al. 2018 ensayo IV vs oral urgencias; PMID 29247042, doi:10.1136/emermed-2017-206787",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29247042/",
+      "criterio": "87 analizados, VAS 30 min 16,0 vs14,6 mm; diferencia −1,4 IC −11,6 a8,8 p0,79. Sin superioridad demostrada, no equivalencia absoluta.",
+      "consulta": "2026-12-31"
+    },
+    "PGA": {
+      "titulo": "INVIMA Acta05/2023 SEM p.66, fármaco combinado Zaldiar, evidencia de seguridad de contraste",
+      "url": "https://www.invima.gov.co/biblioteca/download/123178#page=66",
+      "criterio": "Acidosis piroglutámica: riesgo en depleción de glutatión, sepsis, renal grave, malnutrición, flucloxacilina. No es prospecto IV.",
+      "consulta": "2026-12-31"
+    }
+  },
+  "referencias": {
+    "R1": {
+      "path": "docs/revision-clinica/antipireticos-orales-conciliacion-colombia-20261229.md",
+      "sha": "a1d040dfe2e465c88ca02bcf502608f7449c7f8e"
+    },
+    "R2": {
+      "path": "docs/revision-clinica/vademecum-antipireticos-orales.json",
+      "sha": "c82a035925aae67f2db70e7f1e3f99107afe4a2d"
+    },
+    "R3": {
+      "path": "docs/revision-clinica/acetaminofen-liquido-pediatrico-colombia-20261230.md",
+      "sha": "d93a1f8803a48860691a3e0f43150e13f4e1c0bd"
+    },
+    "R4": {
+      "path": "docs/revision-clinica/dolor-abdominal-agudo-candidato-integrado-v1.md",
+      "sha": "4d797281b91e8ac913263473b356904ec959c76e"
+    },
+    "R5": {
+      "path": "docs/revision-clinica/fiebre-aguda-candidato-integrado-v1.md",
+      "sha": "e80f90c14e4bf3ba78722153751de2a300296210"
+    },
+    "R6": {
+      "path": "docs/revision-clinica/dengue-candidato-integrado-v1.md",
+      "sha": "3f391ce520f2b5a11dc18b91bd8da62a258762d2"
+    },
+    "R7": {
+      "path": "docs/revision-clinica/cefalea-aguda-candidato-integrado-v1.md",
+      "sha": "baff459262eeddac5203c44b5db2e10247ea2592"
+    },
+    "R8": {
+      "path": "docs/revision-clinica/acetilcisteina-iv-fiebre-amarilla-colombia-20261229.md",
+      "sha": "7866729596aea7b0f6001bba65e98b93796b93a8"
+    }
+  },
+  "hallazgos": [
+    {
+      "id": "ACIV01",
+      "situacion": "CUM y doble conteo",
+      "evidencia": "58 filas/10 exp/34 CUM/26 activos nominales/5 muestras; mismo grupo parenteral de matriz anterior, coincidencia individual de filas/exp/cum/activos/muestras.",
+      "barrera": "Reclasificar sin sumar nuevamente 10 expedientes, 34 CUM ni 26 activos; matriz anterior coincide en agregado por expediente, no afirmar identidad individual histórica de códigos si anterior no los detalló.",
+      "fuentes": [
+        "CUM",
+        "R2"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "ACIV02",
+      "situacion": "Concentración nominal vs dosis",
+      "evidencia": "9 expedientes/31 CUM de 10 mg/mL, 23 activos (4 muestras); 500mg/50mL y 1g/100mL son contenido de envase.",
+      "barrera": "No administrar automáticamente todo el envase ni sumar caja o muestra como dosis; registrar mg y mL, envase específico.",
+      "fuentes": [
+        "CUM",
+        "REG",
+        "FRES",
+        "US"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "ACIV03",
+      "situacion": "Concentrado distinto",
+      "evidencia": "Lespyren 20179253 1 g/6,7 mL (3 CUM activos, 1 muestra), nominal ~149,25 mg/mL por aritmética.",
+      "barrera": "No tratar como 10 mg/mL ni administrar sin preparación verificada. No usar concepto de exp20058824 como inserto de Lespyren.",
+      "fuentes": [
+        "CUM",
+        "REG",
+        "ACT13",
+        "DENY"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "ACIV04",
+      "situacion": "Dilución histórica ambigua",
+      "evidencia": "Acta18/2013 exp20058824 NEGADO; 1g/6,7 mL añadido a 100 mL salino vs volumen final 100 mL, texto 1,5mL/kg y 0,1mL/kg.",
+      "barrera": "No convertir receta ni inferir concentración final. 1000/106,7≈9,37 mg/mL vs 10 mg/mL, no equivalencia; no preparar ni extrapolar concentrado.",
+      "fuentes": [
+        "ACT13",
+        "DENY"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "ACIV05",
+      "situacion": "Límite de lactante histórico incoherente",
+      "evidencia": "Acta18/2013 7,5 mg/kg hasta 5 veces pero máximo 30 mg/kg/día; 5×7,5=37,5. Exp negado, no pediatría.",
+      "barrera": "No trasladar al adulto ni seleccionar 5 dosis; auditoría registra inconsistencia sin corregir por inferencia.",
+      "fuentes": [
+        "ACT13",
+        "DENY",
+        "R3"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "ACIV06",
+      "situacion": "Kabi 1g/100 mL — conceptos 2019",
+      "evidencia": "Exp20048683 Acta06/2019 500 mg por toma y 3g/día >50kg; Acta20/2019 §3.4.4 petición de 1g/4g, concepto propone 500–1000mg y máximo3g/día, excepción médico.",
+      "barrera": "No convertir petición o propuesta en posología final; no activar 1g ni 4g por defecto. Obtener inserto vigente 2020M-0014218-R1.",
+      "fuentes": [
+        "ACT06",
+        "ACT20",
+        "REG"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "ACIV07",
+      "situacion": "Kabi 2023, distinto expediente",
+      "evidencia": "Exp20141985 Acta16/2023 recomienda 500mg/toma, intervalo ≥4h, tope3g/día para >50kg; infusión 15min. Temporal no comercializado y sin CUM directo.",
+      "barrera": "No transferir a 20039397 o 20048683 aunque titular relacionado; no ofrecer producto temporal.",
+      "fuentes": [
+        "ACT23",
+        "TEMP"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "ACIV08",
+      "situacion": "Fronteras peso y envase",
+      "evidencia": "Acta16/2023 >50kg adulto, niños/adolescentes >10 y <50, no regla exacta 50 ni adulto ≤50; vial50mL <33, vial100mL >33, exacto33 sin asignar.",
+      "barrera": "No rellenar vacíos con dosis pediátrica, ni usar envase de 50 mL para adulto por inferencia.",
+      "fuentes": [
+        "ACT23",
+        "FRES",
+        "US"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "ACIV09",
+      "situacion": "Kabi 500mg/50mL",
+      "evidencia": "Exp20039397 2023M-0017542-R1; resolución 2023021237 listada pero PDF 404, sin prospecto actualizado.",
+      "barrera": "Vial de 500mg nominal no equivale a autorización universal en adulto; verificar grupo etario y preparación local.",
+      "fuentes": [
+        "REG",
+        "KABI50",
+        "ACT23"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "ACIV10",
+      "situacion": "Forma farmacéutica CUM discordante",
+      "evidencia": "B. Braun 20099563 producto solución para perfusión pero forma literal suspensión inyectable; Otsuka 20198205 forma solución concentrada para infusión, nombre 1%.",
+      "barrera": "No declarar lista para usar por concentración nominal ni normalizar tipo de forma; confirmar instrucciones de cada envase.",
+      "fuentes": [
+        "CUM",
+        "REG"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "ACIV11",
+      "situacion": "Disponibilidad",
+      "evidencia": "Octalgina20146942 único CUM inactivo, registro vigente, monitorización #363 y titular desabastecido al 17/04, cero abril–julio; Traucet50mL tres CUM inactivos.",
+      "barrera": "No ofrecer por registro vigente. No atribuir desabastecimiento de marca a todas presentaciones ni confirmar stock IPS.",
+      "fuentes": [
+        "CUM",
+        "SUP",
+        "REG"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "ACIV12",
+      "situacion": "Norma no es registro",
+      "evidencia": "Norma p338 incluye 150 mg/mL, 300 mg/mL, 1g/6,7mL, 10 mg/mL; algunas filas N02BE02.",
+      "barrera": "No importar mezcla/lidocaína ni fórmula IM, ni seleccionar un producto por norma/ATC discordante.",
+      "fuentes": [
+        "NORM",
+        "CUM"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "ACIV13",
+      "situacion": "Contraste internacional",
+      "evidencia": "AEMPS adulto >50kg 1g IV, riesgo máximo3g vs sin riesgo4g; >33 a ≤50 15mg/kg máx60mg/kg/3g. EEUU ≥50kg 1g q6 o650mg q4 máx4g, <50kg máx75mg/kg/día.",
+      "barrera": "No usar 4g/24h o75mg/kg/día como pauta colombiana por defecto ni unificar exactamente50kg.",
+      "fuentes": [
+        "FRES",
+        "US",
+        "ACT06",
+        "ACT20",
+        "ACT23"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "ACIV14",
+      "situacion": "Renal y hepático",
+      "evidencia": "Acta16/2023 CrCl <30 reducir total/aumentar intervalo; advertencia ≤30. AEMPS tabla ≥50 4h vs10–50 6h y <10 8h.",
+      "barrera": "No resolver por software el CrCl exactamente30 o50; hepatopatía grave contraindica; alcohol/desnutrición/deshidratación/Gilbert requieren selección y ajuste, no máximo genérico.",
+      "fuentes": [
+        "ACT23",
+        "FRES",
+        "WHO",
+        "US"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "ACIV15",
+      "situacion": "Toxicidad acumulativa",
+      "evidencia": "Contabilizar todas las vías y productos incluidos antigripales, propacetamol, dosis hospitalarias previas. Lesión hepática puede aparecer tarde.",
+      "barrera": "Nunca duplicar por transición oral/IV ni esperar clínica en sospecha intoxicación; aplicar protocolo toxicológico y reversión específica.",
+      "fuentes": [
+        "ACT23",
+        "FRES",
+        "US",
+        "R1",
+        "R8"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "ACIV16",
+      "situacion": "Acidosis piroglutámica y otros riesgos",
+      "evidencia": "AEMPS 2026 y contraste local Acta05/2023 para combinado: brecha aniónica alta en sepsis, falla renal, desnutrición, flucloxacilina y uso prolongado. Hipotensión, anafilaxia, reacciones cutáneas.",
+      "barrera": "Evaluar causas de acidosis, suspender medicamento si sospecha y vigilar; no interpretar como motivo de añadir bicarbonato automáticamente.",
+      "fuentes": [
+        "FRES",
+        "PGA",
+        "ACT23"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "ACIV17",
+      "situacion": "Interacciones y grupos especiales",
+      "evidencia": "Probenecid, salicilamida, inductores, alcohol, anticoagulantes, zidovudina; riesgo hepático, ajuste y vigilancia. Embarazo/lactancia/pediatría requieren revisión particular.",
+      "barrera": "No importar dosis adulta a niños o gestantes ni generar reducción porcentual de producto no verificado.",
+      "fuentes": [
+        "ACT23",
+        "FRES",
+        "US"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "ACIV18",
+      "situacion": "Elección de vía",
+      "evidencia": "Ensayo ED 87 no demostró superioridad IV frente a oral como adyuvante de opioide. Indicaciones locales/internacionales de vía IV justificada o no oral.",
+      "barrera": "Preferir vía oral cuando sea segura y eficaz; no convertir dolor abdominal o fiebre a IV automáticamente, no confundir indicación analgesia con antipiresis de todos los productos.",
+      "fuentes": [
+        "RCT",
+        "ACT23",
+        "ACT13",
+        "R4",
+        "R5"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "ACIV19",
+      "situacion": "Migraña y arbovirosis",
+      "evidencia": "AHS 2025/2026 paracetamol IV nivel C no ofrecer para ataque de migraña en ED; OMS arbovirosis dosis y contexto no se extrapolan a fiebre amarilla.",
+      "barrera": "No convertir ficha en primera línea de migraña ni recomendación de IV universal para dengue o fiebre amarilla; seguir rama específica.",
+      "fuentes": [
+        "AHS",
+        "WHO",
+        "R6",
+        "R7",
+        "R8"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "ACIV20",
+      "situacion": "Administración y aprobación",
+      "evidencia": "Conceptos no sustituyen inserto exacto, diferencias 15min, dilución/compatibilidad, forma declarada y bolsas.",
+      "barrera": "No bolo IV, no extrapolar 15 min o preparar concentrado a partir de etiqueta extranjera; verificar IPP, volumen final, dispositivo, estabilidad y vigilancia; no habilitar cálculo ni prescripción.",
+      "fuentes": [
+        "ACT23",
+        "FRES",
+        "US",
+        "ACT13"
+      ],
+      "estado": "pendiente de validación"
+    }
+  ],
+  "barreras": {
+    "ACIV01": false,
+    "ACIV02": false,
+    "ACIV03": false,
+    "ACIV04": false,
+    "ACIV05": false,
+    "ACIV06": false,
+    "ACIV07": false,
+    "ACIV08": false,
+    "ACIV09": false,
+    "ACIV10": false,
+    "ACIV11": false,
+    "ACIV12": false,
+    "ACIV13": false,
+    "ACIV14": false,
+    "ACIV15": false,
+    "ACIV16": false,
+    "ACIV17": false,
+    "ACIV18": false,
+    "ACIV19": false,
+    "ACIV20": false
+  }
+}
