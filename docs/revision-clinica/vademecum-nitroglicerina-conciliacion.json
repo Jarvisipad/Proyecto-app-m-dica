@@ -1,0 +1,796 @@
+{
+  "solo_documental": true,
+  "aprobado": false,
+  "ipp_colombiano_verificado": false,
+  "stock_ips": false,
+  "dosis_activada": false,
+  "dilucion_operativa": null,
+  "velocidad_operativa": null,
+  "fuente_cum": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+  "fecha_colombia": "2026-12-31",
+  "padre": "218beaa76d6502ae00e10790a81fc2e5087816ef",
+  "registro_vigente_verificado": true,
+  "base_previa": "879f2cd4b98d64f667cf014876329548cafcc6ed",
+  "consulta": {
+    "filas": 29,
+    "cum_unicos": 22,
+    "expedientes_cum": 8,
+    "activos_nominales": 22,
+    "muestras_activas": 0,
+    "nuevos": 0,
+    "reutilizados": 22,
+    "directa_expedientes": 29,
+    "filas_directas": 29
+  },
+  "consulta_where": "atc='C01DA02' or upper(principioactivo) like '%NITROGLIC%' or upper(producto) like '%NITROGLIC%' or upper(principioactivo) like '%NITROGLYC%' or upper(producto) like '%NITROGLYC%' or upper(principioactivo) like '%TRINITR%' or upper(producto) like '%TRINITR%' or upper(principioactivo) like '%NITRONAL%' or upper(producto) like '%NITRONAL%' or upper(principioactivo) like '%TRIDIL%' or upper(producto) like '%TRIDIL%' or upper(principioactivo) like '%PERLINGANIT%' or upper(producto) like '%PERLINGANIT%' or upper(principioactivo) like '%NITROSTAT%' or upper(producto) like '%NITROSTAT%' or upper(principioactivo) like '%NITRO-DUR%' or upper(producto) like '%NITRO-DUR%' or upper(principioactivo) like '%NITRODERM%' or upper(producto) like '%NITRODERM%' or upper(principioactivo) like '%NITRO-BID%' or upper(producto) like '%NITRO-BID%' or upper(principioactivo) like '%GLICERIL TRINIT%' or upper(producto) like '%GLICERIL TRINIT%' or upper(principioactivo) like '%GLYCERYL TRINIT%' or upper(producto) like '%GLYCERYL TRINIT%'",
+  "rutas_contraste": [
+    [
+      "Urgencias",
+      "Cardiovascular",
+      "Emergencia hipertensiva"
+    ],
+    [
+      "Urgencias",
+      "Cardiovascular",
+      "Síndrome coronario agudo"
+    ],
+    [
+      "Urgencias",
+      "Cardiovascular",
+      "Insuficiencia cardíaca aguda"
+    ]
+  ],
+  "rutas_barrera": [
+    [
+      "Urgencias",
+      "Cardiovascular",
+      "Choque cardiogénico"
+    ],
+    [
+      "Urgencias",
+      "Neurológico",
+      "Déficit neurológico agudo"
+    ],
+    [
+      "Urgencias",
+      "Ginecoobstetricia",
+      "Trastornos hipertensivos del embarazo"
+    ]
+  ],
+  "grupos": [
+    {
+      "expediente": "19950159",
+      "producto": "NITROGLICERINA 50 MG / 10 ML SOLUCION INYECTABLE",
+      "titular": "LABORATORIOS RYAN DE COLOMBIA S.A.S",
+      "registrosanitario": "INVIMA 2021M-0005062-R2",
+      "estadoregistro": "Vigente",
+      "atc": "C01DA02",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "vias": [
+        "INTRAVENOSA"
+      ],
+      "cum": [
+        "19950159-1",
+        "19950159-10",
+        "19950159-11",
+        "19950159-12",
+        "19950159-2",
+        "19950159-3",
+        "19950159-4",
+        "19950159-5",
+        "19950159-6",
+        "19950159-7",
+        "19950159-8",
+        "19950159-9"
+      ],
+      "activos_nominales": 12,
+      "pagina": 90,
+      "listado": "146422",
+      "componentes": [
+        {
+          "principioactivo": "NITROGLICERINA",
+          "cantidad": "50",
+          "unidad": "mg",
+          "referencia": "VIAL POR 10ML"
+        }
+      ],
+      "habilitado": false,
+      "stock_ips": false,
+      "tipo": "concentrado",
+      "discrepancia": false
+    },
+    {
+      "expediente": "20087310",
+      "producto": "NITROGLICERINA 0.2 MG/ ML X 250 ML EN DEXTROSAAL 5% SOLUCION INYECTABLE",
+      "titular": "ADS PHARMA S.A.S.",
+      "registrosanitario": "INVIMA 2015M-0016180",
+      "estadoregistro": "Vigente",
+      "atc": "C01DA02",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "vias": [
+        "INTRAVENOSA"
+      ],
+      "cum": [
+        "20087310-1",
+        "20087310-2"
+      ],
+      "activos_nominales": 2,
+      "pagina": 251,
+      "listado": "146422",
+      "componentes": [
+        {
+          "principioactivo": "NITROGLICERINAEN DEXTROSAAL 5%( COMO NITROGLICERINA DILUIDAUSP CON PROPILENGLICOL)",
+          "cantidad": "50",
+          "unidad": "mg",
+          "referencia": "FRASCO VIAL CON250 ML DE SOLUCIÓN"
+        }
+      ],
+      "habilitado": false,
+      "stock_ips": false,
+      "tipo": "premezcla",
+      "discrepancia": false
+    },
+    {
+      "expediente": "20089372",
+      "producto": "NITROGLICERINA 0.1 MG/ML EN DEXTROSA 5% SOLUCION INYECTABLE",
+      "titular": "ADS PHARMA S.A.S.",
+      "registrosanitario": "INVIMA 2015M-0016339",
+      "estadoregistro": "Vigente",
+      "atc": "C01DA02",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "vias": [
+        "INTRAVENOSA"
+      ],
+      "cum": [
+        "20089372-1"
+      ],
+      "activos_nominales": 1,
+      "pagina": 253,
+      "listado": "146422",
+      "componentes": [
+        {
+          "principioactivo": "DEXTROSA AL 5%",
+          "cantidad": "8.518",
+          "unidad": "g",
+          "referencia": "200 ML DE SOLUCIÓN INYECTABLE"
+        },
+        {
+          "principioactivo": "NITROGLICERINA EQUIVALENTE A NITROGLICERINA BASE",
+          "cantidad": "21.05",
+          "unidad": "mg",
+          "referencia": "200 ML DE SOLUCIÓN INYECTABLE"
+        }
+      ],
+      "habilitado": false,
+      "stock_ips": false,
+      "tipo": "premezcla",
+      "discrepancia": true
+    },
+    {
+      "expediente": "20228695",
+      "producto": "MYONIT 5MG/ML SOLUCION PARA INYECCION",
+      "titular": "TROIKAA PHARMACEUTICALS LIMITED",
+      "registrosanitario": "INVIMA 2025M-0022546",
+      "estadoregistro": "Vigente",
+      "atc": "C01DA02",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "vias": [
+        "INTRAVENOSA"
+      ],
+      "cum": [
+        "20228695-1",
+        "20228695-2"
+      ],
+      "activos_nominales": 2,
+      "pagina": 398,
+      "listado": "146422",
+      "componentes": [
+        {
+          "principioactivo": "NITROGLICERINA (EQUIVALENTE A NITROGLICERINA DILUIDA 1% EN PROPILENGLIOL 250MG Y NITROGLICERINA DILUIDA 1% EN ALCOHOL 0.250ML)",
+          "cantidad": "5",
+          "unidad": "mg",
+          "referencia": ""
+        }
+      ],
+      "habilitado": false,
+      "stock_ips": false,
+      "tipo": "concentrado",
+      "discrepancia": false
+    },
+    {
+      "expediente": "20251733",
+      "producto": "NITROGLICERINA50MG/10ML",
+      "titular": "ADS PHARMA S.A.S.",
+      "registrosanitario": "INVIMA 2023M-0021190",
+      "estadoregistro": "Vigente",
+      "atc": "C01DA02",
+      "formafarmaceutica": "SOLUCIÓN PARA INFUSIÓN",
+      "vias": [
+        "INFUSIÓN INTRAVENOSA"
+      ],
+      "cum": [
+        "20251733-1"
+      ],
+      "activos_nominales": 1,
+      "pagina": 418,
+      "listado": "146422",
+      "componentes": [
+        {
+          "principioactivo": "NITROGLICERINA AL 5% 1000 MG EQUIVALENTE A NITROGLICERINA",
+          "cantidad": "50",
+          "unidad": "mg",
+          "referencia": "VIAL POR 10 ML DE SOLUCIÓN INYECTABLE"
+        }
+      ],
+      "habilitado": false,
+      "stock_ips": false,
+      "tipo": "concentrado",
+      "discrepancia": false
+    },
+    {
+      "expediente": "20308699",
+      "producto": "GLICEFARCO SOLUCIÓN INYECTABLE 5MG/ML",
+      "titular": "REPRESENTACIONES FARMACEUTICAS DE COLOMBIA -REPREFARCO S.A.S",
+      "registrosanitario": "INVIMA 2026M-0022609",
+      "estadoregistro": "Vigente",
+      "atc": "C01DA02",
+      "formafarmaceutica": "SOLUCIÓN PARA INFUSIÓN",
+      "vias": [
+        "INTRAVENOSA"
+      ],
+      "cum": [
+        "20308699-1"
+      ],
+      "activos_nominales": 1,
+      "pagina": 453,
+      "listado": "146422",
+      "componentes": [
+        {
+          "principioactivo": "NITROGLICERINA DILUIDA USP 1% EQUIVALENTE A NITROGLICERINA",
+          "cantidad": "5",
+          "unidad": "mg",
+          "referencia": "ML DE SOLUCIÓN INYECTABLE"
+        }
+      ],
+      "habilitado": false,
+      "stock_ips": false,
+      "tipo": "concentrado",
+      "discrepancia": false
+    },
+    {
+      "expediente": "20325256",
+      "producto": "NITROGLICERINA 50 MG/10 ML SOLUCIÓN INYECTABLE PARA INFUSION",
+      "titular": "DISTRIBUIDORA SICMAFARMA S.A.S.",
+      "registrosanitario": "INVIMA 2026M-0022894",
+      "estadoregistro": "Vigente",
+      "atc": "C01DA02",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "vias": [
+        "INTRAVENOSA"
+      ],
+      "cum": [
+        "20325256-1",
+        "20325256-2"
+      ],
+      "activos_nominales": 2,
+      "pagina": 453,
+      "listado": "146422",
+      "componentes": [
+        {
+          "principioactivo": "NITROGLICERINA",
+          "cantidad": "5",
+          "unidad": "g",
+          "referencia": "CADA VIAL"
+        }
+      ],
+      "habilitado": false,
+      "stock_ips": false,
+      "tipo": "concentrado",
+      "discrepancia": true
+    },
+    {
+      "expediente": "55012",
+      "producto": "NITROGLICERINA EN DEXTROSA AL 5% 50MG/250ML",
+      "titular": "BAXTER HEALTHCARE CORPORATION",
+      "registrosanitario": "INVIMA 2022M-005317-R3",
+      "estadoregistro": "Vigente",
+      "atc": "C01DA02",
+      "formafarmaceutica": "SOLUCION INYECTABLE",
+      "vias": [
+        "INTRAVENOSA"
+      ],
+      "cum": [
+        "55012-1"
+      ],
+      "activos_nominales": 1,
+      "pagina": 32,
+      "listado": "146422",
+      "componentes": [
+        {
+          "principioactivo": "NITROGLICERINA (COMO NITROGLICERINA DILUIDAUSP CON PROPILENGLICOL)",
+          "cantidad": "20",
+          "unidad": "mg",
+          "referencia": "100 ML"
+        }
+      ],
+      "habilitado": false,
+      "stock_ips": false,
+      "tipo": "premezcla",
+      "discrepancia": false
+    }
+  ],
+  "historicos": [
+    {
+      "expediente": "46210",
+      "pagina": 270,
+      "estado": "vencido",
+      "cum": 0,
+      "habilitado": false
+    },
+    {
+      "expediente": "49171",
+      "pagina": 311,
+      "estado": "vencido",
+      "cum": 0,
+      "habilitado": false
+    },
+    {
+      "expediente": "51654",
+      "pagina": 358,
+      "estado": "vencido",
+      "cum": 0,
+      "habilitado": false
+    },
+    {
+      "expediente": "55010",
+      "pagina": 413,
+      "estado": "vencido",
+      "cum": 0,
+      "habilitado": false
+    },
+    {
+      "expediente": "55011",
+      "pagina": 413,
+      "estado": "vencido",
+      "cum": 0,
+      "habilitado": false
+    },
+    {
+      "expediente": "56726",
+      "pagina": 454,
+      "estado": "vencido",
+      "cum": 0,
+      "habilitado": false
+    },
+    {
+      "expediente": "56727",
+      "pagina": 454,
+      "estado": "vencido",
+      "cum": 0,
+      "habilitado": false
+    },
+    {
+      "expediente": "98184",
+      "pagina": 507,
+      "estado": "vencido",
+      "cum": 0,
+      "habilitado": false
+    },
+    {
+      "expediente": "205070",
+      "pagina": 530,
+      "estado": "vencido",
+      "cum": 0,
+      "habilitado": false
+    },
+    {
+      "expediente": "19901971",
+      "pagina": 665,
+      "estado": "vencido",
+      "cum": 0,
+      "habilitado": false
+    },
+    {
+      "expediente": "19901972",
+      "pagina": 665,
+      "estado": "vencido",
+      "cum": 0,
+      "habilitado": false
+    },
+    {
+      "expediente": "19905208",
+      "pagina": 680,
+      "estado": "vencido",
+      "cum": 0,
+      "habilitado": false
+    },
+    {
+      "expediente": "19919109",
+      "pagina": 728,
+      "estado": "vencido",
+      "cum": 0,
+      "habilitado": false
+    },
+    {
+      "expediente": "19919110",
+      "pagina": 728,
+      "estado": "vencido",
+      "cum": 0,
+      "habilitado": false
+    },
+    {
+      "expediente": "19936399",
+      "pagina": 787,
+      "estado": "vencido",
+      "cum": 0,
+      "habilitado": false
+    },
+    {
+      "expediente": "19944597",
+      "pagina": 814,
+      "estado": "vencido",
+      "cum": 0,
+      "habilitado": false
+    },
+    {
+      "expediente": "19950779",
+      "pagina": 835,
+      "estado": "vencido",
+      "cum": 0,
+      "habilitado": false
+    },
+    {
+      "expediente": "20017872",
+      "pagina": 988,
+      "estado": "vencido",
+      "cum": 0,
+      "habilitado": false
+    },
+    {
+      "expediente": "20018561",
+      "pagina": 989,
+      "estado": "vencido",
+      "cum": 0,
+      "habilitado": false
+    },
+    {
+      "expediente": "20019097",
+      "pagina": 991,
+      "estado": "vencido",
+      "cum": 0,
+      "habilitado": false
+    },
+    {
+      "expediente": "20038475",
+      "pagina": 1030,
+      "estado": "vencido",
+      "cum": 0,
+      "habilitado": false
+    }
+  ],
+  "fuentes": {
+    "invima_acta": "https://www.invima.gov.co/biblioteca/download/124357#page=157",
+    "acta2024": "https://www.invima.gov.co/invima_website/static/attachments/medicamentos_sala_especializada_medicamentos_sintesis/acta_no._01_de_2024_sem_novena_parte.pdf#page=3",
+    "acta2014": "https://www.invima.gov.co/biblioteca/download/122925#page=20",
+    "norma": "https://www.invima.gov.co/biblioteca/download/145976#page=103",
+    "mvnd": "https://www.invima.gov.co/biblioteca/download/146189#page=14",
+    "suministro": "https://www.invima.gov.co/biblioteca/download/146334#page=50",
+    "ryan": "https://www.laboratoriosryan.com/services-9",
+    "ads": "https://www.adspharma.co/productos/",
+    "aha_hta": "https://doi.org/10.1161/CIR.0000000000001356",
+    "aha_sca": "https://doi.org/10.1161/CIR.0000000000001309",
+    "esc_hf": "https://doi.org/10.1093/eurheartj/ehag100",
+    "esc_hf_errata": "https://doi.org/10.1093/eurheartj/ehag1025",
+    "es": "https://cima.aemps.es/cima/dochtml/ft/57127/FT_57127.html",
+    "us_concentrado": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=b8af0974-33ea-4dd5-9ff7-3b61272aeb25&type=pdf",
+    "us_premezcla": "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3de5231c-f5c0-4c9b-ac73-7cf051530a62",
+    "us_reempaque": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=9453bd8b-5d54-5dc8-e053-2995a90a95b2",
+    "scape_rct": "https://pubmed.ncbi.nlm.nih.gov/38050078/",
+    "scape_obs": "https://pubmed.ncbi.nlm.nih.gov/36327753/"
+  },
+  "contraste": {
+    "sicma": {
+      "expediente": "20325256",
+      "rotulo_mg": 50,
+      "rotulo_ml": 10,
+      "cum_g": 5,
+      "factor": 100,
+      "error_fisico_confirmado": false,
+      "usar_cantidad_estructurada": false
+    },
+    "ads": {
+      "expediente": "20089372",
+      "rotulo_mg_ml": 0.1,
+      "cum_mg": 21.05,
+      "cum_ml": 200,
+      "cum_dextrosa_g": 8.518,
+      "concentracion_literal_mg_ml": 0.10525,
+      "factor": 1.0525,
+      "usar_cantidad_estructurada": false
+    },
+    "concepto": {
+      "acta": "09/2025",
+      "paginas": [
+        157,
+        161
+      ],
+      "indicacion": "Prevención y tratamiento de la angina de pecho",
+      "extension_cirugia_y_falla_solicitada": true,
+      "extension_aprobada": false,
+      "dosis_angina_inicio": 5,
+      "paso_inicial": 5,
+      "intervalo_min": [
+        3,
+        5
+      ],
+      "hasta": 20,
+      "paso_posterior": [
+        10,
+        20
+      ],
+      "inestable_inicio": 10,
+      "inestable_paso": [
+        5,
+        10
+      ],
+      "inestable_intervalo_min": 30,
+      "retiro_semanas": [
+        4,
+        6
+      ],
+      "retiro_automatico_urgencias": false,
+      "dilucion_generica_no_premezcla": true,
+      "metahemoglobina_azul_mg_kg": [
+        1,
+        4
+      ]
+    },
+    "mvnd": {
+      "filas": [
+        248,
+        249,
+        250,
+        251,
+        252,
+        253,
+        254,
+        255,
+        256
+      ],
+      "concepto_2024_exclusion_5mg_ml": false,
+      "literal_norma_mg_ampolla": 0.8,
+      "ampolla_ml": 10,
+      "literal_mvnd_mg_ml": 0.08,
+      "literal_suministro_mg_ml": 0.8,
+      "factor": 10
+    },
+    "suministro": {
+      "periodo": [
+        "2026-11",
+        "2026-12",
+        "2027-01",
+        "2027-02"
+      ],
+      "baxter_comercial": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baxter_institucional": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "ryan_institucional": [
+        3725,
+        4998,
+        4998,
+        4998
+      ],
+      "myonit_institucional": [
+        3040,
+        1000,
+        1000,
+        1000
+      ],
+      "glicefarco_institucional": [
+        7800,
+        7800,
+        27000,
+        37000
+      ],
+      "capacidad_max": [
+        1501,
+        50000,
+        25000,
+        40000
+      ],
+      "stock_ips": false
+    },
+    "aha_hta": {
+      "inicio_mcg_min": 5,
+      "incremento_mcg_min": 5,
+      "intervalo_min": [
+        3,
+        5
+      ],
+      "max_mcg_min": 200,
+      "solo_sca_o_edema": true
+    },
+    "aha_sca": {
+      "inicio_mcg_min": 10,
+      "pas_menor": 90,
+      "caida_pas_mayor": 30,
+      "pde5_h": {
+        "avanafil": 12,
+        "sildenafil": 24,
+        "vardenafil": 24,
+        "tadalafil": 48
+      },
+      "tolerancia_h_aprox": 24,
+      "excluir_infarto_vd": true
+    },
+    "esc": {
+      "pas_mayor": 110,
+      "cor_loe": "IIb C",
+      "beneficio_mortalidad_demostrado": false
+    },
+    "us": {
+      "concentrado_mg_ml": 5,
+      "diluyentes": [
+        "D5W",
+        "SSN 0,9%"
+      ],
+      "volumen_final_ml": [
+        500,
+        250,
+        125
+      ],
+      "concentracion_mcg_ml": [
+        100,
+        200,
+        400
+      ],
+      "max_concentracion_mcg_ml": 400,
+      "bolo": false,
+      "bomba": true,
+      "pvc_entregado_pct": [
+        20,
+        60
+      ],
+      "factor_correccion_fijo": false,
+      "filtros_adsorbentes": false,
+      "premix_mcg_ml": [
+        100,
+        200,
+        400
+      ],
+      "azul_mg_kg": [
+        1,
+        2
+      ],
+      "lavar_hacia_paciente": false,
+      "reempaque_rotulo_ml": 10,
+      "reempaque_estructura_ml": 20
+    },
+    "es": {
+      "revision": "2025-11",
+      "mg": 50,
+      "ml": 10,
+      "volumen_final_ml": 500,
+      "retirar_ml": 10,
+      "concentracion_mcg_ml": 100,
+      "edema_inicial_mg": 1,
+      "edema_inicial_min": 3,
+      "edema_mg_h": [
+        2,
+        8
+      ],
+      "edema_dias": [
+        1,
+        2
+      ],
+      "duracion_dias": [
+        3,
+        5
+      ],
+      "bolo_directo": false,
+      "azul_mg_kg": [
+        1,
+        4
+      ],
+      "g6pd_contraindica_azul": true
+    },
+    "scape": {
+      "rct_declarado": 54,
+      "grupos_reportados": [
+        26,
+        26
+      ],
+      "resolucion_6h": [
+        17,
+        3
+      ],
+      "intubacion_pct": [
+        3.8,
+        19.2
+      ],
+      "p_intubacion": 0.08,
+      "observacional_n": 67,
+      "max_observado_mcg_min": 400,
+      "activar_alta_dosis": false
+    }
+  },
+  "barreras": {
+    "usar_cum_como_stock": false,
+    "duplicar_cum": false,
+    "reactivar_historico": false,
+    "usar_5g_vial": false,
+    "usar_21_05mg_como_rotulo": false,
+    "resolver_0_08_0_8_por_inferencia": false,
+    "usar_extension_como_aprobada": false,
+    "mezclar_concentrado_y_premezcla": false,
+    "bolo_directo": false,
+    "trasladar_perfusion_rapida_es": false,
+    "usar_gravedad": false,
+    "copiar_tasa_pvc": false,
+    "factor_fijo_pvc": false,
+    "lavar_linea_hacia_paciente": false,
+    "importar_reempaque_20ml": false,
+    "usar_mcgs_kg_por_error": false,
+    "alta_dosis_automatica": false,
+    "uso_pde5_riociguat": false,
+    "uso_infarto_vd": false,
+    "usar_en_choque_automatico": false,
+    "usar_en_acv_automatico": false,
+    "demorar_reperfusion_traslado": false,
+    "retirar_4_6_semanas_automatico": false,
+    "activar_azul_sin_revision": false
+  },
+  "hallazgos": [
+    "NTG01",
+    "NTG02",
+    "NTG03",
+    "NTG04",
+    "NTG05",
+    "NTG06",
+    "NTG07",
+    "NTG08",
+    "NTG09",
+    "NTG10",
+    "NTG11",
+    "NTG12",
+    "NTG13",
+    "NTG14",
+    "NTG15",
+    "NTG16",
+    "NTG17",
+    "NTG18",
+    "NTG19",
+    "NTG20"
+  ],
+  "guardas": {
+    "NTG01": "No duplicar inventario",
+    "NTG02": "Bloquear conversión de cantidad estructurada",
+    "NTG03": "No inferir sobrellenado ni concentración utilizable",
+    "NTG04": "No normalizar discrepancia de diez veces",
+    "NTG05": "No sustituir stock por CUM ni capacidad máxima",
+    "NTG06": "No reactivar ni intercambiar vías",
+    "NTG07": "No convertir guía extranjera en indicación autorizada",
+    "NTG08": "No interpretar oferta nominal como exclusión",
+    "NTG09": "No mezclar pauta de angina con HTA o SCA",
+    "NTG10": "No diluir o administrar ambos igual",
+    "NTG11": "No confundir volumen añadido con volumen final",
+    "NTG12": "No usar factor fijo ni copiar tasas con cambio de tubería",
+    "NTG13": "No importar volumen contradictorio",
+    "NTG14": "No confundir mcg/min, mcg/mL y mcg/kg/min",
+    "NTG15": "No activar dosis altas ni bolos por extrapolación",
+    "NTG16": "No usar ante hipoperfusión o interacciones",
+    "NTG17": "No improvisar gravedad ni demorar traslado",
+    "NTG18": "No imponer retiro prolongado en infusión aguda",
+    "NTG19": "No activar antídoto sin conciliación, G6PD y toxicología",
+    "NTG20": "No sustituir reperfusión ni extrapolar vasodilatador"
+  }
+}
