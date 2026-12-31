@@ -1,0 +1,447 @@
+{
+  "solo_documental": true,
+  "aprobado": false,
+  "dosis_activada": false,
+  "motor_modificado": false,
+  "nueva_ruta_inventario": false,
+  "fecha_colombia": "2026-12-31",
+  "padre": "31ee1fd73986ba063e41324ddc9567b719cf5ec4",
+  "ruta_existente": [
+    "Urgencias",
+    "Endocrino y metabólico",
+    "Hipoglucemia"
+  ],
+  "variante": "Hipoglucemia neonatal (mapa separado)",
+  "base_adulto": "945bf04e6677046d21b86b36ed17a8e11d7f37b9",
+  "base_dextrosa": "f5b0d8f3ecc97908e6cab5e60e1092d8e0c15d71",
+  "base_glucagon": "6305ba14562758c7dcf66b4204a0fc13c8df8a92",
+  "base_diazoxido": "0a199d3c32fea83695ae2a037ec9bbdf67e3ab26",
+  "nodos": [
+    {
+      "id": "HN01",
+      "accion": "Confirmar edad posnatal, edad gestacional, peso, factores de riesgo y estado clínico.",
+      "decision": "HN02",
+      "destinos": [
+        "HN02"
+      ]
+    },
+    {
+      "id": "HN02",
+      "accion": "Evaluar respiración, frecuencia cardíaca, perfusión, temperatura y conciencia.",
+      "decision": "HN03 si inestable; HN04 si estable",
+      "destinos": [
+        "HN03",
+        "HN04"
+      ]
+    },
+    {
+      "id": "HN03",
+      "accion": "Estabilización neonatal, ayuda y traslado urgente. Medir glucosa sin retrasar soporte.",
+      "decision": "HN05",
+      "destinos": [
+        "HN05"
+      ]
+    },
+    {
+      "id": "HN04",
+      "accion": "Neonato estable: identificar riesgo y eficacia de alimentación.",
+      "decision": "HN06 si riesgo; HN07 si sin riesgo; HN05 si síntomas",
+      "destinos": [
+        "HN06",
+        "HN07",
+        "HN05"
+      ]
+    },
+    {
+      "id": "HN05",
+      "accion": "Medir glucosa de inmediato; confirmar valor bajo o discordante con método fiable cuando sea posible.",
+      "decision": "HN10 si hipoglucemia grave, síntomas con glucosa baja o sospecha grave sin medición; HN08 si estable sin síntomas; HN13 si síntomas con glucosa normal o persisten tras corrección; HN22 si medición no disponible y sospecha",
+      "destinos": [
+        "HN10",
+        "HN08",
+        "HN13",
+        "HN22"
+      ]
+    },
+    {
+      "id": "HN06",
+      "accion": "Mantener temperatura, contacto piel a piel seguro y alimentación precoz si clínicamente apto. Programar controles por riesgo.",
+      "decision": "HN08",
+      "destinos": [
+        "HN08"
+      ]
+    },
+    {
+      "id": "HN07",
+      "accion": "Sin riesgo, a término y clínicamente sano: cuidados habituales, reevaluar cambios de alimentación o síntomas.",
+      "decision": "HN26 si no hay alarma; HN05 si alarma",
+      "destinos": [
+        "HN26",
+        "HN05"
+      ]
+    },
+    {
+      "id": "HN08",
+      "accion": "Antes de aplicar umbral, comprobar edad posnatal y unidades.",
+      "decision": "HN09 si primeras72h; HN16 si persistente o ≥72h",
+      "destinos": [
+        "HN09",
+        "HN16"
+      ]
+    },
+    {
+      "id": "HN09",
+      "accion": "Referencia CPS: tras primera alimentación eficaz, glucosa <2,6 mmol/L requiere intervención.",
+      "decision": "HN10 si <1,8 o enfermo; HN11 si 1,8–<2,6 y puede alimentarse; HN15 si ≥2,6",
+      "destinos": [
+        "HN10",
+        "HN11",
+        "HN15"
+      ]
+    },
+    {
+      "id": "HN10",
+      "accion": "Hipoglucemia grave, síntomas o ingesta insegura: soporte, acceso IV seguro, consulta y traslado. No retrasar por exámenes.",
+      "decision": "HN12 si acceso y recursos; HN22 si no disponibles",
+      "destinos": [
+        "HN12",
+        "HN22"
+      ]
+    },
+    {
+      "id": "HN11",
+      "accion": "Apoyar alimentación con leche materna extraída u otra opción indicada; si existe gel 40% adecuado y neonato apto considerar dosis bucal junto con alimentación.",
+      "decision": "HN14",
+      "destinos": [
+        "HN14"
+      ]
+    },
+    {
+      "id": "HN12",
+      "accion": "Dextrosa IV neonatal según pauta y protocolo seleccionado, con bomba, peso y preparación verificadas.",
+      "decision": "HN14",
+      "destinos": [
+        "HN14"
+      ]
+    },
+    {
+      "id": "HN13",
+      "accion": "Si síntomas no ceden con glucosa corregida, evaluar sepsis, hipoxia, convulsión, trastornos electrolíticos/metabólicos.",
+      "decision": "HN22 si causa grave o recursos insuficientes; HN15 si recuperación comprobada",
+      "destinos": [
+        "HN22",
+        "HN15"
+      ]
+    },
+    {
+      "id": "HN14",
+      "accion": "Control clínico y glucosa 30 min tras intervención; antes si deterioro.",
+      "decision": "HN10 si deterioro; HN17 si IV y glucosa insuficiente; HN10 si fallo enteral; HN15 si respuesta; HN16 si recurrencia",
+      "destinos": [
+        "HN10",
+        "HN17",
+        "HN15",
+        "HN16"
+      ]
+    },
+    {
+      "id": "HN15",
+      "accion": "Controles seriados por riesgo, alimentación segura y glucosa estable.",
+      "decision": "HN16 si recurrencia o necesidad elevada; HN18 si soporte IV; HN19 si sin soporte IV",
+      "destinos": [
+        "HN16",
+        "HN18",
+        "HN19"
+      ]
+    },
+    {
+      "id": "HN16",
+      "accion": "Hipoglucemia persistente/recurrente o alta necesidad de glucosa: consultar pediatría/neonatología/endocrinología temprano.",
+      "decision": "HN20",
+      "destinos": [
+        "HN20"
+      ]
+    },
+    {
+      "id": "HN17",
+      "accion": "Reevaluar acceso, concentración, velocidad, cálculo y balance; ajustar aporte bajo vigilancia.",
+      "decision": "HN14 si capacidad; HN16 si requerimiento elevado; HN22 si falta capacidad",
+      "destinos": [
+        "HN14",
+        "HN16",
+        "HN22"
+      ]
+    },
+    {
+      "id": "HN18",
+      "accion": "Reducir aporte IV gradualmente tras estabilidad y alimentación establecida.",
+      "decision": "HN14 si nuevo descenso; HN19 si estable sin IV; HN16 si no puede retirar soporte",
+      "destinos": [
+        "HN14",
+        "HN19",
+        "HN16"
+      ]
+    },
+    {
+      "id": "HN19",
+      "accion": "Verificar criterios de egreso por riesgo y recuperación; no alta por una medición.",
+      "decision": "HN23 si todos criterios; HN16 si riesgo persistente; HN22 si observación no viable",
+      "destinos": [
+        "HN23",
+        "HN16",
+        "HN22"
+      ]
+    },
+    {
+      "id": "HN20",
+      "accion": "Muestra crítica durante hipoglucemia espontánea si puede obtenerse sin demorar rescate; investigar etiología.",
+      "decision": "HN21",
+      "destinos": [
+        "HN21"
+      ]
+    },
+    {
+      "id": "HN21",
+      "accion": "Decisión especializada para hiperinsulinismo u otra causa. No iniciar diazóxido ni glucagón continuo por inferencia.",
+      "decision": "HN22 si traslado/observación; HN15 si plan especializado estable",
+      "destinos": [
+        "HN22",
+        "HN15"
+      ]
+    },
+    {
+      "id": "HN22",
+      "accion": "Observación/ingreso/traslado neonatal; continuar estabilización, glucosa, protección térmica y vigilancia acorde con recursos.",
+      "decision": "HN25",
+      "destinos": [
+        "HN25"
+      ]
+    },
+    {
+      "id": "HN23",
+      "accion": "Egreso por médico tras controles, alimentación eficaz, estabilidad y plan de seguimiento.",
+      "decision": "HN24",
+      "destinos": [
+        "HN24"
+      ]
+    },
+    {
+      "id": "HN24",
+      "accion": "Educar cuidadores: succión deficiente, letargia, apnea, cianosis, convulsiones o hipotermia requieren evaluación inmediata.",
+      "decision": "HN26",
+      "destinos": [
+        "HN26"
+      ]
+    },
+    {
+      "id": "HN25",
+      "accion": "Entrega al receptor: edad, peso, factores de riesgo, glucemias, tiempos, aporte y respuesta, acceso y signos vitales.",
+      "decision": "FIN traslado/ingreso",
+      "destinos": [
+        "FIN_TRASLADO"
+      ]
+    },
+    {
+      "id": "HN26",
+      "accion": "Documentar cuidados y seguimiento.",
+      "decision": "FIN cuidados/egreso médico",
+      "destinos": [
+        "FIN_CUIDADOS"
+      ]
+    }
+  ],
+  "hallazgos": [
+    "HNE01",
+    "HNE02",
+    "HNE03",
+    "HNE04",
+    "HNE05",
+    "HNE06",
+    "HNE07",
+    "HNE08",
+    "HNE09",
+    "HNE10",
+    "HNE11",
+    "HNE12",
+    "HNE13",
+    "HNE14",
+    "HNE15",
+    "HNE16",
+    "HNE17",
+    "HNE18",
+    "HNE19",
+    "HNE20"
+  ],
+  "guardas": {
+    "HNE01": "Crear candidato separado, sin ampliar automáticamente la ruta",
+    "HNE02": "Confirmar por laboratorio si posible sin retrasar corrección",
+    "HNE03": "No excluir riesgo por umbral de otra guía",
+    "HNE04": "Conservar controles colombianos y vigilar antes si síntomas",
+    "HNE05": "No fusionar umbrales o extender BAPM a prematuros",
+    "HNE06": "Rescate IV y consulta en grave; no esperar síntomas",
+    "HNE07": "No usar gel doméstico o improvisar con D50 IV",
+    "HNE08": "No profilaxis sistemática ni usar gel solo",
+    "HNE09": "No retrasar escalamiento ni copiar máximo como obligación",
+    "HNE10": "No mezclar bolos ni repetir sin control",
+    "HNE11": "Calcular GIR y vigilar aporte total; no pauta adulta",
+    "HNE12": "No usar divisor 14,4 para mL/kg/día",
+    "HNE13": "No extrapolar a cualquier producto o vena",
+    "HNE14": "No esperar72h si alta sospecha; consulta temprana",
+    "HNE15": "No inducir ayuno ni demorar rescate",
+    "HNE16": "No aplicar meta adulta automáticamente",
+    "HNE17": "No activar pauta neonatal ni copiar kit adulto",
+    "HNE18": "No usar rescate automático ni prolongar sospecha de HP/NEC",
+    "HNE19": "No alta por tiempo/cifra ni ayuno en baja complejidad",
+    "HNE20": "No convertir dato faltante en normal ni retrasar remisión"
+  },
+  "gel": {
+    "cum_filas": 0,
+    "alias_filas": 0,
+    "control_exp": "1982214",
+    "control_filas": 3,
+    "nuevos_cum": 0,
+    "ipp_colombiano_verificado": false,
+    "stock_ips": false
+  },
+  "contraste": {
+    "colombia": {
+      "id_horas": [
+        2,
+        4
+      ],
+      "lab_horas": 12,
+      "evaluacion_horas": 8,
+      "rcui_lab_horas": 12,
+      "egreso_sano_h": 24,
+      "egreso_riesgo_h": 48
+    },
+    "cps": {
+      "actualizado": "2025-03-28",
+      "transicion_h": 72,
+      "umbral_mmol_l": 2.6,
+      "suplemento_desde": 1.8,
+      "suplemento_hasta_excl": 2.6,
+      "control_min": 30,
+      "tamizaje_h": 2,
+      "intervalo_h": [
+        3,
+        6
+      ],
+      "id_lga_fin_h": 12,
+      "sga_preterm_fin_h": 24,
+      "sga_pct": 10,
+      "lga_pct": 90,
+      "d10_bolo_ml_kg": 2,
+      "d10_ml_kg_d": 80,
+      "gir_consulta_mayor": 10,
+      "muestra_texto_menor": 2.8,
+      "muestra_recomendacion_menor_igual": 2.8,
+      "meta_persistente_mmol_l": 3.3,
+      "ayuno_supervisado_h": [
+        5,
+        6
+      ]
+    },
+    "bapm": {
+      "version": "2024-01; corrección 2024-09-16",
+      "ga_min_sem": 37,
+      "fgr_pct": 2,
+      "grave_mmol_l": 1,
+      "sintomas_mmol_l": 2.5,
+      "repetido_mmol_l": 2,
+      "episodios_mayor": 2,
+      "d10_bolo_ml_kg": 2.5,
+      "d10_ml_kg_d": 60,
+      "gir_incremento": 2,
+      "gir_consulta_mayor": 8,
+      "gel_mg_kg": 200,
+      "gel_ml_kg": 0.5,
+      "gel_max_episodio": 2,
+      "gel_intervalo_min": 30,
+      "gel_max_48h": 6,
+      "gir_divisor_ml_kg_d": 144,
+      "meta_hi_antes48": 3,
+      "meta_hi_despues48": 3.5,
+      "glucagon_im_mcg_kg": 200,
+      "glucagon_max_mg": 1
+    },
+    "pes": {
+      "meta_antes48_mg_dl": 50,
+      "meta_despues48_mg_dl": 60,
+      "meta_trastorno_mg_dl": 70,
+      "investigacion_h": 48
+    },
+    "evidencia": {
+      "sugar_n": 237,
+      "falla": [
+        16,
+        29
+      ],
+      "grupos": [
+        118,
+        119
+      ],
+      "rr": 0.57,
+      "hypoexit_n": 689,
+      "umbrales_mg_dl": [
+        36,
+        47
+      ],
+      "seguimiento_meses": 18,
+      "hpod_2026_n": [
+        532,
+        535
+      ],
+      "neuro_pct": [
+        59,
+        57
+      ],
+      "ard": 3,
+      "ci": [
+        -3,
+        9
+      ],
+      "p": 0.36,
+      "exploratorio_emocional_pct": [
+        24,
+        18
+      ],
+      "exploratorio_psicosocial_pct": [
+        17,
+        12
+      ],
+      "meta_2026_rct": 8,
+      "meta_2026_n": 4368,
+      "profilaxis_rutina": false
+    }
+  },
+  "barreras": {
+    "mezclar_adulto_neonato": false,
+    "usar_umbral_adulto": false,
+    "usar_bapm_prematuro": false,
+    "ignorar_signos": false,
+    "esperar_lab_rescate": false,
+    "tamizar_sano_sin_riesgo": false,
+    "ignorar_controles_colombia": false,
+    "fusionar_umbrales": false,
+    "usar_gel_sin_producto": false,
+    "usar_d50_gel": false,
+    "profilaxis_gel": false,
+    "dar_oral_ingesta_insegura": false,
+    "repetir_gel_sin_reevaluar": false,
+    "fusionar_bolos_iv": false,
+    "usar_divisor_incorrecto": false,
+    "usar_concentracion_no_confirmada": false,
+    "improvisar_mezclas": false,
+    "extrapolar_periferica": false,
+    "esperar72h_sospecha": false,
+    "provocar_ayuno": false,
+    "retrasar_glucosa_muestra": false,
+    "usar_glucagon_continuo": false,
+    "usar_diazoxido_rescate": false,
+    "usar_octreotido_sda": false,
+    "alta_cifra_unica": false,
+    "alta_por_reloj": false,
+    "retrasar_traslado": false
+  }
+}
