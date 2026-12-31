@@ -1,0 +1,463 @@
+{
+  "solo_documental": true,
+  "aprobado": false,
+  "ipp_colombiano_verificado": false,
+  "stock_ips": false,
+  "dosis_activada": false,
+  "dilucion_operativa": null,
+  "velocidad_operativa": null,
+  "fuente_cum": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+  "fecha_colombia": "2026-12-31",
+  "padre": "6c32258652ed3e6df4e3487d03a2e01b78d70309",
+  "atc": "C01CA19",
+  "registro_vigente_verificado": false,
+  "consulta_where": "atc='C01CA19' or upper(principioactivo) like '%FENOLDOP%' or upper(producto) like '%FENOLDOP%' or upper(principioactivo) like '%CORLOP%' or upper(producto) like '%CORLOP%' or upper(principioactivo) like '%82526%' or upper(producto) like '%82526%'",
+  "consulta": {
+    "filas": 0,
+    "cum_unicos": 0,
+    "expedientes_cum": 0,
+    "activos_nominales": 0,
+    "muestras_activas": 0,
+    "nuevos": 0,
+    "control_atc": "C01CA07",
+    "control_filas": 42
+  },
+  "listados": [
+    {
+      "id": "146416",
+      "coincidencias": 0
+    },
+    {
+      "id": "146417",
+      "coincidencias": 0
+    },
+    {
+      "id": "146418",
+      "coincidencias": 0
+    },
+    {
+      "id": "146419",
+      "coincidencias": 0
+    },
+    {
+      "id": "146420",
+      "coincidencias": 0
+    },
+    {
+      "id": "146421",
+      "coincidencias": 0
+    },
+    {
+      "id": "146422",
+      "coincidencias": 0
+    },
+    {
+      "id": "145976",
+      "coincidencias": 0
+    },
+    {
+      "id": "146189",
+      "coincidencias": 0
+    },
+    {
+      "id": "146334",
+      "coincidencias": 0
+    }
+  ],
+  "grupos": [],
+  "historicos": [],
+  "rutas_contraste": [
+    [
+      "Urgencias",
+      "Cardiovascular",
+      "Emergencia hipertensiva"
+    ]
+  ],
+  "rutas_barrera": [
+    [
+      "Consulta externa",
+      "Enfermedades crónicas",
+      "Enfermedad renal crónica"
+    ],
+    [
+      "Urgencias",
+      "Neurológico",
+      "Déficit neurológico agudo"
+    ],
+    [
+      "Urgencias",
+      "Cardiovascular",
+      "Choque cardiogénico"
+    ],
+    [
+      "Urgencias",
+      "Cardiovascular",
+      "Síndrome coronario agudo"
+    ],
+    [
+      "Urgencias",
+      "Cardiovascular",
+      "Insuficiencia cardíaca aguda"
+    ],
+    [
+      "Urgencias",
+      "Ginecoobstetricia",
+      "Trastornos hipertensivos del embarazo"
+    ],
+    [
+      "Consulta externa",
+      "Enfermedades crónicas",
+      "Hipertensión arterial"
+    ]
+  ],
+  "fuentes": {
+    "atc": "https://atcddd.fhi.no/atc_ddd_index/?code=C01CA19&showdescription=no",
+    "aha": "https://doi.org/10.1161/CIR.0000000000001356",
+    "aha_errata": "https://doi.org/10.1161/CIR.0000000000001448",
+    "hun": "https://www.hun.edu.co/sites/default/files/2025-03/02_20_ECBE_HemorragiaSubaracnoidea.pdf#page=41",
+    "corlopam": "https://dailymed.nlm.nih.gov/dailymed/downloadpdffile.cfm?setId=df4cd207-c3b8-4008-5290-02f296c2b4a6",
+    "pfizer": "https://www.pfizermedical.com/corlopam/dosage-admin",
+    "fr": "https://www.govinfo.gov/content/pkg/FR-2025-05-09/pdf/2025-08207.pdf",
+    "fda": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name%3A%22FENOLDOPAM%20MESYLATE%22&limit=100",
+    "kdigo2012": "https://kdigo.org/wp-content/uploads/2019/01/KDIGO-2012-AKI-Guideline-English.pdf",
+    "kdigo_estado": "https://kdigo.org/guidelines/acute-kidney-injury/",
+    "kdigo_borrador": "https://kdigo.org/wp-content/uploads/2026/03/KDIGO-2026-AKI-AKD-Guideline-Public-Review-Draft-Mar-2026.pdf#page=36",
+    "tumlin": "https://pubmed.ncbi.nlm.nih.gov/10905644/",
+    "neutel": "https://pubmed.ncbi.nlm.nih.gov/8536121/",
+    "bove": "https://pubmed.ncbi.nlm.nih.gov/25265449/",
+    "cogliati": "https://pubmed.ncbi.nlm.nih.gov/18068064/",
+    "contrast": "https://pubmed.ncbi.nlm.nih.gov/14600187/",
+    "renal_fisiologia": "https://pubmed.ncbi.nlm.nih.gov/8102835/"
+  },
+  "contraste": {
+    "fda_comercio": {
+      "consulta_total": 5,
+      "productos": [
+        {
+          "id": "NDA019922",
+          "titular": "HOSPIRA",
+          "estado": "Discontinued"
+        },
+        {
+          "id": "ANDA076582",
+          "titular": "HIKMA",
+          "estado": "Discontinued"
+        },
+        {
+          "id": "ANDA077155",
+          "titular": "SANDOZ",
+          "estado": "Discontinued"
+        },
+        {
+          "id": "ANDA077826",
+          "titular": "TEVA PARENTERAL",
+          "estado": "Discontinued"
+        },
+        {
+          "id": "ANDA076656",
+          "titular": "LUITPOLD",
+          "estado": "Discontinued"
+        }
+      ],
+      "ndc_fin": {
+        "0409-3373-01": "2024-01-01",
+        "0409-3373-02": "2023-08-01"
+      },
+      "fr": "2025-08207",
+      "fecha": "2025-05-09",
+      "docket": "FDA-2025-N-0679",
+      "retirado_por_seguridad_eficacia": false,
+      "reintroduccion_confirmada": false,
+      "dailymed_busquedas_actuales": {
+        "fenoldopam": 0,
+        "Corlopam": 0,
+        "fenoldopam mesylate": 0
+      },
+      "xml_actual_recuperado": false
+    },
+    "aha": {
+      "inicio_mcg_kg_min": [
+        0.1,
+        0.3
+      ],
+      "incremento": [
+        0.05,
+        0.1
+      ],
+      "intervalo_min": 15,
+      "max": 1.6,
+      "contra": [
+        "riesgo hipertensión intraocular",
+        "riesgo hipertensión intracraneal",
+        "alergia sulfito"
+      ],
+      "tabla27_aki": [
+        "clevidipino",
+        "fenoldopam",
+        "nicardipino"
+      ],
+      "tratamiento_aki": false
+    },
+    "hun": {
+      "codigo": "IN-EC-36",
+      "version": "001",
+      "vigente_desde": "2025-01-03",
+      "pagina_impresa": 40,
+      "tabla": 4,
+      "tasa": [
+        0.1,
+        0.3
+      ],
+      "glaucoma_precaucion": true,
+      "hipertension_portal_precaucion": true,
+      "stock_confirmado": false,
+      "usar_hsa_automatico": false
+    },
+    "us": {
+      "revision": "2021-08",
+      "contraindicaciones_formales": [],
+      "inicio_adulto": [
+        0.01,
+        0.3
+      ],
+      "incremento_adulto": [
+        0.05,
+        0.1
+      ],
+      "intervalo_adulto_min_desde": 15,
+      "max_observado_adulto": 1.6,
+      "duracion_adulto_h": 48,
+      "inicio_ped": 0.2,
+      "incremento_ped": [
+        0.3,
+        0.5
+      ],
+      "intervalo_ped_min": [
+        20,
+        30
+      ],
+      "max_ped": 0.8,
+      "duracion_ped_h": 4,
+      "peso_neonato_kg_desde": 2,
+      "edad_neonato_alternativa": "a término",
+      "edad_max_estudiada_anios": 12,
+      "concentrado_mg_base_ml": 10,
+      "viales_ml": [
+        1,
+        2
+      ],
+      "viales_mg_base": [
+        10,
+        20
+      ],
+      "diluyentes": [
+        "SSN 0,9%",
+        "D5W"
+      ],
+      "adulto_mg": [
+        40,
+        20,
+        10
+      ],
+      "adulto_diluyente_ml": [
+        1000,
+        500,
+        250
+      ],
+      "adulto_conc_mcg_ml": 40,
+      "ped_mg": [
+        30,
+        15,
+        6
+      ],
+      "ped_diluyente_ml": [
+        500,
+        250,
+        100
+      ],
+      "ped_conc_mcg_ml": 60,
+      "desechar_no_administrado_ambiente_h": 4,
+      "desechar_no_administrado_refrigerado_h": 24,
+      "temp_vial_c": [
+        2,
+        30
+      ],
+      "metabisulfito_mg_ml": 1,
+      "propilenglicol_mg_ml": 518,
+      "taquicardia_adulto_mayor": 0.1,
+      "hipokalemia_menos_h": 6,
+      "glaucoma_n": 12,
+      "pio_delta_media": 6.5,
+      "pio_retorno_h": 2,
+      "evitar_beta": true,
+      "embarazo_datos_insuficientes": true,
+      "lactancia_no_durante": true,
+      "hemodialisis_evaluada": false,
+      "capd_aclaramiento_no_cambia": true,
+      "hepatica_grave_aclaramiento_no_cambia": true,
+      "vida_media_min": 5,
+      "estado_estable_min": 20,
+      "tolerancia_parcial_h": 48,
+      "rebote_demostrado": false,
+      "bolo": false
+    },
+    "evidencia": {
+      "tumlin_enrolados": 107,
+      "tumlin_tratados": 94,
+      "tumlin_grupos": [
+        25,
+        24,
+        22,
+        23
+      ],
+      "tumlin_dosis": [
+        0.01,
+        0.03,
+        0.1,
+        0.3
+      ],
+      "tumlin_seguimiento_h": 48,
+      "comparacion_us_n": 236,
+      "comparacion_us_respuesta": [
+        92,
+        90
+      ],
+      "comparacion_us_grupos": [
+        117,
+        119
+      ],
+      "renal_fisiologia_n": [
+        19,
+        22
+      ],
+      "renal_fisiologia_crcl": [
+        39,
+        75
+      ],
+      "bove_n": [
+        338,
+        329
+      ],
+      "bove_rrt": [
+        69,
+        60
+      ],
+      "bove_mortalidad": [
+        78,
+        74
+      ],
+      "bove_hipotension": [
+        85,
+        49
+      ],
+      "bove_p": [
+        0.47,
+        0.86,
+        0.001
+      ],
+      "bove_futilidad": true,
+      "cogliati_n": [
+        95,
+        98
+      ],
+      "cogliati_aki": [
+        12,
+        27
+      ],
+      "cogliati_rrt": [
+        0,
+        8
+      ],
+      "contrast_n": [
+        157,
+        158
+      ],
+      "contrast_aki_pct": [
+        33.6,
+        30.1
+      ],
+      "contrast_rr": 1.11,
+      "contrast_ci": [
+        0.79,
+        1.57
+      ],
+      "contrast_p": 0.61,
+      "kdigo2012": "3.5.2 2C; 4.4.5 1B",
+      "kdigo2027_public_review": true,
+      "kdigo_borrador_pp": "4.9.3.1",
+      "beneficio_renal_duro_demostrado": false
+    }
+  },
+  "barreras": {
+    "asumir_stock_colombiano": false,
+    "importar_label_como_ipp": false,
+    "afirmar_no_existe_en_todo_el_mundo": false,
+    "asumir_retiro_por_seguridad": false,
+    "reintroduccion_por_decision_fda": false,
+    "usar_hta_sin_dano": false,
+    "usar_para_aki_sin_hipertension": false,
+    "usar_profilaxis_contraste": false,
+    "usar_renal_por_diuresis": false,
+    "combinar_beta_automatico": false,
+    "usar_glaucoma": false,
+    "usar_pic_elevada": false,
+    "usar_alergia_sulfito": false,
+    "usar_adulto_en_pediatria": false,
+    "usar_4mcg_pediatrico": false,
+    "usar_48h_pediatrico": false,
+    "usar_concentrado_directo": false,
+    "usar_mg_en_vez_mcg": false,
+    "usar_40_en_vez_60": false,
+    "usar_volumen_anadido_como_final_exacto": false,
+    "usar_gravedad": false,
+    "usar_embarazo_automatico": false,
+    "usar_hemodialisis_por_extrapolacion": false,
+    "retrasar_remision": false,
+    "usar_guia_hsa_como_stock": false,
+    "usar_borrador_kdigo_como_final": false
+  },
+  "hallazgos": [
+    "FEN01",
+    "FEN02",
+    "FEN03",
+    "FEN04",
+    "FEN05",
+    "FEN06",
+    "FEN07",
+    "FEN08",
+    "FEN09",
+    "FEN10",
+    "FEN11",
+    "FEN12",
+    "FEN13",
+    "FEN14",
+    "FEN15",
+    "FEN16",
+    "FEN17",
+    "FEN18",
+    "FEN19",
+    "FEN20"
+  ],
+  "guardas": {
+    "FEN01": "No mapear un medicamento por familia ATC",
+    "FEN02": "No mostrar producto local ni stock por inferencia",
+    "FEN03": "No ofrecer importación como opción disponible",
+    "FEN04": "No confundir decisión regulatoria con reintroducción",
+    "FEN05": "No recomendar para lesión renal aislada",
+    "FEN06": "No inferir beneficio clínico por diuresis",
+    "FEN07": "No usar como profilaxis de contraste",
+    "FEN08": "No presentar borrador como norma final",
+    "FEN09": "No fusionar esquemas ni imponer máximo observado",
+    "FEN10": "No copiar régimen adulto o dosis exploratoria",
+    "FEN11": "No confundir base y mesilato o mg y mcg",
+    "FEN12": "No intercambiar concentraciones ni usar concentrado directo",
+    "FEN13": "No extrapolar esterilidad o duración de infusión",
+    "FEN14": "No interpretar ausencia formal como uso seguro",
+    "FEN15": "No activar por tabla institucional ni afirmar stock",
+    "FEN16": "No administrar ante alergia conocida",
+    "FEN17": "No asociar automáticamente para la taquicardia",
+    "FEN18": "No improvisar sin bomba ni vigilancia",
+    "FEN19": "No extrapolar ajuste, embarazo o lactancia",
+    "FEN20": "No retrasar traslado o manejo específico por disponibilidad"
+  }
+}
