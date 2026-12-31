@@ -1,0 +1,387 @@
+{
+  "solo_documental": true,
+  "aprobado": false,
+  "ipp_colombiano_verificado": false,
+  "stock_ips": false,
+  "dosis_activada": false,
+  "dilucion_operativa": null,
+  "velocidad_operativa": null,
+  "rutas_contraste": [
+    [
+      "Urgencias",
+      "Cardiovascular",
+      "Emergencia hipertensiva"
+    ],
+    [
+      "Urgencias",
+      "Cardiovascular",
+      "Síndrome coronario agudo"
+    ],
+    [
+      "Urgencias",
+      "Neurológico",
+      "Déficit neurológico agudo"
+    ]
+  ],
+  "rutas_barrera": [
+    [
+      "Urgencias",
+      "Cardiovascular",
+      "Insuficiencia cardíaca aguda"
+    ],
+    [
+      "Urgencias",
+      "Cardiovascular",
+      "Choque cardiogénico"
+    ],
+    [
+      "Urgencias",
+      "Ginecoobstetricia",
+      "Trastornos hipertensivos del embarazo"
+    ]
+  ],
+  "fuente_cum": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+  "fecha_colombia": "2026-12-31",
+  "padre": "2aa8182d5f47e56ac2ff58ed3f37daa3119a7923",
+  "registro_vigente_verificado": true,
+  "consulta_where": "atc='C02DD01' or upper(principioactivo) like '%NITROPRUS%' or upper(principioactivo) like '%NITROPUS%' or upper(producto) like '%NITROPRUS%' or upper(producto) like '%PRUSIAT%' or upper(producto) like '%NIPRUS%' or upper(producto) like '%NIPRIDE%' or upper(producto) like '%NITROPRESS%' or upper(producto) like '%NITROVES%'",
+  "consulta": {
+    "filas": 1,
+    "cum_unicos": 1,
+    "expedientes_cum": 1,
+    "activos_nominales": 1,
+    "muestras_activas": 0,
+    "nuevos": 1,
+    "consulta_directa_expedientes": 10,
+    "filas_directas": 1
+  },
+  "grupos": [
+    {
+      "atc": "C02DD01",
+      "expediente": "20032988",
+      "cum": "20032988-1",
+      "registro": "INVIMA 2023M-0012782-R2",
+      "titular": "LABORATORIOS ECAR S.A.",
+      "forma": "SOLUCION INYECTABLE",
+      "via": "INTRAVENOSA",
+      "mg_ampolla": 50,
+      "ml_ampolla": 2,
+      "mg_ml": 25,
+      "estado": "Vigente",
+      "estado_cum": "Activo",
+      "muestra": false,
+      "stock_ips": false,
+      "habilitado": false,
+      "fuente_listado": "146422",
+      "pagina": 191
+    }
+  ],
+  "historicos": [
+    {
+      "expediente": "20199975",
+      "estado": "temporal_no_comercializado_vigente",
+      "registro": "2021M-0020491",
+      "listado": "146420",
+      "pagina": 69,
+      "cum": 0,
+      "habilitado": false
+    },
+    {
+      "expediente": "20238080",
+      "estado": "temporal_no_comercializado_vigente",
+      "registro": "2025M-0022246",
+      "listado": "146420",
+      "pagina": 79,
+      "cum": 0,
+      "habilitado": false
+    },
+    {
+      "expediente": "20064995",
+      "estado": "negado",
+      "registro": null,
+      "listado": "146418",
+      "pagina": 95,
+      "cum": 0,
+      "habilitado": false
+    },
+    {
+      "expediente": "20274468",
+      "estado": "negado",
+      "registro": null,
+      "listado": "146418",
+      "pagina": 158,
+      "cum": 0,
+      "habilitado": false
+    },
+    {
+      "expediente": "24967",
+      "estado": "vencido",
+      "registro": "2017M-07654-R3",
+      "listado": "146421",
+      "pagina": 59,
+      "cum": 0,
+      "habilitado": false
+    },
+    {
+      "expediente": "207824",
+      "estado": "vencido",
+      "registro": "2007M-006329-R1",
+      "listado": "146421",
+      "pagina": 539,
+      "cum": 0,
+      "habilitado": false
+    },
+    {
+      "expediente": "19901157",
+      "estado": "vencido",
+      "registro": "M-012950",
+      "listado": "146421",
+      "pagina": 662,
+      "cum": 0,
+      "habilitado": false
+    },
+    {
+      "expediente": "20049490",
+      "estado": "vencido",
+      "registro": "2014M-0015125",
+      "listado": "146421",
+      "pagina": 1047,
+      "cum": 0,
+      "habilitado": false
+    },
+    {
+      "expediente": "20066854",
+      "estado": "concepto_historico_sin_estado_actual",
+      "registro": null,
+      "listado": "123135",
+      "pagina": 334,
+      "cum": 0,
+      "habilitado": false
+    }
+  ],
+  "norma": {
+    "id": "145976",
+    "pagina": 109,
+    "solucion_mg_ml": [
+      50,
+      2
+    ],
+    "liofilizado_mg": 50,
+    "liofilizado_cum_actual": false,
+    "rtu_cum_actual": false
+  },
+  "suministro": {
+    "id": "146334",
+    "pagina": 50,
+    "fila": 341,
+    "corte": "2026-08-31",
+    "estado": "En monitorización",
+    "titular": "CAPLIN POINT LABORATORIES COLOMBIA S.A.S.",
+    "expediente": "20238080",
+    "umd_ago_nov": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "capacidad_max": 50000,
+    "stock_ecar_confirmado": false,
+    "stock_ips": false
+  },
+  "fuentes": {
+    "ecar": "https://www.ecar.com.co/es/producto/medicamentos-bajo-formula-medica/nitroprusiato-de-sodio",
+    "acta2013": "https://mesagil.invima.gov.co/biblioteca/download/123135#page=334",
+    "acta2014": "https://www.invima.gov.co/biblioteca/download/124171#page=57",
+    "acta02": "https://www.invima.gov.co/invima_website/static/attachments/medicamentos_sala_especializada_medicamentos_sintesis/Acta_20No_2002_20de_202014_20SEMPB.pdf#page=101",
+    "aha": "https://www.ahajournals.org/doi/pdf/10.1161/CIR.0000000000001356#page=69",
+    "aha_tox": "https://doi.org/10.1161/CIR.0000000000001380",
+    "es": "https://cima.aemps.es/cima/dochtml/ft/54575/FichaTecnica_54575.html",
+    "us": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2122b9c1-0af4-493b-82cc-63eee02f987f",
+    "rtu": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5acf0836-93ff-4064-b888-3f560e8a558d",
+    "xml": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/5acf0836-93ff-4064-b888-3f560e8a558d.xml",
+    "mullens": "https://pubmed.ncbi.nlm.nih.gov/18617068/",
+    "aorta": "https://doi.org/10.1161/CIR.0000000000001106",
+    "ais": "https://doi.org/10.1161/STR.0000000000000513",
+    "hic": "https://doi.org/10.1161/STR.0000000000000541"
+  },
+  "contraste": {
+    "ecar": {
+      "indicacion": "crisis hipertensiva",
+      "catalogo_no_ipp": true,
+      "insuficiencia_cerebrovascular_contraindica": true,
+      "proteccion_concentrado_y_diluido": true,
+      "tiocianato_dias_mayor": 3,
+      "tiocianato_tasa_mayor": 4,
+      "intervalos_pa_min": [
+        5,
+        15
+      ],
+      "retiro_gradual_min": [
+        15,
+        30
+      ]
+    },
+    "aha": {
+      "inicio": [
+        0.3,
+        0.5
+      ],
+      "incremento": 0.5,
+      "intervalo_min": 5,
+      "max": 10,
+      "riesgo_tasa_desde": 3,
+      "riesgo_dias_desde": 3,
+      "literal_antidoto": "cyanocobalamin",
+      "usar_cianocobalamina": false,
+      "neuro_evitar": true,
+      "preeclampsia_contraindicado_tabla27": true
+    },
+    "us": {
+      "revision": "2025-05",
+      "concentrado_mg_ml": 25,
+      "diluyente": "D5W",
+      "volumen_nominal_ml": [
+        250,
+        500,
+        1000
+      ],
+      "concentracion_tabla_mcg_ml": [
+        200,
+        100,
+        50
+      ],
+      "max": 10,
+      "max_min": 10,
+      "proteccion_bolsa": true,
+      "cubrir_tuberia_segun_esta_ficha": false,
+      "estabilidad_h_protegida": 24,
+      "bolo": false,
+      "bomba": true
+    },
+    "es": {
+      "revision": "2024-08",
+      "vial_mg": 50,
+      "reconst_ml": 5,
+      "reconst_mg_ml_aprox": 10,
+      "diluyente": "glucosa 4,7-5%",
+      "volumen_diluyente_ml": [
+        500,
+        1000
+      ],
+      "max": 8,
+      "max_min": 10,
+      "uso_inmediato": true
+    },
+    "rtu": {
+      "mg_ml": [
+        0.5,
+        0.2,
+        0.2
+      ],
+      "ml": [
+        100,
+        100,
+        50
+      ],
+      "mg": [
+        50,
+        20,
+        10
+      ],
+      "ld_50ml_final_marketing": "2019-08-30",
+      "salino_pct": 0.9,
+      "narrativa_nacl_mg_ml": 9,
+      "estructura_nacl_mg_ml": [
+        900,
+        9,
+        9
+      ],
+      "factor_discrepancia": 100,
+      "uso_estructura_incorrecta": false,
+      "error_fisico_demostrado": false,
+      "egfr_menor": 30,
+      "media_menor_mcg_kg_min": 3,
+      "anuria_media_max": 1,
+      "monitor_normal_mg_kg_dia_mayor": 7,
+      "tiocianato_neuro_mg_l": 60,
+      "tiocianato_grave_aprox_mg_l": 200,
+      "methemoglobina_sospecha_mg_kg_mayor": 10,
+      "methemoglobina_clinica_pct_mayor": 10,
+      "dialisis_elimina_cianuro": false,
+      "dialisis_elimina_tiocianato": true
+    },
+    "toxicologia": {
+      "aha2025_cianuro_1": "hidroxocobalamina",
+      "aha2025_si_no_disponible": [
+        "nitrito de sodio",
+        "tiosulfato de sodio"
+      ],
+      "cor_loe": "1 C-LD",
+      "cianocobalamina_es_producto": true,
+      "esperar_confirmacion": false,
+      "usar_b12_nutricional": false,
+      "mismo_tratamiento_tiocianato_cianuro": false,
+      "coadministrar_profilaxis_rutinaria": false
+    },
+    "barreras": {
+      "stock_por_cum": false,
+      "usar_temporal": false,
+      "usar_vencido": false,
+      "diluir_concentrado_con_ssn_por_rtu": false,
+      "importar_spl_nacl": false,
+      "bolo": false,
+      "perfusor_gravedad": false,
+      "copiar_velocidad_otro_producto": false,
+      "superar_max_es": false,
+      "omitir_limite_min": false,
+      "esperar_acidosis": false,
+      "esperar_confirmacion_cianuro": false,
+      "usar_cianocobalamina": false,
+      "reemplazar_antidoto_con_b12": false,
+      "dialisis_cianuro": false,
+      "neuro_automatico": false,
+      "aorta_vasodilatador_primero": false,
+      "embarazo_automatico": false,
+      "choque_baja_rvs": false,
+      "retrasar_traslado": false,
+      "usar_polvo_local_supuesto": false,
+      "usar_rtu_local_supuesto": false
+    },
+    "ensayo": {
+      "n_tratados": 78,
+      "n_controles": 97,
+      "mortalidad_pct": [
+        29,
+        44
+      ],
+      "or": 0.48,
+      "ic95": [
+        0.29,
+        0.8
+      ],
+      "aleatorizado": false
+    }
+  },
+  "hallazgos": [
+    "NPS01",
+    "NPS02",
+    "NPS03",
+    "NPS04",
+    "NPS05",
+    "NPS06",
+    "NPS07",
+    "NPS08",
+    "NPS09",
+    "NPS10",
+    "NPS11",
+    "NPS12",
+    "NPS13",
+    "NPS14",
+    "NPS15",
+    "NPS16",
+    "NPS17",
+    "NPS18",
+    "NPS19",
+    "NPS20"
+  ]
+}
