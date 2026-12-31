@@ -1,0 +1,716 @@
+{
+  "version": 1,
+  "fecha": "2026-12-31",
+  "padre": "a06b5764b24c8ef855239d648835effc5f723a90",
+  "base_html": "20f0fa216eacd877463931d62d762bc5723aef22",
+  "solo_documental": true,
+  "aprobado": false,
+  "dosis_activadas": false,
+  "motor_modificado": false,
+  "rutas": [
+    [
+      "Urgencias",
+      "Digestivo y urinario",
+      "Dolor abdominal"
+    ],
+    [
+      "Urgencias",
+      "Cardiovascular",
+      "Dolor torácico"
+    ]
+  ],
+  "referencia_rescate": [
+    "Urgencias",
+    "Intoxicaciones y exposiciones",
+    "Intoxicación aguda"
+  ],
+  "conteo": {
+    "raw_filas": 73,
+    "raw_expedientes": 4,
+    "raw_cum": 29,
+    "control_filas": 21,
+    "control_expedientes": 2,
+    "control_cum": 3,
+    "mono_iv_filas": 20,
+    "iv_filas": 4,
+    "iv_expedientes": 1,
+    "iv_cum": 2,
+    "iv_activos": 2,
+    "iv_muestras": 0,
+    "nuevos_exp": 1,
+    "nuevos_cum": 2,
+    "nuevos_activos": 2,
+    "excluidos_apomorfina_filas": 52,
+    "excluidos_apomorfina_cum": 26,
+    "oral_contraste_cum": 1,
+    "historicos_filas": 0
+  },
+  "productos": [
+    {
+      "expediente": "20013906",
+      "cum": "20013906-1",
+      "registro": "INVIMA 2020M-0010453-R1",
+      "estado": "Vigente",
+      "estado_cum": "Activo",
+      "muestra": "No",
+      "producto": "MORFINA CLORHIDRATO 10 MG / ML",
+      "principio": "MORFINA CLORHIDRATO TRIHIDRATO EQUIVALENTE A 10MG DE MORFINA CLORHIDRATO ANHIDRO.",
+      "cantidad_cum": "10",
+      "cantidad_ingrediente_literal": "10",
+      "unidad_ingrediente_literal": "mg",
+      "referencia_literal": "AMPOLLA",
+      "descripcion": "CAJA POR 10 AMPOLLAS ÁMBAR DE VIDRIO TIPO I PIROGRABADO BLANCO. CON AROS DE SEGURIDAD VERDE Y ROJO POR 1 ML CADA AMPOLLA.",
+      "vias": [
+        "EPIDURAL",
+        "INTRAMUSCULAR",
+        "INTRATECAL",
+        "INTRAVENOSA",
+        "SUBCUTANEA"
+      ],
+      "roles": [
+        "LABORATORIOS RYAN DE COLOMBIA S.A.S.",
+        "VIDRIO TÉCNICO DE COLOMBIA S.A. VITECO S.A."
+      ],
+      "filas": 10,
+      "filas_iv": 2,
+      "volumen_ml": 1,
+      "clorhidrato_anhidro_mg_ml_documental": 10,
+      "miligramo_anhidro_por_ampolla": 10,
+      "stock_fne_11dic_cajas": 66109,
+      "stock_ips": null,
+      "ipp_vigente_comprobado": false,
+      "habilitado": false
+    },
+    {
+      "expediente": "20013906",
+      "cum": "20013906-2",
+      "registro": "INVIMA 2020M-0010453-R1",
+      "estado": "Vigente",
+      "estado_cum": "Activo",
+      "muestra": "No",
+      "producto": "MORFINA CLORHIDRATO 10 MG / ML",
+      "principio": "MORFINA CLORHIDRATO TRIHIDRATO EQUIVALENTE A 10MG DE MORFINA CLORHIDRATO ANHIDRO.",
+      "cantidad_cum": "5",
+      "cantidad_ingrediente_literal": "10",
+      "unidad_ingrediente_literal": "mg",
+      "referencia_literal": "AMPOLLA",
+      "descripcion": "CAJA EN PROPALCOTE DE BAJA DENSIDAD 280 G POR 5 AMPOLLAS D POR 5 ML. AMPOLLA DE VIDRIO AMBAR TIPO I PIROGRABADA CON ARO DE ROTURA Y AROS DE SEGURIDAD",
+      "vias": [
+        "EPIDURAL",
+        "INTRAMUSCULAR",
+        "INTRATECAL",
+        "INTRAVENOSA",
+        "SUBCUTANEA"
+      ],
+      "roles": [
+        "LABORATORIOS RYAN DE COLOMBIA S.A.S.",
+        "VIDRIO TÉCNICO DE COLOMBIA S.A. VITECO S.A."
+      ],
+      "filas": 10,
+      "filas_iv": 2,
+      "volumen_ml": 5,
+      "clorhidrato_anhidro_mg_ml_documental": 10,
+      "miligramo_anhidro_por_ampolla": 50,
+      "stock_fne_11dic_cajas": 0,
+      "stock_ips": null,
+      "ipp_vigente_comprobado": false,
+      "habilitado": false
+    }
+  ],
+  "contexto_oral": {
+    "registro": "2017M-006983-R2",
+    "cum": "218190-1",
+    "activo_nominal": true,
+    "concentracion_clorhidrato_mg_ml": 30,
+    "volumen_clorhidrato_ml": 30,
+    "stock_fne_11dic": 0,
+    "sulfato_mg_ml": 20,
+    "frasco_sulfato_ml": 20,
+    "expediente_concepto": "20308861",
+    "ium": "1M1063991000100",
+    "cum_sulfato": null,
+    "registro_convencional_sulfato": null,
+    "stock_fne_sulfato_11dic": 108048,
+    "no_intercambiar_volumen": true,
+    "excluido_conteo_iv": true
+  },
+  "historicos": [
+    {
+      "exp": "51747",
+      "pagina": 360,
+      "estado": "vencido",
+      "cum_vigentes": 0
+    },
+    {
+      "exp": "51748",
+      "pagina": 360,
+      "estado": "vencido",
+      "cum_vigentes": 0
+    },
+    {
+      "exp": "51749",
+      "pagina": 360,
+      "estado": "vencido",
+      "cum_vigentes": 0
+    },
+    {
+      "exp": "216065",
+      "pagina": 571,
+      "estado": "vencido",
+      "cum_vigentes": 0
+    },
+    {
+      "exp": "216069",
+      "pagina": 571,
+      "estado": "vencido",
+      "cum_vigentes": 0
+    },
+    {
+      "exp": "216914",
+      "pagina": 573,
+      "estado": "vencido",
+      "cum_vigentes": 0
+    },
+    {
+      "exp": "216916",
+      "pagina": 573,
+      "estado": "vencido",
+      "cum_vigentes": 0
+    },
+    {
+      "exp": "218192",
+      "pagina": 578,
+      "estado": "vencido",
+      "cum_vigentes": 0
+    },
+    {
+      "exp": "224005",
+      "pagina": 590,
+      "estado": "vencido",
+      "cum_vigentes": 0
+    },
+    {
+      "exp": "19902803",
+      "pagina": 669,
+      "estado": "vencido",
+      "cum_vigentes": 0
+    }
+  ],
+  "excluidos": [
+    {
+      "exp": "20104307",
+      "filas": 20,
+      "cum": 10,
+      "motivo": "apomorfina, no morfina"
+    },
+    {
+      "exp": "20124004",
+      "filas": 32,
+      "cum": 16,
+      "motivo": "apomorfina, no morfina"
+    }
+  ],
+  "comparadores": {
+    "nsw_edad": [
+      16,
+      65
+    ],
+    "nsw_mayor_desde": 65,
+    "nsw_redosis_min": 5,
+    "nsw_dosis_mg": [
+      5,
+      2.5
+    ],
+    "nsw_max_mg": [
+      10,
+      5
+    ],
+    "nsw_torax_pas_min": 100,
+    "aha_dosis_mg": [
+      2,
+      4
+    ],
+    "aha_repeticion_min": [
+      5,
+      15
+    ],
+    "aha_hasta_mg": 10,
+    "esc_dolor_severo_mg": [
+      5,
+      10
+    ],
+    "hun_iv_mg": [
+      4,
+      10
+    ],
+    "hun_diluyente_ml": [
+      4,
+      5
+    ],
+    "braun_trihidrato_mg_ml": 10,
+    "braun_base_mg_ml": 7.6,
+    "serra_trihidrato_mg_ml": 11.7,
+    "serra_anhidro_mg_ml": 10,
+    "serra_base_mg_ml": 8.9,
+    "us_pico_snc_min": 30,
+    "impression_n": 70,
+    "impression_ticagrelor_reduccion_pct": 36,
+    "impression_metabolito_reduccion_pct": 37,
+    "impression_tmax_h": [
+      4,
+      2
+    ]
+  },
+  "fuentes": {
+    "CUM": {
+      "titulo": "Datos abiertos Colombia, CUM vigentes, i7cb-raxc; filas actualizadas 16/12/2026 12:15:04 UTC; corte de consulta 31/12/2026",
+      "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+      "criterio": "73 filas, 4 expedientes; control ATC N02AA01 21 filas/2 expedientes. Datos duplicados por vía/rol, no stock.",
+      "consulta": "2026-12-31"
+    },
+    "REG": {
+      "titulo": "INVIMA listado vigentes noviembre 2026, generado 03/12/2026, p. 171 #3576 y p. 41 #854",
+      "url": "https://www.invima.gov.co/biblioteca/download/146422",
+      "criterio": "Registro IV 2020M-0010453-R1 vigente; oral 2017M-006983-R2 vigente nominal.",
+      "consulta": "2026-12-31"
+    },
+    "OLD": {
+      "titulo": "INVIMA listado vencidos noviembre 2026, pp. 360, 571, 573, 578, 590, 669",
+      "url": "https://www.invima.gov.co/biblioteca/download/146421",
+      "criterio": "Antecedentes sin CUM de vigentes localizados; no reactivar 30 mg/mL ni productos históricos.",
+      "consulta": "2026-12-31"
+    },
+    "NORM": {
+      "titulo": "INVIMA normas farmacológicas, publicación diciembre 2026, p. 337 N02AA01",
+      "url": "https://www.invima.gov.co/biblioteca/download/145976",
+      "criterio": "Norma enuncia 10 mg/mL anhidro y 30 mg/mL inyectable; norma no implica producto registrado/stock.",
+      "consulta": "2026-12-31"
+    },
+    "REG116": {
+      "titulo": "Resolución 116, 27/01/2026, anexos 1 (fila 326), 3 (p. 27, fila 8) y 4",
+      "url": "https://www.minsalud.gov.co/Normatividad_Nuevo/Resolucion%20No%20116%20de%202026.pdf",
+      "criterio": "Fiscalización y monopolio estatal; no equivale a autorización de prescripción/dispensación automática.",
+      "consulta": "2026-12-31"
+    },
+    "FNE04": {
+      "titulo": "FNE Circular externa 004 de 2024, pp. 1–2",
+      "url": "https://fne.minsalud.gov.co/fne/Normativa/CIRCULAR%20EXTERNA%20004-2024.pdf",
+      "criterio": "Mismo registro, ampollas 1 y 5 mL, concentración 10 mg/mL; equivalencia administrativa de presentación no dosis por ampolla.",
+      "consulta": "2026-12-31"
+    },
+    "FNE2017": {
+      "titulo": "FNE Circular 003 de 2017, p. 1; histórica",
+      "url": "https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/VS/MET/FNE/circular-fne-003-2017.pdf",
+      "criterio": "Vial 3% histórico con conservantes y vías IM/SC, no IV de urgencias; no sustituir.",
+      "consulta": "2026-12-31"
+    },
+    "FNE018": {
+      "titulo": "FNE Circular externa 018 de 2026, 11/11/2026, pp. 2–3",
+      "url": "https://fne.minsalud.gov.co/fne/Normativa/CIRCULAR%20EXTERNA%20018-2026.pdf",
+      "criterio": "Equivalencia oral condicionada a dosis sistémica y revisión médica; frasco sulfato 2% MVND, IUM 1M1063991000100 no CUM ni registro convencional. No traslado a IV.",
+      "consulta": "2026-12-31"
+    },
+    "FNE006": {
+      "titulo": "FNE Circular externa 006 de 2026, 27/02/2026, pp. 1–2",
+      "url": "https://fne.minsalud.gov.co/fne/Normativa/CIRCULAR%20EXTERNA%20006-2026.pdf",
+      "criterio": "Transición oral 3% clorhidrato a 2% sulfato, registros diferenciados y verificación de concentración.",
+      "consulta": "2026-12-31"
+    },
+    "FNE11": {
+      "titulo": "FNE GMTF46, inventario nacional de bodega corte 11/12/2026, documento PDF p. 1",
+      "url": "https://fne.minsalud.gov.co/Medicamentos-del-Estado/Existencias/Informe%20de%20existencias%2011-12-2026.pdf",
+      "criterio": "Cajas 1 mL: 66.109, 5 mL: 0 y fuera de fabricación/distribución, oral 3% 0 y sulfato 2% 108.048 frascos. Dato nacional histórico no stock IPS; no proyectar entrega.",
+      "consulta": "2026-12-31"
+    },
+    "FNE27": {
+      "titulo": "FNE GMTF46, corte 27/11/2026, contraste",
+      "url": "https://fne.minsalud.gov.co/Medicamentos-del-Estado/Existencias/Informe%20de%20existencias%2027-11-2026.pdf",
+      "criterio": "71.619 cajas 1 mL y cero 5 mL. No autentica disponibilidad posterior.",
+      "consulta": "2026-12-31"
+    },
+    "SUP": {
+      "titulo": "INVIMA disponibilidad noviembre 2026, p. 84 #254–255",
+      "url": "https://www.invima.gov.co/biblioteca/download/146334",
+      "criterio": "Agregado 10 mg/mL no desabastecido al 31/08/2026; 3% oral no desabastecido al 30/04/2026, temporalidad distinta de FNE diciembre.",
+      "consulta": "2026-12-31"
+    },
+    "MVND": {
+      "titulo": "INVIMA MVND publicado noviembre 2026, p. 13 #233 y p. 14 #234",
+      "url": "https://www.invima.gov.co/biblioteca/download/146189",
+      "criterio": "Morfina sulfato oral 2% y clorhidrato oral 3%, no autorizan sustitución IV.",
+      "consulta": "2026-12-31"
+    },
+    "ACTA": {
+      "titulo": "INVIMA SEMPB Acta 08/2025 primera parte, §3.1.6.1 pp. 3–4, exp. 20308861",
+      "url": "https://invima.gov.co/biblioteca/download/124095",
+      "criterio": "Evaluación favorable sin fines de registro para sulfato oral 2%, no pauta IV.",
+      "consulta": "2026-12-31"
+    },
+    "HUN": {
+      "titulo": "HUN/Universidad Nacional, ECBE IAM, abril 2023, pp. 48–49, apartado M y referencia 34",
+      "url": "https://www.hun.edu.co/sites/default/files/2023-07/Infarto_agudo_miocardio_Primera_Edicion_ECBE.pdf#page=48",
+      "criterio": "Institucional: dosis y restricciones de experto con referencia secundaria, no inserto local ni protocolo rural.",
+      "consulta": "2026-12-31"
+    },
+    "AHA": {
+      "titulo": "ACC/AHA SCA 2025, §4.2 y tabla 6, p. e788, DOI 10.1161/CIR.0000000000001309",
+      "url": "https://www.ahajournals.org/hyp/doi/pdf/10.1161/CIR.0000000000001309#page=18",
+      "criterio": "Morfina solo para dolor refractario a antiisquémicos máximos tolerados; no enmascarar isquemia ni demorar reperfusión.",
+      "consulta": "2026-12-31"
+    },
+    "ESC": {
+      "titulo": "ESC SCA 2023 §4.2.2.3, DOI 10.1093/eurheartj/ehad191",
+      "url": "https://academic.oup.com/ehjacc/article/13/1/55/7280662",
+      "criterio": "Opioide IV para dolor severo, interacción con inhibidores P2Y12, sin demostración de incremento clínico adverso atribuible a la interacción.",
+      "consulta": "2026-12-31"
+    },
+    "NSW": {
+      "titulo": "NSW ACI ECAT A7.1 dolor abdominal, actualizado junio 2024; analgesia y tabla",
+      "url": "https://aci.health.nsw.gov.au/ecat/adult/abdominal-pain",
+      "criterio": "Protocolo de enfermería extranjero; edad exacta 65 solapa dos intervalos. No activar pauta.",
+      "consulta": "2026-12-31"
+    },
+    "NSW2": {
+      "titulo": "NSW ACI ECAT dolor torácico, analgesia",
+      "url": "https://aci.health.nsw.gov.au/ecat/adult/chest-pain",
+      "criterio": "Bloquea morfina/fentanilo si PAS <100 mmHg; no igualar umbral nitratos ni protocolo de dolor abdominal.",
+      "consulta": "2026-12-31"
+    },
+    "BRAUN": {
+      "titulo": "AEMPS Morfina B. Braun 10 mg/mL, FT 42221, §§2, 4.2–4.6",
+      "url": "https://cima.aemps.es/cima/dochtml/ft/42221/FichaTecnica",
+      "criterio": "10 mg/mL trihidrato = 7,6 mg base; distinta base química del colombiano. Dilución extranjera no trasladable.",
+      "consulta": "2026-12-31"
+    },
+    "SERRA": {
+      "titulo": "AEMPS Morfina Serra 10 mg/mL, FT 37473, §§2, 4.2–4.6",
+      "url": "https://cima.aemps.es/cima/dochtml/ft/37473/FT_37473.html",
+      "criterio": "11,7 mg trihidrato = 10 mg clorhidrato anhidro = 8,9 mg base; referencia química comparativa no fórmula para producto nacional.",
+      "consulta": "2026-12-31"
+    },
+    "US": {
+      "titulo": "DailyMed sulfato morfina IV sin conservantes, §5.2–5.3, 8.6–8.7 y 10, etiqueta extranjera",
+      "url": "https://www.dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=6023606c-150c-40c5-9175-598efe2a56c3&type=pdf",
+      "criterio": "Pico SNC aproximado 30 min, depresión respiratoria y sedantes; no autoriza redosificación automática.",
+      "consulta": "2026-12-31"
+    },
+    "US2": {
+      "titulo": "DailyMed sulfato morfina IV §§4, 5.10–5.12, 8.6–8.7, contraste",
+      "url": "https://www.dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=ee8057d1-ed12-4e18-9efa-d83504abf612&type=display",
+      "criterio": "Contraindicación obstrucción conocida/sospechada, riesgo choque, respiratorio, función renal/hepática.",
+      "consulta": "2026-12-31"
+    },
+    "IMP": {
+      "titulo": "IMPRESSION 2016, ensayo aleatorizado, doi:10.1093/eurheartj/ehv547, resumen",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4712351/",
+      "criterio": "70 analizables, reducción exposición ticagrelor, no desenlace clínico de mortalidad.",
+      "consulta": "2026-12-31"
+    },
+    "RCT": {
+      "titulo": "Gallagher 2006, Ann Emerg Med, PMID 16953529, resumen, doi:10.1016/j.annemergmed.2005.11.020",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16953529/",
+      "criterio": "160 aleatorizados, 153 analizados, precisión 86% vs 85%, IC de diferencia −11 a 12 puntos. No prueba de equivalencia en todas las etiologías.",
+      "consulta": "2026-12-31"
+    },
+    "RCT65": {
+      "titulo": "Ensayo en adultos mayores 2012, PMID 23188600, resumen, doi:10.5505/tjtes.2012.62534",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23188600/",
+      "criterio": "80 adultos, precisión 31/39 frente a 32/41, rigidez puede cambiar. No declarar ausencia de efectos sobre examen.",
+      "consulta": "2026-12-31"
+    },
+    "REVIEW": {
+      "titulo": "Revisión sistemática octubre 2026, PMID 42840810, resumen, DOI 10.7759/cureus.117534",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42840810/",
+      "criterio": "16 ensayos incluidos; analgesia útil no siempre mejor que no opioides; excluyó cólico renal/ureteral y no permite pauta universal.",
+      "consulta": "2026-12-31"
+    }
+  },
+  "referencias": {
+    "R1": {
+      "path": "docs/revision-clinica/dolor-abdominal-agudo-candidato-integrado-v1.md",
+      "sha": "4d797281b91e8ac913263473b356904ec959c76e"
+    },
+    "R2": {
+      "path": "docs/revision-clinica/dolor-toracico-sca-candidato-integrado-v1.md",
+      "sha": "b3e76ba9725bf6b815900d97f9a79051a4e00a86"
+    },
+    "R3": {
+      "path": "docs/revision-clinica/intoxicacion-opioides-candidato-integrado-v1.md",
+      "sha": "8143157e09a7e6baa108646e3e8552e60bbc325c"
+    },
+    "R4": {
+      "path": "docs/revision-clinica/naloxona-conciliacion-colombia-20261229.md",
+      "sha": "c54207a8a99d756c6975d48923ae68a2f14fa1bf"
+    }
+  },
+  "hallazgos": [
+    {
+      "id": "MOR01",
+      "situacion": "Conteo IV",
+      "evidencia": "73 filas 4 expedientes y 29 CUM únicos brutos; control exacto 21 filas/2 expedientes/3 CUM. Solo 20013906-1 y -2 (20 filas totales, 4 IV, 2 CUM activos, sin muestras), apomorfina y oral excluidas.",
+      "barrera": "No sumar rol/vía ni otros medicamentos; incremento 1 expediente, 2 CUM, 2 nominalmente activos.",
+      "fuentes": [
+        "CUM",
+        "REG"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "MOR02",
+      "situacion": "Referencia de concentración contradictoria",
+      "evidencia": "CUM 20013906-2 declara cantidad 10 mg y unidad AMPOLLA, aunque envase de 5 mL y producto/circular 10 mg/mL.",
+      "barrera": "No inferir 2 mg/mL ni convertir 5 mL en una dosis; mantener dato literal y concentración documental corroborada, verificar envase/IPP.",
+      "fuentes": [
+        "CUM",
+        "FNE04",
+        "REG"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "MOR03",
+      "situacion": "Sal e hidratación",
+      "evidencia": "Local expresa 10 mg clorhidrato anhidro/mL; Braun 10 mg trihidrato/mL equivale a 7,6 mg base; Serra 11,7 mg trihidrato equivale a 10 mg clorhidrato y 8,9 mg base.",
+      "barrera": "No copiar volumen de etiqueta extranjera ni aplicar conversión clínica automática.",
+      "fuentes": [
+        "REG",
+        "BRAUN",
+        "SERRA"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "MOR04",
+      "situacion": "Disponibilidad por presentación",
+      "evidencia": "FNE 11/12: 1 mL con existencias nacionales, 5 mL cero y fuera de fabricación/distribución. INVIMA 31/08 no desabastecido agregado.",
+      "barrera": "No suponer disponibilidad por CUM activo o por agregado; no convertir reporte nacional a stock IPS.",
+      "fuentes": [
+        "FNE11",
+        "FNE27",
+        "SUP"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "MOR05",
+      "situacion": "Vial 30 mg/mL histórico",
+      "evidencia": "Exp. 218192 vencido 2017-11-30; norma lo lista pero Circular 003/2017 solo IM/SC y conservantes.",
+      "barrera": "No usar vía IV ni reactivar 3% inyectable por ausencia de 10 mg/mL.",
+      "fuentes": [
+        "OLD",
+        "NORM",
+        "FNE2017"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "MOR06",
+      "situacion": "Cambio oral separado",
+      "evidencia": "Exp. 218190 CUM activo nominal, 3% oral; FNE 018/2026 sulfato 2% MVND no CUM, IUM 1M1063991000100.",
+      "barrera": "No conservar igual volumen, no usar solución oral por vía parenteral; conciliación del principio activo y dosis solo por tratante.",
+      "fuentes": [
+        "REG",
+        "CUM",
+        "MVND",
+        "ACTA",
+        "FNE006",
+        "FNE018",
+        "FNE11"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "MOR07",
+      "situacion": "Ruta válida pero no intercambiable",
+      "evidencia": "CUM enumera IV, IM, SC, intratecal y epidural para cada presentación.",
+      "barrera": "Alcance únicamente IV en adulto bajo monitorización; no trasladar dosis ni preparación neuraxial, IM o SC.",
+      "fuentes": [
+        "CUM",
+        "BRAUN",
+        "SERRA"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "MOR08",
+      "situacion": "Dolor abdominal: indicación seleccionada",
+      "evidencia": "NSW propone analgesia según gravedad; ensayos 2006 y 2012 y revisión 2026 apoyan alivio, no descartan cambio de examen ni superioridad universal.",
+      "barrera": "No retrasar analgesia sin motivo, pero no asignar opioide por escala sola ni descartar urgencia tras analgesia.",
+      "fuentes": [
+        "NSW",
+        "RCT",
+        "RCT65",
+        "REVIEW",
+        "R1"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "MOR09",
+      "situacion": "Edad exacta 65 y redosis",
+      "evidencia": "NSW 16–65 y ≥65 contienen 65 en ambos; repetición una a 5 min frente a advertencia US pico 30 min.",
+      "barrera": "No elegir intervalo por software ni redosis automática; reevaluar y titular según respuesta y protocolo validado.",
+      "fuentes": [
+        "NSW",
+        "US",
+        "R1"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "MOR10",
+      "situacion": "Dolor isquémico refractario",
+      "evidencia": "AHA 2025 tabla 6 dosis IV 2–4 mg, repetición 5–15 min si precisa, puede considerarse hasta 10 mg; ESC 2023 5–10 mg IV dolor severo.",
+      "barrera": "No combinar pautas ni colocar morfina de rutina en SCA; no retrasar reperfusión ni usar alivio como prueba diagnóstica.",
+      "fuentes": [
+        "AHA",
+        "ESC",
+        "R2"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "MOR11",
+      "situacion": "Contraste colombiano HUN",
+      "evidencia": "HUN 2023 4–10 mg IV lenta diluidos en 4–5 mL agua; indicaciones IM/SC también descritas, experto ref. 34 secundaria.",
+      "barrera": "No importar la vía IM/SC o dilución a SCA rural; contraste no sustituye información vigente del producto.",
+      "fuentes": [
+        "HUN",
+        "AHA",
+        "R2"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "MOR12",
+      "situacion": "Hemodinámica, respiración y seguridad",
+      "evidencia": "ECAT dolor torácico no dar si PAS <100; etiqueta US evita choque. Depresión respiratoria, asma grave sin monitor, deterioro conciencia, hipoventilación.",
+      "barrera": "No asumir que PAS ≥100 basta; verificar ventilación, sedación, presión y capacidad de soporte/reversión antes de considerar.",
+      "fuentes": [
+        "NSW2",
+        "US",
+        "US2",
+        "SERRA"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "MOR13",
+      "situacion": "Obstrucción o cólico biliar",
+      "evidencia": "US contraindica obstrucción intestinal conocida/sospechada, vigila espasmo biliar; HUN contraindica cólico biliar.",
+      "barrera": "No dar automáticamente en dolor abdominal indiferenciado; considerar alternativa por etiología y valoración médica.",
+      "fuentes": [
+        "US2",
+        "HUN",
+        "R1"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "MOR14",
+      "situacion": "Insuficiencia renal/hepática, fragilidad",
+      "evidencia": "Metabolitos M3G/M6G se acumulan en falla renal; cirrosis modifica aclaramiento. Fuentes recomiendan dosis inicial menor y titulación lenta, no porcentaje universal.",
+      "barrera": "No generar ajuste por fórmula sin validación de función renal, hepática y presentación local; en severa consultar alternativa.",
+      "fuentes": [
+        "US",
+        "US2",
+        "SERRA"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "MOR15",
+      "situacion": "Interacciones y embarazo",
+      "evidencia": "Benzodiazepinas, alcohol, gabapentinoides y otros opioides elevan sedación/hipoventilación; HUN IMAO 2 semanas y Serra 10 días. Embarazo/lactancia requiere evaluación específica.",
+      "barrera": "No automatizar combinación ni resolver intervalo IMAO discordante, no trasladar pauta adulta a gestante, lactante o pediatría.",
+      "fuentes": [
+        "US",
+        "HUN",
+        "SERRA"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "MOR16",
+      "situacion": "Antiagregación",
+      "evidencia": "IMPRESSION 70 pacientes; exposición a ticagrelor −36%, metabolito −37%, Tmax 4 vs 2 h. AHA/ESC reconocen interacción, desenlaces clínicos inciertos.",
+      "barrera": "No duplicar dosis P2Y12 ni añadir antiemético automáticamente; informar receptor, priorizar reperfusión.",
+      "fuentes": [
+        "IMP",
+        "AHA",
+        "ESC"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "MOR17",
+      "situacion": "Diluente/tiempo",
+      "evidencia": "HUN en 4–5 mL agua, Braun 4–5 mL de agua estéril o salino 0,9% durante 4–5 min con diferente sal.",
+      "barrera": "No inferir volumen final, estabilidad, compatibilidad o velocidad de ampolla FNE a partir de etiqueta extranjera o texto ambiguo.",
+      "fuentes": [
+        "HUN",
+        "BRAUN",
+        "REG"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "MOR18",
+      "situacion": "Rescate y vigilancia",
+      "evidencia": "R3/R4 candidato de intoxicación y naloxona, dos CUM nominales; no fueron activados ni probados en IPS.",
+      "barrera": "Sin personal, ventilación asistida, naloxona, monitorización y reevaluación, no activar opioide; soporte y escalamiento inmediato ante depresión respiratoria. No alta por SpO2 aislada.",
+      "fuentes": [
+        "R3",
+        "R4",
+        "US"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "MOR19",
+      "situacion": "Control especial y custodia",
+      "evidencia": "Resolución 116 de 2026 y circular FNE 018 confirman fiscalización, registro por presentación; vigencia nominal no acredita permiso de IPS.",
+      "barrera": "Registrar administración y devolución, sin instrucción de adquisición o sustitución por fuera de circuito autorizado.",
+      "fuentes": [
+        "REG116",
+        "FNE018"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "MOR20",
+      "situacion": "Validación local",
+      "evidencia": "No se localizó inserto vigente colombiano exacto del 2020M-0010453-R1. FNE circular prueba presentación no técnica de preparación.",
+      "barrera": "Pendiente producto, dosis, ajuste, vía, dilución, velocidad, duración, control de rescate y capacidad IPS; no activar ni aprobar.",
+      "fuentes": [
+        "REG",
+        "FNE04",
+        "R1",
+        "R2"
+      ],
+      "estado": "pendiente de validación"
+    }
+  ],
+  "barreras": {
+    "MOR01": false,
+    "MOR02": false,
+    "MOR03": false,
+    "MOR04": false,
+    "MOR05": false,
+    "MOR06": false,
+    "MOR07": false,
+    "MOR08": false,
+    "MOR09": false,
+    "MOR10": false,
+    "MOR11": false,
+    "MOR12": false,
+    "MOR13": false,
+    "MOR14": false,
+    "MOR15": false,
+    "MOR16": false,
+    "MOR17": false,
+    "MOR18": false,
+    "MOR19": false,
+    "MOR20": false
+  }
+}
