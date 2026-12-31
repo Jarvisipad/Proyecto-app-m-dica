@@ -1,0 +1,265 @@
+{
+  "fecha_colombia": "2026-12-30",
+  "padre": "7d5a82c04daf84a1068de503cf4785ab2f803b8e",
+  "solo_documental": true,
+  "aprobado": false,
+  "registro_activo_verificado": false,
+  "stock_verificado": false,
+  "ipp_local_verificado": false,
+  "dosis_activada": false,
+  "dilucion_operativa": null,
+  "velocidad_operativa": null,
+  "rutas_contraste": [
+    [
+      "Urgencias",
+      "Cardiovascular",
+      "Emergencia hipertensiva"
+    ],
+    [
+      "Urgencias",
+      "Cardiovascular",
+      "Síndrome coronario agudo"
+    ],
+    [
+      "Urgencias",
+      "Cardiovascular",
+      "Fibrilación auricular"
+    ],
+    [
+      "Urgencias",
+      "Cardiovascular",
+      "Taquicardia con pulso"
+    ]
+  ],
+  "rutas_barrera": [
+    [
+      "Urgencias",
+      "Cardiovascular",
+      "Paro cardiorrespiratorio"
+    ],
+    [
+      "Urgencias",
+      "Cardiovascular",
+      "Choque cardiogénico"
+    ]
+  ],
+  "fuente": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+  "consulta_where": "atc='C07AB09' or upper(principioactivo) like '%ESMOLOL%' or upper(producto) like '%ESMOLOL%' or upper(producto) like '%BREVIBLOC%'",
+  "consulta": {
+    "filas": 0,
+    "expedientes_cum": 0,
+    "cums_unicos": 0,
+    "activos_nominales": 0,
+    "atc_c07ab09": 0,
+    "texto_ampliado": 0,
+    "control_atc_c07ab02": 190,
+    "historicos_cums": 0
+  },
+  "grupos": [],
+  "historicos": [
+    {
+      "expediente": "48252",
+      "listado": "146416",
+      "pagina": 6,
+      "estado": "cancelado",
+      "producto": "BREVIBLOC INYECTABLE",
+      "registro": "2004 M-015107 R-1",
+      "titular_historico": "Bristol Myers Squibb de Colombia S.A.",
+      "fecha_generacion": "2026-12-03",
+      "vencimiento": null,
+      "linea_registro": "127          48252           BREVIBLOC INYECTABLE                ESMOLOL CLORHIDRATO                2004 M-015107 R-1           Cancelado     IMPORTAR Y VENDER",
+      "cuenta_cum": 0,
+      "habilitado": false,
+      "concentracion_verificada": null,
+      "volumen_verificado": null
+    },
+    {
+      "expediente": "19978332",
+      "listado": "146418",
+      "pagina": 60,
+      "estado": "negado",
+      "producto": "ESMOLOL HYRICHLORIDE INJECTION",
+      "registro": null,
+      "titular_historico": "AMA de Colombia Comercializadora Internacional Ltda.",
+      "fecha_generacion": "2026-12-03",
+      "vencimiento": null,
+      "linea_registro": "1076      19978332     ESMOLOL HYRICHLORIDE INJECTION                     ESMOLOL                        Negado       IMPORTAR Y VENDER",
+      "cuenta_cum": 0,
+      "habilitado": false,
+      "concentracion_verificada": null,
+      "volumen_verificado": null
+    },
+    {
+      "expediente": "45535",
+      "listado": "146421",
+      "pagina": 255,
+      "estado": "vencido",
+      "producto": "BREVIBLOC INYECTABLE 2.5 G",
+      "registro": "M-015157",
+      "titular_historico": "Bristol Myers Squibb de Colombia S.A.",
+      "fecha_generacion": "2026-11-03",
+      "vencimiento": "2005-01-11",
+      "linea_registro": "5080       45535       BREVIBLOC INYECTABLE 2.5 G              ESMOLOL CLORHIDRATO                      M-015157             Vencido        2005-01-11   IMPORTAR Y VENDER",
+      "cuenta_cum": 0,
+      "habilitado": false,
+      "concentracion_verificada": null,
+      "volumen_verificado": null
+    }
+  ],
+  "normas": {
+    "listados": [
+      "145976",
+      "144416"
+    ],
+    "paginas": [
+      105,
+      104
+    ],
+    "atc": "C07AB09",
+    "formas": [
+      {
+        "forma_literal": "SOLUCIÓN CONCENTRADA PARA ADMINISTRACIÓN POR INFUSIÓN",
+        "mg_ml": 10,
+        "mg_vial": 100,
+        "ml_vial": 10
+      },
+      {
+        "forma_literal": "SOLUCIÓN INYECTABLE PARA ADMINISTRACIÓN POR INFUSIÓN",
+        "mg_ml": 250,
+        "mg_vial": null,
+        "ml_vial": null
+      }
+    ],
+    "no_prueba_registro": true
+  },
+  "mvnd": {
+    "formulario_indexado_menciona": true,
+    "formulario_pagina_completa_verificada": false,
+    "listado": "146189",
+    "fecha_doc": "2026-11-12",
+    "fecha_portal": "2026-11-17",
+    "coincidencias": 0,
+    "confirmado": false,
+    "permiso_verificado": false,
+    "abastecimiento_listado": "146334",
+    "coincidencias_abastecimiento": 0,
+    "stock_ips": false
+  },
+  "fda_retiro": {
+    "docket": "FDA-2008-P-0284",
+    "fecha": "2010-05-05",
+    "federal_register": "75 FR 24710–24711",
+    "concentracion_mg_ml": 250,
+    "volumen_ml": 10,
+    "masa_mg": 2500,
+    "razones_seguridad": true,
+    "uso_directo": false,
+    "receta_dilucion_operativa": false,
+    "retira_todo_esmolol": false,
+    "acto_colombiano": false,
+    "fuente": "https://www.govinfo.gov/content/pkg/FR-2010-05-05/pdf/2010-10559.pdf"
+  },
+  "contraste": {
+    "presentaciones_us": [
+      {
+        "forma": "vial listo",
+        "mg": 100,
+        "ml": 10,
+        "mg_ml": 10
+      },
+      {
+        "forma": "bolsa premezclada",
+        "mg": 2500,
+        "ml": 250,
+        "mg_ml": 10
+      },
+      {
+        "forma": "bolsa doble concentración",
+        "mg": 2000,
+        "ml": 100,
+        "mg_ml": 20
+      }
+    ],
+    "aemps": {
+      "vial_mg_ml": 10,
+      "bolsa_mg_ml": 10,
+      "verapamilo_h": 48,
+      "carga_perioperatoria_fija_mg": 80,
+      "carga_perioperatoria_seg": [
+        15,
+        30
+      ],
+      "duracion_mayor_24_estudiada_exhaustivamente": false,
+      "metabolito_renal_semivida_factor": 10
+    },
+    "us": {
+      "setid": "38a8b23a-fca8-45f4-a09a-9c8b21f522cd",
+      "fecha": "2026-08-06",
+      "carga_tsv_mcg_kg": 500,
+      "carga_tsv_opcional": true,
+      "carga_tsv_min": 1,
+      "intervalo_titulacion_min": 4,
+      "frecuencia_max_mcg_kg_min": 200,
+      "hta_perioperatoria_max_mcg_kg_min": 300,
+      "carga_inmediata_perioperatoria_mg_kg": 1,
+      "carga_inmediata_seg": 30,
+      "renal_literal": "150 mcg/kg",
+      "renal_h": 4,
+      "renal_sin_ajuste_ilimitado": false,
+      "metabolito_renal_semivida_h": 48,
+      "metabolito_renal_semivida_factor": 12,
+      "bicarbonato_compatible": false,
+      "furosemida_compatible": false,
+      "aditivos_bolsa": false,
+      "verapamilo_h_fijo": null
+    },
+    "aha_hta": {
+      "carga_mcg_kg_min": [
+        500,
+        1000
+      ],
+      "carga_min": 1,
+      "max_mcg_kg_min": 300,
+      "concurrente_beta_contraindicado": true
+    },
+    "aha_fa": {
+      "rango_mcg_kg_min": [
+        50,
+        300
+      ],
+      "preexcitada_bloqueador_nodal": false
+    },
+    "paro": {
+      "aha_clase": "2b",
+      "aha_evidencia": "C-LD",
+      "beneficio_incierto": true,
+      "ilcor_recomendacion_insuficiente": true,
+      "rutina": false
+    },
+    "receptor_sin_recurso": {
+      "sustitucion_automatica": false,
+      "demorar_traslado": false
+    }
+  },
+  "hallazgos": [
+    "ESM01",
+    "ESM02",
+    "ESM03",
+    "ESM04",
+    "ESM05",
+    "ESM06",
+    "ESM07",
+    "ESM08",
+    "ESM09",
+    "ESM10",
+    "ESM11",
+    "ESM12",
+    "ESM13",
+    "ESM14",
+    "ESM15",
+    "ESM16",
+    "ESM17",
+    "ESM18",
+    "ESM19"
+  ]
+}
