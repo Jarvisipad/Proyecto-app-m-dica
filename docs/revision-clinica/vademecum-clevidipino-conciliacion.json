@@ -1,0 +1,217 @@
+{
+  "fecha_colombia": "2026-12-30",
+  "padre": "fa019ba74bfb40904aa845673b50717d34b109c2",
+  "solo_documental": true,
+  "aprobado": false,
+  "ipp_colombiano_verificado": false,
+  "registro_vigente_verificado": false,
+  "stock_ips": false,
+  "dosis_activada": false,
+  "dilucion_operativa": null,
+  "velocidad_operativa": null,
+  "rutas_contraste": [
+    [
+      "Urgencias",
+      "Cardiovascular",
+      "Emergencia hipertensiva"
+    ],
+    [
+      "Urgencias",
+      "Cardiovascular",
+      "Síndrome coronario agudo"
+    ],
+    [
+      "Urgencias",
+      "Neurológico",
+      "Déficit neurológico agudo"
+    ]
+  ],
+  "rutas_barrera": [
+    [
+      "Urgencias",
+      "Cardiovascular",
+      "Insuficiencia cardíaca aguda"
+    ],
+    [
+      "Urgencias",
+      "Cardiovascular",
+      "Choque cardiogénico"
+    ],
+    [
+      "Urgencias",
+      "Ginecoobstetricia",
+      "Trastornos hipertensivos del embarazo"
+    ]
+  ],
+  "fuente_cum": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+  "consulta_where": "atc='C08CA16' or upper(principioactivo) like '%CLEVIDIP%' or upper(producto) like '%CLEVIPREX%' or upper(producto) like '%CLEVIPID%'",
+  "consulta": {
+    "filas": 0,
+    "cum_unicos": 0,
+    "expedientes_cum": 0,
+    "activos_nominales": 0,
+    "atc_c08ca16": 0,
+    "texto_ampliado_clevi": 0,
+    "control_c08ca05": 122,
+    "historicos": 0,
+    "grupos": []
+  },
+  "listados": {
+    "146416": 0,
+    "146417": 0,
+    "146418": 0,
+    "146419": 0,
+    "146420": 0,
+    "146421": 0,
+    "146422": 0,
+    "146189": 0,
+    "146334": 0,
+    "145976": 0
+  },
+  "fuentes": {
+    "AHA": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001356",
+    "correccion": "https://doi.org/10.1161/CIR.0000000000001448",
+    "US": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f9290625-b723-4eda-bab8-a97bef6041f6",
+    "US_antiguo": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a6826aa3-fabb-4ff1-a7a3-cd4c34e3a330",
+    "ES": "https://cima.aemps.es/cima/dochtml/ft/76595/FichaTecnica_76595.html",
+    "ECLIPSE": "https://pubmed.ncbi.nlm.nih.gov/18806012/",
+    "VELOCITY": "https://pubmed.ncbi.nlm.nih.gov/18534716/",
+    "renal": "https://pubmed.ncbi.nlm.nih.gov/21091269/",
+    "IC": "https://pubmed.ncbi.nlm.nih.gov/20412469/",
+    "AIS": "https://doi.org/10.1161/STR.0000000000000513",
+    "HIC": "https://doi.org/10.1161/STR.0000000000000541",
+    "aorta": "https://doi.org/10.1161/CIR.0000000000001106"
+  },
+  "contraste": {
+    "forma": {
+      "mg_ml": 0.5,
+      "ml_viales": [
+        50,
+        100
+      ],
+      "mg_viales": [
+        25,
+        50
+      ],
+      "us_anterior_ml": 250,
+      "actual_250_verificado": false,
+      "diluir": false,
+      "bolo": false,
+      "compartir_linea_medicamentos": false,
+      "descarte_h": 12,
+      "lipidos_g_ml": 0.2,
+      "kcal_ml": 2
+    },
+    "aha": {
+      "inicio_mg_h": [
+        1,
+        2
+      ],
+      "duplicacion_seg": 90,
+      "cerca_meta_min": [
+        5,
+        10
+      ],
+      "max_mg_h": 21,
+      "max_h": 72
+    },
+    "us": {
+      "revision": "2022-09",
+      "inicio_mg_h": [
+        1,
+        2
+      ],
+      "mantenimiento_mg_h": [
+        4,
+        6
+      ],
+      "habitual_max_mg_h": 16,
+      "experiencia_corta_mg_h": 32,
+      "limite_ml_24h": 1000,
+      "promedio_redondeado_mg_h": 21,
+      "evidencia_mas_72h_limitada": true,
+      "rebote_h": 8,
+      "indicacion": "cuando vía oral no factible o no deseable",
+      "contraindicacion_eao_grave": true,
+      "pancreatitis_con_hiperlipidemia": true,
+      "advertencia_inotropia_negativa": true
+    },
+    "es": {
+      "revision": "2024-10",
+      "indicacion": "perioperatorio adulto",
+      "inicio_mg_h": 2,
+      "max_mg_h": 32,
+      "limite_ml_24h": 1000,
+      "rebote_h": 8,
+      "contraindicacion_cacahuete": true,
+      "contraindicacion_eao_grave": true,
+      "pancreatitis_con_hiperlipidemia": true,
+      "datos_renal_hepatico_limitados": true
+    },
+    "aritmetica": {
+      "mg_1000ml": 500,
+      "promedio_exacto_mg_h": 20.833333333333332,
+      "ml_21mg_h_24h": 1008,
+      "ml_32mg_h_24h": 1536,
+      "g_lipidos_1000ml": 200,
+      "kcal_1000ml": 2000
+    },
+    "ensayos": {
+      "eclipse_inscritos": 1964,
+      "eclipse_elegibles": 1512,
+      "eclipse_analisis_aemps": 1506,
+      "eclipse_snp_mortalidad_p": 0.04,
+      "eclipse_generaliza_mortalidad": false,
+      "velocity_n": 126,
+      "velocity_lesion": 102,
+      "velocity_meta_n": 104,
+      "velocity_evaluable": 117,
+      "velocity_mediana_min": 10.9,
+      "velocity_controlado": false,
+      "renal_subgrupo_n": 24,
+      "renal_dialisis_n": 13,
+      "ic_subgrupo_n": 19
+    },
+    "barreras": {
+      "permiso_excepcional": false,
+      "registro_por_atc": false,
+      "automatico_por_ta": false,
+      "intercambio_nicardipino": false,
+      "uso_32_por_aha": false,
+      "redondeo_limite_volumen": false,
+      "infusion_sin_bomba": false,
+      "reutilizar_vial": false,
+      "omitir_spo2": false,
+      "eao_severa": false,
+      "usar_en_choque": false,
+      "omitir_carga_lipidos": false,
+      "meta_hic_sin_imagen": false,
+      "vasodilatador_primero_aorta": false,
+      "extrapolar_embarazo_pediatria": false,
+      "alta_sin_monitor": false,
+      "traslado_demora": false
+    }
+  },
+  "hallazgos": [
+    "CLV01",
+    "CLV02",
+    "CLV03",
+    "CLV04",
+    "CLV05",
+    "CLV06",
+    "CLV07",
+    "CLV08",
+    "CLV09",
+    "CLV10",
+    "CLV11",
+    "CLV12",
+    "CLV13",
+    "CLV14",
+    "CLV15",
+    "CLV16",
+    "CLV17",
+    "CLV18",
+    "CLV19",
+    "CLV20"
+  ]
+}
