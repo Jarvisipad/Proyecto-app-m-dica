@@ -1,0 +1,2835 @@
+{
+  "version": 1,
+  "fecha": "2026-12-31",
+  "padre": "e2107948c1100c286ab3b4cec47a3f535783e3e8",
+  "base_html": "20f0fa216eacd877463931d62d762bc5723aef22",
+  "solo_documental": true,
+  "aprobado": false,
+  "dosis_activadas": false,
+  "motor_modificado": false,
+  "rutas": [
+    [
+      "Urgencias",
+      "Digestivo y urinario",
+      "Dolor abdominal"
+    ],
+    [
+      "Urgencias",
+      "Cardiovascular",
+      "Dolor torácico"
+    ]
+  ],
+  "referencia_rescate": "R3/R4",
+  "conteo": {
+    "filas_texto": 397,
+    "exp_texto": 18,
+    "filas": 338,
+    "expedientes": 10,
+    "cum": 85,
+    "activos": 60,
+    "muestras": 0,
+    "dual": 78,
+    "solo_iv": 7,
+    "control_atc": 338,
+    "control_n02ab03_iv": 53,
+    "historicos": 32,
+    "historicos_filas": 0,
+    "excluidos_exp": 8,
+    "excluidos_filas": 59,
+    "excluidos_cum": 32
+  },
+  "productos": [
+    {
+      "expediente": "19903409",
+      "producto": "FENTANILO 0.5 MG / 10 ML SOLUCION INYECTABLE",
+      "registro": "INVIMA 2021M-13741-R2",
+      "titular": "LABORATORIOS SANDERSON S.A.",
+      "registro_noviembre": [
+        52,
+        1081
+      ],
+      "resumen": [
+        72,
+        18,
+        18,
+        0
+      ],
+      "cum": [
+        {
+          "id": "19903409-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 4,
+          "producto": "FENTANILO 0.5 MG / 10 ML SOLUCION INYECTABLE",
+          "principioactivo": "FENTANILO CITRATO0.79 EQUIVALENTE A FENTANILO A",
+          "cantidad": "0.5",
+          "unidad": "mg",
+          "unidad_referencia": "AMPOLLA DE 10 ML",
+          "presentacion": "CAJA X 1 AMPOLLA DE 10 ML EN BLISTER- PACK FENTANILO 0.0500 MG OTRAS SOLUCIONES INTRAMUSCULAR INTRAVENOSA (FRESENIUS KABI) AMPOLLA 10.0000ML / CAJA X 1SIN DATO",
+          "atc": "N01AH01",
+          "roles": [
+            "FABRICANTE",
+            "IMPORTADOR"
+          ],
+          "habilitado": false,
+          "stock_ips": null
+        },
+        {
+          "id": "19903409-2",
+          "estado": "Activo",
+          "muestra": "No",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 4,
+          "producto": "FENTANILO 0.5 MG / 10 ML SOLUCION INYECTABLE",
+          "principioactivo": "FENTANILO CITRATO0.79 EQUIVALENTE A FENTANILO A",
+          "cantidad": "0.5",
+          "unidad": "mg",
+          "unidad_referencia": "AMPOLLA DE 10 ML",
+          "presentacion": "CAJA X 3 AMPOLLAS DE 10 ML EN BLISTER- PACK FENTANILO 0.0500 MG OTRAS SOLUCIONES INTRAMUSCULAR INTRAVENOSA (FRESENIUS KABI) AMPOLLA 10.0000ML / CAJA X 3",
+          "atc": "N01AH01",
+          "roles": [
+            "FABRICANTE",
+            "IMPORTADOR"
+          ],
+          "habilitado": false,
+          "stock_ips": null
+        },
+        {
+          "id": "19903409-3",
+          "estado": "Activo",
+          "muestra": "No",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 4,
+          "producto": "FENTANILO 0.5 MG / 10 ML SOLUCION INYECTABLE",
+          "principioactivo": "FENTANILO CITRATO0.79 EQUIVALENTE A FENTANILO A",
+          "cantidad": "0.5",
+          "unidad": "mg",
+          "unidad_referencia": "AMPOLLA DE 10 ML",
+          "presentacion": "CAJA X 5 AMPOLLAS DE 10 ML EN BLISTER- PACK FENTANILO 0.0500 MG OTRAS SOLUCIONES INTRAMUSCULAR INTRAVENOSA (FRESENIUS KABI) AMPOLLA 10.0000ML / CAJA X 5",
+          "atc": "N01AH01",
+          "roles": [
+            "FABRICANTE",
+            "IMPORTADOR"
+          ],
+          "habilitado": false,
+          "stock_ips": null
+        },
+        {
+          "id": "19903409-4",
+          "estado": "Activo",
+          "muestra": "No",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 4,
+          "producto": "FENTANILO 0.5 MG / 10 ML SOLUCION INYECTABLE",
+          "principioactivo": "FENTANILO CITRATO0.79 EQUIVALENTE A FENTANILO A",
+          "cantidad": "0.5",
+          "unidad": "mg",
+          "unidad_referencia": "AMPOLLA DE 10 ML",
+          "presentacion": "CAJA X 10 AMPOLLAS DE 10 ML EN BLISTER- PACK FENTANILO 0.0500 MG OTRAS SOLUCIONES INTRAMUSCULAR INTRAVENOSA (FRESENIUS KABI) AMPOLLA 10.0000ML / CAJA X 10",
+          "atc": "N01AH01",
+          "roles": [
+            "FABRICANTE",
+            "IMPORTADOR"
+          ],
+          "habilitado": false,
+          "stock_ips": null
+        },
+        {
+          "id": "19903409-5",
+          "estado": "Activo",
+          "muestra": "No",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 4,
+          "producto": "FENTANILO 0.5 MG / 10 ML SOLUCION INYECTABLE",
+          "principioactivo": "FENTANILO CITRATO0.79 EQUIVALENTE A FENTANILO A",
+          "cantidad": "0.5",
+          "unidad": "mg",
+          "unidad_referencia": "AMPOLLA DE 10 ML",
+          "presentacion": "CAJA X 20 AMPOLLAS DE 10 ML EN BLISTER- PACK FENTANILO 0.0500 MG OTRAS SOLUCIONES INTRAMUSCULAR INTRAVENOSA (FRESENIUS KABI) AMPOLLA 10.0000ML / CAJA X 20/",
+          "atc": "N01AH01",
+          "roles": [
+            "FABRICANTE",
+            "IMPORTADOR"
+          ],
+          "habilitado": false,
+          "stock_ips": null
+        },
+        {
+          "id": "19903409-6",
+          "estado": "Activo",
+          "muestra": "No",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 4,
+          "producto": "FENTANILO 0.5 MG / 10 ML SOLUCION INYECTABLE",
+          "principioactivo": "FENTANILO CITRATO0.79 EQUIVALENTE A FENTANILO A",
+          "cantidad": "0.5",
+          "unidad": "mg",
+          "unidad_referencia": "AMPOLLA DE 10 ML",
+          "presentacion": "CAJA X 25 AMPOLLAS DE 10 ML EN BLISTER- PACK FENTANILO 0.0500 MG OTRAS SOLUCIONES INTRAMUSCULAR INTRAVENOSA (FRESENIUS KABI) AMPOLLA 10.0000ML / CAJA X 25",
+          "atc": "N01AH01",
+          "roles": [
+            "FABRICANTE",
+            "IMPORTADOR"
+          ],
+          "habilitado": false,
+          "stock_ips": null
+        },
+        {
+          "id": "19903409-7",
+          "estado": "Activo",
+          "muestra": "No",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 4,
+          "producto": "FENTANILO 0.5 MG / 10 ML SOLUCION INYECTABLE",
+          "principioactivo": "FENTANILO CITRATO0.79 EQUIVALENTE A FENTANILO A",
+          "cantidad": "0.5",
+          "unidad": "mg",
+          "unidad_referencia": "AMPOLLA DE 10 ML",
+          "presentacion": "CAJA X 50 AMPOLLAS DE 10 ML EN BLISTER- PACK FENTANILO 0.0500 MG OTRAS SOLUCIONES INTRAMUSCULAR INTRAVENOSA (FRESENIUS KABI) AMPOLLA 10.0000ML / CAJA X 50",
+          "atc": "N01AH01",
+          "roles": [
+            "FABRICANTE",
+            "IMPORTADOR"
+          ],
+          "habilitado": false,
+          "stock_ips": null
+        },
+        {
+          "id": "19903409-8",
+          "estado": "Activo",
+          "muestra": "No",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 4,
+          "producto": "FENTANILO 0.5 MG / 10 ML SOLUCION INYECTABLE",
+          "principioactivo": "FENTANILO CITRATO0.79 EQUIVALENTE A FENTANILO A",
+          "cantidad": "0.5",
+          "unidad": "mg",
+          "unidad_referencia": "AMPOLLA DE 10 ML",
+          "presentacion": "CAJA X 100 AMPOLLAS DE 10 ML EN BLISTER- PACK FENTANILO 0.0500 MG OTRAS SOLUCIONES INTRAMUSCULAR INTRAVENOSA (FRESENIUS KABI) AMPOLLA 10.0000ML / CAJA X 100",
+          "atc": "N01AH01",
+          "roles": [
+            "FABRICANTE",
+            "IMPORTADOR"
+          ],
+          "habilitado": false,
+          "stock_ips": null
+        },
+        {
+          "id": "19903409-9",
+          "estado": "Activo",
+          "muestra": "No",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 4,
+          "producto": "FENTANILO 0.5 MG / 10 ML SOLUCION INYECTABLE",
+          "principioactivo": "FENTANILO CITRATO0.79 EQUIVALENTE A FENTANILO A",
+          "cantidad": "0.5",
+          "unidad": "mg",
+          "unidad_referencia": "AMPOLLA DE 10 ML",
+          "presentacion": "CAJA X 200 AMPOLLAS DE 10 MLSIN DATOEN BLISTER- PACK FENTANILO 0.0500 MG OTRAS SOLUCIONES INTRAMUSCULAR INTRAVENOSA (FRESENIUS KABI) AMPOLLA 10.0000ML / CAJA X 200",
+          "atc": "N01AH01",
+          "roles": [
+            "FABRICANTE",
+            "IMPORTADOR"
+          ],
+          "habilitado": false,
+          "stock_ips": null
+        },
+        {
+          "id": "19903409-10",
+          "estado": "Activo",
+          "muestra": "No",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 4,
+          "producto": "FENTANILO 0.5 MG / 10 ML SOLUCION INYECTABLE",
+          "principioactivo": "FENTANILO CITRATO0.79 EQUIVALENTE A FENTANILO A",
+          "cantidad": "0.5",
+          "unidad": "mg",
+          "unidad_referencia": "AMPOLLA DE 10 ML",
+          "presentacion": "CAJA POR 1 AMPOLLA DE VIDRIO TIPO I DE 10 ML SIN FOTOPOLÍMERO FLEXPACK. FENTANILO 0.0500 MG OTRAS SOLUCIONES INTRAMUSCULAR INTRAVENOSA (FRESENIUS KABI) AMPOLLA 10.0000ML / CAJA X 1SIN DATO",
+          "atc": "N01AH01",
+          "roles": [
+            "FABRICANTE",
+            "IMPORTADOR"
+          ],
+          "habilitado": false,
+          "stock_ips": null
+        },
+        {
+          "id": "19903409-11",
+          "estado": "Activo",
+          "muestra": "No",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 4,
+          "producto": "FENTANILO 0.5 MG / 10 ML SOLUCION INYECTABLE",
+          "principioactivo": "FENTANILO CITRATO0.79 EQUIVALENTE A FENTANILO A",
+          "cantidad": "0.5",
+          "unidad": "mg",
+          "unidad_referencia": "AMPOLLA DE 10 ML",
+          "presentacion": "CAJA POR 3 AMPOLLAS DE VIDRIO TIPO I DE 10 ML SIN FOTOPOLÍMERO FLEXPACK. FENTANILO 0.0500 MG OTRAS SOLUCIONES INTRAMUSCULAR INTRAVENOSA (FRESENIUS KABI) AMPOLLA 10.0000ML / CAJA X 3",
+          "atc": "N01AH01",
+          "roles": [
+            "FABRICANTE",
+            "IMPORTADOR"
+          ],
+          "habilitado": false,
+          "stock_ips": null
+        },
+        {
+          "id": "19903409-12",
+          "estado": "Activo",
+          "muestra": "No",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 4,
+          "producto": "FENTANILO 0.5 MG / 10 ML SOLUCION INYECTABLE",
+          "principioactivo": "FENTANILO CITRATO0.79 EQUIVALENTE A FENTANILO A",
+          "cantidad": "0.5",
+          "unidad": "mg",
+          "unidad_referencia": "AMPOLLA DE 10 ML",
+          "presentacion": "CAJA POR 5 AMPOLLA DE VIDRIO TIPO I DE 10 ML SIN FOTOPOLÍMERO FLEXPACK. FENTANILO 0.0500 MG OTRAS SOLUCIONES INTRAMUSCULAR INTRAVENOSA (FRESENIUS KABI) AMPOLLA 10.0000ML / CAJA X 5",
+          "atc": "N01AH01",
+          "roles": [
+            "FABRICANTE",
+            "IMPORTADOR"
+          ],
+          "habilitado": false,
+          "stock_ips": null
+        },
+        {
+          "id": "19903409-13",
+          "estado": "Activo",
+          "muestra": "No",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 4,
+          "producto": "FENTANILO 0.5 MG / 10 ML SOLUCION INYECTABLE",
+          "principioactivo": "FENTANILO CITRATO0.79 EQUIVALENTE A FENTANILO A",
+          "cantidad": "0.5",
+          "unidad": "mg",
+          "unidad_referencia": "AMPOLLA DE 10 ML",
+          "presentacion": "CAJA POR 10 AMPOLLA DE VIDRIO TIPO I DE 10 ML SIN FOTOPOLÍMERO FLEXPACK. FENTANILO 0.0500 MG OTRAS SOLUCIONES INTRAMUSCULAR INTRAVENOSA (FRESENIUS KABI) AMPOLLA 10.0000ML / CAJA X 10",
+          "atc": "N01AH01",
+          "roles": [
+            "FABRICANTE",
+            "IMPORTADOR"
+          ],
+          "habilitado": false,
+          "stock_ips": null
+        },
+        {
+          "id": "19903409-14",
+          "estado": "Activo",
+          "muestra": "No",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 4,
+          "producto": "FENTANILO 0.5 MG / 10 ML SOLUCION INYECTABLE",
+          "principioactivo": "FENTANILO CITRATO0.79 EQUIVALENTE A FENTANILO A",
+          "cantidad": "0.5",
+          "unidad": "mg",
+          "unidad_referencia": "AMPOLLA DE 10 ML",
+          "presentacion": "CAJA POR 20 AMPOLLA DE VIDRIO TIPO I DE 10 ML SIN FOTOPOLÍMERO FLEXPACK. FENTANILO 0.0500 MG OTRAS SOLUCIONES INTRAMUSCULAR INTRAVENOSA (FRESENIUS KABI) AMPOLLA 10.0000ML / CAJA X 20/",
+          "atc": "N01AH01",
+          "roles": [
+            "FABRICANTE",
+            "IMPORTADOR"
+          ],
+          "habilitado": false,
+          "stock_ips": null
+        },
+        {
+          "id": "19903409-15",
+          "estado": "Activo",
+          "muestra": "No",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 4,
+          "producto": "FENTANILO 0.5 MG / 10 ML SOLUCION INYECTABLE",
+          "principioactivo": "FENTANILO CITRATO0.79 EQUIVALENTE A FENTANILO A",
+          "cantidad": "0.5",
+          "unidad": "mg",
+          "unidad_referencia": "AMPOLLA DE 10 ML",
+          "presentacion": "CAJA POR 25 AMPOLLA DE VIDRIO TIPO I DE 10 ML SIN FOTOPOLÍMERO FLEXPACK. FENTANILO 0.0500 MG OTRAS SOLUCIONES INTRAMUSCULAR INTRAVENOSA (FRESENIUS KABI) AMPOLLA 10.0000ML / CAJA X 25",
+          "atc": "N01AH01",
+          "roles": [
+            "FABRICANTE",
+            "IMPORTADOR"
+          ],
+          "habilitado": false,
+          "stock_ips": null
+        },
+        {
+          "id": "19903409-16",
+          "estado": "Activo",
+          "muestra": "No",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 4,
+          "producto": "FENTANILO 0.5 MG / 10 ML SOLUCION INYECTABLE",
+          "principioactivo": "FENTANILO CITRATO0.79 EQUIVALENTE A FENTANILO A",
+          "cantidad": "0.5",
+          "unidad": "mg",
+          "unidad_referencia": "AMPOLLA DE 10 ML",
+          "presentacion": "CAJA POR 50 AMPOLLA DE VIDRIO TIPO I DE 10 ML SIN FOTOPOLÍMERO FLEXPACK. FENTANILO 0.0500 MG OTRAS SOLUCIONES INTRAMUSCULAR INTRAVENOSA (FRESENIUS KABI) AMPOLLA 10.0000ML / CAJA X 50",
+          "atc": "N01AH01",
+          "roles": [
+            "FABRICANTE",
+            "IMPORTADOR"
+          ],
+          "habilitado": false,
+          "stock_ips": null
+        },
+        {
+          "id": "19903409-17",
+          "estado": "Activo",
+          "muestra": "No",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 4,
+          "producto": "FENTANILO 0.5 MG / 10 ML SOLUCION INYECTABLE",
+          "principioactivo": "FENTANILO CITRATO0.79 EQUIVALENTE A FENTANILO A",
+          "cantidad": "0.5",
+          "unidad": "mg",
+          "unidad_referencia": "AMPOLLA DE 10 ML",
+          "presentacion": "CAJA POR 100 AMPOLLA DE VIDRIO TIPO I DE 10 ML SIN FOTOPOLÍMERO FLEXPACK. FENTANILO 0.0500 MG OTRAS SOLUCIONES INTRAMUSCULAR INTRAVENOSA (FRESENIUS KABI) AMPOLLA 10.0000ML / CAJA X 100",
+          "atc": "N01AH01",
+          "roles": [
+            "FABRICANTE",
+            "IMPORTADOR"
+          ],
+          "habilitado": false,
+          "stock_ips": null
+        },
+        {
+          "id": "19903409-18",
+          "estado": "Activo",
+          "muestra": "No",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 4,
+          "producto": "FENTANILO 0.5 MG / 10 ML SOLUCION INYECTABLE",
+          "principioactivo": "FENTANILO CITRATO0.79 EQUIVALENTE A FENTANILO A",
+          "cantidad": "0.5",
+          "unidad": "mg",
+          "unidad_referencia": "AMPOLLA DE 10 ML",
+          "presentacion": "CAJA POR 200 AMPOLLA DE VIDRIO TIPO I DE 10 ML SIN FOTOPOLÍMERO FLEXPACK. FENTANILO 0.0500 MG OTRAS SOLUCIONES INTRAMUSCULAR INTRAVENOSA (FRESENIUS KABI) AMPOLLA 10.0000ML / CAJA X 200",
+          "atc": "N01AH01",
+          "roles": [
+            "FABRICANTE",
+            "IMPORTADOR"
+          ],
+          "habilitado": false,
+          "stock_ips": null
+        }
+      ],
+      "ipp_verificado": false,
+      "preparacion_verificada": false
+    },
+    {
+      "expediente": "19908145",
+      "producto": "FENTANILO SOLUCIÓN INYECTABLE",
+      "registro": "INVIMA 2020M-014736-R3",
+      "titular": "B. BRAUN MELSUNGEN AG",
+      "registro_noviembre": [
+        56,
+        1154
+      ],
+      "resumen": [
+        4,
+        2,
+        2,
+        0
+      ],
+      "cum": [
+        {
+          "id": "19908145-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "filas": 2,
+          "producto": "FENTANILO SOLUCIÓN INYECTABLE",
+          "principioactivo": "CITRATO DE FENTANILO EQUIV A FENTANILO",
+          "cantidad": "50",
+          "unidad": "mcg",
+          "unidad_referencia": "CADA ML",
+          "presentacion": "CAJA PLEGADIZA POR 10 AMPOLLAS DE VIDRIO INCOLORO POR 2 ML (0.1 MG).",
+          "atc": "N01AH01",
+          "roles": [
+            "FABRICANTE",
+            "IMPORTADOR"
+          ],
+          "habilitado": false,
+          "stock_ips": null
+        },
+        {
+          "id": "19908145-2",
+          "estado": "Activo",
+          "muestra": "No",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "filas": 2,
+          "producto": "FENTANILO SOLUCIÓN INYECTABLE",
+          "principioactivo": "CITRATO DE FENTANILO EQUIV A FENTANILO",
+          "cantidad": "50",
+          "unidad": "mcg",
+          "unidad_referencia": "CADA ML",
+          "presentacion": "CAJA PLEGADIZA POR 10 AMPOLLAS DE VIDRIO INCOLORO POR 10 ML (0.5 MG).",
+          "atc": "N01AH01",
+          "roles": [
+            "FABRICANTE",
+            "IMPORTADOR"
+          ],
+          "habilitado": false,
+          "stock_ips": null
+        }
+      ],
+      "ipp_verificado": false,
+      "preparacion_verificada": false
+    },
+    {
+      "expediente": "19931880",
+      "producto": "FENTANILO SOLUCION INYECTABLE 0.5 MG/ 10 ML",
+      "registro": "INVIMA 2020M-0002104-R2",
+      "titular": "LABORATORIO BIOSANO S.A.",
+      "registro_noviembre": [
+        69,
+        1437
+      ],
+      "resumen": [
+        138,
+        23,
+        4,
+        0
+      ],
+      "cum": [
+        {
+          "id": "19931880-1",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 6,
+          "producto": "FENTANILO SOLUCION INYECTABLE 0.5 MG/ 10 ML",
+          "principioactivo": "FENTANILO CITRATO 0.7900MG EQUIVALENTE A FENTANILO BASE",
+          "cantidad": "0.5",
+          "unidad": "mg",
+          "unidad_referencia": "AMPOLLA CON SOLUCIÓN INYECTABLE",
+          "presentacion": "PRESENTACION COMERCIAL: CAJA DE CARTULINA POR 5 AMPOLLAS DE VIDRIO TIPO I POR 10 ML C/U.",
+          "atc": "N01AH01",
+          "roles": [
+            "FABRICANTE",
+            "IMPORTADOR"
+          ],
+          "habilitado": false,
+          "stock_ips": null
+        },
+        {
+          "id": "19931880-2",
+          "estado": "Activo",
+          "muestra": "No",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 6,
+          "producto": "FENTANILO SOLUCION INYECTABLE 0.5 MG/ 10 ML",
+          "principioactivo": "FENTANILO CITRATO 0.7900MG EQUIVALENTE A FENTANILO BASE",
+          "cantidad": "0.5",
+          "unidad": "mg",
+          "unidad_referencia": "AMPOLLA CON SOLUCIÓN INYECTABLE",
+          "presentacion": "PRESENTACIÓN COMERCIAL: CAJA DE CARTÓN X 10 AMPOLLAS DE VIDRIO BOROSILICATO TRANSPARENTE TIPO I POR 10 ML DE SOLUCIÓN INYECTABLE. DENTRO O NO. DE UN BLISTERPACK DE PAPEL PVC O TERMOFORMADO.",
+          "atc": "N01AH01",
+          "roles": [
+            "FABRICANTE",
+            "IMPORTADOR"
+          ],
+          "habilitado": false,
+          "stock_ips": null
+        },
+        {
+          "id": "19931880-3",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 6,
+          "producto": "FENTANILO SOLUCION INYECTABLE 0.5 MG/ 10 ML",
+          "principioactivo": "FENTANILO CITRATO 0.7900MG EQUIVALENTE A FENTANILO BASE",
+          "cantidad": "0.5",
+          "unidad": "mg",
+          "unidad_referencia": "AMPOLLA CON SOLUCIÓN INYECTABLE",
+          "presentacion": "USO CLINICO CAJA DE CARTON POR 20 AMPOLLAS DE VIDRIO TIPO I POR 10 ML C/U",
+          "atc": "N01AH01",
+          "roles": [
+            "FABRICANTE",
+            "IMPORTADOR"
+          ],
+          "habilitado": false,
+          "stock_ips": null
+        },
+        {
+          "id": "19931880-4",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 6,
+          "producto": "FENTANILO SOLUCION INYECTABLE 0.5 MG/ 10 ML",
+          "principioactivo": "FENTANILO CITRATO 0.7900MG EQUIVALENTE A FENTANILO BASE",
+          "cantidad": "0.5",
+          "unidad": "mg",
+          "unidad_referencia": "AMPOLLA CON SOLUCIÓN INYECTABLE",
+          "presentacion": "PRESENTACION COMERCIAL: CAJA DE CARTULINA POR 3 AMPOLLAS DE VIDRIO TIPO I POR 10 ML C/U.",
+          "atc": "N01AH01",
+          "roles": [
+            "FABRICANTE",
+            "IMPORTADOR"
+          ],
+          "habilitado": false,
+          "stock_ips": null
+        },
+        {
+          "id": "19931880-5",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 6,
+          "producto": "FENTANILO SOLUCION INYECTABLE 0.5 MG/ 10 ML",
+          "principioactivo": "FENTANILO CITRATO 0.7900MG EQUIVALENTE A FENTANILO BASE",
+          "cantidad": "0.5",
+          "unidad": "mg",
+          "unidad_referencia": "AMPOLLA CON SOLUCIÓN INYECTABLE",
+          "presentacion": "USO CLINICO: CAJA DE CARTULINA POR 5 AMPOLLAS DE VIDRIO TIPO I POR 10 ML C/U.",
+          "atc": "N01AH01",
+          "roles": [
+            "FABRICANTE",
+            "IMPORTADOR"
+          ],
+          "habilitado": false,
+          "stock_ips": null
+        },
+        {
+          "id": "19931880-6",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 6,
+          "producto": "FENTANILO SOLUCION INYECTABLE 0.5 MG/ 10 ML",
+          "principioactivo": "FENTANILO CITRATO 0.7900MG EQUIVALENTE A FENTANILO BASE",
+          "cantidad": "0.5",
+          "unidad": "mg",
+          "unidad_referencia": "AMPOLLA CON SOLUCIÓN INYECTABLE",
+          "presentacion": "PRESENTACION COMERCIAL: CAJA DE CARTULINA POR 10 AMPOLLAS DE VIDRIO TIPO I POR 10 ML C/U.",
+          "atc": "N01AH01",
+          "roles": [
+            "FABRICANTE",
+            "IMPORTADOR"
+          ],
+          "habilitado": false,
+          "stock_ips": null
+        },
+        {
+          "id": "19931880-7",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 6,
+          "producto": "FENTANILO SOLUCION INYECTABLE 0.5 MG/ 10 ML",
+          "principioactivo": "FENTANILO CITRATO 0.7900MG EQUIVALENTE A FENTANILO BASE",
+          "cantidad": "0.5",
+          "unidad": "mg",
+          "unidad_referencia": "AMPOLLA CON SOLUCIÓN INYECTABLE",
+          "presentacion": "USO CLINICO: CAJA DE CARTULINA POR 20 AMPOLLAS DE VIDRIO TIPO I POR 10 ML C/U.",
+          "atc": "N01AH01",
+          "roles": [
+            "FABRICANTE",
+            "IMPORTADOR"
+          ],
+          "habilitado": false,
+          "stock_ips": null
+        },
+        {
+          "id": "19931880-8",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 6,
+          "producto": "FENTANILO SOLUCION INYECTABLE 0.5 MG/ 10 ML",
+          "principioactivo": "FENTANILO CITRATO 0.7900MG EQUIVALENTE A FENTANILO BASE",
+          "cantidad": "0.5",
+          "unidad": "mg",
+          "unidad_referencia": "AMPOLLA CON SOLUCIÓN INYECTABLE",
+          "presentacion": "PRESENTACIÓN COMERCIAL: CAJA X 50 AMPOLLAS DE VIDRIO TRANSPARENTE TIPO I DENTRO. O NO. DE UN BLISTERPACK DE PAPEL/PVC O TERMOFORMADO.",
+          "atc": "N01AH01",
+          "roles": [
+            "FABRICANTE",
+            "IMPORTADOR"
+          ],
+          "habilitado": false,
+          "stock_ips": null
+        },
+        {
+          "id": "19931880-9",
+          "estado": "Activo",
+          "muestra": "No",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 6,
+          "producto": "FENTANILO SOLUCION INYECTABLE 0.5 MG/ 10 ML",
+          "principioactivo": "FENTANILO CITRATO 0.7900MG EQUIVALENTE A FENTANILO BASE",
+          "cantidad": "0.5",
+          "unidad": "mg",
+          "unidad_referencia": "AMPOLLA CON SOLUCIÓN INYECTABLE",
+          "presentacion": "PRESENTACIÓN COMERCIAL: CAJA X 100 AMPOLLAS DE VIDRIO TRANSPARENTE TIPO I DENTRO. O NO. DE UN BLISTERPACK DE PAPEL/PVC O TERMOFORMADO.",
+          "atc": "N01AH01",
+          "roles": [
+            "FABRICANTE",
+            "IMPORTADOR"
+          ],
+          "habilitado": false,
+          "stock_ips": null
+        },
+        {
+          "id": "19931880-10",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 6,
+          "producto": "FENTANILO SOLUCION INYECTABLE 0.5 MG/ 10 ML",
+          "principioactivo": "FENTANILO CITRATO 0.7900MG EQUIVALENTE A FENTANILO BASE",
+          "cantidad": "0.5",
+          "unidad": "mg",
+          "unidad_referencia": "AMPOLLA CON SOLUCIÓN INYECTABLE",
+          "presentacion": "PRESENTACIÓN COMERCIAL: CAJA POR 3 AMPOLLAS DE 10 ML C/U EN VIDRIO BOROSILICATO TIPO I TRANSPARENTE DENTRO DE UN BLISTERPACK DE PAPEL PVC O TERMOFORMADO.",
+          "atc": "N01AH01",
+          "roles": [
+            "FABRICANTE",
+            "IMPORTADOR"
+          ],
+          "habilitado": false,
+          "stock_ips": null
+        },
+        {
+          "id": "19931880-11",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 6,
+          "producto": "FENTANILO SOLUCION INYECTABLE 0.5 MG/ 10 ML",
+          "principioactivo": "FENTANILO CITRATO 0.7900MG EQUIVALENTE A FENTANILO BASE",
+          "cantidad": "0.5",
+          "unidad": "mg",
+          "unidad_referencia": "AMPOLLA CON SOLUCIÓN INYECTABLE",
+          "presentacion": "PRESENTACIÓN COMERCIAL: CAJA POR 5 AMPOLLAS DE 10 ML C/U EN VIDRIO BOROSILICATO TIPO I TRANSPARENTE DENTRO DE UN BLISTERPACK DE PAPEL PVC O TERMOFORMADO.",
+          "atc": "N01AH01",
+          "roles": [
+            "FABRICANTE",
+            "IMPORTADOR"
+          ],
+          "habilitado": false,
+          "stock_ips": null
+        },
+        {
+          "id": "19931880-12",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 6,
+          "producto": "FENTANILO SOLUCION INYECTABLE 0.5 MG/ 10 ML",
+          "principioactivo": "FENTANILO CITRATO 0.7900MG EQUIVALENTE A FENTANILO BASE",
+          "cantidad": "0.5",
+          "unidad": "mg",
+          "unidad_referencia": "AMPOLLA CON SOLUCIÓN INYECTABLE",
+          "presentacion": "PRESENTACIÓN COMERCIAL: CAJA POR 10 AMPOLLAS DE 10 ML C/U EN VIDRIO BOROSILICATO TIPO I DENTRO DE UN BLISTERPACK DE PAPEL PVC O TERMOFORMADO.",
+          "atc": "N01AH01",
+          "roles": [
+            "FABRICANTE",
+            "IMPORTADOR"
+          ],
+          "habilitado": false,
+          "stock_ips": null
+        },
+        {
+          "id": "19931880-13",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 6,
+          "producto": "FENTANILO SOLUCION INYECTABLE 0.5 MG/ 10 ML",
+          "principioactivo": "FENTANILO CITRATO 0.7900MG EQUIVALENTE A FENTANILO BASE",
+          "cantidad": "0.5",
+          "unidad": "mg",
+          "unidad_referencia": "AMPOLLA CON SOLUCIÓN INYECTABLE",
+          "presentacion": "USO INSTITUCIONAL: CAJA POR 5 AMPOLLAS DE 10 ML C/U EN VIDRIO BOROSILICATO TIPO I TRANSPARENTE DENTRO DE UN BLISTERPACK DE PAPEL PVC O TERMOFORMADO.",
+          "atc": "N01AH01",
+          "roles": [
+            "FABRICANTE",
+            "IMPORTADOR"
+          ],
+          "habilitado": false,
+          "stock_ips": null
+        },
+        {
+          "id": "19931880-14",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 6,
+          "producto": "FENTANILO SOLUCION INYECTABLE 0.5 MG/ 10 ML",
+          "principioactivo": "FENTANILO CITRATO 0.7900MG EQUIVALENTE A FENTANILO BASE",
+          "cantidad": "0.5",
+          "unidad": "mg",
+          "unidad_referencia": "AMPOLLA CON SOLUCIÓN INYECTABLE",
+          "presentacion": "USO INSTITUCIONAL: CAJA POR 10 AMPOLLAS DE 10 ML C/U EN VIDRIO BOROSILICATO TIPO I TRANSPARENTE DENTRO DE UN BLISTERPACK DE PAPEL PVC O TERMOFORMADO.",
+          "atc": "N01AH01",
+          "roles": [
+            "FABRICANTE",
+            "IMPORTADOR"
+          ],
+          "habilitado": false,
+          "stock_ips": null
+        },
+        {
+          "id": "19931880-15",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 6,
+          "producto": "FENTANILO SOLUCION INYECTABLE 0.5 MG/ 10 ML",
+          "principioactivo": "FENTANILO CITRATO 0.7900MG EQUIVALENTE A FENTANILO BASE",
+          "cantidad": "0.5",
+          "unidad": "mg",
+          "unidad_referencia": "AMPOLLA CON SOLUCIÓN INYECTABLE",
+          "presentacion": "USO INSTITUCIONAL: CAJA POR 20 AMPOLLAS DE 10 ML C/U EN VIDRIO BOROSILICATO TIPO I TRANSPARENTE DENTRO DE UN BLISTERPACK DE PAPEL PVC O TERMOFORMADO.",
+          "atc": "N01AH01",
+          "roles": [
+            "FABRICANTE",
+            "IMPORTADOR"
+          ],
+          "habilitado": false,
+          "stock_ips": null
+        },
+        {
+          "id": "19931880-16",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 6,
+          "producto": "FENTANILO SOLUCION INYECTABLE 0.5 MG/ 10 ML",
+          "principioactivo": "FENTANILO CITRATO 0.7900MG EQUIVALENTE A FENTANILO BASE",
+          "cantidad": "0.5",
+          "unidad": "mg",
+          "unidad_referencia": "AMPOLLA CON SOLUCIÓN INYECTABLE",
+          "presentacion": "USO INSTITUCIONAL: CAJA POR 50 AMPOLLAS DE 10 ML C/U EN VIDRIO BOROSILICATO TIPO I TRANSPARENTE DENTRO DE UN BLISTERPACK DE PAPEL PVC O TERMOFORMADO.",
+          "atc": "N01AH01",
+          "roles": [
+            "FABRICANTE",
+            "IMPORTADOR"
+          ],
+          "habilitado": false,
+          "stock_ips": null
+        },
+        {
+          "id": "19931880-17",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 6,
+          "producto": "FENTANILO SOLUCION INYECTABLE 0.5 MG/ 10 ML",
+          "principioactivo": "FENTANILO CITRATO 0.7900MG EQUIVALENTE A FENTANILO BASE",
+          "cantidad": "0.5",
+          "unidad": "mg",
+          "unidad_referencia": "AMPOLLA CON SOLUCIÓN INYECTABLE",
+          "presentacion": "USO INSTITUCIONAL: CAJA POR 100 AMPOLLAS DE 10 ML C/U EN VIDRIO BOROSILICATO TIPO I TRANSPARENTE DENTRO DE UN BLISTERPACK DE PAPEL PVC O TERMOFORMADO.",
+          "atc": "N01AH01",
+          "roles": [
+            "FABRICANTE",
+            "IMPORTADOR"
+          ],
+          "habilitado": false,
+          "stock_ips": null
+        },
+        {
+          "id": "19931880-18",
+          "estado": "Activo",
+          "muestra": "No",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 6,
+          "producto": "FENTANILO SOLUCION INYECTABLE 0.5 MG/ 10 ML",
+          "principioactivo": "FENTANILO CITRATO 0.7900MG EQUIVALENTE A FENTANILO BASE",
+          "cantidad": "0.5",
+          "unidad": "mg",
+          "unidad_referencia": "AMPOLLA CON SOLUCIÓN INYECTABLE",
+          "presentacion": "PRESENTACIÓN COMERCIAL: CAJA POR 10 AMPOLLAS DE 10 ML C/U EN VIDRIO BOROSILICATO TIPO I AMBAR .ROTULADASIN DATODENTRO. O NO. DE UN BLISTERPACK DE PAPEL PVC O TERMOFORMADO.",
+          "atc": "N01AH01",
+          "roles": [
+            "FABRICANTE",
+            "IMPORTADOR"
+          ],
+          "habilitado": false,
+          "stock_ips": null
+        },
+        {
+          "id": "19931880-19",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 6,
+          "producto": "FENTANILO SOLUCION INYECTABLE 0.5 MG/ 10 ML",
+          "principioactivo": "FENTANILO CITRATO 0.7900MG EQUIVALENTE A FENTANILO BASE",
+          "cantidad": "0.5",
+          "unidad": "mg",
+          "unidad_referencia": "AMPOLLA CON SOLUCIÓN INYECTABLE",
+          "presentacion": "USO INSTITUCIONAL:CAJA POR 10 AMPOLLAS DE 10 ML C/U EN VIDRIO BOROSILICATO TIPO I AMBAR .ROTULADASIN DATODENTRO DE UN BLISTERPACK DE PAPEL PVC O TERMOFORMADO.",
+          "atc": "N01AH01",
+          "roles": [
+            "FABRICANTE",
+            "IMPORTADOR"
+          ],
+          "habilitado": false,
+          "stock_ips": null
+        },
+        {
+          "id": "19931880-20",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 6,
+          "producto": "FENTANILO SOLUCION INYECTABLE 0.5 MG/ 10 ML",
+          "principioactivo": "FENTANILO CITRATO 0.7900MG EQUIVALENTE A FENTANILO BASE",
+          "cantidad": "0.5",
+          "unidad": "mg",
+          "unidad_referencia": "AMPOLLA CON SOLUCIÓN INYECTABLE",
+          "presentacion": "PRESENTACIÓN COMERCIAL: CAJA X 30 AMPOLLAS DE VIDRIO ÁMBAR TIPO I DENTRO. O NO. DE UN BLISTERPACK DE PAPEL/PVC O TERMOFORMADO.",
+          "atc": "N01AH01",
+          "roles": [
+            "FABRICANTE",
+            "IMPORTADOR"
+          ],
+          "habilitado": false,
+          "stock_ips": null
+        },
+        {
+          "id": "19931880-21",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 6,
+          "producto": "FENTANILO SOLUCION INYECTABLE 0.5 MG/ 10 ML",
+          "principioactivo": "FENTANILO CITRATO 0.7900MG EQUIVALENTE A FENTANILO BASE",
+          "cantidad": "0.5",
+          "unidad": "mg",
+          "unidad_referencia": "AMPOLLA CON SOLUCIÓN INYECTABLE",
+          "presentacion": "PRESENTACIÓN COMERCIAL: CAJA X 50 AMPOLLAS DE VIDRIO ÁMBAR TIPO I DENTRO. O NO. DE UN BLISTERPACK DE PAPEL/PVC O TERMOFORMADO.",
+          "atc": "N01AH01",
+          "roles": [
+            "FABRICANTE",
+            "IMPORTADOR"
+          ],
+          "habilitado": false,
+          "stock_ips": null
+        },
+        {
+          "id": "19931880-22",
+          "estado": "Activo",
+          "muestra": "No",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 6,
+          "producto": "FENTANILO SOLUCION INYECTABLE 0.5 MG/ 10 ML",
+          "principioactivo": "FENTANILO CITRATO 0.7900MG EQUIVALENTE A FENTANILO BASE",
+          "cantidad": "0.5",
+          "unidad": "mg",
+          "unidad_referencia": "AMPOLLA CON SOLUCIÓN INYECTABLE",
+          "presentacion": "PRESENTACIÓN COMERCIAL: CAJA X 100 AMPOLLAS DE VIDRIO ÁMBAR TIPO I DENTRO. O NO. DE UN BLISTERPACK DE PAPEL/PVC O TERMOFORMADO.",
+          "atc": "N01AH01",
+          "roles": [
+            "FABRICANTE",
+            "IMPORTADOR"
+          ],
+          "habilitado": false,
+          "stock_ips": null
+        },
+        {
+          "id": "19931880-23",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 6,
+          "producto": "FENTANILO SOLUCION INYECTABLE 0.5 MG/ 10 ML",
+          "principioactivo": "FENTANILO CITRATO 0.7900MG EQUIVALENTE A FENTANILO BASE",
+          "cantidad": "0.5",
+          "unidad": "mg",
+          "unidad_referencia": "AMPOLLA CON SOLUCIÓN INYECTABLE",
+          "presentacion": "PRESENTACIÓN COMERCIAL: CAJA X 30 AMPOLLAS DE VIDRIO TRANSPARENTE TIPO I DENTRO. O NO. DE UN BLISTERPACK DE PAPEL/PVC O TERMOFORMADO.",
+          "atc": "N01AH01",
+          "roles": [
+            "FABRICANTE",
+            "IMPORTADOR"
+          ],
+          "habilitado": false,
+          "stock_ips": null
+        }
+      ],
+      "ipp_verificado": false,
+      "preparacion_verificada": false
+    },
+    {
+      "expediente": "19970635",
+      "producto": "FENTANILO50 MCG/ML SOLUCION INYECTABLE",
+      "registro": "INVIMA 2020M-0006977-R1",
+      "titular": "LABORATORIOS BLASKOV SAS",
+      "registro_noviembre": [
+        114,
+        2375
+      ],
+      "resumen": [
+        8,
+        4,
+        4,
+        0
+      ],
+      "cum": [
+        {
+          "id": "19970635-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 2,
+          "producto": "FENTANILO50 MCG/ML SOLUCION INYECTABLE",
+          "principioactivo": "FENTANILO CITRATO EQUIVALENTE AFENTANILO BASE",
+          "cantidad": "500",
+          "unidad": "mcg",
+          "unidad_referencia": "AMPOLLA POR 10 ML",
+          "presentacion": "CAJA POR 1 FRASCO VIAL AMBAR TIPO I POR 10 ML",
+          "atc": "N02AB03",
+          "roles": [
+            "FABRICANTE"
+          ],
+          "habilitado": false,
+          "stock_ips": null
+        },
+        {
+          "id": "19970635-2",
+          "estado": "Activo",
+          "muestra": "No",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 2,
+          "producto": "FENTANILO50 MCG/ML SOLUCION INYECTABLE",
+          "principioactivo": "FENTANILO CITRATO EQUIVALENTE AFENTANILO BASE",
+          "cantidad": "500",
+          "unidad": "mcg",
+          "unidad_referencia": "AMPOLLA POR 10 ML",
+          "presentacion": "CAJA POR 5 AMPOLLAS DE VIDRIO AMBAR TIPO I POR 10 ML",
+          "atc": "N02AB03",
+          "roles": [
+            "FABRICANTE"
+          ],
+          "habilitado": false,
+          "stock_ips": null
+        },
+        {
+          "id": "19970635-3",
+          "estado": "Activo",
+          "muestra": "No",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 2,
+          "producto": "FENTANILO50 MCG/ML SOLUCION INYECTABLE",
+          "principioactivo": "FENTANILO CITRATO EQUIVALENTE AFENTANILO BASE",
+          "cantidad": "500",
+          "unidad": "mcg",
+          "unidad_referencia": "AMPOLLA POR 10 ML",
+          "presentacion": "CAJA POR 25 AMPOLLAS DE VIDRIO AMBAR TIPO I POR 10 ML",
+          "atc": "N02AB03",
+          "roles": [
+            "FABRICANTE"
+          ],
+          "habilitado": false,
+          "stock_ips": null
+        },
+        {
+          "id": "19970635-4",
+          "estado": "Activo",
+          "muestra": "No",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 2,
+          "producto": "FENTANILO50 MCG/ML SOLUCION INYECTABLE",
+          "principioactivo": "FENTANILO CITRATO EQUIVALENTE AFENTANILO BASE",
+          "cantidad": "500",
+          "unidad": "mcg",
+          "unidad_referencia": "AMPOLLA POR 10 ML",
+          "presentacion": "CAJA POR 100 AMPOLLAS DE VIDRIO AMBAR TIPO I POR 10 ML",
+          "atc": "N02AB03",
+          "roles": [
+            "FABRICANTE"
+          ],
+          "habilitado": false,
+          "stock_ips": null
+        }
+      ],
+      "ipp_verificado": false,
+      "preparacion_verificada": false
+    },
+    {
+      "expediente": "20014670",
+      "producto": "CITRATO DE FENTANILO 0.05MG/ML",
+      "registro": "INVIMA 2021M-0010894-R1",
+      "titular": "LABORATORIOS RYAN DE COLOMBIA S.A.S",
+      "registro_noviembre": [
+        171,
+        3587
+      ],
+      "resumen": [
+        12,
+        6,
+        5,
+        0
+      ],
+      "cum": [
+        {
+          "id": "20014670-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 2,
+          "producto": "CITRATO DE FENTANILO 0.05MG/ML",
+          "principioactivo": "CITRATO DE FENTANILO EQUIVELENTE A FENTANILO BASE",
+          "cantidad": "0.5",
+          "unidad": "mg",
+          "unidad_referencia": "AMPOLLA",
+          "presentacion": "CAJA POR 5 AMPOLLAS DE VIDRIO TIPO I TRANSPARENTE POR 10 ML CADA UNA",
+          "atc": "N02AB03",
+          "roles": [
+            "FABRICANTE"
+          ],
+          "habilitado": false,
+          "stock_ips": null
+        },
+        {
+          "id": "20014670-7",
+          "estado": "Activo",
+          "muestra": "No",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 2,
+          "producto": "CITRATO DE FENTANILO 0.05MG/ML",
+          "principioactivo": "CITRATO DE FENTANILO EQUIVELENTE A FENTANILO BASE",
+          "cantidad": "0.5",
+          "unidad": "mg",
+          "unidad_referencia": "AMPOLLA",
+          "presentacion": "CAJA POR 10 AMPOLLAS DE VIDRIO TIPO I TRANSPARENTE POR 10 ML CADA UNA",
+          "atc": "N02AB03",
+          "roles": [
+            "FABRICANTE"
+          ],
+          "habilitado": false,
+          "stock_ips": null
+        },
+        {
+          "id": "20014670-8",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 2,
+          "producto": "CITRATO DE FENTANILO 0.05MG/ML",
+          "principioactivo": "CITRATO DE FENTANILO EQUIVELENTE A FENTANILO BASE",
+          "cantidad": "0.5",
+          "unidad": "mg",
+          "unidad_referencia": "AMPOLLA",
+          "presentacion": "CAJA POR 25 AMPOLLAS DE VIDRIO TIPO I TRANSPARENTE POR 10 ML CADA UNA",
+          "atc": "N02AB03",
+          "roles": [
+            "FABRICANTE"
+          ],
+          "habilitado": false,
+          "stock_ips": null
+        },
+        {
+          "id": "20014670-9",
+          "estado": "Activo",
+          "muestra": "No",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 2,
+          "producto": "CITRATO DE FENTANILO 0.05MG/ML",
+          "principioactivo": "CITRATO DE FENTANILO EQUIVELENTE A FENTANILO BASE",
+          "cantidad": "0.5",
+          "unidad": "mg",
+          "unidad_referencia": "AMPOLLA",
+          "presentacion": "CAJA POR 50 AMPOLLAS DE VIDRIO TIPO I TRANSPARENTE POR 10 ML CADA UNA",
+          "atc": "N02AB03",
+          "roles": [
+            "FABRICANTE"
+          ],
+          "habilitado": false,
+          "stock_ips": null
+        },
+        {
+          "id": "20014670-10",
+          "estado": "Activo",
+          "muestra": "No",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 2,
+          "producto": "CITRATO DE FENTANILO 0.05MG/ML",
+          "principioactivo": "CITRATO DE FENTANILO EQUIVELENTE A FENTANILO BASE",
+          "cantidad": "0.5",
+          "unidad": "mg",
+          "unidad_referencia": "AMPOLLA",
+          "presentacion": "CAJA POR 100 AMPOLLAS DE VIDRIO TIPO I TRANSPARENTE POR 10 ML CADA UNA",
+          "atc": "N02AB03",
+          "roles": [
+            "FABRICANTE"
+          ],
+          "habilitado": false,
+          "stock_ips": null
+        },
+        {
+          "id": "20014670-11",
+          "estado": "Activo",
+          "muestra": "No",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 2,
+          "producto": "CITRATO DE FENTANILO 0.05MG/ML",
+          "principioactivo": "CITRATO DE FENTANILO EQUIVELENTE A FENTANILO BASE",
+          "cantidad": "0.5",
+          "unidad": "mg",
+          "unidad_referencia": "AMPOLLA",
+          "presentacion": "CAJA POR 200 AMPOLLAS DE VIDRIO TIPO I TRANSPARENTE POR 10 ML CADA UNA",
+          "atc": "N02AB03",
+          "roles": [
+            "FABRICANTE"
+          ],
+          "habilitado": false,
+          "stock_ips": null
+        }
+      ],
+      "ipp_verificado": false,
+      "preparacion_verificada": false
+    },
+    {
+      "expediente": "20023905",
+      "producto": "FENTANILO CITRATO 0.5MG/10ML",
+      "registro": "INVIMA 2022M-0011736-R2",
+      "titular": "LABORATORIOS MEDIFARMA S.A.S",
+      "registro_noviembre": [
+        182,
+        3812
+      ],
+      "resumen": [
+        4,
+        4,
+        4,
+        0
+      ],
+      "cum": [
+        {
+          "id": "20023905-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "filas": 1,
+          "producto": "FENTANILO CITRATO 0.5MG/10ML",
+          "principioactivo": "FENTANILO CITRATO EQUIVALENTE A FENTANILO",
+          "cantidad": "0.5",
+          "unidad": "mg",
+          "unidad_referencia": "AMPOLLA DE 10ML",
+          "presentacion": "CAJA POR 5 AMPOLLAS EN CAJA POR 5 AMPOLLAS EN POLIETILENO ATOXICO DE BAJA DENSIDAD POR 10 ML CADA UNA. POR 10 ML CADA UNA.",
+          "atc": "N01AH01",
+          "roles": [
+            "FABRICANTE"
+          ],
+          "habilitado": false,
+          "stock_ips": null
+        },
+        {
+          "id": "20023905-2",
+          "estado": "Activo",
+          "muestra": "No",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "filas": 1,
+          "producto": "FENTANILO CITRATO 0.5MG/10ML",
+          "principioactivo": "FENTANILO CITRATO EQUIVALENTE A FENTANILO",
+          "cantidad": "0.5",
+          "unidad": "mg",
+          "unidad_referencia": "AMPOLLA DE 10ML",
+          "presentacion": "CAJA POR 10SIN DATOAMPOLLAS EN POLIETILENO ATOXICO DE BAJA DENSIDAD POR 10 ML CADA UNA.",
+          "atc": "N01AH01",
+          "roles": [
+            "FABRICANTE"
+          ],
+          "habilitado": false,
+          "stock_ips": null
+        },
+        {
+          "id": "20023905-3",
+          "estado": "Activo",
+          "muestra": "No",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "filas": 1,
+          "producto": "FENTANILO CITRATO 0.5MG/10ML",
+          "principioactivo": "FENTANILO CITRATO EQUIVALENTE A FENTANILO",
+          "cantidad": "0.5",
+          "unidad": "mg",
+          "unidad_referencia": "AMPOLLA DE 10ML",
+          "presentacion": "CAJA POR 25 AMPOLLAS EN POLIETILENO ATOXICO DE BAJA DENSIDAD POR 10 ML CADA UNA.",
+          "atc": "N01AH01",
+          "roles": [
+            "FABRICANTE"
+          ],
+          "habilitado": false,
+          "stock_ips": null
+        },
+        {
+          "id": "20023905-4",
+          "estado": "Activo",
+          "muestra": "No",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "filas": 1,
+          "producto": "FENTANILO CITRATO 0.5MG/10ML",
+          "principioactivo": "FENTANILO CITRATO EQUIVALENTE A FENTANILO",
+          "cantidad": "0.5",
+          "unidad": "mg",
+          "unidad_referencia": "AMPOLLA DE 10ML",
+          "presentacion": "CAJA POR 50 AMPOLLAS EN POLIETILENO ATOXICO DE BAJA DENSIDAD POR 10 ML CADA UNA.",
+          "atc": "N01AH01",
+          "roles": [
+            "FABRICANTE"
+          ],
+          "habilitado": false,
+          "stock_ips": null
+        }
+      ],
+      "ipp_verificado": false,
+      "preparacion_verificada": false
+    },
+    {
+      "expediente": "20027082",
+      "producto": "LANZAPIN® SOLUCIÓN INYECTABLE",
+      "registro": "INVIMA 2017M-0012289-R1",
+      "titular": "LABORATORIOS BLASKOV SAS",
+      "registro_noviembre": [
+        185,
+        3880
+      ],
+      "resumen": [
+        14,
+        7,
+        2,
+        0
+      ],
+      "cum": [
+        {
+          "id": "20027082-1",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 2,
+          "producto": "LANZAPIN® SOLUCIÓN INYECTABLE",
+          "principioactivo": "FENTANILO CITRATO EQUIVALENTE A FENTANILO BASE",
+          "cantidad": "250",
+          "unidad": "mcg",
+          "unidad_referencia": "AMPOLLA POR 5 ML",
+          "presentacion": "CAJA POR UNA (1) AMPOLLA DE VIDRIO AMBAR TIPO I POR 5ML",
+          "atc": "N02AB03",
+          "roles": [
+            "FABRICANTE"
+          ],
+          "habilitado": false,
+          "stock_ips": null
+        },
+        {
+          "id": "20027082-2",
+          "estado": "Activo",
+          "muestra": "No",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 2,
+          "producto": "LANZAPIN® SOLUCIÓN INYECTABLE",
+          "principioactivo": "FENTANILO CITRATO EQUIVALENTE A FENTANILO BASE",
+          "cantidad": "250",
+          "unidad": "mcg",
+          "unidad_referencia": "AMPOLLA POR 5 ML",
+          "presentacion": "PRESENTACIÓN COMERCIAL MARCA: COMERCIAL: CAJA PLEGADIZA CON 5 AMPOLLAS DE VIDRIO TIPO I COLOR AMBAR POR 5 ML.SIN DATO",
+          "atc": "N02AB03",
+          "roles": [
+            "FABRICANTE"
+          ],
+          "habilitado": false,
+          "stock_ips": null
+        },
+        {
+          "id": "20027082-3",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 2,
+          "producto": "LANZAPIN® SOLUCIÓN INYECTABLE",
+          "principioactivo": "FENTANILO CITRATO EQUIVALENTE A FENTANILO BASE",
+          "cantidad": "250",
+          "unidad": "mcg",
+          "unidad_referencia": "AMPOLLA POR 5 ML",
+          "presentacion": "CAJA POR DIEZ (10) AMPOLLA DE VIDRIO AMBAR TIPO I POR 5ML",
+          "atc": "N02AB03",
+          "roles": [
+            "FABRICANTE"
+          ],
+          "habilitado": false,
+          "stock_ips": null
+        },
+        {
+          "id": "20027082-4",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 2,
+          "producto": "LANZAPIN® SOLUCIÓN INYECTABLE",
+          "principioactivo": "FENTANILO CITRATO EQUIVALENTE A FENTANILO BASE",
+          "cantidad": "250",
+          "unidad": "mcg",
+          "unidad_referencia": "AMPOLLA POR 5 ML",
+          "presentacion": "CAJA POR CINCUENTA (50) AMPOLLAS DE VIDRIO AMBAR TIPO I POR 5ML",
+          "atc": "N02AB03",
+          "roles": [
+            "FABRICANTE"
+          ],
+          "habilitado": false,
+          "stock_ips": null
+        },
+        {
+          "id": "20027082-5",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 2,
+          "producto": "LANZAPIN® SOLUCIÓN INYECTABLE",
+          "principioactivo": "FENTANILO CITRATO EQUIVALENTE A FENTANILO BASE",
+          "cantidad": "250",
+          "unidad": "mcg",
+          "unidad_referencia": "AMPOLLA POR 5 ML",
+          "presentacion": "PRESENTACIÓN COMERCIAL MARCA: INSTITUCIONAL: CAJA PLEGADIZA CON 5 AMPOLLAS DE VIDRIO TIPO I COLOR AMBAR POR 5 ML.",
+          "atc": "N02AB03",
+          "roles": [
+            "FABRICANTE"
+          ],
+          "habilitado": false,
+          "stock_ips": null
+        },
+        {
+          "id": "20027082-6",
+          "estado": "Activo",
+          "muestra": "No",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 2,
+          "producto": "LANZAPIN® SOLUCIÓN INYECTABLE",
+          "principioactivo": "FENTANILO CITRATO EQUIVALENTE A FENTANILO BASE",
+          "cantidad": "250",
+          "unidad": "mcg",
+          "unidad_referencia": "AMPOLLA POR 5 ML",
+          "presentacion": "PRESENTACIÓN COMERCIAL GENERICA: COMERCIAL:SIN DATOCAJA PLEGADIZA CON 5 AMPOLLAS DE VIDRIO TIPO I COLOR AMBAR POR 5 ML",
+          "atc": "N02AB03",
+          "roles": [
+            "FABRICANTE"
+          ],
+          "habilitado": false,
+          "stock_ips": null
+        },
+        {
+          "id": "20027082-7",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 2,
+          "producto": "LANZAPIN® SOLUCIÓN INYECTABLE",
+          "principioactivo": "FENTANILO CITRATO EQUIVALENTE A FENTANILO BASE",
+          "cantidad": "250",
+          "unidad": "mcg",
+          "unidad_referencia": "AMPOLLA POR 5 ML",
+          "presentacion": "PRESENTACIÓN COMERCIAL GENERICA: INSTITUCIONAL: CAJA PLEGADIZA CON 5 AMPOLLAS DE VIDRIO TIPO I COLOR AMBAR POR 5 ML.",
+          "atc": "N02AB03",
+          "roles": [
+            "FABRICANTE"
+          ],
+          "habilitado": false,
+          "stock_ips": null
+        }
+      ],
+      "ipp_verificado": false,
+      "preparacion_verificada": false
+    },
+    {
+      "expediente": "20030910",
+      "producto": "FENTANILO 500 MCG/10 ML",
+      "registro": "INVIMA 2022M-0012651-R2",
+      "titular": "VITALIS S.A.C.I.",
+      "registro_noviembre": [
+        189,
+        3958
+      ],
+      "resumen": [
+        72,
+        18,
+        18,
+        0
+      ],
+      "cum": [
+        {
+          "id": "20030910-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 4,
+          "producto": "FENTANILO 500 MCG/10 ML",
+          "principioactivo": "CITRATO DE FENTANILO 0.785 MG EQUIVALENTE A FENTANILO BASE",
+          "cantidad": "0.5",
+          "unidad": "mg",
+          "unidad_referencia": "AMPOLLA POR 10 ML",
+          "presentacion": "CAJA PLEGADIZA CON 1 AMPOLLA EN VIDRIO TIPO I INCOLORO POR 10 ML.",
+          "atc": "N02AB03",
+          "roles": [
+            "FABRICANTE"
+          ],
+          "habilitado": false,
+          "stock_ips": null
+        },
+        {
+          "id": "20030910-2",
+          "estado": "Activo",
+          "muestra": "No",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 4,
+          "producto": "FENTANILO 500 MCG/10 ML",
+          "principioactivo": "CITRATO DE FENTANILO 0.785 MG EQUIVALENTE A FENTANILO BASE",
+          "cantidad": "0.5",
+          "unidad": "mg",
+          "unidad_referencia": "AMPOLLA POR 10 ML",
+          "presentacion": "CAJA PLEGADIZA CON 2 AMPOLLAS EN VIDRIO TIPO I INCOLORO POR 10 ML C/U.",
+          "atc": "N02AB03",
+          "roles": [
+            "FABRICANTE"
+          ],
+          "habilitado": false,
+          "stock_ips": null
+        },
+        {
+          "id": "20030910-3",
+          "estado": "Activo",
+          "muestra": "No",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 4,
+          "producto": "FENTANILO 500 MCG/10 ML",
+          "principioactivo": "CITRATO DE FENTANILO 0.785 MG EQUIVALENTE A FENTANILO BASE",
+          "cantidad": "0.5",
+          "unidad": "mg",
+          "unidad_referencia": "AMPOLLA POR 10 ML",
+          "presentacion": "CAJA PLEGADIZA CON 3 AMPOLLAS EN VIDRIO TIPO I INCOLORO POR 10 ML C/U.",
+          "atc": "N02AB03",
+          "roles": [
+            "FABRICANTE"
+          ],
+          "habilitado": false,
+          "stock_ips": null
+        },
+        {
+          "id": "20030910-4",
+          "estado": "Activo",
+          "muestra": "No",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 4,
+          "producto": "FENTANILO 500 MCG/10 ML",
+          "principioactivo": "CITRATO DE FENTANILO 0.785 MG EQUIVALENTE A FENTANILO BASE",
+          "cantidad": "0.5",
+          "unidad": "mg",
+          "unidad_referencia": "AMPOLLA POR 10 ML",
+          "presentacion": "CAJA PLEGADIZA CON 5 AMPOLLAS EN VIDRIO TIPO I INCOLORO POR 10 ML C/U.",
+          "atc": "N02AB03",
+          "roles": [
+            "FABRICANTE"
+          ],
+          "habilitado": false,
+          "stock_ips": null
+        },
+        {
+          "id": "20030910-5",
+          "estado": "Activo",
+          "muestra": "No",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 4,
+          "producto": "FENTANILO 500 MCG/10 ML",
+          "principioactivo": "CITRATO DE FENTANILO 0.785 MG EQUIVALENTE A FENTANILO BASE",
+          "cantidad": "0.5",
+          "unidad": "mg",
+          "unidad_referencia": "AMPOLLA POR 10 ML",
+          "presentacion": "CAJA PLEGADIZA CON 6 AMPOLLAS EN VIDRIO TIPO I INCOLORO POR 10 ML C/U.",
+          "atc": "N02AB03",
+          "roles": [
+            "FABRICANTE"
+          ],
+          "habilitado": false,
+          "stock_ips": null
+        },
+        {
+          "id": "20030910-6",
+          "estado": "Activo",
+          "muestra": "No",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 4,
+          "producto": "FENTANILO 500 MCG/10 ML",
+          "principioactivo": "CITRATO DE FENTANILO 0.785 MG EQUIVALENTE A FENTANILO BASE",
+          "cantidad": "0.5",
+          "unidad": "mg",
+          "unidad_referencia": "AMPOLLA POR 10 ML",
+          "presentacion": "CAJA PLEGADIZA CON 10 AMPOLLAS EN VIDRIO TIPO I INCOLORO POR 10 ML C/U.",
+          "atc": "N02AB03",
+          "roles": [
+            "FABRICANTE"
+          ],
+          "habilitado": false,
+          "stock_ips": null
+        },
+        {
+          "id": "20030910-7",
+          "estado": "Activo",
+          "muestra": "No",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 4,
+          "producto": "FENTANILO 500 MCG/10 ML",
+          "principioactivo": "CITRATO DE FENTANILO 0.785 MG EQUIVALENTE A FENTANILO BASE",
+          "cantidad": "0.5",
+          "unidad": "mg",
+          "unidad_referencia": "AMPOLLA POR 10 ML",
+          "presentacion": "CAJA PLEGADIZA CON 20 AMPOLLAS EN VIDRIO TIPO I INCOLORO POR 10 ML C/U.",
+          "atc": "N02AB03",
+          "roles": [
+            "FABRICANTE"
+          ],
+          "habilitado": false,
+          "stock_ips": null
+        },
+        {
+          "id": "20030910-8",
+          "estado": "Activo",
+          "muestra": "No",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 4,
+          "producto": "FENTANILO 500 MCG/10 ML",
+          "principioactivo": "CITRATO DE FENTANILO 0.785 MG EQUIVALENTE A FENTANILO BASE",
+          "cantidad": "0.5",
+          "unidad": "mg",
+          "unidad_referencia": "AMPOLLA POR 10 ML",
+          "presentacion": "CAJA PLEGADIZA CON 50 AMPOLLAS EN VIDRIO TIPO I INCOLORO POR 10 ML C/U.",
+          "atc": "N02AB03",
+          "roles": [
+            "FABRICANTE"
+          ],
+          "habilitado": false,
+          "stock_ips": null
+        },
+        {
+          "id": "20030910-9",
+          "estado": "Activo",
+          "muestra": "No",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 4,
+          "producto": "FENTANILO 500 MCG/10 ML",
+          "principioactivo": "CITRATO DE FENTANILO 0.785 MG EQUIVALENTE A FENTANILO BASE",
+          "cantidad": "0.5",
+          "unidad": "mg",
+          "unidad_referencia": "AMPOLLA POR 10 ML",
+          "presentacion": "CAJA PLEGADIZA CON 100 AMPOLLAS EN VIDRIO TIPO I INCOLORO POR 10 ML C/U.",
+          "atc": "N02AB03",
+          "roles": [
+            "FABRICANTE"
+          ],
+          "habilitado": false,
+          "stock_ips": null
+        },
+        {
+          "id": "20030910-10",
+          "estado": "Activo",
+          "muestra": "No",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 4,
+          "producto": "FENTANILO 500 MCG/10 ML",
+          "principioactivo": "CITRATO DE FENTANILO 0.785 MG EQUIVALENTE A FENTANILO BASE",
+          "cantidad": "0.5",
+          "unidad": "mg",
+          "unidad_referencia": "AMPOLLA POR 10 ML",
+          "presentacion": "USO INSTITUCIONAL: CAJA PLEGADIZA CON 10 AMPOLLAS EN VIDRIO TIPO I INCOLORO POR 10 ML. C/U.",
+          "atc": "N02AB03",
+          "roles": [
+            "FABRICANTE"
+          ],
+          "habilitado": false,
+          "stock_ips": null
+        },
+        {
+          "id": "20030910-11",
+          "estado": "Activo",
+          "muestra": "No",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 4,
+          "producto": "FENTANILO 500 MCG/10 ML",
+          "principioactivo": "CITRATO DE FENTANILO 0.785 MG EQUIVALENTE A FENTANILO BASE",
+          "cantidad": "0.5",
+          "unidad": "mg",
+          "unidad_referencia": "AMPOLLA POR 10 ML",
+          "presentacion": "USO INSTITUCIONAL: CAJA PLEGADIZA CON 50 AMPOLLAS EN VIDRIO TIPO I INCOLORO POR 10 ML. C/U.",
+          "atc": "N02AB03",
+          "roles": [
+            "FABRICANTE"
+          ],
+          "habilitado": false,
+          "stock_ips": null
+        },
+        {
+          "id": "20030910-12",
+          "estado": "Activo",
+          "muestra": "No",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 4,
+          "producto": "FENTANILO 500 MCG/10 ML",
+          "principioactivo": "CITRATO DE FENTANILO 0.785 MG EQUIVALENTE A FENTANILO BASE",
+          "cantidad": "0.5",
+          "unidad": "mg",
+          "unidad_referencia": "AMPOLLA POR 10 ML",
+          "presentacion": "USO INSTITUCIONAL: CAJA PLEGADIZA CON 100 AMPOLLAS EN VIDRIO TIPO I INCOLORO POR 10 ML. C/U.",
+          "atc": "N02AB03",
+          "roles": [
+            "FABRICANTE"
+          ],
+          "habilitado": false,
+          "stock_ips": null
+        },
+        {
+          "id": "20030910-13",
+          "estado": "Activo",
+          "muestra": "No",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 4,
+          "producto": "FENTANILO 500 MCG/10 ML",
+          "principioactivo": "CITRATO DE FENTANILO 0.785 MG EQUIVALENTE A FENTANILO BASE",
+          "cantidad": "0.5",
+          "unidad": "mg",
+          "unidad_referencia": "AMPOLLA POR 10 ML",
+          "presentacion": "USO INSTITUCIONAL: CAJA PLEGADIZA CON 20 AMPOLLAS EN VIDRIO TIPO I INCOLORO POR 10 ML. C/U.",
+          "atc": "N02AB03",
+          "roles": [
+            "FABRICANTE"
+          ],
+          "habilitado": false,
+          "stock_ips": null
+        },
+        {
+          "id": "20030910-14",
+          "estado": "Activo",
+          "muestra": "No",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 4,
+          "producto": "FENTANILO 500 MCG/10 ML",
+          "principioactivo": "CITRATO DE FENTANILO 0.785 MG EQUIVALENTE A FENTANILO BASE",
+          "cantidad": "0.5",
+          "unidad": "mg",
+          "unidad_referencia": "AMPOLLA POR 10 ML",
+          "presentacion": "USO INSTITUCIONAL: CAJA PLEGADIZA CON 1 AMPOLLA EN VIDRIO TIPO I INCOLORO POR 10 ML.",
+          "atc": "N02AB03",
+          "roles": [
+            "FABRICANTE"
+          ],
+          "habilitado": false,
+          "stock_ips": null
+        },
+        {
+          "id": "20030910-15",
+          "estado": "Activo",
+          "muestra": "No",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 4,
+          "producto": "FENTANILO 500 MCG/10 ML",
+          "principioactivo": "CITRATO DE FENTANILO 0.785 MG EQUIVALENTE A FENTANILO BASE",
+          "cantidad": "0.5",
+          "unidad": "mg",
+          "unidad_referencia": "AMPOLLA POR 10 ML",
+          "presentacion": "USO INSTITUCIONAL: CAJA PLEGADIZA CON 2 AMPOLLAS EN VIDRIO TIPO I INCOLORO POR 10 ML. C/U.",
+          "atc": "N02AB03",
+          "roles": [
+            "FABRICANTE"
+          ],
+          "habilitado": false,
+          "stock_ips": null
+        },
+        {
+          "id": "20030910-16",
+          "estado": "Activo",
+          "muestra": "No",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 4,
+          "producto": "FENTANILO 500 MCG/10 ML",
+          "principioactivo": "CITRATO DE FENTANILO 0.785 MG EQUIVALENTE A FENTANILO BASE",
+          "cantidad": "0.5",
+          "unidad": "mg",
+          "unidad_referencia": "AMPOLLA POR 10 ML",
+          "presentacion": "USO INSTITUCIONAL: CAJA PLEGADIZA CON 3 AMPOLLAS EN VIDRIO TIPO I INCOLORO POR 10 ML. C/U.",
+          "atc": "N02AB03",
+          "roles": [
+            "FABRICANTE"
+          ],
+          "habilitado": false,
+          "stock_ips": null
+        },
+        {
+          "id": "20030910-17",
+          "estado": "Activo",
+          "muestra": "No",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 4,
+          "producto": "FENTANILO 500 MCG/10 ML",
+          "principioactivo": "CITRATO DE FENTANILO 0.785 MG EQUIVALENTE A FENTANILO BASE",
+          "cantidad": "0.5",
+          "unidad": "mg",
+          "unidad_referencia": "AMPOLLA POR 10 ML",
+          "presentacion": "USO INSTITUCIONAL: CAJA PLEGADIZA CON 5 AMPOLLAS EN VIDRIO TIPO I INCOLORO POR 10 ML. C/U.",
+          "atc": "N02AB03",
+          "roles": [
+            "FABRICANTE"
+          ],
+          "habilitado": false,
+          "stock_ips": null
+        },
+        {
+          "id": "20030910-18",
+          "estado": "Activo",
+          "muestra": "No",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 4,
+          "producto": "FENTANILO 500 MCG/10 ML",
+          "principioactivo": "CITRATO DE FENTANILO 0.785 MG EQUIVALENTE A FENTANILO BASE",
+          "cantidad": "0.5",
+          "unidad": "mg",
+          "unidad_referencia": "AMPOLLA POR 10 ML",
+          "presentacion": "USO INSTITUCIONAL: CAJA PLEGADIZA CON 6 AMPOLLAS EN VIDRIO TIPO I INCOLORO POR 10 ML. C/U.",
+          "atc": "N02AB03",
+          "roles": [
+            "FABRICANTE"
+          ],
+          "habilitado": false,
+          "stock_ips": null
+        }
+      ],
+      "ipp_verificado": false,
+      "preparacion_verificada": false
+    },
+    {
+      "expediente": "20079574",
+      "producto": "FENTANILO 0.5/10ML",
+      "registro": "INVIMA 2020M-0015976-R1",
+      "titular": "FEPARVI S.A.S.",
+      "registro_noviembre": [
+        242,
+        5060
+      ],
+      "resumen": [
+        2,
+        1,
+        1,
+        0
+      ],
+      "cum": [
+        {
+          "id": "20079574-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "vias": [
+            "INTRAVENOSA"
+          ],
+          "filas": 2,
+          "producto": "FENTANILO 0.5/10ML",
+          "principioactivo": "FENTANILO CITRATO EQUIVALENTE A FENTANILO",
+          "cantidad": "0.5",
+          "unidad": "mg",
+          "unidad_referencia": "AMPOLLA",
+          "presentacion": "CAJA X 10 AMPOLLAS DE VIDRIO TRANSPARENTE TIPO ISIN DATOX 10 ML C/U",
+          "atc": "N01AH01",
+          "roles": [
+            "FABRICANTE",
+            "IMPORTADOR"
+          ],
+          "habilitado": false,
+          "stock_ips": null
+        }
+      ],
+      "ipp_verificado": false,
+      "preparacion_verificada": false
+    },
+    {
+      "expediente": "20216065",
+      "producto": "FENTANILO 0.1 MG/2 ML SOLUCION INYECTABLE",
+      "registro": "INVIMA 2023M-0021056",
+      "titular": "LABORATORIO BIOSANO S.A.",
+      "registro_noviembre": [
+        389,
+        8147
+      ],
+      "resumen": [
+        12,
+        2,
+        2,
+        0
+      ],
+      "cum": [
+        {
+          "id": "20216065-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 6,
+          "producto": "FENTANILO 0.1 MG/2 ML SOLUCION INYECTABLE",
+          "principioactivo": "FENTANILO CITRATO 0.158 MG. EQUIVALENTE A FENTANILO",
+          "cantidad": "0.1",
+          "unidad": "mg",
+          "unidad_referencia": "AMPOLLA POR 2ML",
+          "presentacion": "CAJA DE CARTON ETIQUETADA X 100 AMPOLLAS DE VIDRIO BOROSILICATO TRANSPARENTE TIPO I X 2 ML. CONTENIDAS EN UN BLÍSTER PACK DE PVC Y/O TERMOFORMADO.",
+          "atc": "N01AH01",
+          "roles": [
+            "FABRICANTE",
+            "IMPORTADOR"
+          ],
+          "habilitado": false,
+          "stock_ips": null
+        },
+        {
+          "id": "20216065-2",
+          "estado": "Activo",
+          "muestra": "No",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "filas": 6,
+          "producto": "FENTANILO 0.1 MG/2 ML SOLUCION INYECTABLE",
+          "principioactivo": "FENTANILO CITRATO 0.158 MG. EQUIVALENTE A FENTANILO",
+          "cantidad": "0.1",
+          "unidad": "mg",
+          "unidad_referencia": "AMPOLLA POR 2ML",
+          "presentacion": "CAJA DE CARTÓN ETIQUETADA X 10 AMPOLLAS DE VIDRIO BOROSILICATO TRANSPARENTE TIPO I X 2 ML. CONTENIDAS EN UN BLÍSTER PACK DE PVC Y/O TERMOFORMADO.",
+          "atc": "N01AH01",
+          "roles": [
+            "FABRICANTE",
+            "IMPORTADOR"
+          ],
+          "habilitado": false,
+          "stock_ips": null
+        }
+      ],
+      "ipp_verificado": false,
+      "preparacion_verificada": false
+    }
+  ],
+  "historicos": [
+    {
+      "expediente": "32177",
+      "estado": "temporal no comercializado",
+      "fuente": "146420",
+      "pagina": 2,
+      "fila": 19,
+      "cum_vigentes": 0
+    },
+    {
+      "expediente": "19936181",
+      "estado": "temporal no comercializado",
+      "fuente": "146420",
+      "pagina": 9,
+      "fila": 191,
+      "cum_vigentes": 0
+    },
+    {
+      "expediente": "19935476",
+      "estado": "negado",
+      "fuente": "146418",
+      "pagina": 17,
+      "fila": 291,
+      "cum_vigentes": 0
+    },
+    {
+      "expediente": "19942781",
+      "estado": "negado",
+      "fuente": "146418",
+      "pagina": 23,
+      "fila": 398,
+      "cum_vigentes": 0
+    },
+    {
+      "expediente": "19966610",
+      "estado": "negado",
+      "fuente": "146418",
+      "pagina": 47,
+      "fila": 838,
+      "cum_vigentes": 0
+    },
+    {
+      "expediente": "19966611",
+      "estado": "negado",
+      "fuente": "146418",
+      "pagina": 47,
+      "fila": 839,
+      "cum_vigentes": 0
+    },
+    {
+      "expediente": "19966612",
+      "estado": "negado",
+      "fuente": "146418",
+      "pagina": 47,
+      "fila": 840,
+      "cum_vigentes": 0
+    },
+    {
+      "expediente": "20071107",
+      "estado": "negado",
+      "fuente": "146418",
+      "pagina": 97,
+      "fila": 1729,
+      "cum_vigentes": 0
+    },
+    {
+      "expediente": "20099950",
+      "estado": "cancelado",
+      "fuente": "146416",
+      "pagina": 57,
+      "fila": 1407,
+      "cum_vigentes": 0
+    },
+    {
+      "expediente": "32681",
+      "estado": "vencido",
+      "fuente": "146421",
+      "pagina": 99,
+      "fila": 1962,
+      "cum_vigentes": 0
+    },
+    {
+      "expediente": "34595",
+      "estado": "vencido",
+      "fuente": "146421",
+      "pagina": 109,
+      "fila": 2168,
+      "cum_vigentes": 0
+    },
+    {
+      "expediente": "34596",
+      "estado": "vencido",
+      "fuente": "146421",
+      "pagina": 109,
+      "fila": 2169,
+      "cum_vigentes": 0
+    },
+    {
+      "expediente": "19908146",
+      "estado": "vencido",
+      "fuente": "146421",
+      "pagina": 700,
+      "fila": 13979,
+      "cum_vigentes": 0
+    },
+    {
+      "expediente": "19908147",
+      "estado": "vencido",
+      "fuente": "146421",
+      "pagina": 700,
+      "fila": 13980,
+      "cum_vigentes": 0
+    },
+    {
+      "expediente": "19936184",
+      "estado": "vencido",
+      "fuente": "146421",
+      "pagina": 786,
+      "fila": 15707,
+      "cum_vigentes": 0
+    },
+    {
+      "expediente": "19937870",
+      "estado": "vencido",
+      "fuente": "146421",
+      "pagina": 791,
+      "fila": 15810,
+      "cum_vigentes": 0
+    },
+    {
+      "expediente": "19955607",
+      "estado": "vencido",
+      "fuente": "146421",
+      "pagina": 854,
+      "fila": 17067,
+      "cum_vigentes": 0
+    },
+    {
+      "expediente": "19959403",
+      "estado": "vencido",
+      "fuente": "146421",
+      "pagina": 862,
+      "fila": 17221,
+      "cum_vigentes": 0
+    },
+    {
+      "expediente": "19962389",
+      "estado": "vencido",
+      "fuente": "146421",
+      "pagina": 871,
+      "fila": 17413,
+      "cum_vigentes": 0
+    },
+    {
+      "expediente": "19978688",
+      "estado": "vencido",
+      "fuente": "146421",
+      "pagina": 911,
+      "fila": 18209,
+      "cum_vigentes": 0
+    },
+    {
+      "expediente": "19978689",
+      "estado": "vencido",
+      "fuente": "146421",
+      "pagina": 911,
+      "fila": 18210,
+      "cum_vigentes": 0
+    },
+    {
+      "expediente": "19980454",
+      "estado": "vencido",
+      "fuente": "146421",
+      "pagina": 914,
+      "fila": 18273,
+      "cum_vigentes": 0
+    },
+    {
+      "expediente": "19987151",
+      "estado": "vencido",
+      "fuente": "146421",
+      "pagina": 924,
+      "fila": 18469,
+      "cum_vigentes": 0
+    },
+    {
+      "expediente": "19987153",
+      "estado": "vencido",
+      "fuente": "146421",
+      "pagina": 924,
+      "fila": 18470,
+      "cum_vigentes": 0
+    },
+    {
+      "expediente": "20029389",
+      "estado": "vencido",
+      "fuente": "146421",
+      "pagina": 1018,
+      "fila": 20353,
+      "cum_vigentes": 0
+    },
+    {
+      "expediente": "20042668",
+      "estado": "vencido",
+      "fuente": "146421",
+      "pagina": 1036,
+      "fila": 20710,
+      "cum_vigentes": 0
+    },
+    {
+      "expediente": "20048524",
+      "estado": "vencido",
+      "fuente": "146421",
+      "pagina": 1044,
+      "fila": 20875,
+      "cum_vigentes": 0
+    },
+    {
+      "expediente": "20048525",
+      "estado": "vencido",
+      "fuente": "146421",
+      "pagina": 1044,
+      "fila": 20876,
+      "cum_vigentes": 0
+    },
+    {
+      "expediente": "20048587",
+      "estado": "vencido",
+      "fuente": "146421",
+      "pagina": 1045,
+      "fila": 20879,
+      "cum_vigentes": 0
+    },
+    {
+      "expediente": "20048588",
+      "estado": "vencido",
+      "fuente": "146421",
+      "pagina": 1045,
+      "fila": 20880,
+      "cum_vigentes": 0
+    },
+    {
+      "expediente": "20063678",
+      "estado": "vencido",
+      "fuente": "146421",
+      "pagina": 1067,
+      "fila": 21326,
+      "cum_vigentes": 0
+    },
+    {
+      "expediente": "20065830",
+      "estado": "vencido",
+      "fuente": "146421",
+      "pagina": 1069,
+      "fila": 21362,
+      "cum_vigentes": 0
+    }
+  ],
+  "excluidos": [
+    {
+      "expediente": "20031119",
+      "filas": 2,
+      "cum": 1,
+      "motivo": "remifentanilo, no equivalencia"
+    },
+    {
+      "expediente": "20044646",
+      "filas": 18,
+      "cum": 6,
+      "motivo": "remifentanilo, no equivalencia"
+    },
+    {
+      "expediente": "20055250",
+      "filas": 13,
+      "cum": 13,
+      "motivo": "remifentanilo, no equivalencia"
+    },
+    {
+      "expediente": "20099948",
+      "filas": 6,
+      "cum": 3,
+      "motivo": "remifentanilo, no equivalencia"
+    },
+    {
+      "expediente": "20120218",
+      "filas": 6,
+      "cum": 3,
+      "motivo": "remifentanilo, no equivalencia"
+    },
+    {
+      "expediente": "20120223",
+      "filas": 6,
+      "cum": 3,
+      "motivo": "remifentanilo, no equivalencia"
+    },
+    {
+      "expediente": "20297341",
+      "filas": 4,
+      "cum": 2,
+      "motivo": "remifentanilo, no equivalencia"
+    },
+    {
+      "expediente": "209802",
+      "filas": 4,
+      "cum": 1,
+      "motivo": "remifentanilo, no equivalencia"
+    }
+  ],
+  "comparadores": {
+    "acta_base_ug_ml": 50,
+    "acta_envases_ml": [
+      2,
+      5,
+      10
+    ],
+    "acta_citrato_mg": [
+      0.157,
+      0.3925,
+      0.785
+    ],
+    "acta_base_mg": [
+      0.1,
+      0.25,
+      0.5
+    ],
+    "nsw_edad_1": [
+      16,
+      65
+    ],
+    "nsw_edad_2_min": 65,
+    "nsw_intervalo_min": 5,
+    "nsw_dosis_ug": [
+      50,
+      25
+    ],
+    "nsw_limite_ug": [
+      100,
+      50
+    ],
+    "aha_dosis_ug": [
+      25,
+      50
+    ],
+    "aha_limite_considerar_ug": 100,
+    "aha_intervalo_min": null,
+    "nsw_toracico_pas_min": 100,
+    "ips_confirmada": false
+  },
+  "fuentes": {
+    "CUM": {
+      "titulo": "Datos abiertos CUM vigentes, consulta 31/12/2026",
+      "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+      "criterio": "Búsqueda textual 397 filas, 18 expedientes; control ATC N01AH01/N02AB03/N01AH51/N02AB031 338 filas coincidentes con mono; N02AB03 IV 53 filas.",
+      "consulta": "2026-12-31"
+    },
+    "REG": {
+      "titulo": "INVIMA vigentes noviembre 2026, generado 03/12/2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146422",
+      "criterio": "10 expedientes; registro nominal no equivale a disponibilidad.",
+      "consulta": "2026-12-31"
+    },
+    "TEMP": {
+      "titulo": "INVIMA temporal no comercializado noviembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146420",
+      "criterio": "32177 y 19936181, sin CUM vigentes.",
+      "consulta": "2026-12-31"
+    },
+    "DEN": {
+      "titulo": "INVIMA negados noviembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146418",
+      "criterio": "6 expedientes históricos.",
+      "consulta": "2026-12-31"
+    },
+    "CAN": {
+      "titulo": "INVIMA cancelados noviembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146416",
+      "criterio": "20099950 cancelado.",
+      "consulta": "2026-12-31"
+    },
+    "OLD": {
+      "titulo": "INVIMA vencidos noviembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146421",
+      "criterio": "23 expedientes históricos; incluye otras formas.",
+      "consulta": "2026-12-31"
+    },
+    "NORM": {
+      "titulo": "INVIMA normas farmacológicas diciembre 2026, pp.337,439",
+      "url": "https://www.invima.gov.co/biblioteca/download/145976",
+      "criterio": "25,50 y 100 microgramos/mL en norma y otras vías; no prueban comercialización.",
+      "consulta": "2026-12-31"
+    },
+    "SUP": {
+      "titulo": "INVIMA disponibilidad noviembre 2026 p.26 y siguientes #192",
+      "url": "https://www.invima.gov.co/biblioteca/download/146334",
+      "criterio": "25/50 microgramos/mL en monitorización al 31/08; sobredemanda, no respuesta completa.",
+      "consulta": "2026-12-31"
+    },
+    "ACTA": {
+      "titulo": "INVIMA Acta 20/2019 §3.4.5 pp.357–365",
+      "url": "https://mesagil.invima.gov.co/biblioteca/download/123625#page=357",
+      "criterio": "Aclara Acta 34/2018 §3.1.13.6; composición, administración, seguridad, dosis anestésicas/posoperatorias. No pautas específicas de SCA/abdomen.",
+      "consulta": "2026-12-31"
+    },
+    "SEG": {
+      "titulo": "INVIMA presentación seguridad, error de contraindicación p.12",
+      "url": "https://www.invima.gov.co/biblioteca/download/91073#page=12",
+      "criterio": "Variabilidad documentada entre registros respecto de menores de dos años. No extender a pediatría.",
+      "consulta": "2026-12-31"
+    },
+    "AHA": {
+      "titulo": "ACC/AHA/ACEP/NAEMSP/SCAI 2025 SCA §4.2 tabla 6 p.e788",
+      "url": "https://www.ahajournals.org/doi/pdf/10.1161/CIR.0000000000001309?download=true#page=18",
+      "criterio": "Dolor resistente a antiisquémicos tolerados; no enmascarar isquemia, interacción P2Y12.",
+      "consulta": "2026-12-31"
+    },
+    "NSW": {
+      "titulo": "NSW ECAT A7.1 actualización junio 2024, analgesia",
+      "url": "https://aci.health.nsw.gov.au/ecat/adult/abdominal-pain",
+      "criterio": "Protocolo enfermería extranjero, solapamiento literal a 65 años.",
+      "consulta": "2026-12-31"
+    },
+    "NSW2": {
+      "titulo": "NSW ECAT A3.2 dolor torácico, tabla medicamentos",
+      "url": "https://aci.health.nsw.gov.au/ecat/adult/chest-pain",
+      "criterio": "Restricción PAS <100 mmHg propia del protocolo; no criterio suficiente.",
+      "consulta": "2026-12-31"
+    },
+    "PAC": {
+      "titulo": "PACIFY 2018 DOI 10.1055/s-0038-1666862, resumen",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29972861/",
+      "criterio": "212 aleatorizados, 70 PCI con ticagrelor; análisis según tratamiento, exposición 70% mayor sin fentanilo; no mortalidad.",
+      "consulta": "2026-12-31"
+    },
+    "PAC2": {
+      "titulo": "PACIFY análisis secundario 2019, PMID 31478892",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31478892/",
+      "criterio": "Relación dosis/tiempo con inhibición plaquetaria; sin desenlace clínico definitivo.",
+      "consulta": "2026-12-31"
+    },
+    "ONT": {
+      "titulo": "ON-TIME 3 2021, PMID 32730628, resumen",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32730628/",
+      "criterio": "195 STEMI, acetaminofén IV vs fentanilo IV, no reducción significativa de reactividad, mayor concentración de ticagrelor; alivio similar.",
+      "consulta": "2026-12-31"
+    },
+    "US": {
+      "titulo": "DailyMed fentanyl citrate injection, advertencias e interacciones",
+      "url": "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=58dcd3f7-e3d8-4929-a186-8f680a51ff11",
+      "criterio": "Contraste: depresión respiratoria, rigidez relacionada con dosis/velocidad y riesgo hipovolémico, no receta local.",
+      "consulta": "2026-12-31"
+    }
+  },
+  "referencias": {
+    "R1": {
+      "path": "docs/revision-clinica/dolor-abdominal-agudo-candidato-integrado-v1.md",
+      "sha": "4d797281b91e8ac913263473b356904ec959c76e"
+    },
+    "R2": {
+      "path": "docs/revision-clinica/dolor-toracico-sca-candidato-integrado-v1.md",
+      "sha": "b3e76ba9725bf6b815900d97f9a79051a4e00a86"
+    },
+    "R3": {
+      "path": "docs/revision-clinica/intoxicacion-opioides-candidato-integrado-v1.md",
+      "sha": "8143157e09a7e6baa108646e3e8552e60bbc325c"
+    },
+    "R4": {
+      "path": "docs/revision-clinica/naloxona-conciliacion-colombia-20261229.md",
+      "sha": "c54207a8a99d756c6975d48923ae68a2f14fa1bf"
+    },
+    "R5": {
+      "path": "docs/revision-clinica/morfina-iv-colombia-20261231.md",
+      "sha": "e4f29652012ea93b79b7adbfcef6102f9503b702"
+    }
+  },
+  "hallazgos": [
+    {
+      "id": "FEN01",
+      "criterio": "Unidad",
+      "hallazgo": "Error mil veces por confundir mg y microgramos; expresar cantidad equivalente de fentanilo base, no masa de citrato.",
+      "barrera": "No convertir masa de sal en dosis de base",
+      "fuentes": [
+        "ACTA",
+        "CUM"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "FEN02",
+      "criterio": "Presentaciones",
+      "hallazgo": "La unificación equivale a 50 microgramos/mL en 2, 5 y 10 mL. La norma contiene otras concentraciones; la disponibilidad no confirma presentación real.",
+      "barrera": "No asumir 50 microgramos/mL sin leer envase",
+      "fuentes": [
+        "ACTA",
+        "NORM",
+        "SUP"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "FEN03",
+      "criterio": "Identidad",
+      "hallazgo": "78 CUM tienen dos vías y por tanto múltiples filas; 7 solo IV. Conservar vías, no deduplicar perdiendo una.",
+      "barrera": "No contar filas ni roles como CUM",
+      "fuentes": [
+        "CUM",
+        "REG"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "FEN04",
+      "criterio": "Producto",
+      "hallazgo": "Ocho expedientes de remifentanilo excluidos; combinación histórica, parches, bucal y nasal fuera del lote.",
+      "barrera": "No sustituir por otro opioide ni por otra vía",
+      "fuentes": [
+        "CUM",
+        "OLD",
+        "TEMP",
+        "NORM"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "FEN05",
+      "criterio": "Disponibilidad",
+      "hallazgo": "Agregado en monitorización al 31/08/2026 y reportes de oferta institucional no equivalen a inventario local hoy.",
+      "barrera": "No inferir stock de CUM activo",
+      "fuentes": [
+        "SUP",
+        "REG"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "FEN06",
+      "criterio": "Indicación",
+      "hallazgo": "Dolor intenso; considerar analgesia temprana en paralelo al diagnóstico, conservando exclusiones por causa.",
+      "barrera": "No trasladar dosis de anestesia o posoperatorio",
+      "fuentes": [
+        "ACTA",
+        "NSW",
+        "R1"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "FEN07",
+      "criterio": "Abdomen",
+      "hallazgo": "ECAT 16–65: 50 microgramos IV; ≥65: 25 microgramos IV; repetición única a 5 min si se requiere, límite contextual 100/50. Exactamente 65 pertenece a ambas ramas.",
+      "barrera": "No resolver automáticamente el solapamiento de 65 años",
+      "fuentes": [
+        "NSW",
+        "R1"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "FEN08",
+      "criterio": "SCA",
+      "hallazgo": "AHA tabla 6: 25–50 microgramos IV; puede repetirse si hace falta, hasta 100 microgramos a considerar; no especifica intervalo fijo de fentanilo. Solo dolor refractario a antiisquémicos máximos tolerados.",
+      "barrera": "No importar intervalo de morfina ni retrasar reperfusión",
+      "fuentes": [
+        "AHA",
+        "NSW2",
+        "R2"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "FEN09",
+      "criterio": "Diferencial",
+      "hallazgo": "Contraindicación colombiana ante obstrucción gastrointestinal conocida o sospechada; no aplicar a cualquier dolor abdominal sin discriminar.",
+      "barrera": "No administrar automáticamente en sospecha de obstrucción",
+      "fuentes": [
+        "ACTA",
+        "NSW",
+        "R1"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "FEN10",
+      "criterio": "Rescate",
+      "hallazgo": "Depresión respiratoria y rigidez torácica; vigilancia de ventilación, conciencia, saturación, presión y pulso, capacidad de ventilación asistida y antagonista disponibles antes de iniciar.",
+      "barrera": "No habilitar sin vigilancia y rescate",
+      "fuentes": [
+        "ACTA",
+        "US",
+        "R3",
+        "R4"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "FEN11",
+      "criterio": "Hemodinámica",
+      "hallazgo": "Precaución en shock, hipotensión, hipovolemia, bradiarritmias; NSW torácico no administra si PAS <100. PAS ≥100 no basta para autorización.",
+      "barrera": "No usar hipotensión como motivo de sustitución automática",
+      "fuentes": [
+        "ACTA",
+        "NSW2",
+        "US"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "FEN12",
+      "criterio": "Velocidad",
+      "hallazgo": "El concepto incluye 1–2 min para anestesia regional; no demuestra velocidad de urgencias en cada presentación. Técnica lenta sin receta ni concentración final validada.",
+      "barrera": "No copiar velocidad o dilución de anestesia",
+      "fuentes": [
+        "ACTA",
+        "US"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "FEN13",
+      "criterio": "P2Y12",
+      "hallazgo": "PACIFY: exposición ticagrelor 70% mayor sin fentanilo (p=0,03), PRU 71 vs 113 (p=0,03); 70 de 212 recibieron PCI. ON-TIME 3 195, exposición mayor con acetaminofén, diferencia no significativa en reactividad. No prueba de mortalidad.",
+      "barrera": "No declarar fentanilo libre de interacción P2Y12",
+      "fuentes": [
+        "PAC",
+        "PAC2",
+        "ONT",
+        "AHA"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "FEN14",
+      "criterio": "Interacciones",
+      "hallazgo": "Benzodiacepinas/alcohol y otros depresores, inhibidores CYP3A4, serotoninérgicos y riesgo de síndrome serotoninérgico. No combinar opioides por defecto.",
+      "barrera": "No redosificar ni combinar sin reevaluación",
+      "fuentes": [
+        "ACTA",
+        "US",
+        "R5"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "FEN15",
+      "criterio": "Poblaciones",
+      "hallazgo": "Ajustar individualmente en mayores, debilitados, insuficiencia renal/hepática; riesgo de acumulación. Embarazo solo clara necesidad, riesgo neonatal; lactancia requiere valoración específica. No extrapolar a pediatría.",
+      "barrera": "No fijar ajuste universal renal, hepático o pediátrico",
+      "fuentes": [
+        "ACTA",
+        "SEG"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "FEN16",
+      "criterio": "Documentación",
+      "hallazgo": "Acta unificada no equivale a inserto final de cada titular, y hay divergencias de seguridad históricas. Verificar presentación, preparación, protocolo y capacidad IPS; requiere validación antes de activar.",
+      "barrera": "No habilitar pauta por existencia de registro",
+      "fuentes": [
+        "REG",
+        "ACTA",
+        "SEG"
+      ],
+      "estado": "pendiente de validación"
+    }
+  ],
+  "barreras": {
+    "FEN01": false,
+    "FEN02": false,
+    "FEN03": false,
+    "FEN04": false,
+    "FEN05": false,
+    "FEN06": false,
+    "FEN07": false,
+    "FEN08": false,
+    "FEN09": false,
+    "FEN10": false,
+    "FEN11": false,
+    "FEN12": false,
+    "FEN13": false,
+    "FEN14": false,
+    "FEN15": false,
+    "FEN16": false
+  }
+}
