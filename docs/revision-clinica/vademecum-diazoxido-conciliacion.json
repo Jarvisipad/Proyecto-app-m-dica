@@ -1,0 +1,506 @@
+{
+  "solo_documental": true,
+  "aprobado": false,
+  "ipp_colombiano_verificado": false,
+  "stock_ips": false,
+  "dosis_activada": false,
+  "dilucion_operativa": null,
+  "velocidad_operativa": null,
+  "fuente_cum": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+  "fecha_colombia": "2026-12-31",
+  "padre": "206b1d45bda5eb7dab0ac2b0c09e31265066f421",
+  "atc": [
+    "C02DA01",
+    "V03AH01"
+  ],
+  "registro_iv_vigente_verificado": false,
+  "registro_oral_vigente_verificado": true,
+  "consulta": {
+    "filas": 11,
+    "cum_unicos": 6,
+    "expedientes_cum": 2,
+    "activos_nominales": 3,
+    "muestras_activas": 0,
+    "nuevos": 6,
+    "control_atc": "C02CA01",
+    "control_filas": 22,
+    "filas_directas": 11,
+    "iv": 0,
+    "oral": 6
+  },
+  "consulta_where": "atc in ('C02DA01','V03AH01') or upper(principioactivo) like '%DIAZOX%' or upper(principioactivo) like '%DIAZÓX%' or upper(principioactivo) like '%HYPERSTAT%' or upper(principioactivo) like '%PROGLYCEM%' or upper(principioactivo) like '%PROGLICEM%' or upper(producto) like '%DIAZOX%' or upper(producto) like '%DIAZÓX%' or upper(producto) like '%HYPERSTAT%' or upper(producto) like '%PROGLYCEM%' or upper(producto) like '%PROGLICEM%'",
+  "grupos": [
+    {
+      "expediente": "20126583",
+      "producto": "DIAZOXIUS® 50 MG/ML SUSPENSION ORAL",
+      "registro": "INVIMA 2019M-0019093",
+      "pagina": 296,
+      "titular": "VESALIUS PHARMA S.A.S.",
+      "cantidad": "50",
+      "unidad": "mg",
+      "unidad_ref": "ML DE SUSPENSION ORAL",
+      "mg_ml": 50,
+      "via": "ORAL",
+      "cum": [
+        {
+          "cum": "20126583-1",
+          "activo_nominal": false,
+          "muestra": false,
+          "ium": null,
+          "descripcion": "CAJA CON FRASCO DESIN DATO30 ML",
+          "filas": 2,
+          "habilitado": false
+        },
+        {
+          "cum": "20126583-2",
+          "activo_nominal": false,
+          "muestra": false,
+          "ium": "1D1000331001100",
+          "descripcion": "1D1000331001100 CAJA CON FRASCO DE VIDRIO TIPO III TRANSPARENTE PORSIN DATO30 ML CON GOTERO DE POLIESTIRENO POR 1 ML",
+          "filas": 2,
+          "habilitado": false
+        },
+        {
+          "cum": "20126583-3",
+          "activo_nominal": false,
+          "muestra": false,
+          "ium": "1D1000331001101",
+          "descripcion": "1D1000331001101 CAJA CON FRASCO DE VIDRIO TIPO III TRANSPARENTE POR 30 ML CON GOTERO DE POLIESTIRENO POR 1 ML",
+          "filas": 2,
+          "habilitado": false
+        },
+        {
+          "cum": "20126583-4",
+          "activo_nominal": true,
+          "muestra": false,
+          "ium": "1D1000331001101",
+          "descripcion": "1D1000331001101.CAJA CON FRASCO DE VIDRIO TIPO III TRANSPARENTE POR 30 ML CON GOTERO DE POLIESTIRENO POR 1 ML",
+          "filas": 2,
+          "habilitado": false
+        },
+        {
+          "cum": "20126583-5",
+          "activo_nominal": true,
+          "muestra": false,
+          "ium": "1D1000331001102",
+          "descripcion": "1D1000331001102:DIAZOXIDO 50.0000 MG SUSPENSION ORAL (DIAZOXIUS) FRASCO 30.0000ML / CAJA X 1 (1 GOTERO DE VIDRIO X 1 ML). CAJA CON FRASCO DE VIDRIO TIPO III TRANSPARENTE POR 30 ML CON GOTERO DE VIDRIO POR 1ML CON PERA DE CAUCHO",
+          "filas": 2,
+          "habilitado": false
+        }
+      ],
+      "habilitado": false
+    },
+    {
+      "expediente": "20177313",
+      "producto": "AZOXID® 50 MG/ML SUSPENSION ORAL",
+      "registro": "INVIMA 2021M-0020206",
+      "pagina": 348,
+      "titular": "HB HUMAN BIOSCIENCE S.A.S.",
+      "cantidad": "5",
+      "unidad": "g",
+      "unidad_ref": "100 ML DE SUSPENSIÓN ORAL",
+      "mg_ml": 50,
+      "via": "ORAL",
+      "cum": [
+        {
+          "cum": "20177313-1",
+          "activo_nominal": true,
+          "muestra": false,
+          "ium": "1D1000331003100",
+          "descripcion": "1D1000331003100: CAJA POR 1 FRASCO DE VIDRIO INCOLORO TIPO III POR 30 ML TAPA TAS CFC 18 MM ANILLO DE SEGURIDAD. SE INCLUYE JERINGA CALIBRADA DE 1 ML",
+          "filas": 1,
+          "habilitado": false
+        }
+      ],
+      "habilitado": false
+    }
+  ],
+  "temp_no_comercial": {
+    "expediente": "20167597",
+    "producto": "UPGLYCEM 50 mg/mL suspensión oral",
+    "registro": "INVIMA 2020M-0019636",
+    "pagina": 61,
+    "cum": 0,
+    "habilitado": false
+  },
+  "rutas_contraste": [
+    [
+      "Urgencias",
+      "Cardiovascular",
+      "Emergencia hipertensiva"
+    ],
+    [
+      "Urgencias",
+      "Endocrino y metabólico",
+      "Hipoglucemia"
+    ]
+  ],
+  "rutas_barrera": [
+    [
+      "Urgencias",
+      "Ginecoobstetricia",
+      "Trastornos hipertensivos del embarazo"
+    ],
+    [
+      "Consulta externa",
+      "Enfermedades crónicas",
+      "Hipertensión arterial"
+    ],
+    [
+      "Urgencias",
+      "Cardiovascular",
+      "Insuficiencia cardíaca aguda"
+    ],
+    [
+      "Urgencias",
+      "Endocrino y metabólico",
+      "Cetoacidosis diabética"
+    ],
+    [
+      "Urgencias",
+      "Endocrino y metabólico",
+      "Estado hiperglucémico hiperosmolar"
+    ]
+  ],
+  "fuentes": {
+    "atc_iv": "https://atcddd.fhi.no/atc_ddd_index/?code=C02DA01",
+    "atc_oral": "https://atcddd.fhi.no/atc_ddd_index/?code=V03AH01",
+    "vigentes": "https://www.invima.gov.co/biblioteca/download/146422#page=296",
+    "temp": "https://www.invima.gov.co/biblioteca/download/146420#page=61",
+    "norma": "https://www.invima.gov.co/biblioteca/download/145976#page=107",
+    "mvnd": "https://www.invima.gov.co/biblioteca/download/146189#page=24",
+    "suministro": "https://www.invima.gov.co/biblioteca/download/146334",
+    "acta": "https://www.invima.gov.co/biblioteca/download/124151#page=47",
+    "fda": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name%3A%22DIAZOXIDE%22&limit=100",
+    "fda_2026": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/017453s025lbl.pdf",
+    "fda_2026_carta": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/017453Orig1s025ltr.pdf",
+    "fda_2024": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/017453s024lbl.pdf",
+    "vykat": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/216665s000lbl.pdf",
+    "hi": "https://doi.org/10.1159/000531766",
+    "uk": "https://doi.org/10.3389/fendo.2023.1231043",
+    "who": "https://iris.who.int/bitstream/handle/10665/382243/B09474-eng.pdf?sequence=1#page=52",
+    "aha": "https://doi.org/10.1161/CIR.0000000000001356",
+    "esc": "https://doi.org/10.1093/eurheartj/ehae178",
+    "esc_obst": "https://doi.org/10.1093/eurheartj/ehaf193",
+    "pivot": "https://pubmed.ncbi.nlm.nih.gov/17627681/",
+    "danish": "https://pubmed.ncbi.nlm.nih.gov/3532693/",
+    "col_obst": "https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/DE/DIJ/resolucion-3280-de-2018.pdf"
+  },
+  "contraste": {
+    "norma": {
+      "iv_p107_mg": 300,
+      "iv_ml": 20,
+      "iv_mg_ml": 15,
+      "oral_p166_mg_ml": 50,
+      "capsulas_p166_mg": [
+        25,
+        100
+      ],
+      "capsulas_retiradas_p416_mg": [
+        100,
+        25
+      ],
+      "mvnd_oral_excluido": true,
+      "acta_mvnd": "26/2019",
+      "suministro_coincidencias": 0
+    },
+    "acta": {
+      "acta": "07/2017 §3.1.3.2",
+      "exp": "20126583",
+      "pp": [
+        47,
+        52
+      ],
+      "adultos_ninos_mg_kg_d": [
+        3,
+        8
+      ],
+      "inicio_adultos_ninos_mg_kg_d": 3,
+      "infantes_neonatos_mg_kg_d": [
+        8,
+        15
+      ],
+      "inicio_infantes_neonatos_mg_kg_d": 10,
+      "tomas": [
+        2,
+        3
+      ],
+      "via": "ORAL",
+      "ind_hyperinsulinismo_confirmado": true,
+      "hipoglucemia_funcional_contra": true,
+      "contra_tiazidas": true
+    },
+    "fda": {
+      "products": [
+        {
+          "app": "ANDA071519",
+          "marca": "DIAZOXIDE",
+          "forma": "INJECTABLE",
+          "via": "INJECTION",
+          "estado": "Discontinued",
+          "fuerza": "15MG/ML"
+        },
+        {
+          "app": "ANDA071908",
+          "marca": "DIAZOXIDE",
+          "forma": "INJECTABLE",
+          "via": "INJECTION",
+          "estado": "Discontinued",
+          "fuerza": "15MG/ML"
+        },
+        {
+          "app": "NDA017453",
+          "marca": "PROGLYCEM",
+          "forma": "SUSPENSION",
+          "via": "ORAL",
+          "estado": "Prescription",
+          "fuerza": "50MG/ML"
+        },
+        {
+          "app": "NDA016996",
+          "marca": "HYPERSTAT",
+          "forma": "INJECTABLE",
+          "via": "INJECTION",
+          "estado": "Discontinued",
+          "fuerza": "15MG/ML"
+        },
+        {
+          "app": "NDA017425",
+          "marca": "PROGLYCEM",
+          "forma": "CAPSULE",
+          "via": "ORAL",
+          "estado": "Discontinued",
+          "fuerza": "50MG"
+        },
+        {
+          "app": "NDA017425",
+          "marca": "PROGLYCEM",
+          "forma": "CAPSULE",
+          "via": "ORAL",
+          "estado": "Discontinued",
+          "fuerza": "100MG"
+        },
+        {
+          "app": "ANDA210799",
+          "marca": "DIAZOXIDE",
+          "forma": "SUSPENSION",
+          "via": "ORAL",
+          "estado": "Prescription",
+          "fuerza": "50MG/ML"
+        },
+        {
+          "app": "NDA216665",
+          "marca": "VYKAT XR",
+          "forma": "TABLET, EXTENDED RELEASE",
+          "via": "ORAL",
+          "estado": "Prescription",
+          "fuerza": "75MG"
+        },
+        {
+          "app": "NDA216665",
+          "marca": "VYKAT XR",
+          "forma": "TABLET, EXTENDED RELEASE",
+          "via": "ORAL",
+          "estado": "Prescription",
+          "fuerza": "150MG"
+        },
+        {
+          "app": "NDA216665",
+          "marca": "VYKAT XR",
+          "forma": "TABLET, EXTENDED RELEASE",
+          "via": "ORAL",
+          "estado": "Prescription",
+          "fuerza": "25MG"
+        },
+        {
+          "app": "ANDA211050",
+          "marca": "DIAZOXIDE",
+          "forma": "SUSPENSION",
+          "via": "ORAL",
+          "estado": "Prescription",
+          "fuerza": "50MG/ML"
+        }
+      ],
+      "iv_discontinuados": 3,
+      "causa_retiro_iv_verificada": false,
+      "s025_aprobado": "2026-10-06",
+      "s025_label_fecha_api": "2026-10-13",
+      "s025_ref": "5881181",
+      "nec_advertencia": true,
+      "nec_suspend_si_sospecha": true,
+      "hp_suspend_si_sospecha": true,
+      "pericardico_reporte": true,
+      "oral_mg_ml": 50,
+      "alcohol_pct": 7.25,
+      "adultos_ninos_inicio": 3,
+      "adultos_ninos_max_usual": 8,
+      "infantes_inicio": 8,
+      "infantes_max": 15,
+      "sin_efecto_semanas": [
+        2,
+        3
+      ],
+      "semivida_sobredosis_h": 30,
+      "vigilancia_sobredosis_d": 7,
+      "ajuste_renal_numerico": false,
+      "via_iv_mencion_parto_no_autoriza": true
+    },
+    "hi": {
+      "recomendacion": "2.4 1⊕⊕⊕○",
+      "version": "2024 publicado",
+      "ninos_mg_kg_d": [
+        5,
+        15
+      ],
+      "adultos_mg_kg_d": [
+        3,
+        8
+      ],
+      "tomas": [
+        2,
+        3
+      ],
+      "meta_glucosa_mg_dl": [
+        70,
+        100
+      ],
+      "falla_dias": 5,
+      "falla_dosis_mg_kg_d": 15,
+      "bohb_mmol_l_mayor": 1.8,
+      "glucosa_prueba_mg_dl": [
+        50,
+        60
+      ],
+      "eco_semana": 1,
+      "hemograma_urato_meses": 6,
+      "clorotiazida_mg_kg_d": 10,
+      "hctz_mg_kg_d": [
+        1,
+        2
+      ],
+      "somatostatina_rec": "2.5 2⊕⊕○○",
+      "hp_cohorte_pct": 2.4
+    },
+    "uk": {
+      "inicio_mg_kg_d": [
+        2,
+        5
+      ],
+      "tabla_max_mg_kg_d": 20,
+      "eco_basal": true,
+      "eco_repetir_d": [
+        10,
+        14
+      ],
+      "suspender_hp": true,
+      "clorotiazida_mg_kg_d": 7,
+      "restriccion_no_automatica": true
+    },
+    "vykat": {
+      "aprobacion": "2025-03-26",
+      "edad_min": 4,
+      "indicacion": "hiperfagia Prader-Willi",
+      "sal_mg": [
+        25,
+        75,
+        150
+      ],
+      "base_mg": [
+        17.2,
+        51.6,
+        103.2
+      ],
+      "sustituir_suspension": false,
+      "hi_indicacion": false
+    },
+    "hta": {
+      "aha_tabla26_no_listado": true,
+      "esc_s13_no_listado": true,
+      "piv_n": 124,
+      "piv_hidralazina_min": 34,
+      "piv_diazoxido_min": 19,
+      "piv_persistencia_pct": [
+        38,
+        16
+      ],
+      "piv_no_prueba_seguridad_universal": true,
+      "danish_n": 64,
+      "sin_pauta_iv_vigente": true
+    }
+  },
+  "hallazgos": [
+    "DIA01",
+    "DIA02",
+    "DIA03",
+    "DIA04",
+    "DIA05",
+    "DIA06",
+    "DIA07",
+    "DIA08",
+    "DIA09",
+    "DIA10",
+    "DIA11",
+    "DIA12",
+    "DIA13",
+    "DIA14",
+    "DIA15",
+    "DIA16",
+    "DIA17",
+    "DIA18",
+    "DIA19",
+    "DIA20"
+  ],
+  "guardas": {
+    "DIA01": "No unir formas por ingrediente",
+    "DIA02": "No indicar IV por norma o dato oral",
+    "DIA03": "No reactivar consecutivo por IUM",
+    "DIA04": "No leer 5 mg/mL ni 5 g/mL",
+    "DIA05": "No inferir disponibilidad IPS",
+    "DIA06": "No convertir norma en registro ni retirada total",
+    "DIA07": "No interpretar exclusión como prohibición",
+    "DIA08": "No afirmar retiro por seguridad ni pauta vigente",
+    "DIA09": "No copiar ensayo ni recomendar rescate IV",
+    "DIA10": "No usar como rescate ni retrasar glucosa",
+    "DIA11": "No mezclar inicios, edades ni escalas",
+    "DIA12": "No prolongar prueba neonatal ineficaz por etiqueta",
+    "DIA13": "No reemplazar eco por ausencia de síntomas",
+    "DIA14": "No continuar ante sospecha de enterocolitis",
+    "DIA15": "No añadir diurético ni restringir fluidos automáticamente",
+    "DIA16": "No convertir dosis diaria en dosis por toma",
+    "DIA17": "No alta al normalizar primera glucemia",
+    "DIA18": "No extrapolar ajustes ni ignorar monitorización",
+    "DIA19": "No sustituir suspensión ni usar XR en HI",
+    "DIA20": "No usar octreótido de hemorragia digestiva como pauta neonatal"
+  },
+  "barreras": {
+    "unir_atc": false,
+    "usar_oral_iv": false,
+    "usar_ddd_como_dosis": false,
+    "reactivar_por_ium": false,
+    "leer_azoxid_5mg_ml": false,
+    "usar_temp_stock": false,
+    "usar_norma_como_registro": false,
+    "interpretar_mvnd_prohibicion": false,
+    "afirmar_retiro_iv_seguridad": false,
+    "copiar_pivot": false,
+    "usar_iv_por_cifra": false,
+    "usar_rescate_oral": false,
+    "retrasar_glucosa": false,
+    "fusionar_dosis_edades": false,
+    "usar_dosis_dia_por_toma": false,
+    "prolongar_falla_neonatal": false,
+    "ignorar_eco": false,
+    "continuar_hp": false,
+    "continuar_nec": false,
+    "agregar_diuretico_auto": false,
+    "restringir_liquidos_auto": false,
+    "asumir_excipientes": false,
+    "alta_glucemia_unica": false,
+    "extrapolar_renal": false,
+    "usar_embarazo_auto": false,
+    "usar_xr_hi": false,
+    "sustituir_xr": false,
+    "usar_octreotido_sda": false,
+    "retrasar_remision": false
+  }
+}

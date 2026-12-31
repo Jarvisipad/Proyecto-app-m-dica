@@ -1,0 +1,39 @@
+const a=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');
+const dir=path.join(__dirname,'../docs/revision-clinica'),doc=fs.readFileSync(path.join(dir,'diazoxido-iv-oral-colombia-20261231.md'),'utf8'),m=JSON.parse(fs.readFileSync(path.join(dir,'vademecum-diazoxido-conciliacion.json'),'utf8'));
+const script=fs.readFileSync(path.join(__dirname,'inventory-final.cjs'),'utf8'),prefix=script.slice(0,script.indexOf("const rows=run('integralRows'),status=")),rows=JSON.parse(JSON.stringify(new Function('require','__dirname',prefix+"\nreturn run('integralRows');")(require,__dirname)));
+a.equal(rows.length,94);const ids=Array.from({length:20},(_,i)=>'DIA'+String(i+1).padStart(2,'0')),near=(x,y)=>a.ok(Math.abs(x-y)<1e-7);
+function contract(x,d){
+ a.equal(x.solo_documental,true);a.equal(x.registro_oral_vigente_verificado,true);
+ for(const k of ['aprobado','ipp_colombiano_verificado','stock_ips','dosis_activada','registro_iv_vigente_verificado'])a.equal(x[k],false,k);
+ for(const k of ['dilucion_operativa','velocidad_operativa'])a.equal(x[k],null,k);
+ a.deepEqual(x.atc,['C02DA01','V03AH01']);a.deepEqual(x.consulta,{filas:11,cum_unicos:6,expedientes_cum:2,activos_nominales:3,muestras_activas:0,nuevos:6,control_atc:'C02CA01',control_filas:22,filas_directas:11,iv:0,oral:6});
+ a.deepEqual(x.grupos.map(g=>[g.expediente,g.registro,g.pagina,g.cantidad,g.unidad,g.mg_ml,g.via,g.habilitado]),[['20126583','INVIMA 2019M-0019093',296,'50','mg',50,'ORAL',false],['20177313','INVIMA 2021M-0020206',348,'5','g',50,'ORAL',false]]);
+ a.deepEqual(x.grupos.flatMap(g=>g.cum.map(c=>[c.cum,c.activo_nominal,c.muestra,c.habilitado,c.filas])),[['20126583-1',false,false,false,2],['20126583-2',false,false,false,2],['20126583-3',false,false,false,2],['20126583-4',true,false,false,2],['20126583-5',true,false,false,2],['20177313-1',true,false,false,1]]);
+ a.equal(x.grupos[0].cum[2].ium,'1D1000331001101');a.equal(x.grupos[0].cum[3].ium,'1D1000331001101');a.equal(x.grupos[1].unidad_ref,'100 ML DE SUSPENSIÓN ORAL');
+ a.deepEqual(x.temp_no_comercial,{expediente:'20167597',producto:'UPGLYCEM 50 mg/mL suspensión oral',registro:'INVIMA 2020M-0019636',pagina:61,cum:0,habilitado:false});
+ a.deepEqual(x.rutas_contraste,[['Urgencias','Cardiovascular','Emergencia hipertensiva'],['Urgencias','Endocrino y metabólico','Hipoglucemia']]);
+ a.deepEqual(x.rutas_barrera,[['Urgencias','Ginecoobstetricia','Trastornos hipertensivos del embarazo'],['Consulta externa','Enfermedades crónicas','Hipertensión arterial'],['Urgencias','Cardiovascular','Insuficiencia cardíaca aguda'],['Urgencias','Endocrino y metabólico','Cetoacidosis diabética'],['Urgencias','Endocrino y metabólico','Estado hiperglucémico hiperosmolar']]);
+ for(const [ar,g,n] of [...x.rutas_contraste,...x.rutas_barrera])a.equal(rows.filter(r=>r.area===ar&&r.group===g&&r.name===n).length,1,n);
+ const c=x.contraste;
+ a.deepEqual(c.norma,{iv_p107_mg:300,iv_ml:20,iv_mg_ml:15,oral_p166_mg_ml:50,capsulas_p166_mg:[25,100],capsulas_retiradas_p416_mg:[100,25],mvnd_oral_excluido:true,acta_mvnd:'26/2019',suministro_coincidencias:0});
+ a.deepEqual(c.acta,{acta:'07/2017 §3.1.3.2',exp:'20126583',pp:[47,52],adultos_ninos_mg_kg_d:[3,8],inicio_adultos_ninos_mg_kg_d:3,infantes_neonatos_mg_kg_d:[8,15],inicio_infantes_neonatos_mg_kg_d:10,tomas:[2,3],via:'ORAL',ind_hyperinsulinismo_confirmado:true,hipoglucemia_funcional_contra:true,contra_tiazidas:true});
+ let {products,...fda}=c.fda;
+ a.equal(products.length,11);a.equal(new Set(products.map(p=>p.app)).size,8);
+ a.deepEqual(products.filter(p=>p.via==='INJECTION').map(p=>[p.app,p.estado,p.fuerza]).sort(),[['ANDA071519','Discontinued','15MG/ML'],['ANDA071908','Discontinued','15MG/ML'],['NDA016996','Discontinued','15MG/ML']]);
+ a.equal(products.filter(p=>p.forma==='SUSPENSION'&&p.estado==='Prescription'&&p.fuerza==='50MG/ML').length,3);
+ a.deepEqual(fda,{iv_discontinuados:3,causa_retiro_iv_verificada:false,s025_aprobado:'2026-10-06',s025_label_fecha_api:'2026-10-13',s025_ref:'5881181',nec_advertencia:true,nec_suspend_si_sospecha:true,hp_suspend_si_sospecha:true,pericardico_reporte:true,oral_mg_ml:50,alcohol_pct:7.25,adultos_ninos_inicio:3,adultos_ninos_max_usual:8,infantes_inicio:8,infantes_max:15,sin_efecto_semanas:[2,3],semivida_sobredosis_h:30,vigilancia_sobredosis_d:7,ajuste_renal_numerico:false,via_iv_mencion_parto_no_autoriza:true});
+ a.deepEqual(c.hi,{recomendacion:'2.4 1⊕⊕⊕○',version:'2024 publicado',ninos_mg_kg_d:[5,15],adultos_mg_kg_d:[3,8],tomas:[2,3],meta_glucosa_mg_dl:[70,100],falla_dias:5,falla_dosis_mg_kg_d:15,bohb_mmol_l_mayor:1.8,glucosa_prueba_mg_dl:[50,60],eco_semana:1,hemograma_urato_meses:6,clorotiazida_mg_kg_d:10,hctz_mg_kg_d:[1,2],somatostatina_rec:'2.5 2⊕⊕○○',hp_cohorte_pct:2.4});
+ a.deepEqual(c.uk,{inicio_mg_kg_d:[2,5],tabla_max_mg_kg_d:20,eco_basal:true,eco_repetir_d:[10,14],suspender_hp:true,clorotiazida_mg_kg_d:7,restriccion_no_automatica:true});
+ a.deepEqual(c.vykat,{aprobacion:'2025-03-26',edad_min:4,indicacion:'hiperfagia Prader-Willi',sal_mg:[25,75,150],base_mg:[17.2,51.6,103.2],sustituir_suspension:false,hi_indicacion:false});
+ a.deepEqual(c.hta,{aha_tabla26_no_listado:true,esc_s13_no_listado:true,piv_n:124,piv_hidralazina_min:34,piv_diazoxido_min:19,piv_persistencia_pct:[38,16],piv_no_prueba_seguridad_universal:true,danish_n:64,sin_pauta_iv_vigente:true});
+ a.equal(Object.keys(x.barreras).length,29);for(const [k,v] of Object.entries(x.barreras))a.equal(v,false,k);a.deepEqual(x.hallazgos,ids);
+ for(const i of ids){a.equal(x.guardas[i],m.guardas[i]);a.ok(d.split('\n').find(l=>l.startsWith('| '+i+' |'))?.includes(m.guardas[i]),i)}
+ for(const t of ['NO ejecutable','Pendiente de validación clínica por Emiro','cero IV','1D1000331001101','5000/100=50mg/mL','no demorar glucosa','10mg=0,2mL','8mg=0,16mL','06/10/2026','enterocolitis necrosante','suspender en caso de sospecha','no alta por primera glucemia normal','no indicado ni recomendado para HI','no sustituir suspensión'])a.ok(d.toLowerCase().includes(t.toLowerCase()),t);
+}
+contract(m,doc);
+const muts=[x=>x.aprobado=true,x=>x.stock_ips=true,x=>x.ipp_colombiano_verificado=true,x=>x.dosis_activada=true,x=>x.registro_iv_vigente_verificado=true,x=>x.registro_oral_vigente_verificado=false,x=>x.dilucion_operativa=15,x=>x.velocidad_operativa=10,x=>x.consulta.iv=1,x=>x.consulta.cum_unicos=11,x=>x.grupos[0].cum[2].activo_nominal=true,x=>x.grupos[1].mg_ml=5,x=>x.temp_no_comercial.habilitado=true,x=>x.contraste.norma.mvnd_oral_excluido=false,x=>x.contraste.acta.inicio_infantes_neonatos_mg_kg_d=8,x=>x.contraste.acta.via='IV',x=>x.contraste.fda.causa_retiro_iv_verificada=true,x=>x.contraste.fda.nec_advertencia=false,x=>x.contraste.fda.nec_suspend_si_sospecha=false,x=>x.contraste.fda.hp_suspend_si_sospecha=false,x=>x.contraste.fda.infantes_inicio=10,x=>x.contraste.fda.vigilancia_sobredosis_d=1,x=>x.contraste.hi.falla_dias=21,x=>x.contraste.hi.ninos_mg_kg_d=[5,20],x=>x.contraste.uk.eco_basal=false,x=>x.contraste.vykat.hi_indicacion=true,x=>x.contraste.hta.sin_pauta_iv_vigente=false];
+for(const k of Object.keys(m.barreras))muts.push(x=>x.barreras[k]=true);
+for(const f of muts){const x=structuredClone(m);f(x);a.throws(()=>contract(x,doc),a.AssertionError)}
+for(const i of ids){const l=doc.split('\n').find(l=>l.startsWith('| '+i+' |'));a.throws(()=>contract(m,doc.replace(l,l.replace(m.guardas[i],'[eliminada]'))),a.AssertionError)}
+a.equal(300/20,15);a.equal(5*1000/100,50);a.equal(50*30,1500);a.equal(3*10,30);a.equal(30/3,10);a.equal(10/50,.2);a.equal(3*8,24);a.equal(24/3,8);a.equal(8/50,.16);a.equal(24/8,3);a.equal(24/12,2);a.equal(15*3,45);a.equal(45/3/50,.3);a.equal(7*24,168);a.equal(30*5,150);a.equal(34-19,15);a.equal(38-16,22);near(17.2*3,51.6);near(17.2*6,103.2);a.equal(11-6,5);
+console.log('PASS diazóxido: 0 IV, 2 expedientes orales, 6 CUM, 20 hallazgos, '+(muts.length+ids.length)+' mutaciones rechazadas, 20 contrastes aritméticos; no validación clínica.');
