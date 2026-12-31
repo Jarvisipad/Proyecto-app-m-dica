@@ -1,0 +1,463 @@
+{
+  "solo_documental": true,
+  "aprobado": false,
+  "ipp_colombiano_verificado": false,
+  "stock_ips": false,
+  "dosis_activada": false,
+  "dilucion_operativa": null,
+  "velocidad_operativa": null,
+  "fuente_cum": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+  "fecha_colombia": "2026-12-31",
+  "padre": "5251cc6c2d24e20299696b46034306a3f1cc7b37",
+  "atc": [
+    "C04AB01",
+    "V03AB36",
+    "S01EX08"
+  ],
+  "atc_historicos": [
+    "G04BE05",
+    "V04CX93"
+  ],
+  "registro_vigente_verificado": false,
+  "consulta_where": "atc in ('C04AB01','V03AB36','V04CX93','G04BE05','S01EX08') or upper(principioactivo) like '%FENTOLAM%' or upper(producto) like '%FENTOLAM%' or upper(principioactivo) like '%PHENTOLAM%' or upper(producto) like '%PHENTOLAM%' or upper(principioactivo) like '%REGITIN%' or upper(producto) like '%REGITIN%' or upper(principioactivo) like '%ORAVERS%' or upper(producto) like '%ORAVERS%' or upper(principioactivo) like '%VASOMAX%' or upper(producto) like '%VASOMAX%' or upper(principioactivo) like '%RYZUMVI%' or upper(producto) like '%RYZUMVI%' or upper(principioactivo) like '%NYXOL%' or upper(producto) like '%NYXOL%'",
+  "consulta": {
+    "filas": 0,
+    "expedientes": 0,
+    "cum_unicos": 0,
+    "activos_nominales": 0,
+    "nuevos": 0,
+    "control_atc": "C01CA03",
+    "control_filas": 20,
+    "consulta_directa": 3,
+    "filas_directas": 0
+  },
+  "grupos": [],
+  "base_noradrenalina": "ff8dbd12f2484f67fd412f10d6df86287de14428",
+  "historicos": [
+    {
+      "expediente": "19900459",
+      "producto": "VASOMAX TABLETAS",
+      "registro": "INVIMA M-012789",
+      "pagina": 658,
+      "vence": "2009-05-07",
+      "estado": "vencido",
+      "cum": 0,
+      "habilitado": false
+    },
+    {
+      "expediente": "19901198",
+      "producto": "REGITIN COMPRIMIDOS 40 MG",
+      "registro": "INVIMA M-013308",
+      "pagina": 662,
+      "vence": "2009-07-10",
+      "estado": "vencido",
+      "cum": 0,
+      "habilitado": false
+    },
+    {
+      "expediente": "19908285",
+      "producto": "FENTOLAMINA MESILATO 40 MG TABLETAS",
+      "registro": "INVIMA M-14910",
+      "pagina": 702,
+      "vence": "2011-01-24",
+      "estado": "vencido",
+      "cum": 0,
+      "habilitado": false
+    }
+  ],
+  "rutas_contraste": [
+    [
+      "Urgencias",
+      "Cardiovascular",
+      "Emergencia hipertensiva"
+    ],
+    [
+      "Urgencias",
+      "Intoxicaciones y exposiciones",
+      "Intoxicación aguda"
+    ],
+    [
+      "Urgencias",
+      "Infecciones",
+      "Sepsis"
+    ],
+    [
+      "Urgencias",
+      "Protocolos adicionales",
+      "Sepsis y choque"
+    ],
+    [
+      "Urgencias",
+      "Cardiovascular",
+      "Choque cardiogénico"
+    ]
+  ],
+  "rutas_barrera": [
+    [
+      "Consulta externa",
+      "Enfermedades crónicas",
+      "Hipertensión arterial"
+    ],
+    [
+      "Urgencias",
+      "Cardiovascular",
+      "Síndrome coronario agudo"
+    ],
+    [
+      "Urgencias",
+      "Cardiovascular",
+      "Insuficiencia cardíaca aguda"
+    ],
+    [
+      "Urgencias",
+      "Neurológico",
+      "Déficit neurológico agudo"
+    ],
+    [
+      "Urgencias",
+      "Ginecoobstetricia",
+      "Trastornos hipertensivos del embarazo"
+    ]
+  ],
+  "fuentes": {
+    "atc_cv": "https://atcddd.fhi.no/atc_ddd_index/?code=C04AB01",
+    "atc_ant": "https://atcddd.fhi.no/atc_ddd_index/?code=V03AB36",
+    "atc_ojo": "https://atcddd.fhi.no/atc_ddd_index/?code=S01EX08",
+    "atc_hist": "https://atcddd.fhi.no/atc_ddd_alterations__cumulative/atc_alterations/",
+    "norma": "https://www.invima.gov.co/biblioteca/download/145976#page=121",
+    "mvnd": "https://www.invima.gov.co/biblioteca/download/146189#page=8",
+    "acta_nora": "https://mesagil.invima.gov.co/biblioteca/download/144156#page=114",
+    "fda": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name%3A%22PHENTOLAMINE%20MESYLATE%22&limit=100",
+    "fr": "https://www.govinfo.gov/content/pkg/FR-2018-11-19/html/2018-25187.htm",
+    "precision": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=e146c7ee-d2fa-433c-8768-0945e4ff0990&type=pdf",
+    "hikma": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ed6c506c-5535-4b7c-ae1a-d63f09d796c9",
+    "hikma_xml": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/ed6c506c-5535-4b7c-ae1a-d63f09d796c9.xml",
+    "ora": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4025cf98-ea87-4531-b0fc-6283c84f63f3",
+    "ryzumvi": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=96bb1e53-c2cc-4e60-a21a-db0269c371bf",
+    "aha": "https://doi.org/10.1161/CIR.0000000000001356",
+    "aha_tox": "https://doi.org/10.1161/CIR.0000000000001380",
+    "japan": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12819074/",
+    "jsh": "https://doi.org/10.1038/s41440-025-02462-y",
+    "endocrine": "https://doi.org/10.1210/jc.2014-1498",
+    "prescript": "https://doi.org/10.1210/clinem/dgz188",
+    "frimley": "https://guidelines.fhft.nhs.uk/Intensive_Care-Cardiovascular-Peripheral_Noradrenaline",
+    "nora_us": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=759807dd-61a8-4f6f-8bf5-f6ee773c81bc",
+    "yerke": "https://pubmed.ncbi.nlm.nih.gov/37611862/",
+    "periop": "https://pubmed.ncbi.nlm.nih.gov/38180886/",
+    "cardio": "https://pubmed.ncbi.nlm.nih.gov/2573838/"
+  },
+  "contraste": {
+    "norma": {
+      "pagina_crisis": 121,
+      "norma": "7.8.0.0.N20",
+      "infiltracion_local": true,
+      "crisis_simpaticomimeticos": true,
+      "pagina_oral": 124,
+      "oral_mg": 40,
+      "pagina_tox": 356,
+      "mg_vial_solucion": 5,
+      "mg_vial_polvo": 5,
+      "pagina_sustituidos": 371,
+      "como_antihipertensor": true,
+      "pagina_retirados": 396,
+      "atc_retirado": "V04CX93",
+      "mg_retirado": 40
+    },
+    "mvnd": {
+      "pagina": 8,
+      "filas": [
+        126,
+        127
+      ],
+      "forma": "tableta",
+      "mg": [
+        40,
+        0.5
+      ],
+      "acta": "37/2004",
+      "ium": [
+        "1F102359",
+        "1F102358"
+      ],
+      "iv_encontrado": false,
+      "suministro_encontrado": false
+    },
+    "fda": {
+      "productos": [
+        {
+          "id": "ANDA040235",
+          "marca": "HIKMA",
+          "estado": "Prescription",
+          "forma": "5 mg/vial"
+        },
+        {
+          "id": "ANDA207686",
+          "marca": "PRECISION DOSE",
+          "estado": "Prescription",
+          "forma": "5 mg/vial"
+        },
+        {
+          "id": "NDA008278",
+          "marca": "REGITINE",
+          "estado": "Discontinued",
+          "forma": "5 mg/vial"
+        },
+        {
+          "id": "NDA022159",
+          "marca": "ORAVERSE",
+          "estado": "Prescription",
+          "forma": "0,4 mg/1,7 mL dental"
+        },
+        {
+          "id": "NDA217064",
+          "marca": "RYZUMVI",
+          "estado": "Prescription",
+          "forma": "0,75% base oftálmica"
+        }
+      ],
+      "fr_id": "2018-25187",
+      "fr_fecha": "2018-11-19",
+      "regitine_retirado_por_seguridad": false,
+      "stock_local": false
+    },
+    "us": {
+      "precision_texto": "2017-10",
+      "precision_spl": "2024-08",
+      "hikma_texto": "2022-05",
+      "hikma_spl": "2024-03",
+      "mg_mesilato_vial": 5,
+      "manitol_mg": 25,
+      "hikma_vial_envase_ml": 2,
+      "hikma_spl_envase_ml": 1,
+      "reconst_diagnostica_ml": 1,
+      "reconst_nominal_mg_ml": 5,
+      "usar_estructura_como_volumen_diluyente": false,
+      "usar_inmediato": true,
+      "temp_c": [
+        20,
+        25
+      ],
+      "excur_c": [
+        15,
+        30
+      ],
+      "semivida_min": 19,
+      "excrecion_renal_sin_cambio_pct": 13,
+      "preop_adulto_mg": 5,
+      "preop_ped_mg": 1,
+      "preop_h": [
+        1,
+        2
+      ],
+      "intraop_adulto_mg": 5,
+      "intraop_ped_mg": 1,
+      "test_iv_ped_mg": 1,
+      "test_im_ped_mg": 3,
+      "test_no_rutina": true,
+      "contra": [
+        "IAM actual",
+        "antecedente IAM",
+        "insuficiencia coronaria",
+        "angina",
+        "evidencia coronaria",
+        "hipersensibilidad"
+      ],
+      "sobredosis_episodio_hipotensivo_evitar_epi": true,
+      "sobredosis_no_antidoto": true,
+      "no_extrapolar_a_rcp_anafilaxia": true,
+      "embarazo_datos_insuficientes": true,
+      "lactancia_datos_insuficientes": true,
+      "ajuste_renal_hepatico_verificado": false
+    },
+    "aha": {
+      "bolo_mg": 5,
+      "intervalo_min": 10,
+      "max_mg_24h": 50,
+      "indicacion": "exceso catecolaminas",
+      "cocaina_vasodilatadores": "2a C-LD",
+      "cocaina_beta": "3 No Benefit C-LD",
+      "agitación_sedacion": "1 B-R",
+      "hipertermia_mayor_c": 40,
+      "hipertermia_enfriamiento": "1 C-LD",
+      "qrs_ancho_bicarbonato": "2a C-LD",
+      "qrs_ancho_lidocaina": "2a C-LD"
+    },
+    "ppgl": {
+      "japan_rec": "I-6-2 1B",
+      "iv_continua": true,
+      "transicion_doxazosina": true,
+      "jsh_bolo_mg": [
+        2,
+        5
+      ],
+      "jsh_tasa_mg_min": 1,
+      "jsh_repetir_min": [
+        3,
+        5
+      ],
+      "beta_solo": false,
+      "metanephrinas_iniciales": true,
+      "test_bloqueo_rutina": false,
+      "prescript_n": 134,
+      "prescript_pct_fuera_meta": [
+        11.1,
+        12.2
+      ],
+      "prescript_p": 0.75
+    },
+    "extravasacion": {
+      "acta": "12/2025 §3.1.13.4 p114",
+      "acta_mg": [
+        5,
+        10
+      ],
+      "acta_ml": [
+        10,
+        15
+      ],
+      "acta_h": 12,
+      "us_fento_mg": [
+        5,
+        10
+      ],
+      "us_fento_ml": 10,
+      "us_h": 12,
+      "us_nora_mg": [
+        5,
+        10
+      ],
+      "us_nora_ml": [
+        10,
+        15
+      ],
+      "frimley_mg": [
+        5,
+        10
+      ],
+      "frimley_ml": [
+        10,
+        20
+      ],
+      "frimley_stock_mg_ml": 10,
+      "aspirar_ml": [
+        3,
+        5
+      ],
+      "no_lavar": true,
+      "reanudar_otro_acceso": true,
+      "prevenir_us_mg_l": 10,
+      "prevenir_mezcla_automatica": false,
+      "no_esperar_12h": true,
+      "yerke_extrav_n": 35,
+      "yerke_tasa_1000d": 75.8,
+      "yerke_sin_cvc": [
+        311,
+        603
+      ],
+      "periop_n": 1004,
+      "periop_extrav_pct": 2.3,
+      "periop_necrosis": 0,
+      "beneficio_causal_antidoto_confirmado": false
+    },
+    "ora": {
+      "mg_cartucho": 0.4,
+      "ml_cartucho": 1.7,
+      "via": "submucosa dental",
+      "edad_desde": 3,
+      "peso_no_establecido_menor": 15,
+      "resumen_peso_desde": 10,
+      "resumen_max_mg": 0.1,
+      "cuerpo_peso_kg": [
+        15,
+        30
+      ],
+      "cuerpo_max_mg": 0.2,
+      "usar_dental_iv": false
+    },
+    "ryzumvi": {
+      "revision_indicacion": "2026-10-09",
+      "base_mg_ml": 7.5,
+      "mesilato_mg_ml": 10,
+      "base_pct": 0.75,
+      "via": "oftálmica",
+      "usar_oftalmico_iv": false,
+      "presbicia_adultos": true
+    }
+  },
+  "barreras": {
+    "usar_norma_como_registro": false,
+    "usar_tableta_mvnd_como_iv": false,
+    "reactivar_historico": false,
+    "usar_fda_como_stock_ips": false,
+    "confundir_retiro_regitine_seguridad": false,
+    "usar_dental_iv": false,
+    "usar_oftalmico_iv": false,
+    "usar_hikma_volumen_envase_como_diluyente": false,
+    "usar_masa_base_en_vez_mesilato": false,
+    "guardar_reconstituido": false,
+    "usar_tasa_jsh_como_aha": false,
+    "usar_en_hta_asintomatica": false,
+    "usar_en_iam_por_vasoespasmo_sin_revision": false,
+    "beta_solo_ppgl": false,
+    "beta_cocaina_aguda": false,
+    "prueba_bloqueo_diagnostica_rutina": false,
+    "retrasar_tratamiento_por_metanephrinas": false,
+    "usar_ppgl_pediatrico_como_adulto": false,
+    "usar_extrav_iv": false,
+    "lavar_linea_extravasada": false,
+    "retirar_antes_aspirar": false,
+    "apagar_vasopresor_sin_otro_acceso": false,
+    "esperar_12h_para_tratar": false,
+    "mezclar_preventivo_automatico": false,
+    "usar_gtN_rectal_automatico": false,
+    "usar_en_embarazo_automatico": false,
+    "extrapolar_ajuste_renal": false,
+    "evitar_epi_universal_rcp": false,
+    "retrasar_remision": false,
+    "usar_ora_ped_discrepante": false
+  },
+  "hallazgos": [
+    "FEN-T01",
+    "FEN-T02",
+    "FEN-T03",
+    "FEN-T04",
+    "FEN-T05",
+    "FEN-T06",
+    "FEN-T07",
+    "FEN-T08",
+    "FEN-T09",
+    "FEN-T10",
+    "FEN-T11",
+    "FEN-T12",
+    "FEN-T13",
+    "FEN-T14",
+    "FEN-T15",
+    "FEN-T16",
+    "FEN-T17",
+    "FEN-T18",
+    "FEN-T19",
+    "FEN-T20"
+  ],
+  "guardas": {
+    "FEN-T01": "No mapear automáticamente por ingrediente",
+    "FEN-T02": "No mostrar stock ni reactivar históricos",
+    "FEN-T03": "No convertir norma en autorización clínica",
+    "FEN-T04": "No confundir listado oral con 5mg vial",
+    "FEN-T05": "No asumir disponibilidad colombiana ni retiro por seguridad",
+    "FEN-T06": "No confundir volumen envase con reconstitución",
+    "FEN-T07": "No inyectar formulaciones locales no sistémicas",
+    "FEN-T08": "No importar pauta pediátrica contradictoria",
+    "FEN-T09": "No fusionar titulación ni activar por cifra sola",
+    "FEN-T10": "No betabloqueo aislado ni traslado demorado",
+    "FEN-T11": "No provocar hipotensión con prueba diagnóstica rutinaria",
+    "FEN-T12": "No aplicar al SCA indiferenciado",
+    "FEN-T13": "No sustituir soporte ni confundir toxicidad con PPGL",
+    "FEN-T14": "No administrar como bolo sistémico",
+    "FEN-T15": "No perder soporte hemodinámico ni retrasar atención",
+    "FEN-T16": "No agregar de rutina a noradrenalina",
+    "FEN-T17": "No sustituir por presentación ajena ni improvisar",
+    "FEN-T18": "No garantizar ausencia de necrosis ni uso periférico sin vigilancia",
+    "FEN-T19": "No extender advertencia a RCP o anafilaxia",
+    "FEN-T20": "No extrapolar ni improvisar traslado"
+  }
+}
