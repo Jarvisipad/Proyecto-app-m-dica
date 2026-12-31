@@ -1,0 +1,423 @@
+{
+  "solo_documental": true,
+  "aprobado": false,
+  "ipp_colombiano_verificado": false,
+  "stock_ips": false,
+  "dosis_activada": false,
+  "dilucion_operativa": null,
+  "velocidad_operativa": null,
+  "fuente_cum": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+  "fecha_colombia": "2026-12-31",
+  "padre": "90808425756388d91b010e12b57dad1503020ccc",
+  "atc": "C02CA06",
+  "registro_vigente_verificado": true,
+  "consulta": {
+    "filas": 12,
+    "cum_unicos": 6,
+    "expedientes_cum": 3,
+    "activos_nominales": 6,
+    "muestras_activas": 3,
+    "nuevos": 6,
+    "control_atc": "C02CA01",
+    "control_filas": 22,
+    "filas_directas": 12,
+    "oral": 0
+  },
+  "grupos": [
+    {
+      "expediente": "20109159",
+      "producto": "TACHYBEN® 25 MG SOLUCIÓN INYECTABLE",
+      "registro": "INVIMA 2023M-0018681-R1",
+      "pagina": 278,
+      "titular": "EVER NEURO PHARMA GMBH",
+      "mg_ampolla": 25,
+      "ml_ampolla": 5,
+      "mg_ml": 5,
+      "via": "IV",
+      "cum": [
+        {
+          "cum": "20109159-1",
+          "muestra": false,
+          "activo_nominal": true,
+          "ium": "1U1008381000100",
+          "descripcion": "1U1008381000100. CAJA POR 5 AMPOLLAS EN VIDRIO TIPO I.",
+          "habilitado": false
+        },
+        {
+          "cum": "20109159-2",
+          "muestra": true,
+          "activo_nominal": true,
+          "ium": "1U1008381000101",
+          "descripcion": "MUESTRA MÉDICA: 1U1008381000101. CAJA POR 5 AMPOLLAS EN VIDRIO TIPO I.",
+          "habilitado": false
+        }
+      ],
+      "habilitado": false
+    },
+    {
+      "expediente": "20127820",
+      "producto": "TACHYBEN® 50 MG SOLUCIÓN INYECTABLE",
+      "registro": "INVIMA 2023M-0018683-R1",
+      "pagina": 296,
+      "titular": "EVER NEURO PHARMA GMBH",
+      "mg_ampolla": 50,
+      "ml_ampolla": 10,
+      "mg_ml": 5,
+      "via": "IV",
+      "cum": [
+        {
+          "cum": "20127820-1",
+          "muestra": false,
+          "activo_nominal": true,
+          "ium": "1U1008381000102",
+          "descripcion": "1U1008381000102. CAJA POR 5 AMPOLLAS POR 10 ML EN VIDRIO TIPO I.",
+          "habilitado": false
+        },
+        {
+          "cum": "20127820-2",
+          "muestra": true,
+          "activo_nominal": true,
+          "ium": "1U1008381000103",
+          "descripcion": "MUESTRA MÉDICA: 1U1008381000103. CAJA POR 5 AMPOLLAS POR 10 ML EN VIDRIO TIPO I.",
+          "habilitado": false
+        }
+      ],
+      "habilitado": false
+    },
+    {
+      "expediente": "20127818",
+      "producto": "TACHYBEN® 100 MG SOLUCIÓN INYECTABLE",
+      "registro": "INVIMA 2023M-0018733-R1",
+      "pagina": 296,
+      "titular": "EVER NEURO PHARMA GMBH",
+      "mg_ampolla": 100,
+      "ml_ampolla": 20,
+      "mg_ml": 5,
+      "via": "IV",
+      "cum": [
+        {
+          "cum": "20127818-1",
+          "muestra": false,
+          "activo_nominal": true,
+          "ium": "1U1008381000104",
+          "descripcion": "11U1008381000104. CAJA POR 5 AMPOLLAS POR 20 ML EN VIDRIO TIPO I.",
+          "habilitado": false
+        },
+        {
+          "cum": "20127818-2",
+          "muestra": true,
+          "activo_nominal": true,
+          "ium": "1U1008381000105",
+          "descripcion": "MUESTRA MÉDICA: 1U1008381000105. CAJA POR 5 AMPOLLAS POR 20 ML EN VIDRIO TIPO I.",
+          "habilitado": false
+        }
+      ],
+      "habilitado": false
+    }
+  ],
+  "consulta_where": "atc='C02CA06' or upper(principioactivo) like '%URAPID%' or upper(principioactivo) like '%EBRANTIL%' or upper(principioactivo) like '%ELGADIL%' or upper(producto) like '%URAPID%' or upper(producto) like '%EBRANTIL%' or upper(producto) like '%ELGADIL%'",
+  "rutas_contraste": [
+    [
+      "Urgencias",
+      "Cardiovascular",
+      "Emergencia hipertensiva"
+    ]
+  ],
+  "rutas_barrera": [
+    [
+      "Urgencias",
+      "Cardiovascular",
+      "Insuficiencia cardíaca aguda"
+    ],
+    [
+      "Urgencias",
+      "Cardiovascular",
+      "Síndrome coronario agudo"
+    ],
+    [
+      "Urgencias",
+      "Cardiovascular",
+      "Choque cardiogénico"
+    ],
+    [
+      "Urgencias",
+      "Neurológico",
+      "Déficit neurológico agudo"
+    ],
+    [
+      "Urgencias",
+      "Ginecoobstetricia",
+      "Trastornos hipertensivos del embarazo"
+    ],
+    [
+      "Consulta externa",
+      "Enfermedades crónicas",
+      "Hipertensión arterial"
+    ]
+  ],
+  "fuentes": {
+    "atc": "https://atcddd.fhi.no/atc_ddd_index/?code=C02CA06",
+    "vigentes": "https://www.invima.gov.co/biblioteca/download/146422#page=278",
+    "norma": "https://www.invima.gov.co/biblioteca/download/145976#page=109",
+    "retirados": "https://www.invima.gov.co/biblioteca/download/145976#page=408",
+    "mvnd": "https://www.invima.gov.co/biblioteca/download/146189",
+    "suministro": "https://www.invima.gov.co/biblioteca/download/146334",
+    "acta": "https://www.invima.gov.co/biblioteca/download/122466#page=83",
+    "kalceks": "https://cima.aemps.es/cima/dochtml/ft/85873/FT_85873.html",
+    "accord": "https://cima.aemps.es/cima/dochtml/ft/76741/FT_76741.html",
+    "elgadil": "https://cima.aemps.es/cima/dochtml/ft/60241/FT_60241.html",
+    "esc": "https://doi.org/10.1093/eurheartj/ehae178",
+    "esc_obst": "https://doi.org/10.1093/eurheartj/ehaf193",
+    "esc_obst_tabla": "https://dam-assets.escardio.org/download/2e3a5faabfa911f0bc75c26c190718e2#page=88",
+    "aha": "https://doi.org/10.1161/HYP.0000000000000249",
+    "rct": "https://pubmed.ncbi.nlm.nih.gov/9310807/",
+    "rct_obst": "https://pubmed.ncbi.nlm.nih.gov/16253414/",
+    "col_obst": "https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/DE/DIJ/resolucion-3280-de-2018.pdf"
+  },
+  "contraste": {
+    "norma": {
+      "aceptado_p109_mg_ml": 5,
+      "ampollas_ml": [
+        5,
+        10,
+        20
+      ],
+      "retirados_p408_capsulas_mg": [
+        30,
+        35,
+        50
+      ],
+      "retirados_p408_inyectable_mg": [
+        30,
+        35,
+        50
+      ],
+      "mvnd_coincidencias": 0,
+      "suministro_coincidencias": 0
+    },
+    "acta": {
+      "solicitud_pp": [
+        83,
+        86
+      ],
+      "concepto_pp": [
+        86,
+        90
+      ],
+      "norma": "7.3.0.0.N10",
+      "crisis": true,
+      "peri_posoperatorio": true,
+      "solicitud_hta_resistente": true,
+      "concepto_hta_resistente": false,
+      "solicitud_falla_cardiaca": true,
+      "concepto_falla_cardiaca": false,
+      "bolo_mg": [
+        10,
+        50
+      ],
+      "usual_mg": 25,
+      "usual_seg": 20,
+      "reevaluar_min": 5,
+      "infusion_inicio_mg_min": 2,
+      "mantenimiento_mg_h": 9,
+      "cimetidina_auc_pct": 61,
+      "estenosis_aortica_contra": true,
+      "shunt_av_contra": true,
+      "pediatria_no_establecida": true,
+      "max_acumulado_verificado": false,
+      "diluyente_verificado": false
+    },
+    "esc": {
+      "bolo_mg": [
+        12.5,
+        25
+      ],
+      "infusion_mg_h": [
+        5,
+        40
+      ],
+      "inicio_min": [
+        3,
+        5
+      ],
+      "duracion_h": [
+        4,
+        6
+      ],
+      "contra_celda_vacia": true,
+      "aha_tabla26_no_listado": true
+    },
+    "kalceks": {
+      "revision": "2022-04",
+      "ampolla_mg": 50,
+      "ampolla_ml": 10,
+      "pg_mg_ml": 100,
+      "osmolalidad": 1700,
+      "bolo_mg": [
+        10,
+        50
+      ],
+      "respuesta_min": 5,
+      "bolsa_mg": 250,
+      "bolsa_diluyente_ml": 500,
+      "volumen_medicamento_ml": 50,
+      "bolsa_final_teorico_ml": 550,
+      "jeringa_mg": 100,
+      "jeringa_final_ml": 50,
+      "max_compat_mg_ml": 4,
+      "referencia_inicio_mg_min": 2,
+      "promedio_mg_h": 9,
+      "periop_bolos_mg": [
+        25,
+        25,
+        50
+      ],
+      "periop_reevaluar_min": 2,
+      "periop_infusion_mg": 6,
+      "periop_infusion_min": [
+        1,
+        2
+      ],
+      "max_dias": 7,
+      "diluyentes": [
+        "SSN 0,9%",
+        "Glucosa 5%",
+        "Glucosa 10%"
+      ],
+      "alcalinos_incompatibles": true,
+      "estabilidad_fisicoquimica_h": 50,
+      "estabilidad_micro_ordinaria_h": 24,
+      "micro_temp_c": [
+        2,
+        8
+      ],
+      "uso_inmediato": true,
+      "cimetidina_concentracion_serica_pct": 15,
+      "ieca_no_recomendado": true,
+      "lactancia_contra": true,
+      "embarazo_justificado": true,
+      "istmo_contra": true,
+      "shunt_av_contra_excepto_inactivo": true,
+      "renal_hepatico_reducir_sin_estratos": true,
+      "pediatria_no_establecida": true
+    },
+    "accord": {
+      "pediatria_inicio_mg_kg_h": 2,
+      "pediatria_mant_mg_kg_h": 0.8,
+      "pediatria_no_recomendada": true
+    },
+    "elgadil": {
+      "revocado_es": true,
+      "sal_mg": 54.7,
+      "base_mg": 50,
+      "ml": 10
+    },
+    "obst": {
+      "esc_clase": "I C",
+      "colombia_farmacos": [
+        "labetalol",
+        "hidralazina",
+        "nifedipino liberación inmediata"
+      ],
+      "urapidil_automatico": false,
+      "ensayo_n": 42,
+      "comparador": "dihidralazina",
+      "evidencia_seguridad_neonatal_concluyente": false
+    },
+    "rct": {
+      "n": 81,
+      "urapidil_n": 46,
+      "nitroprusiato_n": 35,
+      "respuesta": [
+        41,
+        34
+      ],
+      "p_respuesta": 0.18,
+      "reelevacion": [
+        1,
+        8
+      ],
+      "efectos_graves": [
+        2,
+        7
+      ],
+      "p_efectos_graves": 0.04,
+      "no_inferioridad_demostrada": false,
+      "mortalidad_beneficio_demostrado": false
+    }
+  },
+  "hallazgos": [
+    "URA01",
+    "URA02",
+    "URA03",
+    "URA04",
+    "URA05",
+    "URA06",
+    "URA07",
+    "URA08",
+    "URA09",
+    "URA10",
+    "URA11",
+    "URA12",
+    "URA13",
+    "URA14",
+    "URA15",
+    "URA16",
+    "URA17",
+    "URA18",
+    "URA19",
+    "URA20"
+  ],
+  "guardas": {
+    "URA01": "No usar DDD como dosis ni duplicar por rol",
+    "URA02": "No presentar muestra o registro como inventario IPS",
+    "URA03": "Verificar empaque/identidad antes de dispensar",
+    "URA04": "No rehabilitar cápsulas ni interpretar retiro global",
+    "URA05": "No activar ambas por texto de solicitud",
+    "URA06": "No importar excepción extranjera al producto colombiano",
+    "URA07": "No fusionar bolos ni tiempos",
+    "URA08": "No confundir minutos y horas ni mantener tasa inicial",
+    "URA09": "No aplicar 0,5 mg/mL sin definir volumen final",
+    "URA10": "No usar límite de compatibilidad como dosis",
+    "URA11": "No transferir compatibilidad a Tachyben sin IPP",
+    "URA12": "No confundir estabilidad con esterilidad",
+    "URA13": "No transferir secuencia al cuadro general ni a Colombia",
+    "URA14": "No habilitar pauta pediátrica contradictoria",
+    "URA15": "No equiparar AUC y concentración ni deducir ajuste fijo",
+    "URA16": "No extrapolar excipiente al producto local ni ignorar exposición",
+    "URA17": "No sustituir protocolo colombiano o extrapolar lactancia",
+    "URA18": "No afirmar superioridad, no inferioridad o mortalidad",
+    "URA19": "No ordenar IV por cifra aislada ni sin monitorización",
+    "URA20": "No reactivar producto ni usar masa de sal como base"
+  },
+  "barreras": {
+    "usar_ddd_como_dosis": false,
+    "mostrar_stock_por_cum": false,
+    "dispensar_muestra": false,
+    "usar_ium_discrepante": false,
+    "reactivar_forma_retirada": false,
+    "usar_solicitud_como_concepto": false,
+    "usar_falla_cardiaca_automatico": false,
+    "usar_hta_resistente_automatico": false,
+    "usar_excepcion_contra_extranjera": false,
+    "fusionar_bolos": false,
+    "confundir_mg_min_mg_h": false,
+    "mantener_tasa_inicial": false,
+    "asumir_volumen_final": false,
+    "usar_max_compat_como_dosis": false,
+    "importar_diluyente": false,
+    "guardar_por_estabilidad": false,
+    "usar_periop_en_crisis_general": false,
+    "usar_pediatria_accord": false,
+    "equiparar_auc_concentracion": false,
+    "asumir_excipiente_local": false,
+    "usar_obst_automatico": false,
+    "usar_lactancia_automatico": false,
+    "afirmar_mortalidad": false,
+    "usar_iv_por_cifra": false,
+    "usar_sin_bomba_monitoreo": false,
+    "usar_elgadil_revocado": false,
+    "confundir_sal_base": false,
+    "retrasar_remision": false
+  }
+}
