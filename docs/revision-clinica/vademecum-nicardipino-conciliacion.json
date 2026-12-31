@@ -1,0 +1,345 @@
+{
+  "fecha_colombia": "2026-12-30",
+  "padre": "5cef227d41e862637e0cf937d6af252e9c96716e",
+  "solo_documental": true,
+  "aprobado": false,
+  "ipp_colombiano_verificado": false,
+  "registro_vigente_verificado": false,
+  "stock_ips": false,
+  "dosis_activada": false,
+  "dilucion_operativa": null,
+  "velocidad_operativa": null,
+  "rutas_contraste": [
+    [
+      "Urgencias",
+      "Cardiovascular",
+      "Emergencia hipertensiva"
+    ],
+    [
+      "Urgencias",
+      "Cardiovascular",
+      "Síndrome coronario agudo"
+    ],
+    [
+      "Urgencias",
+      "Neurológico",
+      "Déficit neurológico agudo"
+    ]
+  ],
+  "rutas_barrera": [
+    [
+      "Urgencias",
+      "Cardiovascular",
+      "Insuficiencia cardíaca aguda"
+    ],
+    [
+      "Urgencias",
+      "Cardiovascular",
+      "Choque cardiogénico"
+    ],
+    [
+      "Urgencias",
+      "Ginecoobstetricia",
+      "Trastornos hipertensivos del embarazo"
+    ]
+  ],
+  "fuente_cum": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+  "consulta_where": "atc='C08CA04' or upper(principioactivo) like '%NICARDIP%' or upper(producto) like '%NICARDIP%' or upper(producto) like '%CARDENE%' or upper(producto) like '%LOXEN%'",
+  "consulta": {
+    "filas": 0,
+    "cum_unicos": 0,
+    "expedientes_cum": 0,
+    "activos_nominales": 0,
+    "atc_c08ca04": 0,
+    "texto_ampliado": 0,
+    "control_c08ca05": 122,
+    "antecedentes_cum": 0,
+    "forma_oral_verificada": false,
+    "forma_iv_verificada": false
+  },
+  "grupos": [],
+  "historicos": [
+    {
+      "expediente": "47289",
+      "registro": "M-014108",
+      "estado": "vencido",
+      "fecha_vencimiento": "2003-04-20",
+      "titular_historico": "TECNOQUIMICAS S.A.",
+      "listado": "146421",
+      "pagina": 286,
+      "linea": "5705       47289     NICARDIPINO MK 20 MG / SOLUCION           NICARDIPINO CLORHIDRATO                   M-014108                Vencido        2003-04-20   FABRICAR Y VENDER          TECNOQUIMICAS S.A.",
+      "cum_localizados": 0,
+      "habilitado": false,
+      "via_verificada": null,
+      "concentracion_verificada": null
+    },
+    {
+      "expediente": "47290",
+      "registro": "M-014600",
+      "estado": "vencido",
+      "fecha_vencimiento": "2005-01-11",
+      "titular_historico": "TECNOQUIMICAS S.A.",
+      "listado": "146421",
+      "pagina": 286,
+      "linea": "5706       47290     NICARDIPINO MK 40 MG CAPSULAS             NICARDIPINO CLORHIDRATO                   M-014600                Vencido        2005-01-11   FABRICAR Y VENDER          TECNOQUIMICAS S.A.",
+      "cum_localizados": 0,
+      "habilitado": false,
+      "via_verificada": null,
+      "concentracion_verificada": null
+    },
+    {
+      "expediente": "47291",
+      "registro": "INVIMA M-006801",
+      "estado": "vencido",
+      "fecha_vencimiento": "2007-08-26",
+      "titular_historico": "TECNOQUIMICAS S.A.",
+      "listado": "146421",
+      "pagina": 286,
+      "linea": "5707       47291     NICARDIPINO MK 20 MG TABLETAS             NICARDIPINA CLORHIDRATO               INVIMA M-006801             Vencido        2007-08-26   FABRICAR Y VENDER          TECNOQUIMICAS S.A.",
+      "cum_localizados": 0,
+      "habilitado": false,
+      "via_verificada": null,
+      "concentracion_verificada": null
+    }
+  ],
+  "falso_positivo": {
+    "expediente": "20256185",
+    "producto": "DOLOXEN JARABE",
+    "principio": "ACETAMINOFEN",
+    "listado": "146420",
+    "pagina": 83,
+    "excluido": true
+  },
+  "norma": {
+    "listado": "145976",
+    "titulo": "DICIEMBRE 2026",
+    "fecha_interna": "SEPTIEMBRE 2026",
+    "paginas": 446,
+    "entradas": [
+      {
+        "pagina": 103,
+        "estado": "listado_oral",
+        "literal": "C08CA04            NICARDIPINO CLORHIDRATO                  CÁPSULA DURA                          40 mg"
+      },
+      {
+        "pagina": 103,
+        "estado": "listado_oral",
+        "literal": "C08CA04            NICARDIPINO CLORHIDRATO                     TABLETA                            20 mg"
+      },
+      {
+        "pagina": 108,
+        "estado": "listado_oral",
+        "literal": "C08CA04            NICARDIPINO CLORHIDRATO                    TABLETA                            20 mg"
+      },
+      {
+        "pagina": 405,
+        "estado": "retirado",
+        "literal": "C08CA04                                         NICARDIPINO                                                             CAPSULA                                                      30mg"
+      },
+      {
+        "pagina": 405,
+        "estado": "retirado",
+        "literal": "C08CA04                                         NICARDIPINO                                                            SOLUCIÓN                                                  20 mg / mL"
+      },
+      {
+        "pagina": 407,
+        "estado": "retirado",
+        "literal": "C08CA04                               NICARDIPINO CLORHIDRATO                                           CAPSULA                                          20mg"
+      },
+      {
+        "pagina": 408,
+        "estado": "retirado",
+        "literal": "C08CA04                                  NICARDIPINO CLORHIDRATO                                                            CAPSULA                                               30mg"
+      }
+    ],
+    "solucion_20_mg_ml_retirada": true,
+    "via_solucion_retirada_verificada": false,
+    "forma_iv_vigente_localizada": false
+  },
+  "mvnd": {
+    "listado": "146189",
+    "fecha_doc": "2026-11-12",
+    "fecha_portal": "2026-11-17",
+    "coincidencias": 0,
+    "confirmado": false,
+    "abastecimiento": "146334",
+    "fecha_abastecimiento": "2026-11-30",
+    "coincidencias_abastecimiento": 0,
+    "permiso_excepcional_verificado": false
+  },
+  "contraste": {
+    "spl_estructura": {
+      "setid": "5749599d-ff2a-42e4-aa72-cd25013feee8",
+      "ndc": "43066-029",
+      "fecha": "2025-12-29",
+      "numerador_mg": 2.5,
+      "denominador_ml": 10,
+      "mg_ml_estructura": 0.25,
+      "mg_ml_rotulo": 2.5,
+      "mg_vial_rotulo": 25,
+      "ml_vial_rotulo": 10,
+      "factor_discrepancia": 10,
+      "uso_dato_estructura": false,
+      "contenido_fisico_erroneo_demostrado": false,
+      "otro_spl_setid": "76fcb7e0-9034-4fcd-be14-ce7e9ccaee2a",
+      "otro_spl_fecha": "2026-11-26",
+      "otro_spl_mg_ml": 2.5
+    },
+    "formas_us": {
+      "vial_mg_ml": 2.5,
+      "vial_ml": 10,
+      "diluyente_ml": 240,
+      "final_ml": 250,
+      "final_mg_ml": 0.1,
+      "premezclas_mg": [
+        20,
+        40
+      ],
+      "premezclas_ml": [
+        200,
+        200
+      ],
+      "premezclas_mg_ml": [
+        0.1,
+        0.2
+      ],
+      "premezcla_aditivos": false,
+      "bolo": false,
+      "central_exime_dilucion_vial": false
+    },
+    "us_titulacion": {
+      "inicio_mg_h": 5,
+      "incremento_mg_h": 2.5,
+      "intervalos_min": [
+        5,
+        15
+      ],
+      "max_mg_h": 15,
+      "despues_rapida_mg_h": 3,
+      "rotacion_periferica_h": 12
+    },
+    "aemps": {
+      "vial_mg_ml": 1,
+      "vial_ml": 10,
+      "periferia_mg_ml": [
+        0.1,
+        0.2
+      ],
+      "central_excepcion_dilucion": true,
+      "inicio_mg_h": [
+        3,
+        5
+      ],
+      "incrementos_literal_mg": [
+        0.5,
+        1
+      ],
+      "intervalo_min": 15,
+      "max_mg_h": 15,
+      "mantenimiento_mg_h": [
+        2,
+        4
+      ],
+      "anciano_inicio_mg_h": [
+        1,
+        5
+      ],
+      "anciano_intervalo_min": 30,
+      "anciano_incremento_mg_h": 0.5,
+      "monitor_min": 5,
+      "despues_min_h": 12,
+      "angina_inestable_contraindicada": true,
+      "pos_iam_dias_contraindicado": 8,
+      "hta_compensatoria_contraindicada": true,
+      "bolo": false,
+      "soluciones_ph_mayor_igual_6_compatible": false,
+      "pvc_verificado": false
+    },
+    "ema": {
+      "psusa": "PSUSA/00002149/202505",
+      "fecha_publicacion": "2026-03-18",
+      "fecha_implementacion_aemps": "2026-05-14",
+      "hipoxia": true,
+      "frecuencia_iv": "no conocida",
+      "beneficio_riesgo_cambia": false,
+      "edema_pulmonar_severo_indicacion_recomendada": false,
+      "acto_invima": false
+    },
+    "compatibilidad": {
+      "bicarbonato_5": false,
+      "ringer_lactato": false,
+      "mezcla_sin_verificar": false,
+      "us_vidrio_pvc_h": 24,
+      "aemps_vidrio_pe_h": 24
+    },
+    "ensayos": {
+      "clue_n": 226,
+      "clue_or": 2.73,
+      "clue_ic95": [
+        1.1,
+        6.7
+      ],
+      "clue_prueba_mortalidad": false,
+      "atach_n": 1000,
+      "atach_metas": [
+        [
+          110,
+          139
+        ],
+        [
+          140,
+          179
+        ]
+      ],
+      "atach_muerte_discapacidad_pct": [
+        38.7,
+        37.7
+      ],
+      "atach_rr": 1.04,
+      "atach_ic95": [
+        0.85,
+        1.27
+      ],
+      "atach_renal_pct": [
+        9,
+        4
+      ],
+      "atach_p_renal": 0.002,
+      "atach_mismo_farmaco": true
+    },
+    "barreras": {
+      "oral_local": false,
+      "iv_por_cifra": false,
+      "meta_hic_sin_imagen": false,
+      "vasodilatador_aislado_aorta_rutina": false,
+      "mezclar_formas": false,
+      "omitir_spo2": false,
+      "ajuste_renal_universal": false,
+      "sustitucion_automatica": false,
+      "demorar_traslado": false,
+      "alta_inmediata": false
+    }
+  },
+  "hallazgos": [
+    "NIC01",
+    "NIC02",
+    "NIC03",
+    "NIC04",
+    "NIC05",
+    "NIC06",
+    "NIC07",
+    "NIC08",
+    "NIC09",
+    "NIC10",
+    "NIC11",
+    "NIC12",
+    "NIC13",
+    "NIC14",
+    "NIC15",
+    "NIC16",
+    "NIC17",
+    "NIC18",
+    "NIC19",
+    "NIC20"
+  ]
+}
