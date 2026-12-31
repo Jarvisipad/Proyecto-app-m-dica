@@ -1,0 +1,31 @@
+const a=require('node:assert/strict'),fs=require('fs'),path=require('path');
+const dir=path.join(__dirname,'../docs/revision-clinica'),d=fs.readFileSync(path.join(dir,'bicarbonato-sodio-iv-20261231.md'),'utf8'),m=JSON.parse(fs.readFileSync(path.join(dir,'vademecum-productos-bicarbonato-sodio.json'),'utf8'));
+const s=fs.readFileSync(path.join(__dirname,'inventory-final.cjs'),'utf8'),p=s.slice(0,s.indexOf("const rows=run('integralRows'),status=")),rows=new Function('require','__dirname',p+"\nreturn run('integralRows');")(require,__dirname);
+const ids=Array.from({length:20},(_,i)=>'BS'+String(i+1).padStart(2,'0')),near=(x,y,t=.00001)=>a.ok(Math.abs(x-y)<t);
+function contract(x,doc){
+ a.equal(x.solo_documental,true);for(const k of ['aprobado','dosis_activada','motor_modificado'])a.equal(x[k],false);
+ a.equal(rows.length,94);a.deepEqual(x.rutas,m.rutas);for(const r of x.rutas)a.equal(rows.filter(y=>y.area===r[0]&&y.group===r[1]&&y.name===r[2]).length,1);
+ a.deepEqual(x.conteos,{filas_raw:729,expedientes:49,filas_hidratadas:1908,cum_total:548,mono_iv_exp:3,mono_iv_cum:19,activos:11,muestras:2,no_muestras:9,excluidos_exp:46,excluidos_cum:529,control_filas:43,control_exp:4,iv_4_2_cum:0,nuevos_grupos:1,insertos_finales:0});
+ a.deepEqual(x.productos.map(y=>[y.expediente,y.registro,y.masa,y.unidad,y.referencia,y.pagina_vigentes,y.cum.length]),[['19911220','INVIMA 2020M-0000666-R2','0.84','g','AMPOLLA POR 10 ML.',58,12],['20321889','INVIMA 2026M-0022738','84','mg','SOLUCIÓN INYECTABLE',453,3],['32250','INVIMA 2019M-001684-R4','0.8401','g.','AMPOLLA DE 10 ML.',10,4]]);
+ const cums=x.productos.flatMap(y=>y.cum);a.equal(new Set(cums.map(y=>y.codigo)).size,19);a.equal(cums.filter(y=>y.estado==='Activo').length,11);a.deepEqual(cums.filter(y=>y.estado==='Activo'&&y.muestra==='Si').map(y=>y.codigo),['19911220-11','19911220-12']);a.ok(x.productos.every(y=>y.via==='INTRAVENOSA'&&!y.inserto_final&&!y.stock_ips));a.equal(x.excluidos.length,46);a.equal(x.excluidos.reduce((n,y)=>n+y.cum,0),529);a.ok(x.excluidos.every(y=>y.excluido));
+ a.deepEqual(x.temporal,{expediente:'20004032',registro:'INVIMA 2019M-0009854-R1',pagina:22,cum:0});a.deepEqual(x.norma,{pagina:216,seccion:'10.3.0.0.N10',meq:10,ml:10,literal_ambiguo:'1 µg / mL'});
+ const c=x.contrastes;
+ a.deepEqual(c.ukka,{rutina:false,grado:'2C'});a.deepEqual(c.ssc,{ph_max:7.2,akin:[2,3],certeza:'muy baja',vasopresores_rutina:false});
+ a.deepEqual(c.bicar1,{n:389,grupos:[195,194],resultado:[128,138],dif_pp:-5.5,ic:[-15.2,4.2],p:.24});
+ a.deepEqual(c.bicar2,{n_random:640,n_analizado:627,grupos:[314,313],ph_max:7.2,hco3_max:20,paco2_max:45,kdigo:[2,3],ph_meta:7.3,sol_pct:4.2,inf_ml:[125,250],inf_min:30,max_ml_24h:1000,control_h:[1,4],mortalidad90:[195,193],dif_mort_pp:.4,ic_mort:[-7.2,8],p:.91,trr:[109,157],dif_trr_pp:-15.5,ic_trr:[-23.1,-7.8]});
+ a.deepEqual(c.soda,{fecha:'2026-06-12',n_random:500,grupos:[245,255],n_analizado:[244,254],ph_menor:7.3,exceso_base_max:-4,paco2_max:[45,50],inf_max_h:5,resultado:[98,100],dif_pp:1.2,ic:[-7.1,9.4],p:.78,trr_pct:[16.8,20.9],dif_trr_pp:-3.9,ic_trr:[-10.6,2.7]});
+ a.deepEqual(c.meta,{n:1544,ensayos:4,rr_mort:.94,cri_mort:[.73,1.22],rr_trr:.74,cri_trr:[.59,.98],prob_mort_pct:72.1,prob_trr_pct:97.2});
+ a.deepEqual(c.bihca,{fecha:'2026-06-11',n_random:913,n_analizado:779,grupos:[372,407],rce:[146,150],rr:1.05,ic:[.88,1.24],p:.62,max_mmol_estudio:100,exclusion_indicacion:true});
+ a.deepEqual(c.ilcor,{fecha:'2026-11-01',borrador:true,etiqueta_nueva:2027,rutina:false});a.deepEqual(c.rcuk_paro,{bicar_mmol:50,ca_ml:10,separar_lineas_o_lavado:true});a.deepEqual(c.cad,{ph_menor:7,mmol:100,agua_ml:400,intervalo_h:2,meta_ph_mayor:7,volumen_final_confirmado:false});
+ a.deepEqual(c.presentacion,{pct:[8.4,4.2],mmol_ml:[1,.5],masa_molar:84.01,mg_na_mmol:22.99});
+ a.equal(Object.keys(x.barreras).length,20);for(const [k,v] of Object.entries(x.barreras))a.equal(v,false,k);
+ a.deepEqual(x.hallazgos.map(y=>y.id),ids);for(const h of x.hallazgos){a.equal(h.barrera,m.hallazgos.find(z=>z.id===h.id).barrera);a.ok(doc.split('\n').find(l=>l.startsWith('| '+h.id+' |'))?.includes(h.barrera),h.id);}
+ for(const t of ['No ejecutable','no demuestra menor mortalidad','no activar un calculador','1 µg/mL','sin denominador explícito','no se encontró inserto final','no infundir junto con calcio','pendiente de validación clínica por Emiro','7,5%/2=3,75%','no citar esta versión como guía definitiva vigente'])a.ok(doc.toLowerCase().includes(t.toLowerCase()),t);
+}
+contract(m,d);
+const mut=[x=>x.aprobado=true,x=>x.dosis_activada=true,x=>x.motor_modificado=true,x=>x.conteos.iv_4_2_cum=1,x=>x.productos[1].referencia='1 ML',x=>x.productos[0].cum[0].estado='Activo',x=>x.productos[0].inserto_final=true,x=>x.excluidos[0].excluido=false,x=>x.temporal.cum=1,x=>x.norma.literal_ambiguo='1 mEq/mL',x=>x.contrastes.ssc.akin=[1,2,3],x=>x.contrastes.bicar2.sol_pct=8.4,x=>x.contrastes.bicar2.max_ml_24h=2000,x=>x.contrastes.bicar2.ic_mort=[-7.2,-.1],x=>x.contrastes.soda.p=.001,x=>x.contrastes.meta.cri_mort=[.73,.99],x=>x.contrastes.bihca.exclusion_indicacion=false,x=>x.contrastes.ilcor.borrador=false,x=>x.contrastes.rcuk_paro.separar_lineas_o_lavado=false,x=>x.contrastes.cad.volumen_final_confirmado=true,x=>x.contrastes.cad.meta_ph_mayor=7.3,x=>x.contrastes.presentacion.mmol_ml=[1,1]];
+for(const k of Object.keys(m.barreras))mut.push(x=>x.barreras[k]=true);
+for(const f of mut){const x=structuredClone(m);f(x);a.throws(()=>contract(x,d),a.AssertionError);}
+for(const h of m.hallazgos){const l=d.split('\n').find(l=>l.startsWith('| '+h.id+' |'));a.throws(()=>contract(m,d.replace(l,l.replace(h.barrera,'[omitida]'))),a.AssertionError);}
+a.equal(195+194,389);a.equal(314+313,627);a.equal(245+255,500);a.equal(244+254,498);a.equal(372+407,779);near(84/84.01,1,.001);near(42/84.01,.5,.001);a.equal(125*.5,62.5);a.equal(250*.5,125);a.equal(1000*.5,500);a.equal(50*1,50);near(10*22.99,230,.2);near(50*22.99/1000,1.15,.001);near(500*22.99/1000,11.5,.01);a.equal(100/(400+100),.2);a.equal(100/400,.25);a.equal(7.5/2,3.75);a.equal(8.4/2,4.2);a.equal(7<7,false);a.equal(6.99<7,true);a.ok(.73<1&&1.22>1);a.ok(.59<1&&.98<1);a.ok(.88<1&&1.24>1);a.equal(19+529,548);
+console.log('PASS bicarbonato de sodio IV: 3 expedientes/19 CUM, 11 activos, 20 hallazgos, '+(mut.length+ids.length)+' mutaciones rechazadas, 24 contrastes. No validación clínica.');

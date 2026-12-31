@@ -1,0 +1,840 @@
+{
+  "base": "db7c5d5740bc5b0e89c5fd5f9be76dbba4cfa5ce",
+  "solo_documental": true,
+  "aprobado": false,
+  "dosis_activada": false,
+  "motor_modificado": false,
+  "rutas": [
+    [
+      "Urgencias",
+      "Endocrino y metabólico",
+      "Hipercalemia"
+    ],
+    [
+      "Urgencias",
+      "Infecciones",
+      "Sepsis"
+    ],
+    [
+      "Urgencias",
+      "Protocolos adicionales",
+      "Sepsis y choque"
+    ],
+    [
+      "Urgencias",
+      "Cardiovascular",
+      "Paro cardiorrespiratorio"
+    ],
+    [
+      "Urgencias",
+      "Endocrino y metabólico",
+      "Cetoacidosis diabética"
+    ],
+    [
+      "Urgencias",
+      "Endocrino y metabólico",
+      "Estado hiperglucémico hiperosmolar"
+    ]
+  ],
+  "conteos": {
+    "filas_raw": 729,
+    "expedientes": 49,
+    "filas_hidratadas": 1908,
+    "cum_total": 548,
+    "mono_iv_exp": 3,
+    "mono_iv_cum": 19,
+    "activos": 11,
+    "muestras": 2,
+    "no_muestras": 9,
+    "excluidos_exp": 46,
+    "excluidos_cum": 529,
+    "control_filas": 43,
+    "control_exp": 4,
+    "iv_4_2_cum": 0,
+    "nuevos_grupos": 1,
+    "insertos_finales": 0
+  },
+  "productos": [
+    {
+      "expediente": "19911220",
+      "registro": "INVIMA 2020M-0000666-R2",
+      "titular": "LABORATORIOS SANDERSON S.A.",
+      "via": "INTRAVENOSA",
+      "masa": "0.84",
+      "unidad": "g",
+      "referencia": "AMPOLLA POR 10 ML.",
+      "pagina_vigentes": 58,
+      "inserto_final": false,
+      "stock_ips": false,
+      "cum": [
+        {
+          "codigo": "19911220-1",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "envase": "CAJA POR 5 AMPOLLAS DE VIDRIO TIPO I POR 10 ML."
+        },
+        {
+          "codigo": "19911220-2",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "envase": "CAJA POR 5 AMPOLLAS DE VIDRIO TIPO I POR 20 ML."
+        },
+        {
+          "codigo": "19911220-3",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "envase": "CAJA POR 100 AMPOLLAS DE VIDRIO TIPO I POR 10 ML"
+        },
+        {
+          "codigo": "19911220-4",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "envase": "CAJA POR 50 AMPOLLAS DE VIDRIO TIPO I POR 20 ML."
+        },
+        {
+          "codigo": "19911220-5",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "envase": "CAJA CON 100 AMPOLLAS DE VIDRIO TIPO I ÁMBAR DE 10 ML CON FOTOPOLIMERO"
+        },
+        {
+          "codigo": "19911220-6",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "envase": "CAJA CON 100 AMPOLLAS DE VIDRIO TIPO I ÁMBAR DE 10 ML SIN FOTOPOLIMERO"
+        },
+        {
+          "codigo": "19911220-7",
+          "estado": "Inactivo",
+          "muestra": "Si",
+          "envase": "MUESTRA MÉDICA: CAJA CON 100 AMPOLLAS DE VIDRIO TIPO I ÁMBAR DE 10 ML CON FOTOPOLIMERO"
+        },
+        {
+          "codigo": "19911220-8",
+          "estado": "Inactivo",
+          "muestra": "Si",
+          "envase": "MUESTRA MÉDICA: CAJA CON 100 AMPOLLAS DE VIDRIO TIPO I ÁMBAR DE 10 ML SIN FOTOPOLIMERO"
+        },
+        {
+          "codigo": "19911220-9",
+          "estado": "Activo",
+          "muestra": "No",
+          "envase": "CAJA POR 100 AMPOLLAS DE VIDRIO TIPO I TRANSPARENTE POR 10ML CON FOTOPOLIMERO"
+        },
+        {
+          "codigo": "19911220-10",
+          "estado": "Activo",
+          "muestra": "No",
+          "envase": "CAJA POR 100 AMPOLLAS DE VIDRIO TIPO I TRANSPARENTE POR 10ML SIN FOTOPOLIMERO"
+        },
+        {
+          "codigo": "19911220-11",
+          "estado": "Activo",
+          "muestra": "Si",
+          "envase": "MUESTRA MÉDICA: CAJA POR 100 AMPOLLAS DE VIDRIO TIPO I TRANSPARENTE POR 10ML CON FOTOPOLIMERO"
+        },
+        {
+          "codigo": "19911220-12",
+          "estado": "Activo",
+          "muestra": "Si",
+          "envase": "MUESTRA MÉDICA: CAJA POR 100 AMPOLLAS DE VIDRIO TIPO I TRANSPARENTE POR 10ML SIN FOTOPOLIMERO"
+        }
+      ]
+    },
+    {
+      "expediente": "20321889",
+      "registro": "INVIMA 2026M-0022738",
+      "titular": "DISTRIBUIDORA SICMAFARMA S.A.S.",
+      "via": "INTRAVENOSA",
+      "masa": "84",
+      "unidad": "mg",
+      "referencia": "SOLUCIÓN INYECTABLE",
+      "pagina_vigentes": 453,
+      "inserto_final": false,
+      "stock_ips": false,
+      "cum": [
+        {
+          "codigo": "20321889-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "envase": "CAJA PLEGADIZA DE CARTÓN X 5 AMPOLLAS VIDRIO TIPO I INCOLORO DE 10 ML"
+        },
+        {
+          "codigo": "20321889-2",
+          "estado": "Activo",
+          "muestra": "No",
+          "envase": "CAJA PLEGADIZA DE CARTÓN X 10 AMPOLLAS DE VIDRIO TIPO I INCOLORO DE 10 ML"
+        },
+        {
+          "codigo": "20321889-3",
+          "estado": "Activo",
+          "muestra": "No",
+          "envase": "CAJA PLEGADIZA DE CARTÓN X 100 AMPOLLAS VIDRIO TIPO I INCOLORO DE 10 ML"
+        }
+      ]
+    },
+    {
+      "expediente": "32250",
+      "registro": "INVIMA 2019M-001684-R4",
+      "titular": "LABORATORIOS RYAN DE COLOMBIA S.A.S",
+      "via": "INTRAVENOSA",
+      "masa": "0.8401",
+      "unidad": "g.",
+      "referencia": "AMPOLLA DE 10 ML.",
+      "pagina_vigentes": 10,
+      "inserto_final": false,
+      "stock_ips": false,
+      "cum": [
+        {
+          "codigo": "32250-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "envase": "CAJA DE CARTON POR 100 AMPOLLAS DE VIDRIO BLANCO TIPO I Y PIROGRABADO NARANJA POR 10 ML DE SOLUCIÓN."
+        },
+        {
+          "codigo": "32250-2",
+          "estado": "Activo",
+          "muestra": "No",
+          "envase": "CAJA DE CARTON POR 200 AMPOLLAS DE VIDRIO BLANCO TIPO I Y PIROGRABADO NARANJA POR 10 ML DE SOLUCIÓN."
+        },
+        {
+          "codigo": "32250-3",
+          "estado": "Activo",
+          "muestra": "No",
+          "envase": "CAJA POR 100 AMPOLLAS DE VIDRIO TIPO I POR 10 ML CON ETIQUETA AUTOADHESIVA"
+        },
+        {
+          "codigo": "32250-4",
+          "estado": "Activo",
+          "muestra": "No",
+          "envase": "CAJA POR 200 AMPOLLAS DE VIDRIO TIPO I POR 10 ML CON ETIQUETA AUTOADHESIVA"
+        }
+      ]
+    }
+  ],
+  "excluidos": [
+    {
+      "expediente": "19933798",
+      "producto": "BONFIEST®",
+      "via": "ORAL",
+      "cum": 19,
+      "excluido": true
+    },
+    {
+      "expediente": "19948796",
+      "producto": "BONFIEST PLUS®",
+      "via": "ORAL",
+      "cum": 36,
+      "excluido": true
+    },
+    {
+      "expediente": "19989483",
+      "producto": "MILPAX ® TABLETA MASTICABLE",
+      "via": "ORAL",
+      "cum": 8,
+      "excluido": true
+    },
+    {
+      "expediente": "20009866",
+      "producto": "ALKA-SELTZER® EXTREME",
+      "via": "ORAL",
+      "cum": 17,
+      "excluido": true
+    },
+    {
+      "expediente": "20010354",
+      "producto": "GAVISCON ® LIQUIDO SUSPENSION ORAL",
+      "via": "ORAL",
+      "cum": 8,
+      "excluido": true
+    },
+    {
+      "expediente": "20010636",
+      "producto": "BALZAC® SUSPENSION",
+      "via": "ORAL",
+      "cum": 4,
+      "excluido": true
+    },
+    {
+      "expediente": "20010745",
+      "producto": "GAVISCON® LIQUIDO SACHET SUSPENSION ORAL",
+      "via": "ORAL",
+      "cum": 24,
+      "excluido": true
+    },
+    {
+      "expediente": "20025154",
+      "producto": "SAL DE FRUTAS LUA PLUS",
+      "via": "ORAL",
+      "cum": 29,
+      "excluido": true
+    },
+    {
+      "expediente": "20027038",
+      "producto": "GAVISCON ® DOBLE ACCION LIQUIDO. SUSPENSION ORAL CON SABOR A MENTA",
+      "via": "ORAL",
+      "cum": 5,
+      "excluido": true
+    },
+    {
+      "expediente": "20043524",
+      "producto": "DIGEVIAN® SUSPENSION",
+      "via": "ORAL",
+      "cum": 1,
+      "excluido": true
+    },
+    {
+      "expediente": "20044923",
+      "producto": "GAVISCON® DOBLE ACCION LIQUIDO SACHET",
+      "via": "ORAL",
+      "cum": 21,
+      "excluido": true
+    },
+    {
+      "expediente": "20047307",
+      "producto": "ALKA - SELTZER® TABLETAS",
+      "via": "ORAL",
+      "cum": 12,
+      "excluido": true
+    },
+    {
+      "expediente": "20048713",
+      "producto": "AGRILAX SUSPENSION",
+      "via": "ORAL",
+      "cum": 4,
+      "excluido": true
+    },
+    {
+      "expediente": "20098076",
+      "producto": "MILPAX®NF",
+      "via": "ORAL",
+      "cum": 24,
+      "excluido": true
+    },
+    {
+      "expediente": "20100820",
+      "producto": "MILPAX®NF FRASCO PEAD",
+      "via": "ORAL",
+      "cum": 4,
+      "excluido": true
+    },
+    {
+      "expediente": "20100928",
+      "producto": "GASTROFULL ®MAX",
+      "via": "ORAL",
+      "cum": 8,
+      "excluido": true
+    },
+    {
+      "expediente": "20101785",
+      "producto": "HIDROSIN® PLUS",
+      "via": "ORAL",
+      "cum": 8,
+      "excluido": true
+    },
+    {
+      "expediente": "20103613",
+      "producto": "SUPREFLUX® FORTE SUSPENSION",
+      "via": "ORAL",
+      "cum": 33,
+      "excluido": true
+    },
+    {
+      "expediente": "20128356",
+      "producto": "BONFIEST MAX",
+      "via": "ORAL",
+      "cum": 8,
+      "excluido": true
+    },
+    {
+      "expediente": "20132111",
+      "producto": "ALGIDROX PLUS SUSPENSION ORAL",
+      "via": "ORAL",
+      "cum": 3,
+      "excluido": true
+    },
+    {
+      "expediente": "20134278",
+      "producto": "TRAVAD COLONPEG",
+      "via": "ORAL",
+      "cum": 2,
+      "excluido": true
+    },
+    {
+      "expediente": "20138647",
+      "producto": "MILACID®",
+      "via": "ORAL",
+      "cum": 1,
+      "excluido": true
+    },
+    {
+      "expediente": "20138655",
+      "producto": "GAVISCON® DOBLE ACCION TABLETAS",
+      "via": "ORAL",
+      "cum": 7,
+      "excluido": true
+    },
+    {
+      "expediente": "20161674",
+      "producto": "GASTROFULL® DOBLE ACCIÓN",
+      "via": "ORAL",
+      "cum": 5,
+      "excluido": true
+    },
+    {
+      "expediente": "20162807",
+      "producto": "GASLID® PLUS",
+      "via": "ORAL",
+      "cum": 4,
+      "excluido": true
+    },
+    {
+      "expediente": "20168632",
+      "producto": "ACIFREE® DOBLE ACCIÓN",
+      "via": "ORAL",
+      "cum": 3,
+      "excluido": true
+    },
+    {
+      "expediente": "20168919",
+      "producto": "GASTROFAST ADVANCE",
+      "via": "ORAL",
+      "cum": 33,
+      "excluido": true
+    },
+    {
+      "expediente": "20171592",
+      "producto": "GASDOL SUSPENSIÓN ORAL",
+      "via": "ORAL",
+      "cum": 10,
+      "excluido": true
+    },
+    {
+      "expediente": "20174449",
+      "producto": "FLATUCID® SUSPENSION",
+      "via": "ORAL",
+      "cum": 4,
+      "excluido": true
+    },
+    {
+      "expediente": "20174478",
+      "producto": "GASTRALGIN REFLU®",
+      "via": "ORAL",
+      "cum": 4,
+      "excluido": true
+    },
+    {
+      "expediente": "20177948",
+      "producto": "GAZOLEX®",
+      "via": "ORAL",
+      "cum": 2,
+      "excluido": true
+    },
+    {
+      "expediente": "20234195",
+      "producto": "RANIMED® SUSPENSION",
+      "via": "ORAL",
+      "cum": 3,
+      "excluido": true
+    },
+    {
+      "expediente": "20236112",
+      "producto": "RIPID® SUSPENSION ORAL",
+      "via": "ORAL",
+      "cum": 1,
+      "excluido": true
+    },
+    {
+      "expediente": "20236277",
+      "producto": "MILACID DOBLE ACCIÓN SACHET X 10ML SABOR MENTA",
+      "via": "ORAL",
+      "cum": 1,
+      "excluido": true
+    },
+    {
+      "expediente": "20239915",
+      "producto": "MILACID® SACHET POR 10ML SABOR MENTA",
+      "via": "ORAL",
+      "cum": 1,
+      "excluido": true
+    },
+    {
+      "expediente": "20242867",
+      "producto": "ALKA® -DIRECT",
+      "via": "ORAL",
+      "cum": 2,
+      "excluido": true
+    },
+    {
+      "expediente": "20254461",
+      "producto": "GENOPRAZOL PLUS® SUSPENSIÓN ORAL",
+      "via": "ORAL",
+      "cum": 13,
+      "excluido": true
+    },
+    {
+      "expediente": "20256282",
+      "producto": "IMIPENEM+CILASTATINA 500+500 MG POLVO PARA RECONSTITUIR",
+      "via": "INTRAVENOSA",
+      "cum": 2,
+      "excluido": true
+    },
+    {
+      "expediente": "20258296",
+      "producto": "BIEXIT®SUSPENSION.",
+      "via": "ORAL",
+      "cum": 10,
+      "excluido": true
+    },
+    {
+      "expediente": "20296627",
+      "producto": "SINRESA-K ®",
+      "via": "ORAL",
+      "cum": 19,
+      "excluido": true
+    },
+    {
+      "expediente": "208131",
+      "producto": "CEFALOTINA 1G",
+      "via": "INTRAVENOSA",
+      "cum": 16,
+      "excluido": true
+    },
+    {
+      "expediente": "24380",
+      "producto": "MILPAX SUSPENSION",
+      "via": "ORAL",
+      "cum": 10,
+      "excluido": true
+    },
+    {
+      "expediente": "30302",
+      "producto": "BAKING SODIO OSA",
+      "via": "ORAL",
+      "cum": 6,
+      "excluido": true
+    },
+    {
+      "expediente": "31301",
+      "producto": "CITROMEL® SOLUCION",
+      "via": "ORAL",
+      "cum": 3,
+      "excluido": true
+    },
+    {
+      "expediente": "31836",
+      "producto": "SAL DE FRUTAS LUA®",
+      "via": "ORAL",
+      "cum": 70,
+      "excluido": true
+    },
+    {
+      "expediente": "50476",
+      "producto": "NULYTELY POLVO PARA RECONSTITUIR",
+      "via": "ORAL",
+      "cum": 21,
+      "excluido": true
+    }
+  ],
+  "temporal": {
+    "expediente": "20004032",
+    "registro": "INVIMA 2019M-0009854-R1",
+    "pagina": 22,
+    "cum": 0
+  },
+  "norma": {
+    "pagina": 216,
+    "seccion": "10.3.0.0.N10",
+    "meq": 10,
+    "ml": 10,
+    "literal_ambiguo": "1 µg / mL"
+  },
+  "contrastes": {
+    "ukka": {
+      "rutina": false,
+      "grado": "2C"
+    },
+    "ssc": {
+      "ph_max": 7.2,
+      "akin": [
+        2,
+        3
+      ],
+      "certeza": "muy baja",
+      "vasopresores_rutina": false
+    },
+    "bicar1": {
+      "n": 389,
+      "grupos": [
+        195,
+        194
+      ],
+      "resultado": [
+        128,
+        138
+      ],
+      "dif_pp": -5.5,
+      "ic": [
+        -15.2,
+        4.2
+      ],
+      "p": 0.24
+    },
+    "bicar2": {
+      "n_random": 640,
+      "n_analizado": 627,
+      "grupos": [
+        314,
+        313
+      ],
+      "ph_max": 7.2,
+      "hco3_max": 20,
+      "paco2_max": 45,
+      "kdigo": [
+        2,
+        3
+      ],
+      "ph_meta": 7.3,
+      "sol_pct": 4.2,
+      "inf_ml": [
+        125,
+        250
+      ],
+      "inf_min": 30,
+      "max_ml_24h": 1000,
+      "control_h": [
+        1,
+        4
+      ],
+      "mortalidad90": [
+        195,
+        193
+      ],
+      "dif_mort_pp": 0.4,
+      "ic_mort": [
+        -7.2,
+        8
+      ],
+      "p": 0.91,
+      "trr": [
+        109,
+        157
+      ],
+      "dif_trr_pp": -15.5,
+      "ic_trr": [
+        -23.1,
+        -7.8
+      ]
+    },
+    "soda": {
+      "fecha": "2026-06-12",
+      "n_random": 500,
+      "grupos": [
+        245,
+        255
+      ],
+      "n_analizado": [
+        244,
+        254
+      ],
+      "ph_menor": 7.3,
+      "exceso_base_max": -4,
+      "paco2_max": [
+        45,
+        50
+      ],
+      "inf_max_h": 5,
+      "resultado": [
+        98,
+        100
+      ],
+      "dif_pp": 1.2,
+      "ic": [
+        -7.1,
+        9.4
+      ],
+      "p": 0.78,
+      "trr_pct": [
+        16.8,
+        20.9
+      ],
+      "dif_trr_pp": -3.9,
+      "ic_trr": [
+        -10.6,
+        2.7
+      ]
+    },
+    "meta": {
+      "n": 1544,
+      "ensayos": 4,
+      "rr_mort": 0.94,
+      "cri_mort": [
+        0.73,
+        1.22
+      ],
+      "rr_trr": 0.74,
+      "cri_trr": [
+        0.59,
+        0.98
+      ],
+      "prob_mort_pct": 72.1,
+      "prob_trr_pct": 97.2
+    },
+    "bihca": {
+      "fecha": "2026-06-11",
+      "n_random": 913,
+      "n_analizado": 779,
+      "grupos": [
+        372,
+        407
+      ],
+      "rce": [
+        146,
+        150
+      ],
+      "rr": 1.05,
+      "ic": [
+        0.88,
+        1.24
+      ],
+      "p": 0.62,
+      "max_mmol_estudio": 100,
+      "exclusion_indicacion": true
+    },
+    "ilcor": {
+      "fecha": "2026-11-01",
+      "borrador": true,
+      "etiqueta_nueva": 2027,
+      "rutina": false
+    },
+    "rcuk_paro": {
+      "bicar_mmol": 50,
+      "ca_ml": 10,
+      "separar_lineas_o_lavado": true
+    },
+    "cad": {
+      "ph_menor": 7,
+      "mmol": 100,
+      "agua_ml": 400,
+      "intervalo_h": 2,
+      "meta_ph_mayor": 7,
+      "volumen_final_confirmado": false
+    },
+    "presentacion": {
+      "pct": [
+        8.4,
+        4.2
+      ],
+      "mmol_ml": [
+        1,
+        0.5
+      ],
+      "masa_molar": 84.01,
+      "mg_na_mmol": 22.99
+    }
+  },
+  "barreras": {
+    "rutina_hk": false,
+    "vasopresor": false,
+    "ph_aislado": false,
+    "beneficio_supervivencia": false,
+    "todos_choques": false,
+    "demorar_dialisis": false,
+    "paro_rutina": false,
+    "paro_sin_causa": false,
+    "borrador_como_final": false,
+    "meta_uci_cad": false,
+    "volumen_final_inferido": false,
+    "equivalencia_volumen": false,
+    "autocorregir_norma": false,
+    "inferir_concentracion": false,
+    "sustitucion_oral": false,
+    "sin_reevaluacion": false,
+    "mezcla_calcio": false,
+    "compensar_hipoventilacion": false,
+    "extrapolar_poblacion": false,
+    "stock_aprobado": false
+  },
+  "hallazgos": [
+    {
+      "id": "BS01",
+      "barrera": "No bicarbonato rutinario en hipercalemia"
+    },
+    {
+      "id": "BS02",
+      "barrera": "No usar como vasopresor"
+    },
+    {
+      "id": "BS03",
+      "barrera": "No activar por pH aislado"
+    },
+    {
+      "id": "BS04",
+      "barrera": "No declarar beneficio de supervivencia"
+    },
+    {
+      "id": "BS05",
+      "barrera": "No generalizar a todos los choques"
+    },
+    {
+      "id": "BS06",
+      "barrera": "No demorar diálisis urgente"
+    },
+    {
+      "id": "BS07",
+      "barrera": "No bicarbonato rutinario durante RCP"
+    },
+    {
+      "id": "BS08",
+      "barrera": "No extrapolar a paro sin causa específica"
+    },
+    {
+      "id": "BS09",
+      "barrera": "No presentar borrador como norma final"
+    },
+    {
+      "id": "BS10",
+      "barrera": "No transferir meta de UCI"
+    },
+    {
+      "id": "BS11",
+      "barrera": "No inferir volumen final"
+    },
+    {
+      "id": "BS12",
+      "barrera": "No equivalencia por volumen"
+    },
+    {
+      "id": "BS13",
+      "barrera": "No autocorregir dato ambiguo"
+    },
+    {
+      "id": "BS14",
+      "barrera": "No completar concentración por inferencia"
+    },
+    {
+      "id": "BS15",
+      "barrera": "No sustituir por polvo oral o mezcla"
+    },
+    {
+      "id": "BS16",
+      "barrera": "No continuar sin reevaluación"
+    },
+    {
+      "id": "BS17",
+      "barrera": "No mezclar con calcio"
+    },
+    {
+      "id": "BS18",
+      "barrera": "No compensar hipoventilación con bicarbonato"
+    },
+    {
+      "id": "BS19",
+      "barrera": "No extrapolar dosis por población o tóxico"
+    },
+    {
+      "id": "BS20",
+      "barrera": "No declarar disponibilidad ni pauta aprobada"
+    }
+  ]
+}
