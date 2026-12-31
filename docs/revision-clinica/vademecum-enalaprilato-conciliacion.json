@@ -1,0 +1,589 @@
+{
+  "solo_documental": true,
+  "aprobado": false,
+  "ipp_colombiano_verificado": false,
+  "stock_ips": false,
+  "dosis_activada": false,
+  "dilucion_operativa": null,
+  "velocidad_operativa": null,
+  "fuente_cum": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+  "fecha_colombia": "2026-12-31",
+  "padre": "9ae1035b038922cab68a8156dc93e6426a0e77f4",
+  "atc": "C09AA02",
+  "registro_iv_vigente_verificado": false,
+  "base_previa": "237ff6efb1cb60408264996a53490853d0426de0",
+  "consulta": {
+    "filas": 84,
+    "cum_unicos_orales": 57,
+    "expedientes_orales": 8,
+    "activos_nominales_orales": 31,
+    "muestras_activas_orales": 6,
+    "inactivos_orales": 26,
+    "reutilizados": 57,
+    "nuevos": 0,
+    "cum_iv": 0,
+    "directa_expedientes": 14,
+    "filas_directas": 84
+  },
+  "consulta_where": "atc='C09AA02' or upper(principioactivo) like '%ENALAPRIL%' or upper(producto) like '%ENALAPRIL%' or upper(principioactivo) like '%VASOTEC%' or upper(producto) like '%VASOTEC%' or upper(principioactivo) like '%ENAP%' or upper(producto) like '%ENAP%' or upper(principioactivo) like '%RENITEC%' or upper(producto) like '%RENITEC%' or upper(principioactivo) like '%ENALAPRILAT%' or upper(producto) like '%ENALAPRILAT%' or upper(principioactivo) like '%ENALAPRILATO%' or upper(producto) like '%ENALAPRILATO%'",
+  "rutas_contraste": [
+    [
+      "Urgencias",
+      "Cardiovascular",
+      "Emergencia hipertensiva"
+    ]
+  ],
+  "rutas_barrera": [
+    [
+      "Consulta externa",
+      "Enfermedades crónicas",
+      "Hipertensión arterial"
+    ],
+    [
+      "Consulta externa",
+      "Enfermedades crónicas",
+      "Enfermedad renal crónica"
+    ],
+    [
+      "Urgencias",
+      "Cardiovascular",
+      "Síndrome coronario agudo"
+    ],
+    [
+      "Urgencias",
+      "Cardiovascular",
+      "Insuficiencia cardíaca aguda"
+    ],
+    [
+      "Urgencias",
+      "Cardiovascular",
+      "Choque cardiogénico"
+    ],
+    [
+      "Urgencias",
+      "Neurológico",
+      "Déficit neurológico agudo"
+    ],
+    [
+      "Urgencias",
+      "Ginecoobstetricia",
+      "Trastornos hipertensivos del embarazo"
+    ]
+  ],
+  "grupos_orales_contraste": [
+    {
+      "expediente": "19955429",
+      "producto": "ENALAPRIL TABLETAS 20 MG",
+      "titular": "ANGLOPHARMA S.A.",
+      "registrosanitario": "INVIMA 2023M-0005089-R2",
+      "estadoregistro": "Vigente",
+      "atc": "C09AA02",
+      "formafarmaceutica": "TABLETA",
+      "vias": [
+        "ORAL"
+      ],
+      "cum": [
+        "19955429-1",
+        "19955429-2",
+        "19955429-3",
+        "19955429-4",
+        "19955429-5"
+      ],
+      "activos_nominales": 5,
+      "muestras_activas": 0,
+      "pagina": 97,
+      "listado": "146422",
+      "habilitado_iv": false,
+      "stock_ips": false
+    },
+    {
+      "expediente": "19999405",
+      "producto": "PRESUREN 20 MG TABLETAS",
+      "titular": "PATMAR S.A.",
+      "registrosanitario": "INVIMA 2010M-0010318",
+      "estadoregistro": "Vigente",
+      "atc": "C09AA02",
+      "formafarmaceutica": "TABLETA",
+      "vias": [
+        "ORAL"
+      ],
+      "cum": [
+        "19999405-1",
+        "19999405-2",
+        "19999405-3",
+        "19999405-4",
+        "19999405-5",
+        "19999405-6"
+      ],
+      "activos_nominales": 6,
+      "muestras_activas": 0,
+      "pagina": 150,
+      "listado": "146422",
+      "habilitado_iv": false,
+      "stock_ips": false
+    },
+    {
+      "expediente": "20004918",
+      "producto": "DONAPRIL TABLETAS",
+      "titular": "BIOQUIFAR PHARMACEUTICA S.A.",
+      "registrosanitario": "INVIMA 2019M-0009929-R1",
+      "estadoregistro": "Vigente",
+      "atc": "C09AA02",
+      "formafarmaceutica": "TABLETA",
+      "vias": [
+        "ORAL"
+      ],
+      "cum": [
+        "20004918-1",
+        "20004918-2",
+        "20004918-3",
+        "20004918-4",
+        "20004918-5",
+        "20004918-6"
+      ],
+      "activos_nominales": 6,
+      "muestras_activas": 0,
+      "pagina": 157,
+      "listado": "146422",
+      "habilitado_iv": false,
+      "stock_ips": false
+    },
+    {
+      "expediente": "23186",
+      "producto": "RENITEC® 5 MG TABLETAS",
+      "titular": "ORGANON LLC",
+      "registrosanitario": "INVIMA 2021 M-007552-R4",
+      "estadoregistro": "Vigente",
+      "atc": "C09AA02",
+      "formafarmaceutica": "TABLETA",
+      "vias": [
+        "ORAL"
+      ],
+      "cum": [
+        "23186-1",
+        "23186-10",
+        "23186-11",
+        "23186-2",
+        "23186-3",
+        "23186-4",
+        "23186-5",
+        "23186-7",
+        "23186-8",
+        "23186-9"
+      ],
+      "activos_nominales": 1,
+      "muestras_activas": 0,
+      "pagina": 4,
+      "listado": "146422",
+      "habilitado_iv": false,
+      "stock_ips": false
+    },
+    {
+      "expediente": "23187",
+      "producto": "RENITEC® 20 MG TABLETAS",
+      "titular": "ORGANON LLC",
+      "registrosanitario": "INVIMA 2021M-007550-R4",
+      "estadoregistro": "Vigente",
+      "atc": "C09AA02",
+      "formafarmaceutica": "TABLETA",
+      "vias": [
+        "ORAL"
+      ],
+      "cum": [
+        "23187-1",
+        "23187-10",
+        "23187-11",
+        "23187-12",
+        "23187-2",
+        "23187-3",
+        "23187-4",
+        "23187-5",
+        "23187-6",
+        "23187-7",
+        "23187-8",
+        "23187-9"
+      ],
+      "activos_nominales": 1,
+      "muestras_activas": 0,
+      "pagina": 4,
+      "listado": "146422",
+      "habilitado_iv": false,
+      "stock_ips": false
+    },
+    {
+      "expediente": "36123",
+      "producto": "ENALAPRIL20 MG",
+      "titular": "TECNOQUIMICAS S.A.",
+      "registrosanitario": "INVIMA 2019 M-011527-R3",
+      "estadoregistro": "Vigente",
+      "atc": "C09AA02",
+      "formafarmaceutica": "TABLETA",
+      "vias": [
+        "ORAL"
+      ],
+      "cum": [
+        "36123-1",
+        "36123-2",
+        "36123-3",
+        "36123-4",
+        "36123-5",
+        "36123-6",
+        "36123-7"
+      ],
+      "activos_nominales": 5,
+      "muestras_activas": 3,
+      "pagina": 15,
+      "listado": "146422",
+      "habilitado_iv": false,
+      "stock_ips": false
+    },
+    {
+      "expediente": "36124",
+      "producto": "ENALAPRIL MALEATO 5 MG TABLETAS",
+      "titular": "TECNOQUIMICAS S.A.",
+      "registrosanitario": "INVIMA 2022M-011529-R3",
+      "estadoregistro": "Vigente",
+      "atc": "C09AA02",
+      "formafarmaceutica": "TABLETA",
+      "vias": [
+        "ORAL"
+      ],
+      "cum": [
+        "36124-1",
+        "36124-2",
+        "36124-3",
+        "36124-4",
+        "36124-5",
+        "36124-6"
+      ],
+      "activos_nominales": 6,
+      "muestras_activas": 3,
+      "pagina": 15,
+      "listado": "146422",
+      "habilitado_iv": false,
+      "stock_ips": false
+    },
+    {
+      "expediente": "43757",
+      "producto": "ENALAPRIL MALEATO 5 MG TABLETAS",
+      "titular": "PENTACOOP S.A.",
+      "registrosanitario": "INVIMA 2018M-012662-R3",
+      "estadoregistro": "Vigente",
+      "atc": "C09AA02",
+      "formafarmaceutica": "TABLETA",
+      "vias": [
+        "ORAL"
+      ],
+      "cum": [
+        "43757-1",
+        "43757-2",
+        "43757-3",
+        "43757-4",
+        "43757-5"
+      ],
+      "activos_nominales": 1,
+      "muestras_activas": 0,
+      "pagina": 24,
+      "listado": "146422",
+      "habilitado_iv": false,
+      "stock_ips": false
+    }
+  ],
+  "grupos_iv": [],
+  "historicos_iv": [
+    {
+      "expediente": "41120",
+      "producto": "RENITEC I.Y. (RECONSTRUIDO)",
+      "registro": "M-014201",
+      "vencimiento": "2003-05-25",
+      "pagina": 173,
+      "estado": "vencido",
+      "cum": 0,
+      "habilitado": false
+    },
+    {
+      "expediente": "41969",
+      "producto": "BIOCRONIL I.V.",
+      "registro": "M-013558",
+      "vencimiento": "2002-11-05",
+      "pagina": 189,
+      "estado": "vencido",
+      "cum": 0,
+      "habilitado": false
+    },
+    {
+      "expediente": "50352",
+      "producto": "ENALAPRILATO INYECTABLE",
+      "registro": "INVIMA M-14244",
+      "vencimiento": "2010-03-24",
+      "pagina": 332,
+      "estado": "vencido",
+      "cum": 0,
+      "habilitado": false
+    },
+    {
+      "expediente": "19969455",
+      "producto": "ENALAPRILAT INJECTION",
+      "registro": "INVIMA 2006M-0006277",
+      "vencimiento": "2016-09-06",
+      "pagina": 894,
+      "estado": "vencido",
+      "cum": 0,
+      "habilitado": false
+    }
+  ],
+  "temporales_orales": [
+    {
+      "expediente": "44569",
+      "registro": "INVIMA 2023M-012985-R4",
+      "pagina": 4,
+      "cum": 0,
+      "habilitado_iv": false
+    },
+    {
+      "expediente": "20028986",
+      "registro": "INVIMA 2016M-0011950-R1",
+      "pagina": 27,
+      "cum": 0,
+      "habilitado_iv": false
+    }
+  ],
+  "fuentes": {
+    "norma": "https://www.invima.gov.co/biblioteca/download/145976#page=107",
+    "suministro": "https://www.invima.gov.co/biblioteca/download/146334#page=22",
+    "mvnd": "https://www.invima.gov.co/biblioteca/download/146189",
+    "minsalud": "https://www.minsalud.gov.co/Documentos%20y%20Publicaciones/Gu%C3%ADa%20para%20manejo%20de%20urgencias%20-Tomo%20I.pdf#page=380",
+    "aha": "https://doi.org/10.1161/CIR.0000000000001356",
+    "aha_errata": "https://doi.org/10.1161/CIR.0000000000001448",
+    "acs": "https://doi.org/10.1161/CIR.0000000000001309",
+    "esc_hf": "https://doi.org/10.1093/eurheartj/ehag100",
+    "hun": "https://www.hun.edu.co/sites/default/files/2025-03/02_20_ECBE_HemorragiaSubaracnoidea.pdf#page=41",
+    "label": "https://www.dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=5d398da1-020c-ccb1-a775-ce8e0b29d621&type=pdf",
+    "label2": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=eabae489-e254-4987-ab90-7cda20a6f856",
+    "entresto": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=000dc81d-ab91-450c-8eae-8eb74e72296f",
+    "enalapril_oral": "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9391b8d8-2217-4838-8976-1a5ad90ef4ca",
+    "aaem": "https://www.aaem.org/wp-content/uploads/2023/05/111920FAngiofrPost.pdf",
+    "wao": "https://www.worldallergyorganizationjournal.org/article/S1939455120303756/pdf",
+    "consensus": "https://pubmed.ncbi.nlm.nih.gov/1495520/",
+    "ayaz": "https://pubmed.ncbi.nlm.nih.gov/28032307/"
+  },
+  "contraste": {
+    "norma": {
+      "pagina": 107,
+      "mg_ml": 1,
+      "mg_vial_1ml": 1.25,
+      "mg_vial_sin_volumen": 2,
+      "cum_iv": 0,
+      "suministro_oral_pagina": 22,
+      "fila": 151,
+      "mvnd_iv_encontrado": false
+    },
+    "minsalud": {
+      "pagina_tabla": 380,
+      "tabla": 7,
+      "literal_farmaco": "Enalapril",
+      "literal_max_mcg_kg_min": 300,
+      "figura_pagina": 381,
+      "figura_max_mg_q6h": 5,
+      "captura_pdf_verificada": false,
+      "usar_tasa_literal": false
+    },
+    "aha": {
+      "inicio_mg": 1.25,
+      "infusion_min": 5,
+      "max_mg_dosis": 5,
+      "intervalo_h": 6,
+      "literal_max_mg_24h": 50,
+      "max_aritmetico_mg_24h": 20,
+      "usar_50mg": false,
+      "errata_labetalol": true,
+      "errata_enalaprilat_identificada": false,
+      "contra_embarazo": true,
+      "evitar_iam": true,
+      "evitar_estenosis_bilateral": true
+    },
+    "hun": {
+      "codigo": "IN-EC-36",
+      "version": "001",
+      "pagina": 40,
+      "tabla": 4,
+      "inicio_mg": 0.625,
+      "posteriores_mg": [
+        1.25,
+        5
+      ],
+      "intervalo_h": 6,
+      "stock_confirmado": false
+    },
+    "us": {
+      "revision": "2023-04",
+      "empaque_revision": "2024-06",
+      "indicacion": "HTA cuando vía oral no es práctica",
+      "mg_anhidro_ml": 1.25,
+      "viales_ml": [
+        1,
+        2
+      ],
+      "viales_mg": [
+        1.25,
+        2.5
+      ],
+      "benzilico_mg_ml": 9,
+      "usual_mg": 1.25,
+      "infusion_min": 5,
+      "intervalo_h": 6,
+      "max_estudiado_mg_q6h": 5,
+      "duracion_dosis_alta_h": 36,
+      "experiencia_insuficiente_mayor_mg_dia": 20,
+      "estudios_hta_max_h": 48,
+      "otros_estudios_dias": 7,
+      "inicio_alto_riesgo_mg_max": 0.625,
+      "alto_riesgo_min": [
+        5,
+        60
+      ],
+      "hipotension_observada_normotenso_mg": 0.2,
+      "crcl_umbral_ml_min": 30,
+      "crcl_menor_igual_inicio": 0.625,
+      "crcl_mayor_inicio": 1.25,
+      "repetir_mg": 0.625,
+      "repetir_h": 1,
+      "posterior_mg": 1.25,
+      "posterior_intervalo_h": 6,
+      "oral_conversion_crcl_mayor_mg_dia": 5,
+      "oral_conversion_crcl_menor_igual_mg_dia": 2.5,
+      "diluyente_max_ml": 50,
+      "diluyentes": [
+        "D5W",
+        "SSN 0,9%",
+        "SSN 0,9% en D5W",
+        "D5W en Ringer lactato",
+        "ISOLYTE E"
+      ],
+      "actividad_h_ambiente": 24,
+      "almacen_c": [
+        20,
+        25
+      ],
+      "inicio_min": 15,
+      "pico_h": [
+        1,
+        4
+      ],
+      "duracion_h_aprox": 6,
+      "vida_media_acumulacion_h": 11,
+      "excrecion_urinaria_pct_mayor": 90,
+      "dializable_ml_min": 62,
+      "seguridad_ped_establecida": false,
+      "embarazo_evitar": true,
+      "washout_arnI_explicito_label_antiguo": false,
+      "aliskiren_explicito_label_antiguo": false,
+      "epi_subcutanea_literal": true
+    },
+    "interacciones": {
+      "arni_lavado_h": 36,
+      "ambas_direcciones": true,
+      "ace_arb_combinar": false,
+      "aliskiren_diabetes_contra": true,
+      "suspecha_angioedema_suspenderevite_clase": true,
+      "angioedema_ace_epinefrina_rutina": false,
+      "anafilaxia_epi_im": true,
+      "subcutanea_automatico": false
+    },
+    "evidencia": {
+      "consensus_n": [
+        3044,
+        3046
+      ],
+      "consensus_rr_muerte": 1.1,
+      "consensus_ic95": [
+        0.93,
+        1.29
+      ],
+      "consensus_hipotension_pct": [
+        12,
+        3
+      ],
+      "ayaz_n": 103,
+      "ayaz_pas_baseline": 195.2,
+      "ayaz_pas_delta_3h": -30.5,
+      "ayaz_hipotension_n": 2,
+      "ayaz_hipotension_pct": 1.9,
+      "ayaz_control": false
+    }
+  },
+  "barreras": {
+    "usar_oral_como_iv": false,
+    "duplicar_cum": false,
+    "reactivar_vencido": false,
+    "asumir_stock_por_norma": false,
+    "usar_max_300_mcg_kg_min": false,
+    "usar_50mg_24h": false,
+    "usar_titulacion_rapida": false,
+    "usar_mg_kg_por_error": false,
+    "usar_crcl_egfr_intercambiable": false,
+    "repetir_sin_reevaluacion": false,
+    "usar_0_625_como_seguro_choque": false,
+    "diluir_en_rl_solo_por_d5_rl": false,
+    "usar_24h_como_esterilidad": false,
+    "usar_vial_2mg_sin_volumen": false,
+    "usar_pediatria_por_extrapolacion": false,
+    "usar_gestacion": false,
+    "usar_iam_agudo_iv": false,
+    "usar_estenosis_bilateral": false,
+    "usar_hiperkalemia_sin_evaluar": false,
+    "usar_ace_arnI_dentro36h": false,
+    "usar_dual_ras": false,
+    "usar_aliskiren_dm": false,
+    "usar_epinefrina_sc_automatica": false,
+    "usar_terapias_angioedema_rutina": false,
+    "reexponer_ace_angioedema": false,
+    "retrasar_via_aerea": false,
+    "retrasar_remision": false,
+    "usar_falla_aguda_por_estudio_observacional": false
+  },
+  "hallazgos": [
+    "ENA01",
+    "ENA02",
+    "ENA03",
+    "ENA04",
+    "ENA05",
+    "ENA06",
+    "ENA07",
+    "ENA08",
+    "ENA09",
+    "ENA10",
+    "ENA11",
+    "ENA12",
+    "ENA13",
+    "ENA14",
+    "ENA15",
+    "ENA16",
+    "ENA17",
+    "ENA18",
+    "ENA19",
+    "ENA20"
+  ],
+  "guardas": {
+    "ENA01": "No intercambiar enalapril maleato y enalaprilato",
+    "ENA02": "No duplicar ni contar oral como disponibilidad IV",
+    "ENA03": "No reactivar por nombre o registro vencido",
+    "ENA04": "No construir concentración a partir de norma",
+    "ENA05": "No importar tasa discordante ni interpretar como pauta",
+    "ENA06": "No programar límite de 50mg ni inferir errata oficial",
+    "ENA07": "No indicar por una cifra sola",
+    "ENA08": "No repetir por falta de efecto inmediato",
+    "ENA09": "No utilizar fórmula de renal no validada en LRA",
+    "ENA10": "No asumir baja dosis segura en hipoperfusión",
+    "ENA11": "No extrapolar a 1mg/mL o vial 2mg sin volumen",
+    "ENA12": "No trasladar compatibilidad ni confundir volumen final",
+    "ENA13": "No tratar duración de estudio como prescripción",
+    "ENA14": "No extrapolar administración ni asumir seguridad",
+    "ENA15": "No sustituir IECA oral por IV en IAM",
+    "ENA16": "No generalizar eficacia ni usar en choque",
+    "ENA17": "No omitir barreras por etiqueta antigua",
+    "ENA18": "No usar automáticamente rescate SC o tratar bradicinina como anafilaxia",
+    "ENA19": "No continuar ante deterioro sin reevaluar",
+    "ENA20": "No sustituir ruta específica ni demorar remisión"
+  }
+}
