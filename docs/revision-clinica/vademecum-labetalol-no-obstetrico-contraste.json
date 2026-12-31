@@ -1,0 +1,378 @@
+{
+  "fecha_colombia": "2026-12-30",
+  "padre": "2a1d982125859925b5e6022eb01bcbdd8b272642",
+  "solo_documental": true,
+  "aprobado": false,
+  "dosis_activada": false,
+  "ipp_local_verificado": false,
+  "stock_ips": false,
+  "via_oral_local_verificada": false,
+  "premezcla_local_verificada": false,
+  "dilucion_operativa": null,
+  "velocidad_operativa": null,
+  "referencia_inventario": {
+    "archivo": "vademecum-productos-labetalol.json",
+    "sha": "bab5559785e2fd720d3c6b93018c35165a7b9622",
+    "filas": 19,
+    "expedientes_reutilizados": 5,
+    "cum_reutilizados": 15,
+    "cum_activos_nominales": 15,
+    "muestras": 1,
+    "nuevos_cum": 0,
+    "nuevos_expedientes_activos": 0
+  },
+  "rutas_contraste": [
+    [
+      "Urgencias",
+      "Cardiovascular",
+      "Emergencia hipertensiva"
+    ],
+    [
+      "Urgencias",
+      "Cardiovascular",
+      "Síndrome coronario agudo"
+    ],
+    [
+      "Urgencias",
+      "Neurológico",
+      "Déficit neurológico agudo"
+    ]
+  ],
+  "rutas_barrera": [
+    [
+      "Urgencias",
+      "Cardiovascular",
+      "Insuficiencia cardíaca aguda"
+    ],
+    [
+      "Urgencias",
+      "Cardiovascular",
+      "Choque cardiogénico"
+    ]
+  ],
+  "grupos": [
+    {
+      "expediente": "20004699",
+      "registro": "INVIMA 2019M-0009954-R1",
+      "pagina_146422": 156,
+      "ids_cum": [
+        "20004699-1"
+      ],
+      "activos": 1,
+      "muestras": 0,
+      "nominal_mg_ml": 5,
+      "nominal_mg_envase": 100,
+      "nominal_ml_envase": 20,
+      "ipp_verificado": false,
+      "stock": false
+    },
+    {
+      "expediente": "20068280",
+      "registro": "INVIMA 2014M-0015322",
+      "pagina_146422": 231,
+      "ids_cum": [
+        "20068280-1",
+        "20068280-2",
+        "20068280-3"
+      ],
+      "activos": 3,
+      "muestras": 1,
+      "nominal_mg_ml": 5,
+      "nominal_mg_envase": 100,
+      "nominal_ml_envase": 20,
+      "ipp_verificado": false,
+      "stock": false
+    },
+    {
+      "expediente": "20087030",
+      "registro": "INVIMA 2021M-0016610-R1",
+      "pagina_146422": 250,
+      "ids_cum": [
+        "20087030-1",
+        "20087030-2",
+        "20087030-3",
+        "20087030-4",
+        "20087030-5",
+        "20087030-6",
+        "20087030-7",
+        "20087030-8"
+      ],
+      "activos": 8,
+      "muestras": 0,
+      "nominal_mg_ml": 5,
+      "nominal_mg_envase": 100,
+      "nominal_ml_envase": 20,
+      "ipp_verificado": false,
+      "stock": false
+    },
+    {
+      "expediente": "20090031",
+      "registro": "INVIMA 2021M-0016765-R1",
+      "pagina_146422": 254,
+      "ids_cum": [
+        "20090031-1",
+        "20090031-2"
+      ],
+      "activos": 2,
+      "muestras": 0,
+      "nominal_mg_ml": 5,
+      "nominal_mg_envase": 100,
+      "nominal_ml_envase": 20,
+      "ipp_verificado": false,
+      "stock": false
+    },
+    {
+      "expediente": "20104881",
+      "registro": "INVIMA 2016M-0017141",
+      "pagina_146422": 274,
+      "ids_cum": [
+        "20104881-1"
+      ],
+      "activos": 1,
+      "muestras": 0,
+      "nominal_mg_ml": 5,
+      "nominal_mg_envase": 100,
+      "nominal_ml_envase": 20,
+      "ipp_verificado": false,
+      "stock": false
+    }
+  ],
+  "historicos": [
+    {
+      "expediente": "20021453",
+      "listado": "146416",
+      "pagina": 52,
+      "estado": "cancelado",
+      "linea_registro": "1272        20021453               DELTALOL                             LABETALOL                  INVIMA 2010M-0011753         Cancelado           IMPORTAR Y VENDER               LABORATORIOS DELTA S.A.S.",
+      "cum_localizados": 0,
+      "habilitado": false
+    },
+    {
+      "expediente": "20019548",
+      "listado": "146418",
+      "pagina": 74,
+      "estado": "negado",
+      "linea_registro": "1326      20019548                                                        LABETALOL                         Negado             IMPORTAR Y VENDER                 COMERCIAL MEDICA S.A.S.",
+      "cum_localizados": 0,
+      "habilitado": false
+    },
+    {
+      "expediente": "20045975",
+      "listado": "146418",
+      "pagina": 86,
+      "estado": "negado",
+      "linea_registro": "1534      20045975          LABETALOL INYECTABLE                 LABETALOL CLORHIDRATO                   Negado       IMPORTAR Y VENDER             KERN PHARMA S.L",
+      "cum_localizados": 0,
+      "habilitado": false
+    },
+    {
+      "expediente": "20260373",
+      "listado": "146418",
+      "pagina": 152,
+      "estado": "negado",
+      "linea_registro": "2730      20260373                                                  LABETALOL CLORHIDRATO                   Negado       IMPORTAR Y VENDER         VESALIUS PHARMA S.A.S.",
+      "cum_localizados": 0,
+      "habilitado": false
+    },
+    {
+      "expediente": "19950626",
+      "listado": "146421",
+      "pagina": 834,
+      "estado": "vencido",
+      "linea_registro": "16671     19950626    LABETALOL HCI INJECTION USP        LABETALOL HIDROCLORURO USP             INVIMA 2006M-0005403          Vencido        2016-03-06   IMPORTAR Y VENDER",
+      "cum_localizados": 0,
+      "habilitado": false
+    },
+    {
+      "expediente": "20025518",
+      "listado": "146421",
+      "pagina": 1010,
+      "estado": "vencido",
+      "linea_registro": "20177     20025518                                            LABETALOL HIDROCLORURO             INVIMA 2011M-0011837          Vencido        2016-02-14      FABRICAR Y VENDER                 MEDYSEH LTDA.",
+      "cum_localizados": 0,
+      "habilitado": false
+    },
+    {
+      "expediente": "20051463",
+      "listado": "146421",
+      "pagina": 1050,
+      "estado": "vencido",
+      "linea_registro": "20977     20051463                                             LABETALOL CLORHIDRATO              INVIMA 2013M-0014429          Vencido        2018-08-14       IMPORTAR Y VENDER          SEVEN PHARMA COLOMBIA S.A.S.",
+      "cum_localizados": 0,
+      "habilitado": false
+    },
+    {
+      "expediente": "20082708",
+      "listado": "146421",
+      "pagina": 1081,
+      "estado": "vencido",
+      "linea_registro": "21600     20082708                                               LABETALOL CLORHIDRATO               INVIMA 2015M-0016022        Vencido        2021-10-01      FABRICAR Y VENDER             PROCLIN PHARMA S.A.",
+      "cum_localizados": 0,
+      "habilitado": false
+    }
+  ],
+  "expediente_no_confirmado": "20083303",
+  "suministro": {
+    "listado": "146334",
+    "pagina": 82,
+    "numero": 201,
+    "fecha_estado": "2026-06-30",
+    "estado": "No desabastecido",
+    "stock_ips": false
+  },
+  "catalogos": {
+    "blaskov_registro": "2014M-0015322",
+    "blaskov_ipp": false,
+    "blaskov_literal_contraindicacion": "hipertensión severa y prolongada",
+    "discrepa_de_hipotension": true,
+    "calier_ipp": false,
+    "ryan_ipp": false,
+    "diblorec_registro_catalogo": "2011M-0011837",
+    "diblorec_expediente_catalogo": "20025518",
+    "diblorec_estado_catalogo": "vencido",
+    "diblorec_expediente_actual": "20104881"
+  },
+  "contraste": {
+    "errata": {
+      "dois": [
+        "10.1161/CIR.0000000000001448",
+        "10.1161/HYP.0000000000000264",
+        "10.1016/j.jacc.2026.04.021"
+      ],
+      "intervalo_erroneo_min": 2,
+      "intervalo_corregido_min": 10,
+      "intervalo_erroneo_habilitado": false,
+      "aha_inicial_mg_kg": [
+        0.3,
+        1
+      ],
+      "aha_inicial_max_mg": 20,
+      "aha_perfusion_mg_kg_h": [
+        0.4,
+        1
+      ],
+      "aha_perfusion_max_mg_kg_h": 3,
+      "aha_acumulado_mg_24h": 300
+    },
+    "aemps": {
+      "carga_fija_mg": 50,
+      "duracion_min_min": 1,
+      "intervalo_min": 5,
+      "bolo_total_mg": 200,
+      "posiam_mg_h": [
+        15,
+        120
+      ],
+      "otras_mg_min": 2,
+      "dilucion_mg_ml": 1,
+      "bicarbonato_incompatible_pct": 4.2,
+      "ssn_sola_confirmada": false
+    },
+    "hikma": {
+      "inicial_mg_kg": 0.25,
+      "inicial_max_mg": 20,
+      "duracion_min": 2,
+      "intervalo_min": 10,
+      "adicional_encabezado_mg": [
+        40,
+        80
+      ],
+      "adicional_cuerpo_mg": [
+        20,
+        80
+      ],
+      "perfusion_mg_min": 2,
+      "seguridad_mayor_300_mg_no_establecida": true,
+      "bolsas_mg_ml": 1,
+      "vial_mg_ml": 5,
+      "aditivos_bolsa": false
+    },
+    "onesource": {
+      "inicial_fijo_mg": 20,
+      "intervalo_min": 10,
+      "duracion_min": 2,
+      "adicional_mg": [
+        40,
+        80
+      ],
+      "acumulado_mg": 300,
+      "mg_total_solucion": 200,
+      "volumen_medicamento_ml": 40,
+      "volumen_diluyente_ml": [
+        160,
+        250
+      ],
+      "volumen_nominal_final_ml": [
+        200,
+        290
+      ],
+      "compatibilidad_ensayada_mg_ml": [
+        1.25,
+        3.75
+      ],
+      "bicarbonato_incompatible_pct": 5,
+      "ssn_sola_confirmada": true
+    },
+    "obstetrico": {
+      "intervalo_min": 20,
+      "no_transferir": true
+    },
+    "neuro": {
+      "hun_texto_duracion_sin_unidad": "1-2",
+      "aha2019_duracion_min": [
+        1,
+        2
+      ],
+      "aha2019_repeticiones": 1,
+      "no_reinyeccion_cada_1_2_min": true,
+      "no_meta_hic_sin_imagen": true
+    },
+    "clue": {
+      "n": 226,
+      "nicardipino": 110,
+      "labetalol": 116,
+      "odds_ratio": 2.73,
+      "ic95": [
+        1.1,
+        6.7
+      ],
+      "minutos": 30,
+      "no_prueba_mortalidad": true
+    },
+    "barreras": {
+      "edema_pulmonar_beta": false,
+      "shock_beta": false,
+      "iv_por_cifra": false,
+      "sustitucion_automatica": false,
+      "demorar_traslado": false,
+      "ajuste_renal_universal": false,
+      "reiniciar_lesion_hepatica": false,
+      "movilizar_sin_comprobar": false,
+      "trasladar_esmolol_48h": false,
+      "diálisis_remueve_pct_menor_que": 1,
+      "ortostatismo_h": 3
+    }
+  },
+  "hallazgos": [
+    "LABN01",
+    "LABN02",
+    "LABN03",
+    "LABN04",
+    "LABN05",
+    "LABN06",
+    "LABN07",
+    "LABN08",
+    "LABN09",
+    "LABN10",
+    "LABN11",
+    "LABN12",
+    "LABN13",
+    "LABN14",
+    "LABN15",
+    "LABN16",
+    "LABN17",
+    "LABN18",
+    "LABN19",
+    "LABN20"
+  ]
+}
