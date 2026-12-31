@@ -1,0 +1,448 @@
+{
+  "version": 1,
+  "fecha_colombia": "2026-12-31",
+  "padre": "2ece737ca5604f19958e1697fca3a1ec8ac531bc",
+  "base_hipercalemia": "c388734901f8da971b47b1608a1a17aa46351a08",
+  "ruta": [
+    "Urgencias",
+    "Endocrino y metabólico",
+    "Hipercalemia"
+  ],
+  "solo_documental": true,
+  "dosis_activada": false,
+  "aprobado": false,
+  "motor_modificado": false,
+  "fuente_cum": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+  "conteos": {
+    "filas": 26,
+    "expedientes": 3,
+    "cum": 11,
+    "activos": 11,
+    "muestras": 3,
+    "no_muestras": 8,
+    "grupos_nuevos": 2,
+    "patiromer_cum": 0,
+    "resina_sodica_cum": 0,
+    "temporales_sin_cum": 1,
+    "insertos_finales": 0
+  },
+  "productos": [
+    {
+      "expediente": "20052492",
+      "producto": "KELASSENS ®",
+      "registro": "INVIMA 2023M-0014049-R2",
+      "titular": "NUTRABIOTICS S.A.S",
+      "atc": "V03AE01",
+      "principio": "POLIESTIRENO SULFONATO DE CALCIO",
+      "cantidad_g": 99.0,
+      "unidadreferencia": "100 G DE POLVO PARA RECONSTITUR A SUSPENSION ORAL",
+      "pagina_vigentes": 211,
+      "cum": [
+        {
+          "codigo": "20052492-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "via": "ORAL",
+          "descripcion": "CAJA CON 6 SACHET DE POLIESTER-FOIL DE ALUMINIO POR 15 G CADA UNO",
+          "cantidad": "6",
+          "ium": null,
+          "filas": 2
+        },
+        {
+          "codigo": "20052492-2",
+          "estado": "Activo",
+          "muestra": "No",
+          "via": "ORAL",
+          "descripcion": "CAJA CON 12 SACHET DE POLIESTER-FOIL DE ALUMINIO POR 15 G CADA UNO",
+          "cantidad": "12",
+          "ium": null,
+          "filas": 2
+        },
+        {
+          "codigo": "20052492-3",
+          "estado": "Activo",
+          "muestra": "No",
+          "via": "ORAL",
+          "descripcion": "CAJA CON 26 SACHET DE POLIESTER-FOIL DE ALUMINIO POR 15 G CADA UNO",
+          "cantidad": "26",
+          "ium": null,
+          "filas": 2
+        },
+        {
+          "codigo": "20052492-4",
+          "estado": "Activo",
+          "muestra": "Si",
+          "via": "ORAL",
+          "descripcion": "CAJA PORTA MUESTRA MEDICA CON 2 SACHETS DE POLIÉSTER-FOIL DE ALUMINIO POR 15 G CADA UNO",
+          "cantidad": "2",
+          "ium": null,
+          "filas": 2
+        },
+        {
+          "codigo": "20052492-5",
+          "estado": "Activo",
+          "muestra": "No",
+          "via": "ORAL",
+          "descripcion": "FRASCO POR 100 G CON LINNER. CON O SIN TERMOENCOGIBLE EN CAJA PLEGADIZA CON CUCHARA DISPENSADORA DE 5G EN POLIESTIRENO CRISTAL.",
+          "cantidad": "100",
+          "ium": null,
+          "filas": 2
+        },
+        {
+          "codigo": "20052492-6",
+          "estado": "Activo",
+          "muestra": "No",
+          "via": "ORAL",
+          "descripcion": "FRASCO POR 200 G CON LINNER. CON O SIN TERMOENCOGIBLE EN CAJA PLEGADIZA CON CUCHARA DISPENSADORA DE 5G EN POLIESTIRENO CRISTAL.",
+          "cantidad": "200",
+          "ium": null,
+          "filas": 2
+        },
+        {
+          "codigo": "20052492-7",
+          "estado": "Activo",
+          "muestra": "No",
+          "via": "ORAL",
+          "descripcion": "RASCO POR 400 G CON LINNER. CON O SIN TERMOENCOGIBLE EN CAJA PLEGADIZA CON CUCHARA DISPENSADORA DE 5G EN POLIESTIRENO CRISTAL.",
+          "cantidad": "400",
+          "ium": null,
+          "filas": 2
+        }
+      ],
+      "inserto_final_verificado": false,
+      "stock_ips": false
+    },
+    {
+      "expediente": "20176758",
+      "producto": "LOKELMA 10G",
+      "registro": "INVIMA 2021M-0020486",
+      "titular": "ASTRAZENECA COLOMBIA S.A.S",
+      "atc": "V03AE10",
+      "principio": "CICLOSILICATO DE SODIO Y ZIRCONIO",
+      "cantidad_g": 10.0,
+      "unidadreferencia": "SACHET",
+      "pagina_vigentes": 347,
+      "cum": [
+        {
+          "codigo": "20176758-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "via": "ORAL",
+          "descripcion": "1C1038171000100- CICLOSILICATO DE SODIO Y ZIRCONIO 10 G POLVOS PARA RECONSTITUIR ORAL (LOKELMA) SOBRE 1 U / CAJA X 3 - CAJA POR 3 SACHETS DE PET/AL/PEBD CON POLVO PARA RECONSTITUIR PORSIN DATO10 G C/U",
+          "cantidad": "3",
+          "ium": "1C1038171000100",
+          "filas": 3
+        },
+        {
+          "codigo": "20176758-2",
+          "estado": "Activo",
+          "muestra": "Si",
+          "via": "ORAL",
+          "descripcion": "MUESTRA MEDICA: CAJA POR 3 SACHETS DE PET/AL/PEBD CON POLVO PARA RECONSTITUIR POR 10 G C/U.",
+          "cantidad": "3",
+          "ium": null,
+          "filas": 3
+        }
+      ],
+      "inserto_final_verificado": false,
+      "stock_ips": false
+    },
+    {
+      "expediente": "20178017",
+      "producto": "LOKELMA 5G",
+      "registro": "INVIMA 2021M-0020557",
+      "titular": "ASTRAZENECA COLOMBIA S.A.S.",
+      "atc": "V03AE10",
+      "principio": "CICLOSILICATO DE SODIO Y ZIRCONIO",
+      "cantidad_g": 5.0,
+      "unidadreferencia": "SACHET",
+      "pagina_vigentes": 349,
+      "cum": [
+        {
+          "codigo": "20178017-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "via": "ORAL",
+          "descripcion": "1C1038161000100 - CICLOSILICATO DE SODIO Y ZIRCONIO 5 G POLVOS PARA RECONSTITUIR ORAL (LOKELMA) SOBRE 1U / CAJA X 30- CAJA POR 30 SACHETS DE PET/AL/PEBD CON POLVO PARA RECONSTITUIR PORSIN DATO5 G C/U.",
+          "cantidad": "30",
+          "ium": "1C1038161000100",
+          "filas": 3
+        },
+        {
+          "codigo": "20178017-2",
+          "estado": "Activo",
+          "muestra": "Si",
+          "via": "ORAL",
+          "descripcion": "1C1038161000101 MUESTRA MÈDICA: CICLOSILICATO DE SODIO Y ZIRCONIO 5 G POLVOS PARA RECONSTITUIR ORAL (LOKELMA) SOBRE 1 U / CAJA X 3 -SIN DATOCAJA POR 3 SACHETS DE PET/AL/PEBD CON POLVO PARA RECONSTITUIR PORSIN DATO5 G C/U.",
+          "cantidad": "3",
+          "ium": "1C1038161000101",
+          "filas": 3
+        }
+      ],
+      "inserto_final_verificado": false,
+      "stock_ips": false
+    }
+  ],
+  "temporal_sin_cum": {
+    "expediente": "56622",
+    "producto": "RESINCALCIO",
+    "registro": "INVIMA 2023M-006014-R3",
+    "estado": "Temp. no comerc - Vigente",
+    "pagina": 5,
+    "cum": 0
+  },
+  "contraste": {
+    "szc_colombia": {
+      "correccion_g": 10,
+      "frecuencia_dia": 3,
+      "control_h": 48,
+      "extension_h": 24,
+      "max_h": 72,
+      "mantenimiento_inicio_g": 5,
+      "mantenimiento_max_g": 10,
+      "mantenimiento_min_g": 5,
+      "mantenimiento_min_intervalo_h": 48,
+      "hd_inicio_g": 5,
+      "hd_max_g": 15,
+      "hd_intervalo_ajuste_dias": 7,
+      "agua_ml": 45,
+      "hd_solo_no_dialisis": true,
+      "rescate_amenazante": false
+    },
+    "szc_us": {
+      "correccion_h": 48,
+      "mantenimiento_inicio_g": 10,
+      "mantenimiento_max_g": 15,
+      "hd_inicio_mayor_6_5_g": 10,
+      "sodio_mg_5g": 400,
+      "separacion_h": 2,
+      "rescate_amenazante": false
+    },
+    "patiromer_us": {
+      "adulto_inicio_g": 8.4,
+      "adulto_incremento_g": 8.4,
+      "max_g": 25.2,
+      "intervalo_dias_min": 7,
+      "separacion_h": 3,
+      "ped_edad_min": 12,
+      "ped_inicio_g": 4,
+      "ped_incremento_g": 4,
+      "min_agua_45ml_hasta_g": 4,
+      "rescate_amenazante": false
+    },
+    "resina_calcio_uk": {
+      "concentracion_g_100g": 99.934,
+      "oral_g": 15,
+      "oral_veces_dia": [
+        3,
+        4
+      ],
+      "agua_ml_g": [
+        3,
+        4
+      ],
+      "separacion_h": 3,
+      "gastroparesia_h": 6,
+      "rectal_g": 30,
+      "rectal_ml": 150,
+      "retencion_h": 9,
+      "suspender_k": 5,
+      "calcio_control_dias": 7
+    },
+    "resina_local": {
+      "cum_g_100g": 99,
+      "norma_g_100g": 99.75,
+      "presentacion_sobre_g": 15,
+      "cuchara_g": 5,
+      "via_rectal_confirmada": false
+    },
+    "ukka": {
+      "szc_grave_desde": 6.5,
+      "szc_moderada": [
+        6,
+        6.4
+      ],
+      "szc_h": 72,
+      "patiromer_grave_desde": 6.5,
+      "resina_rutina_aguda": false,
+      "szc_cronico_web_desde": 5.5,
+      "szc_cronico_pdf_tabla_desde": 6,
+      "patiromer_cronico_web_desde": 5.5,
+      "patiromer_nice_desde": 6,
+      "szc_nice_desde": 5.5,
+      "nice_excluye_dialisis_cronico": true
+    },
+    "energize": {
+      "n": 70,
+      "szc": 33,
+      "placebo": 37,
+      "primario_h": 4,
+      "dif_4h": -0.13,
+      "ic_4h": [
+        -0.44,
+        0.17
+      ],
+      "dif_2h": -0.35,
+      "ic_2h": [
+        -0.68,
+        -0.02
+      ]
+    },
+    "platinum": {
+      "n_analizado": 111,
+      "patiromer": 53,
+      "placebo": 58,
+      "primario_h": 6,
+      "ncb": [
+        -0.6,
+        -0.4
+      ],
+      "p": 0.44,
+      "terminado_antes": true,
+      "sin_superioridad_demostrada": true,
+      "no_equivalencia_demostrada": true
+    }
+  },
+  "hallazgos": [
+    {
+      "id": "Q01",
+      "tema": "Emergencia",
+      "barrera": "No usar ningún quelante como sustituto de la estabilización cardíaca, redistribución o diálisis urgente.",
+      "estado": "pendiente validación"
+    },
+    {
+      "id": "Q02",
+      "tema": "Corrección",
+      "barrera": "No prolongar automáticamente la corrección más allá de 72 horas; reevaluar a 48 horas.",
+      "estado": "pendiente validación"
+    },
+    {
+      "id": "Q03",
+      "tema": "Mantenimiento",
+      "barrera": "No trasladar el máximo estadounidense de 15 g/día al mantenimiento colombiano sin hemodiálisis.",
+      "estado": "pendiente validación"
+    },
+    {
+      "id": "Q04",
+      "tema": "Hemodiálisis",
+      "barrera": "No aplicar la pauta de días sin diálisis al tratamiento de una emergencia ni retrasar diálisis.",
+      "estado": "pendiente validación"
+    },
+    {
+      "id": "Q05",
+      "tema": "Sodio",
+      "barrera": "No equiparar sodio contenido con sodio absorbido; vigilar sobrecarga.",
+      "estado": "pendiente validación"
+    },
+    {
+      "id": "Q06",
+      "tema": "Preparación",
+      "barrera": "No administrar polvo seco ni cambiar agua por otro líquido sin verificar el producto.",
+      "estado": "pendiente validación"
+    },
+    {
+      "id": "Q07",
+      "tema": "Interacciones",
+      "barrera": "No aplicar la misma separación horaria a todos los quelantes.",
+      "estado": "pendiente validación"
+    },
+    {
+      "id": "Q08",
+      "tema": "Tránsito intestinal",
+      "barrera": "No administrar si obstrucción o motilidad gravemente comprometida.",
+      "estado": "pendiente validación"
+    },
+    {
+      "id": "Q09",
+      "tema": "Patiromer",
+      "barrera": "No declarar disponible un producto sin registro y presentación local verificables.",
+      "estado": "pendiente validación"
+    },
+    {
+      "id": "Q10",
+      "tema": "Patiromer en urgencias",
+      "barrera": "No usar 25,2 g de un ensayo como dosis de rescate general.",
+      "estado": "pendiente validación"
+    },
+    {
+      "id": "Q11",
+      "tema": "Resina cálcica",
+      "barrera": "No usar rutinariamente resina cálcica para hipercalemia aguda.",
+      "estado": "pendiente validación"
+    },
+    {
+      "id": "Q12",
+      "tema": "Vía rectal",
+      "barrera": "No administrar por vía rectal la presentación local de uso oral.",
+      "estado": "pendiente validación"
+    },
+    {
+      "id": "Q13",
+      "tema": "Concentración",
+      "barrera": "No intercambiar 99, 99,75 y 99,934 g/100 g como equivalentes confirmados.",
+      "estado": "pendiente validación"
+    },
+    {
+      "id": "Q14",
+      "tema": "Necrosis intestinal",
+      "barrera": "No asociar sorbitol a resinas de poliestireno; valorar dolor abdominal o sangrado.",
+      "estado": "pendiente validación"
+    },
+    {
+      "id": "Q15",
+      "tema": "Electrolitos",
+      "barrera": "No continuar quelantes ante hipocalemia ni ignorar magnesio o calcio.",
+      "estado": "pendiente validación"
+    },
+    {
+      "id": "Q16",
+      "tema": "Crónico",
+      "barrera": "No aplicar un umbral de hipercalemia persistente a un episodio agudo aislado.",
+      "estado": "pendiente validación"
+    },
+    {
+      "id": "Q17",
+      "tema": "Evidencia",
+      "barrera": "No interpretar descenso bioquímico o resultado no significativo como beneficio clínico o equivalencia demostrados.",
+      "estado": "pendiente validación"
+    },
+    {
+      "id": "Q18",
+      "tema": "Fármacos cardio-renales",
+      "barrera": "No suspender definitivamente inhibidores del sistema renina-angiotensina-aldosterona por regla automática.",
+      "estado": "pendiente validación"
+    },
+    {
+      "id": "Q19",
+      "tema": "Poblaciones especiales",
+      "barrera": "No extrapolar dosis adultas a gestantes, neonatos o niños.",
+      "estado": "pendiente validación"
+    },
+    {
+      "id": "Q20",
+      "tema": "Disponibilidad",
+      "barrera": "No interpretar registro vigente o muestras médicas como inventario disponible de la institución.",
+      "estado": "pendiente validación"
+    }
+  ],
+  "barreras": {
+    "receta": false,
+    "rescate_solo_quelante": false,
+    "demorar_dialisis": false,
+    "max_15g_local_sin_hd": false,
+    "extender_szc_automatico": false,
+    "patiromer_disponible": false,
+    "patiromer_25_2_rescate": false,
+    "resina_rutina": false,
+    "rectal_local": false,
+    "equivalencia_resinas": false,
+    "sorbitol_asociado": false,
+    "universal_intervalo": false,
+    "ignorar_motilidad": false,
+    "sin_monitor": false,
+    "stock_por_cum": false,
+    "beneficio_mortalidad": false,
+    "generalizar_pediatria": false,
+    "suspension_raasi_automatica": false
+  }
+}
