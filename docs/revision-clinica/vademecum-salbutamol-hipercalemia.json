@@ -1,0 +1,896 @@
+{
+  "base": "0d1fc5a8820343f16471c47315ffe64446bae89d",
+  "base_broncodilatadores": "de545c75f0de4084328039a1e66611425b123b85",
+  "base_hipercalemia": "c388734901f8da971b47b1608a1a17aa46351a08",
+  "solo_documental": true,
+  "aprobado": false,
+  "dosis_activada": false,
+  "motor_modificado": false,
+  "rutas": [
+    [
+      "Urgencias",
+      "Endocrino y metabólico",
+      "Hipercalemia"
+    ],
+    [
+      "Urgencias",
+      "Protocolos adicionales",
+      "Asma aguda"
+    ],
+    [
+      "Urgencias",
+      "Respiratorio",
+      "Exacerbación de EPOC"
+    ],
+    [
+      "Urgencias",
+      "Cardiovascular",
+      "Paro cardiorrespiratorio"
+    ]
+  ],
+  "conteos": {
+    "filas": 103,
+    "expedientes": 20,
+    "filas_hidratadas": 168,
+    "cum": 75,
+    "reutilizados": 75,
+    "nuevos": 0,
+    "nebulizables_mono_exp": 1,
+    "nebulizables_mono_cum": 2,
+    "nebulizables_activos": 1,
+    "control_filas": 0,
+    "insertos_finales": 0
+  },
+  "productos": [
+    {
+      "expediente": "19900625",
+      "producto": "VENTILAN® OSP INHALADOR",
+      "tipo": "inhalador_mono",
+      "cum": [
+        {
+          "codigo": "19900625-1",
+          "estado": "Activo",
+          "muestra": "No"
+        },
+        {
+          "codigo": "19900625-2",
+          "estado": "Activo",
+          "muestra": "Si"
+        },
+        {
+          "codigo": "19900625-3",
+          "estado": "Inactivo",
+          "muestra": "No"
+        }
+      ],
+      "filas": 6,
+      "via": "INHALACION",
+      "reutilizado": true
+    },
+    {
+      "expediente": "19925053",
+      "producto": "SALBUTAMOLINHALADOR 100 MCG / DOSIS",
+      "tipo": "inhalador_mono",
+      "cum": [
+        {
+          "codigo": "19925053-1",
+          "estado": "Inactivo",
+          "muestra": "No"
+        },
+        {
+          "codigo": "19925053-2",
+          "estado": "Inactivo",
+          "muestra": "No"
+        },
+        {
+          "codigo": "19925053-3",
+          "estado": "Activo",
+          "muestra": "No"
+        },
+        {
+          "codigo": "19925053-4",
+          "estado": "Activo",
+          "muestra": "Si"
+        }
+      ],
+      "filas": 8,
+      "via": "INHALACION",
+      "reutilizado": true
+    },
+    {
+      "expediente": "19939433",
+      "producto": "DUOASTALIN® INHALADOR",
+      "tipo": "combinacion",
+      "cum": [
+        {
+          "codigo": "19939433-1",
+          "estado": "Inactivo",
+          "muestra": "No"
+        },
+        {
+          "codigo": "19939433-2",
+          "estado": "Activo",
+          "muestra": "No"
+        }
+      ],
+      "filas": 8,
+      "via": "INHALACION",
+      "reutilizado": true
+    },
+    {
+      "expediente": "19949049",
+      "producto": "ASTHALIN® HFA INHALADOR",
+      "tipo": "inhalador_mono",
+      "cum": [
+        {
+          "codigo": "19949049-1",
+          "estado": "Inactivo",
+          "muestra": "No"
+        },
+        {
+          "codigo": "19949049-2",
+          "estado": "Inactivo",
+          "muestra": "No"
+        },
+        {
+          "codigo": "19949049-3",
+          "estado": "Activo",
+          "muestra": "No"
+        }
+      ],
+      "filas": 9,
+      "via": "INHALACION",
+      "reutilizado": true
+    },
+    {
+      "expediente": "19959586",
+      "producto": "SALBUTAMOL 2 MG/5ML JARABE",
+      "tipo": "oral",
+      "cum": [
+        {
+          "codigo": "19959586-1",
+          "estado": "Activo",
+          "muestra": "No"
+        }
+      ],
+      "filas": 1,
+      "via": "ORAL",
+      "reutilizado": true
+    },
+    {
+      "expediente": "19983467",
+      "producto": "MUXOL ® JARABE NIÑOS",
+      "tipo": "oral",
+      "cum": [
+        {
+          "codigo": "19983467-1",
+          "estado": "Activo",
+          "muestra": "No"
+        },
+        {
+          "codigo": "19983467-10",
+          "estado": "Activo",
+          "muestra": "Si"
+        },
+        {
+          "codigo": "19983467-11",
+          "estado": "Activo",
+          "muestra": "Si"
+        },
+        {
+          "codigo": "19983467-2",
+          "estado": "Activo",
+          "muestra": "No"
+        },
+        {
+          "codigo": "19983467-3",
+          "estado": "Activo",
+          "muestra": "No"
+        },
+        {
+          "codigo": "19983467-4",
+          "estado": "Activo",
+          "muestra": "No"
+        },
+        {
+          "codigo": "19983467-5",
+          "estado": "Activo",
+          "muestra": "No"
+        },
+        {
+          "codigo": "19983467-6",
+          "estado": "Activo",
+          "muestra": "No"
+        },
+        {
+          "codigo": "19983467-7",
+          "estado": "Activo",
+          "muestra": "No"
+        },
+        {
+          "codigo": "19983467-8",
+          "estado": "Activo",
+          "muestra": "Si"
+        },
+        {
+          "codigo": "19983467-9",
+          "estado": "Activo",
+          "muestra": "Si"
+        }
+      ],
+      "filas": 22,
+      "via": "ORAL",
+      "reutilizado": true
+    },
+    {
+      "expediente": "19983468",
+      "producto": "MUXOL® JARABE ADULTOS",
+      "tipo": "oral",
+      "cum": [
+        {
+          "codigo": "19983468-1",
+          "estado": "Activo",
+          "muestra": "No"
+        },
+        {
+          "codigo": "19983468-10",
+          "estado": "Activo",
+          "muestra": "Si"
+        },
+        {
+          "codigo": "19983468-11",
+          "estado": "Activo",
+          "muestra": "Si"
+        },
+        {
+          "codigo": "19983468-12",
+          "estado": "Activo",
+          "muestra": "Si"
+        },
+        {
+          "codigo": "19983468-2",
+          "estado": "Activo",
+          "muestra": "No"
+        },
+        {
+          "codigo": "19983468-3",
+          "estado": "Activo",
+          "muestra": "No"
+        },
+        {
+          "codigo": "19983468-4",
+          "estado": "Activo",
+          "muestra": "No"
+        },
+        {
+          "codigo": "19983468-5",
+          "estado": "Activo",
+          "muestra": "No"
+        },
+        {
+          "codigo": "19983468-6",
+          "estado": "Activo",
+          "muestra": "No"
+        },
+        {
+          "codigo": "19983468-7",
+          "estado": "Activo",
+          "muestra": "No"
+        },
+        {
+          "codigo": "19983468-8",
+          "estado": "Activo",
+          "muestra": "No"
+        },
+        {
+          "codigo": "19983468-9",
+          "estado": "Activo",
+          "muestra": "Si"
+        }
+      ],
+      "filas": 24,
+      "via": "ORAL",
+      "reutilizado": true
+    },
+    {
+      "expediente": "19988817",
+      "producto": "NEUMOLEX JARABE",
+      "tipo": "oral",
+      "cum": [
+        {
+          "codigo": "19988817-1",
+          "estado": "Activo",
+          "muestra": "No"
+        },
+        {
+          "codigo": "19988817-10",
+          "estado": "Activo",
+          "muestra": "No"
+        },
+        {
+          "codigo": "19988817-11",
+          "estado": "Activo",
+          "muestra": "No"
+        },
+        {
+          "codigo": "19988817-12",
+          "estado": "Activo",
+          "muestra": "No"
+        },
+        {
+          "codigo": "19988817-13",
+          "estado": "Activo",
+          "muestra": "Si"
+        },
+        {
+          "codigo": "19988817-14",
+          "estado": "Activo",
+          "muestra": "Si"
+        },
+        {
+          "codigo": "19988817-15",
+          "estado": "Activo",
+          "muestra": "Si"
+        },
+        {
+          "codigo": "19988817-16",
+          "estado": "Activo",
+          "muestra": "Si"
+        },
+        {
+          "codigo": "19988817-17",
+          "estado": "Activo",
+          "muestra": "Si"
+        },
+        {
+          "codigo": "19988817-18",
+          "estado": "Activo",
+          "muestra": "Si"
+        },
+        {
+          "codigo": "19988817-2",
+          "estado": "Activo",
+          "muestra": "No"
+        },
+        {
+          "codigo": "19988817-3",
+          "estado": "Activo",
+          "muestra": "No"
+        },
+        {
+          "codigo": "19988817-4",
+          "estado": "Activo",
+          "muestra": "No"
+        },
+        {
+          "codigo": "19988817-5",
+          "estado": "Activo",
+          "muestra": "No"
+        },
+        {
+          "codigo": "19988817-6",
+          "estado": "Activo",
+          "muestra": "No"
+        },
+        {
+          "codigo": "19988817-7",
+          "estado": "Activo",
+          "muestra": "No"
+        },
+        {
+          "codigo": "19988817-8",
+          "estado": "Activo",
+          "muestra": "No"
+        },
+        {
+          "codigo": "19988817-9",
+          "estado": "Activo",
+          "muestra": "No"
+        }
+      ],
+      "filas": 54,
+      "via": "ORAL",
+      "reutilizado": true
+    },
+    {
+      "expediente": "19992498",
+      "producto": "SACRUSYT®",
+      "tipo": "inhalador_mono",
+      "cum": [
+        {
+          "codigo": "19992498-1",
+          "estado": "Activo",
+          "muestra": "No"
+        },
+        {
+          "codigo": "19992498-2",
+          "estado": "Inactivo",
+          "muestra": "No"
+        },
+        {
+          "codigo": "19992498-3",
+          "estado": "Activo",
+          "muestra": "Si"
+        }
+      ],
+      "filas": 6,
+      "via": "INHALACION",
+      "reutilizado": true
+    },
+    {
+      "expediente": "19994006",
+      "producto": "SALBUTAMOL JARABE 2 MG /5ML",
+      "tipo": "oral",
+      "cum": [
+        {
+          "codigo": "19994006-1",
+          "estado": "Activo",
+          "muestra": "No"
+        },
+        {
+          "codigo": "19994006-2",
+          "estado": "Activo",
+          "muestra": "No"
+        }
+      ],
+      "filas": 2,
+      "via": "ORAL",
+      "reutilizado": true
+    },
+    {
+      "expediente": "20001675",
+      "producto": "AIRMAXINHALADOR",
+      "tipo": "inhalador_mono",
+      "cum": [
+        {
+          "codigo": "20001675-1",
+          "estado": "Activo",
+          "muestra": "No"
+        },
+        {
+          "codigo": "20001675-2",
+          "estado": "Activo",
+          "muestra": "No"
+        }
+      ],
+      "filas": 2,
+      "via": "INHALACION",
+      "reutilizado": true
+    },
+    {
+      "expediente": "20011983",
+      "producto": "SALBUTAMOL 100MCG/DOSIS",
+      "tipo": "inhalador_mono",
+      "cum": [
+        {
+          "codigo": "20011983-1",
+          "estado": "Activo",
+          "muestra": "No"
+        }
+      ],
+      "filas": 2,
+      "via": "INHALACION",
+      "reutilizado": true
+    },
+    {
+      "expediente": "20012634",
+      "producto": "BETADREN JARABE",
+      "tipo": "oral",
+      "cum": [
+        {
+          "codigo": "20012634-1",
+          "estado": "Activo",
+          "muestra": "No"
+        }
+      ],
+      "filas": 1,
+      "via": "ORAL",
+      "reutilizado": true
+    },
+    {
+      "expediente": "20052121",
+      "producto": "LIMITOX® JARABE",
+      "tipo": "oral",
+      "cum": [
+        {
+          "codigo": "20052121-1",
+          "estado": "Activo",
+          "muestra": "No"
+        },
+        {
+          "codigo": "20052121-2",
+          "estado": "Activo",
+          "muestra": "Si"
+        }
+      ],
+      "filas": 4,
+      "via": "ORAL",
+      "reutilizado": true
+    },
+    {
+      "expediente": "20083667",
+      "producto": "SALBUMED® SUSPENSION PARA INHALACION",
+      "tipo": "inhalador_mono",
+      "cum": [
+        {
+          "codigo": "20083667-1",
+          "estado": "Activo",
+          "muestra": "No"
+        }
+      ],
+      "filas": 3,
+      "via": "INHALACION",
+      "reutilizado": true
+    },
+    {
+      "expediente": "20167253",
+      "producto": "AXPIRA®",
+      "tipo": "inhalador_mono",
+      "cum": [
+        {
+          "codigo": "20167253-1",
+          "estado": "Activo",
+          "muestra": "No"
+        },
+        {
+          "codigo": "20167253-2",
+          "estado": "Activo",
+          "muestra": "No"
+        }
+      ],
+      "filas": 4,
+      "via": "INHALACION",
+      "reutilizado": true
+    },
+    {
+      "expediente": "20275741",
+      "producto": "RESCUWAVE® 100 MCG SUSPENSIÓN",
+      "tipo": "inhalador_mono",
+      "cum": [
+        {
+          "codigo": "20275741-1",
+          "estado": "Activo",
+          "muestra": "No"
+        },
+        {
+          "codigo": "20275741-2",
+          "estado": "Activo",
+          "muestra": "No"
+        }
+      ],
+      "filas": 4,
+      "via": "INHALACION",
+      "reutilizado": true
+    },
+    {
+      "expediente": "20294553",
+      "producto": "DELTABUTOL®",
+      "tipo": "inhalador_mono",
+      "cum": [
+        {
+          "codigo": "20294553-1",
+          "estado": "Activo",
+          "muestra": "No"
+        }
+      ],
+      "filas": 2,
+      "via": "INHALACION",
+      "reutilizado": true
+    },
+    {
+      "expediente": "33250",
+      "producto": "VENTILAN SOLUCION PARA NEBULIZACIONES 5 MG/ML",
+      "tipo": "nebulizacion_mono",
+      "cum": [
+        {
+          "codigo": "33250-1",
+          "estado": "Inactivo",
+          "muestra": "No"
+        },
+        {
+          "codigo": "33250-2",
+          "estado": "Activo",
+          "muestra": "No"
+        }
+      ],
+      "filas": 4,
+      "via": "INHALACION",
+      "reutilizado": true
+    },
+    {
+      "expediente": "34540",
+      "producto": "SALBUTAMOL JARABE",
+      "tipo": "oral",
+      "cum": [
+        {
+          "codigo": "34540-1",
+          "estado": "Inactivo",
+          "muestra": "No"
+        },
+        {
+          "codigo": "34540-2",
+          "estado": "Activo",
+          "muestra": "No"
+        }
+      ],
+      "filas": 2,
+      "via": "ORAL",
+      "reutilizado": true
+    }
+  ],
+  "ventilan": {
+    "expediente": "33250",
+    "registro": "INVIMA 2020M-13589-R2",
+    "pagina_noviembre": 11,
+    "base_mg_ml": 5,
+    "activo_ml": 10,
+    "inactivo_ml": 20,
+    "inserto_final": false,
+    "stock_ips": false,
+    "dosis_broncoespasmo_mg": [
+      2.5,
+      5
+    ],
+    "volumen_final_ml": [
+      2,
+      2.5
+    ],
+    "tiempo_usual_min": 10,
+    "seleccionados_mg": 10,
+    "seleccionados_ml": 2,
+    "seleccionados_min": [
+      3,
+      5
+    ],
+    "preparacion_HK_confirmada": false
+  },
+  "cipla": {
+    "expediente": "19919760",
+    "registro": "INVIMA 2018M-0000710-R2",
+    "pagina_temporal": 8,
+    "estado": "Temporal en trámite renovación",
+    "cum": 0
+  },
+  "contraste": {
+    "ukka": {
+      "moderada": [
+        6,
+        6.4
+      ],
+      "grave_desde": 6.5,
+      "mg": [
+        10,
+        20
+      ],
+      "grado_grave": "1B",
+      "grado_moderada": "2C",
+      "grado_no_monoterapia": "1A",
+      "inicio_min": 30,
+      "respuesta_baja_pct": [
+        20,
+        40
+      ],
+      "k_control_h": [
+        1,
+        2,
+        4,
+        6,
+        24
+      ],
+      "glucosa_control_min": [
+        0,
+        30,
+        60,
+        90,
+        120,
+        180,
+        240,
+        300,
+        360
+      ],
+      "insulina_u": 10,
+      "dextrosa_g": 25
+    },
+    "insaka": {
+      "fecha": "2026-12-14",
+      "doi": "10.1001/jamainternmed.2026.6614",
+      "n_random": 410,
+      "n_analizado": 398,
+      "grupos": [
+        133,
+        133,
+        132
+      ],
+      "edad_mediana": 76,
+      "k_mediana": 6.2,
+      "k_umbral_inicial": 6,
+      "k_umbral_final": 5.5,
+      "salb_mg": 10,
+      "salb_min": 30,
+      "insulina_u": 10,
+      "dextrosa_pct": 10,
+      "dextrosa_ml": 500,
+      "primario_min": 60,
+      "descensos": [
+        0.8,
+        1.1,
+        1.3
+      ],
+      "de": [
+        0.67,
+        0.6,
+        0.71
+      ],
+      "dif_vs_salb": 0.44,
+      "ic_vs_salb": [
+        0.28,
+        0.59
+      ],
+      "p_vs_salb": "<0.001",
+      "dif_vs_ins": 0.22,
+      "ic_vs_ins": [
+        0.06,
+        0.39
+      ],
+      "p_vs_ins": 0.008,
+      "texto_completo": false,
+      "secundarios_exploratorios": true,
+      "beneficio_clinico_demostrado": false,
+      "insulina_identidad_confirmada": false
+    },
+    "allon1989": {
+      "n": 10,
+      "mg": [
+        10,
+        20
+      ],
+      "descenso": [
+        0.62,
+        0.98
+      ],
+      "error_estandar": [
+        0.09,
+        0.14
+      ]
+    },
+    "allon1990": {
+      "n": 12,
+      "descensos": [
+        0.65,
+        0.66,
+        1.21
+      ],
+      "glucosa_menor3": 9,
+      "aumento_fc": 15.1
+    },
+    "allon1995": {
+      "n": 7,
+      "mg": 20,
+      "prev_dialisis_min": 30,
+      "descenso": 0.84,
+      "extraccion_mmol": [
+        29,
+        49.6
+      ]
+    },
+    "ilcor": {
+      "borrador": true,
+      "estudios": 7,
+      "n": 87,
+      "descenso": -0.9,
+      "ic": [
+        -1.2,
+        -0.7
+      ]
+    },
+    "aha_paro": {
+      "clase": "3 sin beneficio",
+      "evidencia": "C-EO",
+      "nebulizacion": false
+    },
+    "supply": {
+      "concentraciones_mg_ml": [
+        5,
+        1
+      ],
+      "pagina": 87,
+      "numero": 312,
+      "atc": "R03CC02",
+      "presentacion_1_confirmada": false
+    }
+  },
+  "barreras": {
+    "monoterapia_grave": false,
+    "respuesta_fija": false,
+    "ensayo_como_guia": false,
+    "supervivencia_demostrada": false,
+    "generalizar_exclusiones": false,
+    "sustitucion_insulina": false,
+    "conversion_sulfato": false,
+    "preparacion_automatica": false,
+    "sustitucion_via": false,
+    "traslado_respiratorio": false,
+    "repeticion_fija": false,
+    "escalar_taquipnea": false,
+    "omitir_vigilancia": false,
+    "retraso_dialisis": false,
+    "nebulizacion_paro": false,
+    "equivalencia_concentracion": false,
+    "stock_confirmado": false,
+    "seguridad_equivalente": false
+  },
+  "hallazgos": [
+    {
+      "id": "SH01",
+      "barrera": "No monoterapia en hipercalemia grave"
+    },
+    {
+      "id": "SH02",
+      "barrera": "No inferir respuesta por tiempo fijo"
+    },
+    {
+      "id": "SH03",
+      "barrera": "No confundir ensayo con nueva guía"
+    },
+    {
+      "id": "SH04",
+      "barrera": "No convertir reducción de potasio en beneficio de supervivencia"
+    },
+    {
+      "id": "SH05",
+      "barrera": "No extrapolar ensayo a exclusiones"
+    },
+    {
+      "id": "SH06",
+      "barrera": "No sustituir insulina ni duplicar glucosa"
+    },
+    {
+      "id": "SH07",
+      "barrera": "No medir por masa de sulfato"
+    },
+    {
+      "id": "SH08",
+      "barrera": "No preparar por conversión automática"
+    },
+    {
+      "id": "SH09",
+      "barrera": "No sustituir por otra vía o combinación"
+    },
+    {
+      "id": "SH10",
+      "barrera": "No trasladar pauta respiratoria"
+    },
+    {
+      "id": "SH11",
+      "barrera": "No repetir automáticamente"
+    },
+    {
+      "id": "SH12",
+      "barrera": "No escalar por taquipnea aislada"
+    },
+    {
+      "id": "SH13",
+      "barrera": "No omitir vigilancia"
+    },
+    {
+      "id": "SH14",
+      "barrera": "No retrasar diálisis urgente"
+    },
+    {
+      "id": "SH15",
+      "barrera": "No nebulización de rescate durante RCP"
+    },
+    {
+      "id": "SH16",
+      "barrera": "No inferir equivalencia de concentraciones"
+    },
+    {
+      "id": "SH17",
+      "barrera": "No declarar stock ni inserto final"
+    },
+    {
+      "id": "SH18",
+      "barrera": "No declarar seguridad equivalente ni certeza clínica"
+    }
+  ]
+}
