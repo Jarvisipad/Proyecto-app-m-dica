@@ -1,0 +1,420 @@
+{
+  "solo_documental": true,
+  "aprobado": false,
+  "dosis_activada": false,
+  "motor_modificado": false,
+  "nueva_ruta_inventario": false,
+  "fecha_colombia": "2026-12-31",
+  "padre": "1234ffa8827f2ce591ea3eb639936cf8f5adbb4b",
+  "ruta_existente": [
+    "Urgencias",
+    "Endocrino y metabólico",
+    "Hipocalemia"
+  ],
+  "base_kcl": "0e624674ee866c117c9447fdb4ffc1de0b14db82",
+  "base_mag": "fbf1a2d1c56c0d9d4dd7715f8cc6b07a65cd84a2",
+  "nodos": [
+    {
+      "id": "HK01",
+      "accion": "Identificar adulto; descartar población pediátrica o gestante y reconocer escenarios especiales.",
+      "decision": "HK02 si adulto; HK21 si población especial",
+      "destinos": [
+        "HK02",
+        "HK21"
+      ]
+    },
+    {
+      "id": "HK02",
+      "accion": "Valorar vía aérea, respiración, circulación, estado neurológico y exposición; buscar arritmia, debilidad respiratoria y choque.",
+      "decision": "HK03 si paro; HK04 si pulso",
+      "destinos": [
+        "HK03",
+        "HK04"
+      ]
+    },
+    {
+      "id": "HK03",
+      "accion": "Iniciar reanimación de adulto y confirmar causa reversible si es posible sin interferir con compresiones ni desfibrilación.",
+      "decision": "HK05 si paro hipocalémico confirmado; FIN_REANIMACION si otra causa",
+      "destinos": [
+        "HK05",
+        "FIN_REANIMACION"
+      ]
+    },
+    {
+      "id": "HK04",
+      "accion": "Obtener potasio sérico, electrocardiograma, magnesio, creatinina y diuresis; controlar glucosa y equilibrio ácido-base según contexto.",
+      "decision": "HK06 si datos fiables; HK20 si no hay medición segura o inestabilidad",
+      "destinos": [
+        "HK06",
+        "HK20"
+      ]
+    },
+    {
+      "id": "HK05",
+      "accion": "El esquema de potasio durante paro es excepcional y no equivale a reposición con pulso; requiere equipo competente y protocolo de reanimación específico.",
+      "decision": "FIN_REANIMACION",
+      "destinos": [
+        "FIN_REANIMACION"
+      ]
+    },
+    {
+      "id": "HK06",
+      "accion": "Confirmar resultados discordantes con muestra apropiada; no demorar estabilización.",
+      "decision": "HK07 si K bajo; HK19 si K normal y síntomas persistentes",
+      "destinos": [
+        "HK07",
+        "HK19"
+      ]
+    },
+    {
+      "id": "HK07",
+      "accion": "Clasificar gravedad por potasio, síntomas y electrocardiograma; considerar cardiopatía, digoxina y pérdidas activas.",
+      "decision": "HK08 si leve o moderada sin alarma; HK09 si grave o síntomas; HK10 si crisis hiperglucémica; HK11 si toxicidad o redistribución",
+      "destinos": [
+        "HK08",
+        "HK09",
+        "HK10",
+        "HK11"
+      ]
+    },
+    {
+      "id": "HK08",
+      "accion": "Verificar deglución, absorción, función renal, diuresis y producto oral disponible.",
+      "decision": "HK12 si oral seguro; HK09 si no tolera vía oral; HK20 si datos o producto insuficientes",
+      "destinos": [
+        "HK12",
+        "HK09",
+        "HK20"
+      ]
+    },
+    {
+      "id": "HK09",
+      "accion": "Monitorizar ritmo y preparar remisión; excluir insuficiencia renal grave, oliguria y sobrecarga.",
+      "decision": "HK13 si recursos y datos completos; HK20 en caso contrario",
+      "destinos": [
+        "HK13",
+        "HK20"
+      ]
+    },
+    {
+      "id": "HK10",
+      "accion": "Usar ruta específica de cetoacidosis diabética o estado hiperglucémico hiperosmolar; no iniciar insulina de crisis con potasio bajo sin corregirlo según protocolo.",
+      "decision": "HK20",
+      "destinos": [
+        "HK20"
+      ]
+    },
+    {
+      "id": "HK11",
+      "accion": "Sospecha de intoxicación digitálica o parálisis por redistribución: evaluar diagnóstico y consultar; no usar estimación fija de déficit.",
+      "decision": "HK20",
+      "destinos": [
+        "HK20"
+      ]
+    },
+    {
+      "id": "HK12",
+      "accion": "Reposición oral de cloruro de potasio como primera opción si es seguro; elegir dosis dividida según presentación y función renal.",
+      "decision": "HK14 si tratamiento verificable; HK20 si no",
+      "destinos": [
+        "HK14",
+        "HK20"
+      ]
+    },
+    {
+      "id": "HK13",
+      "accion": "Antes de reposición intravenosa verificar indicación, concentración final, diluyente, acceso, bomba, velocidad, monitorización y doble comprobación.",
+      "decision": "HK15 si protocolo aplicable; HK20 si falta alguna barrera",
+      "destinos": [
+        "HK15",
+        "HK20"
+      ]
+    },
+    {
+      "id": "HK14",
+      "accion": "Tratar causa, revisar diuréticos, pérdidas gastrointestinales, ingesta y medicación; vigilar tolerancia oral.",
+      "decision": "HK16",
+      "destinos": [
+        "HK16"
+      ]
+    },
+    {
+      "id": "HK15",
+      "accion": "Infusión controlada de potasio con pulso. No administrar concentrado sin diluir ni en bolo directo.",
+      "decision": "HK16 si estable; HK20 si deterioro",
+      "destinos": [
+        "HK16",
+        "HK20"
+      ]
+    },
+    {
+      "id": "HK16",
+      "accion": "Corregir déficit concomitante de magnesio con pauta independiente; revisar función renal y respuesta.",
+      "decision": "HK17",
+      "destinos": [
+        "HK17"
+      ]
+    },
+    {
+      "id": "HK17",
+      "accion": "Repetir potasio, magnesio, función renal y electrocardiograma según gravedad y antes de escalar; vigilar arritmias, sitio de infusión y sobrecorrección.",
+      "decision": "HK18 si mejora; HK20 si persiste, empeora o no puede medirse",
+      "destinos": [
+        "HK18",
+        "HK20"
+      ]
+    },
+    {
+      "id": "HK18",
+      "accion": "Evaluar recuperación, causa controlada, ausencia de síntomas o cambios electrocardiográficos, tolerancia y control posterior garantizado.",
+      "decision": "HK22 si elegible; HK20 si alto riesgo",
+      "destinos": [
+        "HK22",
+        "HK20"
+      ]
+    },
+    {
+      "id": "HK19",
+      "accion": "Si potasio no bajo y hay síntomas, buscar otras causas; no administrar potasio por síntomas aislados.",
+      "decision": "FIN_OTRA_RUTA",
+      "destinos": [
+        "FIN_OTRA_RUTA"
+      ]
+    },
+    {
+      "id": "HK20",
+      "accion": "Remitir a centro con laboratorio seriado y monitorización; estabilizar, entregar cifras y horarios, vigilar durante espera y traslado.",
+      "decision": "FIN_TRASLADO",
+      "destinos": [
+        "FIN_TRASLADO"
+      ]
+    },
+    {
+      "id": "HK21",
+      "accion": "Pediatría, gestación y otras poblaciones fuera de alcance: remitir a su protocolo específico.",
+      "decision": "FIN_OTRA_RUTA",
+      "destinos": [
+        "FIN_OTRA_RUTA"
+      ]
+    },
+    {
+      "id": "HK22",
+      "accion": "Considerar alta solo en adulto de bajo riesgo con corrección comprobada, etiología tratada, plan de control y señales de retorno.",
+      "decision": "FIN_EGRESO",
+      "destinos": [
+        "FIN_EGRESO"
+      ]
+    }
+  ],
+  "hallazgos": [
+    "HKA01",
+    "HKA02",
+    "HKA03",
+    "HKA04",
+    "HKA05",
+    "HKA06",
+    "HKA07",
+    "HKA08",
+    "HKA09",
+    "HKA10",
+    "HKA11",
+    "HKA12",
+    "HKA13",
+    "HKA14",
+    "HKA15",
+    "HKA16",
+    "HKA17",
+    "HKA18",
+    "HKA19",
+    "HKA20"
+  ],
+  "guardas": {
+    "HKA01": "Clasificar 2,5 exacto sin forzar egreso ni tratamiento oral; decidir por clínica y protocolo.",
+    "HKA02": "Sin potasio medido no iniciar reposición calculada; no retrasar reanimación o traslado.",
+    "HKA03": "No aplicar un máximo por toma de otra formulación; ajustar a producto oral verificado.",
+    "HKA04": "No administrar la solución inyectable por vía oral ni sustituirla por sales de rehidratación.",
+    "HKA05": "Con pulso: separar infusión habitual de manejo periparo y de paro.",
+    "HKA06": "Preferir solución sin glucosa para reposición ordinaria; no extrapolar a crisis que requieren glucosa.",
+    "HKA07": "No tratar la bolsa de 200 mEq/L como solución periférica ordinaria.",
+    "HKA08": "Calcular con volumen final verificado y distinguir de volumen de diluyente.",
+    "HKA09": "No aplicar pauta fija si oliguria, anuria o deterioro renal grave.",
+    "HKA10": "No habilitar infusión rápida periparo en una sala sin protocolo y recursos de alta dependencia.",
+    "HKA11": "No trasladar pauta de paro a paciente con pulso ni inyectar concentrado sin diluir.",
+    "HKA12": "No intercambiar mililitros entre sulfato de magnesio al 20% y 50%.",
+    "HKA13": "Confirmar capacidad de repetir potasio antes de escalar; no inventar intervalo universal.",
+    "HKA14": "Cetoacidosis: no iniciar insulina de crisis hasta que el potasio supere 3,5 mmol/L según consenso.",
+    "HKA15": "No convertir la unidad de la figura en una velocidad de bomba.",
+    "HKA16": "No estimar dosis a partir de un incremento sérico fijo ni aplicar automáticamente la pauta histórica de parálisis.",
+    "HKA17": "No sumar máximos de fuentes distintas ni convertirlos en objetivo diario.",
+    "HKA18": "No dar alta automática si persisten alteraciones, pérdidas, riesgo cardíaco o falta control.",
+    "HKA19": "No calcular a partir de la concentración web contradictoria.",
+    "HKA20": "No extrapolar dosis ni velocidades de adulto a niños o gestantes."
+  },
+  "contraste": {
+    "erc": {
+      "year": 2025,
+      "mild": [
+        3,
+        3.4
+      ],
+      "moderate": [
+        2.5,
+        2.9
+      ],
+      "severe_lt": 2.5,
+      "symptomatic_severe": true,
+      "ecg_lt": 3,
+      "target": 4,
+      "mg_lt": 0.6,
+      "k_mmol": 40,
+      "saline_ml": 1000,
+      "usual_mmol_h": 10,
+      "hdu_icu_max_mmol_h": 20,
+      "peri_arrest_mmol": [
+        20,
+        10
+      ],
+      "peri_arrest_min": [
+        10,
+        10
+      ],
+      "arrest_mmol": [
+        20,
+        10
+      ],
+      "arrest_min": [
+        [
+          2,
+          3
+        ],
+        2
+      ],
+      "mg_g": 2,
+      "mg_standard_h": 4,
+      "mg_emergency_min": [
+        10,
+        15
+      ],
+      "mg_arrest_min": 2
+    },
+    "sps": {
+      "updated": "2026-12-22",
+      "peripheral_max_mmol_l": 40,
+      "normal_max_mmol_h": 10,
+      "monitor_above_mmol_h": 20,
+      "mild_oral_mmol": 24,
+      "mild_times": [
+        2,
+        3
+      ],
+      "moderate_oral_mmol": [
+        24,
+        36
+      ],
+      "moderate_times": [
+        3,
+        4
+      ],
+      "severe_daily_mmol_kg": [
+        2,
+        3
+      ]
+    },
+    "dailymed": {
+      "usual_if_gt": 2.5,
+      "usual_max_mmol_h": 10,
+      "usual_max_mmol_l": 40,
+      "usual_max_mmol_day": 200,
+      "critical_if_lt": 2,
+      "critical_max_mmol_h": 40,
+      "critical_max_mmol_day": 400,
+      "critical_ecg_or_paralysis": true,
+      "oral_daily_mmol": [
+        40,
+        100
+      ],
+      "oral_max_per_dose_formulation_A": 40,
+      "oral_max_per_dose_formulation_B": 20
+    },
+    "colombia_historical": {
+      "peripheral_mEq_h": [
+        2,
+        5
+      ],
+      "central_max_mEq_h": 20,
+      "increment_literal_nmol_l": 0.25,
+      "increment_after_mEq": 20,
+      "glucose_or_saline": true,
+      "periodic_paralysis_oral_mEq": [
+        60,
+        120
+      ]
+    },
+    "local": {
+      "kcl_expedientes": 4,
+      "kcl_cum": 12,
+      "kcl_active": 10,
+      "mg_expedientes": 3,
+      "mg_cum": 8,
+      "mg_active": 6,
+      "kcl_amp_mEq_ml": 2,
+      "kcl_amp_ml": 10,
+      "bag_mEq": 20,
+      "bag_ml": 100,
+      "mg_g": 2,
+      "mg_ml": 10,
+      "new_cum": 0,
+      "oral_confirmed": false,
+      "final_inserts_verified": false
+    },
+    "dka": {
+      "low_lt": 3.5,
+      "start_k_mmol_h_text": 10,
+      "insulin_when_gt": 3.5,
+      "target": [
+        4,
+        5
+      ],
+      "replacement_below": 5,
+      "figure_low_literal_mmol_l_h": [
+        10,
+        20
+      ],
+      "routine_text_mmol_l": [
+        20,
+        30
+      ],
+      "figure_normal_mmol_l": [
+        10,
+        20
+      ],
+      "potassium_recheck_after_insulin_h": 2,
+      "routine_recheck_h": 4
+    }
+  },
+  "barreras": {
+    "aprobar": false,
+    "activar_dosis": false,
+    "prescribir_automatico": false,
+    "oral_sin_producto": false,
+    "oral_inyectable": false,
+    "bolo_con_pulso": false,
+    "concentrado_sin_diluir": false,
+    "periferica_200_meq_l": false,
+    "periparo_sin_protocolo": false,
+    "paro_fuera_protocolo": false,
+    "mezclar_maximos": false,
+    "dosis_fija_renal": false,
+    "sin_laboratorio": false,
+    "sin_bomba": false,
+    "alta_por_k_aislado": false,
+    "reponer_sin_control": false,
+    "convertir_figura_dka": false,
+    "igualar_ml_magnesium": false,
+    "pediatria_adulto": false,
+    "usar_web_concentracion": false,
+    "estimacion_fija_deficit": false,
+    "dosis_magnesium_obstetrica": false
+  }
+}
