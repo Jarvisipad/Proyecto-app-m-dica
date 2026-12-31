@@ -1,0 +1,485 @@
+{
+  "solo_documental": true,
+  "aprobado": false,
+  "dosis_activada": false,
+  "motor_modificado": false,
+  "nueva_ruta_inventario": false,
+  "fecha_colombia": "2026-12-31",
+  "padre": "9c52ee2dded2b55cf3f51add3c94ed5c6e3ac402",
+  "ruta_existente": [
+    "Urgencias",
+    "Endocrino y metabólico",
+    "Hipoglucemia"
+  ],
+  "variante": "Hipoglucemia pediátrica posneonatal",
+  "base_adulto": "945bf04e6677046d21b86b36ed17a8e11d7f37b9",
+  "base_neonato": "db2d9213583d4995862a02501fdad8d0c88382fc",
+  "base_dextrosa": "f5b0d8f3ecc97908e6cab5e60e1092d8e0c15d71",
+  "base_glucagon": "6305ba14562758c7dcf66b4204a0fc13c8df8a92",
+  "base_octreotido": "b931cb406642117ce0439da8b35a74f69f4af22e",
+  "nodos": [
+    {
+      "id": "HP01",
+      "accion": "Confirmar edad y peso; identificar diabetes, medicamentos, ingesta, enfermedad y exposición accidental.",
+      "decision": "HP02",
+      "destinos": [
+        "HP02"
+      ]
+    },
+    {
+      "id": "HP02",
+      "accion": "ABCDE, conciencia, ventilación, circulación y glucosa inmediata.",
+      "decision": "HP03 si paro; HP04 si circulación espontánea; HP09 si alteración grave y sospecha",
+      "destinos": [
+        "HP03",
+        "HP04",
+        "HP09"
+      ]
+    },
+    {
+      "id": "HP03",
+      "accion": "Activar reanimación pediátrica y tratar causas reversibles.",
+      "decision": "FIN_REANIMACION",
+      "destinos": [
+        "FIN_REANIMACION"
+      ]
+    },
+    {
+      "id": "HP04",
+      "accion": "Medir glucosa; si resultado discordante, confirmar con muestra fiable sin retrasar tratamiento.",
+      "decision": "HP09 si grave; HP18 si exposición a sulfonilurea aun con glucosa normal; HP19 si CAD en tratamiento sin compromiso inmediato; HP05 si diabetes conocida; HP06 si no diabetes; HP22 si medición no disponible y no puede tratar con seguridad",
+      "destinos": [
+        "HP09",
+        "HP18",
+        "HP19",
+        "HP05",
+        "HP06",
+        "HP22"
+      ]
+    },
+    {
+      "id": "HP05",
+      "accion": "Diabetes: identificar hipoglucemia por debajo de 70 mg/dL, nivel 2 por debajo de 54 mg/dL y necesidad de asistencia.",
+      "decision": "HP07 si baja; HP15 si glucosa corregida o no baja pero persisten síntomas",
+      "destinos": [
+        "HP07",
+        "HP15"
+      ]
+    },
+    {
+      "id": "HP06",
+      "accion": "Sin diabetes: valorar síntomas, capacidad de comunicarlos, edad y contexto nutricional.",
+      "decision": "HP07 si baja; HP15 si síntomas no explicados; HP22 si incertidumbre grave",
+      "destinos": [
+        "HP07",
+        "HP15",
+        "HP22"
+      ]
+    },
+    {
+      "id": "HP07",
+      "accion": "¿Está alerta, protege vía aérea y deglute con seguridad? Identificar desnutrición, intoxicación o CAD.",
+      "decision": "HP08 si ingesta segura y no contexto especial; HP09 si ingesta insegura; HP17 si desnutrición; HP18 si sulfonilurea; HP19 si CAD en tratamiento",
+      "destinos": [
+        "HP08",
+        "HP09",
+        "HP17",
+        "HP18",
+        "HP19"
+      ]
+    },
+    {
+      "id": "HP08",
+      "accion": "Glucosa oral de acción rápida según peso y plan de diabetes; evitar alimentos grasos como rescate inicial.",
+      "decision": "HP13",
+      "destinos": [
+        "HP13"
+      ]
+    },
+    {
+      "id": "HP09",
+      "accion": "Nada por boca si deglución insegura. Soporte, acceso vascular, ayuda y traslado si precisa.",
+      "decision": "HP10 si acceso IV; HP11 si IO por equipo competente; HP12 si no acceso y glucagón apropiado; HP22 si sin alternativa segura",
+      "destinos": [
+        "HP10",
+        "HP11",
+        "HP12",
+        "HP22"
+      ]
+    },
+    {
+      "id": "HP10",
+      "accion": "Dextrosa al 10% IV, bolo pediátrico según protocolo y evaluación.",
+      "decision": "HP13",
+      "destinos": [
+        "HP13"
+      ]
+    },
+    {
+      "id": "HP11",
+      "accion": "Dextrosa IO solo por equipo competente, pauta de urgencias pediátricas y monitorización.",
+      "decision": "HP13",
+      "destinos": [
+        "HP13"
+      ]
+    },
+    {
+      "id": "HP12",
+      "accion": "Glucagón IM/SC como rescate transitorio cuando no hay acceso IV y es apropiado, dosis de acuerdo con peso y producto verificados.",
+      "decision": "HP13; HP22 si respuesta insuficiente o falta producto",
+      "destinos": [
+        "HP13",
+        "HP22"
+      ]
+    },
+    {
+      "id": "HP13",
+      "accion": "Revaluar glucosa, conciencia y respiración después de cada intervención.",
+      "decision": "HP14 si sigue baja; HP15 si no mejora con glucosa corregida; HP16 si recupera; HP22 si no puede comprobar",
+      "destinos": [
+        "HP14",
+        "HP15",
+        "HP16",
+        "HP22"
+      ]
+    },
+    {
+      "id": "HP14",
+      "accion": "Confirmar dosis, acceso y resultado; escalar si persiste.",
+      "decision": "HP08 si vía oral segura y sigue indicado; HP09 si grave o fallo oral; HP20 si recurrente; HP22 si no hay capacidad",
+      "destinos": [
+        "HP08",
+        "HP09",
+        "HP20",
+        "HP22"
+      ]
+    },
+    {
+      "id": "HP15",
+      "accion": "Investigar otra causa si persiste alteración pese a glucosa corregida.",
+      "decision": "HP20 si causa no clara; HP22 si persistencia grave; HP16 si recuperación",
+      "destinos": [
+        "HP20",
+        "HP22",
+        "HP16"
+      ]
+    },
+    {
+      "id": "HP16",
+      "accion": "Aportar carbohidrato sostenido si tolera o líquidos con glucosa según necesidades.",
+      "decision": "HP17 si desnutrición; HP18 si exposición; HP19 si CAD; HP20 si etiología no clara o recurrente; HP21 si diabetes; HP23 si causa clara de bajo riesgo; HP22 si ingesta o vigilancia inseguras",
+      "destinos": [
+        "HP17",
+        "HP18",
+        "HP19",
+        "HP20",
+        "HP21",
+        "HP23",
+        "HP22"
+      ]
+    },
+    {
+      "id": "HP17",
+      "accion": "Desnutrición aguda complicada: estabilización, glucosa y soporte nutricional según protocolo específico; vigilar sepsis, temperatura y balance.",
+      "decision": "HP22 para atención especializada",
+      "destinos": [
+        "HP22"
+      ]
+    },
+    {
+      "id": "HP18",
+      "accion": "Sospecha de sulfonilurea u otra exposición: toxicología y observación; tratar hipoglucemia sin demora.",
+      "decision": "HP22; HP24 si toxicología indica tratamiento específico",
+      "destinos": [
+        "HP22",
+        "HP24"
+      ]
+    },
+    {
+      "id": "HP19",
+      "accion": "Hipoglucemia durante tratamiento de CAD: aplicar protocolo pediátrico de CAD, no interrumpir manejo de cetosis por regla general.",
+      "decision": "HP22",
+      "destinos": [
+        "HP22"
+      ]
+    },
+    {
+      "id": "HP20",
+      "accion": "Muestra crítica si hipoglucemia espontánea y no retrasa rescate; buscar causa endocrina, metabólica, infecciosa o tóxica.",
+      "decision": "HP22 si no esclarecida o alto riesgo; HP23 si especialista confirma bajo riesgo",
+      "destinos": [
+        "HP22",
+        "HP23"
+      ]
+    },
+    {
+      "id": "HP21",
+      "accion": "Revisar insulina, bomba, ingesta, ejercicio, enfermedad y riesgo de recaída; acordar plan con cuidadores.",
+      "decision": "HP22 si alto riesgo; HP23 si estable con plan seguro",
+      "destinos": [
+        "HP22",
+        "HP23"
+      ]
+    },
+    {
+      "id": "HP22",
+      "accion": "Observación, hospitalización o remisión; sostener glucosa, vigilancia, soporte y acceso según seguridad.",
+      "decision": "HP27",
+      "destinos": [
+        "HP27"
+      ]
+    },
+    {
+      "id": "HP23",
+      "accion": "Valorar egreso: causa y estabilidad comprobadas, controles, ingesta, sin riesgo prolongado, cuidador y seguimiento.",
+      "decision": "HP25 si criterios; HP22 si falta requisito",
+      "destinos": [
+        "HP25",
+        "HP22"
+      ]
+    },
+    {
+      "id": "HP24",
+      "accion": "Toxicología: valorar octreótido de acción corta según producto y protocolo específico; no improvisar pauta.",
+      "decision": "HP22",
+      "destinos": [
+        "HP22"
+      ]
+    },
+    {
+      "id": "HP25",
+      "accion": "Decisión médica de egreso; educación de rescate, signos de alarma, ajuste y seguimiento.",
+      "decision": "HP26",
+      "destinos": [
+        "HP26"
+      ]
+    },
+    {
+      "id": "HP26",
+      "accion": "Documentar mediciones, dosis, vía, tiempos, causa y plan.",
+      "decision": "FIN_EGRESO",
+      "destinos": [
+        "FIN_EGRESO"
+      ]
+    },
+    {
+      "id": "HP27",
+      "accion": "Entrega al receptor: estado, glucemias, tratamiento, peso, acceso, tiempos y respuesta.",
+      "decision": "FIN_TRASLADO",
+      "destinos": [
+        "FIN_TRASLADO"
+      ]
+    }
+  ],
+  "hallazgos": [
+    "HPE01",
+    "HPE02",
+    "HPE03",
+    "HPE04",
+    "HPE05",
+    "HPE06",
+    "HPE07",
+    "HPE08",
+    "HPE09",
+    "HPE10",
+    "HPE11",
+    "HPE12",
+    "HPE13",
+    "HPE14",
+    "HPE15",
+    "HPE16",
+    "HPE17",
+    "HPE18",
+    "HPE19",
+    "HPE20"
+  ],
+  "guardas": {
+    "HPE01": "No ejecutar pautas adultas/neonatales en niños mayores",
+    "HPE02": "No presentar 2022 como actualización 2026",
+    "HPE03": "No unificar población ni dejar sin atención síntomas",
+    "HPE04": "Confirmar cuando sea posible sin demorar rescate",
+    "HPE05": "No prescribir 15g fijo a lactantes o dosis AID universal",
+    "HPE06": "No programar suspensión basal indefinida ni reinicio automático",
+    "HPE07": "No fusionar dosis ni esperar una hora si grave",
+    "HPE08": "No calcular tope o dosis para peso alto sin conciliación",
+    "HPE09": "No improvisar IO ni dilución D50",
+    "HPE10": "No resolver 25kg ni discrepancia edad/peso por inferencia",
+    "HPE11": "No retrasar acceso por esperar otra dosis",
+    "HPE12": "No intercambiar presentaciones, vías, edades ni dosis",
+    "HPE13": "No confiar en glucagón ni dar oral por deglución insegura",
+    "HPE14": "No dar miel a lactante ni introducir alimento con aspiración",
+    "HPE15": "No provocar ayuno ni etiquetar ayuno acelerado sin exclusión",
+    "HPE16": "No transferir a general ni usar SNG sin vía aérea segura",
+    "HPE17": "No alta por cifra normal ni extrapolar octreótido adulto",
+    "HPE18": "No suspender insulina basal/IV por regla general",
+    "HPE19": "No usar criterio de egreso para todas las causas",
+    "HPE20": "No usar test como diagnóstico urgente ni excluir por edad"
+  },
+  "contraste": {
+    "ispad2026": {
+      "doi": "10.1159/hrp/adaag077",
+      "publicado": "2026-11-26",
+      "portal": "2026-12-15",
+      "manuscrito_aceptado": true,
+      "texto_completo_verificado": false,
+      "suplemento_publico_verificado": true,
+      "suplemento_contiene_dosis": false,
+      "clarke_adulto_reducida_desde": 4,
+      "gold_adulto_mayor": 4,
+      "ped_corte_desde": 3
+    },
+    "ispad2022": {
+      "umbral_mg_dl": 70,
+      "nivel2_mg_dl": 54,
+      "oral_g_kg": 0.3,
+      "oral_ejemplo_30kg_g": 9,
+      "oral_ejemplo_50kg_g": 15,
+      "aid_g": [
+        5,
+        10
+      ],
+      "control_oral_min": 15,
+      "bomba_suspender_mmol_menor": 3,
+      "bomba_reinicio_texto_mmol_mayor": 4,
+      "bomba_reinicio_fig_mg_dl_mayor": 70,
+      "iv_d10_ml_kg": 2,
+      "iv_fig_ml_kg_max": 5,
+      "glucagon_corte_kg": 25,
+      "glucagon_dosis_mg": [
+        0.5,
+        1
+      ],
+      "peso_igual_resuelto": false
+    },
+    "rch": {
+      "actualizado": "2025-08",
+      "sintomatico_mmol_menor": 3,
+      "cualquiera_mmol_menor": 2.6,
+      "no_comunica_mmol_menor": 3,
+      "d10_ml_kg": 2,
+      "egreso_mmol_mayor": 3,
+      "egreso_controles": 2,
+      "egreso_intervalo_h": 3
+    },
+    "rcuk": {
+      "version": "2025; chart enero2026 v5",
+      "oral_g_kg": 0.3,
+      "iv_g_kg": 0.2,
+      "d10_ml_kg": 2,
+      "iv_control_min": [
+        5,
+        10
+      ],
+      "chart_peso_kg": [
+        23,
+        26,
+        30,
+        38,
+        50,
+        70
+      ],
+      "chart_ml": [
+        46,
+        50,
+        50,
+        50,
+        50,
+        50
+      ],
+      "tope_explicito_texto": false,
+      "glucagon_im_sc_mg_kg": 0.03,
+      "glucagon_fijo_mg": [
+        0.5,
+        1
+      ],
+      "peso_corte_kg": 25,
+      "nasal_mg": 3,
+      "nasal_edades": [
+        4,
+        16
+      ]
+    },
+    "local": {
+      "convulsiones_d10_ml_kg": 2,
+      "control_h": 1,
+      "fuente_indice_no_texto_completo": true,
+      "desnutricion_res": "2350/2020 modificada por 115/2026",
+      "desnutr_umbral_mg_dl": 54,
+      "desnutr_d10_ml_kg": 5,
+      "desnutr_iv_min": 5,
+      "desnutr_control_iv_min": 15,
+      "desnutr_control_enteral_min": 30,
+      "desnutr_f75_ml_kg": 3,
+      "desnutr_f75_intervalo_min": 30,
+      "desnutr_f75_duracion_h": 2
+    },
+    "glucagon": {
+      "cum_previos": 3,
+      "nuevos": 0,
+      "ipp_local_verificado": false,
+      "fda_corte_kg_desde": 25,
+      "fda_si_peso_desconocido_edad_desde": 6,
+      "fda_control_min": 15,
+      "uk_respuesta_min": 10,
+      "concentracion_resultante_mg_ml": 1,
+      "solvente_uk_ml": 1.1,
+      "nasal_fda_edad_desde": 1,
+      "nasal_fda_mg": 3,
+      "gvoke_ped_edad_desde": 2,
+      "dasiglucagon_peso_kg_desde": 20,
+      "dasiglucagon_mg": 0.6,
+      "infusion_permitida_local": false
+    },
+    "toxicidad": {
+      "rch_observacion_h": [
+        12,
+        24
+      ],
+      "rch_post_fin_octreotido_dextrosa_h": 12,
+      "rch_d10_ml_kg": 5,
+      "rch_oct_bolo_mcg_kg": 1,
+      "rch_oct_bolo_max_mcg": 50,
+      "rch_oct_infusion_mcg_kg_h": 1,
+      "rch_oct_infusion_limite_literal_mcg": 25,
+      "rch_oct_sc_texto_mcg": [
+        1,
+        2
+      ],
+      "sc_por_kg_explicito": false,
+      "activar_receta": false
+    }
+  },
+  "barreras": {
+    "mezclar_adulto_neonato": false,
+    "usar_ispad2022_como2026": false,
+    "fusionar_umbrales": false,
+    "esperar_muestra": false,
+    "repetir_por_sensor_solo": false,
+    "oral_fijo_todas_edades": false,
+    "aid_dosis_auto": false,
+    "suspender_basal_indefinida": false,
+    "reinicio_bomba_auto": false,
+    "fusionar_bolos": false,
+    "demorar_control_grave": false,
+    "asumir_tope_chart": false,
+    "usar_d50_directa": false,
+    "improvisar_io": false,
+    "asumir_25kg_ipp": false,
+    "usar_edad_si_peso_conocido": false,
+    "repetir_glucagon_auto": false,
+    "intercambiar_nasal_iny": false,
+    "usar_glucagon_infusión": false,
+    "oral_sin_deglucion": false,
+    "miel_menor12m": false,
+    "inducir_ayuno": false,
+    "ignorar_desnutricion": false,
+    "usar_sng_sin_proteger": false,
+    "octreotido_pauta_adulto": false,
+    "completar_unidad_oct_por_inferencia": false,
+    "alta_toxicidad_cifra": false,
+    "suspender_insulina_cad": false,
+    "alta_por_reloj": false,
+    "retrasar_traslado": false,
+    "usar_clarke_gold_como_diagnostico": false
+  }
+}
