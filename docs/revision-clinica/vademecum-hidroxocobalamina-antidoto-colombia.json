@@ -1,0 +1,759 @@
+{
+  "version": 1,
+  "fecha": "2027-01-01",
+  "padre": "5e964e3aaadd8a64efd0193df1c19ad666ac1f57",
+  "base_html": "20f0fa216eacd877463931d62d762bc5723aef22",
+  "solo_documental": true,
+  "aprobado": false,
+  "dosis_activadas": false,
+  "motor_modificado": false,
+  "rutas": [
+    [
+      "Urgencias",
+      "Trauma",
+      "Quemaduras"
+    ]
+  ],
+  "conteo": {
+    "inicial_filas": 0,
+    "control_filas": 0,
+    "amplia_filas": 345,
+    "grafia_filas": 68,
+    "exp_union": 24,
+    "hidratadas": 1391,
+    "excluidos": [
+      24,
+      230,
+      167
+    ],
+    "objetivo": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "nuevos_acumulado": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "productos": [],
+  "excluidos": [
+    {
+      "expediente": "32856",
+      "producto": "ANTIDOL B12® AMPOLLAS",
+      "atc": "A11JA01",
+      "vias": [
+        "INTRAMUSCULAR"
+      ],
+      "cum": 4,
+      "activos": 4,
+      "filas": 12,
+      "antidoto": false
+    },
+    {
+      "expediente": "40260",
+      "producto": "VITAMINA B12 SOLUCIÓN INYECTABLE",
+      "atc": "B03BA01",
+      "vias": [
+        "INTRAMUSCULAR",
+        "SUBCUTANEA"
+      ],
+      "cum": 16,
+      "activos": 13,
+      "filas": 32,
+      "antidoto": false
+    },
+    {
+      "expediente": "43462",
+      "producto": "SOLUVIT® N",
+      "atc": "B05BA10",
+      "vias": [
+        "INTRAVENOSA"
+      ],
+      "cum": 4,
+      "activos": 2,
+      "filas": 108,
+      "antidoto": false
+    },
+    {
+      "expediente": "213259",
+      "producto": "BEDOYECTA ® TRI",
+      "atc": "A11JA01",
+      "vias": [
+        "INTRAMUSCULAR"
+      ],
+      "cum": 34,
+      "activos": 5,
+      "filas": 204,
+      "antidoto": false
+    },
+    {
+      "expediente": "215439",
+      "producto": "CERNEVIT®",
+      "atc": "A11AA04",
+      "vias": [
+        "INTRAVENOSA"
+      ],
+      "cum": 2,
+      "activos": 2,
+      "filas": 48,
+      "antidoto": false
+    },
+    {
+      "expediente": "19903745",
+      "producto": "NEUROBION ® INYECTABLE",
+      "atc": "B03BA51",
+      "vias": [
+        "INTRAMUSCULAR"
+      ],
+      "cum": 10,
+      "activos": 3,
+      "filas": 60,
+      "antidoto": false
+    },
+    {
+      "expediente": "19908281",
+      "producto": "SUPRAVITAL",
+      "atc": "A11AA03",
+      "vias": [
+        "ORAL"
+      ],
+      "cum": 1,
+      "activos": 1,
+      "filas": 22,
+      "antidoto": false
+    },
+    {
+      "expediente": "19933859",
+      "producto": "B-VITPLUS",
+      "atc": "A11DA01",
+      "vias": [
+        "INTRAMUSCULAR"
+      ],
+      "cum": 6,
+      "activos": 6,
+      "filas": 18,
+      "antidoto": false
+    },
+    {
+      "expediente": "19935632",
+      "producto": "B-VIT HT",
+      "atc": "A11DA01",
+      "vias": [
+        "INTRAMUSCULAR"
+      ],
+      "cum": 10,
+      "activos": 10,
+      "filas": 40,
+      "antidoto": false
+    },
+    {
+      "expediente": "19939451",
+      "producto": "MULTI-12/K1 PEDIATRICO",
+      "atc": "B05BA10",
+      "vias": [
+        "INTRAVENOSA"
+      ],
+      "cum": 2,
+      "activos": 2,
+      "filas": 52,
+      "antidoto": false
+    },
+    {
+      "expediente": "19940150",
+      "producto": "PEDIAVIT ZINC",
+      "atc": "A11AA03",
+      "vias": [
+        "ORAL"
+      ],
+      "cum": 3,
+      "activos": 3,
+      "filas": 33,
+      "antidoto": false
+    },
+    {
+      "expediente": "19943271",
+      "producto": "Z-FULL MK TABLETAS",
+      "atc": "A11AA03",
+      "vias": [
+        "ORAL"
+      ],
+      "cum": 13,
+      "activos": 6,
+      "filas": 117,
+      "antidoto": false
+    },
+    {
+      "expediente": "19960586",
+      "producto": "NATELE® EASYGELS",
+      "atc": "A11AA03",
+      "vias": [
+        "ORAL"
+      ],
+      "cum": 5,
+      "activos": 0,
+      "filas": 130,
+      "antidoto": false
+    },
+    {
+      "expediente": "20027703",
+      "producto": "COMPLEJO B INYECTABLE",
+      "atc": "A11DB99",
+      "vias": [
+        "INTRAMUSCULAR"
+      ],
+      "cum": 18,
+      "activos": 18,
+      "filas": 54,
+      "antidoto": false
+    },
+    {
+      "expediente": "20039245",
+      "producto": "NEUROBION® DC 10000",
+      "atc": "A11JA01",
+      "vias": [
+        "INTRAMUSCULAR"
+      ],
+      "cum": 20,
+      "activos": 10,
+      "filas": 120,
+      "antidoto": false
+    },
+    {
+      "expediente": "20055915",
+      "producto": "VITAMINA B12 SOLUCION INYECTABLE FRASCO VIAL POR 10 ML",
+      "atc": "B03BA01",
+      "vias": [
+        "INTRAMUSCULAR",
+        "SUBCUTANEA"
+      ],
+      "cum": 13,
+      "activos": 13,
+      "filas": 26,
+      "antidoto": false
+    },
+    {
+      "expediente": "20061025",
+      "producto": "FERRIMED PLUS® CAPSULAS",
+      "atc": "B03AE02",
+      "vias": [
+        "ORAL"
+      ],
+      "cum": 48,
+      "activos": 48,
+      "filas": 192,
+      "antidoto": false
+    },
+    {
+      "expediente": "20077403",
+      "producto": "NEUROPRON 25 000",
+      "atc": "A11DA01",
+      "vias": [
+        "PARENTERAL"
+      ],
+      "cum": 4,
+      "activos": 4,
+      "filas": 12,
+      "antidoto": false
+    },
+    {
+      "expediente": "20137050",
+      "producto": "ANKERMANN®",
+      "atc": "B03BA01",
+      "vias": [
+        "ORAL"
+      ],
+      "cum": 3,
+      "activos": 3,
+      "filas": 6,
+      "antidoto": false
+    },
+    {
+      "expediente": "20139767",
+      "producto": "DOL B VIT",
+      "atc": "M01AB05",
+      "vias": [
+        "INTRAMUSCULAR"
+      ],
+      "cum": 3,
+      "activos": 3,
+      "filas": 15,
+      "antidoto": false
+    },
+    {
+      "expediente": "20189253",
+      "producto": "PLASVIT ® AN",
+      "atc": "B03BA51",
+      "vias": [
+        "INTRAMUSCULAR"
+      ],
+      "cum": 1,
+      "activos": 1,
+      "filas": 3,
+      "antidoto": false
+    },
+    {
+      "expediente": "20192008",
+      "producto": "EVIDOL",
+      "atc": "M01AB05",
+      "vias": [
+        "INTRAMUSCULAR"
+      ],
+      "cum": 3,
+      "activos": 3,
+      "filas": 15,
+      "antidoto": false
+    },
+    {
+      "expediente": "20195590",
+      "producto": "B- VIT DOBLE CAMARA INYECTABLE",
+      "atc": "B03BA51",
+      "vias": [
+        "INTRAMUSCULAR"
+      ],
+      "cum": 5,
+      "activos": 5,
+      "filas": 20,
+      "antidoto": false
+    },
+    {
+      "expediente": "20266387",
+      "producto": "VITEASY® POLVO PARA SOLUCIÓN PARA PERFUSIÓN",
+      "atc": "B05XC20",
+      "vias": [
+        "INTRAVENOSA"
+      ],
+      "cum": 2,
+      "activos": 2,
+      "filas": 52,
+      "antidoto": false
+    }
+  ],
+  "historicos": [
+    [
+      "20053553",
+      "temporal no comercial vigente",
+      0
+    ],
+    [
+      "46479",
+      "vencido",
+      0
+    ],
+    [
+      "46597",
+      "vencido",
+      0
+    ],
+    [
+      "49703",
+      "vencido",
+      0
+    ],
+    [
+      "49709",
+      "vencido",
+      0
+    ],
+    [
+      "50441",
+      "vencido",
+      0
+    ]
+  ],
+  "comparadores": {
+    "vial_g": 5,
+    "diluyente_ml": 200,
+    "mg_ml": 25,
+    "inicial_min": 15,
+    "segunda_g": 5,
+    "segunda_min": [
+      15,
+      120
+    ],
+    "max_adulto_g": 10,
+    "pediatria_mg_kg": 70,
+    "pediatria_max_inicial_g": 5,
+    "pediatria_max_total_mg_kg": 140,
+    "pediatria_max_total_g": 10,
+    "lactato_humo": 10,
+    "lactato_aislado": 8,
+    "vigilancia_renal_dias": 7,
+    "mezcla_seg_min": 60,
+    "estabilidad_h": 6,
+    "estabilidad_max_c": 40,
+    "antidoto_local_confirmado": false,
+    "ips_confirmada": false,
+    "inserto_local_confirmado": false,
+    "usar_b12": false,
+    "redosis_automatica": false,
+    "antidoto_rutinario_humo": false,
+    "esperar_lactato": false,
+    "nitrito_rutinario_humo": false,
+    "mezclar_misma_linea": false,
+    "calculo_pediatrico_activado": false,
+    "desactivar_alarma_dialisis": false
+  },
+  "fuentes": {
+    "CUM": {
+      "titulo": "Datos abiertos INVIMA CUM, consulta 01/01/2027",
+      "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+      "alcance": "ATC V03AB33 y B03BA03, variantes hidroxocobalamina/hidroxicobalamina en español e inglés, nombres Cyanokit/Cianokit/Cyanocit/Cianocit; búsqueda amplia de cobalaminas e hidratación por expediente."
+    },
+    "VIG": {
+      "titulo": "INVIMA vigentes noviembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146422",
+      "alcance": "p40 #817, Bedoyecta Tri, 213259."
+    },
+    "TEMP": {
+      "titulo": "INVIMA temporal no comercial vigente noviembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146420",
+      "alcance": "p31 #675, Decamil Tri B, 20053553."
+    },
+    "REN": {
+      "titulo": "INVIMA en renovación noviembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146417",
+      "alcance": "Sin coincidencia del antídoto."
+    },
+    "DEN": {
+      "titulo": "INVIMA negados noviembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146418",
+      "alcance": "Sin coincidencia del antídoto."
+    },
+    "VENC": {
+      "titulo": "INVIMA vencidos noviembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146421",
+      "alcance": "p273 #5448; p275 #5485; p324 #6464 y #6468; p335 #6692."
+    },
+    "CAN": {
+      "titulo": "INVIMA cancelados noviembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146416",
+      "alcance": "Sin coincidencia del antídoto."
+    },
+    "SUSP": {
+      "titulo": "INVIMA suspendidos noviembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146419",
+      "alcance": "Sin coincidencia del antídoto."
+    },
+    "MVND": {
+      "titulo": "INVIMA medicamentos vitales no disponibles",
+      "url": "https://www.invima.gov.co/biblioteca/download/146189",
+      "alcance": "Tiosulfato 250 y 500 mg/mL, #311 y #312; no coincidencia de hidroxocobalamina. No equivale a disponibilidad."
+    },
+    "SUM": {
+      "titulo": "INVIMA abastecimiento noviembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146334",
+      "alcance": "No coincidencia de antídoto hidroxocobalamina."
+    },
+    "NORM": {
+      "titulo": "INVIMA normas farmacológicas diciembre 2026, contenido septiembre",
+      "url": "https://www.invima.gov.co/biblioteca/download/145976",
+      "alcance": "p299 B03BA03 1 mg/mL; p359 y p434 vitamina B12, no 5 g V03AB33 localizado."
+    },
+    "CO": {
+      "titulo": "Minsalud/OPS guía emergencias toxicológicas 2017, tabla 66 p397",
+      "url": "https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/DE/GT/guias-manejo-emergencias-toxicologicas-outpout.pdf#page=397",
+      "alcance": "Viales históricos 2,5 g; adulto 5 g; remisión a alta complejidad/toxicología. Límite pediátrico inicial ambiguo frente a EMA."
+    },
+    "AHA": {
+      "titulo": "AHA 2025 circunstancias especiales de reanimación, cianuro",
+      "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-and-pediatric-special-circumstances-of-resuscitation",
+      "alcance": "Recomendaciones adultos 1 C-LD, 1 C-LD, 2a C-EO, 2b C-EO; pediatría extrapolación."
+    },
+    "USA": {
+      "titulo": "DailyMed Cyanokit 5 g, secciones 2–5, 8",
+      "url": "https://www.dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=d56fcc8d-bd64-46ab-b0c0-2124bd745a6b&type=display",
+      "alcance": "Preparación, administración, incompatibilidades, vigilancia, umbrales de lactato y advertencias."
+    },
+    "EMA": {
+      "titulo": "EMA Cyanokit 5 g, ficha técnica secciones 4.1–4.8 y 6",
+      "url": "https://www.ema.europa.eu/en/documents/product-information/cyanokit-epar-product-information_en.pdf",
+      "alcance": "Pediatría con techo 5 g inicial y 10 g acumulado; riesgos, manejo y presentación."
+    },
+    "DEP": {
+      "titulo": "Dépret et al 2019, cohorte 739, PMID31870461",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31870461/",
+      "alcance": "Asociación ajustada con lesión renal aguda, sin asociación con supervivencia."
+    },
+    "BOR": {
+      "titulo": "Borron et al 2007, serie prospectiva, PMID17481777",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17481777/",
+      "alcance": "69 pacientes, sin grupo comparador, dosis históricas no adoptar."
+    },
+    "NEO": {
+      "titulo": "Cohorte retrospectiva de centro de quemados 2026, PMID43210732",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43210732/",
+      "alcance": "435 sospechas, 118 medidos, 24 niveles tóxicos; criterios exploratorios con sesgo de selección."
+    },
+    "TOX": {
+      "titulo": "Minsalud Línea Nacional de Toxicología",
+      "url": "https://www.minsalud.gov.co/salud/prestacion-servicios/Paginas/linea-nacional-de-toxicologia.aspx",
+      "alcance": "Asesoría sobre manejo y recursos; disponibilidad de antídotos no verificada."
+    }
+  },
+  "referencias": {
+    "R1": {
+      "archivo": "quemaduras-candidato-matriz-v1.json",
+      "sha": "39773cd535de66561653ba4a9894f2ba40970517"
+    },
+    "R2": {
+      "archivo": "quemaduras-candidato-integrado-v1.md",
+      "sha": "cc11f00281e70b32be68d1e433042758f368de61"
+    }
+  },
+  "hallazgos": [
+    {
+      "id": "HC01",
+      "titulo": "Resultado colombiano",
+      "barrera": "No se identificó presentación antídoto intravenosa de 5 g ni de 2,5 g en CUM o listados consultados. No afirmar ausencia absoluta, autorización de importación ni existencias en una IPS.",
+      "fuentes": [
+        "CUM",
+        "VIG",
+        "TEMP",
+        "REN",
+        "DEN",
+        "VENC",
+        "CAN",
+        "SUSP",
+        "MVND",
+        "SUM",
+        "NORM"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "HC02",
+      "titulo": "Variante ortográfica y falsos positivos",
+      "barrera": "La consulta inicial dio cero; la grafía hidroxicobalamina recuperó 68 filas del expediente 213259, Bedoyecta Tri, complejo B intramuscular: 34 CUM, 5 activos nominales. No es antídoto. La búsqueda amplia y por expediente incluye vitaminas B12 y multivitamínicos intravenosos con cianocobalamina; excluir todos como sustitutos.",
+      "fuentes": [
+        "CUM",
+        "VIG"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "HC03",
+      "titulo": "Históricos",
+      "barrera": "Decamil Tri B 20053553 temporal no comercial vigente y cinco expedientes vencidos 46479, 46597, 49703, 49709, 50441 sin filas CUM directas. Ninguno demuestra disponibilidad del antídoto. La norma B03BA03 de 1 mg/mL es vitamina B12; no convertir ni agrupar ampollas para conseguir gramos de antídoto.",
+      "fuentes": [
+        "TEMP",
+        "VENC",
+        "NORM",
+        "CUM"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "HC04",
+      "titulo": "Disponibilidad y remisión",
+      "barrera": "Si falta antídoto, continuar oxígeno y soporte vital, consultar toxicología y coordinar traslado urgente. Confirmar antídoto real en centro receptor, no retrasar traslado por búsqueda de registro. El listado MVND incluye tiosulfato 250 y 500 mg/mL; no acredita stock ni intercambiabilidad, requiere conciliación separada.",
+      "fuentes": [
+        "CO",
+        "MVND",
+        "TOX",
+        "AHA"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "HC05",
+      "titulo": "Cuándo sospechar",
+      "barrera": "En inhalación de humo valorar recinto cerrado, hollín orofaríngeo, deterioro neurológico, convulsiones, hipotensión, colapso o acidosis láctica marcada. No administrar de rutina por exposición leve ni por hollín aislado. Diagnóstico diferencial: monóxido de carbono, hipoxia, trauma, choque hemorrágico y otras causas de lactato.",
+      "fuentes": [
+        "USA",
+        "AHA",
+        "R1"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "HC06",
+      "titulo": "Paraclínicos y tratamiento urgente",
+      "barrera": "Lactato ≥10 mmol/L orienta en humo; ≥8 mmol/L figura en intoxicación aislada. No convertir en condición obligatoria ni regla de exclusión. Muestreo previo si no retrasa atención: gases/lactato, cooximetría, glucemia, función renal y muestra cianuro si disponible. No esperar confirmación en cuadro grave con alta sospecha. Pulsioximetría habitual no excluye CO.",
+      "fuentes": [
+        "USA",
+        "CO",
+        "R1"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "HC07",
+      "titulo": "Primera línea",
+      "barrera": "AHA 2025: hidroxocobalamina en intoxicación por cianuro potencialmente mortal, clase 1 C-LD en adultos. No extrapolar a toda inhalación de humo. Resucitar en paralelo con oxígeno al 100%, vía aérea, ventilación, circulación y control de convulsiones.",
+      "fuentes": [
+        "AHA",
+        "USA",
+        "R1"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "HC08",
+      "titulo": "Comparador adulto 5 g",
+      "barrera": "Para la presentación Cyanokit 5 g documentada en EE. UU./UE: 5 g IV en 15 minutos, segunda dosis de 5 g según gravedad y respuesta en 15–120 minutos, máximo acumulado 10 g. No repetición automática; registrar administración previa y consultar toxicología.",
+      "fuentes": [
+        "USA",
+        "EMA",
+        "AHA"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "HC09",
+      "titulo": "Preparación",
+      "barrera": "Vial 5 g: reconstituir con 200 mL de solución salina 0,9% para 25 mg/mL. Si no hay salina, ficha extranjera admite Ringer lactato o glucosa 5%. Mezclar por inversión suave al menos 60 s; no agitar. Inspeccionar partículas y color. No extrapolar la presentación histórica de 2,5 g ni autorizar preparación local no verificada.",
+      "fuentes": [
+        "USA",
+        "EMA",
+        "CO"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "HC10",
+      "titulo": "Velocidad y estabilidad",
+      "barrera": "200 mL en 15 min equivale a 800 mL/h (13,33 mL/min); la ficha estadounidense redondea aproximadamente a 15 mL/min. Usar tiempo total, no ambas magnitudes simultáneamente. Segunda dosis según respuesta. Ficha USA estabilidad hasta 6 h ≤40°C, no congelar; preparación local no confirmada.",
+      "fuentes": [
+        "USA",
+        "EMA"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "HC11",
+      "titulo": "Alternativa con monóxido de carbono",
+      "barrera": "Cuando hay CO concomitante y no hidroxocobalamina, AHA considera razonable tiosulfato solo (2a C-EO); no nitrito de rutina por reducción de transporte de oxígeno. En intoxicación grave por cianuro sin CO, AHA recomienda nitrito más tiosulfato cuando falta hidroxocobalamina (1 C-LD). No aplicar esta última rama al humo sin valoración. No se habilitan esquemas de sustitución.",
+      "fuentes": [
+        "AHA",
+        "CO",
+        "MVND"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "HC12",
+      "titulo": "Combinación y acceso",
+      "barrera": "Añadir tiosulfato es opción débil (2b C-EO), no obligación ni repetición acumulativa. No mezclar hidroxocobalamina con tiosulfato, nitrito, ácido ascórbico u otros medicamentos en la misma línea; hemocomponentes por acceso separado.",
+      "fuentes": [
+        "AHA",
+        "USA",
+        "EMA"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "HC13",
+      "titulo": "Contraindicaciones y riesgo inmediato",
+      "barrera": "Ficha USA no enumera contraindicaciones absolutas; antecedente de anafilaxia a hidroxocobalamina/cianocobalamina requiere balance riesgo-beneficio y alternativa si disponible. Vigilar reacción alérgica, presión arterial, perfusión, ventilación y estado neurológico.",
+      "fuentes": [
+        "USA",
+        "EMA"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "HC14",
+      "titulo": "Vigilancia renal",
+      "barrera": "Registrar diuresis, creatinina y nitrógeno ureico basal y seguimiento renal durante 7 días. Lesión tubular y cristales de oxalato pueden requerir terapia renal. No usar la elevación de creatinina como diagnóstico aislado: interferencia analítica y lesión real pueden coexistir.",
+      "fuentes": [
+        "USA",
+        "EMA",
+        "DEP"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "HC15",
+      "titulo": "Interferencia analítica",
+      "barrera": "Avisar al laboratorio y receptor sobre dosis/hora. Color rojo afecta pruebas colorimétricas de química, hemograma, coagulación y orina, de modo dependiente del equipo, dosis y tiempo. Interpretar creatinina, bilirrubina, hemoglobina y coagulación con método verificado. No retrasar actuación urgente por extracción.",
+      "fuentes": [
+        "USA",
+        "EMA"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "HC16",
+      "titulo": "Interferencia diálisis y piel",
+      "barrera": "Puede activarse falsamente el detector de sangre de máquinas de hemodiálisis; coordinar nefrología y equipo técnico, no desactivar alarmas. Eritema y orina roja pueden persistir y dificultar evaluación de quemaduras; proteger piel del sol mientras esté pigmentada. No descartar hematuria/lesión por el color.",
+      "fuentes": [
+        "USA",
+        "EMA"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "HC17",
+      "titulo": "Pediatría separada",
+      "barrera": "EMA 70 mg/kg IV, máximo inicial 5 g; repetir una vez según respuesta, máximo acumulado 140 mg/kg y 10 g. Guía colombiana 2017 menciona 10 g junto a dosis pediátrica inicial, sin separar bien el techo; no copiar como máximo inicial. USA no establece eficacia pediátrica. No activar cálculo pediátrico automático.",
+      "fuentes": [
+        "EMA",
+        "USA",
+        "CO",
+        "AHA"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "HC18",
+      "titulo": "Poblaciones especiales",
+      "barrera": "En gestación, balance inmediato y soporte materno; no retrasar resucitación por embarazo. Evidencia limitada en embarazo y en deterioro renal/hepático; EMA no requiere ajuste en contexto potencialmente mortal, ficha USA indica falta de estudios, no convertir en garantía de seguridad.",
+      "fuentes": [
+        "USA",
+        "EMA"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "HC19",
+      "titulo": "Evidencia y límites",
+      "barrera": "Serie prospectiva de 69, sin control, no demuestra causalidad ni permite adoptar máximo histórico de 15 g. Cohorte 739: odds ratio ajustada para lesión renal 1,597 (IC95% 1,055–2,419), severa 1,772 (1,137–2,762); no asociación con supervivencia. Cohorte centro 2026: 118 de 435 con medición, 24 positivos; criterios exploratorios requieren validación y no establecen beneficio clínico. Mantener selección clínica individual y evitar tratamiento indiscriminado.",
+      "fuentes": [
+        "BOR",
+        "DEP",
+        "NEO",
+        "AHA"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "HC20",
+      "titulo": "Disposición y alcance",
+      "barrera": "En sospecha grave, remitir a alta complejidad/UCI y toxicología, vigilar vía aérea tardía, CO y quemaduras. Entregar dosis, hora, respuesta, sustancia, muestras y aviso de interferencia. Sin disponibilidad institucional ni inserto local verificados, conservar como borrador documental, sin modificar motor ni aprobar.",
+      "fuentes": [
+        "CO",
+        "AHA",
+        "USA",
+        "TOX",
+        "R1"
+      ],
+      "estado": "pendiente de validación"
+    }
+  ],
+  "barreras": {
+    "HC01": false,
+    "HC02": false,
+    "HC03": false,
+    "HC04": false,
+    "HC05": false,
+    "HC06": false,
+    "HC07": false,
+    "HC08": false,
+    "HC09": false,
+    "HC10": false,
+    "HC11": false,
+    "HC12": false,
+    "HC13": false,
+    "HC14": false,
+    "HC15": false,
+    "HC16": false,
+    "HC17": false,
+    "HC18": false,
+    "HC19": false,
+    "HC20": false
+  }
+}
