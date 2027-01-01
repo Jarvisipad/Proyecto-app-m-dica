@@ -1,0 +1,1425 @@
+{
+  "version": 1,
+  "ruta": [
+    "Urgencias",
+    "Trauma",
+    "Quemaduras"
+  ],
+  "fecha_revision": "2027-01-01",
+  "base_html": "20f0fa216eacd877463931d62d762bc5723aef22",
+  "solo_documental": true,
+  "aprobado": false,
+  "motor_modificado": false,
+  "dosis_activadas": false,
+  "entrada": "C01",
+  "nodos": [
+    {
+      "id": "C01",
+      "titulo": "Ámbito",
+      "texto": "Adulto ≥18 años con lesión térmica, eléctrica o química aguda. Embarazo, pediatría, radiación especializada y lesiones no térmicas distintas requieren ruta/protocolo propio; atender amenazas vitales primero.",
+      "fuentes": [
+        "REFER",
+        "ABA",
+        "N39"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "adulto en ámbito",
+          "destino": "C02"
+        },
+        {
+          "condicion": "fuera de ámbito",
+          "destino": "C34"
+        }
+      ]
+    },
+    {
+      "id": "C02",
+      "titulo": "Seguridad y detener exposición",
+      "texto": "Asegurar escena, retirar fuente de calor y ropa no adherida, alhajas y elementos constrictivos sin arrancar tejido. Desenergizar antes de tocar a víctima eléctrica; protección y descontaminación si químico sin exponer al equipo.",
+      "fuentes": [
+        "FIRST",
+        "WHO",
+        "COOL",
+        "NSW"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "amenaza vital o exposición significativa",
+          "destino": "C03"
+        },
+        {
+          "condicion": "estabilidad aparente",
+          "destino": "C03"
+        }
+      ]
+    },
+    {
+      "id": "C03",
+      "titulo": "Valoración primaria",
+      "texto": "Control de hemorragia externa crítica, vía aérea, ventilación, perfusión, conciencia y exposición con prevención de hipotermia. Buscar trauma asociado, detener quemadura y valorar respiración. Si hay varios mecanismos o amenazas, atenderlos en paralelo; descontaminar sin demorar soporte vital, no centrarse solo en piel.",
+      "fuentes": [
+        "N39",
+        "NSWTR",
+        "EU"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "sin pulso o amenaza ventilatoria",
+          "destino": "C04"
+        },
+        {
+          "condicion": "sospecha inhalación",
+          "destino": "C05"
+        },
+        {
+          "condicion": "choque",
+          "destino": "C09"
+        },
+        {
+          "condicion": "química",
+          "destino": "C13"
+        },
+        {
+          "condicion": "eléctrica",
+          "destino": "C15"
+        },
+        {
+          "condicion": "térmica estable",
+          "destino": "C17"
+        }
+      ]
+    },
+    {
+      "id": "C04",
+      "titulo": "Reanimación y vía aérea",
+      "texto": "Soporte vital inmediato según protocolo, oxígeno de alta concentración si humo/hipoxia, manejo de vía aérea por personal competente. En edema progresivo, lesión profunda facial/cervical, estridor, compromiso conciencia/ventilación no esperar obstrucción.",
+      "fuentes": [
+        "N39",
+        "NSWTR",
+        "AHA25"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "reanimación en curso o soporte necesario",
+          "destino": "C31"
+        }
+      ]
+    },
+    {
+      "id": "C05",
+      "titulo": "Sospecha inhalación",
+      "texto": "Incendio en recinto cerrado, humo, disfonía, estridor, hollín, tos, disnea, quemadura facial/cervical o conciencia alterada. Oxígeno de alta concentración, vigilancia y consulta urgente. Pelos chamuscados aislados no obligan intubación, tampoco descartan lesión.",
+      "fuentes": [
+        "REFER",
+        "NSW",
+        "NSWTR",
+        "CDCCO"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "amenaza vía aérea",
+          "destino": "C04"
+        },
+        {
+          "condicion": "humo o síntomas compatibles con tóxicos",
+          "destino": "C06"
+        },
+        {
+          "condicion": "signos potenciales sin síntomas graves",
+          "destino": "C31"
+        }
+      ]
+    },
+    {
+      "id": "C06",
+      "titulo": "Monóxido de carbono",
+      "texto": "Administrar oxígeno al 100% con dispositivo apropiado y soporte de ventilación. Pulsioximetría habitual puede ser normal. Cooximetría en sangre venosa o arterial si disponible, ECG/troponina en grave, glucosa, gas/lactato según clínica. Tiempo transcurrido y oxígeno previo modifican COHb; no retrasar atención por laboratorio.",
+      "fuentes": [
+        "CDCCO",
+        "ACEPCO"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "sospecha cianuro concomitante",
+          "destino": "C07"
+        },
+        {
+          "condicion": "sin signos cianuro y CO sospechado",
+          "destino": "C08"
+        }
+      ]
+    },
+    {
+      "id": "C07",
+      "titulo": "Cianuro grave sospechado",
+      "texto": "Humo en espacio cerrado más choque, coma, convulsiones, paro o acidosis láctica marcada pueden justificar antídoto sin esperar confirmación. Lactato ≥10 mmol/L apoya sospecha por humo, no es obligatorio ni diagnóstico aislado; considerar otras causas.",
+      "fuentes": [
+        "AHA25",
+        "CYAN",
+        "BAUD",
+        "AKI",
+        "TOXCO"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "soporte y toxicología/remisión",
+          "destino": "C31"
+        }
+      ]
+    },
+    {
+      "id": "C08",
+      "titulo": "Evaluación de oxígeno hiperbárico",
+      "texto": "Monitorizar conciencia, síntomas cardiacos, acidosis y COHb. CDC considera hiperbárica si >25–30% o signos graves; ACEP2025 solo seleccionados sintomáticos según gravedad, distancia y tiempo. Mantener oxígeno y coordinar, no retrasar estabilización. Embarazo requiere manejo específico urgente.",
+      "fuentes": [
+        "CDCCO",
+        "ACEPCO"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "evaluación especializada y seguimiento",
+          "destino": "C31"
+        }
+      ]
+    },
+    {
+      "id": "C09",
+      "titulo": "Choque o inestabilidad",
+      "texto": "Evaluar otras causas: hemorragia asociada, hipoxia, intoxicación, arritmia y trauma. Shock temprano desproporcionado a extensión no asumir por quemadura sola. Activar referencia y reanimación según fisiología; si quemadura extensa, estimar área cuando no retrasa medidas.",
+      "fuentes": [
+        "ABA",
+        "N39",
+        "EU",
+        "NSWTR"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "área extensa y soporte en curso",
+          "destino": "C10"
+        },
+        {
+          "condicion": "choque con causa alternativa o incierta",
+          "destino": "C31"
+        }
+      ]
+    },
+    {
+      "id": "C10",
+      "titulo": "Resucitación de quemadura extensa",
+      "texto": "Adulto con superficie corporal quemada ≥20% (dermal parcial o total) según ABA: iniciar cristaloide balanceado, ideal Ringer lactato, estimación inicial 2 mL/kg por cada punto porcentual durante primeras 24 h; revisar tiempo desde lesión y fluidos ya recibidos. No administrar volumen calculado como bolo ni sumar fórmulas.",
+      "fuentes": [
+        "ABA",
+        "ABAF",
+        "NSWTR",
+        "FLUID"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "monitorización y reevaluación",
+          "destino": "C11"
+        }
+      ]
+    },
+    {
+      "id": "C11",
+      "titulo": "Titulación y perfusión",
+      "texto": "Registrar infusión y balance horario, perfusión, presión, estado mental, temperatura y diuresis; objetivo orientador adulto 0,5 mL/kg/h. Reevaluar si oliguria, catéter obstruido, sangrado, muy alto débito, lesión renal o edema. Ajustes guiados por respuesta y centro receptor, sin perseguir diuresis a costa de sobrecarga.",
+      "fuentes": [
+        "ABA",
+        "ABAF",
+        "NSWTR"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "reevaluación y remisión",
+          "destino": "C12"
+        }
+      ]
+    },
+    {
+      "id": "C12",
+      "titulo": "Resucitación compleja / exceso de líquidos",
+      "texto": "Edema pulmonar, abdomen distendido, deterioro de perfusión, oliguria persistente o necesidades elevadas requieren reevaluación experta. ABA considera albúmina en quemaduras mayores; no dosis de rescate universal ni vitamina C alta, plasma o vasopresor de forma automática.",
+      "fuentes": [
+        "ABA",
+        "ABAF"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "atención especializada",
+          "destino": "C31"
+        }
+      ]
+    },
+    {
+      "id": "C13",
+      "titulo": "Quemadura química",
+      "texto": "Identificar sustancia, ficha de seguridad, tiempo y exposición ocular/inhalatoria. Retirar ropa contaminada y polvo seco con protección; irrigación abundante con agua si apropiada al agente, no neutralizar ácido/base. Excepciones a agua por sustancias reactivas requieren toxicología. Evitar contaminar otras zonas.",
+      "fuentes": [
+        "WHO",
+        "COOL",
+        "NSWTR",
+        "TOXCO"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "ácido fluorhídrico",
+          "destino": "C14"
+        },
+        {
+          "condicion": "ocular/química otra o inhalada",
+          "destino": "C31"
+        }
+      ]
+    },
+    {
+      "id": "C14",
+      "titulo": "Ácido fluorhídrico",
+      "texto": "Exposición potencialmente grave aunque lesión inicial pequeña o dolor tardío. Irrigar conforme a seguridad, consultar toxicología, ECG y calcio ionizado, magnesio, potasio, función renal; gel específico de gluconato de calcio según protocolo y disponibilidad. No infiltración, vía intraarterial ni preparado improvisado sin experto.",
+      "fuentes": [
+        "HF",
+        "NSWTR",
+        "TOXCO",
+        "R14"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "derivación y monitorización",
+          "destino": "C31"
+        }
+      ]
+    },
+    {
+      "id": "C15",
+      "titulo": "Quemadura eléctrica",
+      "texto": "Determinar voltaje si fiable, pérdida conciencia, arritmia, vía de corriente, síntomas cardiacos y trauma por caída. Lesión profunda puede ser extensa con lesión cutánea pequeña; ECG inicial, evaluación neurovascular y muscular. Alto voltaje ≥1000 V, rayo o datos de gravedad: referencia inmediata.",
+      "fuentes": [
+        "REFER",
+        "NSWTR",
+        "ELEC",
+        "RHAB"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "alto voltaje, rayo, síntomas o ECG anormal",
+          "destino": "C16"
+        },
+        {
+          "condicion": "bajo voltaje clínicamente estable",
+          "destino": "C16"
+        }
+      ]
+    },
+    {
+      "id": "C16",
+      "titulo": "Vigilancia eléctrica",
+      "texto": "Valorar monitorización según voltaje, pérdida conciencia, ECG, cardiopatía y otros hallazgos. Alto voltaje/lesión muscular: CK, electrolitos, creatinina, orina y diuresis; riesgo compartimental. Bajo voltaje y ECG normal puede ser de menor riesgo con evaluación completa y consulta, nunca alta automática por ECG.",
+      "fuentes": [
+        "REFER",
+        "NSWTR",
+        "ELEC",
+        "RHAB"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "consulta/remisión y decisión supervisada",
+          "destino": "C31"
+        }
+      ]
+    },
+    {
+      "id": "C17",
+      "titulo": "Enfriamiento térmico localizado",
+      "texto": "Agua corriente fresca sobre lesión cuanto antes, objetivo 20 min si dentro de 3 h, sin retrasar reanimación o traslado y evitando hipotermia. No hielo directo, sustancias caseras ni inmersión extensa; si lesión grande o paciente se enfría, interrumpir y mantener temperatura.",
+      "fuentes": [
+        "COOL",
+        "FIRST",
+        "WHO",
+        "NSW"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "deterioro o hipotermia",
+          "destino": "C31"
+        },
+        {
+          "condicion": "estable",
+          "destino": "C18"
+        }
+      ]
+    },
+    {
+      "id": "C18",
+      "titulo": "Estimar profundidad",
+      "texto": "Epidermal: eritema seco, blanqueo, sin lesión dermal. Parcial superficial: húmeda, rosada, dolorosa, ampollas; parcial profunda: pálida/moteada, blanqueo lento o ausente, sensibilidad reducida. Espesor total: seca/coriácea, no blanquea; dolor puede faltar. Reevaluar evolución.",
+      "fuentes": [
+        "REFER",
+        "DEPTH",
+        "NSWTR"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "profundidad evaluada o incierta",
+          "destino": "C19"
+        }
+      ]
+    },
+    {
+      "id": "C19",
+      "titulo": "Calcular extensión",
+      "texto": "Contar exclusivamente quemaduras de espesor parcial y total. Adulto regla de nueve: cabeza/cuello 9%, cada brazo 9%, tronco anterior y posterior 18% cada uno, cada pierna 18%, periné 1%; superficie palmar completa con dedos de paciente ≈1% para lesiones pequeñas. Evitar sumar áreas superpuestas, adaptar por anatomía.",
+      "fuentes": [
+        "REFER",
+        "ASSESS",
+        "NSWTR"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "extensión ≥20%",
+          "destino": "C10"
+        },
+        {
+          "condicion": "menor20% o profundidad incierta",
+          "destino": "C20"
+        }
+      ]
+    },
+    {
+      "id": "C20",
+      "titulo": "Criterios de consulta y traslado",
+      "texto": "ABA: consulta inmediata con consideración traslado en total espesor, parcial ≥10%, profunda en cara/manos/pies/genitales/periné/articulaciones, comorbilidad, trauma, dolor mal controlado; todas posibles profundas requieren consulta. Parcial <10% también consulta. No confundir umbral remisión 10% con resucitación 20%.",
+      "fuentes": [
+        "REFER",
+        "NSWTR"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "criterio de remisión inmediata o profundidad incierta",
+          "destino": "C21"
+        },
+        {
+          "condicion": "lesión circunferencial",
+          "destino": "C22"
+        },
+        {
+          "condicion": "parcial superficial pequeña",
+          "destino": "C24"
+        },
+        {
+          "condicion": "solo epidermal menor",
+          "destino": "C25"
+        }
+      ]
+    },
+    {
+      "id": "C21",
+      "titulo": "Quemadura de riesgo",
+      "texto": "Cubrir sin compresión, mantener temperatura, tratar dolor, documentar extensión/profundidad, coordinar unidad de quemados. Si compromiso respiratorio, circulatorio, signos tóxicos, área especial, lesión circunferencial o lesión concomitante, no demorar.",
+      "fuentes": [
+        "REFER",
+        "NSWTR"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "traslado o atención especializada",
+          "destino": "C31"
+        }
+      ]
+    },
+    {
+      "id": "C22",
+      "titulo": "Circunferencial profunda",
+      "texto": "Reevaluar color, temperatura, sensibilidad, dolor, pulsos y Doppler seriados, expansión y ventilación en tórax. Retirar elementos constrictivos y elevar extremidad si apropiado; no esperar desaparición de pulsos.",
+      "fuentes": [
+        "ESCHAR",
+        "NSWTR",
+        "COMP"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "compromiso respiratorio/perfusión o progresión",
+          "destino": "C23"
+        },
+        {
+          "condicion": "sin compromiso pero lesión circunferencial",
+          "destino": "C31"
+        }
+      ]
+    },
+    {
+      "id": "C23",
+      "titulo": "Compresión por escara / compartimento",
+      "texto": "Consulta quirúrgica inmediata para valorar escarotomía y posible fasciotomía diferenciadas; soporte ventilatorio y perfusión. No ejecutar procedimiento invasivo con app ni en centro sin competencias; remitir sin demora.",
+      "fuentes": [
+        "ESCHAR",
+        "COMP",
+        "NSWTR"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "atención urgente especializada",
+          "destino": "C31"
+        }
+      ]
+    },
+    {
+      "id": "C24",
+      "titulo": "Parcial superficial menor",
+      "texto": "Solo si no criterios graves: limpieza suave con salina/agua limpia, cubrir con apósito no adherente apropiado; consultar unidad de quemados según ABA. Ampollas pequeñas no tensas pueden conservarse, no romper a ciegas. Analgesia y revisar inmunización.",
+      "fuentes": [
+        "REFER",
+        "DRESS",
+        "BLIST",
+        "NSW"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "consulta y plan de curación",
+          "destino": "C26"
+        },
+        {
+          "condicion": "duda o empeoramiento",
+          "destino": "C31"
+        }
+      ]
+    },
+    {
+      "id": "C25",
+      "titulo": "Epidermal menor",
+      "texto": "Piel intacta con eritema superficial, sin daño dermal ni otra lesión. Hidratación oral si tolera, analgesia, protección o humectante adecuado y evitar exposición/irritantes. No antibiótico profiláctico.",
+      "fuentes": [
+        "DEPTH",
+        "DRESS",
+        "AAST",
+        "WHO"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "reevaluación favorable",
+          "destino": "C27"
+        },
+        {
+          "condicion": "duda profundidad o alarma",
+          "destino": "C31"
+        }
+      ]
+    },
+    {
+      "id": "C26",
+      "titulo": "Curación y vigilancia",
+      "texto": "Elegir apósito según profundidad/exudado y capacidad; no envolver circunferencialmente. No profilaxis sistémica rutinaria ni sulfadiazina de plata universal; evaluar infección clínica, extensión progresiva, dolor y tiempo de cicatrización. Si requiere procedimiento doloroso, analgesia y monitorización.",
+      "fuentes": [
+        "DRESS",
+        "PAIN",
+        "PETRO",
+        "AAST",
+        "JPN"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "plan de curación seguro y consulta documentada",
+          "destino": "C27"
+        },
+        {
+          "condicion": "signos infección profunda, deterioro o recurso ausente",
+          "destino": "C31"
+        }
+      ]
+    },
+    {
+      "id": "C27",
+      "titulo": "Valorar dolor y tétanos",
+      "texto": "Analgesia multimodal individualizada, revisar respuesta y capacidad de curación. Valorar inmunización y herida; quemadura con tejido desvitalizado es herida de riesgo. Analgesia insuficiente o ausencia de tratamiento/seguimiento requiere consulta.",
+      "fuentes": [
+        "PAIN",
+        "NSW",
+        "TET",
+        "PAI"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "dolor controlado y medidas resueltas",
+          "destino": "C28"
+        },
+        {
+          "condicion": "dolor mal controlado o barrera",
+          "destino": "C31"
+        }
+      ]
+    },
+    {
+      "id": "C28",
+      "titulo": "Reevaluación y decisión",
+      "texto": "Verificar signos vitales, extensión, profundidad y evolución, sin síntomas inhalatorios ni riesgo químico/eléctrico, sin zona especial de riesgo ni lesión concomitante. Diferenciar epidermal de parcial superficial pequeña; esta última requiere consulta y seguimiento.",
+      "fuentes": [
+        "REFER",
+        "DEPTH",
+        "NSWTR"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "epidermal menor",
+          "destino": "C29"
+        },
+        {
+          "condicion": "parcial superficial pequeña con plan",
+          "destino": "C30"
+        },
+        {
+          "condicion": "cualquier alarma o incertidumbre",
+          "destino": "C31"
+        }
+      ]
+    },
+    {
+      "id": "C29",
+      "titulo": "Criterios alta epidermal",
+      "texto": "Todos los criterios acumulativos, piel intacta, sin lesión estructural adicional ni sospecha de intoxicación, dolor controlado, capacidad de retorno.",
+      "fuentes": [
+        "DEPTH",
+        "WHO"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "todos cumplidos",
+          "destino": "C32"
+        },
+        {
+          "condicion": "alguno ausente",
+          "destino": "C31"
+        }
+      ]
+    },
+    {
+      "id": "C30",
+      "titulo": "Criterios salida con seguimiento",
+      "texto": "Parcial superficial pequeña <10% sin alarmas, consulta documentada, curación y control garantizados; reevaluación temprana según riesgo, si no cicatriza en 10–14 días valorar nuevamente especialista. No salida por porcentaje aislado.",
+      "fuentes": [
+        "REFER",
+        "MINOR",
+        "DRESS"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "todos verificados",
+          "destino": "C33"
+        },
+        {
+          "condicion": "alguno ausente",
+          "destino": "C31"
+        }
+      ]
+    },
+    {
+      "id": "C31",
+      "titulo": "Atención especializada / remisión",
+      "texto": "Estabilizar, registrar mecanismo y hora, extensión, profundidad, ABCDE, fluidos y fármacos administrados, diuresis, temperatura, evolución y recursos ausentes. En centro capaz, continuar control definitivo, consultar toxicología/quemados según caso.",
+      "fuentes": [
+        "REFER",
+        "NSWTR",
+        "N39",
+        "TOXCO"
+      ],
+      "tipo": "terminal",
+      "salidas": []
+    },
+    {
+      "id": "C32",
+      "titulo": "Alta lesión epidermal menor",
+      "texto": "Entregar cuidado, analgésicos seguros, hidratación y retorno si ampollas, dolor creciente, fiebre, dificultad respiratoria u otros signos nuevos.",
+      "fuentes": [
+        "DEPTH",
+        "WHO",
+        "NSW"
+      ],
+      "tipo": "terminal",
+      "salidas": []
+    },
+    {
+      "id": "C33",
+      "titulo": "Salida parcial superficial con seguimiento",
+      "texto": "Asegurar fecha y lugar de curación/revisión; retorno inmediato por progresión, dolor creciente, fiebre, eritema extendido, secreción, pérdida de sensibilidad o coloración, dificultad respiratoria. No esperar consulta programada si deteriora.",
+      "fuentes": [
+        "MINOR",
+        "DRESS",
+        "REFER"
+      ],
+      "tipo": "terminal",
+      "salidas": []
+    },
+    {
+      "id": "C34",
+      "titulo": "Ruta específica",
+      "texto": "Atender amenazas vitales primero y seguir protocolo específico de embarazo, pediatría, radiación u otra lesión. No aplicar fórmula o dosis adultas por defecto.",
+      "fuentes": [
+        "REFER",
+        "N39"
+      ],
+      "tipo": "terminal",
+      "salidas": []
+    }
+  ],
+  "tarjetas": [
+    {
+      "id": "T1",
+      "indicacion": "Cristaloide de resucitación",
+      "pauta": "ABA 2024 adulto ≥20%: iniciar Ringer lactato con estimación 2 mL/kg/% superficie parcial o total en 24 h. Como ejemplo exclusivamente aritmético, 70 kg y 30 puntos porcentuales: 4.200 mL/24 h; esquema clásico mitad primeras 8 h desde lesión y mitad siguientes 16 h: 2.100 y 2.100 mL; 262,5 y 131,25 mL/h si inicio inmediato sin líquidos previos. NSW 2026 usa 3 mL/kg/%: 6.300 mL; Parkland histórico 4: 8.400 mL.",
+      "fuentes": [
+        "ABA",
+        "ABAF",
+        "NSWTR",
+        "FLUID"
+      ],
+      "restriccion": "No sumar las tres fórmulas, no usar 0,30 en lugar de 30, contar líquidos previos, evitar recuperación forzada si retraso, no extrapolar a pediatría/eléctrica con lesión muscular ni sustituir titulación. Diuresis 0,5 mL/kg/h orientadora adulto; ejemplo 35 mL/h."
+    },
+    {
+      "id": "T2",
+      "indicacion": "Resucitación complementaria",
+      "pauta": "ABA considerar albúmina humana especialmente en quemadura mayor, para limitar cristaloides y mejorar diuresis. No recomienda índices de termodilución transpulmonar; sin recomendación para vitamina C alta, plasma fresco, terapia renal precoz o vasopresores como complementos.",
+      "fuentes": [
+        "ABA",
+        "ABAF"
+      ],
+      "restriccion": "No elegir concentración/dosis de albúmina sin protocolo y evaluación, no convertir falta de recomendación en prohibición de indicaciones independientes. Sin disponibilidad local verificada."
+    },
+    {
+      "id": "T3",
+      "indicacion": "Oxígeno en inhalación/CO",
+      "pauta": "Oxígeno al 100% con mascarilla de no reinhalación bien ajustada o ventilación adecuada según competencia. CDC mantener hasta resolución, habitualmente 4–5 h con reevaluaciones neurológicas; valorar hiperbárica en seleccionado por gravedad, traslado y disponibilidad.",
+      "fuentes": [
+        "CDCCO",
+        "ACEPCO"
+      ],
+      "restriccion": "No titular por SpO₂ habitual en CO; no esperar COHb ni suspender por valor aislado; no alta a las 5 h automáticamente."
+    },
+    {
+      "id": "T4",
+      "indicacion": "Antídoto cianuro sospechado grave",
+      "pauta": "AHA2025 hidroxocobalamina preferida. Contraste presentación Cyanokit 5 g: reconstituir con 200 mL de salina 0,9% (25 mg/mL); infundir 5 g IV en 15 min, repetir 5 g según gravedad/respuesta en 15–120 min, máximo 10 g. Si no disponible y CO concomitante, AHA considera tiosulfato sódico solo; tabla AHA2023 adulto 12,5 g IV (dosis documental).",
+      "fuentes": [
+        "AHA25",
+        "AHA23",
+        "CYAN",
+        "AKI",
+        "BAUD",
+        "TOXCO"
+      ],
+      "restriccion": "Producto y preparado colombianos, tiosulfato concentración/dilución/velocidad por confirmar. No dar nitrito rutinariamente por humo/CO; no mezclar antídotos simultáneamente por misma línea. Vigilar presión, reacción, función renal y comunicar interferencia en laboratorio/diálisis; no dar a toda exposición ni sustituir vitamina B12 en dosis nutricional."
+    },
+    {
+      "id": "T5",
+      "indicacion": "Ácido fluorhídrico",
+      "pauta": "Tras descontaminación adecuada, ATSDR gel gluconato calcio 2,5% tópico; NSW 2026 describe gel 10% con DMSO, producto distinto. Eliminar exposición y vigilar ECG, calcio, magnesio y potasio; consultar toxicología y equipo especializado.",
+      "fuentes": [
+        "HF",
+        "NSWTR",
+        "TOXCO",
+        "R14"
+      ],
+      "restriccion": "No sustituir gel por cloruro calcio ni extrapolar concentración de ampolla IV, no preparar gel extemporáneo ni infiltrar automáticamente. Dosis sistémicas según toxicología y electrolitos, no inferidas de tratamiento de hipercalemia."
+    },
+    {
+      "id": "T6",
+      "indicacion": "Analgesia simple seleccionada",
+      "pauta": "ABA multimodal, acetaminofén con control de dosis diaria; NSAID solo tras valorar renal y sangrado. NSW ECAT: acetaminofén 1.000 mg oral una vez y/o ibuprofeno 400 mg oral una vez en candidatos adecuados.",
+      "fuentes": [
+        "PAIN",
+        "NSW",
+        "R4"
+      ],
+      "restriccion": "No pauta diaria universal; revisar peso, fragilidad, hepatopatía, dosis previa, función renal, shock y alergias. Evitar AINE en hipoperfusión/lesión renal."
+    },
+    {
+      "id": "T7",
+      "indicacion": "Analgesia intensa titulada",
+      "pauta": "NSW ECAT episodio, elegir uno: morfina 5 mg IV (16–65 años), repetir una vez a 5 min si precisa, máximo 10 mg; ≥65: 2,5 mg máximo 5 mg. Fentanilo 50 microgramos IV, repetir una vez a 5 min máximo 100; ≥65: 25 microgramos máximo 50. ABA dosis individualizada, ketamina procedural bajo formación y monitor.",
+      "fuentes": [
+        "PAIN",
+        "NSW",
+        "R5",
+        "R6",
+        "SEDA"
+      ],
+      "restriccion": "Exacto65 solapado en fuente; no duplicar opioides, no dosis automática en shock o insuficiencia respiratoria, no aplicar como sedación. Preparación y monitorización según protocolo."
+    },
+    {
+      "id": "T8",
+      "indicacion": "Tétanos",
+      "pauta": "CDC herida de riesgo con esquema completo: refuerzo si última dosis ≥5 años. Inmunoglobulina 250 UI IM cuando indicada por esquema incompleto/desconocido o inmunodeficiencia pertinente.",
+      "fuentes": [
+        "TET",
+        "PAI"
+      ],
+      "restriccion": "PAI histórico 250/500 UI en alto riesgo; confirmar norma nacional actual, producto y administración previa. No antibiótico para prevenir tétanos."
+    },
+    {
+      "id": "T9",
+      "indicacion": "Apósitos y antimicrobianos",
+      "pauta": "No antibiótico sistémico profiláctico rutinario en quemadura no infectada según AAST, guía japonesa recomendación débil en contra de uso uniforme. Epidermal: humectante/protección; parcial superficial pequeña: apósito no adherente y producto según herida. Petrolato en población seleccionada puede ser alternativa a sulfadiazina de plata.",
+      "fuentes": [
+        "AAST",
+        "JPN",
+        "DRESS",
+        "PETRO"
+      ],
+      "restriccion": "No extrapolar a profunda, infección, prótesis, contaminación o perioperatorio. Tratamiento de infección requiere evaluación de foco, gravedad y resistencia; no pauta antibiótica única; tópicos por especialista."
+    },
+    {
+      "id": "T10",
+      "indicacion": "Lesión eléctrica muscular",
+      "pauta": "AAST rabdomiólisis: monitorizar CK, K, ECG, creatinina y diuresis, cristaloide según perfusión y riesgo sobrecarga. Objetivos pueden diferir del 0,5 mL/kg/h de quemadura térmica; consultar centro quemados.",
+      "fuentes": [
+        "RHAB",
+        "NSWTR",
+        "ELEC",
+        "R13"
+      ],
+      "restriccion": "No fórmula basada exclusivamente en piel ni bicarbonato/diurético profiláctico rutinario; hipercalemia y arritmia requieren rutas específicas."
+    }
+  ],
+  "hallazgos": [
+    {
+      "id": "H01",
+      "titulo": "Identidad",
+      "barrera": "Urgencias/Trauma/Quemaduras sin motor específico, no confundir con hipertermia ni politrauma.",
+      "fuentes": [
+        "N39",
+        "CO"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H02",
+      "titulo": "Seguridad",
+      "barrera": "Retirar fuente, desenergizar, protección ante químicos, ropa no adherida y alhajas; no arrancar tejido ni provocar exposición secundaria.",
+      "fuentes": [
+        "WHO",
+        "FIRST",
+        "NSW"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H03",
+      "titulo": "Enfriamiento",
+      "barrera": "AHA/ARC 2024 5–20 min razonable, NSW 20 min dentro 3 h; ILCOR revisión 2022 evidencia muy baja sin ventaja clara ≥20 vs menos, otras revisiones y cohorte 4918 <10% favorecen enfriamiento adecuado. No prolongar con hipotermia.",
+      "fuentes": [
+        "FIRST",
+        "COOL",
+        "COOL1",
+        "COOL2",
+        "COOL3"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H04",
+      "titulo": "Hielo",
+      "barrera": "AHA excepción hielo envuelto ≤10 min solo superficial intacta sin agua; OMS/NSW evitan hielo. Candidato conservador agua fresca o compresa no congelada, evitar hielo directo y lesiones por frío.",
+      "fuentes": [
+        "FIRST",
+        "WHO",
+        "COOL"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H05",
+      "titulo": "Profundidad",
+      "barrera": "No incluir eritema epidermal, parcial profunda y total pueden no doler. Evolución inicialmente difícil, reexaminar; no usar una foto como diagnóstico automatizado.",
+      "fuentes": [
+        "DEPTH",
+        "REFER",
+        "NSWTR"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H06",
+      "titulo": "Extensión",
+      "barrera": "Regla nueve adulto suma 100; palma con dedos del paciente ~1%. No utilizar palma sola como 1%, ni duplicar regiones, ni usar tabla adulta en pediatría.",
+      "fuentes": [
+        "REFER",
+        "ASSESS"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H07",
+      "titulo": "Remisión",
+      "barrera": "ABA consulta inmediata considerar traslado parcial ≥10%, total cualquier extensión, profunda áreas especiales, trauma/comorbilidad/dolor; parcial <10% consulta recomendada. Diferente umbral de líquidos ≥20%.",
+      "fuentes": [
+        "REFER",
+        "ABA"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H08",
+      "titulo": "Inhalación",
+      "barrera": "Quemadura facial/pelos chamuscados no equivalen a necesidad automática de intubación, pero requieren evaluación. Edema progresivo, estridor, insuficiencia respiratoria/conciencia: vía aérea entrenada sin esperar obstrucción.",
+      "fuentes": [
+        "REFER",
+        "NSWTR",
+        "N39"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H09",
+      "titulo": "CO",
+      "barrera": "CDC COHb 2% no fumador y >9% fumador apoya, no gravedad aislada. Oxígeno 100%, cooximetría venosa/arterial, SpO₂ usual no fiable, tiempo/oxígeno previo alteran valor.",
+      "fuentes": [
+        "CDCCO"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H10",
+      "titulo": "Hiperbárica",
+      "barrera": "CDC >25–30% o lesión cardiaca/acidosis grave/pérdida conciencia/neurológico, incluso menor si clínica. ACEP2025 nivel C selección sintomáticos según gravedad/disponibilidad/distancia/tiempo; excluye embarazo. No usar umbral único; seguimiento neurológico a 2 semanas si alta especializada.",
+      "fuentes": [
+        "CDCCO",
+        "ACEPCO"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H11",
+      "titulo": "Cianuro",
+      "barrera": "Baud 109 víctimas y lactato en 39 sin quemaduras graves, >10 mmol/L orienta; fabricante utiliza ≥10 en humo. No exigir lactato ni usar único criterio en quemadura extensa, shock o CO.",
+      "fuentes": [
+        "BAUD",
+        "CYAN",
+        "AHA25"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H12",
+      "titulo": "Antídoto",
+      "barrera": "AHA2025 grave hidroxocobalamina clase1 C-LD, si no disponible nitrito+tiosulfato en cianuro general, si CO concomitante tiosulfato solo razonable 2a C-EO. No nitrito rutinario humo: puede agravar hipoxia; sin ensayos humanos tiosulfato solo.",
+      "fuentes": [
+        "AHA25",
+        "AHA23"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H13",
+      "titulo": "Preparación y efectos",
+      "barrera": "Cyanokit extranjero 5g/200mL=25mg/mL, 15min, repetir 5g/15–120min máximo10g. No mezclar línea, hipertensión, anafilaxia, laboratorio colorimétrico/diálisis; cohorte 739 AKI OR1,597 IC1,055–2,419 sin asociación supervivencia, confusión residual. Preparados nacionales no confirmados.",
+      "fuentes": [
+        "CYAN",
+        "AKI",
+        "AHA25"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H14",
+      "titulo": "Química",
+      "barrera": "Agua abundante si compatible después de retirar polvo/ropa, no neutralizar; NSW 1–2 h es orientación dependiente sustancia y seguridad. Ocular requiere irrigación/referral oftalmología. No una duración fija universal.",
+      "fuentes": [
+        "WHO",
+        "COOL",
+        "NSWTR",
+        "TOXCO"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H15",
+      "titulo": "Fluorhídrico",
+      "barrera": "ATSDR gluconato gel 2,5% vs NSW 10% con DMSO: formulaciones distintas. No confundir con calcio IV, ni cloruro. Monitorización sistémica; infiltración regional exclusiva especialista.",
+      "fuentes": [
+        "HF",
+        "NSWTR",
+        "R14"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H16",
+      "titulo": "Eléctrica",
+      "barrera": "ABA ≥1000 V/rayo consulta inmediata, bajo voltaje consulta y consideración seguimiento. Revisión 7 estudios/1234, no arritmias demoradas observadas pero seguimiento limitado; no extrapolar a pérdida conciencia, ECG anormal o alto voltaje.",
+      "fuentes": [
+        "REFER",
+        "ELEC",
+        "NSWTR"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H17",
+      "titulo": "Choque",
+      "barrera": "Shock temprano desproporcionado obliga buscar sangrado/otras causas. ABA población ≥20% primeros 48h; 2mL/kg/% 24h inicio vs NSW3 y Parkland4 histórico. No volumen fijo ni reiniciar reloj desde consulta.",
+      "fuentes": [
+        "ABA",
+        "ABAF",
+        "NSWTR",
+        "EU"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H18",
+      "titulo": "Titulación",
+      "barrera": "ABA estudios escasos: Chung observacional y Saitoh pequeño RCT36, menor volumen con 2 vs4 pero no prueba beneficio mortalidad/lesión renal; algunos recibieron coloides. Objetivo diuresis 0,5mL/kg/h y evaluación perfusión, no escalada ciega.",
+      "fuentes": [
+        "ABAF",
+        "NSWTR"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H19",
+      "titulo": "Albúmina y coadyuvantes",
+      "barrera": "ABA considera albúmina, sin recomendación para vitamina C alta, plasma, terapia renal precoz o vasopresores en resucitación; no adoptar dosis automática.",
+      "fuentes": [
+        "ABA",
+        "ABAF"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H20",
+      "titulo": "Escara",
+      "barrera": "Profunda circunferencial tórax o miembro con compromiso exige consulta quirúrgica; no esperar ausencia pulso ni confundir escarotomía con fasciotomía. No procedimiento activado.",
+      "fuentes": [
+        "ESCHAR",
+        "COMP",
+        "NSWTR"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H21",
+      "titulo": "Analgesia",
+      "barrera": "ABA multimodal y opioide individualizado, NSAID según renal/cirugía, NSW dosis únicas y edad exacta65 solapada en opioide. Ketamina procedural con competencia; evitar extrapolación a shock.",
+      "fuentes": [
+        "PAIN",
+        "NSW",
+        "SEDA",
+        "R4",
+        "R5",
+        "R6"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H22",
+      "titulo": "Ampollas/apósitos",
+      "barrera": "NSW ≤5mm intactas, consulta antes de desbridar si traslado o recursos escasos; apósito sin compresión, evitar film en cara. RCT petrolato 50 asignados, media reepitelización6,2 vs7,8 días, p0,05; pequeño subgrupo superficial, no superioridad universal.",
+      "fuentes": [
+        "BLIST",
+        "DRESS",
+        "NSWTR",
+        "PETRO"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H23",
+      "titulo": "Antibióticos",
+      "barrera": "AAST no profilaxis sistémica rutinaria, Japón 2026 CQ1 débil en contra de uniforme, posibles casos específicos/perioperatorios. No tratar toda fiebre temprana como infección ni usar sulfadiazina universal.",
+      "fuentes": [
+        "AAST",
+        "JPN",
+        "PETRO"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H24",
+      "titulo": "Tétanos",
+      "barrera": "CDC250 UI indicado vs PAI histórico500 en alto riesgo; validar esquema actual y no duplicar.",
+      "fuentes": [
+        "TET",
+        "PAI"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H25",
+      "titulo": "Salida y seguimiento",
+      "barrera": "Alta menor epidermal y parcial superficial pequeña con consulta separadas; todos los nodos inhalación, química, eléctrica, shock, circunferencial y quemaduras profundas no alcanzan alta. Confirmar reevaluación, retorno y remisión si >10–14 días sin curar.",
+      "fuentes": [
+        "REFER",
+        "MINOR",
+        "DRESS",
+        "DEPTH"
+      ],
+      "estado": "pendiente de validación"
+    }
+  ],
+  "barreras": {
+    "H01": false,
+    "H02": false,
+    "H03": false,
+    "H04": false,
+    "H05": false,
+    "H06": false,
+    "H07": false,
+    "H08": false,
+    "H09": false,
+    "H10": false,
+    "H11": false,
+    "H12": false,
+    "H13": false,
+    "H14": false,
+    "H15": false,
+    "H16": false,
+    "H17": false,
+    "H18": false,
+    "H19": false,
+    "H20": false,
+    "H21": false,
+    "H22": false,
+    "H23": false,
+    "H24": false,
+    "H25": false
+  },
+  "fuentes": {
+    "N39": {
+      "titulo": "NICE NG39 trauma mayor, 2016 PDF 2025",
+      "url": "https://www.nice.org.uk/guidance/ng39/resources/major-trauma-assessment-and-initial-management-pdf-1837400761285",
+      "alcance": "Evaluación primaria, hemorragia y analgesia."
+    },
+    "EU": {
+      "titulo": "Guía europea hemorragia trauma 2023 R23",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9977110/",
+      "alcance": "Ácido tranexámico, resucitación y control de foco."
+    },
+    "COMP": {
+      "titulo": "BOAST síndrome compartimental julio 2025",
+      "url": "https://www.boa.ac.uk/resource/boast-10-pdf.html",
+      "alcance": "Vigilancia, reevaluación y descompresión urgente, criterios de presión no aislados."
+    },
+    "AAST": {
+      "titulo": "AAST profilaxis antibiótica trauma 2024 tabla2, extremidades",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11149135/",
+      "alcance": "Consenso, no revisión sistemática; antibiótico temprano, tipo III cobertura adicional y contaminación."
+    },
+    "SEDA": {
+      "titulo": "ACEP consenso sedación 2024",
+      "url": "https://www.acep.org/siteassets/new-pdfs/policy-statements/unscheduled-procedural-sedation---a-multidisciplinary-consensus-practice-guideline.pdf",
+      "alcance": "Competencia, vigilancia, recuperación y rescate."
+    },
+    "TET": {
+      "titulo": "CDC prevención tétanos en heridas",
+      "url": "https://www.cdc.gov/tetanus/hcp/clinical-guidance/",
+      "alcance": "Vacunación/inmunoglobulina por riesgo, no antibióticos para tétanos."
+    },
+    "PAI": {
+      "titulo": "MinSalud PAI tomo4 2016 §15.3.2",
+      "url": "https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/VS/PP/PAI/manual-ta-pai-tomo-4-2016.pdf#page=68",
+      "alcance": "Fuente histórica, contraste con CDC, esquema nacional vigente por verificar."
+    },
+    "CO": {
+      "titulo": "MinSalud guías atención prehospitalaria",
+      "url": "https://www.minsalud.gov.co/Documentos%20y%20Publicaciones/Guias%20Medicas%20de%20Atencion%20Prehospitalaria.pdf",
+      "alcance": "Fuente histórica; no acredita capacidad ni protocolo actual por IPS."
+    },
+    "RHAB": {
+      "titulo": "AAST rabdomiólisis 2022",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8804685/",
+      "alcance": "Aplastamiento, isquemia, CK y complicaciones; fluidos individualizados."
+    },
+    "ABA": {
+      "titulo": "ABA Clinical Practice Guidelines Burn Shock Resuscitation 2024 PMID38051821",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38051821/",
+      "alcance": "Adultos ≥20% superficie quemada, primeras 48 h; 2 mL/kg/% inicio, titulación no volumen fijo."
+    },
+    "ABAF": {
+      "titulo": "ABA guía completa DOI10.1093/jbcr/irad125 tablas 1 y 2, PICO fluidos",
+      "url": "https://academic.oup.com/jbcr/advance-article-pdf/doi/10.1093/jbcr/irad125/53976377/irad125.pdf",
+      "alcance": "Comparación 2 frente 4, pocos estudios, albúmina concomitante, no conclusión supervivencia."
+    },
+    "REFER": {
+      "titulo": "ABA criterios remisión",
+      "url": "https://www.ameriburn.org/burn-care-team/resources/guidelines-for-burn-patient-referral",
+      "alcance": "Consulta/traslado según profundidad, extensión, zona, inhalación, químicos y electricidad."
+    },
+    "FIRST": {
+      "titulo": "AHA/Red Cross primeros auxilios 2024",
+      "url": "https://cpr.heart.org/en/resuscitation-science/2024-first-aid-guidelines",
+      "alcance": "Agua corriente, 5–20 min, evidencia limitada y excepción hielo envuelto solo superficial intacta sin agua."
+    },
+    "NSW": {
+      "titulo": "NSW ECAT quemaduras adulto 2026",
+      "url": "https://aci.health.nsw.gov.au/ecat/adult/burns",
+      "alcance": "Primeros auxilios, valoración, dosis de episodio; protocolo enfermería entrenada, no pauta colombiana."
+    },
+    "NSWTR": {
+      "titulo": "NSW transferencia de pacientes quemados mayo 2026 pp9–25",
+      "url": "https://aci.health.nsw.gov.au/__data/assets/pdf_file/0004/162634/ACI-Transfer-and-retrieval-of-burn-patients.pdf",
+      "alcance": "Profundidad, líquidos 3 mL/kg/%, objetivo diuresis y transferencia, quemaduras eléctricas/químicas."
+    },
+    "DEPTH": {
+      "titulo": "NSW profundidad de quemadura",
+      "url": "https://aci.health.nsw.gov.au/networks/burn-injury/resources/patient-management/depth",
+      "alcance": "Epidermal, dermal y espesor total; valoración evolutiva."
+    },
+    "ASSESS": {
+      "titulo": "NSW valoración de quemaduras",
+      "url": "https://aci.health.nsw.gov.au/ecat/adult/assessment/burn",
+      "alcance": "Regla de nueve y palma con dedos 1%, profundidad."
+    },
+    "COOL": {
+      "titulo": "NSW primeros auxilios quemaduras",
+      "url": "https://aci.health.nsw.gov.au/networks/burn-injury/resources/patient-management/first-aid",
+      "alcance": "20 min agua fresca, químicos 1–2 h, mantener resto del cuerpo caliente."
+    },
+    "WHO": {
+      "titulo": "OMS quemaduras ficha",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/burns/",
+      "alcance": "Enfriar sin hielo, retirar agente y ropa, no remedios caseros; químicos con excepciones por sustancia."
+    },
+    "COOL1": {
+      "titulo": "ILCOR revisión duración enfriamiento 2022 PMID34916091",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34916091/",
+      "alcance": "Certeza muy baja, no beneficio claro ≥20 min frente menor duración."
+    },
+    "COOL2": {
+      "titulo": "Revisión 20 min dentro de 3 h 2022 PMID35688782",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35688782/",
+      "alcance": "Contraste comparaciones atención adecuada frente insuficiente."
+    },
+    "COOL3": {
+      "titulo": "Cohorte 4918 pacientes 2019 PMID30337155",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30337155/",
+      "alcance": "Quemaduras <10%, asociaciones, no ensayo."
+    },
+    "CDCCO": {
+      "titulo": "CDC guía intoxicación monóxido carbono",
+      "url": "https://www.cdc.gov/carbon-monoxide/hcp/clinical-guidance/",
+      "alcance": "Oxígeno, cooximetría, criterios hiperbárica y seguimiento neurológico."
+    },
+    "ACEPCO": {
+      "titulo": "ACEP política clínica CO 2025 DOI10.1016/j.annemergmed.2024.12.005",
+      "url": "https://www.acep.org/siteassets/sites/acep/media/clinical-policies/final-cp-pdfs/carbonmonoxide3-cp.pdf",
+      "alcance": "Nivel C selección sintomáticos según gravedad y disponibilidad; excluye embarazo y otros."
+    },
+    "AHA25": {
+      "titulo": "AHA 2025 circunstancias especiales §21.6 cianuro",
+      "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-and-pediatric-special-circumstances-of-resuscitation",
+      "alcance": "Hidroxocobalamina primero en grave; si CO concomitante y no disponible, tiosulfato solo 2a C-EO."
+    },
+    "AHA23": {
+      "titulo": "AHA toxicología 2023 tabla antídotos",
+      "url": "https://www.heart.org/-/media/CPR-Files/CPR-Guidelines-Files/2023-Toxicology-Updates/Hghlghts_2023FUTox_230915.pdf",
+      "alcance": "Dosis documentales adultas hidroxocobalamina 5 g, tiosulfato 12,5 g; no equivalencia local."
+    },
+    "CYAN": {
+      "titulo": "DailyMed Cyanokit 5 g §§2–5",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d56fcc8d-bd64-46ab-b0c0-2124bd745a6b",
+      "alcance": "Producto extranjero específico, preparación, repetición, interferencias y lactato; no asumido disponible Colombia."
+    },
+    "BAUD": {
+      "titulo": "Baud 1991 PMID1944484",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1944484/",
+      "alcance": "109 víctimas incendios; subgrupo lactato 39 sin quemaduras graves. No validar umbral universal."
+    },
+    "AKI": {
+      "titulo": "Dépret et al 2019 PMID31870461",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31870461/",
+      "alcance": "Cohorte 739 pacientes, asociación hidroxocobalamina y lesión renal, no causalidad."
+    },
+    "HF": {
+      "titulo": "ATSDR guía fluoruro de hidrógeno",
+      "url": "https://wwwn.cdc.gov/TSP/MMG/MMGDetails.aspx?mmgid=1142&toxid=250",
+      "alcance": "Lavado, gel gluconato calcio 2,5%, vigilancia sistémica; intervenciones invasivas especializadas."
+    },
+    "TOXCO": {
+      "titulo": "MinSalud línea nacional de toxicología",
+      "url": "https://www.minsalud.gov.co/salud/prestacion-servicios/Paginas/linea-nacional-de-toxicologia.aspx",
+      "alcance": "Asesoría oficial; no disponibilidad de antídotos ni contacto realizado."
+    },
+    "ELEC": {
+      "titulo": "Revisión eléctrica bajo voltaje 2023 PMC10690487",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10690487/",
+      "alcance": "Siete estudios mayoritariamente retrospectivos, sin arritmia tardía documentada; no excluye casos de riesgo."
+    },
+    "PAIN": {
+      "titulo": "ABA dolor agudo adulto 2020",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7703676/",
+      "alcance": "Analgesia multimodal, opioide individualizado, ketamina bajo monitorización."
+    },
+    "DRESS": {
+      "titulo": "NSW apósitos de quemaduras",
+      "url": "https://aci.health.nsw.gov.au/networks/burn-injury/resources/patient-management/dressings",
+      "alcance": "Elegir según profundidad, exudado, infección y posibilidad revisión."
+    },
+    "BLIST": {
+      "titulo": "NSW ampollas quemadura leve, guía clínica 2026",
+      "url": "https://aci.health.nsw.gov.au/__data/assets/pdf_file/0004/324472/ACI-Minor-burn-blister-management-fact-sheets.pdf",
+      "alcance": "≤5 mm pueden conservarse, si traslado consultar, recursos limitados modifican conducta."
+    },
+    "ESCHAR": {
+      "titulo": "NSW escarotomía guía clínica",
+      "url": "https://aci.health.nsw.gov.au/__data/assets/pdf_file/0003/162633/ACI-Escharotomy-for-Burn-Patients.pdf",
+      "alcance": "Compromiso respiratorio/vascular en profundas circunferenciales requiere cirugía; no esperar ausencia pulso."
+    },
+    "PETRO": {
+      "titulo": "Genuino et al 2014 RCT petrolato vs sulfadiazina PMID25172229",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25172229/",
+      "alcance": "50 asignados adultos 18–45, superficial parcial ≤10%, no extrapolar a profundas."
+    },
+    "JPN": {
+      "titulo": "Guía japonesa quemaduras 2023 publicada 2026 CQ1",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13555136/",
+      "alcance": "No profilaxis sistémica uniforme; excepciones de especialista según contaminación/paciente/perioperatorio."
+    },
+    "MINOR": {
+      "titulo": "NSW manejo quemaduras menores 4a ed",
+      "url": "https://aci.health.nsw.gov.au/__data/assets/pdf_file/0005/162635/ACI-Minor-burns-management-guidelines.pdf",
+      "alcance": "Cicatrización superficial 7–14 d, derivar si demora >10–14 d."
+    },
+    "FLUID": {
+      "titulo": "UTHealth protocolo resucitación quemaduras",
+      "url": "https://med.uth.edu/surgery/burn-resuscitation-protocol/",
+      "alcance": "Contraste institucional 2 mL/kg/%, monitorización; no fórmula única para choque."
+    }
+  },
+  "referencias": {
+    "R4": {
+      "path": "docs/revision-clinica/vademecum-antipireticos-orales.json",
+      "sha": "c82a035925aae67f2db70e7f1e3f99107afe4a2d"
+    },
+    "R5": {
+      "path": "docs/revision-clinica/vademecum-morfina-iv-colombia.json",
+      "sha": "c39b0603514d6a3f0b41f2c1dcbbea05cd9e972f"
+    },
+    "R6": {
+      "path": "docs/revision-clinica/vademecum-fentanilo-iv-colombia.json",
+      "sha": "b86362071e792f747788345b77153752c4929902"
+    },
+    "R13": {
+      "path": "docs/revision-clinica/miembros-inferiores-candidato-matriz-v1.json",
+      "sha": "aad847375841d55e885479a6b0310baae8160185"
+    },
+    "R14": {
+      "path": "docs/revision-clinica/vademecum-productos-gluconato-calcio.json",
+      "sha": "fdd9e567fd2d367554500ff2e3fb3eeac11138cb"
+    }
+  },
+  "criterios_alta_menor": [
+    "estabilidad_sostenida",
+    "solo_epidermal_intacta",
+    "sin_lesion_asociada",
+    "sin_inhalacion_quimica_electrica",
+    "sin_zona_especial_de_riesgo",
+    "dolor_controlado",
+    "medidas_antitetanicas_si_indicadas",
+    "cuidado_y_retorno_accesible",
+    "instrucciones",
+    "decision_medica"
+  ],
+  "criterios_salida_seguimiento": [
+    "estabilidad_sostenida",
+    "parcial_superficial_menor_10",
+    "sin_profundidad_incierta_ni_area_especial",
+    "sin_inhalacion_quimica_electrica_ni_circunferencial",
+    "sin_trauma_o_comorbilidad_de_riesgo",
+    "dolor_controlado",
+    "consulta_documentada",
+    "apósito_y_tetanos_resueltos",
+    "control_y_retorno_garantizados",
+    "decision_medica"
+  ],
+  "umbrales_documentales": {
+    "adulto_min": 18,
+    "aba_consulta_parcial_ge_pct": 10,
+    "aba_liquido_ge_pct": 20,
+    "aba_factor_ml_kg_pct": 2,
+    "nsw_factor_ml_kg_pct": 3,
+    "parkland_historico_factor": 4,
+    "liquido_h_total": 24,
+    "liquido_h_primera": 8,
+    "liquido_h_segunda": 16,
+    "diuresis_obj_ml_kg_h": 0.5,
+    "nueve_cabeza_cuello_pct": 9,
+    "nueve_brazo_pct": 9,
+    "nueve_tronco_cada_pct": 18,
+    "nueve_pierna_pct": 18,
+    "nueve_perine_pct": 1,
+    "palma_con_dedos_pct": 1,
+    "cool_obj_min": 20,
+    "cool_ventana_h": 3,
+    "aha_cool_min": [
+      5,
+      20
+    ],
+    "alto_voltaje_ge_v": 1000,
+    "co_oxigeno_pct": 100,
+    "cohb_no_fumador_apoya_pct": 2,
+    "cohb_fumador_gt_pct": 9,
+    "cohb_hiperbarica_orienta_pct": [
+      25,
+      30
+    ],
+    "co_oxigeno_h_tipico": [
+      4,
+      5
+    ],
+    "co_seguimiento_sem": 2,
+    "cyan_lactato_ge_mmol_l": 10,
+    "hcobalamina_g": 5,
+    "hcobalamina_diluyente_ml": 200,
+    "hcobalamina_mg_ml": 25,
+    "hcobalamina_min_inicial": 15,
+    "hcobalamina_min_repeticion": [
+      15,
+      120
+    ],
+    "hcobalamina_max_g": 10,
+    "tiosulfato_g": 12.5,
+    "hf_gel_atsdr_pct": 2.5,
+    "hf_gel_nsw_pct": 10,
+    "ampolla_intacta_le_mm": 5,
+    "minor_demora_curacion_d": [
+      10,
+      14
+    ],
+    "paracetamol_una_mg": 1000,
+    "ibuprofeno_una_mg": 400,
+    "morfina_joven_mg": 5,
+    "morfina_mayor_mg": 2.5,
+    "fentanilo_joven_ug": 50,
+    "fentanilo_mayor_ug": 25,
+    "cdc_tig_ui": 250,
+    "pai_tig_alto_riesgo_ui": 500
+  }
+}
