@@ -1,0 +1,1269 @@
+{
+  "version": 1,
+  "ruta": [
+    "Consulta externa",
+    "Salud materna e infantil",
+    "Control del puerperio"
+  ],
+  "fecha_revision": "2027-01-01",
+  "padre": "e84f1835c356aa20bf61c3356afa24a6fe4c42b0",
+  "base_html": "20f0fa216eacd877463931d62d762bc5723aef22",
+  "solo_documental": true,
+  "aprobado": false,
+  "motor_modificado": false,
+  "dosis_activadas": false,
+  "entrada": "C01",
+  "nodos": [
+    {
+      "id": "C01",
+      "titulo": "Ingreso",
+      "texto": "Confirmar nacimiento, horas o días transcurridos, vía parto y motivo. Ruta materna; el examen del recién nacido sigue su propio protocolo.",
+      "fuentes": [
+        "CO",
+        "WHO"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "alarma",
+          "destino": "C02"
+        },
+        {
+          "condicion": "sin alarma",
+          "destino": "C07"
+        }
+      ]
+    },
+    {
+      "id": "C02",
+      "titulo": "Evaluación urgente",
+      "texto": "Presión, pulso, respiración, saturación, temperatura, conciencia, perfusión, cuantía de sangrado y diuresis. Si colapso, iniciar soporte vital y activar traslado. No esperar a la cita programada, fiebre o pruebas si deterioro.",
+      "fuentes": [
+        "CO",
+        "SMFM",
+        "R2",
+        "R3",
+        "R4"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "sangrado/choque",
+          "destino": "C03"
+        },
+        {
+          "condicion": "hipertensión severa o síntomas neurológicos",
+          "destino": "C04"
+        },
+        {
+          "condicion": "infección o disfunción",
+          "destino": "C05"
+        },
+        {
+          "condicion": "disnea/dolor torácico/pierna unilateral",
+          "destino": "C06"
+        },
+        {
+          "condicion": "otra alarma grave",
+          "destino": "C27"
+        }
+      ]
+    },
+    {
+      "id": "C03",
+      "titulo": "Hemorragia",
+      "texto": "Sangrado abundante, aumento brusco, síncope, útero atónico o dolor: activar ruta de hemorragia posparto. Primaria hasta24 h; tardía considerar restos, infección, subinvolución o lesión. No aplicar automáticamente uterotónicos o tranexámico de primera hora a sangrado tardío.",
+      "fuentes": [
+        "CO",
+        "R2"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "estabilizar/referir",
+          "destino": "C27"
+        }
+      ]
+    },
+    {
+      "id": "C04",
+      "titulo": "Hipertensión y síntomas neurológicos",
+      "texto": "Sistólica ≥160 o diastólica ≥110, cefalea intensa, visión alterada, epigastralgia, convulsión o déficit: evaluación urgente de preeclampsia/eclampsia/ACV. Puede aparecer sin antecedente hipertensivo. Activar ruta específica; no esperar nueva cita.",
+      "fuentes": [
+        "CO",
+        "NG133",
+        "R3"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "referir",
+          "destino": "C27"
+        }
+      ]
+    },
+    {
+      "id": "C05",
+      "titulo": "Sepsis/compromiso infeccioso",
+      "texto": "Fiebre o hipotermia, taquicardia, dolor uterino, herida infectada, loquios fétidos, deterioro o disfunción orgánica. Identificar foco, cultivos si no retrasan, antibiótico IV oportuno si alta probabilidad/choque y control foco. No descartar por ausencia de fiebre ni por qSOFA bajo.",
+      "fuentes": [
+        "SMFM",
+        "CO",
+        "R4",
+        "WHE"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "referir",
+          "destino": "C27"
+        }
+      ]
+    },
+    {
+      "id": "C06",
+      "titulo": "Tromboembolia o disnea",
+      "texto": "Disnea, dolor pleurítico, síncope, hemoptisis, edema unilateral: referencia urgente para imagen y tratamiento según probabilidad y sangrado. Considerar cardiomiopatía periparto/edema pulmonar. No confundir dosis profilácticas con terapéuticas.",
+      "fuentes": [
+        "R37B",
+        "R5",
+        "CO"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "referir",
+          "destino": "C27"
+        }
+      ]
+    },
+    {
+      "id": "C07",
+      "titulo": "Historia y contexto",
+      "texto": "Antecedentes del embarazo y parto: cesárea, pérdidas, transfusión, hipertensión, diabetes, infección, anestesia, medicamentos, Rh, lactancia, dolor, micción, deposiciones, sueño y apoyo. Indagar seguridad y violencia en privado.",
+      "fuentes": [
+        "CO",
+        "WHO",
+        "NICE"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "primeras 2h",
+          "destino": "C08"
+        },
+        {
+          "condicion": "2h hasta48h",
+          "destino": "C09"
+        },
+        {
+          "condicion": "consulta después48h",
+          "destino": "C10"
+        }
+      ]
+    },
+    {
+      "id": "C08",
+      "titulo": "Primeras dos horas",
+      "texto": "Vigilar signos vitales, sangrado y tono uterino cada15 min; inspección pertinente de periné/herida, hematoma y vejiga. Evaluación clínica dentro de2h. Si anormal activar ruta urgente.",
+      "fuentes": [
+        "CO",
+        "N235"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "alarma",
+          "destino": "C02"
+        },
+        {
+          "condicion": "estable",
+          "destino": "C09"
+        }
+      ]
+    },
+    {
+      "id": "C09",
+      "titulo": "Vigilancia en institución",
+      "texto": "Reevaluar involución, loquios, temperatura, perfusión, estado mental, respiración, deambulación, alimentación, dolor y micción. Parto vaginal mínimo24h, cesárea mínimo48h en Colombia; duración mayor según condición.",
+      "fuentes": [
+        "CO",
+        "WHO"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "alarma",
+          "destino": "C02"
+        },
+        {
+          "condicion": "estable en vigilancia/egreso",
+          "destino": "C10"
+        }
+      ]
+    },
+    {
+      "id": "C10",
+      "titulo": "Valoración clínica integral",
+      "texto": "Presión, pulso, temperatura, respiración, sangrado, abdomen/útero, cicatriz o episiotomía, mamas si síntomas, extremidades, dolor, diuresis, tolerancia oral y estado emocional. Buscar anemia. Elegir todas las ramas aplicables, no únicamente el síntoma principal.",
+      "fuentes": [
+        "CO",
+        "NICE",
+        "WHO"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "alarma",
+          "destino": "C02"
+        },
+        {
+          "condicion": "presión no severa elevada",
+          "destino": "C11"
+        },
+        {
+          "condicion": "fiebre focal/loquios anormales",
+          "destino": "C12"
+        },
+        {
+          "condicion": "dolor mamario",
+          "destino": "C13"
+        },
+        {
+          "condicion": "micción alterada",
+          "destino": "C14"
+        },
+        {
+          "condicion": "anemia",
+          "destino": "C15"
+        },
+        {
+          "condicion": "sin hallazgo urgente",
+          "destino": "C16"
+        }
+      ]
+    },
+    {
+      "id": "C11",
+      "titulo": "Hipertensión sin severidad inmediata",
+      "texto": "Repetir medición correcta y revisar síntomas, creatinina, plaquetas, transaminasas y proteinuria según sospecha. NICE inicia tratamiento posnatal si ≥150/100 en preeclampsia previamente no tratada, y seguimiento cercano. No usar inhibidor de enzima convertidora antes del nacimiento; elegir lactancia/renal.",
+      "fuentes": [
+        "NG133",
+        "NGHT",
+        "R3"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "severidad o síntomas",
+          "destino": "C04"
+        },
+        {
+          "condicion": "sin severidad y plan médico",
+          "destino": "C24"
+        }
+      ]
+    },
+    {
+      "id": "C12",
+      "titulo": "Foco infeccioso",
+      "texto": "Dolor uterino y loquios purulentos/fétidos sugieren endometritis; revisar herida, vías urinarias y mamas. No descartar infección durante primeras24h, por misoprostol ni por ausencia de leucocitosis. Sospecha endometritis o absceso requiere evaluación hospitalaria, antibiótico y control de foco.",
+      "fuentes": [
+        "CO",
+        "SMFM",
+        "WHE",
+        "WH17"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "probable infección uterina/sistémica",
+          "destino": "C05"
+        },
+        {
+          "condicion": "foco superficial estable con plan",
+          "destino": "C24"
+        }
+      ]
+    },
+    {
+      "id": "C13",
+      "titulo": "Mamas y lactancia",
+      "texto": "Evaluar agarre, congestión, eritema focal y evolución. Inflamación inicial: lactancia según necesidad, frío local y analgesia si apta, evitar masaje profundo y extracción excesiva. Bacteriana probable requiere antibiótico; masa fluctuante o mala respuesta requiere evaluación el mismo día, eco y drenaje cuando indicado.",
+      "fuentes": [
+        "ABM",
+        "WHO"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "deterioro sistémico",
+          "destino": "C05"
+        },
+        {
+          "condicion": "absceso o refractaria",
+          "destino": "C24"
+        },
+        {
+          "condicion": "estable con plan",
+          "destino": "C24"
+        }
+      ]
+    },
+    {
+      "id": "C14",
+      "titulo": "Micción y evacuación",
+      "texto": "Confirmar micción espontánea en primeras6h tras parto o retiro de sonda. Retención con vejiga palpable requiere evaluación, vaciamiento por personal competente y plan de seguimiento; no solo esperar/analgesia. Disuria con fiebre/dolor lumbar requiere evaluación infección.",
+      "fuentes": [
+        "CO",
+        "N235"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "fiebre sistémica o lesión sospechada",
+          "destino": "C05"
+        },
+        {
+          "condicion": "retención o síntomas persistentes",
+          "destino": "C24"
+        },
+        {
+          "condicion": "resuelto",
+          "destino": "C16"
+        }
+      ]
+    },
+    {
+      "id": "C15",
+      "titulo": "Anemia y dolor",
+      "texto": "Hemograma si sangrado, síntomas o riesgo; buscar causa y ferropenia. Hb <7 g/dL, mala perfusión o síntomas cardiopulmonares requiere evaluación hospitalaria; hierro oral en estable con déficit, reevaluación. Dolor intenso/progresivo no se atribuye a recuperación normal.",
+      "fuentes": [
+        "FIGO",
+        "CO",
+        "R2"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "grave/inestable",
+          "destino": "C27"
+        },
+        {
+          "condicion": "ferropenia estable",
+          "destino": "C24"
+        }
+      ]
+    },
+    {
+      "id": "C16",
+      "titulo": "Riesgo tromboembólico",
+      "texto": "Reclasificar tras parto y antes del alta. Antecedente trombosis/trombofilia, cesárea, obesidad, infección, inmovilidad, hemorragia/transfusión y comorbilidad. Movilizar y evitar deshidratación; profilaxis según riesgo, hemostasia, renal y anestesia.",
+      "fuentes": [
+        "CO",
+        "RCOG",
+        "R26",
+        "R7"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "sospecha tromboembolismo",
+          "destino": "C06"
+        },
+        {
+          "condicion": "profilaxis indicada o dudosa",
+          "destino": "C17"
+        },
+        {
+          "condicion": "riesgo bajo",
+          "destino": "C18"
+        }
+      ]
+    },
+    {
+      "id": "C17",
+      "titulo": "Plan tromboprofilaxis",
+      "texto": "Verificar esquema indicado, peso, función renal, plaquetas, hemorragia y horario de anestesia neuroaxial con obstetricia/anestesia. RCOG 10 días riesgo intermedio y ≥6 semanas alto; nueva tabla interina 2026 no convertir en prescripción local.",
+      "fuentes": [
+        "RCOG",
+        "R26",
+        "R7"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "hemorragia o complicación",
+          "destino": "C02"
+        },
+        {
+          "condicion": "plan acordado",
+          "destino": "C18"
+        },
+        {
+          "condicion": "pendiente de conciliación",
+          "destino": "C24"
+        }
+      ]
+    },
+    {
+      "id": "C18",
+      "titulo": "Rh, vacunas y medicamentos",
+      "texto": "RhD negativo sin anti-D y recién nacido RhD positivo: profilaxis dentro72h, tipificación y cantidad hemorragia fetomaterna según banco sangre; no retrasar por visitas. Completar vacunas pendientes según PAI y elegibilidad. Conciliar analgésicos, medicamentos crónicos y lactancia.",
+      "fuentes": [
+        "CO",
+        "RH",
+        "R6"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "Rh no resuelto/medicación insegura",
+          "destino": "C24"
+        },
+        {
+          "condicion": "plan revisado",
+          "destino": "C19"
+        }
+      ]
+    },
+    {
+      "id": "C19",
+      "titulo": "Salud mental y protección",
+      "texto": "Preguntar ánimo, anhedonia, ansiedad, sueño y seguridad; escala Edimburgo según disponibilidad. Puntaje >12 en 3280 requiere seguimiento salud mental. Ideación autolesiva, riesgo hacia bebé, psicosis, confusión o manía requieren atención inmediata y protección, independientemente del puntaje.",
+      "fuentes": [
+        "CO",
+        "WHO",
+        "NICE"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "peligro inmediato",
+          "destino": "C27"
+        },
+        {
+          "condicion": "tamizaje positivo",
+          "destino": "C24"
+        },
+        {
+          "condicion": "sin alarma",
+          "destino": "C20"
+        }
+      ]
+    },
+    {
+      "id": "C20",
+      "titulo": "Alimentación y apoyo",
+      "texto": "Apoyar lactancia exclusiva si procede, técnica, nutrición, descanso y apoyo familiar. VIH: protocolo nacional ETMI Plus y equipo VIH/neonatal, asegurar fórmula segura y tratamiento, no importar pauta OMS 2026 sin adaptación. Verificar signos de alarma del recién nacido en ruta propia.",
+      "fuentes": [
+        "CO",
+        "WHO",
+        "HIVCO",
+        "HIVWHO"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "dificultad que exige apoyo",
+          "destino": "C24"
+        },
+        {
+          "condicion": "plan claro",
+          "destino": "C21"
+        }
+      ]
+    },
+    {
+      "id": "C21",
+      "titulo": "Plan reproductivo",
+      "texto": "Consejería voluntaria y método elegido. OMS 2025 modifica elegibilidad de inyectable solo progestágeno en lactancia <6 semanas a categoría2; DIU <48h o ≥4 semanas según elegibilidad, no en sepsis; evitar combinado con estrógeno en lactancia temprana o alto riesgo trombótico.",
+      "fuentes": [
+        "CO",
+        "MEC",
+        "MEC6"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "contraindicación o duda",
+          "destino": "C24"
+        },
+        {
+          "condicion": "elección o decisión informada de no usar",
+          "destino": "C22"
+        }
+      ]
+    },
+    {
+      "id": "C22",
+      "titulo": "Enfermedades crónicas",
+      "texto": "Ajustar manejo de hipertensión y diabetes con seguimiento. Ante diabetes gestacional, prueba oral 75g a4–12 semanas usando criterio no gestante; no usar HbA1c temprana como sustituto. No suspender insulina de tipo1 tras parto; ajuste individual por menores requerimientos.",
+      "fuentes": [
+        "CO",
+        "NG133",
+        "ADA",
+        "R1"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "plan pendiente",
+          "destino": "C24"
+        },
+        {
+          "condicion": "plan acordado",
+          "destino": "C23"
+        }
+      ]
+    },
+    {
+      "id": "C23",
+      "titulo": "Agenda y continuidad",
+      "texto": "Colombia control entre días3 y5, programado antes del alta; consejo de intervalo hasta nuevo embarazo ≥18 meses según 3280, elección informada. OMS contactos adicionales48–72h, 7–14d y semana6; ajustar para cubrir ambas ventanas según riesgo. HTA requiere evaluación más precoz/frecuente y revisión posterior. Plan de transporte y acceso rural. En hipertensión tratada por preeclampsia, NICE medir cada1–2 días hasta2 semanas tras egreso; control médico a2 semanas si continúa medicación y a6–8 semanas en todas.",
+      "fuentes": [
+        "CO",
+        "WHO",
+        "NG133"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "verificar",
+          "destino": "C25"
+        }
+      ]
+    },
+    {
+      "id": "C24",
+      "titulo": "Seguimiento reforzado",
+      "texto": "Definir intervención, responsable, fecha específica, estudios, tratamiento y contacto; valoración el mismo día si infección, retención, hipertensión nueva o sospecha de absceso. Reevaluar las otras dimensiones maternas en la misma consulta antes de terminar. Si no puede asegurarse continuidad o deteriora, referencia segura. No cerrar caso con enfermedad o examen pendiente.",
+      "fuentes": [
+        "CO",
+        "WHO",
+        "NICE"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "alarma",
+          "destino": "C02"
+        },
+        {
+          "condicion": "plan reforzado",
+          "destino": "C28"
+        }
+      ]
+    },
+    {
+      "id": "C25",
+      "titulo": "Criterios de cierre de contacto",
+      "texto": "Estable, signos de alarma ausentes, sangrado dentro esperado, dolor manejable, micción y movilidad adecuadas, presión/diagnósticos controlados o plan activo, Rh y prevención trombótica revisados, medicamentos y lactancia seguros, cita y retorno. Para egreso institucional respetar mínimo local.",
+      "fuentes": [
+        "CO",
+        "WHO",
+        "NG133"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "todos completos",
+          "destino": "C26"
+        },
+        {
+          "condicion": "pendientes",
+          "destino": "C24"
+        },
+        {
+          "condicion": "alarma",
+          "destino": "C02"
+        }
+      ]
+    },
+    {
+      "id": "C26",
+      "titulo": "Seguimiento habitual",
+      "texto": "Termina contacto, no termina vigilancia del puerperio. Entregar instrucciones de retorno y próxima cita.",
+      "fuentes": [
+        "CO",
+        "WHO"
+      ],
+      "tipo": "fin",
+      "salidas": []
+    },
+    {
+      "id": "C27",
+      "titulo": "Entrega urgente",
+      "texto": "Soporte según cuadro y recursos, receptor identificado, transporte seguro, no esperar completar estudio o citas.",
+      "fuentes": [
+        "CO",
+        "R2",
+        "R3",
+        "R4",
+        "R5"
+      ],
+      "tipo": "fin",
+      "salidas": []
+    },
+    {
+      "id": "C28",
+      "titulo": "Control activo de riesgo",
+      "texto": "Cita priorizada, verificación de resultados, seguimiento de tratamientos y enlace especializado; contacto no equivale a alta de riesgo.",
+      "fuentes": [
+        "CO",
+        "WHO"
+      ],
+      "tipo": "fin",
+      "salidas": []
+    }
+  ],
+  "tarjetas": [
+    {
+      "id": "T1",
+      "indicacion": "Analgesia",
+      "pauta": "Colombia ibuprofeno 600 mg VO como dosis, sin intervalo definido en §4.8; comparador LactMed ensayo 400 mg cada6h por24h con acetaminofén 1g. Propuesta prudente de corta duración: ibuprofeno 400 mg VO cada6–8h según dolor o acetaminofén 500–1000 mg VO cada6–8h, máximo 3 g/día en candidato conservador; 3280 tope4 g/día.",
+      "fuentes": [
+        "CO",
+        "IBU",
+        "PCM",
+        "WHP"
+      ],
+      "restriccion": "Evitar AINE en sangrado activo, lesión renal, úlcera, hipersensibilidad; ajustar acetaminofén por hepatopatía, bajo peso, alcohol y combinaciones; no prolongar si dolor progresivo."
+    },
+    {
+      "id": "T2",
+      "indicacion": "Endometritis hospitalaria",
+      "pauta": "OMS 2017 clindamicina 600 mg IV cada8h + gentamicina 5 mg/kg IV cada24h; continuar 24–48h tras resolución clínica (manual usa 48h afebril). Si clindamicina no disponible, ampicilina 2g IV cada6h + gentamicina 5 mg/kg/24h como alternativa de esa guía, no universal.",
+      "fuentes": [
+        "WHE",
+        "WH17",
+        "SMFM",
+        "AL",
+        "R4",
+        "R8"
+      ],
+      "restriccion": "No retrasar control de foco. Ajustar renal/peso y niveles de gentamicina, preparar por producto. Clindamicina límite contrastado 18 mg/mL, 30 mg/min; 600mg/50mL en ≥20min según ficha de referencia R8, no bolo. No administrar lotes Medifarma 4CL604151, 4CL604171, 4CL605151, 4CL605161. Sepsis/choque requiere cobertura y reanimación según foco, resistencia y protocolo, no sumar esquemas."
+    },
+    {
+      "id": "T3",
+      "indicacion": "Mastitis bacteriana",
+      "pauta": "Comparador ABM: dicloxacilina 500 mg VO cada6h o cefalexina 500 mg VO cada6h por10–14 días, elección según alergia y susceptibilidad. Si no mejora en48h, cultivo y revisión.",
+      "fuentes": [
+        "ABM"
+      ],
+      "restriccion": "No antibiótico en inflamación sin evidencia bacteriana. Alternativa clindamicina 300 mg VO cada6h 10–14 días si susceptible, revisar C. difficile. No dar TMP/SMX empírico a lactante prematuro, ictérico o déficit G6PD. Absceso requiere drenaje; sepsis hospital."
+    },
+    {
+      "id": "T4",
+      "indicacion": "Tromboprofilaxis",
+      "pauta": "RCOG septiembre2026: enoxaparina SC profiláctica <100 kg 40 mg/día, 100–129 60 mg/día, 130–169 80 mg/día, ≥170 0,6 mg/kg/día. Tabla anterior <50 kg 20 mg/día, 50–90 40 mg; no combinar las tablas. Riesgo intermedio al menos10d, alto ≥6 sem.",
+      "fuentes": [
+        "RCOG",
+        "R26",
+        "R7"
+      ],
+      "restriccion": "No pauta local automática, especialmente bajo peso, insuficiencia renal, sangrado, catéter neuroaxial o antecedente trombocitopenia por heparina. Verificar hemostasia y anestesia. No usar aspirina como sustituto profiláctico ni dosis profiláctica para sospecha trombosis."
+    },
+    {
+      "id": "T5",
+      "indicacion": "Antihipertensivos posnatales",
+      "pauta": "NICE ≥150/100 para iniciar posnatal no tratada en preeclampsia; enalapril con creatinina y potasio, nifedipino de liberación prolongada o amlodipino según perfil, combinación si insuficiente. Metildopa suspender dentro2 días y sustituir si precisa. Comparador cohorte 2026: nifedipino liberación prolongada 30 mg VO cada24h, labetalol 200 mg VO cada12h o enalapril 2,5 mg VO cada12h, inicio según perfil; titulación médica.",
+      "fuentes": [
+        "NG133",
+        "NGHT",
+        "H26",
+        "R3"
+      ],
+      "restriccion": "No iniciar si sigue embarazo, hiperkalemia o lesión renal sin valoración; no dar nifedipino sublingual. Dosis iniciales del estudio no son equivalencias ni régimen universal; ajustar por producto, presión y función renal, no usar pauta de rescate. ≥160 o ≥110/síntomas activar emergencia."
+    },
+    {
+      "id": "T6",
+      "indicacion": "Hierro",
+      "pauta": "Ferropenia estable FIGO hierro elemental 60–120 mg VO al día hasta Hb≥11, luego 30–60 mg/día por 3 meses o 6 semanas posparto, lo que sea mayor; reevaluar respuesta a2 semanas.",
+      "fuentes": [
+        "FIGO",
+        "R1"
+      ],
+      "restriccion": "No usar hierro como reanimación de hemorragia; evaluar causa, Hb grave o síntomas. Dosis hierro IV individual por producto y capacidad, no extrapolar falla cardíaca."
+    },
+    {
+      "id": "T7",
+      "indicacion": "Inmunoglobulina anti-D",
+      "pauta": "Colombia dentro72h si madre RhD negativa no sensibilizada y recién nacido RhD positivo. Referencia Rhophylac 300µg=1500UI IV o IM, ajustar hemorragia fetomaterna >15mL de hematíes fetales por banco de sangre.",
+      "fuentes": [
+        "CO",
+        "RH",
+        "R6"
+      ],
+      "restriccion": "No administrar a sensibilizada ni sustituir producto/vía; RhoGAM solo IM, verificar tipo de producto y tiempo. No extrapolar a todo sangrado."
+    },
+    {
+      "id": "T8",
+      "indicacion": "Métodos posparto",
+      "pauta": "MEC 2025 categoría2 píldora/implante/inyectable solo progestágeno en lactancia <6 semanas, categoría1 desde6 semanas si no otras contraindicaciones. DIU cobre <48h cat1, levonorgestrel lactancia cat2; entre48h y<4 sem cat3, ≥4 sem cat1; sepsis cat4. Inyectables OMS: acetato de medroxiprogesterona depósito 150 mg IM o 104 mg SC cada3 meses según formulación; enantato de noretisterona 200 mg IM cada2 meses.",
+      "fuentes": [
+        "CO",
+        "MEC",
+        "MEC6",
+        "MECF"
+      ],
+      "restriccion": "No intercambiar dosis/vías de formulaciones ni inyectables combinados. No prescripción ni procedimiento sin elección, elegibilidad, producto y consentimiento. Estrógeno lactancia <6 semanas cat4, 6 sem a<6 meses cat3, ≥6 meses cat2; no lactante <21 días cat3/4 según riesgo trombótico. No usar categoría como garantía absoluta."
+    }
+  ],
+  "hallazgos": [
+    {
+      "id": "H01",
+      "titulo": "Calendario",
+      "barrera": "3280 control día3–5 y egreso mínimo24/48h vaginal/cesárea; OMS ≥24h y contactos48–72h,7–14d,6 sem. Complementar sin reducir mínimo nacional.",
+      "fuentes": [
+        "CO",
+        "WHO"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H02",
+      "titulo": "Vigilancia inmediata",
+      "barrera": "Cada15 min signos/sangrado primeras2h, valoración clínica y escala obstétrica local. No alta basada solo en horas.",
+      "fuentes": [
+        "CO"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H03",
+      "titulo": "Hemorragia tardía",
+      "barrera": "Diferenciar primaria y secundaria; no aplicar por defecto tranexámico/uterotónicos de parto a sangrado tardío.",
+      "fuentes": [
+        "CO",
+        "R2"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H04",
+      "titulo": "Hipertensión",
+      "barrera": "Severa ≥160 sistólica o ≥110 diastólica, o síntomas graves urgencia. NICE ≥150/100 tratamiento no severo posparto, medición día3–5 y plan según tratamiento; metildopa retirar2 días.",
+      "fuentes": [
+        "CO",
+        "NG133",
+        "R3"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H05",
+      "titulo": "Antihipertensivos lactancia",
+      "barrera": "Enalapril con creatinina/potasio solo tras nacimiento; nifedipino/amlodipino y combinación NICE, evitar ARA2/diurético para HTA si posible durante lactancia (no negar diurético si edema pulmonar indicado).",
+      "fuentes": [
+        "NGHT",
+        "R3"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H06",
+      "titulo": "Fiebre y sepsis",
+      "barrera": "3280 excluye primeras24h en definición fiebre posparto y menciona misoprostol; no excluye infección ni sepsis. SMFM no requiere fiebre y no depende de una escala única.",
+      "fuentes": [
+        "CO",
+        "SMFM"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H07",
+      "titulo": "Endometritis",
+      "barrera": "OMS2015 estudios 600mg IV clinda q6–8 + genta1–1,5mg/kg q8; manual2017 600 q8 +5mg/kg q24, 24–48h tras resolución. No sumar dos pautas ni usar fijo si bacteriemia/absceso.",
+      "fuentes": [
+        "WHE",
+        "WH17"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H08",
+      "titulo": "Choque séptico",
+      "barrera": "3280 §4.9.4.3 menciona qSOFA/30mL/kg y ranitidina; no trasladar a algoritmo como reglas obligatorias. SMFM reanimación individual y control foco sin demora. R4 para contraste.",
+      "fuentes": [
+        "CO",
+        "SMFM",
+        "R4"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H09",
+      "titulo": "Seguridad clindamicina",
+      "barrera": "Alerta 377-2026 Medifarma cuatro lotes 4CL604151, 4CL604171, 4CL605151, 4CL605161: no administrar; no asumir otros lotes afectados ni stock.",
+      "fuentes": [
+        "AL"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H10",
+      "titulo": "Mastitis",
+      "barrera": "Inflamatoria no requiere automáticamente antibiótico. Frío, evitar masaje profundo/extracción excesiva; bacteriana 500mg dicloxacilina/cefalexina cada6h 10–14d, considerar cultivo si no mejoría48h.",
+      "fuentes": [
+        "ABM"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H11",
+      "titulo": "Tromboembolia aguda",
+      "barrera": "Disnea, dolor pleurítico, síncope o edema unilateral: evaluación urgente. No confundir profilaxis con tratamiento ni descartar por ausencia de fiebre.",
+      "fuentes": [
+        "R37B",
+        "CO",
+        "R5"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H12",
+      "titulo": "Riesgo trombótico",
+      "barrera": "RCOG septiembre2026 interino IMC de ingreso ≥50 profilaxis antenatal y6 sem posparto; revisión completa en curso. Colombia reevaluar al parto y antes alta.",
+      "fuentes": [
+        "CO",
+        "RCOG",
+        "R26"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H13",
+      "titulo": "Cambio tabla enoxaparina",
+      "barrera": "2026 <100kg 40mg/d vs tabla2015 <50kg20mg/d; ≥170 0,6mg/kg/d. No activar automáticamente nueva banda en bajo peso/renal ni extrapolar a tratamiento.",
+      "fuentes": [
+        "RCOG",
+        "R26",
+        "R7"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H14",
+      "titulo": "Hemostasia y neuroaxial",
+      "barrera": "Si sangrado activo, priorizar hemostasia, medidas mecánicas cuando procedan; coordinar anestesia y tiempo desde última dosis/catéter. No inicio/reinicio automático.",
+      "fuentes": [
+        "RCOG",
+        "R7"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H15",
+      "titulo": "Retención urinaria",
+      "barrera": "6h sin micción requiere evaluación; NICE si vejiga palpable e imposibilidad orinar considerar cateterización y traslado. No alta por analgesia sola.",
+      "fuentes": [
+        "CO",
+        "N235"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H16",
+      "titulo": "Analgesia",
+      "barrera": "3280 ibuprofeno600 y acetaminofén ≤4g/d; LactMed baja exposición y ensayo 400/1000 cada6h. Borrador tope3g conservador, no exceso por combinación.",
+      "fuentes": [
+        "CO",
+        "IBU",
+        "PCM"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H17",
+      "titulo": "Anemia",
+      "barrera": "FIGO grave <7; ferropenia tratamiento 60–120mg hierro elemental al día y mantenimiento; hemorragia o cardiopatía no se resuelve con hierro.",
+      "fuentes": [
+        "FIGO",
+        "R2"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H18",
+      "titulo": "Anti-D",
+      "barrera": "72h madre no sensibilizada Rh negativa y neonato positivo; 300µg=1500UI referencia, ajuste por banco; vía producto-específica.",
+      "fuentes": [
+        "CO",
+        "RH",
+        "R6"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H19",
+      "titulo": "Depresión y psicosis",
+      "barrera": "3280 EPDS >12 seguimiento; cualquier ideación autolesiva/daño, psicosis o manía evaluación inmediata sin esperar puntaje.",
+      "fuentes": [
+        "CO",
+        "WHO",
+        "NICE"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H20",
+      "titulo": "Anticoncepción 2025",
+      "barrera": "MEC DMPA lactancia <6sem ahora cat2 no3; DIU 48h a<4sem cat3 y sepsis cat4. Estrógeno no temprano; consentimiento y elección.",
+      "fuentes": [
+        "MEC",
+        "MEC6",
+        "CO"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H21",
+      "titulo": "VIH y lactancia",
+      "barrera": "ETMI Plus Colombia 2021–2030 formula hasta12 meses y manejo específico; OMS 2026 recomienda lactancia con TAR eficaz. No sustituir política nacional por recomendación internacional sin verificación clínica.",
+      "fuentes": [
+        "HIVCO",
+        "HIVWHO",
+        "CO"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H22",
+      "titulo": "Diabetes",
+      "barrera": "ADA2027 PTOG75g 4–12 semanas con criterio no gestante, control 1–3 años aun normal; HbA1c temprana puede ser engañosa.",
+      "fuentes": [
+        "ADA"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H23",
+      "titulo": "Continuidad",
+      "barrera": "Plan de transporte, red apoyo, retorno y revisión activa resultados; no esperar cita ante alarma y no cerrar riesgo pendiente.",
+      "fuentes": [
+        "CO",
+        "WHO"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H24",
+      "titulo": "Validación y capacidad",
+      "barrera": "Dosis de contraste HTA e inyectables no verificadas con todos los insertos colombianos, ni formulaciones/dilución completa para todos los productos; validar renal, lactancia, IPS y médico. Sin activar pautas.",
+      "fuentes": [
+        "CO",
+        "NGHT",
+        "MEC",
+        "R7"
+      ],
+      "estado": "pendiente de validación"
+    }
+  ],
+  "barreras": {
+    "H01": false,
+    "H02": false,
+    "H03": false,
+    "H04": false,
+    "H05": false,
+    "H06": false,
+    "H07": false,
+    "H08": false,
+    "H09": false,
+    "H10": false,
+    "H11": false,
+    "H12": false,
+    "H13": false,
+    "H14": false,
+    "H15": false,
+    "H16": false,
+    "H17": false,
+    "H18": false,
+    "H19": false,
+    "H20": false,
+    "H21": false,
+    "H22": false,
+    "H23": false,
+    "H24": false
+  },
+  "fuentes": {
+    "CO": {
+      "titulo": "Resolución 3280/2018 anexo materno-perinatal §§4.8 y 4.9",
+      "url": "https://normograma.supersalud.gov.co/compilacion/docs/resolucion_minsaludps_3280_2018.htm",
+      "alcance": "Vigilancia, síntomas, egreso, consulta días 3–5, anticoncepción y emergencias."
+    },
+    "WHO": {
+      "titulo": "OMS 2022 cuidados posnatales, recomendación contactos",
+      "url": "https://iris.who.int/bitstream/handle/10665/352658/9789240045989eng.pdf?sequence=1#page=169",
+      "alcance": "Cuatro contactos, alta individualizada, cuidado de madre y recién nacido."
+    },
+    "WHP": {
+      "titulo": "OMS 2022 recomendaciones y evidencia",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK579650/?report=reader",
+      "alcance": "Analgesia, evaluación, salud mental, lactancia y cuidado posnatal."
+    },
+    "NICE": {
+      "titulo": "NICE NG194 atención posnatal",
+      "url": "https://www.nice.org.uk/guidance/ng194/recommendations",
+      "alcance": "Evaluación materna y neonatal, dolor, infección y síntomas de alarma."
+    },
+    "N235": {
+      "titulo": "NICE NG235 §1.12",
+      "url": "https://www.nice.org.uk/guidance/ng235/resources/intrapartum-care-pdf-%2066143897812933#page=88",
+      "alcance": "Observación después parto, retención urinaria a 6h, revisión anestesia."
+    },
+    "NG133": {
+      "titulo": "NICE NG133 §§1.5,1.9",
+      "url": "https://www.nice.org.uk/guidance/ng133/recommendations",
+      "alcance": "Hipertensión posnatal, umbral de tratamiento y seguimiento."
+    },
+    "NGHT": {
+      "titulo": "NICE NG133 resumen posnatal 2023",
+      "url": "https://www.nice.org.uk/guidance/ng133/resources/antihypertensive-treatment-during-the-postnatal-period-pdf-313945610004#page=1",
+      "alcance": "Selección con lactancia, función renal y potasio."
+    },
+    "RCOG": {
+      "titulo": "RCOG Green-top 37a 2015, corregida 2023",
+      "url": "https://www.rcog.org.uk/media/m4mbpjwi/gtg-no37a-2015_amended-2023.pdf",
+      "alcance": "Riesgo trombótico, profilaxis, sangrado y anestesia neuroaxial."
+    },
+    "R26": {
+      "titulo": "RCOG 37a documento de posición septiembre 2026, tabla1",
+      "url": "https://www.rcog.org.uk/media/bzkdicre/position-statement-gtg37a-final-version.pdf#page=1",
+      "alcance": "Actualización interina: nuevas bandas de peso y mayor riesgo IMC≥50."
+    },
+    "R37B": {
+      "titulo": "RCOG 37b 2015, manejo agudo trombosis",
+      "url": "https://www.rcog.org.uk/media/wj2lpco5/gtg-37b-1.pdf",
+      "alcance": "Evaluación diagnóstica urgente de sospecha tromboembolismo, no simple profilaxis."
+    },
+    "SMFM": {
+      "titulo": "SMFM Consult 67 sepsis materna 2023, PMID37236495",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37236495/",
+      "alcance": "Reconocimiento incluso sin fiebre; antibiótico oportuno, control fuente, reanimación individual."
+    },
+    "WHE": {
+      "titulo": "OMS infección periparto 2015 R20",
+      "url": "https://iris.who.int/bitstream/10665/186684/1/WHO_RHR_15.19_eng.pdf#page=5",
+      "alcance": "Clindamicina más gentamicina para endometritis y duración tras recuperación."
+    },
+    "WH17": {
+      "titulo": "OMS manejo complicaciones embarazo/parto 2017, actualización antibióticos",
+      "url": "https://cdn.who.int/media/docs/default-source/mca-documents/maternal-nb/mcpc-2017-brief.pdf?amp%3Bdownload=true#page=8",
+      "alcance": "600 mg clindamicina cada8h más gentamicina 5 mg/kg/24h, alternativa ampicilina."
+    },
+    "ABM": {
+      "titulo": "Academy of Breastfeeding Medicine 2022, protocolo 36, cuadro 1",
+      "url": "https://www.bfmed.org/assets/ABM%20Protocol%20%2336.pdf?fs=e&s=cl#page=13",
+      "alcance": "Mastitis, antibióticos solo bacteriana, cultivo y drenaje."
+    },
+    "IBU": {
+      "titulo": "LactMed ibuprofeno",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK500986/",
+      "alcance": "Baja transferencia a leche, analgesia."
+    },
+    "PCM": {
+      "titulo": "LactMed acetaminofén",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK501194/",
+      "alcance": "Analgesia durante lactancia y cantidades bajas en leche."
+    },
+    "FIGO": {
+      "titulo": "FIGO 2025 anemia maternal, R9–11",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12640178/",
+      "alcance": "Tratamiento ferropenia, mantenimiento y transfusión seleccionada."
+    },
+    "RH": {
+      "titulo": "DailyMed Rhophylac",
+      "url": "https://www.dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=c1b5d801-336f-4541-a7d9-a8d4a110a4cc&type=display",
+      "alcance": "Profilaxis Rh, 300µg/1500UI, vía y cuantificación."
+    },
+    "MEC": {
+      "titulo": "OMS criterios elegibilidad anticonceptiva 6ª edición 2025",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK619474/table/ch5.tab11/",
+      "alcance": "Categorías por lactancia, tiempo posparto, sepsis y trombosis."
+    },
+    "MEC6": {
+      "titulo": "OMS MEC 2025 resumen cambios tabla4.1",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK619465/",
+      "alcance": "Inyectables solo progestágeno en lactancia <6 semanas pasan de categoría 3 a2."
+    },
+    "HIVCO": {
+      "titulo": "Colombia ETMI Plus 2021–2030 p23",
+      "url": "https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/VS/PP/ET/etmi-plus-colombia-2021-2030.pdf#page=23",
+      "alcance": "Fórmula para niño expuesto a VIH, seguimiento y abordaje lactancia."
+    },
+    "HIVWHO": {
+      "titulo": "OMS actualización VIH enero 2026",
+      "url": "https://www.who.int/news/item/07-01-2026-who-releases-updated-recommendations-on-hiv-clinical-management",
+      "alcance": "Contraste internacional: lactancia con terapia eficaz, no trasplantar sin revisión local."
+    },
+    "ADA": {
+      "titulo": "ADA Standards 2027 §15, consideraciones posparto",
+      "url": "https://diabetesjournals.org/care/article/50/Supplement_1/S362/173030/15-Management-of-Diabetes-in-Pregnancy-Standards",
+      "alcance": "Prueba 75g a 4–12 semanas y seguimiento de por vida."
+    },
+    "H26": {
+      "titulo": "Cohorte 2026 hipertensión posparto, nifedipino vs labetalol",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13344415/pdf/#page=2",
+      "alcance": "Métodos y dosis iniciales institucionales, evidencia observacional no recomendación universal."
+    },
+    "MECF": {
+      "titulo": "OMS MEC 2025 tablas recomendaciones §5.2.2",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK619475/pdf/Bookshelf_NBK619475.pdf#page=67",
+      "alcance": "Formulaciones y intervalos de inyectables solo progestágeno."
+    },
+    "AL": {
+      "titulo": "INVIMA alerta 377-2026",
+      "url": "https://www.invima.gov.co/alertas-sanitarias/13079/pdf",
+      "alcance": "Cuatro lotes de clindamicina Medifarma 600 mg/4mL retirados; no generalizar a toda marca."
+    }
+  },
+  "referencias": {
+    "R1": {
+      "path": "docs/revision-clinica/control-prenatal-candidato-integrado-v1.md",
+      "sha": "1189b8f82b8a9952512353a2a7f3a2880d211036"
+    },
+    "R2": {
+      "path": "docs/revision-clinica/hemorragia-posparto-candidato-integrado-v1.md",
+      "sha": "73949ba2d1db2bfd5b299e22b7d35bfc448743ea"
+    },
+    "R3": {
+      "path": "docs/revision-clinica/trastornos-hipertensivos-embarazo-candidato-integrado-v1.md",
+      "sha": "f7a775e8340cf1c30823820365dfae5bc2bd3ee6"
+    },
+    "R4": {
+      "path": "docs/revision-clinica/sepsis-y-choque-septico-candidato-integrado-v2.md",
+      "sha": "b55a6b7f74abf8e6e866ca9f039c93f66fd168de"
+    },
+    "R5": {
+      "path": "docs/revision-clinica/disnea-aguda-tep-candidato-integrado-v1.md",
+      "sha": "0fd3c34fc41f7d5369353bbcf5e6c8bdd197f1ba"
+    },
+    "R6": {
+      "path": "docs/revision-clinica/sangrado-embarazo-candidato-integrado-v1.md",
+      "sha": "0ab847799a852499bd0e197e14c81329e5a4139b"
+    },
+    "R7": {
+      "path": "docs/revision-clinica/falla-aguda-tromboprofilaxis-20261226.md",
+      "sha": "8d49142b5cfe92b3cf728df6bbce003dc59e1aa6"
+    },
+    "R8": {
+      "path": "docs/revision-clinica/clindamicina-parenteral-colombia-20270101.md",
+      "sha": "3d6882a6595c027f8a591546d0a8f7e53e17bb63"
+    }
+  },
+  "criterios_alta": [
+    "estabilidad",
+    "sangrado_y_dolor_controlados",
+    "sin_alarma",
+    "diuresis_y_movilidad",
+    "riesgo_trombotico_y_Rh_revisados",
+    "medicacion_y_lactancia_revisadas",
+    "salud_mental_y_seguridad",
+    "cita_retorno_y_transporte",
+    "minimo_estancia_si_aplica",
+    "decision_medica"
+  ],
+  "umbrales_documentales": {
+    "vaginal_min_h": 24,
+    "cesarea_min_h": 48,
+    "primer_control_co_d": [
+      3,
+      5
+    ],
+    "who_h": [
+      48,
+      72
+    ],
+    "who_d": [
+      7,
+      14
+    ],
+    "who_sem": 6,
+    "vigilancia_inmediata_h": 2,
+    "vigilancia_min": 15,
+    "retencion_h": 6,
+    "hta_severa": [
+      160,
+      110
+    ],
+    "hta_inicio_nice": [
+      150,
+      100
+    ],
+    "metildopa_stop_d": 2,
+    "epds_gt": 12,
+    "rh_h": 72,
+    "rh_ug": 300,
+    "rh_ui": 1500,
+    "rh_hematies_ml": 15,
+    "clinda_mg": 600,
+    "clinda_h": 8,
+    "clinda_min": 20,
+    "clinda_ml": 50,
+    "genta_mg_kg": 5,
+    "genta_h": 24,
+    "endo_resol_h": [
+      24,
+      48
+    ],
+    "amp_mg": 2000,
+    "amp_h": 6,
+    "mastitis_mg": 500,
+    "mastitis_h": 6,
+    "mastitis_d": [
+      10,
+      14
+    ],
+    "mastitis_cultivo_h": 48,
+    "enox_2026_bandas": [
+      100,
+      130,
+      170
+    ],
+    "enox_2026_mg": [
+      40,
+      60,
+      80
+    ],
+    "enox_170_mg_kg": 0.6,
+    "enox_anterior_lt50": 20,
+    "rcog_imc_ge": 50,
+    "profilaxis_intermedio_d": 10,
+    "profilaxis_alto_sem": 6,
+    "pcm_max_propuesto_mg": 3000,
+    "pcm_max_co_mg": 4000,
+    "ibuprofeno_co_mg": 600,
+    "fe_mg": [
+      60,
+      120
+    ],
+    "fe_control_sem": 2,
+    "hb_grave_lt": 7,
+    "nifedipino_lp_mg": 30,
+    "labetalol_mg": 200,
+    "labetalol_h": 12,
+    "enalapril_mg": 2.5,
+    "enalapril_h": 12,
+    "dmpa_im_mg": 150,
+    "dmpa_sc_mg": 104,
+    "dmpa_meses": 3,
+    "net_en_mg": 200,
+    "net_en_meses": 2,
+    "mec_dmpa_lactancia_lt6": 2,
+    "mec_previo_dmpa_lt6": 3,
+    "mec_diu_48h_a4sem": 3,
+    "mec_diu_sepsis": 4,
+    "mec_combinado_lt6": 4,
+    "ada_ptog_g": 75,
+    "ada_ptog_sem": [
+      4,
+      12
+    ],
+    "ada_seguimiento_a": [
+      1,
+      3
+    ],
+    "no_activacion": true
+  }
+}
