@@ -1,0 +1,1707 @@
+{
+  "version": 1,
+  "fecha": "2027-01-01",
+  "padre": "0af66d4049006730f78a27d5cd21d0449b4298dd",
+  "base_html": "20f0fa216eacd877463931d62d762bc5723aef22",
+  "solo_documental": true,
+  "aprobado": false,
+  "dosis_activadas": false,
+  "motor_modificado": false,
+  "rutas": [
+    [
+      "Urgencias",
+      "Trauma",
+      "Miembros superiores"
+    ],
+    [
+      "Urgencias",
+      "Trauma",
+      "Miembros inferiores"
+    ],
+    [
+      "Urgencias",
+      "Trauma",
+      "Politrauma y evaluación inicial"
+    ]
+  ],
+  "contrastes": [
+    [
+      "Urgencias",
+      "Infecciones",
+      "Sepsis"
+    ],
+    [
+      "Urgencias",
+      "Protocolos adicionales",
+      "Sepsis y choque"
+    ]
+  ],
+  "conteo": {
+    "filas_busqueda": 891,
+    "filas_hidratadas": 1238,
+    "expedientes_busqueda": 63,
+    "filas_iv": 120,
+    "control_iv_atc_filas": 58,
+    "objetivo_iv": [
+      8,
+      56,
+      36,
+      0
+    ],
+    "contraste_im": [
+      1,
+      1,
+      1,
+      0
+    ],
+    "contraste_no_parenteral": [
+      54,
+      366,
+      236,
+      57
+    ],
+    "nuevos_acumulado": [
+      9,
+      57,
+      37,
+      1
+    ]
+  },
+  "productos": [
+    {
+      "expediente": "230143",
+      "producto": "CLINDAMICINA INYECTABLE 600 MG/ 4 ML",
+      "titular": "LABORATORIOS RYAN DE COLOMBIA S.A.S",
+      "registro": "INVIMA 2019M-011973-R2",
+      "estado_registro_cum": "Vigente",
+      "fecha_expedicion_literal": "01/01/1999",
+      "clasificacion": "objetivo_IV",
+      "atc": [
+        "J01FF01"
+      ],
+      "forma": "SOLUCION INYECTABLE",
+      "ingredientes_literales": [
+        [
+          "CADA AMPOLLETA DE 4 ML CONTIENE CLINDAMICINA FOSFATO EQUIVALENTE DE CLINDAMICINA BASE",
+          "600",
+          "mg",
+          "AMPOLLETA DE 4 ML"
+        ]
+      ],
+      "registro_noviembre": [
+        "146422",
+        46,
+        963
+      ],
+      "nominal_base_mg": 600,
+      "nominal_volumen_ml": 4,
+      "nominal_mg_ml": 150,
+      "inserto_final_local_verificado": false,
+      "activacion": false,
+      "cum": [
+        {
+          "cum": "230143-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_envase": "2",
+          "descripcion": "CAJA POR 2 AMPOLLETAS DE VIDRIO INCOLORO TIPO I. CADA AMPOLLETA CON 4 ML DE PRODUCTO.",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "cum": "230143-2",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_envase": "20",
+          "descripcion": "CAJA POR 20 AMPOLLETAS DE VIDRIO INCOLORO TIPO I. CADA AMPOLLETA CON 4 ML DE PRODUCTO.",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "cum": "230143-3",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_envase": "100",
+          "descripcion": "CAJA POR 100 AMPOLLETAS DE VIDRIO INCOLORO TIPO I. CADA AMPOLLETA CON 4 ML DE PRODUCTO.",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "cum": "230143-4",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_envase": "10",
+          "descripcion": "CAJA POR 10 AMPOLLETAS DE VIDRIO INCOLORO TIPO I. CADA AMPOLLETA CON 4 ML DE PRODUCTO.",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "cum": "230143-5",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_envase": "50",
+          "descripcion": "CAJA POR 50 AMPOLLETAS DE VIDRIO INCOLORO TIPO I. CADA AMPOLLETA CON 4 ML DE PRODUCTO.",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        }
+      ]
+    },
+    {
+      "expediente": "19943350",
+      "producto": "CLINDAMICINA 600 MG / 4 ML SOLUCIÓN INYECTABLE",
+      "titular": "VITALIS S.A.C.I.",
+      "registro": "INVIMA 2022M-0003196-R2",
+      "estado_registro_cum": "Vigente",
+      "fecha_expedicion_literal": "03/19/2004",
+      "clasificacion": "objetivo_IV",
+      "atc": [
+        "J01FF01"
+      ],
+      "forma": "SOLUCION INYECTABLE",
+      "ingredientes_literales": [
+        [
+          "CLINDAMICINA FOSFATO712.92 MGEQUIVALENTE A CLINDAMICINA BASE",
+          "600",
+          "mg",
+          "AMPOLLA POR 4 ML DE SOLUCIÓN INYECTABLE"
+        ]
+      ],
+      "registro_noviembre": [
+        "146422",
+        83,
+        1726
+      ],
+      "nominal_base_mg": 600,
+      "nominal_volumen_ml": 4,
+      "nominal_mg_ml": 150,
+      "inserto_final_local_verificado": false,
+      "activacion": false,
+      "cum": [
+        {
+          "cum": "19943350-1",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidad_envase": "1",
+          "descripcion": "CAJA X 1 AMPOLLA DE VIDRIO TIPO I (BOROSILICATO) INCOLORO. CON ARO DE RUPTURA NARANJA X 4 ML DE SOLUCIÓN INYECTABLE",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "cum": "19943350-2",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidad_envase": "8",
+          "descripcion": "CAJA PLEGADIZA EN CARTULINA POR 2 AMPOLLAS DE VIDRIO TIPO I. TRANSPARENTES Y PIROGRABADAS.CADA UNA X 4 ML",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "cum": "19943350-3",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidad_envase": "12",
+          "descripcion": "CAJA PLEGADIZA EN CARTULINA POR 3 AMPOLLAS DE VIDRIO TIPO I. TRANSPARENTES Y PIROGRABADAS.CADA UNA POR 4 ML",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "cum": "19943350-4",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidad_envase": "20",
+          "descripcion": "CAJA PLEGADIZA EN CARTULINA POR 5 AMPOLLAS DE VIDRIO TIPO I. TRANSPARENTES Y PIROGRABADAS.CADA UNA X 4 ML",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "cum": "19943350-5",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidad_envase": "10",
+          "descripcion": "CAJA X 10 AMPOLLAS DE VIDRIO TIPO I (BOROSILICATO) INCOLORO. CON ARO DE RUPTURA NARANJA X 4 ML DE SOLUCIÓN INYECTABLE CADA UNA.",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "cum": "19943350-6",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidad_envase": "80",
+          "descripcion": "CAJA PLEGADIZA EN CARTULINA POR 20 AMPOLLAS DE VIDRIO TIPO I. TRANSPARENTES Y PIROGRABADAS.CADA UNA X 4 ML",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "cum": "19943350-7",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidad_envase": "100",
+          "descripcion": "CAJA PLEGADIZA EN CARTULINA POR 25 AMPOLLAS DE VIDRIO TIPO I. TRANSPARENTES Y PIROGRABADAS.CADA UNA X 4 ML",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "cum": "19943350-8",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidad_envase": "50",
+          "descripcion": "CAJA X 50 AMPOLLAS DE VIDRIO TIPO I (BOROSILICATO) INCOLORO. CON ARO DE RUPTURA NARANJA X 4 ML DE SOLUCIÓN INYECTABLE CADA UNA.",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "cum": "19943350-9",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidad_envase": "100",
+          "descripcion": "CAJA X 100 AMPOLLAS DE VIDRIO TIPO I (BOROSILICATO) INCOLORO. CON ARO DE RUPTURA NARANJA X 4 ML DE SOLUCIÓN INYECTABLE CADA UNA.",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "cum": "19943350-10",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidad_envase": "2000",
+          "descripcion": "CAJA PLEGADIZA EN CARTULINA POR 500 AMPOLLAS DE VIDRIO TIPO I. TRANSPARENTES Y PIROGRABADAS. CADA UNA X 4 ML",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "cum": "19943350-11",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidad_envase": "4000",
+          "descripcion": "CAJA PLEGADIZA EN CARTULINA POR 1000 AMPOLLAS DE VIDRIO TIPO I. TRANSPARENTES Y PIROGRABADAS. CADA UNA X 4 ML",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "cum": "19943350-12",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidad_envase": "1",
+          "descripcion": "USO INSTITUCIONAL: CAJA X 1 AMPOLLA DE VIDRIO TIPO I (BOROSILICATO) INCOLORO. CON ARO DE RUPTURA NARANJA X 4 ML DE SOLUCIÓN INYECTABLE",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "cum": "19943350-13",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidad_envase": "10",
+          "descripcion": "USO INSTITUCIONAL: CAJA X 10 AMPOLLAS DE VIDRIO TIPO I (BOROSILICATO) INCOLORO. CON ARO DE RUPTURA NARANJA X 4 ML DE SOLUCIÓN INYECTABLE CADA UNA",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "cum": "19943350-14",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidad_envase": "50",
+          "descripcion": "USO INSTITUCIONAL: CAJA X 50 AMPOLLAS DE VIDRIO TIPO I (BOROSILICATO) INCOLORO. CON ARO DE RUPTURA NARANJA X 4 ML DE SOLUCIÓN INYECTABLE CADA UNA",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "cum": "19943350-15",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidad_envase": "100",
+          "descripcion": "USO INSTITUCIONAL: CAJA X 100 AMPOLLAS DE VIDRIO TIPO I (BOROSILICATO) INCOLORO. CON ARO DE RUPTURA NARANJA X 4 ML DE SOLUCIÓN INYECTABLE CADA UNA",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "cum": "19943350-16",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidad_envase": "2",
+          "descripcion": "CAJA X 2 AMPOLLAS DE VIDRIO TIPO I (BOROSILICATO) INCOLORO. CON ARO DE RUPTURA NARANJA X 4 ML DE SOLUCIÓN INYECTABLE CADA UNA.",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "cum": "19943350-17",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidad_envase": "3",
+          "descripcion": "CAJA X 3 AMPOLLAS DE VIDRIO TIPO I (BOROSILICATO) INCOLORO. CON ARO DE RUPTURA NARANJA X 4 ML DE SOLUCIÓN INYECTABLE CADA UNA.",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "cum": "19943350-18",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidad_envase": "5",
+          "descripcion": "CAJA X 5 AMPOLLAS DE VIDRIO TIPO I (BOROSILICATO) INCOLORO. CON ARO DE RUPTURA NARANJA X 4 ML DE SOLUCIÓN INYECTABLE CADA UNA.",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "cum": "19943350-19",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_envase": "1",
+          "descripcion": "CAJA PLEGADIZA POR 1 AMPOLLA DE VIDRIO TIPO I INCOLORO",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "cum": "19943350-20",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_envase": "2",
+          "descripcion": "CAJA PLEGADIZA POR 2SIN DATOAMPOLLAS DE VIDRIO TIPO I INCOLORO",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "cum": "19943350-21",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_envase": "3",
+          "descripcion": "CAJA PLEGADIZA POR 3SIN DATOAMPOLLAS DE VIDRIO TIPO I INCOLORO",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "cum": "19943350-22",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_envase": "5",
+          "descripcion": "CAJA PLEGADIZA POR 5SIN DATOAMPOLLAS DE VIDRIO TIPO I INCOLORO",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "cum": "19943350-23",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_envase": "6",
+          "descripcion": "CAJA PLEGADIZA POR 6SIN DATOAMPOLLAS DE VIDRIO TIPO I INCOLORO",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "cum": "19943350-24",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_envase": "10",
+          "descripcion": "CAJA PLEGADIZA POR 10 AMPOLLAS DE VIDRIO TIPO I INCOLORO",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "cum": "19943350-25",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_envase": "20",
+          "descripcion": "CAJA PLEGADIZA POR 20SIN DATOAMPOLLAS DE VIDRIO TIPO I INCOLORO",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "cum": "19943350-26",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_envase": "25",
+          "descripcion": "CAJA PLEGADIZA POR 25SIN DATOAMPOLLAS DE VIDRIO TIPO I INCOLORO",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "cum": "19943350-27",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_envase": "50",
+          "descripcion": "CAJA PLEGADIZA POR 50SIN DATOAMPOLLAS DE VIDRIO TIPO I INCOLORO",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "cum": "19943350-28",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_envase": "100",
+          "descripcion": "CAJA PLEGADIZA POR 100SIN DATOAMPOLLAS DE VIDRIO TIPO I INCOLORO",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "cum": "19943350-29",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_envase": "400",
+          "descripcion": "CAJA PLEGADIZA POR 400SIN DATOAMPOLLAS DE VIDRIO TIPO I INCOLORO",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "cum": "19943350-30",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_envase": "500",
+          "descripcion": "CAJA PLEGADIZA POR 500SIN DATOAMPOLLAS DE VIDRIO TIPO I INCOLORO",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "cum": "19943350-31",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_envase": "1000",
+          "descripcion": "CAJA PLEGADIZA POR 1000SIN DATOAMPOLLAS DE VIDRIO TIPO I INCOLORO",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        }
+      ]
+    },
+    {
+      "expediente": "19964562",
+      "producto": "CLINDAMICINA600 MG /4ML",
+      "titular": "LABORATORIOS BLASKOV SAS",
+      "registro": "INVIMA 2017M-0006016-R1",
+      "estado_registro_cum": "Vigente",
+      "fecha_expedicion_literal": "07/05/2006",
+      "clasificacion": "objetivo_IV",
+      "atc": [
+        "J01FF01"
+      ],
+      "forma": "SOLUCION INYECTABLE",
+      "ingredientes_literales": [
+        [
+          "CLINDAMICINA FOSFATO EQUIVALENTE A CLINDAMICINA BASE",
+          "600",
+          "mg",
+          "AMPOLLA DE 4 ML DE SOLUCIÓN INYECTABLE"
+        ]
+      ],
+      "registro_noviembre": [
+        "146422",
+        107,
+        2226
+      ],
+      "nominal_base_mg": 600,
+      "nominal_volumen_ml": 4,
+      "nominal_mg_ml": 150,
+      "inserto_final_local_verificado": false,
+      "activacion": false,
+      "cum": [
+        {
+          "cum": "19964562-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_envase": "5",
+          "descripcion": "CAJA PLEGADIZA CON NIDO POR 5 AMPOLLAS DE VIDRIO TIPO I TRANSPARENTE POR 4 ML. CON PIROGRABADO PIROGRABADA PORSIN DATO4SIN DATOML AMPOLLA",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "cum": "19964562-2",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_envase": "5",
+          "descripcion": "CAJA PLEGADIZA CON NIDO POR 5 AMPOLLAS DE VIDRIO TIPO I TRANSPARENTE POR 4 ML. CON ETIQUETA",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "cum": "19964562-3",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_envase": "5",
+          "descripcion": "USO INSTITUCIONAL: CAJA PLEGADIZA CON NIDO POR 5 AMPOLLAS DE VIDRIO TIPO I TRANSPARENTE POR 4 ML. CON PIROGRABADO",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "cum": "19964562-4",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_envase": "5",
+          "descripcion": "USO INSTITUCIONAL: CAJA PLEGADIZA CON NIDO POR 5 AMPOLLAS DE VIDRIO TIPO I TRANSPARENTE POR 4 ML. CON ETIQUETA",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "cum": "19964562-5",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_envase": "100",
+          "descripcion": "CAJA PLEGADIZA CON NIDO POR 100 AMPOLLAS DE VIDRIO TIPO I TRANSPARENTE POR 4 ML CON PIROGRABADO O ETIQUETA",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        }
+      ]
+    },
+    {
+      "expediente": "19986406",
+      "producto": "CLINDAMICINA600 MG/ 4 ML SOLUCION INYECTABLE.",
+      "titular": "LABORATORIO SANDERSON S.A.",
+      "registro": "INVIMA 2020M-0008213-R1",
+      "estado_registro_cum": "Vigente",
+      "fecha_expedicion_literal": "06/19/2008",
+      "clasificacion": "objetivo_IV",
+      "atc": [
+        "J01FF01"
+      ],
+      "forma": "SOLUCION INYECTABLE",
+      "ingredientes_literales": [
+        [
+          "CLINDAMICINA FOSFATO 739. 83MG EQUIVALENTE A CLINDAMICINA",
+          "600",
+          "mg.",
+          "AMPOLLA"
+        ]
+      ],
+      "registro_noviembre": [
+        "146422",
+        131,
+        2748
+      ],
+      "nominal_base_mg": 600,
+      "nominal_volumen_ml": 4,
+      "nominal_mg_ml": 150,
+      "inserto_final_local_verificado": false,
+      "activacion": false,
+      "cum": [
+        {
+          "cum": "19986406-1",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidad_envase": "50",
+          "descripcion": "CAJA DE CARTÓN CON 50 AMPOLLAS DE VIDRIO TIPO I INCOLORA. EN BLISTER DE PAPEL/PVC. POR 4 ML. C/U.",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "cum": "19986406-2",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_envase": "100",
+          "descripcion": "CAJA DE CARTÓN CON 100 AMPOLLAS DE VIDRIO TIPO I INCOLORA. EN BLISTER DE PAPEL/PVC. POR 4 ML. C/U.",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "cum": "19986406-3",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_envase": "100",
+          "descripcion": "CAJA CON 100 AMPOLLAS DE VIDRIO TIPO I INCOLORA POR 4 ML CADA UNA",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        }
+      ]
+    },
+    {
+      "expediente": "19991190",
+      "producto": "CLINDAMICINA 600 MG/4ML SOLUCIÓN INYECTABLE",
+      "titular": "PROCAPS S.A.",
+      "registro": "INVIMA 2022M-0008524-R1",
+      "estado_registro_cum": "Vigente",
+      "fecha_expedicion_literal": "10/08/2008",
+      "clasificacion": "objetivo_IV",
+      "atc": [
+        "J01FF01"
+      ],
+      "forma": "SOLUCION INYECTABLE",
+      "ingredientes_literales": [
+        [
+          "CLINDAMICINA FOSFATO 758µG/MG 784.2004 MG (EQUIVALENTE A CLINDAMICINA BASE",
+          "600",
+          "mg",
+          "4 ML DE SOLUCION INYECTABLE"
+        ]
+      ],
+      "registro_noviembre": [
+        "146422",
+        138,
+        2880
+      ],
+      "nominal_base_mg": 600,
+      "nominal_volumen_ml": 4,
+      "nominal_mg_ml": 150,
+      "inserto_final_local_verificado": false,
+      "activacion": false,
+      "cum": [
+        {
+          "cum": "19991190-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_envase": "1",
+          "descripcion": "CAJA PORSIN DATO2SIN DATOAMPOLLAS TRANSPARENTES VIDRIO TIPO I POR 4 ML CADA UNA",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "cum": "19991190-2",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_envase": "1",
+          "descripcion": "CAJA POR 10 AMPOLLAS TRANSPARENTES VIDRIO TIPO I POR 4 ML CADA UNAL",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "cum": "19991190-3",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_envase": "1",
+          "descripcion": "CAJA PORSIN DATO50 AMPOLLAS TRANSPARENTES VIDRIO TIPO I POR 4 ML CADA UNA",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "cum": "19991190-4",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidad_envase": "1",
+          "descripcion": "CAJA X 100 AMPOLLAS TRANSPARENTES X 4 ML ENTIDADES",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "cum": "19991190-6",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_envase": "1",
+          "descripcion": "CAJA PORSIN DATO100 AMPOLLAS TRANSPARENTES VIDRIO TIPO I POR 4 ML CADA UNA.",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        }
+      ]
+    },
+    {
+      "expediente": "19994586",
+      "producto": "CLINBAC INYECTABLE 600 MG.",
+      "titular": "LABQUIFAR LTDA.",
+      "registro": "INVIMA 2019M-0009248-R1",
+      "estado_registro_cum": "Vigente",
+      "fecha_expedicion_literal": "02/17/2009",
+      "clasificacion": "objetivo_IV",
+      "atc": [
+        "J01FF01"
+      ],
+      "forma": "SOLUCION INYECTABLE",
+      "ingredientes_literales": [
+        [
+          "CLINDAMICINA FOSFATO. EQUIVALENTE A CLINDAMICINA",
+          "600",
+          "mg.",
+          "AMPOLLA DE 4 ML."
+        ]
+      ],
+      "registro_noviembre": [
+        "146422",
+        143,
+        2989
+      ],
+      "nominal_base_mg": 600,
+      "nominal_volumen_ml": 4,
+      "nominal_mg_ml": 150,
+      "inserto_final_local_verificado": false,
+      "activacion": false,
+      "cum": [
+        {
+          "cum": "19994586-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_envase": "2",
+          "descripcion": "CAJA POR 2 AMPOLLAS DE VIDRIO TRANSPARENTE TIPO I POR 4 ML.",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "cum": "19994586-2",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_envase": "6",
+          "descripcion": "CAJA POR 6 AMPOLLAS DE VIDRIO TRANSPARENTE TIPO I POR 4 ML.",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "cum": "19994586-3",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_envase": "50",
+          "descripcion": "CAJA POR 50 AMPOLLAS DE VIDRIO TRANSPARENTE TIPO I POR 4 ML.",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "cum": "19994586-4",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_envase": "100",
+          "descripcion": "CAJA POR 100 AMPOLLAS DE VIDRIO TRANSPARENTE TIPO I POR 4 ML.",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        }
+      ]
+    },
+    {
+      "expediente": "20114030",
+      "producto": "CLINDAMICINA 600 MG / 4 ML SOLUCIÓN INYECTABLE",
+      "titular": "BIO ESTERIL S.A.S",
+      "registro": "INVIMA 2023M-0018071-R1",
+      "estado_registro_cum": "Vigente",
+      "fecha_expedicion_literal": "03/21/2018",
+      "clasificacion": "objetivo_IV",
+      "atc": [
+        "J01FF01"
+      ],
+      "forma": "SOLUCION INYECTABLE",
+      "ingredientes_literales": [
+        [
+          "CLINDAMICINA FOSFATO. EQUIVALENTE A CLINDAMICINA BASE",
+          "150",
+          "mg",
+          "CADA ML CONTIENE"
+        ]
+      ],
+      "registro_noviembre": [
+        "146422",
+        282,
+        5912
+      ],
+      "nominal_base_mg": 600,
+      "nominal_volumen_ml": 4,
+      "nominal_mg_ml": 150,
+      "inserto_final_local_verificado": false,
+      "activacion": false,
+      "cum": [
+        {
+          "cum": "20114030-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_envase": "10",
+          "descripcion": "1C1001321000100. CAJA PLEGADIZA POR 10 AMPOLLAS EN POLIETILENO DE BAJA DENSIDAD (PEBD).",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "cum": "20114030-2",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_envase": "100",
+          "descripcion": "1C1001321000101. CAJA PLEGADIZA POR 100 AMPOLLAS EN POLIETILENO DE BAJA DENSIDAD (PEBD).",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        }
+      ]
+    },
+    {
+      "expediente": "20272466",
+      "producto": "INDAMID® 300 MG / 2 ML SOLUCION INYECTABLE",
+      "titular": "LABORATORIOS PISA S.A DE C.V.",
+      "registro": "INVIMA 2026M-0022889",
+      "estado_registro_cum": "Vigente",
+      "fecha_expedicion_literal": "08/25/2026",
+      "clasificacion": "objetivo_IV",
+      "atc": [
+        "G01AA10"
+      ],
+      "forma": "SOLUCION INYECTABLE",
+      "ingredientes_literales": [
+        [
+          "FOSFATO DE CLINDAMICINA 356.458 EQUIVALENTE A CLINDAMICINA",
+          "300",
+          "mg",
+          "AMPOLLA POR 2 ML"
+        ]
+      ],
+      "registro_noviembre": [
+        "146422",
+        440,
+        9232
+      ],
+      "nominal_base_mg": 300,
+      "nominal_volumen_ml": 2,
+      "nominal_mg_ml": 150,
+      "inserto_final_local_verificado": false,
+      "activacion": false,
+      "cum": [
+        {
+          "cum": "20272466-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_envase": "1",
+          "descripcion": "CAJA PLEGADIZA CON 1 AMPOLLA DE VIDRIO TIPO I TRANSPARENTE INCOLORA X 2ML.",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        }
+      ]
+    },
+    {
+      "expediente": "20273277",
+      "producto": "CLINDAMICINA 600 MG/4ML SOLUCIÓN INYECTABLE",
+      "titular": "LABORATORIOS PISA S.A. DE C.V.",
+      "registro": "INVIMA 2026M-0023093",
+      "estado_registro_cum": "Vigente",
+      "fecha_expedicion_literal": "12/09/2026",
+      "clasificacion": "contraste_solo_IM",
+      "atc": [
+        "J01FF01"
+      ],
+      "forma": "SOLUCION INYECTABLE",
+      "ingredientes_literales": [
+        [
+          "FOSFATO DE CLINDAMICINA713EQUIVALENTE A CLINDAMICINA",
+          "600",
+          "mg",
+          "CADA AMPOLLETA DE SOLUCION INYECTABLE"
+        ]
+      ],
+      "registro_noviembre": null,
+      "nominal_base_mg": 600,
+      "nominal_volumen_ml": 4,
+      "nominal_mg_ml": 150,
+      "inserto_final_local_verificado": false,
+      "activacion": false,
+      "cum": [
+        {
+          "cum": "20273277-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_envase": "1",
+          "descripcion": "CAJA DE CARTÓN CON 1 AMPOLLETA DE VIDRIO TIPO I CON 600MG / 4ML",
+          "vias": [
+            "INTRAMUSCULAR"
+          ]
+        }
+      ]
+    }
+  ],
+  "excluidos_resumen": {
+    "oral": {
+      "filas": 144,
+      "expedientes": [
+        "16806",
+        "40745",
+        "19914400",
+        "19941276",
+        "19943079",
+        "19970681",
+        "19981816",
+        "20004919",
+        "20097829",
+        "20112372",
+        "20270123"
+      ],
+      "cum": 96,
+      "activos": 66,
+      "muestras": 10
+    },
+    "vaginal": {
+      "filas": 20,
+      "expedientes": [
+        "48397",
+        "226330",
+        "19914462",
+        "19932780",
+        "19939445",
+        "20097862"
+      ],
+      "cum": 16,
+      "activos": 13,
+      "muestras": 3
+    },
+    "topica": {
+      "filas": 4,
+      "expedientes": [
+        "19964131",
+        "20072867"
+      ],
+      "cum": 4,
+      "activos": 4,
+      "muestras": 1
+    },
+    "vaginal-combinacion": {
+      "filas": 848,
+      "expedientes": [
+        "19966163",
+        "19999481",
+        "20001737",
+        "20004012",
+        "20005709",
+        "20008066",
+        "20009157",
+        "20009221",
+        "20010096",
+        "20014120",
+        "20023727",
+        "20033129",
+        "20075649",
+        "20095305",
+        "20096649",
+        "20097673",
+        "20097680",
+        "20103258",
+        "20128784",
+        "20129610",
+        "20131113",
+        "20133774",
+        "20148739",
+        "20176565",
+        "20211271",
+        "20219310",
+        "20219425",
+        "20235556",
+        "20244300",
+        "20256075",
+        "20268297"
+      ],
+      "cum": 226,
+      "activos": 132,
+      "muestras": 33
+    },
+    "topica-combinacion": {
+      "filas": 100,
+      "expedientes": [
+        "19994185",
+        "19996391",
+        "20010753",
+        "20152584"
+      ],
+      "cum": 24,
+      "activos": 21,
+      "muestras": 10
+    }
+  },
+  "alerta": {
+    "numero": "377-2026",
+    "fecha": "2026-11-09",
+    "expediente": "20017924",
+    "registro": "INVIMA 2023M-0011112-R2",
+    "titular": "LABORATORIOS MEDIFARMA S.A.S.",
+    "presentacion": "600 mg/4 mL caja de 100 ampollas",
+    "lotes": [
+      "4CL604151",
+      "4CL604171",
+      "4CL605151",
+      "4CL605161"
+    ],
+    "lotes_no_conformes": [
+      "4CL604151",
+      "4CL604171"
+    ],
+    "lotes_retiro_precautorio": [
+      "4CL605151",
+      "4CL605161"
+    ],
+    "estado_noviembre": [
+      "146420",
+      25,
+      543
+    ],
+    "cum_devuelto": 0,
+    "no_usar_lotes": true,
+    "suspender_producto_completo": false,
+    "stock_ips_verificado": false,
+    "fuentes": [
+      "ALERT",
+      "QUALITY",
+      "TEMP"
+    ]
+  },
+  "historicos": [
+    {
+      "expediente": "20017924",
+      "estado": "temporal no comercial-vigente",
+      "cum_consulta": 0
+    },
+    {
+      "expediente": "43537",
+      "estado": "temporal no comercial-vigente",
+      "cum_consulta": 0
+    },
+    {
+      "expediente": "20094783",
+      "estado": "temporal no comercial-vigente",
+      "cum_consulta": 0
+    },
+    {
+      "expediente": "43538",
+      "estado": "vencido",
+      "cum_consulta": 0
+    },
+    {
+      "expediente": "20023211",
+      "estado": "vencido",
+      "cum_consulta": 0
+    }
+  ],
+  "comparadores": {
+    "nominal_mg_ml": 150,
+    "amp_600_ml": 4,
+    "amp_300_ml": 2,
+    "uso_iv_bolo": false,
+    "pf_max_mg_ml": 18,
+    "pf_max_mg_min": 30,
+    "pf_tabla": [
+      [
+        300,
+        50,
+        10
+      ],
+      [
+        600,
+        50,
+        20
+      ],
+      [
+        900,
+        50,
+        30
+      ],
+      [
+        900,
+        100,
+        30
+      ],
+      [
+        1200,
+        100,
+        40
+      ]
+    ],
+    "pf_max_1h_mg": 1200,
+    "accord_max_mg_ml": 12,
+    "accord_tabla": [
+      [
+        300,
+        50,
+        10
+      ],
+      [
+        600,
+        100,
+        20
+      ],
+      [
+        900,
+        100,
+        30
+      ],
+      [
+        1200,
+        100,
+        45
+      ]
+    ],
+    "kalceks_max_im_mg": 600,
+    "ut_dosis_mg": 900,
+    "ut_intervalo_h": 8,
+    "ut_dosis_totales": 3,
+    "idsa_clinda_mg": [
+      600,
+      900
+    ],
+    "idsa_clinda_intervalo_h": 8,
+    "idsa_peni_ui": [
+      2000000,
+      4000000
+    ],
+    "idsa_peni_intervalos_h": [
+      4,
+      6
+    ],
+    "idsa_ped_mg_kg_dosis": [
+      10,
+      13
+    ],
+    "pf_ped_mg_kg_dia": [
+      20,
+      40
+    ],
+    "pf_ped_divisiones": [
+      3,
+      4
+    ],
+    "pf_alcohol_bencilico_mg_ml": 9.45,
+    "protocolo_local_dilucion_confirmado": false,
+    "stock_ips_confirmado": false,
+    "monitorizar_riesgo_renal": true,
+    "sustitucion_linezolid_automatica": false,
+    "neonatal_activado": false
+  },
+  "fuentes": {
+    "CUM": {
+      "titulo": "INVIMA CUM datos abiertos consulta 01/01/2027",
+      "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+      "alcance": "ATC J01FF01 + texto + hidratación y control IV; estado nominal no stock."
+    },
+    "VIG": {
+      "titulo": "INVIMA registros vigentes noviembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146422",
+      "alcance": "Ocho coincidencias IV; 20273277 posterior según fecha literal CUM, no localizado en corte."
+    },
+    "TEMP": {
+      "titulo": "INVIMA temporal no comercial noviembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146420",
+      "alcance": "Medifarma 20017924 página 25 #543, Chalver 43537 p3 #59, MK 20094783 p42 #900."
+    },
+    "VENC": {
+      "titulo": "INVIMA registros vencidos noviembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146421",
+      "alcance": "INDAMID 20023211 histórico vencido, EUROCLIN 43538 vencido, no confundir con nuevas presentaciones."
+    },
+    "NORM": {
+      "titulo": "INVIMA normas farmacológicas diciembre 2026 contenido septiembre",
+      "url": "https://www.invima.gov.co/biblioteca/download/145976",
+      "alcance": "600 mg/4mL, bolsa 600mg/100mL, 12mg/mL; apartado 300mg/2mL. Norma sin CUM no acredita oferta."
+    },
+    "SUM": {
+      "titulo": "INVIMA abastecimiento noviembre 2026 pp14 y77",
+      "url": "https://www.invima.gov.co/biblioteca/download/146334",
+      "alcance": "300 mg oral en monitorización 30/11; 600mg/4mL no desabastecido último estado 29/05/2026; no stock hoy."
+    },
+    "ALERT": {
+      "titulo": "INVIMA alerta 377-2026 09/11/2026",
+      "url": "https://www.invima.gov.co/alertas-sanitarias/13079/pdf",
+      "alcance": "Cuatro lotes Medifarma 600mg/4mL 2023M-0011112-R2, retiro por partículas; no retiro universal."
+    },
+    "QUALITY": {
+      "titulo": "INVIMA ficha verificación Medifarma",
+      "url": "https://mesagil.invima.gov.co/productos-vigilados/medicamentos-y-productos-biologicos/medicamentos-de-sintesis-quimica-y-biologicos/licenciamiento-auditorias-y-certificaciones/certificaciones-bpx/GTM-16/invima-2023m-0011112-r2-clindamicina-600mg4ml",
+      "alcance": "Cristalización de dos lotes; alerta enumera cuatro, prevalece alcance completo."
+    },
+    "REN": {
+      "titulo": "INVIMA informe de seguridad llamado a revisión de oficio clindamicina, 2023 pp1–7",
+      "url": "https://www.invima.gov.co/biblioteca/download/146440",
+      "alcance": "Riesgo renal poco frecuente; seguimiento renal sistémico en riesgo o curso prolongado. Solicitud, no certifica texto final por producto."
+    },
+    "ACT01": {
+      "titulo": "INVIMA Acta 01/2023 SEM §3.1.9.3 pp101–109 y siguientes",
+      "url": "https://observatorios.invima.gov.co/invima_website/static/attachments/medicamentos_sala_especializada_medicamentos_sintesis/ACTA_20No._2001_20DE_202023_20SEM.pdf",
+      "alcance": "19970681 cápsula oral 300 mg base (384,62 mg sal), modificación específica, no parenteral."
+    },
+    "ACT10": {
+      "titulo": "INVIMA Acta 10/2025 tercera parte pp92–93",
+      "url": "https://www.invima.gov.co/biblioteca/download/122929",
+      "alcance": "Inventario histórico de clindamicina, no sustituye noviembre ni CUM actuales."
+    },
+    "BLAS": {
+      "titulo": "Blaskov página producto 2017M-0006016-R1",
+      "url": "https://blaskov.com/medicamentos/producto-generico/clindamicina/",
+      "alcance": "600mg/4mL IM/IV, contraindicaciones y almacenamiento; no texto final de dilución."
+    },
+    "PF": {
+      "titulo": "Pfizer Cleocin phosphate revisión 2026, Estados Unidos",
+      "url": "https://labeling.pfizer.com/ShowLabeling.aspx?id=12720",
+      "alcance": "150 mg/mL, dilución ≤18 mg/mL, ≤30 mg/min, no bolo, compatibilidad y precauciones de producto extranjero."
+    },
+    "KAL": {
+      "titulo": "AEMPS Kalceks 150mg/mL ficha §§4.2,6.6",
+      "url": "https://cima.aemps.es/cima/dochtml/ft/89847/FT_89847.html",
+      "alcance": "Máx dosis única 1200mg IV /600 mg IM, infusión y diluyente; producto extranjero."
+    },
+    "KABI": {
+      "titulo": "AEMPS Kabi 150mg/mL ficha §§4.2,6.6",
+      "url": "https://cima.aemps.es/cima/dochtml/ft/70527/FichaTecnica_70527.html",
+      "alcance": "18 mg/mL y 30 mg/min, excipiente alcohol bencílico, producto extranjero."
+    },
+    "ACC": {
+      "titulo": "AEMPS Accord 150mg/mL ficha §§4.2,6.6",
+      "url": "https://cima.aemps.es/cima/dochtml/ft/64426/FichaTecnica_64426.html",
+      "alcance": "Máximo 12 mg/mL, 900mg/100mL/30 min; discrepancia con Pfizer y Kabi."
+    },
+    "AAOS": {
+      "titulo": "AAOS 2022 trauma extremidades guía corregida",
+      "url": "https://www.aaos.org/globalassets/quality-and-practice-resources/surgical-site-infections/ssitraumacpg-corrected.pdf",
+      "alcance": "Cefazolina/clindamicina, excepción III y posiblemente II Gram negativos."
+    },
+    "SIS": {
+      "titulo": "SIS 2022 fractura abierta PMID36350736",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36350736/",
+      "alcance": "Contra ampliación rutinaria, III ≤24h después lesión sin infección."
+    },
+    "AAST": {
+      "titulo": "AAST 2024 profilaxis trauma",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11149135/",
+      "alcance": "I–II Grampositivos; III Grampositivos y negativos, 24h."
+    },
+    "UT": {
+      "titulo": "UTHealth ortopedia fractura abierta",
+      "url": "https://med.uth.edu/ortho/orthopedic-trauma-guideline-repository/orthopedic-trauma-open-fracture-antibiotic-guidelines/",
+      "alcance": "900mg IV cada8h, tres dosis si alternativa por alergia; no vía IM."
+    },
+    "UT26": {
+      "titulo": "UTHealth MH Katy julio 2026",
+      "url": "https://med.uth.edu/surgery/prophylactic-antibiotic-therapy/",
+      "alcance": "Tipo I/II clindamicina 900mg IV q8h x24 para alergia; no convertir tipo III en monoterapia."
+    },
+    "IDSA": {
+      "titulo": "IDSA 2014 piel y tejidos blandos, tablas 2 y4 y VIII–X",
+      "url": "https://www.idsociety.org/practice-guideline/skin-and-soft-tissue-infections/",
+      "alcance": "Fascitis necrosante cirugía urgente, antibiótico empírico amplio, penicilina+clinda si GAS documentado o clostridios."
+    },
+    "CDC": {
+      "titulo": "CDC 2025 choque tóxico estreptocócico",
+      "url": "https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/streptococcal-toxic-shock-syndrome.html",
+      "alcance": "Penicilina y clindamicina, reanimación/control foco, reevaluar24–48h."
+    },
+    "CDCN": {
+      "titulo": "CDC 2025 fascitis necrosante tipo II",
+      "url": "https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/necrotizing-fasciitis.html",
+      "alcance": "No retraso cirugía, cobertura amplia, penicilina+clindamicina tras confirmación GAS."
+    },
+    "BAB": {
+      "titulo": "Babiker et al 2021 PMID33333013",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33333013/",
+      "alcance": "Cohorte retrospectiva, asociación beneficio en GAS, no extrapolar otros estreptococos."
+    },
+    "LINE": {
+      "titulo": "Babiker et al 2025 PMID39396526",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39396526/",
+      "alcance": "1095 adultos, emulación retrospectiva; linezolid apareció no inferior, no RCT ni sustitución automática."
+    },
+    "RES": {
+      "titulo": "CDC vigilancia resistencia GAS EE.UU. 2018–2019 PMID35684991",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35684991/",
+      "alcance": "9630 aislamientos, no susceptibilidad clindamicina 17% a24%, no tasa Colombia."
+    }
+  },
+  "referencias": {
+    "R1": {
+      "path": "docs/revision-clinica/miembros-superiores-candidato-matriz-v1.json",
+      "sha": "76386f361055e714a9590e69d65945459ec37e98"
+    },
+    "R2": {
+      "path": "docs/revision-clinica/miembros-inferiores-candidato-matriz-v1.json",
+      "sha": "aad847375841d55e885479a6b0310baae8160185"
+    },
+    "R3": {
+      "path": "docs/revision-clinica/politrauma-candidato-matriz-v1.json",
+      "sha": "cad0cbb99095e9de3045587d2ba938a07fa108fa"
+    },
+    "R4": {
+      "path": "docs/revision-clinica/vademecum-cefazolina-parenteral-colombia.json",
+      "sha": "d460cc6d09ae6326c918afc490bfb12e84f8bfe1"
+    },
+    "R5": {
+      "path": "docs/revision-clinica/sepsis-y-choque-septico-candidato-integrado-v2.md",
+      "sha": "b55a6b7f74abf8e6e866ca9f039c93f66fd168de"
+    },
+    "R6": {
+      "path": "docs/revision-clinica/registros-vademecum-noviembre-2026-manifiesto.json",
+      "sha": "48603ac05a329124d530b9b4a92878ab2a8c7e7c"
+    }
+  },
+  "hallazgos": [
+    {
+      "id": "CL01",
+      "titulo": "Retiro sanitario prioritario",
+      "barrera": "Alerta 377-2026 del 09/11/2026: Medifarma 600mg/4mL 2023M-0011112-R2, caja x100, lotes 4CL604151 y 4CL604171 no conformes en apariencia/conteo partículas; 4CL605151 y 4CL605161 incluidos preventivamente. No dispensar ni administrar esos cuatro lotes, aunque registro diga vigente; aislar y seguir farmacovigilancia según alerta. No se verificó stock ni se contactó IPS. No convertir en retiro de todas marcas.",
+      "fuentes": [
+        "ALERT",
+        "QUALITY",
+        "TEMP"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "CL02",
+      "titulo": "Medifarma y vigencia",
+      "barrera": "Expediente 20017924 aparece temporal no comercial-vigente, p25 #543, sin CUM en consulta amplia ni directa por registro o expediente. No inferir CUM inexistente, no reactivar por registro vigente, no borrar alerta si inventario CUM omitido.",
+      "fuentes": [
+        "CUM",
+        "TEMP",
+        "ALERT"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "CL03",
+      "titulo": "Inventario objetivo",
+      "barrera": "891 filas de búsqueda, 1238 después de hidratar 63 expedientes. Objetivo IV 120 filas/8 expedientes/56 CUM, 36 activos nominales, 20 inactivos, cero muestras. Contraste IM 2 filas/1 expediente/1 CUM activo. Diferenciar roles y vías, no contar doble.",
+      "fuentes": [
+        "CUM",
+        "VIG"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "CL04",
+      "titulo": "Vía y ATC",
+      "barrera": "INDAMID 20272466 /2026M-0022889 300mg/2mL IV e IM, ATC CUM G01AA10 erróneo para uso sistémico frente J01FF01; presente en listado vigente p440 #9232. Control IV por ATC J01FF01 58 filas y 55 CUM, omite este CUM; no ignorar identidad ni inferir cambio regulatorio.",
+      "fuentes": [
+        "CUM",
+        "VIG",
+        "NORM"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "CL05",
+      "titulo": "IM sin IV confirmada",
+      "barrera": "20273277 /2026M-0023093 600mg/4mL PiSA: CUM sólo IM, fecha expedición literal 12/09/2026 (formato mes/día, diciembre posterior al corte). Fecha activo anterior: inconsistencia documental. No localizado en siete listados noviembre, no declarar registro inválido; no uso IV ni equivalencia con INDAMID.",
+      "fuentes": [
+        "CUM",
+        "VIG"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "CL06",
+      "titulo": "Presentaciones de norma",
+      "barrera": "Norma J01FF01 600mg/4mL, 600mg/100mL, 12mg/mL; otro apartado 300mg/2mL. CUM objetivo ampollas 150mg/mL base, ninguna bolsa lista encontrada. 20114030 literal 150mg por mL, producto nominal 600mg/4mL: no interpretar 150mg ampolla. Sal fosfato y masa base no intercambiables.",
+      "fuentes": [
+        "NORM",
+        "CUM"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "CL07",
+      "titulo": "No parenterales",
+      "barrera": "54 expedientes/366 CUM en contraste de vía (11 orales 96 CUM; 6 vaginales monocomponente 16; 2 tópicos 4; 31 vaginales combinados 226; 4 tópicos combinados 24), no incluidos en acumulado parenteral ni candidatos IV. Oral 19970681 literal 384,62mg de clorhidrato equivalente 300mg base, ATC G01AA10, Acta01 específica. No usar crema, cápsula o óvulo IV.",
+      "fuentes": [
+        "CUM",
+        "ACT01"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "CL08",
+      "titulo": "Históricos",
+      "barrera": "Chalver 43537, MK 20094783 temporal no comercial-vigente, sin CUM directo; Medifarma igual. EUROCLIN 43538 e INDAMID antiguo 20023211 vencidos. Acta 10/2025 histórica, no certifica oferta actual de otros productos. Sin conclusión de stock por marca.",
+      "fuentes": [
+        "ACT10",
+        "TEMP",
+        "VENC",
+        "CUM"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "CL09",
+      "titulo": "Abastecimiento",
+      "barrera": "Listado noviembre p77 todavía dato 29/05 de 600mg/4mL no desabastecido; oral 300mg en monitorización al 30/11, p14. Ello no prueba disponibilidad al 01/01/2027 ni elimina retiro.",
+      "fuentes": [
+        "SUM",
+        "ALERT"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "CL10",
+      "titulo": "Concentración y volumen",
+      "barrera": "600mg/4mL y 300mg/2mL son 150mg/mL. Dosis 900mg=6mL de concentrado; 600mg=4mL; 300mg=2mL. Son volúmenes de extracción aritmética, no infusión ni autorización para combinar presentaciones; no IV directa ni bolo.",
+      "fuentes": [
+        "PF",
+        "KAL",
+        "ACC",
+        "CUM"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "CL11",
+      "titulo": "Dilución comparativa",
+      "barrera": "Pfizer 2026 ≤18mg/mL y ≤30mg/min: 300mg/50mL/10min; 600mg/50mL/20min; 900mg/50–100mL/30min; 1200mg/100mL/40min. AEMPS Accord máximo12mg/mL, 600/900/1200mg en100mL durante20/30/45min. Para 900mg 50mL finales=18mg/mL, 100mL=9mg/mL, ambos 30min=30mg/min; no adoptar límite 18 para todo producto. Verificar volumen final y diluyente de producto local.",
+      "fuentes": [
+        "PF",
+        "KAL",
+        "KABI",
+        "ACC"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "CL12",
+      "titulo": "Límites y compatibilidad",
+      "barrera": "Pfizer no más de1200mg en una infusión de1h; Kalceks IM máximo600mg por dosis. Compatibilidad de fabricante no universal: Pfizer incompatibilidad física con ampicilina, fenitoína, aminofilina, barbitúricos, gluconato calcio y sulfato magnesio. Usar línea separada/lavado según protocolo, no mezclar sin comprobación. Inspección partículas, lote, no intentar disolver cristales de lote retirado.",
+      "fuentes": [
+        "PF",
+        "KAL",
+        "ALERT"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "CL13",
+      "titulo": "Fractura I–II",
+      "barrera": "Alternativa institucional UTHealth si cefazolina no apropiada por alergia: 900mg IV cada8h por tres dosis totales, 2700mg total a horas 0,8,16; MH Katy 2026 q8 por24h. Inicio temprano tras amenazas vitales, no retrasar por imagen o transporte. No administrar 900mg IM ni IV sin dilución.",
+      "fuentes": [
+        "UT",
+        "UT26",
+        "AAOS",
+        "R1",
+        "R2",
+        "R4"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "CL14",
+      "titulo": "Fractura III",
+      "barrera": "AAOS/AAST recomiendan ampliación Gramnegativos en III (AAOS posible II); SIS 2022 desaconseja ampliación rutinaria III sin infección y ≤24h desde lesión. Clindamicina sola no presume cobertura Gramnegativa, especial agua/granja/mordedura/lesión abdominal requiere protocolo propio. No juntar esquemas.",
+      "fuentes": [
+        "AAOS",
+        "AAST",
+        "SIS",
+        "UT26",
+        "R4"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "CL15",
+      "titulo": "Infección necrosante",
+      "barrera": "Dolor desproporcionado, deterioro sistémico, bullas/necrosis/crepitación requieren valoración quirúrgica y remisión urgente, no esperar laboratorio ni imagen. Empírico amplio según gravedad/patógenos y foco; clindamicina no reemplaza cobertura de MRSA/Gramnegativos ni control de foco.",
+      "fuentes": [
+        "IDSA",
+        "CDCN",
+        "R3",
+        "R5"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "CL16",
+      "titulo": "GAS confirmado y clostridios",
+      "barrera": "IDSA tabla 4 penicilina G 2–4 millones UI IV cada4–6h MÁS clindamicina 600–900mg IV cada8h; clostridial mionecrosis igual combinación tras identificación. CDC STSS 2025 penicilina+clinda, soporte vital/control de foco, reevaluación 24–48h; IDSA duración hasta no requerir desbridamiento adicional, mejoría y 48–72h sin fiebre. No usar clinda sola o copiar duración de profilaxis.",
+      "fuentes": [
+        "IDSA",
+        "CDC",
+        "CDCN"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "CL17",
+      "titulo": "Evidencia alternativa",
+      "barrera": "Cohorte Babiker2021 beneficio asociado en GAS, no extrapolar iNABS. Emulación retrospectiva 1095 adultos con GAS y betalactámico (829 clinda,266 linezolid), mortalidad cruda7,0 vs9,8%, aRR linezolid0,92 IC0,42–1,43 y diferencia ajustada -0,005 IC -0,05 a0,04, margen no inferioridad0,05. No ensayo aleatorizado, no equivalencia ni sustitución automática; susceptibilidad/local, discutir alternativa si resistencia/contraindicación.",
+      "fuentes": [
+        "BAB",
+        "LINE"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "CL18",
+      "titulo": "Resistencia",
+      "barrera": "EE.UU. vigilancia 9630 aislamientos GAS no susceptibilidad clinda17% a24% entre periodos 2015–17 y2018–19; no prevalencia Colombia. Solicitar cultivo y antibiograma si posible, no demorar antibiótico en sepsis; confirmar resistencia inducible cuando estafilococo eritromicina resistente y clinda susceptible.",
+      "fuentes": [
+        "RES",
+        "IDSA",
+        "CDC"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "CL19",
+      "titulo": "Renal",
+      "barrera": "Informe oficial 2023 llamado a revisión de oficio de soluciones inyectables y cápsulas por lesión renal aguda; no equivale a texto aprobado por cada titular. Pfizer 2026 no ajuste rutinario por renal pero advierte nefrotoxicidad, controlar función renal si renal previa/nefrotóxicos o curso prolongado, evaluar otras causas y suspender si lesión aguda sin otra etiología. No afirmar inocuidad renal ni prescribir ajuste automático.",
+      "fuentes": [
+        "REN",
+        "PF"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "CL20",
+      "titulo": "Hígado, interacciones y control",
+      "barrera": "Precaución en disfunción hepática, controlar enzimas con alteración grave; hemograma y renal/hepático periódico si prolongado. Potencia bloqueantes neuromusculares y CYP3A4/5 (rifampicina reduce exposición); Acta01 oral 19970681 describe INR/sangrado con antagonista vitamina K, no olvidar vigilancia. No extrapolar autorizaciones orales a IV.",
+      "fuentes": [
+        "PF",
+        "ACT01",
+        "BLAS"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "CL21",
+      "titulo": "Diarrea y alergias",
+      "barrera": "Clindamicina/lincomicina o componentes: contraindicación hipersensibilidad; Blaskov también estado diarreico. Colitis por C. difficile puede ser grave incluso semanas después; diarrea, dolor, fiebre o sangre exige valorar y suspender/ajustar según etiología, no antiperistálticos automáticos. Reacción cutánea grave o anafilaxia: suspender y atender urgencia. No meningitis.",
+      "fuentes": [
+        "REN",
+        "ACT01",
+        "PF",
+        "BLAS"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "CL22",
+      "titulo": "Embarazo, lactancia y niños",
+      "barrera": "Informe REN recuerda concepto histórico 1999 contraindica embarazo y recién nacidos; no aplicar a todas formulaciones sin inserto vigente. Pfizer extranjero uso embarazo si necesario, considerar lactancia con vigilancia diarrea/candidiasis del lactante; contiene alcohol bencílico 9,45mg/mL, riesgo neonatal. Kalceks ≥1 mes vs Pfizer dosis específicas neonatal, discrepancia por edad/excipiente: no activar neonatal ni embarazo sin revisión local.",
+      "fuentes": [
+        "REN",
+        "PF",
+        "KAL",
+        "KABI"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "CL23",
+      "titulo": "Pediatría y dosis general",
+      "barrera": "Pfizer extranjero >1m y hasta16a 20–40mg/kg/día repartidos3–4; IDSA tabla4 10–13mg/kg/dosis cada8h en GAS necrosante y mayor que neonatal. No confundir dosis por día vs dosis por administración ni trasladar a neonatos. Adulto 600–2700mg/d según infección; 900mg cada8h=2700mg/d. Límites y duración específicas, no monoterapia universal ni extrapolar forma oral.",
+      "fuentes": [
+        "PF",
+        "IDSA",
+        "KAL"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "CL24",
+      "titulo": "Cierre pendiente",
+      "barrera": "8 expedientes IV y 1 IM revisados; alertas y guardas, dosis y preparación comparativas documentadas. Falta inserto final por titular, compatibilidad/estabilidad específica, alcances de embarazo y edad, protocolo de alergia, resistencia y abastecimiento IPS. Ninguna pauta activada ni aprobada.",
+      "fuentes": [
+        "CUM",
+        "ALERT",
+        "REN",
+        "R1",
+        "R2",
+        "R3",
+        "R5"
+      ],
+      "estado": "pendiente de validación"
+    }
+  ],
+  "barreras": {
+    "CL01": false,
+    "CL02": false,
+    "CL03": false,
+    "CL04": false,
+    "CL05": false,
+    "CL06": false,
+    "CL07": false,
+    "CL08": false,
+    "CL09": false,
+    "CL10": false,
+    "CL11": false,
+    "CL12": false,
+    "CL13": false,
+    "CL14": false,
+    "CL15": false,
+    "CL16": false,
+    "CL17": false,
+    "CL18": false,
+    "CL19": false,
+    "CL20": false,
+    "CL21": false,
+    "CL22": false,
+    "CL23": false,
+    "CL24": false
+  }
+}
