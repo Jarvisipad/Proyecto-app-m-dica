@@ -1,0 +1,1456 @@
+{
+  "version": 1,
+  "ruta": [
+    "Urgencias",
+    "Trauma",
+    "Abdomen"
+  ],
+  "fecha_revision": "2027-01-01",
+  "base_html": "20f0fa216eacd877463931d62d762bc5723aef22",
+  "solo_documental": true,
+  "aprobado": false,
+  "motor_modificado": false,
+  "dosis_activadas": false,
+  "entrada": "C01",
+  "nodos": [
+    {
+      "id": "C01",
+      "titulo": "Ámbito",
+      "texto": "Adulto ≥18 años con sospecha de trauma abdominal cerrado o penetrante. Registrar hora, estabilidad, antecedentes, anticoagulantes y capacidades. Embarazo/pediatría y dolor abdominal no traumático requieren adaptación o ruta propia; atender amenazas vitales.",
+      "fuentes": [
+        "CO",
+        "NICE",
+        "BOWEL",
+        "R4"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "adulto con trauma",
+          "destino": "C02"
+        },
+        {
+          "condicion": "fuera de alcance",
+          "destino": "C34"
+        }
+      ]
+    },
+    {
+      "id": "C02",
+      "titulo": "Valoración primaria",
+      "texto": "Control de hemorragia externa crítica, vía aérea protegida, ventilación, circulación, Glasgow y exposición con prevención de hipotermia. Valorar tórax, pelvis, abdomen y retroperitoneo; repetir signos vitales y perfusión.",
+      "fuentes": [
+        "CO",
+        "NICE",
+        "EU",
+        "R1",
+        "R3"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "sin pulso o amenaza vital respiratoria",
+          "destino": "C03"
+        },
+        {
+          "condicion": "inestable o respuesta transitoria",
+          "destino": "C04"
+        },
+        {
+          "condicion": "peritonitis o signos quirúrgicos",
+          "destino": "C07"
+        },
+        {
+          "condicion": "lesión abierta o penetrante",
+          "destino": "C08"
+        },
+        {
+          "condicion": "estable cerrado",
+          "destino": "C09"
+        }
+      ]
+    },
+    {
+      "id": "C03",
+      "titulo": "Amenazas extraabdominales",
+      "texto": "Activar reanimación y rutas de paro/trauma torácico según situación, tratar hipoxia y causas obstructivas o hemorrágicas simultáneamente. Guardar protección cervical y remitir con soporte; no usar ruta abdominal como sustituto de reanimación.",
+      "fuentes": [
+        "NICE",
+        "EU",
+        "R1",
+        "R3"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "circulación recuperada o ventilación asegurada",
+          "destino": "C04"
+        },
+        {
+          "condicion": "reanimación en curso o soporte no disponible",
+          "destino": "C30"
+        }
+      ]
+    },
+    {
+      "id": "C04",
+      "titulo": "Inestabilidad / respuesta transitoria",
+      "texto": "Evaluar presión, tendencia, pulso, relleno, conciencia, diuresis, lactato y respuesta. No declarar estable por una presión normal tras intervención temporal. Activar hemorragia mayor, acceso IV/IO, calentamiento, sangre y referencia quirúrgica en paralelo.",
+      "fuentes": [
+        "NICE",
+        "EU",
+        "LIVER",
+        "SPLEEN"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "eFAST disponible sin retraso",
+          "destino": "C05"
+        },
+        {
+          "condicion": "no disponible o amenaza quirúrgica evidente",
+          "destino": "C07"
+        },
+        {
+          "condicion": "choque sin fuente definida",
+          "destino": "C06"
+        }
+      ]
+    },
+    {
+      "id": "C05",
+      "titulo": "eFAST en inestable",
+      "texto": "Buscar líquido libre abdominal, pericardio y pleura según operador. Si positivo con choque, alta sospecha de hemorragia y control urgente. Si negativo/indeterminado no excluye lesión visceral ni retroperitoneal. No llevar a TC si compromete reanimación o control de foco.",
+      "fuentes": [
+        "ACR",
+        "NICE",
+        "BOWEL"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "positivo abdominal",
+          "destino": "C07"
+        },
+        {
+          "condicion": "negativo/indeterminado",
+          "destino": "C06"
+        },
+        {
+          "condicion": "lesión torácica dominante",
+          "destino": "C03"
+        }
+      ]
+    },
+    {
+      "id": "C06",
+      "titulo": "Choque sin origen confirmado",
+      "texto": "Revisar tórax/pelvis, pérdidas externas, abdomen y otras causas. Repetir evaluación y eFAST si aporta sin retrasar. No esperar caída de hemoglobina ni repetir imagen hasta que aparezca líquido. Priorizar control definitivo y traslado.",
+      "fuentes": [
+        "NICE",
+        "EU",
+        "ACR",
+        "R1"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "sospecha abdominal o persiste inestabilidad",
+          "destino": "C07"
+        },
+        {
+          "condicion": "otra causa predominante atendida",
+          "destino": "C30"
+        }
+      ]
+    },
+    {
+      "id": "C07",
+      "titulo": "Indicación quirúrgica urgente",
+      "texto": "Peritonitis, deterioro, sangrado intraabdominal con choque, lesión intestinal claramente perforada u otros hallazgos que requieren cirugía. Ayuno, soporte, analgesia segura, antibiótico según indicación; coordinar cirugía inmediata. No esperar TC ni observación de horas si signos quirúrgicos.",
+      "fuentes": [
+        "BOWEL",
+        "PEN",
+        "LIVER",
+        "EU",
+        "ABX"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "reanimación y control de foco",
+          "destino": "C28"
+        }
+      ]
+    },
+    {
+      "id": "C08",
+      "titulo": "Trauma abierto / penetrante",
+      "texto": "No explorar a ciegas ni retirar objeto enclavado. Proteger vísceras exteriorizadas con material estéril húmedo no compresivo sin reintroducirlas; no retrasar traslado. Valorar herida, contaminación, tétanos y lesiones internas, aun si apariencia externa mínima.",
+      "fuentes": [
+        "CO",
+        "PEN",
+        "BOWEL",
+        "TET",
+        "PAI"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "evisceración, peritonitis, sangrado o inestabilidad",
+          "destino": "C07"
+        },
+        {
+          "condicion": "estable sin signos quirúrgicos",
+          "destino": "C12"
+        },
+        {
+          "condicion": "revisión de vacuna sin demorar remisión",
+          "destino": "C31"
+        }
+      ]
+    },
+    {
+      "id": "C09",
+      "titulo": "Historia y examen en estable",
+      "texto": "Explorar abdomen, flancos, espalda, pelvis y tórax inferior; dolor, defensa, distensión, equimosis de cinturón, hematuria y evolución. Documentar examen fiable o interferido por TCE, intoxicación, sedación, dolor distractor.",
+      "fuentes": [
+        "BOWEL",
+        "ACR",
+        "RENAL"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "examen no fiable o riesgo relevante",
+          "destino": "C10"
+        },
+        {
+          "condicion": "dolor/lesión sospechada",
+          "destino": "C10"
+        },
+        {
+          "condicion": "riesgo mínimo y examen fiable",
+          "destino": "C26"
+        },
+        {
+          "condicion": "deterioro o peritonitis",
+          "destino": "C07"
+        },
+        {
+          "condicion": "sospecha renal incluso sin hematuria",
+          "destino": "C32"
+        }
+      ]
+    },
+    {
+      "id": "C10",
+      "titulo": "Pruebas y evaluación seriada",
+      "texto": "Hemograma inicial y seriado según riesgo, función renal, electrolitos, lactato/base déficit, coagulación, grupo y reserva si hemorragia posible; orina y lipasa si indicación. Hb inicial normal no descarta sangrado. eFAST complementa, no descarta intestino, retroperitoneo o lesión sólida.",
+      "fuentes": [
+        "NICE",
+        "EU",
+        "BOWEL",
+        "RENAL",
+        "PAN"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "estable y TC indicada disponible",
+          "destino": "C11"
+        },
+        {
+          "condicion": "imagen indicada no disponible o examen no fiable sin recurso",
+          "destino": "C30"
+        },
+        {
+          "condicion": "deterioro",
+          "destino": "C04"
+        }
+      ]
+    },
+    {
+      "id": "C11",
+      "titulo": "TC contrastada estable",
+      "texto": "TC abdominopélvica con contraste IV, interpretación experta; incluir tórax/otras regiones según mecanismo y evaluación, fases arterial o excretora si indicación. No exigir contraste oral rutinario que retrase diagnóstico. Si múltiples hallazgos, valorar todos en paralelo y priorizar amenaza vital, no una sola rama. No considerar TC sin contraste equivalente.",
+      "fuentes": [
+        "ACR",
+        "NICE",
+        "BOWEL",
+        "RENAL"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "signos específicos de lesión intestinal",
+          "destino": "C13"
+        },
+        {
+          "condicion": "hallazgos equívocos o riesgo intestinal",
+          "destino": "C14"
+        },
+        {
+          "condicion": "hígado",
+          "destino": "C16"
+        },
+        {
+          "condicion": "bazo",
+          "destino": "C17"
+        },
+        {
+          "condicion": "renal/urinario",
+          "destino": "C19"
+        },
+        {
+          "condicion": "duodeno/páncreas/biliar",
+          "destino": "C21"
+        },
+        {
+          "condicion": "vascular/diafragma/lesiones múltiples",
+          "destino": "C22"
+        },
+        {
+          "condicion": "sin lesión y bajo riesgo",
+          "destino": "C26"
+        },
+        {
+          "condicion": "deterioro",
+          "destino": "C04"
+        }
+      ]
+    },
+    {
+      "id": "C12",
+      "titulo": "Penetrante estable: evaluación especializada",
+      "texto": "Incluso sin peritonitis, examen fiable y estabilidad sostenida no excluyen lesión interna. TC con contraste y valoración quirúrgica; si sospecha diafragmática o violación peritoneal, evaluación especializada. No NOM en centro sin rescate inmediato.",
+      "fuentes": [
+        "PEN",
+        "BOWEL",
+        "DIA"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "peritonitis o deterioro",
+          "destino": "C07"
+        },
+        {
+          "condicion": "hallazgo específico",
+          "destino": "C13"
+        },
+        {
+          "condicion": "sin indicación inmediata pero sospecha persiste",
+          "destino": "C15"
+        },
+        {
+          "condicion": "imagen o cirugía no accesible",
+          "destino": "C30"
+        }
+      ]
+    },
+    {
+      "id": "C13",
+      "titulo": "Víscera hueca: hallazgos específicos",
+      "texto": "Aire extraluminal no explicado, defecto de pared, extravasación de contraste enteral u otros signos específicos requieren evaluación quirúrgica pronta. Contusión aislada o líquido libre sin lesión sólida son hallazgos de apoyo, no mandato quirúrgico aislado.",
+      "fuentes": [
+        "BOWEL"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "sospecha fuerte o confirmación",
+          "destino": "C07"
+        }
+      ]
+    },
+    {
+      "id": "C14",
+      "titulo": "TC equívoca / sospecha intestinal",
+      "texto": "Ingreso observado con examen repetido por clínicos experimentados; WSES sugiere repetir TC tras 6h si equívoca. No esperar ese intervalo si deterioro/peritonismo. Equimosis por cinturón requiere TC; WSES aconseja vigilancia incluso si negativa, cohorte 2022 identifica subgrupo muy bajo riesgo tras TC completamente negativa.",
+      "fuentes": [
+        "BOWEL",
+        "BELT",
+        "ACR"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "peritonitis o deterioro",
+          "destino": "C07"
+        },
+        {
+          "condicion": "requiere vigilancia/reimagen",
+          "destino": "C15"
+        },
+        {
+          "condicion": "sin recursos",
+          "destino": "C30"
+        }
+      ]
+    },
+    {
+      "id": "C15",
+      "titulo": "Observación especializada / NOM selectivo",
+      "texto": "En trauma penetrante compensado seleccionado, WSES exige al menos 48h de exámenes seriados consistentes, constantes y tendencias de laboratorio. EAST 2010 admite alta de muchos seleccionados tras 24h, con examen fiable y dolor mínimo. No elegir el plazo menor ni comenzar NOM en IPS sin cirugía, sangre o vigilancia.",
+      "fuentes": [
+        "BOWEL",
+        "PEN",
+        "LIVER",
+        "SPLEEN"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "deterioro",
+          "destino": "C07"
+        },
+        {
+          "condicion": "estable durante evaluación especializada",
+          "destino": "C24"
+        },
+        {
+          "condicion": "no puede garantizar rescate",
+          "destino": "C30"
+        }
+      ]
+    },
+    {
+      "id": "C16",
+      "titulo": "Lesión hepática",
+      "texto": "En estabilidad y sin lesión que exija cirugía, WSES favorece NOM incluso en grado alto dentro de sistema capaz. Extravasación arterial estable puede llevar a embolización. Respuesta transitoria moderada/grave sólo excepcional con recursos inmediatos. No tratamiento conservador por ausencia de servicio quirúrgico.",
+      "fuentes": [
+        "LIVER",
+        "EU"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "inestable o peritonitis",
+          "destino": "C07"
+        },
+        {
+          "condicion": "sangrado arterial/lesión importante",
+          "destino": "C22"
+        },
+        {
+          "condicion": "estable sin otro foco",
+          "destino": "C24"
+        }
+      ]
+    },
+    {
+      "id": "C17",
+      "titulo": "Lesión esplénica",
+      "texto": "Estable con grado caracterizado: manejo preservador en unidad con cirugía/transfusión/rescate. Consenso WSES 2022 favorece embolización si extravasación arterial y estable, selección por grado/riesgo. SPLASH compara embolización preventiva con vigilancia de rescate en sistema avanzado.",
+      "fuentes": [
+        "SPLEEN",
+        "SPL22",
+        "SPLASH"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "inestable",
+          "destino": "C07"
+        },
+        {
+          "condicion": "sangrado o grado alto",
+          "destino": "C22"
+        },
+        {
+          "condicion": "estable y manejo especializado",
+          "destino": "C18"
+        }
+      ]
+    },
+    {
+      "id": "C18",
+      "titulo": "Seguimiento esplénico especializado",
+      "texto": "Consenso 2022 propone ingreso 1 día grado I–II y 3 días grado III–V según estabilidad Hb/Hto y seguimiento. En grado ≥III, CEUS/TC a 48–72h para complicaciones vasculares; no automáticamente para grado bajo. Evaluar riesgo trombótico/hemorrágico y función esplénica.",
+      "fuentes": [
+        "SPL22",
+        "VAX",
+        "BSH"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "deterioro",
+          "destino": "C07"
+        },
+        {
+          "condicion": "requiere vigilancia",
+          "destino": "C24"
+        },
+        {
+          "condicion": "evaluación de función esplénica y prevención",
+          "destino": "C31"
+        }
+      ]
+    },
+    {
+      "id": "C19",
+      "titulo": "Sospecha renal / ureteral",
+      "texto": "Hematuria visible o microscópica con hipotensión, mecanismo relevante o signos de flanco justifican imagen contrastada en estable. Hematuria ausente no descarta lesión. Fase excretora tardía si sospecha vía urinaria, monitorizar diuresis, renal y Hb.",
+      "fuentes": [
+        "RENAL",
+        "EAU",
+        "EAU26",
+        "EASTREN",
+        "ACR"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "inestable",
+          "destino": "C07"
+        },
+        {
+          "condicion": "lesión renal confirmada o extravasación",
+          "destino": "C22"
+        },
+        {
+          "condicion": "sospecha vejiga/uretra",
+          "destino": "C20"
+        },
+        {
+          "condicion": "permanece sospecha no resuelta",
+          "destino": "C24"
+        }
+      ]
+    },
+    {
+      "id": "C20",
+      "titulo": "Vejiga / uretra",
+      "texto": "Hematuria visible con fractura pelvis o sospecha vesical requiere cistografía retrógrada en estable, no sustituida por fase excretora pasiva. Sangre meatal, dificultad miccional o signos perineales: sospechar uretra, evitar sondaje uretral ciego y solicitar valoración/uretrografía según protocolo.",
+      "fuentes": [
+        "RENAL",
+        "EAU"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "inestabilidad",
+          "destino": "C07"
+        },
+        {
+          "condicion": "necesita evaluación urológica",
+          "destino": "C22"
+        }
+      ]
+    },
+    {
+      "id": "C21",
+      "titulo": "Duodeno, páncreas y vía biliar",
+      "texto": "TC temprana y enzimas normales pueden ser insuficientes. Si estable con sospecha persistente o TC dudosa, valorar TC repetida 12–24h desde lesión y enzimas seriadas; evaluación de conducto por RM especializada/CPRE si procede. No esperar estudios si deterioro.",
+      "fuentes": [
+        "PAN",
+        "BOWEL"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "deterioro o peritonitis",
+          "destino": "C07"
+        },
+        {
+          "condicion": "estudio avanzado y consulta",
+          "destino": "C22"
+        }
+      ]
+    },
+    {
+      "id": "C22",
+      "titulo": "Vascular, diafragma o lesión múltiple",
+      "texto": "Sospecha arterial activa, lesión diafragmática, órgano sólido significativo, uretra/vejiga/páncreas requieren cirugía/imagen/intervencionismo pertinentes. EAST prefiere evaluación laparoscópica sobre TC en población toracoabdominal penetrante seleccionada; no descartar por TC aislada.",
+      "fuentes": [
+        "DIA",
+        "LIVER",
+        "SPLEEN",
+        "RENAL",
+        "EAU",
+        "PAN"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "inestabilidad o signos quirúrgicos",
+          "destino": "C07"
+        },
+        {
+          "condicion": "estable requiere centro resolutivo",
+          "destino": "C28"
+        }
+      ]
+    },
+    {
+      "id": "C23",
+      "titulo": "Infección intraabdominal establecida",
+      "texto": "Si peritonitis infecciosa, contaminación tardía o sepsis, antibiótico terapéutico temprano según riesgo, cultivos si no retrasan tratamiento y control definitivo de foco. Diferenciar profilaxis breve preoperatoria frente tratamiento y reevaluar resistencia/órgano.",
+      "fuentes": [
+        "ABX",
+        "SIS",
+        "IAI",
+        "STOP",
+        "DUR"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "revisión quirúrgica/control de foco",
+          "destino": "C28"
+        }
+      ]
+    },
+    {
+      "id": "C24",
+      "titulo": "Capacidad para NOM y seguimiento",
+      "texto": "Exigir centro con especialistas, monitorización, examen y laboratorio seriados, diagnóstico contrastado, disponibilidad inmediata de cirugía, sangre y rescate/intervencionismo según lesión. WSES hígado admite consideración limitada en recursos escasos sólo estable sin lesión asociada y evaluaciones seriadas negativas; no abre NOM de lesión significativa no caracterizada.",
+      "fuentes": [
+        "LIVER",
+        "SPLEEN",
+        "SPL22",
+        "RENAL",
+        "BOWEL"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "signos de fracaso",
+          "destino": "C07"
+        },
+        {
+          "condicion": "infección o peritonitis",
+          "destino": "C23"
+        },
+        {
+          "condicion": "requiere continuar manejo especializado",
+          "destino": "C28"
+        },
+        {
+          "condicion": "faltan recursos",
+          "destino": "C30"
+        }
+      ]
+    },
+    {
+      "id": "C25",
+      "titulo": "Reevaluación tras observación de bajo riesgo",
+      "texto": "Repetir estado hemodinámico, abdomen, tolerancia clínica y estudios indicados. Dolor nuevo, defensa, vómitos, fiebre, caída Hb, síncope, oliguria o deterioro obliga reevaluación. No alta por una Hb o FAST normal.",
+      "fuentes": [
+        "BOWEL",
+        "ACR",
+        "NICE"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "deterioro",
+          "destino": "C04"
+        },
+        {
+          "condicion": "riesgo residual o hallazgo",
+          "destino": "C30"
+        },
+        {
+          "condicion": "todos los criterios clínicos satisfechos",
+          "destino": "C27"
+        }
+      ]
+    },
+    {
+      "id": "C26",
+      "titulo": "Bajo riesgo demostrado",
+      "texto": "Sólo trauma cerrado menor, examen fiable repetido, estabilidad sostenida, sin signos de lesión asociada ni indicación quirúrgica, estudios cuando indicados completos. Si mecanismo de alto riesgo, marca cinturón o estudio equívoco, no usar esta rama sin observación/evaluación adecuada.",
+      "fuentes": [
+        "BOWEL",
+        "BELT",
+        "ACR"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "riesgo o examen no fiable",
+          "destino": "C10"
+        },
+        {
+          "condicion": "clínica sugiere lesión",
+          "destino": "C14"
+        },
+        {
+          "condicion": "sin riesgo residual",
+          "destino": "C25"
+        }
+      ]
+    },
+    {
+      "id": "C27",
+      "titulo": "Decisión de alta",
+      "texto": "Requiere todos los criterios acumulativos, observación adecuada, sin indicación de ingreso/remisión, capacidad retorno y decisión documentada. No usar tras lesión interna confirmada, inestabilidad, penetrante, peritonitis o riesgo no aclarado.",
+      "fuentes": [
+        "BOWEL",
+        "PEN",
+        "NICE"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "todos los criterios y decisión",
+          "destino": "C33"
+        },
+        {
+          "condicion": "alguno falta",
+          "destino": "C30"
+        }
+      ]
+    },
+    {
+      "id": "C28",
+      "titulo": "Interconsulta y traslado",
+      "texto": "Contactar red/CRUE y destino con cirugía/trauma y otros servicios según órgano, banco sangre, TC y monitorización. Enviar hora, mecanismo general, signos, tendencias, exploración, intervenciones, respuesta, imágenes, alergias, dosis y tiempos ya administrados.",
+      "fuentes": [
+        "CO",
+        "NICE",
+        "EU",
+        "BOWEL"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "receptor y transporte confirmados",
+          "destino": "C29"
+        },
+        {
+          "condicion": "en espera o traslado no seguro",
+          "destino": "C30"
+        }
+      ]
+    },
+    {
+      "id": "C29",
+      "titulo": "Entrega asistencial",
+      "texto": "Transferencia al equipo receptor con continuidad de soporte, confirmación de información y pendientes. No equivale a resolución clínica.",
+      "fuentes": [
+        "NICE",
+        "CO"
+      ],
+      "tipo": "terminal",
+      "salidas": []
+    },
+    {
+      "id": "C30",
+      "titulo": "Espera protegida / escalamiento",
+      "texto": "Continuar vigilancia y reanimación si precisa; no alta por falta de cupo o equipo. Activar/actualizar referencia urgente. Deterioro exige nueva evaluación.",
+      "fuentes": [
+        "CO",
+        "NICE",
+        "EU"
+      ],
+      "tipo": "terminal",
+      "salidas": []
+    },
+    {
+      "id": "C31",
+      "titulo": "Revisión de prevención",
+      "texto": "Lesión con puerta de entrada: revisar antitetánica según antecedente y herida; tras esplenectomía o hipoesplenia, plan de inmunización, educación sobre fiebre y seguimiento. No extrapolar calendario de otro país.",
+      "fuentes": [
+        "PAI",
+        "TET",
+        "SPL22",
+        "VAX",
+        "BSH"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "necesita intervención especializada",
+          "destino": "C28"
+        },
+        {
+          "condicion": "si no cambia indicación de traslado",
+          "destino": "C28"
+        }
+      ]
+    },
+    {
+      "id": "C32",
+      "titulo": "Sospecha renal sin hematuria",
+      "texto": "Cuando mecanismo o exploración sugieren lesión significativa, no descartar por ausencia de sangre urinaria. En estable, imagen indicada ajustada a sospecha y consulta.",
+      "fuentes": [
+        "RENAL",
+        "EAU",
+        "ACR"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "estudios o consulta requeridos",
+          "destino": "C19"
+        }
+      ]
+    },
+    {
+      "id": "C33",
+      "titulo": "Alta explicada",
+      "texto": "Entregar alarma por dolor creciente, distensión, fiebre, vómitos, sangre en orina/heces, síncope, disnea u oliguria; consignar seguimiento y acceso rápido a reevaluación.",
+      "fuentes": [
+        "BOWEL",
+        "NICE"
+      ],
+      "tipo": "terminal",
+      "salidas": []
+    },
+    {
+      "id": "C34",
+      "titulo": "Fuera de alcance",
+      "texto": "Atender amenazas vitales y derivar a ruta apropiada para menor, gestación, trauma no abdominal o patología no traumática; no extrapolar dosis, imagen o criterios de adultos.",
+      "fuentes": [
+        "NICE",
+        "ACR"
+      ],
+      "tipo": "terminal",
+      "salidas": []
+    }
+  ],
+  "tarjetas": [
+    {
+      "id": "T1",
+      "indicacion": "Trauma hemorrágico significativo",
+      "pauta": "TXA IV 1 g en 10 min, luego 1 g en 8 h; EU 2023 R23, inicio cuanto antes dentro de 3 h desde lesión.",
+      "fuentes": [
+        "EU",
+        "NICE",
+        "PATCH",
+        "R5"
+      ],
+      "restriccion": "No duplicar pauta de TCE/tórax, verificar hora y dosis previa. Si concentración comprobada 100 mg/mL, 1 g corresponde a 10 mL de concentrado, no volumen final. Dilución, vía y bomba según preparado. No aplicar >3h sin decisión experta por hiperfibrinólisis."
+    },
+    {
+      "id": "T2",
+      "indicacion": "Hemorragia mayor",
+      "pauta": "Estrategia de control de foco y reposición, NICE plasma:eritrocitos 1:1 inicialmente; EU plasma:eritrocitos ≥1:2 o fibrinógeno/crioprecipitado y eritrocitos.",
+      "fuentes": [
+        "NICE",
+        "EU",
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "restriccion": "No mezclar esquemas ni fijar volumen universal. Evaluar Ca ionizado, temperatura, coagulación, perfusión, TCE/medular, acceso a sangre y traslado; no perseguir presión permisiva en TCE dominante."
+    },
+    {
+      "id": "T3",
+      "indicacion": "Profilaxis perioperatoria penetrante",
+      "pauta": "EAST 2012: dosis preoperatoria única de cobertura aerobia/anaerobia; si lesión víscera hueca, profilaxis no más de 24h; si no, no continuar. ERATIC 2025 no profilaxis rutinaria en cerrado salvo sospecha o confirmación de lesión de víscera hueca.",
+      "fuentes": [
+        "ABX",
+        "SIS",
+        "ERATIC",
+        "AASTAB"
+      ],
+      "restriccion": "No equivale a tratamiento de infección, no retrasar control de foco. Fármaco/pauta por protocolo local, alergia, contaminación, peso y renal; no multiplicar dosis por shock sin validación farmacológica."
+    },
+    {
+      "id": "T4",
+      "indicacion": "Infección intraabdominal comunitaria establecida, contraste",
+      "pauta": "WSES 2021 rutas cIAI con función renal normal incluyen ceftriaxona 2 g IV cada 24 h + metronidazol 500 mg IV cada 8 h; alternativa cefotaxima 2 g IV cada 8 h + metronidazol 500 mg IV cada 8 h.",
+      "fuentes": [
+        "IAI",
+        "SIS",
+        "DUR",
+        "R6"
+      ],
+      "restriccion": "No extrapolar como profilaxis de todo trauma, ni sepsis de alto riesgo/MDR. Validar origen, resistencia local, alergia, renal/hepática, preparado/diluyente/infusión y control de foco; metronidazol sin ficha local conciliada en esta rama. No mezclar ceftriaxona con soluciones de calcio."
+    },
+    {
+      "id": "T5",
+      "indicacion": "Infección grave o riesgo de resistencia",
+      "pauta": "WSES 2021 considera piperacilina/tazobactam 6 g/0,75 g carga seguida de 4 g/0,5 g IV cada 6 h o infusión continua 16 g/2 g al día en escenarios seleccionados; meropenem 1 g IV cada 8 h en ciertos escenarios de choque séptico con riesgo ESBL.",
+      "fuentes": [
+        "IAI",
+        "SIS",
+        "R7",
+        "R8"
+      ],
+      "restriccion": "Estos son contrastes de rutas cIAI, no opción automática ni carga que corresponda a vial estándar. Ajustar renal, cultivos y microbiología; no sumar antibióticos por falta de respuesta sin reconsiderar foco. Verificar preparación y estabilidad antes de prescripción."
+    },
+    {
+      "id": "T6",
+      "indicacion": "Duración de tratamiento de infección",
+      "pauta": "EAST 2023 favorece ≤4 días tras control definitivo; STOP-IT comparó 4±1 días con curso de duración dependiente de respuesta.",
+      "fuentes": [
+        "DUR",
+        "STOP",
+        "SIS"
+      ],
+      "restriccion": "No iniciar conteo desde traumatismo sin control de foco. Revalorar si persiste sepsis; no suspender por calendario si foco sin control o situación especial."
+    },
+    {
+      "id": "T7",
+      "indicacion": "Analgesia",
+      "pauta": "NICE NG39 morfina IV titulada primera línea, ketamina analgésica segunda. No retrasar examen seriado ni soporte.",
+      "fuentes": [
+        "NICE",
+        "R9",
+        "R4"
+      ],
+      "restriccion": "No trasladar dosis de abdomen no traumático/SCA. Verificar estado respiratorio, presión, renal/hepática, preparación, monitor y rescate. Evitar AINE con hemorragia/lesión renal."
+    },
+    {
+      "id": "T8",
+      "indicacion": "Prevención tétanos",
+      "pauta": "CDC 2026: si indicada TIG 250 UI IM; vacuna según antecedentes/herida. PAI 2016 documentó 250 UI y 500 UI en alto riesgo/quemaduras, discrepancia histórica.",
+      "fuentes": [
+        "TET",
+        "PAI",
+        "R2"
+      ],
+      "restriccion": "No antibiótico para prevenir tétanos ni TIG automática. Revisar esquema vigente Colombia, inmunodeficiencia, dosis previas, preparados y sitios separados cuando corresponda."
+    },
+    {
+      "id": "T9",
+      "indicacion": "Prevención tromboembólica esplénica",
+      "pauta": "WSES 2022 sugiere HBPM dentro24h de ingreso en grados I–II y 48–72h grados III–V sin complicaciones.",
+      "fuentes": [
+        "SPL22",
+        "R10"
+      ],
+      "restriccion": "No reloj obligatorio. Confirmar hemostasia, lesiones asociadas, procedimientos, riesgo renal/peso/plaquetas e HIT, concentración y pauta institucional. No anticoagulación terapéutica por analogía."
+    },
+    {
+      "id": "T10",
+      "indicacion": "Prevención tras pérdida esplénica",
+      "pauta": "Plan de inmunización y educación tras esplenectomía o función disminuida. EAST 2022 y WSES 2022 sugieren no vacuna rutinaria postembolización si función conservada; WSES individualiza posible pérdida ≥50%; BSH 2024 reconoce riesgo de hipoesplenia incluso tras embolización.",
+      "fuentes": [
+        "VAX",
+        "SPL22",
+        "BSH"
+      ],
+      "restriccion": "No esquema único para todos, no afirmar disponibilidad ni trasladar calendario extranjero; confirmar función, vacunas previas, protocolo nacional y seguimiento."
+    }
+  ],
+  "hallazgos": [
+    {
+      "id": "H01",
+      "titulo": "Identidad/población",
+      "barrera": "Urgencias/Trauma/Abdomen adulto ≥18, no dolor abdominal no traumático ni embarazo/menores sin adaptación.",
+      "fuentes": [
+        "NICE",
+        "R4"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H02",
+      "titulo": "Fuente Colombia",
+      "barrera": "Guía prehospitalaria histórica pp176–179 indexada, no se verificó actualización nacional integral; no trasladar técnicas antiguas.",
+      "fuentes": [
+        "CO"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H03",
+      "titulo": "Inestabilidad",
+      "barrera": "Respuesta transitoria no equivale estable; reconocer choque aunque Hb basal normal, reanimación/control de fuente antepuestos a TC.",
+      "fuentes": [
+        "NICE",
+        "EU",
+        "LIVER"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H04",
+      "titulo": "FAST negativo",
+      "barrera": "No descarta hemorragia retroperitoneal ni lesión intestinal/sólida; no usar para alta o retrasar control.",
+      "fuentes": [
+        "ACR",
+        "BOWEL",
+        "RENAL"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H05",
+      "titulo": "Herida penetrante",
+      "barrera": "No explorar a ciegas ni reintroducir vísceras; proteger y remitir. NOM sólo centro con capacidad y selección, sin alta rural.",
+      "fuentes": [
+        "CO",
+        "PEN",
+        "BOWEL"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H06",
+      "titulo": "TC",
+      "barrera": "Contraste IV en estable indicado, fases específicas; contraste oral rutinario puede retrasar, no TC sin contraste equivalente.",
+      "fuentes": [
+        "ACR",
+        "BOWEL",
+        "RENAL"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H07",
+      "titulo": "Víscera hueca",
+      "barrera": "Signos específicos requieren valoración quirúrgica urgente; líquido libre sin lesión sólida o alteraciones sutiles orientan evaluación conjunta.",
+      "fuentes": [
+        "BOWEL"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H08",
+      "titulo": "Reimagen",
+      "barrera": "WSES TC equívoca intestinal tras6h en estable; si deteriora, no esperar. Lesiones intestinales omitidas inicialmente hasta20% según evidencia citada por guía.",
+      "fuentes": [
+        "BOWEL"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H09",
+      "titulo": "Cinturón/TC negativa",
+      "barrera": "WSES indica ingreso/examen seriado si marca y TC negativa; cohorte Delaplain 754, 69 lesiones víscera hueca, 1 con TC clasificada negativa (0,1% total). No convertir en alta automática.",
+      "fuentes": [
+        "BOWEL",
+        "BELT"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H10",
+      "titulo": "Observación penetrante",
+      "barrera": "EAST 2010 mayoría seleccionada tras24h vs WSES 2022 NOM al menos48h con especialistas/constantes/marcadores; no usar menor plazo sin validación y recursos.",
+      "fuentes": [
+        "PEN",
+        "BOWEL"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H11",
+      "titulo": "Hígado",
+      "barrera": "NOM estable grado variable requiere diagnóstico, vigilancia/rescate; respuesta transitoria moderada/grave sólo excepcional con todos recursos. Matiz rural WSES sólo evaluaciones seriadas negativas sin lesión asociada.",
+      "fuentes": [
+        "LIVER"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H12",
+      "titulo": "Bazo",
+      "barrera": "Consenso 2022 ingreso1/3 días por grados I–II/III–V, no alta por reloj. CEUS/TC48–72h grado≥III; embolización según selección. SPLASH 140 aleatorizados, 133 retenidos; viabilidad ≥50% a mes1 98,2% vs93,3%, p0,37; rescate embolización 1,5% vs29,2%, no prueba equivalencia ni justifica observación sin rescate.",
+      "fuentes": [
+        "SPLEEN",
+        "SPL22",
+        "SPLASH"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H13",
+      "titulo": "Riñón",
+      "barrera": "Hematuria ausente no descarta. WSES fase tardía y TC en sospecha, EAU2026 texto reestructurado; EAST2023 sin recomendación AE vs observación estable con sangrado, ni seguimiento TC rutinario vs síntomas alto grado.",
+      "fuentes": [
+        "RENAL",
+        "EAU",
+        "EAU26",
+        "EASTREN"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H14",
+      "titulo": "Vejiga/uretra",
+      "barrera": "Cistografía retrógrada si sospecha; fase excretora pasiva no equivalente. Evitar sondaje ciego sospecha uretral, consultar.",
+      "fuentes": [
+        "RENAL",
+        "EAU"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H15",
+      "titulo": "Páncreas",
+      "barrera": "Si TC negativa/equívoca o dolor/enzimas persistentes, repetir 12–24h desde lesión en estable, no retrasar intervención urgente.",
+      "fuentes": [
+        "PAN"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H16",
+      "titulo": "Diafragma",
+      "barrera": "EAST laparoscopia condicional frente TC en población penetrante seleccionada, certeza baja; no alta por estudio inicial negativo si alta sospecha.",
+      "fuentes": [
+        "DIA"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H17",
+      "titulo": "TXA",
+      "barrera": "EU 1g/10min+1g/8h dentro3h; no duplicar TCE u otra ruta. PATCH favorable6m RR1,00 IC0,90–1,12; no prometer desenlace funcional.",
+      "fuentes": [
+        "EU",
+        "PATCH",
+        "R5"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H18",
+      "titulo": "Hemoterapia",
+      "barrera": "NICE 1:1 inicial vs EU ≥1:2 o estrategia fibrinógeno/eritrocitos; adaptar a sangrado, coagulación, lesión cerebral y recursos.",
+      "fuentes": [
+        "NICE",
+        "EU",
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H19",
+      "titulo": "Antibiótico profilaxis",
+      "barrera": "Dosis perioperatoria, no más de24h cuando víscera hueca lesionada, no continuar si no; infección establecida distinta. AAST 2024 destaca perforación operada dentro12h; no extrapolar a foco tardío. ERATIC 2025 no profilaxis rutinaria en trauma cerrado sin sospecha de víscera hueca. No ajustar dosis por shock sin protocolo validado.",
+      "fuentes": [
+        "ABX",
+        "SIS",
+        "ERATIC",
+        "AASTAB"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H20",
+      "titulo": "Tratamiento infección",
+      "barrera": "Ceftriaxona+metronidazol y alternativas de rutas cIAI 2021 son contraste, no terapia universal de trauma o choque/MDR. Revisar locales y preparados; nueva conciliación metronidazol pendiente.",
+      "fuentes": [
+        "IAI",
+        "SIS",
+        "R6",
+        "R7",
+        "R8"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H21",
+      "titulo": "Duración",
+      "barrera": "EAST 2023 ≤4d tras control definitivo, STOP-IT 4±1d tras control adecuado; persistencia o foco no controlado requiere reevaluación.",
+      "fuentes": [
+        "DUR",
+        "STOP",
+        "SIS"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H22",
+      "titulo": "Tétanos",
+      "barrera": "CDC 2026 TIG250UI IM si indicación y PAI histórico 250/500 alto riesgo, validar nacional; no antibiótico para tétanos.",
+      "fuentes": [
+        "TET",
+        "PAI",
+        "R2"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H23",
+      "titulo": "Prevención trombótica/inmune",
+      "barrera": "HBPM tiempos por gravedad sólo tras hemostasia, no orden automática. WSES/EAST no vacuna rutinaria postembolización, pérdida función ≥50% evaluar, BSH incluye posible hipoesplenia.",
+      "fuentes": [
+        "SPL22",
+        "VAX",
+        "BSH",
+        "R10"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H24",
+      "titulo": "Alta y capacidad",
+      "barrera": "10 criterios acumulativos, bajo riesgo cerrado, examen fiable e imagen indicada evaluada, no lesión confirmada o recursos ausentes. No alta por falta de cupo.",
+      "fuentes": [
+        "NICE",
+        "BOWEL",
+        "PEN",
+        "ACR"
+      ],
+      "estado": "pendiente de validación"
+    }
+  ],
+  "barreras": {
+    "H01": false,
+    "H02": false,
+    "H03": false,
+    "H04": false,
+    "H05": false,
+    "H06": false,
+    "H07": false,
+    "H08": false,
+    "H09": false,
+    "H10": false,
+    "H11": false,
+    "H12": false,
+    "H13": false,
+    "H14": false,
+    "H15": false,
+    "H16": false,
+    "H17": false,
+    "H18": false,
+    "H19": false,
+    "H20": false,
+    "H21": false,
+    "H22": false,
+    "H23": false,
+    "H24": false
+  },
+  "fuentes": {
+    "CO": {
+      "titulo": "MinSalud Guías médicas atención prehospitalaria, trauma abdominal pp176–179",
+      "url": "https://www.minsalud.gov.co/Documentos%20y%20Publicaciones/Guias%20Medicas%20de%20Atencion%20Prehospitalaria.pdf#page=176",
+      "alcance": "Documento histórico indexado, descarga previa 429; protección de vísceras y valoración. No acreditar como protocolo actualizado."
+    },
+    "NICE": {
+      "titulo": "NICE NG39 2016 PDF 2025 §§1.1–1.5,1.7",
+      "url": "https://www.nice.org.uk/guidance/ng39/resources/major-trauma-assessment-and-initial-management-pdf-1837400761285",
+      "alcance": "PDF previamente leído SHA256 738e6876d53d5559ae13c4c4fa186f45b98a7ee3a30eecbeacc93fdbfeccd246. Resucitación, imagen y analgesia."
+    },
+    "EU": {
+      "titulo": "Guía europea trauma hemorrágico 2023 sexta edición R13,23,25",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9977110/",
+      "alcance": "Hemorragia y reperfusión; TXA temprano y estrategias de hemoterapia."
+    },
+    "ACR": {
+      "titulo": "ACR Major Blunt Trauma revisión 2025 variantes 1,2,5,6",
+      "url": "https://acsearch.acr.org/list/TopicNarrativePdf?topicId=270",
+      "alcance": "TC contraste y fases seleccionadas; ecografía insuficiente para exclusión."
+    },
+    "BOWEL": {
+      "titulo": "WSES lesión intestinal 2022, recomendaciones y tabla 6",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8896237/",
+      "alcance": "Sospecha mesentérica, TC equívoca, repetición, signos de alarma, observación especializada."
+    },
+    "BELT": {
+      "titulo": "Delaplain y cols., JAMA Surg 2022 PMID35830194",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35830194/",
+      "alcance": "Cohorte prospectiva 9 centros nivel I; no elimina necesidad de juicio ni capacidad local."
+    },
+    "PEN": {
+      "titulo": "EAST selección manejo no operatorio de trauma abdominal penetrante 2010",
+      "url": "https://www.east.org/education-resources/practice-management-guidelines/details/penetrating-abdominal-trauma%2C-selective-non-operative-management-of",
+      "alcance": "Selección, examen fiable, evaluación seriada, recursos; discrepancia duración con WSES 2022."
+    },
+    "LIVER": {
+      "titulo": "WSES trauma hepático 2020",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7106618/",
+      "alcance": "Estabilidad y recursos determinan manejo, seguimiento clínico y complicaciones."
+    },
+    "SPLEEN": {
+      "titulo": "WSES esplénico 2017",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5562999/",
+      "alcance": "Estabilidad, lesión asociada y capacidad para tratamiento no operatorio."
+    },
+    "SPL22": {
+      "titulo": "WSES consenso seguimiento esplénico 2022",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9560023/",
+      "alcance": "Seguimiento por grado, imagen, profilaxis venosa y vacunación individual."
+    },
+    "SPLASH": {
+      "titulo": "SPLASH ensayo 2020 PMID32936242",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32936242/",
+      "alcance": "Embolización preventiva frente vigilancia con embolización de rescate en centro especializado."
+    },
+    "RENAL": {
+      "titulo": "WSES-AAST renal y urotrauma 2019",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6886230/",
+      "alcance": "TC contraste/fase tardía, cistografía retrógrada, recursos y seguimiento."
+    },
+    "EASTREN": {
+      "titulo": "EAST renal adulto 2023 PICO 1–4",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9881253/",
+      "alcance": "Sin recomendación embolización vs observación en estable con sangrado, ni TC rutinaria vs por síntomas en alto grado."
+    },
+    "EAU": {
+      "titulo": "EAU Urological Trauma 2026",
+      "url": "https://uroweb.org/guidelines/urological-trauma/chapter/urogenital-trauma-guidelines",
+      "alcance": "Indicaciones de imagen, lesión uretral y vesical, seguimiento y manejo por especialista."
+    },
+    "EAU26": {
+      "titulo": "EAU cambios 2026",
+      "url": "https://uroweb.org/guidelines/urological-trauma/summary-of-changes",
+      "alcance": "Reestructuración del texto 2025, revisión completa prevista 2027, no atribuir evidencia nueva a todo texto."
+    },
+    "PAN": {
+      "titulo": "WSES-AAST duodeno-pancreático y biliar 2019 tabla 2",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6907251/",
+      "alcance": "Sospecha persistente, pruebas seriadas y TC repetida 12–24h en estable; referencia especializada."
+    },
+    "DIA": {
+      "titulo": "EAST lesión diafragmática 2018",
+      "url": "https://www.east.org/education-resources/practice-management-guidelines/details/diaphragmatic-injury-evaluation-and-management-of",
+      "alcance": "Laparoscopia frente TC en población seleccionada, certeza muy baja; no extrapolar a todas lesiones."
+    },
+    "ABX": {
+      "titulo": "EAST profilaxis antibiótica trauma penetrante abdominal 2012",
+      "url": "https://www.east.org/education-resources/practice-management-guidelines/details/penetrating-abdominal-trauma%2C-prophylactic-antibiotic-use-in",
+      "alcance": "Preoperatorio cobertura aerobios/anaerobios; si lesión víscera hueca ≤24h de profilaxis. No tratar infección establecida con límite profiláctico."
+    },
+    "ERATIC": {
+      "titulo": "ERAS/IATSIC ERATIC 2025, Initial care paper 1",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12338446/",
+      "alcance": "Profilaxis perioperatoria máximo 24h; en cerrado no rutinaria salvo sospecha/confirmación víscera hueca."
+    },
+    "AASTAB": {
+      "titulo": "AAST consenso profilaxis UCI quirúrgica 2024",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11149119/",
+      "alcance": "Diferencia perforación traumática operada dentro12h y tratamiento infección."
+    },
+    "SIS": {
+      "titulo": "SIS actualización infecciones intraabdominales 2024 PMID38990709",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38990709/",
+      "alcance": "Selección, oportunidad, duración y control de foco; resumen consultado, no dosis extraída de él."
+    },
+    "IAI": {
+      "titulo": "WSES/GAIS/SIS-E/WSIS/AAST 2021 rutas infección intraabdominal",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8467193/",
+      "alcance": "Alternativas IV para otras infecciones intraabdominales, función renal normal; contraste no pauta específica trauma."
+    },
+    "STOP": {
+      "titulo": "STOP-IT 2015 PMID25992746",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25992746/",
+      "alcance": "518 pacientes, 4±1 días frente curso tras resolución, control adecuado del foco."
+    },
+    "DUR": {
+      "titulo": "EAST duración cIAI 2023 PMID37316989",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37316989/",
+      "alcance": "≤4 días tras control definitivo, no regla cuando foco no controlado."
+    },
+    "PATCH": {
+      "titulo": "PATCH-Trauma 2023 PMID37314244",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37314244/",
+      "alcance": "Desenlace funcional 6 meses neutral; no prometer recuperación."
+    },
+    "TET": {
+      "titulo": "CDC guía heridas tétanos actualizada septiembre 2026",
+      "url": "https://www.cdc.gov/tetanus/hcp/clinical-guidance/",
+      "alcance": "Vacuna según antecedentes y herida; TIG 250 UI IM si indicada, no herida menor limpia."
+    },
+    "PAI": {
+      "titulo": "MinSalud PAI tomo4 2016 §15.3.2 p67 impresa",
+      "url": "https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/VS/PP/PAI/manual-ta-pai-tomo-4-2016.pdf#page=68",
+      "alcance": "Contraste nacional histórico documentado previamente: 250 UI y 500 UI alto riesgo/quemadura; validar esquema actual."
+    },
+    "VAX": {
+      "titulo": "EAST vacunación tras embolización esplénica 2022 PMID36038390",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36038390/",
+      "alcance": "No rutina tras embolización adulta, individualizar función esplénica."
+    },
+    "BSH": {
+      "titulo": "BSH asplenia/hipoesplenismo 2024 PMID38600782",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38600782/",
+      "alcance": "Prevención de infección y vacunación ante pérdida de función, incluye embolización como posible riesgo."
+    }
+  },
+  "referencias": {
+    "R1": {
+      "path": "docs/revision-clinica/torax-candidato-matriz-v1.json",
+      "sha": "3ffcf093120bad00e727a0e8d13a8e9a342fb1f2"
+    },
+    "R2": {
+      "path": "docs/revision-clinica/craneo-cara-candidato-matriz-v1.json",
+      "sha": "feb95c9543050877ed8372cbf435a482b00081b7"
+    },
+    "R3": {
+      "path": "docs/revision-clinica/cuello-columna-candidato-matriz-v1.json",
+      "sha": "fc38ccfe2f3a1b5c4d684efc5ebbc9fd96f4eb86"
+    },
+    "R4": {
+      "path": "docs/revision-clinica/dolor-abdominal-agudo-candidato-matriz-v1.json",
+      "sha": "76887bdfad87c9cad774cae2c3ccfe227864ac55"
+    },
+    "R5": {
+      "path": "docs/revision-clinica/vademecum-productos-acido-tranexamico.json",
+      "sha": "7b53f83527abbd9529c09d679c3f0141ca7552b2"
+    },
+    "R6": {
+      "path": "docs/revision-clinica/vademecum-productos-ceftriaxona-iv.json",
+      "sha": "8ab88044de4f041f43ee2c48984d1194a810fdb0"
+    },
+    "R7": {
+      "path": "docs/revision-clinica/vademecum-productos-piperacilina-tazobactam.json",
+      "sha": "fb482029fb7d04a0e95423e6795ce9fee1169971"
+    },
+    "R8": {
+      "path": "docs/revision-clinica/vademecum-productos-meropenem.json",
+      "sha": "fa6f9b572678de8c747b288f843f2942123e2883"
+    },
+    "R9": {
+      "path": "docs/revision-clinica/vademecum-morfina-iv-colombia.json",
+      "sha": "c39b0603514d6a3f0b41f2c1dcbbea05cd9e972f"
+    },
+    "R10": {
+      "path": "docs/revision-clinica/vademecum-productos-heparinas.json",
+      "sha": "d587f8646c68250d45981f0214b954b32e9685a0"
+    }
+  },
+  "criterios_alta": [
+    "trauma_cerrado_bajo_riesgo",
+    "estabilidad_sostenida",
+    "examen_fiable_repetido",
+    "sin_peritonismo",
+    "dolor_controlado",
+    "estudios_indicados_revisados",
+    "observacion_adecuada",
+    "sin_lesion_o_indicacion_ingreso_remision",
+    "retorno_y_seguimiento_accesibles",
+    "decision_medica"
+  ],
+  "umbrales_documentales": {
+    "adulto_min": 18,
+    "nice_adulto_min": 16,
+    "tc_intestinal_equivoca_h": 6,
+    "nom_pen_wses_h_min": 48,
+    "nom_pen_east_h_seleccionado": 24,
+    "splen_nom_grados_bajos_d": 1,
+    "splen_nom_grados_altos_d": 3,
+    "splen_img_grado_min": 3,
+    "splen_img_h": [
+      48,
+      72
+    ],
+    "splen_vte_bajo_h": 24,
+    "splen_vte_alto_h": [
+      48,
+      72
+    ],
+    "pan_tc_h": [
+      12,
+      24
+    ],
+    "txa_h_max": 3,
+    "txa_carga_g": 1,
+    "txa_carga_min": 10,
+    "txa_mantenimiento_g": 1,
+    "txa_mantenimiento_h": 8,
+    "txa_concentrado_mg_ml_ejemplo": 100,
+    "abx_profilaxis_h_max": 24,
+    "ciai_d_post_foco_max": 4,
+    "ceftriaxona_ciai_mg": 2000,
+    "ceftriaxona_intervalo_h": 24,
+    "metronidazol_ciai_mg": 500,
+    "metronidazol_intervalo_h": 8,
+    "cdc_tig_ui": 250,
+    "pai_tig_alto_riesgo_ui": 500
+  }
+}
