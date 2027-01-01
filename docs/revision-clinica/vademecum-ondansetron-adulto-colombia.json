@@ -1,0 +1,1954 @@
+{
+  "version": 1,
+  "fecha": "2026-12-31",
+  "padre": "8f6b77aa63234818a6eb082d3f33ea40691c3760",
+  "base_html": "20f0fa216eacd877463931d62d762bc5723aef22",
+  "solo_documental": true,
+  "aprobado": false,
+  "dosis_activadas": false,
+  "motor_modificado": false,
+  "rutas": [
+    [
+      "Urgencias",
+      "Digestivo y urinario",
+      "Dolor abdominal"
+    ]
+  ],
+  "matriz_anterior_blob": "71ff8cbf186f450b5e11e7e37d5a76077f9875a5",
+  "conteo": {
+    "filas": 235,
+    "expedientes": 21,
+    "cum": 97,
+    "activos": 73,
+    "muestras_activas": 18,
+    "objetivo": [
+      19,
+      93,
+      71,
+      18
+    ],
+    "contraste": [
+      2,
+      4,
+      2,
+      0
+    ],
+    "control_iv_filas": 75,
+    "nuevos_acumulado": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "resumen": {
+    "iv_2mg_ml_4mg": [
+      3,
+      44,
+      11,
+      9,
+      1
+    ],
+    "iv_2mg_ml_8mg": [
+      7,
+      76,
+      28,
+      27,
+      1
+    ],
+    "tableta4": [
+      1,
+      8,
+      4,
+      4,
+      2
+    ],
+    "tableta8": [
+      2,
+      68,
+      34,
+      15,
+      8
+    ],
+    "odt4": [
+      3,
+      16,
+      8,
+      8,
+      4
+    ],
+    "odt8": [
+      3,
+      16,
+      8,
+      8,
+      2
+    ],
+    "iv_lista_008": [
+      2,
+      7,
+      4,
+      2,
+      0
+    ]
+  },
+  "productos": [
+    {
+      "reutilizado": true,
+      "expediente": "28203",
+      "producto": "BRYTEROL®SOLUCIONINYECTABLE 4 MG/2ML",
+      "atc": "A04AA01",
+      "registro": "INVIMA 2017M-003665-R2",
+      "titular": "ROPSOHN THERAPEUTICS S.A.S",
+      "forma": "SOLUCION INYECTABLE",
+      "modalidad": "FABRICAR Y VENDER",
+      "vias": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "ingredientes": [
+        [
+          "CLORHIDRATO DE ONDANSETRON DIHIDRATO 5.0 MG EQUIVALENTE A ONDANSETRON",
+          "4",
+          "mg",
+          "AMPOLLA Y APOULEPACK DE 2 ML"
+        ]
+      ],
+      "filas": 32,
+      "registro_noviembre": {
+        "id": "146422",
+        "pagina": 7,
+        "fila": 132,
+        "linea": "132          28203                                       DIHIDRATO 5,0 MG EQUIVALENTE A     INVIMA 2017M-003665-R2         Vigente      FABRICAR Y VENDER    ROPSOHN THERAPEUTICS S.A.S"
+      },
+      "grupo": "iv_2mg_ml_4mg",
+      "activacion": false,
+      "inserto_final_local_verificado": false,
+      "cum": [
+        {
+          "consecutivo": "1",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "filas": 4,
+          "descripcion": "CAJA CON 1 AMPOLLETASIN DATODE VIDRIO TIPO I"
+        },
+        {
+          "consecutivo": "2",
+          "estado": "Activo",
+          "muestra": "No",
+          "filas": 4,
+          "descripcion": "CAJA POR 8 AMPOULEPACKSIN DATOPLÁSTICOS DE POLIETILENO DE BAJA DENSIDADSIN DATOENSIN DATOBOLSA DE POLIÉSTER - ALUMINIO - POLIETILENO"
+        },
+        {
+          "consecutivo": "3",
+          "estado": "Activo",
+          "muestra": "No",
+          "filas": 4,
+          "descripcion": "CAJA POR 16SIN DATOAMPOULEPACKSIN DATOPLÁSTICOS DE POLIETILENO DE BAJA DENSIDADSIN DATOENSIN DATOBOLSA DE POLIÉSTER - ALUMINIO - POLIETILENO"
+        },
+        {
+          "consecutivo": "4",
+          "estado": "Activo",
+          "muestra": "No",
+          "filas": 4,
+          "descripcion": "CAJA POR 24 AMPOULEPACKSIN DATOPLÁSTICOS DE POLIETILENO DE BAJA DENSIDADSIN DATOENSIN DATOBOLSA DE POLIÉSTER - ALUMINIO - POLIETILENO"
+        },
+        {
+          "consecutivo": "5",
+          "estado": "Activo",
+          "muestra": "No",
+          "filas": 4,
+          "descripcion": "CAJA POR 40 AMPOULEPACKSIN DATOPLÁSTICOS DE POLIETILENO DE BAJA DENSIDADSIN DATOENSIN DATOBOLSA DE POLIÉSTER - ALUMINIO - POLIETILENO"
+        },
+        {
+          "consecutivo": "6",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "filas": 4,
+          "descripcion": "CAJA CON AMPOLLETASIN DATODE VIDRIO TIPO I COLOR ÁMBAR"
+        },
+        {
+          "consecutivo": "7",
+          "estado": "Activo",
+          "muestra": "Si",
+          "filas": 4,
+          "descripcion": "MUESTRA MÉDICA: CAJA POR 8 AMPOULEPACKSIN DATOPLÁSTICOS DE POLIETILENO DE BAJA DENSIDADSIN DATOENSIN DATOBOLSA DE POLIÉSTER - ALUMINIO - POLIETILENO"
+        },
+        {
+          "consecutivo": "8",
+          "estado": "Activo",
+          "muestra": "No",
+          "filas": 4,
+          "descripcion": "CAJA CON 1 AMPOLLETA DE VIDRIO TIPO I COLOR ÁMBAR"
+        }
+      ]
+    },
+    {
+      "reutilizado": true,
+      "expediente": "28206",
+      "producto": "BRYTEROL SOLUCIONINYECTABLE8 MG/4ML.",
+      "atc": "A04AA01",
+      "registro": "INVIMA 2017M-003664-R2",
+      "titular": "ROPSOHN THERAPEUTICS S.A.S.",
+      "forma": "SOLUCION INYECTABLE",
+      "modalidad": "FABRICAR Y VENDER",
+      "vias": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "ingredientes": [
+        [
+          "CLORHIDRATO DE ONDANSETRON DIHIDRATO 10.0 MG ( EQUIVALENTE A ONDANSETRON BASE)",
+          "8",
+          "mg",
+          "AMPOULEPACKDE 4 ML"
+        ]
+      ],
+      "filas": 12,
+      "registro_noviembre": {
+        "id": "146422",
+        "pagina": 7,
+        "fila": 133,
+        "linea": "133          28206                                      DIHIDRATO 10,0 MG ( EQUIVALENTE A   INVIMA 2017M-003664-R2         Vigente      FABRICAR Y VENDER    ROPSOHN THERAPEUTICS S.A.S."
+      },
+      "grupo": "iv_2mg_ml_8mg",
+      "activacion": false,
+      "inserto_final_local_verificado": false,
+      "cum": [
+        {
+          "consecutivo": "1",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "filas": 2,
+          "descripcion": "CAJA POR UNA AMPOLLA DE VIDRIO. TIPO I. COLOR ÁMBAR. POR 4 ML."
+        },
+        {
+          "consecutivo": "2",
+          "estado": "Activo",
+          "muestra": "No",
+          "filas": 2,
+          "descripcion": "CAJA DE CARTÓN CON BOLSA DE POLIÉSTER - ALUMINIO - POLIETILENO XSIN DATO8SIN DATOAMPOULEPACK EN PLÁSTICOS DE POLIETILENO DE BAJA DENSIDAD"
+        },
+        {
+          "consecutivo": "3",
+          "estado": "Activo",
+          "muestra": "No",
+          "filas": 2,
+          "descripcion": "CAJA DE CARTÓN CON BOLSA DE POLIÉSTER - ALUMINIO - POLIETILENO XSIN DATO16 AMPOULEPACK EN PLÁSTICOS DE POLIETILENO DE BAJA DENSIDAD"
+        },
+        {
+          "consecutivo": "4",
+          "estado": "Activo",
+          "muestra": "No",
+          "filas": 2,
+          "descripcion": "CAJA DE CARTÓN CON BOLSA DE POLIÉSTER - ALUMINIO - POLIETILENO XSIN DATO24 AMPOULEPACK EN PLÁSTICOS DE POLIETILENO DE BAJA DENSIDAD"
+        },
+        {
+          "consecutivo": "5",
+          "estado": "Activo",
+          "muestra": "No",
+          "filas": 2,
+          "descripcion": "CAJA DE CARTÓN CON BOLSA DE POLIÉSTER - ALUMINIO - POLIETILENO XSIN DATO40 AMPOULEPACK EN PLÁSTICOS DE POLIETILENO DE BAJA DENSIDAD"
+        },
+        {
+          "consecutivo": "6",
+          "estado": "Activo",
+          "muestra": "Si",
+          "filas": 2,
+          "descripcion": "MUESTRAS MÉDICA: CAJA DE CARTÓN CON BOLSA DE POLIÉSTER - ALUMINIO - POLIETILENO XSIN DATO8SIN DATOAMPOULEPACK EN PLÁSTICOS DE POLIETILENO DE BAJA DENSIDAD"
+        }
+      ]
+    },
+    {
+      "reutilizado": true,
+      "expediente": "200366",
+      "producto": "ONDAX® TABLETAS RECUBIERTAS 4 MG",
+      "atc": "A04AA01",
+      "registro": "INVIMA 2017M-004936-R2",
+      "titular": "MEGALABS COLOMBIA S.A.S",
+      "forma": "TABLETA RECUBIERTA",
+      "modalidad": "FABRICAR Y VENDER",
+      "vias": [
+        "ORAL"
+      ],
+      "ingredientes": [
+        [
+          "ONDANSETRON CLORHIDRATO DIHIDRATO 5.00 MG EQUIVALENTE A ONDANSETRON BASE",
+          "4",
+          "mg",
+          "TABLETA RECUBIERTA"
+        ]
+      ],
+      "filas": 8,
+      "registro_noviembre": {
+        "id": "146422",
+        "pagina": 35,
+        "fila": 732,
+        "linea": "732         200366                                        DIHIDRATO 5,00 MG EQUIVALENTE A     INVIMA 2017M-004936-R2          Vigente          FABRICAR Y VENDER          MEGALABS COLOMBIA S.A.S"
+      },
+      "grupo": "tableta4",
+      "activacion": false,
+      "inserto_final_local_verificado": false,
+      "cum": [
+        {
+          "consecutivo": "1",
+          "estado": "Activo",
+          "muestra": "No",
+          "filas": 2,
+          "descripcion": "CAJA POR 10 TABLETAS RECUBIERTAS EN BLISTER PVC AMBAR/ALUMINIO"
+        },
+        {
+          "consecutivo": "2",
+          "estado": "Activo",
+          "muestra": "Si",
+          "filas": 2,
+          "descripcion": "MUESTRA MEDICA: CAJA POR 10 TABLETAS RECUBIERTAS EN BLISTER PVC AMBAR/ALUMINIO"
+        },
+        {
+          "consecutivo": "3",
+          "estado": "Activo",
+          "muestra": "No",
+          "filas": 2,
+          "descripcion": "PRESENTACIÓN INSTITUCIONAL: CAJA POR 10 TABLETAS RECUBIERTAS EN BLISTER PVC AMBAR/ALUMINIO"
+        },
+        {
+          "consecutivo": "4",
+          "estado": "Activo",
+          "muestra": "Si",
+          "filas": 2,
+          "descripcion": "MUESTRA MÉDICA: CAJA POR 4 TABLETAS EN BLISTER PVC AMBAR/ALUMINIO."
+        }
+      ]
+    },
+    {
+      "reutilizado": true,
+      "expediente": "19968954",
+      "producto": "ONDAX® 8 MG TABLETAS",
+      "atc": "A04AA01",
+      "registro": "INVIMA 2019M-0006738-R1",
+      "titular": "MEGALABS COLOMBIA S.A.S",
+      "forma": "TABLETA CUBIERTA CON PELICULA",
+      "modalidad": "FABRICAR Y VENDER",
+      "vias": [
+        "ORAL"
+      ],
+      "ingredientes": [
+        [
+          "ONDANSETRON CLORHIDRATO DIHIDRATOEQUIVALENTE AONDANSETRON BASE",
+          "8",
+          "mg",
+          "TABLETA CUBIERTA CON PELÍCULA"
+        ]
+      ],
+      "filas": 8,
+      "registro_noviembre": {
+        "id": "146422",
+        "pagina": 112,
+        "fila": 2347,
+        "linea": "2347        19968954        ONDAX® 8 MG TABLETAS            DIHIDRATO EQUIVALENTE A         INVIMA 2019M-0006738-R1         Vigente      FABRICAR Y VENDER     MEGALABS COLOMBIA S.A.S"
+      },
+      "grupo": "tableta8",
+      "activacion": false,
+      "inserto_final_local_verificado": false,
+      "cum": [
+        {
+          "consecutivo": "1",
+          "estado": "Activo",
+          "muestra": "No",
+          "filas": 2,
+          "descripcion": "CAJA X 10 TABLETAS EN BLISTER ALUMINIO/PVC ÁMBAR."
+        },
+        {
+          "consecutivo": "2",
+          "estado": "Inactivo",
+          "muestra": "Si",
+          "filas": 2,
+          "descripcion": "MUESTRA MÉDICA: CAJA X 10 TABLETAS EN BLISTER ALUMINIO/PVC ÁMBAR."
+        },
+        {
+          "consecutivo": "3",
+          "estado": "Activo",
+          "muestra": "Si",
+          "filas": 2,
+          "descripcion": "MUESTRA MEDICA: CAJA PLEGADIZA POR 4 TABLETAS EN BLISTER ALUMINIO/PVC AMBAR"
+        },
+        {
+          "consecutivo": "4",
+          "estado": "Activo",
+          "muestra": "Si",
+          "filas": 2,
+          "descripcion": "MUESTRA MÉDICA: CAJA PLEGADIZA POR 10 TABLETAS EN BLÍSTER DE ALUMINIO/PVC ÁMBAR."
+        }
+      ]
+    },
+    {
+      "reutilizado": true,
+      "expediente": "19984840",
+      "producto": "ONCOEMET®",
+      "atc": "A04AA01",
+      "registro": "INVIMA 2023M-0007985-R2",
+      "titular": "CIPLA LIMITED",
+      "forma": "TABLETA",
+      "modalidad": "IMPORTAR Y VENDER",
+      "vias": [
+        "ORAL"
+      ],
+      "ingredientes": [
+        [
+          "ONDANSETRON HIDROCLORURO DIHYDRATO 10MG EQUIVALENTE A ONDANSETRON",
+          "8",
+          "mg",
+          "TABLETA"
+        ]
+      ],
+      "filas": 60,
+      "registro_noviembre": {
+        "id": "146422",
+        "pagina": 130,
+        "fila": 2714,
+        "linea": "2714        19984840             ONCOEMET®               DIHYDRATO 10MG EQUIVALENTE A      INVIMA 2023M-0007985-R2        Vigente         IMPORTAR Y VENDER                CIPLA LIMITED"
+      },
+      "grupo": "tableta8",
+      "activacion": false,
+      "inserto_final_local_verificado": false,
+      "cum": [
+        {
+          "consecutivo": "1",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "filas": 2,
+          "descripcion": "CAJA X 1 BLISTER PVC/PVDC/ALU X 10 TABLETAS"
+        },
+        {
+          "consecutivo": "2",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "filas": 2,
+          "descripcion": "CAJA X 2 BLISTER PVC/PVDC/ALU X 10 TABLETAS"
+        },
+        {
+          "consecutivo": "3",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "filas": 2,
+          "descripcion": "CAJA X 3 BLISTER PVC/PVDC/ALU X 10 TABLETAS"
+        },
+        {
+          "consecutivo": "4",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "filas": 2,
+          "descripcion": "CAJA X 4 BLISTER PVC/PVDC/ALU X 10 TABLETAS"
+        },
+        {
+          "consecutivo": "5",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "filas": 2,
+          "descripcion": "CAJA X 5SIN DATOBLISTER PVC/PVDC/ALU X 10 TABLETAS"
+        },
+        {
+          "consecutivo": "6",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "filas": 2,
+          "descripcion": "CAJA X 20SIN DATOBLISTER PVC/PVDC/ALU X 10 TABLETAS"
+        },
+        {
+          "consecutivo": "7",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "filas": 2,
+          "descripcion": "USO INSTITUCIONAL: CAJA X 1 BLISTER PVC/PVDC/ALUMINIO X 10 TABLETAS"
+        },
+        {
+          "consecutivo": "8",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "filas": 2,
+          "descripcion": "USO INSTITUCIONAL: CAJA X 2 BLISTER PVC/PVDC/ALUMINIO X 10 TABLETAS"
+        },
+        {
+          "consecutivo": "9",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "filas": 2,
+          "descripcion": "USO INSTITUCIONAL: CAJA X 3 BLISTER PVC/PVDC/ALUMINIO X 10 TABLETAS"
+        },
+        {
+          "consecutivo": "10",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "filas": 2,
+          "descripcion": "USO INSTITUCIONAL: CAJA X 4 BLISTER PVC/PVDC/ALUMINIO X 10 TABLETAS"
+        },
+        {
+          "consecutivo": "11",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "filas": 2,
+          "descripcion": "USO INSTITUCIONAL: CAJA X 5 BLISTER PVC/PVDC/ALUMINIO X 10 TABLETAS"
+        },
+        {
+          "consecutivo": "12",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "filas": 2,
+          "descripcion": "USO INSTITUCIONAL: CAJA X 20 BLISTER PVC/PVDC/ALUMINIO X 10 TABLETAS"
+        },
+        {
+          "consecutivo": "13",
+          "estado": "Inactivo",
+          "muestra": "Si",
+          "filas": 2,
+          "descripcion": "MUESTRA MÉDICA: CAJA X 1 BLISTER PVC/PVDC/ALUMINIO X 10 TABLETAS"
+        },
+        {
+          "consecutivo": "14",
+          "estado": "Inactivo",
+          "muestra": "Si",
+          "filas": 2,
+          "descripcion": "MUESTRA MÉDICA: CAJA X 2 BLISTER PVC/PVDC/ALUMINIO X 10 TABLETAS"
+        },
+        {
+          "consecutivo": "15",
+          "estado": "Inactivo",
+          "muestra": "Si",
+          "filas": 2,
+          "descripcion": "MUESTRA MÉDICA: CAJA X 3 BLISTER PVC/PVDC/ALUMINIO X 10 TABLETAS"
+        },
+        {
+          "consecutivo": "16",
+          "estado": "Inactivo",
+          "muestra": "Si",
+          "filas": 2,
+          "descripcion": "MUESTRA MÉDICA: CAJA X 4 BLISTER PVC/PVDC/ALUMINIO X 10 TABLETAS"
+        },
+        {
+          "consecutivo": "17",
+          "estado": "Inactivo",
+          "muestra": "Si",
+          "filas": 2,
+          "descripcion": "MUESTRA MÉDICA: CAJA X 5 BLISTER PVC/PVDC/ALUMINIO X 10 TABLETAS"
+        },
+        {
+          "consecutivo": "18",
+          "estado": "Inactivo",
+          "muestra": "Si",
+          "filas": 2,
+          "descripcion": "MUESTRA MÉDICA: CAJA X 20 BLISTER PVC/PVDC/ALUMINIO X 10 TABLETAS"
+        },
+        {
+          "consecutivo": "19",
+          "estado": "Activo",
+          "muestra": "No",
+          "filas": 2,
+          "descripcion": "CAJA X 1 BLISTER ALU - ALU 3 CAPAS POR 10 TABLETAS"
+        },
+        {
+          "consecutivo": "20",
+          "estado": "Activo",
+          "muestra": "No",
+          "filas": 2,
+          "descripcion": "CAJA X 2 BLISTER ALU - ALU 3 CAPAS POR 10 TABLETAS"
+        },
+        {
+          "consecutivo": "21",
+          "estado": "Activo",
+          "muestra": "No",
+          "filas": 2,
+          "descripcion": "CAJA X 3 BLISTER ALU - ALU 3 CAPAS POR 10 TABLETAS"
+        },
+        {
+          "consecutivo": "22",
+          "estado": "Activo",
+          "muestra": "No",
+          "filas": 2,
+          "descripcion": "CAJA X 4 BLISTER ALU - ALU 3 CAPAS POR 10 TABLETAS"
+        },
+        {
+          "consecutivo": "23",
+          "estado": "Activo",
+          "muestra": "No",
+          "filas": 2,
+          "descripcion": "CAJA X 5 BLISTER ALU - ALU 3 CAPAS POR 10 TABLETAS"
+        },
+        {
+          "consecutivo": "24",
+          "estado": "Activo",
+          "muestra": "No",
+          "filas": 2,
+          "descripcion": "CAJA X 20 BLISTER ALU - ALU 3 CAPAS POR 10 TABLETAS"
+        },
+        {
+          "consecutivo": "25",
+          "estado": "Activo",
+          "muestra": "Si",
+          "filas": 2,
+          "descripcion": "MUESTRA MEDICA. CAJA X 1 BLISTER ALU - ALU 3 CAPAS POR 10 TABLETAS"
+        },
+        {
+          "consecutivo": "26",
+          "estado": "Activo",
+          "muestra": "Si",
+          "filas": 2,
+          "descripcion": "MUESTRA MEDICA. CAJA X 2 BLISTER ALU - ALU 3 CAPAS POR 10 TABLETAS"
+        },
+        {
+          "consecutivo": "27",
+          "estado": "Activo",
+          "muestra": "Si",
+          "filas": 2,
+          "descripcion": "MUESTRA MEDICA. CAJA X 3 BLISTER ALU - ALU 3 CAPAS POR 10 TABLETAS"
+        },
+        {
+          "consecutivo": "28",
+          "estado": "Activo",
+          "muestra": "Si",
+          "filas": 2,
+          "descripcion": "MUESTRA MEDICA. CAJA X 4 BLISTER ALU - ALU 3 CAPAS POR 10 TABLETAS"
+        },
+        {
+          "consecutivo": "29",
+          "estado": "Activo",
+          "muestra": "Si",
+          "filas": 2,
+          "descripcion": "MUESTRA MEDICA. CAJA X 5 BLISTER ALU - ALU 3 CAPAS POR 10 TABLETAS"
+        },
+        {
+          "consecutivo": "30",
+          "estado": "Activo",
+          "muestra": "Si",
+          "filas": 2,
+          "descripcion": "MUESTRA MEDICA. CAJA X 20 BLISTER ALU - ALU 3 CAPAS POR 10 TABLETAS"
+        }
+      ]
+    },
+    {
+      "reutilizado": true,
+      "expediente": "20010204",
+      "producto": "ONDANSETRON 8MG/4ML",
+      "atc": "A04AA01",
+      "registro": "INVIMA 2020M-0010649-R1",
+      "titular": "LABORATORIO SANDERSON S.A.",
+      "forma": "SOLUCION INYECTABLE",
+      "modalidad": "IMPORTAR Y VENDER",
+      "vias": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "ingredientes": [
+        [
+          "ONDANSETRON CLORHIDRATO EQUIVALENTE A ONDANSETRON",
+          "8",
+          "mg",
+          "CADA AMPOLLA DE 4 ML:"
+        ]
+      ],
+      "filas": 8,
+      "registro_noviembre": {
+        "id": "146422",
+        "pagina": 165,
+        "fila": 3455,
+        "linea": "3455        20010204        ONDANSETRON 8MG/4ML                                            INVIMA 2020M-0010649-R1        Vigente      IMPORTAR Y VENDER   LABORATORIO SANDERSON S.A."
+      },
+      "grupo": "iv_2mg_ml_8mg",
+      "activacion": false,
+      "inserto_final_local_verificado": false,
+      "cum": [
+        {
+          "consecutivo": "1",
+          "estado": "Activo",
+          "muestra": "No",
+          "filas": 4,
+          "descripcion": "CAJA POR 10 AMPOLLAS DE VIDRIO TIPO I POR 4 ML CADA AMPOLLA"
+        },
+        {
+          "consecutivo": "2",
+          "estado": "Activo",
+          "muestra": "No",
+          "filas": 4,
+          "descripcion": "CAJA X 100 AMPOLLAS DE VIDRIO TIPO I POR 4 ML CADA AMPOLLA"
+        }
+      ]
+    },
+    {
+      "reutilizado": true,
+      "expediente": "20065058",
+      "producto": "ONDANSETRON 8MG/4ML",
+      "atc": "A04AA01",
+      "registro": "INVIMA 2020M-0015228-R1",
+      "titular": "LABORATORIOS MEDIFARMA S.A.S",
+      "forma": "SOLUCION INYECTABLE",
+      "modalidad": "FABRICAR Y VENDER",
+      "vias": [
+        "INTRAVENOSA"
+      ],
+      "ingredientes": [
+        [
+          "ONDANSETRON CLORHIDRATO DIHIDRATO 9.976 MG (EQUIVALENTE A ONDANSETRON)",
+          "8",
+          "mg",
+          "AMPOLLA X 4ML"
+        ]
+      ],
+      "filas": 7,
+      "registro_noviembre": {
+        "id": "146422",
+        "pagina": 226,
+        "fila": 4738,
+        "linea": "4738        20065058         ONDANSETRON 8MG/4ML           DIHIDRATO 9,976 MG (EQUIVALENTE    INVIMA 2020M-0015228-R1         Vigente         FABRICAR Y VENDER       LABORATORIOS MEDIFARMA S.A.S"
+      },
+      "grupo": "iv_2mg_ml_8mg",
+      "activacion": false,
+      "inserto_final_local_verificado": false,
+      "cum": [
+        {
+          "consecutivo": "1",
+          "estado": "Activo",
+          "muestra": "No",
+          "filas": 1,
+          "descripcion": "CAJA DE CARTÓN LISO X 10SIN DATOAMPOLLAS DE POLIETILENO DE BAJA DENSIDAD PEBD X 4ML."
+        },
+        {
+          "consecutivo": "2",
+          "estado": "Activo",
+          "muestra": "No",
+          "filas": 1,
+          "descripcion": "CAJA DE CARTÓN LISO X 25SIN DATOAMPOLLAS DE POLIETILENO DE BAJA DENSIDAD PEBD X 4ML."
+        },
+        {
+          "consecutivo": "3",
+          "estado": "Activo",
+          "muestra": "No",
+          "filas": 1,
+          "descripcion": "CAJA DE CARTÓN LISO X 50SIN DATOAMPOLLAS DE POLIETILENO DE BAJA DENSIDAD PEBD X 4ML."
+        },
+        {
+          "consecutivo": "4",
+          "estado": "Activo",
+          "muestra": "No",
+          "filas": 1,
+          "descripcion": "CAJA DE CARTÓN LISO X 100 AMPOLLAS DE POLIETILENO DE BAJA DENSIDAD PEBD X 4ML."
+        },
+        {
+          "consecutivo": "5",
+          "estado": "Activo",
+          "muestra": "No",
+          "filas": 1,
+          "descripcion": "CAJA DE CARTÓN LISO X 24 AMPOLLAS DE POLIETILENO DE BAJA DENSIDAD (PEBD) X 4ML."
+        },
+        {
+          "consecutivo": "6",
+          "estado": "Activo",
+          "muestra": "No",
+          "filas": 1,
+          "descripcion": "CAJA DE CARTÓN LISO X 48 AMPOLLAS DE POLIETILENO DE BAJA DENSIDAD (PEBD) X 4ML."
+        },
+        {
+          "consecutivo": "7",
+          "estado": "Activo",
+          "muestra": "No",
+          "filas": 1,
+          "descripcion": "CAJA DE CARTÓN LISO X 96 AMPOLLAS DE POLIETILENO DE BAJA DENSIDAD (PEBD) X 4ML."
+        }
+      ]
+    },
+    {
+      "reutilizado": true,
+      "expediente": "20068642",
+      "producto": "ONDANSETRON 8MG/4ML",
+      "atc": "A04AA01",
+      "registro": "INVIMA 2014M-0015466",
+      "titular": "BLAU FARMACÉUTICA COLOMBIA S.A.S.",
+      "forma": "SOLUCION INYECTABLE",
+      "modalidad": "IMPORTAR Y VENDER",
+      "vias": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "ingredientes": [
+        [
+          "ONDANSETRON CLORHIDRATO EQUIVALENTE A ONDANSETRON",
+          "8",
+          "mg",
+          "AMPOLLA POR 4 ML"
+        ]
+      ],
+      "filas": 12,
+      "registro_noviembre": {
+        "id": "146422",
+        "pagina": 231,
+        "fila": 4843,
+        "linea": "4843        20068642       ONDANSETRON 8MG/4ML                                           INVIMA 2014M-0015466          Vigente          IMPORTAR Y VENDER"
+      },
+      "grupo": "iv_2mg_ml_8mg",
+      "activacion": false,
+      "inserto_final_local_verificado": false,
+      "cum": [
+        {
+          "consecutivo": "1",
+          "estado": "Activo",
+          "muestra": "No",
+          "filas": 4,
+          "descripcion": "CAJA X 1 AMPOLLASIN DATODE VIDRIO TIPO I COLOR AMBAR"
+        },
+        {
+          "consecutivo": "2",
+          "estado": "Activo",
+          "muestra": "No",
+          "filas": 4,
+          "descripcion": "CAJA XSIN DATO20SIN DATOAMPOLLAS DE VIDRIO TIPO I COLOR AMBAR"
+        },
+        {
+          "consecutivo": "3",
+          "estado": "Activo",
+          "muestra": "No",
+          "filas": 4,
+          "descripcion": "CAJA X 100 AMPOLLASSIN DATODE VIDRIO TIPO I COLOR AMBAR"
+        }
+      ]
+    },
+    {
+      "reutilizado": true,
+      "expediente": "20082646",
+      "producto": "VONAU FLASH® 4 MG TABLETA DE DESINTEGRACION ORAL",
+      "atc": "A04AA01",
+      "registro": "INVIMA 2020M-0019664",
+      "titular": "FARMA DE COLOMBIA S.A.S.",
+      "forma": "TABLETA ORODISPERSABLE",
+      "modalidad": "IMPORTAR Y VENDER",
+      "vias": [
+        "ORAL"
+      ],
+      "ingredientes": [
+        [
+          "ONDANSETRON CLORHIDRATO DIHIDRATADO 5 MG EQUIVALENTE A ONDASETRON",
+          "4",
+          "mg",
+          "POR CADA TABLETA ORODISPERSABLE"
+        ]
+      ],
+      "filas": 6,
+      "registro_noviembre": {
+        "id": "146422",
+        "pagina": 245,
+        "fila": 5129,
+        "linea": "5129        20082646                                       DIHIDRATADO 5 MG EQUIVALENTE A        INVIMA 2020M-0019664           Vigente         IMPORTAR Y VENDER          FARMA DE COLOMBIA S.A.S."
+      },
+      "grupo": "odt4",
+      "activacion": false,
+      "inserto_final_local_verificado": false,
+      "cum": [
+        {
+          "consecutivo": "1",
+          "estado": "Activo",
+          "muestra": "No",
+          "filas": 2,
+          "descripcion": "CAJA PLEGADIZA CON TIRA EN ALUMINIO/ALUMINO POR 10 TABLETAS (IUM 1O1029461001100)"
+        },
+        {
+          "consecutivo": "2",
+          "estado": "Activo",
+          "muestra": "Si",
+          "filas": 2,
+          "descripcion": "MUESTRA MEDICA: CAJA PLEGADIZA CON TIRA EN ALUMINIO/ALUMINO POR 10 TABLETAS (IUM 1O1029461001101)"
+        },
+        {
+          "consecutivo": "3",
+          "estado": "Activo",
+          "muestra": "Si",
+          "filas": 2,
+          "descripcion": "MUESTRA MEDICA: CAJA PLEGADIZA CON TIRA EN ALUMINIO/ALUMINO POR 4 TABLETAS (IUM 1O1029461001102)"
+        }
+      ]
+    },
+    {
+      "reutilizado": true,
+      "expediente": "20095751",
+      "producto": "BLOKSER",
+      "atc": "A04AA01",
+      "registro": "INVIMA 2022M-0017422-R1",
+      "titular": "BAXTER PHARMACEUTICALS INDIA PRIVATE LIMITED",
+      "forma": "SOLUCION INYECTABLE",
+      "modalidad": "IMPORTAR Y VENDER",
+      "vias": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "ingredientes": [
+        [
+          "CLOHIDRATO DE ONDANSETRON DIHIDRATADO EQUIVALENTE A ONDANSETRON",
+          "8",
+          "mg",
+          "AMPOLLA POR 4 ML"
+        ]
+      ],
+      "filas": 24,
+      "registro_noviembre": {
+        "id": "146422",
+        "pagina": 260,
+        "fila": 5452,
+        "linea": "5452        20095751              BLOKSER                  DIHIDRATADO EQUIVALENTE A         INVIMA 2022M-0017422-R1         Vigente          IMPORTAR Y VENDER"
+      },
+      "grupo": "iv_2mg_ml_8mg",
+      "activacion": false,
+      "inserto_final_local_verificado": false,
+      "cum": [
+        {
+          "consecutivo": "1",
+          "estado": "Activo",
+          "muestra": "No",
+          "filas": 4,
+          "descripcion": "CAJA POR 1 BLISTER PACK CON 5 AMPOLLAS DE VIDRIO TIPO I POR 4 ML"
+        },
+        {
+          "consecutivo": "2",
+          "estado": "Activo",
+          "muestra": "No",
+          "filas": 4,
+          "descripcion": "CAJA POR 2 BLISTER PACK CADA UNO CON 5 AMPOLLAS DE VIDRIO TIPO I POR 4 ML"
+        },
+        {
+          "consecutivo": "3",
+          "estado": "Activo",
+          "muestra": "No",
+          "filas": 4,
+          "descripcion": "CAJA POR 5 BLISTER PACK CADA UNO CON 5 AMPOLLAS DE VIDRIO TIPO I POR 4 ML"
+        },
+        {
+          "consecutivo": "4",
+          "estado": "Activo",
+          "muestra": "No",
+          "filas": 4,
+          "descripcion": "CAJA POR 1 BLISTER PACK CON 5 AMPOLLAS DE VIDRIO TIPO I POR 2 ML"
+        },
+        {
+          "consecutivo": "5",
+          "estado": "Activo",
+          "muestra": "No",
+          "filas": 4,
+          "descripcion": "CAJA POR 2 BLISTER PACK CADA UNO CON 5 AMPOLLAS DE VIDRIO TIPO I POR 2 ML"
+        },
+        {
+          "consecutivo": "6",
+          "estado": "Activo",
+          "muestra": "No",
+          "filas": 4,
+          "descripcion": "CAJA POR 5 BLISTER PACK CADA UNO CON 5 AMPOLLAS DE VIDRIO TIPO I POR 2 ML"
+        }
+      ]
+    },
+    {
+      "reutilizado": true,
+      "expediente": "20106244",
+      "producto": "CYSTRON® SOLUCION INYECTABLE 4 MG/2ML",
+      "atc": "A04AA01",
+      "registro": "INVIMA 2017M-0017739",
+      "titular": "HB HUMAN BIOSCIENCE S.A.S.",
+      "forma": "SOLUCION INYECTABLE",
+      "modalidad": "IMPORTAR Y VENDER",
+      "vias": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "ingredientes": [
+        [
+          "ONDANSETRON CLORHIDRATO DIHIDRATO 4.988 MG EQUIVALENTE A ONDANSETRON",
+          "4",
+          "mg",
+          "AMPOLLA POR 2 ML"
+        ]
+      ],
+      "filas": 4,
+      "registro_noviembre": {
+        "id": "146422",
+        "pagina": 275,
+        "fila": 5759,
+        "linea": "5759        20106244                                    DIHIDRATO 4,988 MG EQUIVALENTE A        INVIMA 2017M-0017739          Vigente      IMPORTAR Y VENDER     HB HUMAN BIOSCIENCE S.A.S."
+      },
+      "grupo": "iv_2mg_ml_4mg",
+      "activacion": false,
+      "inserto_final_local_verificado": false,
+      "cum": [
+        {
+          "consecutivo": "1",
+          "estado": "Activo",
+          "muestra": "No",
+          "filas": 4,
+          "descripcion": "CAJA PLEGADIZA MAS BANDEJA EN PVC. CON 6 AMPOLLAS DE VIDRIO TIPO I. CONTENIDO EN 2 ML DE SOLUCIÓN INYECTABLE CADA UNO."
+        }
+      ]
+    },
+    {
+      "reutilizado": true,
+      "expediente": "20106247",
+      "producto": "CYSTRON ®-SOLUCION INYECTABLE 8 MG/4ML.",
+      "atc": "A04AA01",
+      "registro": "INVIMA 2017M-0017735",
+      "titular": "HB HUMAN BIOSCIENCE S.A.S.",
+      "forma": "SOLUCION INYECTABLE",
+      "modalidad": "IMPORTAR Y VENDER",
+      "vias": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "ingredientes": [
+        [
+          "ONDANSETRON CLORHIDRATO DIHIDRATO 9.977 MG EQUIVALENTE AONDANSETRON",
+          "8",
+          "mg",
+          "AMPOLLA POR 4 ML"
+        ]
+      ],
+      "filas": 4,
+      "registro_noviembre": {
+        "id": "146422",
+        "pagina": 275,
+        "fila": 5760,
+        "linea": "5760        20106247                                    DIHIDRATO 9,977 MG EQUIVALENTE A        INVIMA 2017M-0017735          Vigente      IMPORTAR Y VENDER     HB HUMAN BIOSCIENCE S.A.S."
+      },
+      "grupo": "iv_2mg_ml_8mg",
+      "activacion": false,
+      "inserto_final_local_verificado": false,
+      "cum": [
+        {
+          "consecutivo": "1",
+          "estado": "Activo",
+          "muestra": "No",
+          "filas": 4,
+          "descripcion": "CAJA PLEGADIZA MÁS BANDEJA EN PVC. CON 5 AMPOLLAS DE VIDRIO TIPO I CON UN ANILLO DE COLOR ROJO. CONTENIDO EN 4 ML DE SOLUCIÓN INYECTABLE CADA UNO."
+        }
+      ]
+    },
+    {
+      "reutilizado": true,
+      "expediente": "20125314",
+      "producto": "ONDANSETRON SOLUCIÓN INYECTABLE 8 MG/4 ML",
+      "atc": "A04AA01",
+      "registro": "INVIMA 2023M-0018493-R1",
+      "titular": "LABORATORIO BIOSANO S.A.",
+      "forma": "SOLUCION INYECTABLE",
+      "modalidad": "IMPORTAR Y VENDER",
+      "vias": [
+        "INTRAVENOSA"
+      ],
+      "ingredientes": [
+        [
+          "ONDANSETRON CLORHIDRATO DIHIDRATO 10 MG EQUIVALENTE A ONDANSETRON BASE",
+          "8",
+          "mg",
+          "4 ML DE SOLUCION INYECTABLE"
+        ]
+      ],
+      "filas": 9,
+      "registro_noviembre": {
+        "id": "146422",
+        "pagina": 294,
+        "fila": 6163,
+        "linea": "6163        20125314                                      DIHIDRATO 10 MG EQUIVALENTE A    INVIMA 2023M-0018493-R1        Vigente      IMPORTAR Y VENDER     LABORATORIO BIOSANO S.A."
+      },
+      "grupo": "iv_2mg_ml_8mg",
+      "activacion": false,
+      "inserto_final_local_verificado": false,
+      "cum": [
+        {
+          "consecutivo": "1",
+          "estado": "Activo",
+          "muestra": "No",
+          "filas": 3,
+          "descripcion": "CAJA DE CARTÓN POR 10 AMPOLLAS DE VIDRIO BOROSILICATO ÁMBAR TIPO I. ROTULADA. CONTENIENDO 4 ML DE SOLUCIÓN INYECTABLE. DENTRO DE UN BLISTERPACK DE PAPEL PVC."
+        },
+        {
+          "consecutivo": "2",
+          "estado": "Activo",
+          "muestra": "No",
+          "filas": 3,
+          "descripcion": "CAJA X 100 AMPOLLAS DE VIDRIO BOROSILICATO TIPO I ÁMBAR CONTENIENDO 4ML DE SOLUCIÓN INYECTABLE DENTRO DE UN BLÍSTER PACK DE PVC"
+        },
+        {
+          "consecutivo": "3",
+          "estado": "Activo",
+          "muestra": "No",
+          "filas": 3,
+          "descripcion": "CAJA X 100 AMPOLLAS DE VIDRIO BOROSILICATO TIPO I ÁMBAR CONTENIENDO 4ML DE SOLUCIÓN INYECTABLE EN TERMOFORMADO"
+        }
+      ]
+    },
+    {
+      "reutilizado": true,
+      "expediente": "20146534",
+      "producto": "VONAU FLASH® 8 MG TABLETA DE DESINTEGRACION ORAL",
+      "atc": "A04AA01",
+      "registro": "INVIMA 2020M-0019620",
+      "titular": "FARMA DE COLOMBIA S.A.S.",
+      "forma": "TABLETA ORODISPERSABLE",
+      "modalidad": "IMPORTAR Y VENDER",
+      "vias": [
+        "ORAL"
+      ],
+      "ingredientes": [
+        [
+          "ONDANSETRON CLORHIDRATO DIHIDRATADO 10 MG EQUIVALENTE A ONDASETRON",
+          "8",
+          "mg",
+          "POR CADA TABLETA DE DESINTEGRACIÓN ORAL"
+        ]
+      ],
+      "filas": 6,
+      "registro_noviembre": {
+        "id": "146422",
+        "pagina": 318,
+        "fila": 6675,
+        "linea": "6675        20146534                                     DIHIDRATADO 10 MG EQUIVALENTE A       INVIMA 2020M-0019620          Vigente         IMPORTAR Y VENDER          FARMA DE COLOMBIA S.A.S."
+      },
+      "grupo": "odt8",
+      "activacion": false,
+      "inserto_final_local_verificado": false,
+      "cum": [
+        {
+          "consecutivo": "1",
+          "estado": "Activo",
+          "muestra": "No",
+          "filas": 2,
+          "descripcion": "CAJA PLEGADIZA CON TIRA EN ALUMINIO/ALUMINIO POR 10 TABLETAS (IUM 1O1029481001100)"
+        },
+        {
+          "consecutivo": "2",
+          "estado": "Activo",
+          "muestra": "Si",
+          "filas": 2,
+          "descripcion": "MUESTRA MEDICA: CAJA PLEGADIZA CON TIRA EN ALUMINIO/ALUMINIO POR 4 TABLETAS (IUM 1O1029481001102)"
+        },
+        {
+          "consecutivo": "3",
+          "estado": "Activo",
+          "muestra": "Si",
+          "filas": 2,
+          "descripcion": "MUESTRA MEDICA: CAJA PLEGADIZA CON TIRA EN ALUMINIO/ALUMINIO POR 10 TABLETAS (IUM 1O1029481001101)"
+        }
+      ]
+    },
+    {
+      "reutilizado": true,
+      "expediente": "20149016",
+      "producto": "CYSTRON® 8 MG TABLETA ORODISPERSABLE",
+      "atc": "A04AA01",
+      "registro": "INVIMA 2019M-0019468",
+      "titular": "HB HUMAN BIOSCIENCE S.A.S.",
+      "forma": "TABLETA ORODISPERSABLE",
+      "modalidad": "IMPORTAR Y VENDER",
+      "vias": [
+        "ORAL"
+      ],
+      "ingredientes": [
+        [
+          "ONDANSETRON",
+          "8",
+          "mg",
+          "TABLETA"
+        ]
+      ],
+      "filas": 2,
+      "registro_noviembre": {
+        "id": "146422",
+        "pagina": 321,
+        "fila": 6728,
+        "linea": "6728        20149016                                           ONDANSETRON              INVIMA 2019M-0019468        Vigente      IMPORTAR Y VENDER     HB HUMAN BIOSCIENCE S.A.S."
+      },
+      "grupo": "odt8",
+      "activacion": false,
+      "inserto_final_local_verificado": false,
+      "cum": [
+        {
+          "consecutivo": "1",
+          "estado": "Activo",
+          "muestra": "No",
+          "filas": 2,
+          "descripcion": "101029481000100- CAJA PLEGADIZA POR 30 TABLETAS ORODISPERSABLES. EN 3 BLÍSTER DE ALUMINIO- ALUMINIO E INSERTO"
+        }
+      ]
+    },
+    {
+      "reutilizado": true,
+      "expediente": "20149018",
+      "producto": "CYSTRON® 4 MG TABLETA ORODISPERSABLE",
+      "atc": "A04AA01",
+      "registro": "INVIMA 2019M-0019423",
+      "titular": "HB HUMAN BIOSCIENCE S.A.S.",
+      "forma": "TABLETA ORODISPERSABLE",
+      "modalidad": "IMPORTAR Y VENDER",
+      "vias": [
+        "ORAL"
+      ],
+      "ingredientes": [
+        [
+          "ONDANSETRON",
+          "4",
+          "mg",
+          "TABLETA"
+        ]
+      ],
+      "filas": 2,
+      "registro_noviembre": {
+        "id": "146422",
+        "pagina": 321,
+        "fila": 6729,
+        "linea": "6729        20149018                                           ONDANSETRON              INVIMA 2019M-0019423        Vigente      IMPORTAR Y VENDER     HB HUMAN BIOSCIENCE S.A.S."
+      },
+      "grupo": "odt4",
+      "activacion": false,
+      "inserto_final_local_verificado": false,
+      "cum": [
+        {
+          "consecutivo": "1",
+          "estado": "Activo",
+          "muestra": "No",
+          "filas": 2,
+          "descripcion": "101029461000100 - CAJA PLEGADIZA POR 30 TABLETAS ORODISPERSABLES. EN 3 BLÍSTER DE ALUMINIO- ALUMINIO E INSERTO"
+        }
+      ]
+    },
+    {
+      "reutilizado": true,
+      "expediente": "20222394",
+      "producto": "TROYSETRON®",
+      "atc": "A04AA01",
+      "registro": "INVIMA 2025M-0021890",
+      "titular": "TROIKAA PHARMACEUTICAL LIMITED",
+      "forma": "SOLUCION INYECTABLE",
+      "modalidad": "IMPORTAR Y VENDER",
+      "vias": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ],
+      "ingredientes": [
+        [
+          "ONDANSETRON CLORHIDRATO DIHIDRATO 5 MG EQUIVALENTE A ONDANSETRON",
+          "4",
+          "mg",
+          "AMPOLLA POR 2ML"
+        ]
+      ],
+      "filas": 8,
+      "registro_noviembre": {
+        "id": "146422",
+        "pagina": 394,
+        "fila": 8264,
+        "linea": "8264        20222394             TROYSETRON®                DIHIDRATO 5 MG EQUIVALENTE A       INVIMA 2025M-0021890         Vigente      IMPORTAR Y VENDER   TROIKAA PHARMACEUTICAL LIMITED"
+      },
+      "grupo": "iv_2mg_ml_4mg",
+      "activacion": false,
+      "inserto_final_local_verificado": false,
+      "cum": [
+        {
+          "consecutivo": "1",
+          "estado": "Activo",
+          "muestra": "No",
+          "filas": 4,
+          "descripcion": "CAJA X 5 AMPOLLAS DE VIDRIO TIPO I FLINT CON OPC AMARILLO Y ANILLO AMARILLO X 2ML"
+        },
+        {
+          "consecutivo": "2",
+          "estado": "Activo",
+          "muestra": "No",
+          "filas": 4,
+          "descripcion": "CAJA X 5 AMPOLLAS DE VIDRIO TIPO I FLINT CON OPC AMARILLO Y ANILLO AMARILLO X 4ML"
+        }
+      ]
+    },
+    {
+      "reutilizado": true,
+      "expediente": "20274973",
+      "producto": "ONDANVITAE® ODT 4 MG TABLETAS ORODISPERSABLES",
+      "atc": "A04AA01",
+      "registro": "INVIMA 2026M-0022727",
+      "titular": "GALENICUM HEALTH COLOMBIA S.A.S.",
+      "forma": "TABLETA ORODISPERSABLE",
+      "modalidad": "IMPORTAR Y VENDER",
+      "vias": [
+        "ORAL"
+      ],
+      "ingredientes": [
+        [
+          "ONDANSETRON",
+          "4",
+          "mg",
+          "TABLETAS ORODISPERSABLES"
+        ]
+      ],
+      "filas": 8,
+      "registro_noviembre": {
+        "id": "146422",
+        "pagina": 441,
+        "fila": 9252,
+        "linea": "9252        20274973                                             ONDANSETRON             INVIMA 2026M-0022727         Vigente      IMPORTAR Y VENDER"
+      },
+      "grupo": "odt4",
+      "activacion": false,
+      "inserto_final_local_verificado": false,
+      "cum": [
+        {
+          "consecutivo": "1",
+          "estado": "Activo",
+          "muestra": "No",
+          "filas": 2,
+          "descripcion": "CAJA POR 30 TABLETAS ORODISPERSABLES. EN 3 BLÍSTER DE PVC/POLIAMIDA/LÁMINA DE ALUMINIO/POLIAMIDA/PVC GRIS. CON UN CIERRE EXTRAÍBLE DE PAPEL/PET/LÁMINA DE ALUMINIO BLANCA. POR 10 TABLETAS ORODISPERSABLES CADA UNO."
+        },
+        {
+          "consecutivo": "2",
+          "estado": "Activo",
+          "muestra": "No",
+          "filas": 2,
+          "descripcion": "CAJA POR 50 TABLETAS ORODISPERSABLES. EN 5 BLÍSTER DE PVC/POLIAMIDA/LÁMINA DE ALUMINIO/POLIAMIDA/PVC GRIS. CON UN CIERRE EXTRAÍBLE DE PAPEL/PET/LÁMINA DE ALUMINIO BLANCA. POR 10 TABLETAS ORODISPERSABLES CADA UNO."
+        },
+        {
+          "consecutivo": "3",
+          "estado": "Activo",
+          "muestra": "Si",
+          "filas": 2,
+          "descripcion": "MUESTRA MEDICA: CAJA POR 30 TABLETAS ORODISPERSABLES. EN 3 BLÍSTER DE PVC/POLIAMIDA/LÁMINA DE ALUMINIO/POLIAMIDA/PVC GRIS. CON UN CIERRE EXTRAÍBLE DE PAPEL/PET/LÁMINA DE ALUMINIO BLANCA. POR 10 TABLETAS ORODISPERSABLES CADA UNO."
+        },
+        {
+          "consecutivo": "4",
+          "estado": "Activo",
+          "muestra": "Si",
+          "filas": 2,
+          "descripcion": "MUESTRA MEDICA: CAJA POR 50 TABLETAS ORODISPERSABLES. EN 5 BLÍSTER DE PVC/POLIAMIDA/LÁMINA DE ALUMINIO/POLIAMIDA/PVC GRIS. CON UN CIERRE EXTRAÍBLE DE PAPEL/PET/LÁMINA DE ALUMINIO BLANCA. POR 10 TABLETAS ORODISPERSABLES CADA UNO."
+        }
+      ]
+    },
+    {
+      "reutilizado": true,
+      "expediente": "20275152",
+      "producto": "ONDANVITAE® ODT 8 MG TABLETAS ORODISPERSABLES",
+      "atc": "A04AA01",
+      "registro": "INVIMA 2026M-0022778",
+      "titular": "GALENICUM HEALTH COLOMBIA S.A.S.",
+      "forma": "TABLETA ORODISPERSABLE",
+      "modalidad": "IMPORTAR Y VENDER",
+      "vias": [
+        "ORAL"
+      ],
+      "ingredientes": [
+        [
+          "ONDANSETRON",
+          "8",
+          "mg",
+          "TABLETAS ORODISPERSABLES"
+        ]
+      ],
+      "filas": 8,
+      "registro_noviembre": {
+        "id": "146422",
+        "pagina": 441,
+        "fila": 9258,
+        "linea": "9258        20275152                                             ONDANSETRON             INVIMA 2026M-0022778         Vigente      IMPORTAR Y VENDER"
+      },
+      "grupo": "odt8",
+      "activacion": false,
+      "inserto_final_local_verificado": false,
+      "cum": [
+        {
+          "consecutivo": "1",
+          "estado": "Activo",
+          "muestra": "No",
+          "filas": 2,
+          "descripcion": "CAJA POR 30 TABLETAS ORODISPERSABLES. EN 3 BLÍSTER DE PVC/POLIAMIDA/LÁMINA DE ALUMINIO/POLIAMIDA/PVC GRIS. CON UN CIERRE EXTRAÍBLE DE PAPEL/PET/LÁMINA DE ALUMINIO BLANCA. POR 10 TABLETAS ORODISPERSABLES CADA UNO."
+        },
+        {
+          "consecutivo": "2",
+          "estado": "Activo",
+          "muestra": "No",
+          "filas": 2,
+          "descripcion": "CAJA POR 50 TABLETAS ORODISPERSABLES. EN 5 BLÍSTER DE PVC/POLIAMIDA/LÁMINA DE ALUMINIO/POLIAMIDA/PVC GRIS. CON UN CIERRE EXTRAÍBLE DE PAPEL/PET/LÁMINA DE ALUMINIO BLANCA. POR 10 TABLETAS ORODISPERSABLES CADA UNO."
+        },
+        {
+          "consecutivo": "3",
+          "estado": "Activo",
+          "muestra": "No",
+          "filas": 2,
+          "descripcion": "MUESTRA MÉDICA: CAJA POR 30 TABLETAS ORODISPERSABLES. EN 3 BLÍSTER DE PVC/POLIAMIDA/LÁMINA DE ALUMINIO/POLIAMIDA/PVC GRIS. CON UN CIERRE EXTRAÍBLE DE PAPEL/PET/LÁMINA DE ALUMINIO BLANCA. POR 10 TABLETAS ORODISPERSABLES CADA UNO."
+        },
+        {
+          "consecutivo": "4",
+          "estado": "Activo",
+          "muestra": "No",
+          "filas": 2,
+          "descripcion": "MUESTRA MEDICA: CAJA POR 50 TABLETAS ORODISPERSABLES. EN 5 BLÍSTER DE PVC/POLIAMIDA/LÁMINA DE ALUMINIO/POLIAMIDA/PVC GRIS. CON UN CIERRE EXTRAÍBLE DE PAPEL/PET/LÁMINA DE ALUMINIO BLANCA. POR 10 TABLETAS ORODISPERSABLES CADA UNO."
+        }
+      ]
+    },
+    {
+      "reutilizado": true,
+      "expediente": "20229940",
+      "producto": "ONDANSETRON B. BRAUN 0.08 MG/ML SOLUCIÓN PARA PERFUSIÓN",
+      "atc": "A04AA01",
+      "registro": "INVIMA 2025M-0022379",
+      "titular": "B. BRAUN MELSUNGEN AG",
+      "forma": "SOLUCIÓN PARA INFUSIÓN",
+      "modalidad": "IMPORTAR Y VENDER",
+      "vias": [
+        "INTRAVENOSA"
+      ],
+      "ingredientes": [
+        [
+          "ONDANSETRÓN HIDROCLORURO DIHIDRATO 0.1 MG EQUIVALENTE A ONDANSETRÓN",
+          "0.08",
+          "mg",
+          "ML SOLUCIÓN PARA PERFUSIÓN"
+        ]
+      ],
+      "filas": 6,
+      "registro_noviembre": {
+        "id": "146422",
+        "pagina": 398,
+        "fila": 8354,
+        "linea": "8354        20229940                                      DIHIDRATO 0,1 MG EQUIVALENTE A   INVIMA 2025M-0022379        Vigente      IMPORTAR Y VENDER      B. BRAUN MELSUNGEN AG"
+      },
+      "grupo": "iv_lista_008",
+      "activacion": false,
+      "inserto_final_local_verificado": false,
+      "cum": [
+        {
+          "consecutivo": "1",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "filas": 2,
+          "descripcion": "XXXXXXXXXXXXXXXXXXXXXXXXXXXXX"
+        },
+        {
+          "consecutivo": "2",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "filas": 2,
+          "descripcion": "CAJA POR 10 FRASCOS DE POLIETILENO DE BAJA DENSIDAD INCOLORO X 100 ML"
+        },
+        {
+          "consecutivo": "3",
+          "estado": "Activo",
+          "muestra": "No",
+          "filas": 2,
+          "descripcion": "CAJA POR 10 FRASCOS DE POLIETILENO DE BAJA DENSIDAD INCOLORO CON TAPA TWINCAP DOBLE PUERTO. CUBIERTO POR UNA LAMINA DE ALUMINIO X 100 ML"
+        }
+      ]
+    },
+    {
+      "reutilizado": true,
+      "expediente": "20252979",
+      "producto": "ONDANSETRÓN 8 MG/100 ML EN SODIO CLORURO AL 0.9%",
+      "atc": "A04AA01",
+      "registro": "INVIMA 2025M-0022256",
+      "titular": "LABORATORIOS MEDIFARMA S.A.S",
+      "forma": "SOLUCIÓN PARA INFUSIÓN",
+      "modalidad": "FABRICAR Y VENDER",
+      "vias": [
+        "INTRAVENOSA"
+      ],
+      "ingredientes": [
+        [
+          "ONDANSETRÓN CLORHIDRATO DIHIDRATO (EQUIVALENTE A ONDANSETRÓN BASE)",
+          "8",
+          "mg",
+          "SOLUCIÓN INYECTABLE PARA INFUSIÓN"
+        ]
+      ],
+      "filas": 1,
+      "registro_noviembre": {
+        "id": "146422",
+        "pagina": 419,
+        "fila": 8788,
+        "linea": "8788        20252979                                          DIHIDRATO (EQUIVALENTE A         INVIMA 2025M-0022256         Vigente       FABRICAR Y VENDER    LABORATORIOS MEDIFARMA S.A.S"
+      },
+      "grupo": "iv_lista_008",
+      "activacion": false,
+      "inserto_final_local_verificado": false,
+      "cum": [
+        {
+          "consecutivo": "1",
+          "estado": "Activo",
+          "muestra": "No",
+          "filas": 1,
+          "descripcion": "BOLSA DE POLIPROPILENO COEXTRUIDO POR 100 ML DE SOLUCIÓN INYECTABLE PARA INFUSIÓN"
+        }
+      ]
+    }
+  ],
+  "historicos": [
+    {
+      "expediente": "19968955",
+      "estado": "temporal no comercializado",
+      "fuente": "146420",
+      "pagina": 15,
+      "fila": 322,
+      "cum_vigentes": 0
+    },
+    {
+      "expediente": "20077611",
+      "estado": "no localizado en listados noviembre consultados",
+      "fuente": "145313",
+      "pagina": 92,
+      "cum_vigentes": 0
+    },
+    {
+      "expediente": "20012482",
+      "estado": "vencido",
+      "fuente": "146421",
+      "pagina": 975,
+      "fila": 19490,
+      "cum_vigentes": 0
+    },
+    {
+      "expediente": "226639",
+      "estado": "vencido",
+      "fuente": "146421",
+      "pagina": 610,
+      "fila": 12179,
+      "cum_vigentes": 0
+    }
+  ],
+  "comparadores": {
+    "nsw_dosis_mg": 4,
+    "nsw_repeticion_min": 60,
+    "nsw_max_episodio_mg": 8,
+    "nsw_vias": [
+      "oral",
+      "IV",
+      "IM"
+    ],
+    "amp_mg_ml": 2,
+    "lista_mg_ml": 0.08,
+    "lista_vias": [
+      "IV"
+    ],
+    "oncologia_max_unica_mg": 16,
+    "oncologia_no_dosis_unica_mg": 32,
+    "braun_hepatica_max_dia_mg": 8,
+    "corpaul_child_pugh_encabezado_min": 10,
+    "corpaul_hepatica_texto": "moderada o grave",
+    "bi_mg": 24,
+    "bi_forma": "liberación bimodal experimental",
+    "ipp_final_confirmado": false,
+    "ips_confirmada": false
+  },
+  "fuentes": {
+    "CUM": {
+      "titulo": "CUM vigentes, consulta 31/12/2026 Colombia",
+      "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+      "criterio": "235 filas/21 expedientes/97 CUM, control A04AA01 IV 75 filas. Identidades y estados cotejados con matriz anterior.",
+      "consulta": "2026-12-31"
+    },
+    "REG": {
+      "titulo": "INVIMA vigentes noviembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146422",
+      "criterio": "21 expedientes nominales, no stock.",
+      "consulta": "2026-12-31"
+    },
+    "TEMP": {
+      "titulo": "INVIMA temporal no comercializado noviembre 2026 p.15 #322",
+      "url": "https://www.invima.gov.co/biblioteca/download/146420",
+      "criterio": "19968955 no figura en CUM vigente.",
+      "consulta": "2026-12-31"
+    },
+    "OLD": {
+      "titulo": "INVIMA vencidos noviembre 2026 pp.610 y975",
+      "url": "https://www.invima.gov.co/biblioteca/download/146421",
+      "criterio": "226639 jarabe y 20012482 ampolla vencidos.",
+      "consulta": "2026-12-31"
+    },
+    "NORM": {
+      "titulo": "Normas farmacológicas diciembre 2026 p.137",
+      "url": "https://www.invima.gov.co/biblioteca/download/145976#page=137",
+      "criterio": "Jarabe 4mg/5mL y varias concentraciones de tabletas en norma no implican registro comercial.",
+      "consulta": "2026-12-31"
+    },
+    "SUP": {
+      "titulo": "INVIMA disponibilidad noviembre 2026 pp.51–52 #351/352, p.85 #267/268",
+      "url": "https://www.invima.gov.co/biblioteca/download/146334",
+      "criterio": "4mg/2mL monitorización al 31/08/26, ODT 30/09/26; 8mg/4mL no desabastecido al 31/08, tabletas 31/03/25.",
+      "consulta": "2026-12-31"
+    },
+    "ACT14": {
+      "titulo": "INVIMA Acta06/2014 §§3.13.3–4, pp.52–53",
+      "url": "https://www.invima.gov.co/invima_website/static/attachments/medicamentos_sala_especializada_medicamentos_sintesis/Acta_20No._2006_20de_202014_20SEMPB.pdf#page=52",
+      "criterio": "Bryterol 28203 y 28206, concepto favorable de 2014, indicación quimio/radio; no inserto final vigente verificado.",
+      "consulta": "2026-12-31"
+    },
+    "ACT20": {
+      "titulo": "INVIMA Acta11/2020 §3.1.13.1 pp.17–26, tabletas recubiertas",
+      "url": "https://www.invima.gov.co/biblioteca/download/123270",
+      "criterio": "Unificación 4/8 mg, quimio/radio/postoperatorio; no gastroenteritis genérica.",
+      "consulta": "2026-12-31"
+    },
+    "ACT24": {
+      "titulo": "INVIMA Acta03/2024 §3.1.6.1 pp.76–88, exp20252979",
+      "url": "https://www.invima.gov.co/invima_website/static/attachments/medicamentos_sala_especializada_medicamentos_sintesis/ACTA_20No._2003_20DE_202024_20SEM.pdf#page=76",
+      "criterio": "Concepto final local 8mg/100mL para perfusión IV; no confundir solicitud previa IM/IV lenta con concepto.",
+      "consulta": "2026-12-31"
+    },
+    "ACT25": {
+      "titulo": "INVIMA Acta07/2025 segunda parte §3.1.5.1 pp.17–28, exp20229940",
+      "url": "https://invima.gov.co/biblioteca/download/124362#page=17",
+      "criterio": "Solución lista, solo IV; añade isquemia miocárdica; diferencia de indicación radioterapia frente al concepto 2024.",
+      "consulta": "2026-12-31"
+    },
+    "ACT26": {
+      "titulo": "INVIMA Acta03/2026 tercera parte §§3.1.9.1–2 pp.35–45",
+      "url": "https://www.invima.gov.co/biblioteca/download/144587",
+      "criterio": "Vonau 4/8 ODT, gastroenterocolitis infecciosa figura en concepto, IPP definitivo no recuperado; no extrapolar.",
+      "consulta": "2026-12-31"
+    },
+    "SUP26": {
+      "titulo": "INVIMA Acta06/2026 tercera parte pp.91–92 tablas2–3",
+      "url": "https://investigacionsanitaria.invima.gov.co/biblioteca/download/145313#page=91",
+      "criterio": "Alternativas en análisis de suministro de metoclopramida, listado anterior de 12 expedientes inyectables, no pauta clínica; 2 ausentes de CUM actual.",
+      "consulta": "2026-12-31"
+    },
+    "ALERTA": {
+      "titulo": "INVIMA alerta QT 2012",
+      "url": "https://www.invima.gov.co/alertas-sanitarias/11780/pdf",
+      "criterio": "Retiro de dosis IV única 32mg; corregir electrolitos y evaluar riesgo QT.",
+      "consulta": "2026-12-31"
+    },
+    "NSW": {
+      "titulo": "NSW ECAT adulto A7.1 junio 2024, náusea/vómito",
+      "url": "https://aci.health.nsw.gov.au/ecat/adult/abdominal-pain",
+      "criterio": "4mg oral/IV/IM, si persiste repetir una vez a 60min, máximo8mg contextual; elegir antiemético por causa.",
+      "consulta": "2026-12-31"
+    },
+    "NSW2": {
+      "titulo": "NSW ECAT adulto A7.3 diarrea/vómitos",
+      "url": "https://aci.health.nsw.gov.au/ecat/adult/diarrhoea-vomiting",
+      "criterio": "Vómito aislado requiere evaluación de causas alternativas; no retrasar rehidratación.",
+      "consulta": "2026-12-31"
+    },
+    "IDSA": {
+      "titulo": "IDSA 2017 diarrea infecciosa recomendaciones39–43, 46–48",
+      "url": "https://www.idsociety.org/practice-guideline/infectious-diarrhea",
+      "criterio": "SRO primera línea, antiemético complementario tras hidratación; no recomienda uso rutinario en adultos por insuficiencia de evidencia.",
+      "consulta": "2026-12-31"
+    },
+    "RCT1": {
+      "titulo": "Ensayo 2014 PMID24818542, resumen",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24818542/",
+      "criterio": "258 analizables; cambio VAS 27/28/23mm con ondansetrón/metoclopramida/placebo, diferencia no significativa.",
+      "consulta": "2026-12-31"
+    },
+    "RCT2": {
+      "titulo": "Ensayo 2011 PMID20825792, resumen",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20825792/",
+      "criterio": "4mg IV no superior a metoclopramida ni prometazina; no prueba de equivalencia.",
+      "consulta": "2026-12-31"
+    },
+    "BI": {
+      "titulo": "Silverman et al 2019 PMID31702802, resumen",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31702802/",
+      "criterio": "321 ≥12 años; formulación experimental bimodal 24mg, éxito compuesto65,6% vs54,3%, diferencia11,4pp IC0,3–22,4. No equivalente a ODT/IR.",
+      "consulta": "2026-12-31"
+    },
+    "QT1": {
+      "titulo": "Li et al 2018 PMID29317399",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29317399/",
+      "criterio": "20 adultos, QTc medio +16,2ms IC4,2–28,2 con 4mg IV, sin evento cardíaco atribuido; no certifica seguridad.",
+      "consulta": "2026-12-31"
+    },
+    "QT2": {
+      "titulo": "Rezaei Zadeh Rukerd et al 2024 PMID38566008",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38566008/",
+      "criterio": "106 adultos; 4/8mg, QTc60 mayor prolongación asociada a8mg, observacional. No umbral clínico universal.",
+      "consulta": "2026-12-31"
+    },
+    "QT3": {
+      "titulo": "2024 cohorte PMID39153265",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39153265/",
+      "criterio": "435 adultos, QT medio máximo +7,9±18,1ms a 5min, sin arritmias reportadas; no elimina riesgo en pacientes de alto riesgo.",
+      "consulta": "2026-12-31"
+    }
+  },
+  "referencias": {
+    "R1": {
+      "path": "docs/revision-clinica/dolor-abdominal-agudo-candidato-integrado-v1.md",
+      "sha": "4d797281b91e8ac913263473b356904ec959c76e"
+    },
+    "R2": {
+      "path": "docs/revision-clinica/dolor-abdominal-agudo-candidato-matriz-v1.json",
+      "sha": "76887bdfad87c9cad774cae2c3ccfe227864ac55"
+    },
+    "R3": {
+      "path": "docs/revision-clinica/ondansetron-pediatrico-eda-colombia-20261229.md",
+      "sha": "e872abc8ed3d3e565ab702e8a0ef464dc94c7c97"
+    },
+    "R4": {
+      "path": "docs/revision-clinica/vademecum-ondansetron-pediatrico.json",
+      "sha": "71ff8cbf186f450b5e11e7e37d5a76077f9875a5"
+    }
+  },
+  "hallazgos": [
+    {
+      "id": "ONA01",
+      "criterio": "Indicación",
+      "hallazgo": "Náusea/vómito en adulto: evaluar causa, gravedad y pérdida de volumen. IDSA no apoya administración rutinaria en gastroenteritis; rehidratación es prioritaria.",
+      "barrera": "No sustituir rehidratación por antiemético",
+      "fuentes": [
+        "IDSA",
+        "NSW",
+        "NSW2",
+        "R1"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "ONA02",
+      "criterio": "Esquema extranjero",
+      "hallazgo": "ECAT 4 mg oral, IV o IM; si persiste a 60 min, una repetición, total 8 mg en ese episodio. Elección depende de causa. No es pauta colombiana universal.",
+      "barrera": "No convertir 8 mg por episodio en pauta domiciliaria o diaria",
+      "fuentes": [
+        "NSW",
+        "NSW2",
+        "R2"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "ONA03",
+      "criterio": "Eficacia",
+      "hallazgo": "Ensayos en urgencias no demostraron superioridad significativa contra placebo (VAS27 vs23 mm) o comparadores, no prueban equivalencia.",
+      "barrera": "No ofertar como primera línea universal",
+      "fuentes": [
+        "RCT1",
+        "RCT2"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "ONA04",
+      "criterio": "Formulación",
+      "hallazgo": "Ensayo de liberación bimodal 24 mg, compuesto de dos fracciones, mejoró éxito compuesto. No es 24 mg de liberación inmediata ni dosis IV.",
+      "barrera": "No transferir 24 mg a presentación convencional",
+      "fuentes": [
+        "BI"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "ONA05",
+      "criterio": "Registro",
+      "hallazgo": "Actas 2014 Bryterol 4/2 y8/4 quimio/radio; 2020 recubiertas quimio/radio/posoperatorio; Vonau ODT 2026 incluye gastroenterocolitis infecciosa en concepto específico, sin final vigente.",
+      "barrera": "No atribuir indicación de Vonau a todo el principio activo",
+      "fuentes": [
+        "ACT14",
+        "ACT20",
+        "ACT26",
+        "R3"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "ONA06",
+      "criterio": "Concentración",
+      "hallazgo": "Ampollas 4mg/2mL y8mg/4mL=2mg/mL; listas de perfusión 8mg/100mL=0,08mg/mL, 25 veces menor. Masa de clorhidrato no es masa base.",
+      "barrera": "No intercambiar volumen ni confundir sal con base",
+      "fuentes": [
+        "CUM",
+        "ACT24",
+        "ACT25"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "ONA07",
+      "criterio": "Perfusión lista",
+      "hallazgo": "Acta 2024 exp20252979 y 2025 exp20229940: producto exclusivo para IV y ya diluido; lenguaje sobre regímenes IM no habilita esta vía. Solicitud 2024 describe inyección lenta/IM, concepto final distingue perfusión.",
+      "barrera": "No utilizar solución de perfusión como bolo o IM",
+      "fuentes": [
+        "ACT24",
+        "ACT25"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "ONA08",
+      "criterio": "Velocidad y tiempo",
+      "hallazgo": "2025 Braun recomienda 15 min para quimioterapia y perfusión corta para 4mg en posoperatorio; 2024 concepto no es receta de urgencias; no transferir tiempos de quimioterapia a vómito indiferenciado.",
+      "barrera": "No copiar dilución o velocidad de otra indicación",
+      "fuentes": [
+        "ACT24",
+        "ACT25",
+        "NSW"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "ONA09",
+      "criterio": "Límites",
+      "hallazgo": "Antiguo rango oncológico 8–32mg/día no equivale a dosis IV única. Dosis IV única superior a16mg no permitida en conceptos oncológicos; esto tampoco autoriza 16mg en urgencias.",
+      "barrera": "No administrar 32 mg IV como dosis única",
+      "fuentes": [
+        "ACT24",
+        "ACT25",
+        "ALERTA"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "ONA10",
+      "criterio": "QT",
+      "hallazgo": "QT largo congénito evitar; con hipocalemia/hipomagnesemia corregir antes; revisar calcio, bradicardia, falla cardíaca, QT concomitante y ECG si riesgo. Ausencia de examen no prueba normalidad.",
+      "barrera": "No dar si QT congénito o electrolitos alterados sin corregir",
+      "fuentes": [
+        "ACT20",
+        "ACT24",
+        "ACT25",
+        "ALERTA",
+        "QT1",
+        "QT2",
+        "QT3"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "ONA11",
+      "criterio": "Estudios QT",
+      "hallazgo": "Estudios 20,106 y435 sujetos difieren en mediciones, tiempo y selección. No establecen umbral universal ni excluyen arritmia rara.",
+      "barrera": "No usar QTc observacional como umbral automático",
+      "fuentes": [
+        "QT1",
+        "QT2",
+        "QT3"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "ONA12",
+      "criterio": "Apomorfina",
+      "hallazgo": "Contraindicación con apomorfina por hipotensión profunda y pérdida de conciencia; verificar todos los medicamentos antes de elegir.",
+      "barrera": "No combinar con apomorfina",
+      "fuentes": [
+        "ACT24",
+        "ACT25",
+        "ACT20"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "ONA13",
+      "criterio": "Hepática",
+      "hallazgo": "Braun moderada/grave total diario ≤8mg; Medifarma/Corpaul concepto 2024 usa Child-Pugh ≥10 en encabezado pero moderada/grave en texto; Vonau grave. No resolver inconsistencia ampliando población.",
+      "barrera": "No tratar límite diario como dosis repetible",
+      "fuentes": [
+        "ACT24",
+        "ACT25",
+        "ACT26"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "ONA14",
+      "criterio": "Renal",
+      "hallazgo": "Los conceptos no requieren ajuste renal rutinario; deshidratación, lesión renal, electrolitos y riesgo de QT se valoran por separado.",
+      "barrera": "No inferir seguridad renal por ausencia de ajuste",
+      "fuentes": [
+        "ACT24",
+        "ACT25",
+        "IDSA"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "ONA15",
+      "criterio": "Isquemia",
+      "hallazgo": "2025 añade advertencia de isquemia miocárdica, a veces inmediata tras IV; dolor torácico nuevo requiere valoración. No enmascarar obstrucción o hemorragia.",
+      "barrera": "No atribuir dolor torácico automáticamente al fármaco o a náusea",
+      "fuentes": [
+        "ACT25",
+        "ACT24",
+        "R1"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "ONA16",
+      "criterio": "Interacciones",
+      "hallazgo": "Serotoninérgicos, antagonismo analgésico posible con tramadol, hipersensibilidad, estreñimiento, otras medicaciones QT; 2024 contraindicación concomitante con otros prolongadores QT más estricta que precaución 2025.",
+      "barrera": "No asociar automáticamente fármacos serotoninérgicos o QT",
+      "fuentes": [
+        "ACT24",
+        "ACT25"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "ONA17",
+      "criterio": "Embarazo/lactancia",
+      "hallazgo": "Actas 2024/2025 evitan primer trimestre; 2025 cita señal de 3 hendiduras orales adicionales/10.000 y recomienda no amamantar en su texto. Bryterol 2014 contraindicación embarazo/lactancia. No extrapolar al manejo obstétrico; consulta específica.",
+      "barrera": "No habilitar esquema de adulto general en gestación o lactancia",
+      "fuentes": [
+        "ACT14",
+        "ACT24",
+        "ACT25"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "ONA18",
+      "criterio": "Disponibilidad",
+      "hallazgo": "235 filas actuales coinciden con matriz previa. 4mg/2mL y ODT en monitorización, distintos cortes; 19968955 temporal, 20077611 citado en junio no localizado en listados noviembre ni CUM directo. No equiparar esos estados a stock.",
+      "barrera": "No sumar nuevamente CUM ni sustituir por listado de suministro",
+      "fuentes": [
+        "CUM",
+        "REG",
+        "SUP",
+        "SUP26",
+        "TEMP",
+        "OLD"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "ONA19",
+      "criterio": "Alternativas",
+      "hallazgo": "La tabla de suministro incluye alizaprida, dimenhidrinato, buclizina, domperidona; no autoriza equivalencia de dosis, QT, vía ni indicación. Evaluar alternativa según etiología; no usar un procinético ante sospecha de obstrucción.",
+      "barrera": "No elegir sustituto por disponibilidad sin revisar contraindicación",
+      "fuentes": [
+        "SUP26",
+        "NSW",
+        "R1"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "ONA20",
+      "criterio": "Disposición",
+      "hallazgo": "Reevaluar estabilidad, dolor, tolerancia oral, pérdidas, hidratación y signos de alarma. No diferir paraclínicos/remisión por alivio sintomático.",
+      "barrera": "No dar alta por cese de vómito aislado",
+      "fuentes": [
+        "IDSA",
+        "NSW2",
+        "R1"
+      ],
+      "estado": "pendiente de validación"
+    }
+  ],
+  "barreras": {
+    "ONA01": false,
+    "ONA02": false,
+    "ONA03": false,
+    "ONA04": false,
+    "ONA05": false,
+    "ONA06": false,
+    "ONA07": false,
+    "ONA08": false,
+    "ONA09": false,
+    "ONA10": false,
+    "ONA11": false,
+    "ONA12": false,
+    "ONA13": false,
+    "ONA14": false,
+    "ONA15": false,
+    "ONA16": false,
+    "ONA17": false,
+    "ONA18": false,
+    "ONA19": false,
+    "ONA20": false
+  }
+}
