@@ -1,0 +1,1381 @@
+{
+  "version": 1,
+  "fecha": "2026-12-31",
+  "padre": "50f3a17b7033b89146afed35521db05785794c1f",
+  "base_html": "20f0fa216eacd877463931d62d762bc5723aef22",
+  "solo_documental": true,
+  "aprobado": false,
+  "dosis_activadas": false,
+  "motor_modificado": false,
+  "ruta": [
+    "Urgencias",
+    "Trauma",
+    "Cráneo y cara"
+  ],
+  "entrada": "C01",
+  "nodos": [
+    {
+      "id": "C01",
+      "titulo": "Delimitar alcance",
+      "texto": "Adulto ≥18 años con trauma de cráneo o cara. Menor de edad, embarazo, condiciones especiales o mecanismo incierto: estabilizar primero y coordinar ruta específica; no aplicar dosis de adulto indiscriminadamente.",
+      "fuentes": [
+        "CO",
+        "NICE",
+        "PRE"
+      ],
+      "tipo": "decision",
+      "salidas": [
+        {
+          "condicion": "Adulto en alcance",
+          "destino": "C02"
+        },
+        {
+          "condicion": "Menor, gestación o alcance incierto",
+          "destino": "C30"
+        }
+      ]
+    },
+    {
+      "id": "C02",
+      "titulo": "Evaluación inicial y protección cervical",
+      "texto": "Valorar vía aérea, ventilación, circulación, estado neurológico y exposición. Controlar hemorragia externa sin presión sobre globo ocular o fractura deprimida. Restringir movimiento cervical cuando indicado; documentar hora, Glasgow por componentes, pupilas, saturación, presión y glucemia si alteración de conciencia.",
+      "fuentes": [
+        "CO",
+        "PRE",
+        "ACS",
+        "AAO"
+      ],
+      "tipo": "decision",
+      "salidas": [
+        {
+          "condicion": "Amenaza de vía aérea o hipoxemia",
+          "destino": "C03"
+        },
+        {
+          "condicion": "Shock o hemorragia",
+          "destino": "C04"
+        },
+        {
+          "condicion": "Crisis activa",
+          "destino": "C22"
+        },
+        {
+          "condicion": "Deterioro neurológico o posible herniación",
+          "destino": "C05"
+        },
+        {
+          "condicion": "Estabilidad comprobada",
+          "destino": "C07"
+        },
+        {
+          "condicion": "No se puede evaluar",
+          "destino": "C25"
+        }
+      ]
+    },
+    {
+      "id": "C03",
+      "titulo": "Vía aérea y ventilación",
+      "texto": "Administrar oxígeno en sospecha TCE grave; corregir hipoxia y ventilar con bolsa y mascarilla si precisa. Glasgow ≤8 o pérdida de protección, ventilación insuficiente, deterioro o cara inestable requieren vía aérea avanzada por personal entrenado con capnografía, monitoría y rescate. Evitar intentos repetidos sin condiciones.",
+      "fuentes": [
+        "CO",
+        "PRE",
+        "ACS",
+        "NICE"
+      ],
+      "tipo": "decision",
+      "salidas": [
+        {
+          "condicion": "Vía aérea asegurada o ventilación de rescate eficaz",
+          "destino": "C04"
+        },
+        {
+          "condicion": "Falta personal/equipo o ventilación insuficiente",
+          "destino": "C25"
+        }
+      ]
+    },
+    {
+      "id": "C04",
+      "titulo": "Perfusión y hemorragia",
+      "texto": "Buscar sangrado extracraneal y otras causas de hipotensión; controlar fuente. BTF prehospital vigila PAS <100 y meta adulta ≥110; ACS propone PAS ≥110, individualización. No usar hipotensión permisiva en TCE como regla, ni hiperosmolar como resucitación rutinaria. Si requiere reposición, isotónico o sangre según disponibilidad y causa.",
+      "fuentes": [
+        "CO",
+        "PRE",
+        "PREFULL",
+        "ACS"
+      ],
+      "tipo": "decision",
+      "salidas": [
+        {
+          "condicion": "Compromiso persistente o sangrado extracraneal",
+          "destino": "C25"
+        },
+        {
+          "condicion": "Perfusión restaurada y lesión moderada/grave",
+          "destino": "C06"
+        },
+        {
+          "condicion": "Deterioro de conciencia",
+          "destino": "C05"
+        }
+      ]
+    },
+    {
+      "id": "C05",
+      "titulo": "Posible herniación o deterioro",
+      "texto": "Reevaluar pupilas y Glasgow motor, déficit focal, postura y respiración. Elevar cabecera y mantener cabeza alineada si perfusión y columna lo permiten; corregir hipoxia, hipotensión, hipoglucemia y convulsiones. Contactar neurocirugía, no esperar TC si no disponible, no hiperventilar profilácticamente.",
+      "fuentes": [
+        "PRE",
+        "ACS",
+        "ENLS"
+      ],
+      "tipo": "decision",
+      "salidas": [
+        {
+          "condicion": "Crisis",
+          "destino": "C22"
+        },
+        {
+          "condicion": "Herniación activa o sospecha grave",
+          "destino": "C24"
+        },
+        {
+          "condicion": "Deterioro no explicado",
+          "destino": "C25"
+        }
+      ]
+    },
+    {
+      "id": "C06",
+      "titulo": "Ácido tranexámico: selección contextual",
+      "texto": "TCE aislado, Glasgow ≤12, sin sospecha de sangrado extracraneal: NICE considera 2 g IV dentro2h, antes de imagen. CRASH-3 estudió pauta distinta hasta3h; BTF no avala profilaxis prehospitalaria general. Confirmar tiempo, dosis previa, población y protocolo; no mezclar esquemas ni demorar traslado.",
+      "fuentes": [
+        "NICE",
+        "CRASH",
+        "PRE",
+        "ROW",
+        "BAYES",
+        "R1",
+        "R2"
+      ],
+      "tipo": "decision",
+      "salidas": [
+        {
+          "condicion": "Elegible para evaluación médica según protocolo",
+          "destino": "C25"
+        },
+        {
+          "condicion": "No elegible, ventana incierta o exposición previa",
+          "destino": "C25"
+        },
+        {
+          "condicion": "Sangrado extracraneal sospechado",
+          "destino": "C25"
+        }
+      ]
+    },
+    {
+      "id": "C07",
+      "titulo": "Estratificar TCE e indicación de TC",
+      "texto": "Glasgow 3–12 requiere remisión inmediata según Colombia; en leve, comparar criterios nacionales más sensibles para algunos hallazgos. Evaluar tiempo desde trauma, pérdida de conciencia, amnesia, cefalea, vómitos, edad, mecanismos, anticoagulación y signos focales. No atribuir conciencia alterada al alcohol sin evaluar lesión.",
+      "fuentes": [
+        "CO",
+        "NICE",
+        "ACS"
+      ],
+      "tipo": "decision",
+      "salidas": [
+        {
+          "condicion": "Glasgow 3–12 o empeoramiento",
+          "destino": "C05"
+        },
+        {
+          "condicion": "Criterio NICE TC urgente",
+          "destino": "C08"
+        },
+        {
+          "condicion": "Criterio tiempo/anticoagulación o nacional discordante",
+          "destino": "C09"
+        },
+        {
+          "condicion": "Sin criterios reconocidos y evaluación confiable",
+          "destino": "C10"
+        },
+        {
+          "condicion": "Evaluación no confiable",
+          "destino": "C25"
+        }
+      ]
+    },
+    {
+      "id": "C08",
+      "titulo": "TC de cráneo en una hora",
+      "texto": "NICE ≥16: Glasgow ≤12 inicial, <15 a2h, fractura abierta/deprimida o base, convulsión postraumática, déficit focal o más de un vómito. TC sin contraste dentro de una hora desde identificación. No esperar alcanzar dos horas si hay otro criterio o deterioro.",
+      "fuentes": [
+        "NICE",
+        "CO"
+      ],
+      "tipo": "decision",
+      "salidas": [
+        {
+          "condicion": "TC indicada",
+          "destino": "C11"
+        },
+        {
+          "condicion": "Deterioro",
+          "destino": "C05"
+        }
+      ]
+    },
+    {
+      "id": "C09",
+      "titulo": "TC diferida condicionada y criterios nacionales",
+      "texto": "NICE si pérdida conciencia/amnesia: edad≥65, coagulopatía, mecanismo peligroso o amnesia retrógrada>30min, TC dentro8h de lesión o dentro1h si presentación>8h. Considerar TC en anticoagulados o antiagregados salvo aspirina sola si no otro criterio. Colombia recomienda TC desde edad≥60, cefalea severa, diplopía, caída Glasgow≥1, vómito≥2, otras condiciones; remisión p32 dice >2 vómitos, no asumir seguridad a2.",
+      "fuentes": [
+        "CO",
+        "NICE"
+      ],
+      "tipo": "decision",
+      "salidas": [
+        {
+          "condicion": "Criterio nacional o NICE",
+          "destino": "C11"
+        },
+        {
+          "condicion": "Anticoagulación activa o coagulopatía",
+          "destino": "C23"
+        },
+        {
+          "condicion": "Datos dudosos",
+          "destino": "C25"
+        }
+      ]
+    },
+    {
+      "id": "C10",
+      "titulo": "Evaluar paciente aparentemente de bajo riesgo",
+      "texto": "Confirmar evaluación fiable, Glasgow15 o basal, ausencia de criterios intracraneales y verificar lesión cervical, ocular y facial. No considerar TC innecesaria si intubación, intoxicación, síntomas preocupantes o ausencia de antecedentes verificables.",
+      "fuentes": [
+        "CO",
+        "NICE",
+        "ACRF"
+      ],
+      "tipo": "decision",
+      "salidas": [
+        {
+          "condicion": "Sin alarma neurológica",
+          "destino": "C13"
+        },
+        {
+          "condicion": "Alarma aparece",
+          "destino": "C08"
+        },
+        {
+          "condicion": "Evaluación incompleta",
+          "destino": "C25"
+        }
+      ]
+    },
+    {
+      "id": "C11",
+      "titulo": "Capacidad de neuroimagen",
+      "texto": "TC craneal sin contraste; no reemplazar por radiografía de cráneo, ecografía, biomarcadores o observación si indicación persiste. Si no disponible dentro de ventana, activar remisión y vigilancia, no reprogramar alta.",
+      "fuentes": [
+        "NICE",
+        "ACS",
+        "CO"
+      ],
+      "tipo": "decision",
+      "salidas": [
+        {
+          "condicion": "TC disponible y paciente estable para imagen",
+          "destino": "C12"
+        },
+        {
+          "condicion": "No TC o no seguro",
+          "destino": "C25"
+        },
+        {
+          "condicion": "Empeoramiento",
+          "destino": "C05"
+        }
+      ]
+    },
+    {
+      "id": "C12",
+      "titulo": "Interpretación y conducta tras TC",
+      "texto": "Si hemorragia aguda, efecto de masa, fractura compleja, lesión penetrante, edema o hallazgo significativo, coordinar neurocirugía urgente. TC normal no autoriza alta si Glasgow bajo, curso preocupante, anticoagulación activa u otra lesión; no inferir diagnóstico por capturas.",
+      "fuentes": [
+        "CO",
+        "ACS",
+        "NICE"
+      ],
+      "tipo": "decision",
+      "salidas": [
+        {
+          "condicion": "Hallazgo significativo o moderado/grave",
+          "destino": "C25"
+        },
+        {
+          "condicion": "Hemorragia y anticoagulante",
+          "destino": "C23"
+        },
+        {
+          "condicion": "TC normal, leve, sin criterio de traslado pendiente",
+          "destino": "C13"
+        },
+        {
+          "condicion": "Normal pero síntomas/conciencia anormales",
+          "destino": "C20"
+        }
+      ]
+    },
+    {
+      "id": "C13",
+      "titulo": "Revisión cervical independiente",
+      "texto": "Mantener precauciones en sospecha. NICE TC cervical en1h si Glasgow≤12, intubado, diagnóstico urgente, politrauma definido o sospecha con ≥65, mecanismo peligroso, déficit o parestesias. En dolor cervical sin alto riesgo, TC si no es seguro evaluar movilidad o no logra rotación activa 45° a ambos lados tras evaluación segura. No forzar movimiento.",
+      "fuentes": [
+        "NICE",
+        "PRE"
+      ],
+      "tipo": "decision",
+      "salidas": [
+        {
+          "condicion": "Riesgo o examen no seguro",
+          "destino": "C25"
+        },
+        {
+          "condicion": "Columna evaluada y bajo riesgo",
+          "destino": "C14"
+        }
+      ]
+    },
+    {
+      "id": "C14",
+      "titulo": "Examen maxilofacial tras estabilizar",
+      "texto": "Buscar asimetría, maloclusión, trismo, escalones óseos, parestesias, sangrado, heridas, dientes ausentes, rinorrea u otorrea clara y signos orbitarios. TC maxilofacial sin contraste si fractura compleja; no reemplaza TC de cráneo cuando indicada.",
+      "fuentes": [
+        "ACRF",
+        "AAO",
+        "ENT",
+        "NICE"
+      ],
+      "tipo": "decision",
+      "salidas": [
+        {
+          "condicion": "Signos de trauma ocular",
+          "destino": "C15"
+        },
+        {
+          "condicion": "Lesión nasal u oral",
+          "destino": "C16"
+        },
+        {
+          "condicion": "Fractura abierta o herida",
+          "destino": "C17"
+        },
+        {
+          "condicion": "Sin lesión significativa",
+          "destino": "C19"
+        },
+        {
+          "condicion": "Compromiso vital",
+          "destino": "C02"
+        }
+      ]
+    },
+    {
+      "id": "C15",
+      "titulo": "Urgencia ocular",
+      "texto": "Sospecha de globo abierto: protección rígida sin presión, evitar manipulación, tonometría y ecografía; analgesia/antiemesis según seguridad y remisión oftalmológica urgente. Pérdida de visión, órbita tensa, proptosis y defecto pupilar sugieren síndrome compartimental; atención inmediata por equipo capacitado, no demorar por imagen. TC orbital o maxilofacial sin contraste si seguro, sin RM si metal posible.",
+      "fuentes": [
+        "AAO",
+        "OCS",
+        "ACRO"
+      ],
+      "tipo": "decision",
+      "salidas": [
+        {
+          "condicion": "Pérdida visual, globo abierto o síndrome compartimental sospechado",
+          "destino": "C25"
+        },
+        {
+          "condicion": "Evaluación ocular por competente descarta amenaza",
+          "destino": "C16"
+        },
+        {
+          "condicion": "Duda diagnóstica",
+          "destino": "C25"
+        }
+      ]
+    },
+    {
+      "id": "C16",
+      "titulo": "Lesión nasal y oral",
+      "texto": "Detectar hematoma septal, obstrucción, maloclusión, dientes avulsionados y sangrado. Hematoma septal o fractura compleja requiere valoración otorrinolaringológica/maxilofacial urgente; no manipular a ciegas. Evitar instrumentación nasal si sospecha base de cráneo; coordinar odontología si lesión dentaria, riesgo de aspiración primero.",
+      "fuentes": [
+        "ENT",
+        "ACRF",
+        "NICE"
+      ],
+      "tipo": "decision",
+      "salidas": [
+        {
+          "condicion": "Hematoma, hemorragia significativa, maloclusión o lesión compleja",
+          "destino": "C25"
+        },
+        {
+          "condicion": "Herida sin lesión compleja",
+          "destino": "C17"
+        },
+        {
+          "condicion": "Sin alarma, evaluación completa",
+          "destino": "C19"
+        }
+      ]
+    },
+    {
+      "id": "C17",
+      "titulo": "Herida, fractura abierta y contaminación",
+      "texto": "Control de sangrado y cuidado de tejidos. AAST distingue fractura facial abierta/contaminada, profilaxis hasta24h, de fracturas no operadas, fuga LCR o neumoencéfalo sin indicación rutinaria; lesión intracraneal penetrante requiere neurocirugía y protocolo específico. No retirar objetos incrustados.",
+      "fuentes": [
+        "AAST",
+        "ACS",
+        "AAO"
+      ],
+      "tipo": "decision",
+      "salidas": [
+        {
+          "condicion": "Lesión penetrante, fractura abierta compleja o contaminación alta",
+          "destino": "C18"
+        },
+        {
+          "condicion": "Herida menor sin alarma",
+          "destino": "C18"
+        },
+        {
+          "condicion": "Fuga LCR o fractura base",
+          "destino": "C25"
+        }
+      ]
+    },
+    {
+      "id": "C18",
+      "titulo": "Profilaxis de tétanos y plan de la herida",
+      "texto": "Verificar tipo de herida, fecha y serie de vacunas, inmunosupresión y producto. PAI 2016 indica IGT 250 UI IM con Td en herida tetanógena e inmunización insuficiente; 500 UI riesgo elevado/quemaduras. CDC250UI, no herida limpia menor. No confundir inmunoglobulina humana con heteróloga ni antibioticar para prevenir tétanos.",
+      "fuentes": [
+        "PAI",
+        "CDC",
+        "AAST"
+      ],
+      "tipo": "decision",
+      "salidas": [
+        {
+          "condicion": "Fractura abierta/contaminación alta o necesidad especializada",
+          "destino": "C25"
+        },
+        {
+          "condicion": "Herida menor evaluada y plan seguro",
+          "destino": "C19"
+        },
+        {
+          "condicion": "Producto/indicación no verificable",
+          "destino": "C25"
+        }
+      ]
+    },
+    {
+      "id": "C19",
+      "titulo": "Alivio sintomático con examen conservado",
+      "texto": "Analgesia seleccionada por estabilidad y antecedentes; evitar sedación que oscurezca deterioro o produzca hipoventilación. No usar metoclopramida por defecto ni AINE ante riesgo de sangrado. Si vómito, evaluar antes de suprimir síntoma y reevaluar Glasgow.",
+      "fuentes": [
+        "ACS",
+        "NICE",
+        "R7",
+        "R8",
+        "R9"
+      ],
+      "tipo": "decision",
+      "salidas": [
+        {
+          "condicion": "Paciente estable, leve, sin alarma pendiente",
+          "destino": "C20"
+        },
+        {
+          "condicion": "Síntomas persistentes o deterioro",
+          "destino": "C21"
+        }
+      ]
+    },
+    {
+      "id": "C20",
+      "titulo": "Observación neurológica seriada",
+      "texto": "Registrar Glasgow componentes, pupilas, movilidad, respiración, pulso, PAS, temperatura y saturación. NICE cada30min hasta Glasgow15; con15 cada30min por2h, luego cada1h por4h, luego cada2h. No sustituir remisión indicada con observación local si capacidad insuficiente.",
+      "fuentes": [
+        "NICE",
+        "ACS",
+        "PRE"
+      ],
+      "tipo": "decision",
+      "salidas": [
+        {
+          "condicion": "Deterioro o alarma",
+          "destino": "C21"
+        },
+        {
+          "condicion": "Se mantiene estable y cumple criterios para valorar alta",
+          "destino": "C26"
+        },
+        {
+          "condicion": "Requiere vigilancia hospitalaria o recursos insuficientes",
+          "destino": "C25"
+        }
+      ]
+    },
+    {
+      "id": "C21",
+      "titulo": "Deterioro durante observación",
+      "texto": "Convocar valoración inmediata si caída sostenida≥1 Glasgow, caída ocular/verbal≥3 o motora≥2, pupila nueva asimétrica, cefalea creciente o vómito persistente. Confirmación por segundo observador si disponible sin retrasar aviso. Considerar TC inmediata y remisión; no esperar30min ante signo grave.",
+      "fuentes": [
+        "NICE",
+        "PRE",
+        "ENLS"
+      ],
+      "tipo": "decision",
+      "salidas": [
+        {
+          "condicion": "Crisis",
+          "destino": "C22"
+        },
+        {
+          "condicion": "Sospecha de herniación",
+          "destino": "C24"
+        },
+        {
+          "condicion": "Otros signos o incertidumbre",
+          "destino": "C25"
+        }
+      ]
+    },
+    {
+      "id": "C22",
+      "titulo": "Convulsión postraumática activa",
+      "texto": "Proteger vía aérea, oxígeno, glucemia y tratar crisis prolongada según ruta Convulsiones, no confundir rescate con profilaxis. Documentar tiempo, dosis previas, monitoría y soporte ventilatorio. Toda crisis postraumática es indicación de evaluación urgente e imagen.",
+      "fuentes": [
+        "NICE",
+        "ACS",
+        "R3",
+        "R4",
+        "R5"
+      ],
+      "tipo": "decision",
+      "salidas": [
+        {
+          "condicion": "Crisis persistente o controlada con lesión traumática",
+          "destino": "C25"
+        }
+      ]
+    },
+    {
+      "id": "C23",
+      "titulo": "Anticoagulación o antiagregación",
+      "texto": "Identificar fármaco, última dosis, función renal y sangrado; coordinar neuroimagen y reversión específica si hemorragia grave o cirugía urgente. No administrar reversores ni plaquetas indistintamente por antecedente; no aplicar rangos de hemorragia espontánea a trauma.",
+      "fuentes": [
+        "NICE",
+        "ACS",
+        "R6"
+      ],
+      "tipo": "decision",
+      "salidas": [
+        {
+          "condicion": "Sangrado confirmado/sospechado o anticoagulación activa",
+          "destino": "C25"
+        }
+      ]
+    },
+    {
+      "id": "C24",
+      "titulo": "Hipertensión intracraneal y soporte temporal",
+      "texto": "Urgencia de neurotrauma. No estimar PIC numérica por pupilas o Glasgow. BTF trata PIC medida >22; Colombia 2014 umbral 20–25 y refractaria>25 por5min. NCS prefiere hipertónico frente a manitol en contexto de edema/PIC, no mejora neurológica demostrada. Rescate conforme equipo/protocolo y monitoría; no bolo profiláctico, no mezcla artesanal, no corticoides.",
+      "fuentes": [
+        "CO",
+        "BTF",
+        "PRE",
+        "ACS",
+        "NCS",
+        "ENLS",
+        "LIMIT"
+      ],
+      "tipo": "decision",
+      "salidas": [
+        {
+          "condicion": "Equipo experto y recursos verificables, intervención temporal",
+          "destino": "C25"
+        },
+        {
+          "condicion": "Sin producto/equipo o monitoría",
+          "destino": "C25"
+        }
+      ]
+    },
+    {
+      "id": "C25",
+      "titulo": "Coordinar traslado y reevaluar durante espera",
+      "texto": "Contactar centro de neurocirugía/trauma u oftalmología según prioridad, activar transporte adecuado, transmitir hora, lesiones, signos seriados, Glasgow, pupilas, imagen, tratamiento y dosis previas. NICE exige estabilización inicial y causa de hipotensión persistente identificada antes de transporte; si incapacidad local, coordinar equipo avanzado y mantener soporte, no confundir solicitud con traslado efectivo.",
+      "fuentes": [
+        "CO",
+        "NICE",
+        "ACS",
+        "PRE"
+      ],
+      "tipo": "decision",
+      "salidas": [
+        {
+          "condicion": "Traslado efectivamente realizado y recepción confirmada",
+          "destino": "C28"
+        },
+        {
+          "condicion": "Espera o recursos no disponibles",
+          "destino": "C29"
+        }
+      ]
+    },
+    {
+      "id": "C26",
+      "titulo": "Puerta de egreso seguro",
+      "texto": "Solo TCE leve sin criterio de remisión pendiente, Glasgow15 o basal documentado, evaluación confiable, signos significativos resueltos, lesiones asociadas evaluadas, supervisión responsable durante24h, instrucciones verbales/escritas y acceso real a retorno. Decisión médica; no alta si imagen indicada no realizada.",
+      "fuentes": [
+        "NICE",
+        "CO",
+        "ACS"
+      ],
+      "tipo": "decision",
+      "salidas": [
+        {
+          "condicion": "Todos los requisitos y decisión médica confirmados",
+          "destino": "C27"
+        },
+        {
+          "condicion": "Cualquier requisito falso o desconocido",
+          "destino": "C25"
+        },
+        {
+          "condicion": "Necesita observación y cuenta con recursos",
+          "destino": "C20"
+        }
+      ]
+    },
+    {
+      "id": "C27",
+      "titulo": "Egreso condicionado",
+      "texto": "Entregar signos de retorno: somnolencia progresiva, confusión, convulsión, cefalea creciente, vómitos repetidos, déficit focal, pérdida visual o secreción clara; supervisión24h y seguimiento si persistencia de síntomas. No usar este borrador como autorización automática de alta.",
+      "fuentes": [
+        "NICE",
+        "ACS"
+      ],
+      "tipo": "terminal",
+      "salidas": []
+    },
+    {
+      "id": "C28",
+      "titulo": "Traslado confirmado",
+      "texto": "Registrar recepción, tiempos, condición clínica y tratamiento. Atención definitiva según equipo receptor; conservar registro de limitaciones y seguimiento.",
+      "fuentes": [
+        "CO",
+        "NICE",
+        "PRE"
+      ],
+      "tipo": "terminal",
+      "salidas": []
+    },
+    {
+      "id": "C29",
+      "titulo": "Traslado aún no confirmado",
+      "texto": "Persistir soporte, vigilancia y contacto con regulación de urgencias hasta aceptación y transporte seguro. No declarar resuelto el caso, no indicar alta por demora, no repetir fármacos sin valoración.",
+      "fuentes": [
+        "CO",
+        "NICE",
+        "PRE"
+      ],
+      "tipo": "terminal",
+      "salidas": []
+    },
+    {
+      "id": "C30",
+      "titulo": "Otra población o alcance incierto",
+      "texto": "Prestar soporte vital inmediato y consultar ruta pediátrica, obstétrica u otra pertinente; no extrapolar dosis ni reglas de imagen adultas, no demorar por clasificación.",
+      "fuentes": [
+        "CO",
+        "NICE",
+        "PRE"
+      ],
+      "tipo": "terminal",
+      "salidas": []
+    }
+  ],
+  "tarjetas": [
+    {
+      "id": "A1",
+      "indicacion": "Reposición inicial de volumen",
+      "farmaco": "Solución salina0,9% o hemoderivados según causa y recursos",
+      "dosis": "Colombia2014 propone 250mL SSN prehospitalaria; individualizar perfusión y sangrado, no carga universal",
+      "via": "IV",
+      "tiempo": "Reevaluar tras intervención; no repetir por defecto",
+      "preparacion": "Confirmar bolsa de 0,9%, no sustituir hipertónica",
+      "alternativa": "Escalar sangre/soporte y control de fuente",
+      "vigilancia": "PAS, perfusión, ventilación, diuresis, sobrecarga",
+      "refs": [
+        "CO",
+        "PRE",
+        "ACS"
+      ]
+    },
+    {
+      "id": "A2",
+      "indicacion": "Vía aérea avanzada, solo personal/equipo entrenados",
+      "farmaco": "Fentanilo, midazolam, succinilcolina (referencia histórica)",
+      "dosis": "CO2014 pregunta3: fentanilo1 microgramo/kg, midazolam0,1mg/kg, succinilcolina1mg/kg; mitad de inductores si PAS<100 o edad>60; no protocolo actual validado ni aplicar automáticamente",
+      "via": "IV según protocolo de secuencia rápida",
+      "tiempo": "Preparar rescate y sedación posterior; no retrasar oxigenación",
+      "preparacion": "No receta de dilución o velocidad sin ficha, evitar error microgramos/mg; revisar contraindicación relajante",
+      "alternativa": "Bolsa-mascarilla/dispositivo de rescate por personal capacitado mientras llega soporte",
+      "vigilancia": "Capnografía, presión, saturación, ventilación, sedación; riesgo de apnea y colapso",
+      "refs": [
+        "CO",
+        "PRE",
+        "NICE",
+        "R9"
+      ]
+    },
+    {
+      "id": "A3",
+      "indicacion": "TCE aislado seleccionado, hemorragia extracraneal no sospechada",
+      "farmaco": "Ácido tranexámico",
+      "dosis": "NICE ≥16 Glasgow≤12 considera 2g IV; CRASH-3 1g en10min seguido de 1g en8h, distinto esquema",
+      "via": "IV",
+      "tiempo": "NICE dentro2h antes TC; CRASH-3 dentro3h. No sumar esquemas ni redosificar por traslado",
+      "preparacion": "Confirmar presentación, concentración, cantidad previa, preparación y velocidad; no resolución local de pauta única",
+      "alternativa": "Si no elegible o incierto no administrar automáticamente; sangrado extracraneal usa protocolo distinto",
+      "vigilancia": "Hemodinámica, sangrado, función renal, contraindicaciones, eventos adversos; no demorar traslado",
+      "refs": [
+        "NICE",
+        "CRASH",
+        "ROW",
+        "BAYES",
+        "PRE",
+        "R1",
+        "R2"
+      ]
+    },
+    {
+      "id": "A4",
+      "indicacion": "Hipertensión intracraneal medida o rescate por equipo experto",
+      "farmaco": "Manitol20% o solución salina hipertónica, no profilácticos",
+      "dosis": "CO2014 con PIC medida propone 2mL/kg de manitol20% (0,4g/kg) o SS7,5%, refractaria>25 por5min; ACS UCI 0,25–1g/kg manitol; NCS favorece hipertónico débilmente. No elegir ni repetir pauta sin protocolo",
+      "via": "IV, vía y compatibilidad específicas",
+      "tiempo": "CO redosis solo tras respuesta de PIC medida; no temporizador automático, no uso profiláctico de sospecha",
+      "preparacion": "No preparar hipertónica desde concentrados en baja complejidad; confirmar producto final, Na, Cl, osmolaridad y acceso",
+      "alternativa": "No sustituir concentración; estabilizar y coordinar rescate neurocrítico",
+      "vigilancia": "PAS, sodio, cloro, función renal, osmolaridad/diuresis y vigilancia; manitol riesgo hipotensión",
+      "refs": [
+        "CO",
+        "ACS",
+        "BTF",
+        "NCS",
+        "PRE",
+        "ENLS",
+        "LIMIT"
+      ]
+    },
+    {
+      "id": "A5",
+      "indicacion": "Crisis activa prolongada, no prevención rutinaria",
+      "farmaco": "Midazolam o diazepam, referencia de convulsiones",
+      "dosis": "Ruta EP: midazolam IM AES/RAMPART 10mg >40kg, 5mg 13–40kg; diazepam IV ACN0,1mg/kg vs AES0,15–0,2mg/kg máx10mg. Verificar dosis previas y protocolo; segunda línea según ruta",
+      "via": "IM o IV específica",
+      "tiempo": "Crisis ≥5min o repetidas sin recuperar conciencia; no repetir sin evaluación de dosis previa",
+      "preparacion": "No asumir concentración ni preparación; verificar presentación y vía, monitor respiratorio",
+      "alternativa": "Si persiste activar ruta convulsiones y traslado; no sustituir profilaxis por carga indiscriminada",
+      "vigilancia": "Respiración, saturación, presión, glucemia, actividad convulsiva; bolsa-mascarilla y rescate",
+      "refs": [
+        "R3",
+        "R4",
+        "R5",
+        "NICE",
+        "ACS"
+      ]
+    },
+    {
+      "id": "A6",
+      "indicacion": "Prevención de crisis tempranas en hospitalizados moderado-grave seleccionados",
+      "farmaco": "Levetiracetam o fenitoína según equipo receptor",
+      "dosis": "NCS2024 sugiere profilaxis o no; si se usa prefiere levetiracetam débilmente. No se fija dosis de profilaxis con pauta de carga de estado epiléptico",
+      "via": "Vía individualizada",
+      "tiempo": "Si se indica profilaxis, ≤7 días; no prevenir tardías mediante prolongación",
+      "preparacion": "Verificar producto y ajuste renal, niveles/interacciones si fenitoína; no equivalencia fosfenitoína",
+      "alternativa": "No profilaxis universal, decisión neurotrauma",
+      "vigilancia": "Control de crisis, efectos adversos, función renal, niveles si corresponde",
+      "refs": [
+        "NCSP",
+        "BTF",
+        "ACS",
+        "R3",
+        "R4",
+        "R5"
+      ]
+    },
+    {
+      "id": "A7",
+      "indicacion": "Fractura facial abierta/contaminada o lesión intracraneal penetrante",
+      "farmaco": "Cefazolina, ampicilina/sulbactam, ceftriaxona o clindamicina según escenario y alergia; metronidazol si contaminación visible penetrante según AAST",
+      "dosis": "AAST tabla2 orienta opciones, no dosis específicas por presentación local; no extrapolar profilaxis de lesión extracraneal ni de infección establecida",
+      "via": "IV según indicación y producto",
+      "tiempo": "Facial abierta ≤24h; penetrante cerebral corta <3 días según AAST, con neurocirugía; no rutinaria en fuga LCR, neumoencéfalo ni fractura no operada",
+      "preparacion": "Conciliar elección, dosis/vía, dilución y función renal antes de activar; no combinación indiscriminada",
+      "alternativa": "Coordinar cirugía, desbridamiento, protocolo local; no demorar remisión",
+      "vigilancia": "Alergias, infección, función renal y temporalidad; no renovar profilaxis por defecto",
+      "refs": [
+        "AAST",
+        "ACS",
+        "R10"
+      ]
+    },
+    {
+      "id": "A8",
+      "indicacion": "Herida de riesgo e inmunización incompleta/desconocida",
+      "farmaco": "Inmunoglobulina antitetánica humana y vacuna Td/Tdap según esquema",
+      "dosis": "PAI 2016: 250 UI IM, 500 UI alto riesgo/quemadura; CDC 250 UI IM si indicada, nunca en herida limpia menor. Diferencia por conciliación local",
+      "via": "IM",
+      "tiempo": "Lo antes posible si indicada, vacuna simultánea en sitio distinto; completar esquema según historial",
+      "preparacion": "Verificar UI/mL, concentración, producto humano vs heterólogo; no convertir a volumen sin verificar",
+      "alternativa": "Limpieza de herida y actualización vacuna; consultar disponibilidad/centro receptor",
+      "vigilancia": "Hipersensibilidad, estado vacuna, riesgo infección, seguimiento",
+      "refs": [
+        "PAI",
+        "CDC"
+      ]
+    }
+  ],
+  "umbrales_documentales": {
+    "adulto_min": 18,
+    "co_edad_tc_min": 60,
+    "nice_edad_secundaria_min": 65,
+    "co_caida_m_mayor": 1.5,
+    "nice_caida_m_mayor": 1,
+    "nice_vomitos_mayor": 1,
+    "co_tc_vomitos_min": 2,
+    "co_remision_vomitos_mayor": 2,
+    "nice_tc_urgente_h": 1,
+    "nice_tc_secundaria_h": 8,
+    "nice_txa_h": 2,
+    "crash3_txa_h": 3,
+    "nice_txa_g": 2,
+    "crash3_g": [
+      1,
+      1
+    ],
+    "btf_pas_50_69": 100,
+    "btf_pas_15_49_o_mayor70": 110,
+    "btf_edad70_sin_umbral_literal": true,
+    "acs_pas_meta": 110,
+    "prehospital_hipoxemia_menor": 90,
+    "acs_spo2_meta": 94,
+    "prehospital_etco2": [
+      35,
+      45
+    ],
+    "herniacion_etco2": [
+      30,
+      35
+    ],
+    "acs_paco2": [
+      35,
+      45
+    ],
+    "btf_pic_mayor": 22,
+    "co_pic_refractaria_mayor": 25,
+    "co_pic_refractaria_min": 5,
+    "co_manitol_pct": 20,
+    "co_manitol_ml_kg": 2,
+    "co_manitol_g_kg": 0.4,
+    "profilaxis_max_dias": 7,
+    "nice_cervical_rotacion_grados": 45,
+    "observacion_15_secuencia": [
+      [
+        30,
+        2
+      ],
+      [
+        60,
+        4
+      ],
+      [
+        120,
+        null
+      ]
+    ],
+    "supervision_h": 24,
+    "pai_igt_ui": 250,
+    "pai_alto_riesgo_ui": 500,
+    "cdc_igt_ui": 250
+  },
+  "criterios_alta": [
+    "leve_sin_criterio_traslado_pendiente",
+    "glasgow_15_o_basal",
+    "evaluacion_confiable",
+    "sin_sintomas_significativos",
+    "lesiones_asociadas_evaluadas",
+    "neuroimagen_indicada_realizada_y_revisada",
+    "supervision_24h",
+    "retorno_accesible",
+    "decision_medica"
+  ],
+  "fuentes": {
+    "CO": {
+      "titulo": "MinSalud/Colciencias GPC-2014-30 trauma craneoencefálico severo, preguntas1a–7 pp31–38",
+      "url": "https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/DE/CA/gpc-profesionales-completa-adultos-trauma-craneoencefalico-severo.pdf",
+      "criterio": "Fuente nacional histórica, p28 actualización prevista en tres años; no se identificó reemplazo integral más reciente.",
+      "consulta": "2026-12-31"
+    },
+    "IETS": {
+      "titulo": "IETS catálogo guía diagnóstico y tratamiento adultos TCE severo",
+      "url": "https://iets.org.co/guia-de-practica-clinica-gpc-para-el-diagnostico-y-tratamiento-de-pacientes-adultos-con-trauma-craneoencefalico-severo/",
+      "criterio": "Objetivo nacional, no evidencia actualización del contenido.",
+      "consulta": "2026-12-31"
+    },
+    "NICE": {
+      "titulo": "NICE NG232 2023 PDF 2025, §§1.3.17–18,1.5.5–13,1.6.1–3,1.8.6–10,1.9,1.10",
+      "url": "https://www.nice.org.uk/guidance/ng232/resources/head-injury-assessment-and-early-management-pdf-66143892774085",
+      "criterio": "Criterios por edad, tiempo de TC, estabilización, vigilancia y disposición; no sustituye criterio nacional.",
+      "consulta": "2026-12-31"
+    },
+    "ACS": {
+      "titulo": "ACS TQP Best Practices Guidelines TBI 2024, pp6–20,25–28,40,54–56,73–81",
+      "url": "https://www.facs.org/media/vgfgjpfk/best-practices-guidelines-traumatic-brain-injury.pdf",
+      "criterio": "Objetivos fisiológicos, evaluación e intervención especializada, profilaxis y seguimiento.",
+      "consulta": "2026-12-31"
+    },
+    "BTF": {
+      "titulo": "BTF Severe TBI Fourth Edition, §§3,7,11,15–17",
+      "url": "https://braintrauma.org/coma/guidelines/severe-tbi",
+      "criterio": "PAS por edad, PIC >22, PPC 60–70, no corticoides, evidencia limitada hiperosmolar.",
+      "consulta": "2026-12-31"
+    },
+    "PRE": {
+      "titulo": "BTF prehospital tercera edición 2023, tablas 1–3, DOI10.1080/10903127.2023.2187905",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10627685/",
+      "criterio": "Prevención de hipoxia/hipotensión, vía aérea y capnografía, no hiperventilación/hiperosmolar profilácticos.",
+      "consulta": "2026-12-31"
+    },
+    "PREFULL": {
+      "titulo": "BTF prehospital tercera edición sección assessment/treatment",
+      "url": "https://www.tandfonline.com/doi/full/10.1080/10903127.2023.2187905",
+      "criterio": "Umbral vigilancia PAS<100 distinto de meta adulta110; capnografía; transporte.",
+      "consulta": "2026-12-31"
+    },
+    "NCS": {
+      "titulo": "NCS 2020 edema cerebral, recomendaciones TCE y monitorización",
+      "url": "https://www.neurocriticalcare.org/Portals/0/Docs/Resources/Cook2020_Article_GuidelinesForTheAcuteTreatment.pdf",
+      "criterio": "Soluciones hipertónicas preferidas débilmente, manitol alternativa, no mejora neurológica demostrada; renal, Na, Cl.",
+      "consulta": "2026-12-31"
+    },
+    "ENLS": {
+      "titulo": "ENLS versión6 TBI p18, hipertensión intracraneal/herniación",
+      "url": "https://www.neurocriticalcare.org/Portals/0/ENLS%205.0/ENLS%206.0/Protocol%20V6_0_Traumatic%20Brain%20Injury.pdf#page=18",
+      "criterio": "Monitorización, medidas temporizadoras, neurocirugía, no confundir herniación con diagnóstico numérico.",
+      "consulta": "2026-12-31"
+    },
+    "LIMIT": {
+      "titulo": "ENLS recursos limitados, hipertensión intracraneal y herniación pp2–3",
+      "url": "https://www.neurocriticalcare.org/Portals/0/ENLS%205.0/Resource%20Limited/Resource%20Limited_Intracranial%20Hypertension%20and%20Herniation%202.08.pdf",
+      "criterio": "Consenso CREVICE sin PIC invasiva requiere vigilancia, imagen y entorno avanzado; no pauta rural sin recursos.",
+      "consulta": "2026-12-31"
+    },
+    "CRASH": {
+      "titulo": "CRASH-3 2019 PMID31623894 DOI10.1016/S0140-6736(19)32233-0",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31623894/",
+      "criterio": "Dentro3h, 12.737 aleatorizados; resultado primario RR0,94 IC0,86–1,02; subgrupos.",
+      "consulta": "2026-12-31"
+    },
+    "ROW": {
+      "titulo": "Rowell 2020 PMID32897344 DOI10.1001/jama.2020.8958",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32897344/",
+      "criterio": "966 analizados, 819 seguimiento; desenlace funcional favorable 65% vs62%, p0,16; no significativo.",
+      "consulta": "2026-12-31"
+    },
+    "BAYES": {
+      "titulo": "Reanálisis bayesiano 2026 PMID41589743 DOI10.1097/TA.0000000000004920",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41589743/",
+      "criterio": "Post hoc nivel III, probabilidad de beneficio funcional 95,3% 2g; no confirmación prospectiva.",
+      "consulta": "2026-12-31"
+    },
+    "NCSP": {
+      "titulo": "NCS profilaxis convulsiones TCE moderado-grave 2024 PMID38316735",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38316735/",
+      "criterio": "Hospitalizados con hallazgo imagen, profilaxis o no (débil baja), si se usa levetiracetam preferido débil muy baja y ≤7d.",
+      "consulta": "2026-12-31"
+    },
+    "AAST": {
+      "titulo": "AAST consenso antibióticos trauma 2024 tabla2 DOI10.1136/tsaco-2023-001304",
+      "url": "https://tsaco.bmj.com/content/9/1/e001304",
+      "criterio": "Diferencia fracturas faciales abiertas, cerradas, fuga LCR/neumoencéfalo y lesión penetrante.",
+      "consulta": "2026-12-31"
+    },
+    "ACRF": {
+      "titulo": "ACR Imaging of Facial Trauma Following Primary Survey, variantes1–5",
+      "url": "https://acsearch.acr.org/docs/3179912/Narrative/",
+      "criterio": "TC maxilofacial sin contraste en sospecha de fractura, selección por localización.",
+      "consulta": "2026-12-31"
+    },
+    "ACRO": {
+      "titulo": "ACR Vision Loss 2025 variante1",
+      "url": "https://acsearch.acr.org/docs/3196640/Narrative",
+      "criterio": "Pérdida visual postraumática: TC orbital o maxilofacial sin contraste, no radiografía.",
+      "consulta": "2026-12-31"
+    },
+    "AAO": {
+      "titulo": "AAO Open Globe Injury 2020, evaluación y manejo preoperatorio",
+      "url": "https://aao.org/eyenet/article/open-globe-injury",
+      "criterio": "Prioridad vital, protector rígido, evitar presión, tratamiento oftalmológico urgente.",
+      "consulta": "2026-12-31"
+    },
+    "OCS": {
+      "titulo": "AAO Orbital Foreign Bodies: 8 Tips, signos de síndrome compartimental orbitario",
+      "url": "https://www.aao.org/young-ophthalmologists/yo-info/article/yo-need-to-know-orbital-foreign-bodies-8-tips",
+      "criterio": "Déficit visual, proptosis, pupila aferente y órbita tensa; evaluación urgente; descartar globo abierto.",
+      "consulta": "2026-12-31"
+    },
+    "ENT": {
+      "titulo": "AAO-HNS indicadores fractura nasal, evaluación",
+      "url": "https://www.entnet.org/resource/clinical-indicators-nasal-fracture-with-or-without-septal-fracture/",
+      "criterio": "Evaluar obstrucción, hematoma septal, sangrado y síntomas acompañantes.",
+      "consulta": "2026-12-31"
+    },
+    "PAI": {
+      "titulo": "MinSalud PAI tomo4 2016 §15.3.2 p67 impresa (PDF68)",
+      "url": "https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/VS/PP/PAI/manual-ta-pai-tomo-4-2016.pdf#page=68",
+      "criterio": "IGT 250UI IM en insuficiente inmunización/herida tetanógena, 500UI si alto riesgo o quemadura.",
+      "consulta": "2026-12-31"
+    },
+    "CDC": {
+      "titulo": "CDC guía heridas para prevención tétanos 2026",
+      "url": "https://www.cdc.gov/tetanus/hcp/clinical-guidance/",
+      "criterio": "Vacunación según herida e historia; TIG250UI IM, inclusión VIH/inmunodeficiencia grave; no antibiótico para tétanos.",
+      "consulta": "2026-12-31"
+    }
+  },
+  "referencias": {
+    "R1": {
+      "path": "docs/revision-clinica/acido-tranexamico-revision-parcial.md",
+      "sha": "883c5b828877d802853c1a6ae36182e0ad6fb304"
+    },
+    "R2": {
+      "path": "docs/revision-clinica/vademecum-productos-acido-tranexamico.json",
+      "sha": "7b53f83527abbd9529c09d679c3f0141ca7552b2"
+    },
+    "R3": {
+      "path": "docs/revision-clinica/convulsiones-candidato-integrado-v1.md",
+      "sha": "78d31063ff04c4441445d2752be03016a847aea8"
+    },
+    "R4": {
+      "path": "docs/revision-clinica/vademecum-productos-levetiracetam-parenteral.json",
+      "sha": "d0ceb2381c4aba050cf13cbb8cc1cc3d5b2ca8c0"
+    },
+    "R5": {
+      "path": "docs/revision-clinica/vademecum-productos-fenitoina-parenteral.json",
+      "sha": "70155cedff6650e1ff2a9facdd9c8d85f2be21f8"
+    },
+    "R6": {
+      "path": "docs/revision-clinica/hemorragia-intracerebral-candidato-20261227.md",
+      "sha": "f99f768b1a671b2456b93892115d2e7dd58fc019"
+    },
+    "R7": {
+      "path": "docs/revision-clinica/vademecum-metoclopramida-adulto-colombia.json",
+      "sha": "4de14a7cb9b24405f53ce80fc7c788a5d430bbad"
+    },
+    "R8": {
+      "path": "docs/revision-clinica/vademecum-ondansetron-adulto-colombia.json",
+      "sha": "f24c798a295b5cab1683b033f8c3f03ba6ffd58a"
+    },
+    "R9": {
+      "path": "docs/revision-clinica/vademecum-fentanilo-iv-colombia.json",
+      "sha": "b86362071e792f747788345b77153752c4929902"
+    },
+    "R10": {
+      "path": "docs/revision-clinica/vademecum-productos-ampicilina-sulbactam-iv.json",
+      "sha": "4ae005b7d28b766806cb24d4651d694fb8ea5585"
+    }
+  },
+  "hallazgos": [
+    {
+      "id": "CC-01",
+      "criterio": "Alcance",
+      "hallazgo": "CO >15/NICE ≥16 para criterios adulto; borrador ≥18, 16–17 requieren ruta específica, no inferir pediátrica.",
+      "barrera": "No trasladar algoritmos o dosis adultas a menores",
+      "fuentes": [
+        "CO",
+        "NICE"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "CC-02",
+      "criterio": "Remisión",
+      "hallazgo": "CO moderado/grave GCS3–12 inmediato neurocirugía/neuroimagen. Leve criterio nacional edad≥60, síntomas, anticoagulación, embarazo.",
+      "barrera": "No dejar TCE moderado/grave en observación rural definitiva",
+      "fuentes": [
+        "CO",
+        "NICE"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "CC-03",
+      "criterio": "Vómito y TC",
+      "hallazgo": "CO TC vómito≥2, remisión p32 >2; NICE >1. No resolver discrepancia a favor de menor seguridad.",
+      "barrera": "No descartar TC o remisión por exactamente dos vómitos",
+      "fuentes": [
+        "CO",
+        "NICE"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "CC-04",
+      "criterio": "Edad y mecanismo",
+      "hallazgo": "CO edad≥60 y caída>1,5m, NICE edad≥65 o caída>1m/5 escalones condicionada a pérdida conciencia/amnesia para 8h.",
+      "barrera": "No aplicar criterio NICE para excluir criterio colombiano",
+      "fuentes": [
+        "CO",
+        "NICE"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "CC-05",
+      "criterio": "Ventanas",
+      "hallazgo": "NICE TC1h desde identificación urgente;8h desde lesión si criterio secundario,1h llegada>8h. Criterio urgente no espera.",
+      "barrera": "No reiniciar reloj de ocho horas al ingreso",
+      "fuentes": [
+        "NICE"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "CC-06",
+      "criterio": "Anticoagulantes",
+      "hallazgo": "NICE considera TC anticoagulación/antiagregación salvo aspirina sola sin otro criterio; CO remisión anticoagulación/coagulopatía.",
+      "barrera": "No confundir excepción de aspirina con ausencia de riesgo",
+      "fuentes": [
+        "CO",
+        "NICE",
+        "ACS"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "CC-07",
+      "criterio": "Ausencia TC",
+      "hallazgo": "NICE traslado si indicación sin TC. Radiografía no sustituye; alerta biomarcadores no comprobados localmente.",
+      "barrera": "No dar alta por ausencia de neuroimagen disponible",
+      "fuentes": [
+        "NICE",
+        "ACS"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "CC-08",
+      "criterio": "Oxigenación",
+      "hallazgo": "BTF prehospital hipoxemia<90, oxígeno sospecha grave; ACS meta≥94, no sumar como único indicador.",
+      "barrera": "No retrasar corrección de hipoxia ni usar monitor como único criterio",
+      "fuentes": [
+        "PRE",
+        "ACS"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "CC-09",
+      "criterio": "Perfusión",
+      "hallazgo": "BTF4 edad50–69 PAS≥100,15–49 o >70 ≥110, edad70 literal omitida; BTF3 prehospital meta adulta≥110 y vigilancia<100, ACS≥110.",
+      "barrera": "No inventar umbral para edad exacta 70 ni permitir hipotensión",
+      "fuentes": [
+        "BTF",
+        "PRE",
+        "ACS"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "CC-10",
+      "criterio": "Vía aérea",
+      "hallazgo": "CO 2014 RSI histórica; NICE signos y Glasgow≤8, BTF GCS<9 o9 deteriorando. Requiere equipo entrenado y rescate, ventilación monitorizada.",
+      "barrera": "No ejecutar secuencia rápida sin capacidad de rescate",
+      "fuentes": [
+        "CO",
+        "NICE",
+        "PRE"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "CC-11",
+      "criterio": "CO2",
+      "hallazgo": "ETCO2 35–45 ventilación prehospitalaria, 35–40 objetivo en sección herniación; 30–35 solo activa/inminente y capnografía. ACS PaCO2 35–45. Distintos compartimentos.",
+      "barrera": "No hiperventilar profilácticamente ni igualar ETCO2 y PaCO2",
+      "fuentes": [
+        "PRE",
+        "ACS",
+        "ENLS"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "CC-12",
+      "criterio": "Hiperosmolar",
+      "hallazgo": "CO PIC medida>25 por5min refractaria vs BTF >22, no inferir sin sensor. NCS prefiere hipertónica débil, BTF sin agente superior demostrado, no mejoría neurológica probada.",
+      "barrera": "No usar hiperosmolar profiláctico ni inferir PIC numérica",
+      "fuentes": [
+        "CO",
+        "BTF",
+        "NCS",
+        "PRE"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "CC-13",
+      "criterio": "Preparación",
+      "hallazgo": "Concentrado de sodio varia por producto; CO preparación histórica describe mezcla, no reproducir receta sin verificación. Manitol20% 2mL/kg=0,4g/kg, no equivale a todas las concentraciones.",
+      "barrera": "No preparar solución hipertónica artesanalmente",
+      "fuentes": [
+        "CO",
+        "NCS",
+        "ACS"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "CC-14",
+      "criterio": "Corticoides",
+      "hallazgo": "BTF no recomienda corticoides para mejorar desenlace o reducir PIC en TCE, altas dosis metilprednisolona contraindicadas; no confundir tumor/edema vasogénico.",
+      "barrera": "No usar corticoides para edema traumático",
+      "fuentes": [
+        "BTF",
+        "ACS",
+        "LIMIT"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "CC-15",
+      "criterio": "Tranexámico",
+      "hallazgo": "NICE 2g dentro2h TCE aislado seleccionado; CRASH-3 1+1g dentro3h RR0,94 IC0,86–1,02, leve/moderado RR0,78 y grave0,99. Rowell 65%vs62% p0,16; post hoc2026 probabilidad95,3% beneficio funcional 2g no ensayo nuevo.",
+      "barrera": "No combinar esquemas ni administrar profilaxis prehospitalaria universal",
+      "fuentes": [
+        "NICE",
+        "CRASH",
+        "ROW",
+        "BAYES",
+        "PRE",
+        "R1"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "CC-16",
+      "criterio": "Crisis/profilaxis",
+      "hallazgo": "NCS2024 profilaxis o no, débil y si indicada preferir levetiracetam débil muy baja ≤7d; BTF4 fenitoína reduce crisis tempranas, sin ventaja levetiracetam establecida entonces.",
+      "barrera": "No confundir tratamiento de estado epiléptico con profilaxis",
+      "fuentes": [
+        "NCSP",
+        "BTF",
+        "ACS",
+        "R3"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "CC-17",
+      "criterio": "Cervical",
+      "hallazgo": "NICE TC alta sospecha y movilidad solo si segura. No aplicar exploración en intubado o déficit.",
+      "barrera": "No forzar movimiento cervical para completar criterio",
+      "fuentes": [
+        "NICE",
+        "PRE"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "CC-18",
+      "criterio": "Ojo",
+      "hallazgo": "AAO globo abierto protector sin presión; ACR TC orbit/maxilofacial sin contraste; pérdida visual aguda con órbita tensa evaluación inmediata.",
+      "barrera": "No hacer tonometría o ecografía sobre globo abierto sospechado",
+      "fuentes": [
+        "AAO",
+        "OCS",
+        "ACRO"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "CC-19",
+      "criterio": "Antibióticos",
+      "hallazgo": "AAST diferencia abiertas/contaminadas ≤24h, cerradas no operadas no, fuga LCR/neumoencéfalo no, penetrante <3d y valoración neurocirugía. No reemplaza tratamiento de infección.",
+      "barrera": "No dar antibiótico rutinario por cualquier fractura de cráneo o cara",
+      "fuentes": [
+        "AAST",
+        "ACS"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "CC-20",
+      "criterio": "Tétanos",
+      "hallazgo": "PAI250UI IM habitual,500UI riesgo alto/quemadura; CDC250UI y criterio inmunodeficiencia, evitar mezclar dosis de terapia o heteróloga.",
+      "barrera": "No usar inmunoglobulina en herida limpia menor por defecto",
+      "fuentes": [
+        "PAI",
+        "CDC"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "CC-21",
+      "criterio": "Observación y salida",
+      "hallazgo": "NICE serie Glasgow y síntomas con frecuencia definida, supervisión24h y seguimiento; traslado no equivale solicitud. Datos desconocidos no son normales.",
+      "barrera": "No alta automática con TC normal ni remisión aún no realizada",
+      "fuentes": [
+        "NICE",
+        "CO",
+        "ACS"
+      ],
+      "estado": "pendiente de validación"
+    }
+  ],
+  "barreras": {
+    "CC-01": false,
+    "CC-02": false,
+    "CC-03": false,
+    "CC-04": false,
+    "CC-05": false,
+    "CC-06": false,
+    "CC-07": false,
+    "CC-08": false,
+    "CC-09": false,
+    "CC-10": false,
+    "CC-11": false,
+    "CC-12": false,
+    "CC-13": false,
+    "CC-14": false,
+    "CC-15": false,
+    "CC-16": false,
+    "CC-17": false,
+    "CC-18": false,
+    "CC-19": false,
+    "CC-20": false,
+    "CC-21": false
+  }
+}
