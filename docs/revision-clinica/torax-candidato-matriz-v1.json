@@ -1,0 +1,1324 @@
+{
+  "version": 1,
+  "ruta": [
+    "Urgencias",
+    "Trauma",
+    "Tórax"
+  ],
+  "fecha_revision": "2026-12-31",
+  "base_html": "20f0fa216eacd877463931d62d762bc5723aef22",
+  "solo_documental": true,
+  "aprobado": false,
+  "motor_modificado": false,
+  "dosis_activadas": false,
+  "entrada": "C01",
+  "nodos": [
+    {
+      "id": "C01",
+      "titulo": "Ámbito",
+      "texto": "Adulto ≥18 con lesión torácica traumática reciente. Registrar tiempo, lesiones concomitantes, anticoagulantes, antecedentes y capacidades. No sustituye rutas de dolor torácico no traumático, pediatría ni valoración obstétrica.",
+      "fuentes": [
+        "NICE",
+        "WSES"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "adulto con trauma",
+          "destino": "C02"
+        },
+        {
+          "condicion": "fuera de alcance",
+          "destino": "C32"
+        }
+      ]
+    },
+    {
+      "id": "C02",
+      "titulo": "Valoración simultánea",
+      "texto": "Control de hemorragia externa crítica, vía aérea con protección cervical, ventilación y circulación, conciencia, exposición protegida. Obtener frecuencia respiratoria, SpO2, pulso, presión, ECG y perfusión sin demorar intervenciones vitales.",
+      "fuentes": [
+        "NICE",
+        "CO",
+        "WSES",
+        "R2"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "sin pulso",
+          "destino": "C03"
+        },
+        {
+          "condicion": "vía aérea amenazada",
+          "destino": "C04"
+        },
+        {
+          "condicion": "compromiso respiratorio o choque",
+          "destino": "C05"
+        },
+        {
+          "condicion": "herida torácica abierta",
+          "destino": "C07"
+        },
+        {
+          "condicion": "estable",
+          "destino": "C11"
+        }
+      ]
+    },
+    {
+      "id": "C03",
+      "titulo": "Paro traumático",
+      "texto": "Activar reanimación, distinguir causa médica primaria y tratar en paralelo hipoxia, hemorragia, causas obstructivas como tensión o taponamiento. Procedimientos de rescate solo personal entrenado y protocolo, no sustituyen acciones vitales.",
+      "fuentes": [
+        "WSES",
+        "EU",
+        "NICE"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "circulación recuperada",
+          "destino": "C09"
+        },
+        {
+          "condicion": "reanimación en curso",
+          "destino": "C30"
+        }
+      ]
+    },
+    {
+      "id": "C04",
+      "titulo": "Vía aérea / ventilación",
+      "texto": "Oxigenar y asistir ventilación si insuficiente; si se requiere vía aérea definitiva, activar personal experto, plan de rescate y capnografía. Tensión pleural posible puede empeorar con presión positiva; tratar amenaza en paralelo.",
+      "fuentes": [
+        "NICE",
+        "WSES",
+        "PRE",
+        "R2"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "sospecha tensión con compromiso",
+          "destino": "C06"
+        },
+        {
+          "condicion": "choque",
+          "destino": "C09"
+        },
+        {
+          "condicion": "estabilización tras amenaza",
+          "destino": "C28"
+        },
+        {
+          "condicion": "soporte no disponible",
+          "destino": "C28"
+        }
+      ]
+    },
+    {
+      "id": "C05",
+      "titulo": "Diferenciar amenazas",
+      "texto": "Evaluar asimetría, ruidos respiratorios, distensión yugular, dolor, perfusión, enfisema, heridas y ultrasonido a pie de cama si no retrasa manejo. Ausencia de signo clásico no excluye amenaza.",
+      "fuentes": [
+        "WSES",
+        "NICE",
+        "CO"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "tensión sospechada e inestabilidad o dificultad grave",
+          "destino": "C06"
+        },
+        {
+          "condicion": "herida abierta",
+          "destino": "C07"
+        },
+        {
+          "condicion": "hemorragia intratorácica probable",
+          "destino": "C08"
+        },
+        {
+          "condicion": "posible taponamiento",
+          "destino": "C10"
+        },
+        {
+          "condicion": "ninguna clara y compromiso persiste",
+          "destino": "C09"
+        },
+        {
+          "condicion": "estabilidad recuperada tras compromiso",
+          "destino": "C28"
+        }
+      ]
+    },
+    {
+      "id": "C06",
+      "titulo": "Neumotórax a tensión",
+      "texto": "Con compromiso grave o inestabilidad, no esperar radiografía ni TC. Descompresión de emergencia por personal competente conforme a protocolo, seguida de drenaje definitivo y vigilancia de recurrencia. Si no existe capacidad, activar apoyo y traslado inmediatamente sin abandonar soporte vital.",
+      "fuentes": [
+        "NICE",
+        "WSES",
+        "PRE"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "respuesta o problema persiste",
+          "destino": "C09"
+        },
+        {
+          "condicion": "equipo no disponible",
+          "destino": "C28"
+        }
+      ]
+    },
+    {
+      "id": "C07",
+      "titulo": "Neumotórax abierto",
+      "texto": "Cubrir defecto con apósito apropiado según protocolo local y evaluar continuamente posible tensión; NICE describe oclusivo simple, WSES describe oclusivo de tres lados. Drenaje y reparación por equipo competente. No dejar sellado sin vigilancia ni alta.",
+      "fuentes": [
+        "NICE",
+        "WSES"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "signos de tensión",
+          "destino": "C06"
+        },
+        {
+          "condicion": "compromiso o sangrado",
+          "destino": "C09"
+        },
+        {
+          "condicion": "estable tras cobertura",
+          "destino": "C28"
+        }
+      ]
+    },
+    {
+      "id": "C08",
+      "titulo": "Hemotórax inestable",
+      "texto": "Tratar hemorragia y compromiso ventilatorio en paralelo; drenaje indicado en inestabilidad independientemente de volumen estimado, por equipo competente. Activar sangre, control definitivo de fuente y cirugía. No esperar cifras de drenaje ni volumen de TC.",
+      "fuentes": [
+        "WSES",
+        "EU",
+        "EASTOLD"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "tratamiento inicial y choque",
+          "destino": "C09"
+        },
+        {
+          "condicion": "drenaje presente con persistencia o recurrencia",
+          "destino": "C17"
+        },
+        {
+          "condicion": "no capacidad",
+          "destino": "C28"
+        }
+      ]
+    },
+    {
+      "id": "C09",
+      "titulo": "Resucitación y control de fuente",
+      "texto": "Control de hemorragia, acceso IV/IO, calentamiento, sangre y atención de lesiones asociadas. Restricción de cristaloides hasta control, no retrasar referencia por laboratorio. No aceptar hipotensión permisiva universal con lesión cerebral/medular. Revisar TXA si sangrado significativo y tiempo, sin duplicar.",
+      "fuentes": [
+        "NICE",
+        "EU",
+        "PATCH",
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "sospecha taponamiento",
+          "destino": "C10"
+        },
+        {
+          "condicion": "hemorragia o inestabilidad",
+          "destino": "C28"
+        },
+        {
+          "condicion": "estabilizado después de amenaza vital",
+          "destino": "C28"
+        }
+      ]
+    },
+    {
+      "id": "C10",
+      "titulo": "Taponamiento o lesión cardiaca penetrante",
+      "texto": "Sospechar en choque sin explicación suficiente después de trauma torácico. Ecografía pericárdica si disponible sin demorar cirugía; examen negativo no excluye si sospecha persiste. Activar equipo quirúrgico urgente. No convertir pericardiocentesis ni toracotomía en receta autónoma.",
+      "fuentes": [
+        "WSES",
+        "NICE",
+        "CO"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "inestabilidad o alta sospecha",
+          "destino": "C28"
+        },
+        {
+          "condicion": "estabilizado tras sospecha",
+          "destino": "C28"
+        }
+      ]
+    },
+    {
+      "id": "C11",
+      "titulo": "Imagen en estable",
+      "texto": "Si sospecha relevante sin compromiso grave, TC de tórax con contraste según pregunta clínica, especialmente politrauma; Rx/eFAST según disponibilidad y urgencia. No usar resultado negativo de eFAST o Rx como exclusión global. Si herida penetrante, seguir evaluación asociada incluso si imagen normal.",
+      "fuentes": [
+        "NICE",
+        "WSES"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "neumotórax",
+          "destino": "C12"
+        },
+        {
+          "condicion": "hemotórax",
+          "destino": "C15"
+        },
+        {
+          "condicion": "contusión/pared torácica",
+          "destino": "C19"
+        },
+        {
+          "condicion": "lesión vascular o mediastinal",
+          "destino": "C23"
+        },
+        {
+          "condicion": "posible lesión cardiaca cerrada",
+          "destino": "C22"
+        },
+        {
+          "condicion": "sospecha asociada o trauma penetrante",
+          "destino": "C24"
+        },
+        {
+          "condicion": "sin lesión relevante demostrada",
+          "destino": "C26"
+        },
+        {
+          "condicion": "imagen indicada no disponible",
+          "destino": "C28"
+        }
+      ]
+    },
+    {
+      "id": "C12",
+      "titulo": "Neumotórax estable",
+      "texto": "Cuantificar tamaño con método y modalidad, síntomas y oxígeno, evolución, ventilación positiva, hemotórax y capacidad de rescate. WSES ≤2 cm en recomendaciones; texto menciona margen apical hasta 3,5 cm. No equiparar con medición radial axial TC de 35 mm.",
+      "fuentes": [
+        "WSES",
+        "PTX35",
+        "PTX2022",
+        "OPTICC"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "compromiso o crecimiento",
+          "destino": "C14"
+        },
+        {
+          "condicion": "ventilación positiva o hemotórax asociado",
+          "destino": "C14"
+        },
+        {
+          "condicion": "pequeño seleccionado y capacidad completa",
+          "destino": "C13"
+        },
+        {
+          "condicion": "riesgo o datos insuficientes",
+          "destino": "C28"
+        }
+      ]
+    },
+    {
+      "id": "C13",
+      "titulo": "Observación pleural seleccionada",
+      "texto": "WSES plantea ≥24 h para neumotórax pequeño estable. Solo monitorización, imágenes seriadas y rescate inmediato disponibles. Regla TC 35mm excluyó hemotórax y ventilación; no alta tras una sola medición.",
+      "fuentes": [
+        "WSES",
+        "PTX35",
+        "PTX2022",
+        "OPTICC"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "empeora",
+          "destino": "C14"
+        },
+        {
+          "condicion": "observación completa estable y sin lesión asociada pendiente",
+          "destino": "C26"
+        },
+        {
+          "condicion": "sin capacidad de observación",
+          "destino": "C28"
+        }
+      ]
+    },
+    {
+      "id": "C14",
+      "titulo": "Drenaje pleural o consulta",
+      "texto": "Neumotórax sintomático, creciente, compromiso o ventilación positiva requieren valoración de drenaje. OPTICC permite observación muy seleccionada con rescate inmediato en ventilación breve, no aplicable automáticamente a traslado sin recursos.",
+      "fuentes": [
+        "WSES",
+        "OPTICC",
+        "EASTOLD"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "deteriora o tensión",
+          "destino": "C06"
+        },
+        {
+          "condicion": "estable con necesidad de drenaje o decisión experta",
+          "destino": "C28"
+        }
+      ]
+    },
+    {
+      "id": "C15",
+      "titulo": "Hemotórax estable",
+      "texto": "WSES: pequeño <300 mL puede observarse; ≥500 mL drenaje; 300–499 mL zona sin regla automática. Tamaño estimado, síntomas, evolución y lesiones coexistentes orientan decisión. No usar estimación Rx como volumen exacto.",
+      "fuentes": [
+        "WSES",
+        "EASTHTX",
+        "EASTOLD"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "<300 mL y vigilancia segura",
+          "destino": "C16"
+        },
+        {
+          "condicion": "300–499 mL o medición incierta",
+          "destino": "C17"
+        },
+        {
+          "condicion": "≥500 mL o progresión",
+          "destino": "C17"
+        },
+        {
+          "condicion": "inestabilidad",
+          "destino": "C08"
+        }
+      ]
+    },
+    {
+      "id": "C16",
+      "titulo": "Observación hemotórax pequeño",
+      "texto": "Reevaluar constantes y repetir imagen durante vigilancia hasta 24h según WSES, con capacidad de drenaje/rescate. No asumir que observación es alta; clínica y tendencia mandan.",
+      "fuentes": [
+        "WSES",
+        "EASTHTX"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "crecimiento o síntomas",
+          "destino": "C17"
+        },
+        {
+          "condicion": "completa observación y reevaluación",
+          "destino": "C26"
+        },
+        {
+          "condicion": "capacidad insuficiente",
+          "destino": "C28"
+        }
+      ]
+    },
+    {
+      "id": "C17",
+      "titulo": "Hemotórax significativo / drenaje",
+      "texto": "Evaluar drenaje por equipo competente. EAST 2021 favorece condicional catéter pequeño en estable; WSES describe tubo grande para sangre y en inestable. Evitar regla única de calibre. Registrar débito y tendencia, posición y clínica; no esperar umbral si choque.",
+      "fuentes": [
+        "WSES",
+        "EASTHTX",
+        "EASTOLD"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "inestable o sangrado activo",
+          "destino": "C08"
+        },
+        {
+          "condicion": "retenido, fuga persistente o drenaje dudoso",
+          "destino": "C18"
+        },
+        {
+          "condicion": "estable que requiere manejo especializado",
+          "destino": "C28"
+        }
+      ]
+    },
+    {
+      "id": "C18",
+      "titulo": "Retención o fuga persistente",
+      "texto": "Revisar drenaje e imagen; si opacidad persiste tras drenaje, TC si factible. Consulta temprana para videotoracoscopia (EAST 2021 favorece ≤4 días para retenido); no segundo tubo ni fibrinólisis intrapleural automática.",
+      "fuentes": [
+        "EASTHTX",
+        "EASTOLD",
+        "WSES",
+        "UPDATE"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "evaluación quirúrgica",
+          "destino": "C28"
+        }
+      ]
+    },
+    {
+      "id": "C19",
+      "titulo": "Pared torácica / contusión",
+      "texto": "Distinguir fractura costal, segmento inestable, contusión y deterioro respiratorio diferido. Evaluar respiración profunda/tos, dolor, oxígeno, fragilidad y comorbilidades. Analgesia multimodal y fisioterapia respiratoria según seguridad, no vendaje restrictivo.",
+      "fuentes": [
+        "WSES",
+        "RIB",
+        "CWIS"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "respiración deteriorada",
+          "destino": "C20"
+        },
+        {
+          "condicion": "segmento inestable o fracturas de alto riesgo",
+          "destino": "C21"
+        },
+        {
+          "condicion": "lesión menor y estable",
+          "destino": "C26"
+        },
+        {
+          "condicion": "lesión asociada",
+          "destino": "C24"
+        }
+      ]
+    },
+    {
+      "id": "C20",
+      "titulo": "Contusión con deterioro",
+      "texto": "Oxígeno titulado, soporte ventilatorio según estado, analgesia y evitar sobrecarga después de restituir perfusión. Ventilación no invasiva sólo paciente seleccionado, vigilado y posibilidad de rescate; no retrasar intubación indicada. No corticoide ni antibiótico rutinario para contusión aislada.",
+      "fuentes": [
+        "WSES",
+        "O2",
+        "NICE"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "empeoramiento inmediato",
+          "destino": "C04"
+        },
+        {
+          "condicion": "apoyo avanzado o ingreso",
+          "destino": "C28"
+        }
+      ]
+    },
+    {
+      "id": "C21",
+      "titulo": "Pared inestable / fijación",
+      "texto": "Evaluación especializada en estable con tórax inestable, múltiples fracturas muy desplazadas o dificultad persistente para ventilar/destete. WSES y CWIS favorecen intervención temprana seleccionada 48–72h; no operar inestable ni demorar transferencia hasta ventana.",
+      "fuentes": [
+        "WSES",
+        "RIB",
+        "CWIS"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "valoración especializada",
+          "destino": "C28"
+        }
+      ]
+    },
+    {
+      "id": "C22",
+      "titulo": "Lesión cardiaca cerrada",
+      "texto": "ECG inicial y troponina I. ECG nuevo anormal o troponina elevada requiere monitorización; eco en hipotensión inexplicada o arritmia nueva persistente. Ambos normales en evaluación apropiada permiten descartar BCI según EAST, pero no otras lesiones; tiempo óptimo no establecido. No CK-MB rutinaria.",
+      "fuentes": [
+        "BCI",
+        "WSES"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "choque o arritmia persistente",
+          "destino": "C10"
+        },
+        {
+          "condicion": "ECG o troponina anormales",
+          "destino": "C28"
+        },
+        {
+          "condicion": "pruebas no disponibles o evaluación incompleta",
+          "destino": "C28"
+        },
+        {
+          "condicion": "ambas normales y evaluación completa",
+          "destino": "C26"
+        }
+      ]
+    },
+    {
+      "id": "C23",
+      "titulo": "Lesión aórtica o de grandes vasos",
+      "texto": "Si sospecha y estable, angio-TC urgente y equipo vascular/trauma. SVS 2026 diferencia grados I–II de manejo no operatorio, III estable reparación diferida si procede, IV emergencia; TCE concomitante cambia prioridad de presión. No betabloqueador automático ni inferir grado sin imagen.",
+      "fuentes": [
+        "AORTA",
+        "SVS",
+        "SVS_SUM",
+        "WSES",
+        "R7"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "alta sospecha o confirmación",
+          "destino": "C28"
+        },
+        {
+          "condicion": "hipotensión",
+          "destino": "C09"
+        },
+        {
+          "condicion": "descartada por equipo y sin otros riesgos",
+          "destino": "C26"
+        }
+      ]
+    },
+    {
+      "id": "C24",
+      "titulo": "Lesiones ocultas / asociadas",
+      "texto": "Buscar daño traqueobronquial, diafragmático, esofágico, abdominal y vascular según síntomas/imágenes, incluyendo fuga aérea persistente o neumomediastino no explicado. Herida penetrante no se considera superficial por Rx normal; valoración de otras regiones y referencia.",
+      "fuentes": [
+        "WSES",
+        "CO",
+        "NICE"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "sospecha persistente o herida penetrante",
+          "destino": "C28"
+        },
+        {
+          "condicion": "déficit cervical",
+          "destino": "C28"
+        },
+        {
+          "condicion": "sin sospecha residual tras evaluación",
+          "destino": "C26"
+        }
+      ]
+    },
+    {
+      "id": "C25",
+      "titulo": "Reevaluación tras tratamiento",
+      "texto": "Repetir ABC, SpO2, signos vitales, perfusión, dolor, respiración, drenaje si presente y revisión de otras lesiones. Registrar signos de deterioro; el cambio clínico activa nueva valoración.",
+      "fuentes": [
+        "WSES",
+        "NICE"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "deterioro",
+          "destino": "C05"
+        },
+        {
+          "condicion": "necesita soporte/observación",
+          "destino": "C28"
+        },
+        {
+          "condicion": "estabilidad y evaluación completa",
+          "destino": "C27"
+        }
+      ]
+    },
+    {
+      "id": "C26",
+      "titulo": "Revisión de riesgo y analgesia",
+      "texto": "Revisar toda lesión sospechada, imágenes indicadas, estabilidad sostenida sin oxígeno nuevo, ventilación y tos adecuadas, dolor controlable por vía oral, comorbilidades, edad/fragilidad, observación requerida y acceso a retorno. No alta con drenaje, sospecha no resuelta o prueba indicada pendiente.",
+      "fuentes": [
+        "WSES",
+        "NICE",
+        "RIB",
+        "BCI"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "alguna condición de riesgo",
+          "destino": "C28"
+        },
+        {
+          "condicion": "condiciones completas",
+          "destino": "C25"
+        }
+      ]
+    },
+    {
+      "id": "C27",
+      "titulo": "Decisión clínica de alta",
+      "texto": "Solo candidato de bajo riesgo tras observación indicada completa e imágenes revisadas, examen repetido, sin indicación de ingreso, dolor controlado, capacidad respiratoria adecuada, apoyo y seguimiento accesible. Médico decide tras todos los criterios.",
+      "fuentes": [
+        "NICE",
+        "WSES",
+        "RIB"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "todos los criterios y decisión",
+          "destino": "C31"
+        },
+        {
+          "condicion": "falta algún criterio",
+          "destino": "C28"
+        }
+      ]
+    },
+    {
+      "id": "C28",
+      "titulo": "Remitir y sostener atención",
+      "texto": "Coordinar red/CRUE y receptor con trauma/cirugía, sangre, imagen, monitorización y soporte ventilatorio pertinentes. Comunicar hora, estado, sospecha, intervenciones, respuesta y requerimientos. Revaluar durante espera; no alta por falta de cupo.",
+      "fuentes": [
+        "CO",
+        "NICE",
+        "WSES",
+        "EU"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "receptor y transporte confirmados",
+          "destino": "C29"
+        },
+        {
+          "condicion": "espera protegida o no seguro",
+          "destino": "C30"
+        }
+      ]
+    },
+    {
+      "id": "C29",
+      "titulo": "Entrega a receptor",
+      "texto": "Entrega efectiva con información y soporte continuado. No equivale a resolución ni aprobación de una intervención.",
+      "fuentes": [
+        "NICE",
+        "WSES"
+      ],
+      "tipo": "terminal",
+      "salidas": []
+    },
+    {
+      "id": "C30",
+      "titulo": "Espera protegida / reanimación",
+      "texto": "Permanece bajo atención, continuar estabilización y nueva valoración según cambios, escalar coordinación. No disposición domiciliaria.",
+      "fuentes": [
+        "NICE",
+        "WSES"
+      ],
+      "tipo": "terminal",
+      "salidas": []
+    },
+    {
+      "id": "C31",
+      "titulo": "Alta explicada",
+      "texto": "Dar instrucciones comprensibles de retorno urgente por disnea, síncope, dolor progresivo, hemoptisis, fiebre o deterioro, y seguimiento acordado. Documentar decisión.",
+      "fuentes": [
+        "NICE",
+        "RIB",
+        "WSES"
+      ],
+      "tipo": "terminal",
+      "salidas": []
+    },
+    {
+      "id": "C32",
+      "titulo": "Fuera del ámbito",
+      "texto": "Remitir a ruta pediátrica/no traumática u obstétrica según situación y atender amenazas vitales; no extrapolar umbrales de adulto.",
+      "fuentes": [
+        "NICE",
+        "WSES"
+      ],
+      "tipo": "terminal",
+      "salidas": []
+    }
+  ],
+  "tarjetas": [
+    {
+      "id": "T1",
+      "indicacion": "Sangrado significativo / riesgo hemorrágico",
+      "pauta": "TXA IV: guía europea 2023 R23, 1 g en 10 min seguido de 1 g en 8 h, iniciar cuanto antes dentro de 3 h desde lesión.",
+      "fuentes": [
+        "EU",
+        "NICE",
+        "PATCH",
+        "R3"
+      ],
+      "restriccion": "No duplicar pauta con TCE, confirmar precedente, tiempo y presentación. NICE excepción >3h sólo hiperfibrinólisis demostrada; no activarla automáticamente. Si 100 mg/mL comprobado, 1 g =10 mL de concentrado, no volumen final. Establecer dilución, compatibilidad, bomba y renal con protocolo."
+    },
+    {
+      "id": "T2",
+      "indicacion": "Hemorragia / reposición",
+      "pauta": "Control hemorrágico y componentes según protocolo. NICE 1 unidad plasma:1 eritrocitos inicial, adaptar a coagulación. Guía europea plasma:eritrocitos al menos 1:2 o estrategia fibrinógeno/crioprecipitado y eritrocitos.",
+      "fuentes": [
+        "NICE",
+        "EU"
+      ],
+      "restriccion": "No mezclar estrategias como regla única; si sin sangre, soporte limitado conforme red, evitar sobrecarga y activar traslado; revisar calcio ionizado, temperatura y coagulación. No volumen universal ni receta de sangre."
+    },
+    {
+      "id": "T3",
+      "indicacion": "Dolor respiratorio por trauma",
+      "pauta": "Analgesia multimodal según estado: NICE morfina IV titulada, ketamina analgésica como segunda línea, WSES analgesia sistémica y regional seleccionada.",
+      "fuentes": [
+        "NICE",
+        "WSES",
+        "RIB",
+        "R4",
+        "R5",
+        "R6"
+      ],
+      "restriccion": "No trasladar dosis de SCA o abdominal, evaluar perfusión, respiración, consciencia, alerta, renal/hepática y alergia. Si paracetamol IV, no confundir listos para uso con concentrados. Dosis, dilución y bloqueo regional requieren ficha/protocolo específicos."
+    },
+    {
+      "id": "T4",
+      "indicacion": "Profilaxis en drenaje pleural",
+      "pauta": "EAST 2022 sugiere antibiótico peri-inserción en adulto (condicional); WSES 2025 no recomienda rutinario en drenaje de neumotórax cerrado, sí abierto/penetrante, retenido y cirugía.",
+      "fuentes": [
+        "ABX",
+        "ABXOBS",
+        "WSES"
+      ],
+      "restriccion": "No antibiótico universal ni continuar por toda permanencia del tubo. Fármaco/dosis/duración por riesgo, contaminación, alergia, flora y protocolo; cefazolina frecuente en estudios no constituye dosis aprobada. No demorar rescate por profilaxis."
+    },
+    {
+      "id": "T5",
+      "indicacion": "Sospecha aorta traumática",
+      "pauta": "Control antiimpulso solamente tras caracterizar lesión y perfusión, con especialista; SVS 2026 grados I–II con TCE no recomienda antiimpulso, priorizar cerebro.",
+      "fuentes": [
+        "SVS",
+        "SVS_SUM",
+        "AORTA",
+        "R7"
+      ],
+      "restriccion": "No esmolol/labetalol por dolor/hipertensión aislados, no iniciar en choque ni trasladar dosis de disección espontánea. Requisitos de monitorización, bomba y rescate."
+    },
+    {
+      "id": "T6",
+      "indicacion": "Hipoxemia y ventilación",
+      "pauta": "Oxígeno y soporte respiratorio ajustado a perfusión y evolución. TRAUMOX2 compara objetivo SpO2 94% frente estrategia liberal inicial durante 8h; desenlace compuesto a 30 días 16,1% vs16,7%, OR1,01 IC0,75–1,37, p0,94. De 1979 aleatorizados 1508 completaron; no beneficio primario claro.",
+      "fuentes": [
+        "O2",
+        "WSES",
+        "NICE"
+      ],
+      "restriccion": "No retirar oxígeno necesario, no meta universal con TCE/choque; no iniciar presión positiva sin capacidad de detectar y tratar complicación pleural."
+    },
+    {
+      "id": "T7",
+      "indicacion": "Reversión de anticoagulantes",
+      "pauta": "Hemorragia mayor con anticoagulante: identificar fármaco, última toma, renal y necesidad de reversión. NG39 favorece PCC para antagonista vitamina K cuando indicada reversión urgente.",
+      "fuentes": [
+        "NICE",
+        "EU"
+      ],
+      "restriccion": "No plasma como sustituto para revertir antagonista vitamina K ni reversión sin sangrado activo/sospechado. DOAC exige agente específico, protocolo, tiempos y disponibilidad. No dosis automática."
+    },
+    {
+      "id": "T8",
+      "indicacion": "Profilaxis/complicaciones de contusión",
+      "pauta": "Contusión pulmonar aislada no indica antibiótico o corticoide rutinario. Si infección, contaminación o otra indicación, reevaluar separadamente.",
+      "fuentes": [
+        "WSES",
+        "RIB"
+      ],
+      "restriccion": "No usar fármacos para acelerar recuperación sin indicación, no sedantes/opioides en dosis fijas sin vigilancia."
+    }
+  ],
+  "hallazgos": [
+    {
+      "id": "H01",
+      "titulo": "Población",
+      "barrera": "Adulto ≥18; NG39 adulto ≥16. Embarazo/pediatría requieren adaptación; sin decisión automática.",
+      "fuentes": [
+        "NICE",
+        "WSES"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H02",
+      "titulo": "Fuente nacional",
+      "barrera": "Guía prehospitalaria histórica, no se acreditó reemplazo nacional integral vigente; técnica histórica requiere reconciliación.",
+      "fuentes": [
+        "CO",
+        "NICE"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H03",
+      "titulo": "Paro / vía aérea",
+      "barrera": "Atender amenazas reversibles y proteger ventilación; no esperar imagen ni activar maniobras invasivas sin equipo.",
+      "fuentes": [
+        "NICE",
+        "WSES"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H04",
+      "titulo": "Tensión",
+      "barrera": "Diagnóstico clínico con compromiso grave; descompresión antes de imagen si inestable o respiración gravemente comprometida; no esperar signos clásicos.",
+      "fuentes": [
+        "NICE",
+        "WSES",
+        "PRE"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H05",
+      "titulo": "Neumotórax abierto",
+      "barrera": "NICE apósito oclusivo simple, WSES tres lados; vigilancia tensión y capacidad, técnica según protocolo.",
+      "fuentes": [
+        "NICE",
+        "WSES"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H06",
+      "titulo": "Imagen",
+      "barrera": "eFAST negativo no descarta neumotórax; Rx no excluye lesión aórtica/mediastinal/pleural, TC si indicación y estable.",
+      "fuentes": [
+        "NICE",
+        "WSES",
+        "AORTA"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H07",
+      "titulo": "Neumotórax pequeño",
+      "barrera": "WSES recomendación ≤2cm vs cuerpo margen apical 3,5cm; 35mm radial axial TC en cohorte no ventilada no es equivalencia radiográfica.",
+      "fuentes": [
+        "WSES",
+        "PTX35",
+        "PTX2022"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H08",
+      "titulo": "Ventilación positiva",
+      "barrera": "WSES drenaje casi obligatorio; OPTICC 75 observados/67 drenados, dificultad respiratoria 38% vs25% p0,14 potencia0,38; fracaso 25% y 40% prolongado, complicación drenaje 23%. Solo selección y rescate inmediato.",
+      "fuentes": [
+        "OPTICC",
+        "WSES"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H09",
+      "titulo": "Hemotórax tamaño",
+      "barrera": "Estable <300 mL posible vigilancia y ≥500 drenaje, 300–499 sin instrucción binaria. Inestable drenar sin volumen mínimo.",
+      "fuentes": [
+        "WSES",
+        "EASTOLD"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H10",
+      "titulo": "Hemorragia activa",
+      "barrera": "WSES umbral >1500 mL/24h o >200 mL/h tres horas consecutivas, sin otras fuentes; fisiología prevalece, no esperar ni usar débito aislado.",
+      "fuentes": [
+        "WSES",
+        "EASTOLD"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H11",
+      "titulo": "Drenaje retenido",
+      "barrera": "EAST 2021 recomienda condicional VATS precoz ≤4 días sobre fibrinolítico; actualización 2025 en curso. Diferenciar tubo grande inestable vs catéter pequeño seleccionado.",
+      "fuentes": [
+        "EASTHTX",
+        "UPDATE",
+        "WSES"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H12",
+      "titulo": "Taponamiento",
+      "barrera": "Choque no explicado y sospecha cardiaca: ecografía si disponible sin demorar consulta/cirugía; resultado negativo no autoriza alta.",
+      "fuentes": [
+        "WSES",
+        "NICE"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H13",
+      "titulo": "Resucitación",
+      "barrera": "No cristaloides ilimitados; NICE hospital con sangrado prioriza sangre, UE estrategia restrictiva y alternativas; no extrapolar hipotensión permisiva a TCE/lesión medular.",
+      "fuentes": [
+        "NICE",
+        "EU",
+        "R1",
+        "R2"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H14",
+      "titulo": "TXA",
+      "barrera": "EU R23 1g/10min+1g/8h dentro3h; no sumar pauta TCE. PATCH 1310, favorable 6m 53,7% vs53,5% RR1,00 IC0,90–1,12; mortalidad 28d secundaria RR0,79 IC0,63–0,99. No prometer recuperación funcional.",
+      "fuentes": [
+        "EU",
+        "PATCH",
+        "NICE",
+        "R3"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H15",
+      "titulo": "Antibiótico",
+      "barrera": "EAST 2022 OR empiema0,47 IC0,25–0,86; penetrante OR0,25 IC0,10–0,59, cerrado IC0,06–1,12 cruza1; WSES no rutina cerrado. AAST 2019 observacional sin beneficio significativo. Reconciliar protocolo.",
+      "fuentes": [
+        "ABX",
+        "ABXOBS",
+        "WSES"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H16",
+      "titulo": "Contusión pulmonar",
+      "barrera": "Compromiso puede diferirse; soporte, analgesia, evitar sobrecarga tras perfusión, no antibiótico/corticoide rutinario.",
+      "fuentes": [
+        "WSES",
+        "O2",
+        "RIB"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H17",
+      "titulo": "Fracturas costales",
+      "barrera": "WSES 48–72 h si selección y estabilidad, si contraindicación temprana 3–7 días. No cirugía en IPS sin equipo ni plazo para retrasar traslado.",
+      "fuentes": [
+        "WSES",
+        "RIB",
+        "CWIS"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H18",
+      "titulo": "Lesión cardiaca cerrada",
+      "barrera": "ECG y troponina I juntos; momento ideal no definido. ECG nuevo/troponina elevada monitor, eco si choque/arritmia persistente. No tratar como SCA automáticamente.",
+      "fuentes": [
+        "BCI"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H19",
+      "titulo": "Aorta 2026",
+      "barrera": "SVS I–II no operatorio con vigilancia diferenciada; III estable diferido >24h, III inestable por aorta urgente <24h o emergente, IV emergente. TCE I–II prioriza perfusión cerebral. Sin antiimpulso automático.",
+      "fuentes": [
+        "SVS",
+        "SVS_SUM",
+        "AORTA"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H20",
+      "titulo": "Lesiones ocultas",
+      "barrera": "Neumomediastino/fuga persistente requiere evaluar vía aérea, esófago, diafragma; lesión penetrante no descartada por Rx normal.",
+      "fuentes": [
+        "WSES",
+        "NICE"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H21",
+      "titulo": "Disposición",
+      "barrera": "Sin alta por falta de recurso o cupo; observación completa, evaluación de otras lesiones, no requerimiento ingreso, decisión y retorno.",
+      "fuentes": [
+        "NICE",
+        "WSES"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H22",
+      "titulo": "Fármacos",
+      "barrera": "Dosis de TXA contrastada pero no activada; ninguna pauta IV o sedación extrapolada por nombre, validar preparado, contraindicaciones y recursos.",
+      "fuentes": [
+        "R3",
+        "R4",
+        "R5",
+        "R6",
+        "R7",
+        "R8",
+        "NICE"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H23",
+      "titulo": "Oxígeno",
+      "barrera": "TRAUMOX2 en centros avanzados sin diferencia primaria a 30 días; no demostrar equivalencia ni justificar hipoxemia; no objetivo fijo en TCE/choque.",
+      "fuentes": [
+        "O2",
+        "WSES"
+      ],
+      "estado": "pendiente de validación"
+    }
+  ],
+  "barreras": {
+    "H01": false,
+    "H02": false,
+    "H03": false,
+    "H04": false,
+    "H05": false,
+    "H06": false,
+    "H07": false,
+    "H08": false,
+    "H09": false,
+    "H10": false,
+    "H11": false,
+    "H12": false,
+    "H13": false,
+    "H14": false,
+    "H15": false,
+    "H16": false,
+    "H17": false,
+    "H18": false,
+    "H19": false,
+    "H20": false,
+    "H21": false,
+    "H22": false,
+    "H23": false
+  },
+  "fuentes": {
+    "CO": {
+      "titulo": "MinSalud Guías médicas de atención prehospitalaria, trauma de tórax pp170–171",
+      "url": "https://www.minsalud.gov.co/Documentos%20y%20Publicaciones/Guias%20Medicas%20de%20Atencion%20Prehospitalaria.pdf#page=170",
+      "alcance": "Documento histórico: valoración, reconocimiento de amenazas y remisión. Texto indexado; descarga anterior 429. No convertir técnica antigua en norma actual."
+    },
+    "NICE": {
+      "titulo": "NG39 Major trauma 2016, PDF 2025 §§1.1–1.5,1.7",
+      "url": "https://www.nice.org.uk/guidance/ng39/resources/major-trauma-assessment-and-initial-management-pdf-1837400761285",
+      "alcance": "PDF leído SHA256 738e6876d53d5559ae13c4c4fa186f45b98a7ee3a30eecbeacc93fdbfeccd246. Diferencia inestabilidad, imagen, sangre y TXA."
+    },
+    "WSES": {
+      "titulo": "WSES-AAST Thoracic trauma 2025, secciones diagnóstico, pleura, pared, pulmón y cardiovascular",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12522690/",
+      "alcance": "Recomendaciones y texto ampliado consultados; no son protocolo universal."
+    },
+    "EU": {
+      "titulo": "Guía europea hemorragia/coagulopatía trauma sexta edición 2023 recomendaciones 13,23,25",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9977110/",
+      "alcance": "Resucitación, control de hemorragia y TXA."
+    },
+    "PATCH": {
+      "titulo": "PATCH-Trauma 2023 PMID37314244",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37314244/",
+      "alcance": "Ensayo avanzado: desenlace funcional neutral, diferencia mortalidad temprana secundaria."
+    },
+    "PTX35": {
+      "titulo": "Cohorte 35 mm, 2019 PMID30629009",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30629009/",
+      "alcance": "TC axial; excluyó ventilación mecánica, hemotórax, drenaje previo."
+    },
+    "PTX2022": {
+      "titulo": "Implementación regla 35mm, 2022 PMID35125448",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35125448/",
+      "alcance": "Cohorte 266 seleccionados, no extrapolar a hemoneumotórax."
+    },
+    "OPTICC": {
+      "titulo": "OPTICC 2021 PMID33641940",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33641940/",
+      "alcance": "142 aleatorizados, estudio con potencia baja. Observación vigilada en ventilación breve solo si rescate inmediato."
+    },
+    "EASTHTX": {
+      "titulo": "EAST hemotórax 2021 PMID33487403 DOI10.1016/j.amjsurg.2020.11.032",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33487403/",
+      "alcance": "Drenaje percutáneo condicional estable y VATS precoz para retenido."
+    },
+    "UPDATE": {
+      "titulo": "EAST actualización de hemotórax en elaboración 2025",
+      "url": "https://www.east.org/education-resources/practice-management-guidelines/details/139/management-of-simple-and-retained-hemothorax-a-practice-management-guideline",
+      "alcance": "Proyecto, no guía final; 2021 sigue referencia contrastada."
+    },
+    "EASTOLD": {
+      "titulo": "EAST hemotórax/neumotórax oculto 2011",
+      "url": "https://www.east.org/education-resources/practice-management-guidelines/details/hemothorax-and-occult-pneumothorax%2C-management-of",
+      "alcance": "Prioridad fisiología sobre débito; evidencia antigua, VATS y observación."
+    },
+    "ABX": {
+      "titulo": "EAST antibiótico de toracostomía 2022 PMID36312819",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36312819/",
+      "alcance": "Recomendación condicional peri-inserción, heterogeneidad, beneficio empiema no neumonía/mortalidad."
+    },
+    "ABXOBS": {
+      "titulo": "AAST estudio prospectivo 2019 PMID31799417",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31799417/",
+      "alcance": "1887 pacientes/23 centros, sin asociación significativa de profilaxis con reducción de infección."
+    },
+    "RIB": {
+      "titulo": "WSES/CWIS fijación costal 2024",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11487890/",
+      "alcance": "Selección quirúrgica, momento oportuno, analgesia y respiración."
+    },
+    "CWIS": {
+      "titulo": "CWIS guía fijación costal 2025",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12893141/",
+      "alcance": "Preferencia intervención temprana en seleccionados; no intervención local automática."
+    },
+    "BCI": {
+      "titulo": "EAST lesión cardiaca cerrada 2012",
+      "url": "https://www.east.org/education-resources/practice-management-guidelines/details/blunt-cardiac-injury%2C-screening-for",
+      "alcance": "ECG y troponina I; temporalidad óptima no establecida; eco si choque o arritmia persistente."
+    },
+    "AORTA": {
+      "titulo": "EAST trauma aórtico cerrado 2015",
+      "url": "https://www.east.org/education-resources/practice-management-guidelines/details/blunt-aortic-injury-evaluation-and-management-of",
+      "alcance": "TC con contraste para diagnóstico."
+    },
+    "SVS": {
+      "titulo": "SVS actualización 2026 PMID41874481",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41874481/",
+      "alcance": "Actualización de selección, reparación, vigilancia y lesiones concomitantes."
+    },
+    "SVS_SUM": {
+      "titulo": "SVS comunicado oficial 24/03/2026",
+      "url": "https://vascular.org/news-advocacy/articles-press-releases/society-vascular-surgery-releases-clinical-practice-guideline",
+      "alcance": "Resumen oficial por grados, TCE y tiempo de reparación; no sustituye texto íntegro."
+    },
+    "O2": {
+      "titulo": "TRAUMOX2 ensayo, PMID39657224",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39657224/",
+      "alcance": "Estrategias de oxígeno, sin beneficio primario claro de una sobre otra; no negar O2 a hipoxemia."
+    },
+    "PRE": {
+      "titulo": "Guía prehospitalaria lesiones torácicas graves 2024",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11458653/",
+      "alcance": "Examen diagnóstico, indicaciones descompresión y recursos."
+    }
+  },
+  "referencias": {
+    "R1": {
+      "path": "docs/revision-clinica/craneo-cara-candidato-matriz-v1.json",
+      "sha": "feb95c9543050877ed8372cbf435a482b00081b7"
+    },
+    "R2": {
+      "path": "docs/revision-clinica/cuello-columna-candidato-matriz-v1.json",
+      "sha": "fc38ccfe2f3a1b5c4d684efc5ebbc9fd96f4eb86"
+    },
+    "R3": {
+      "path": "docs/revision-clinica/vademecum-productos-acido-tranexamico.json",
+      "sha": "7b53f83527abbd9529c09d679c3f0141ca7552b2"
+    },
+    "R4": {
+      "path": "docs/revision-clinica/vademecum-morfina-iv-colombia.json",
+      "sha": "c39b0603514d6a3f0b41f2c1dcbbea05cd9e972f"
+    },
+    "R5": {
+      "path": "docs/revision-clinica/vademecum-fentanilo-iv-colombia.json",
+      "sha": "b86362071e792f747788345b77153752c4929902"
+    },
+    "R6": {
+      "path": "docs/revision-clinica/vademecum-acetaminofen-iv-colombia.json",
+      "sha": "cacf920cae6b3b2021d783fedefe9253f103b976"
+    },
+    "R7": {
+      "path": "docs/revision-clinica/vademecum-esmolol-conciliacion.json",
+      "sha": "9ac46d49550bbda8ed81fbf7ca489bab9a473fda"
+    },
+    "R8": {
+      "path": "docs/revision-clinica/vademecum-productos-gluconato-calcio.json",
+      "sha": "fdd9e567fd2d367554500ff2e3fb3eeac11138cb"
+    }
+  },
+  "criterios_alta": [
+    "estabilidad_sostenida",
+    "sin_oxigeno_nuevo",
+    "ventilacion_tos_adecuadas",
+    "dolor_controlable_oral",
+    "imagen_indicada_revisada",
+    "observacion_indicada_completa",
+    "lesiones_asociadas_descartadas_o_resueltas",
+    "sin_indicacion_ingreso",
+    "retorno_seguimiento_accesible",
+    "decision_medica"
+  ],
+  "umbrales_documentales": {
+    "adulto_min": 18,
+    "nice_adulto_min": 16,
+    "ptx_wses_cm_max": 2,
+    "ptx_wses_apical_cm_texto": 3.5,
+    "ptx_tc_radial_mm_max": 35,
+    "ptx_observacion_h_min": 24,
+    "htx_pequeno_ml_menor": 300,
+    "htx_drenaje_ml_min": 500,
+    "htx_sangrado_ml_24h_mayor": 1500,
+    "htx_sangrado_ml_h_mayor": 200,
+    "htx_h_consecutivas": 3,
+    "vats_h_max": 96,
+    "ssrf_h": [
+      48,
+      72
+    ],
+    "ssrf_dias_diferido": [
+      3,
+      7
+    ],
+    "txa_h_max": 3,
+    "txa_carga_g": 1,
+    "txa_carga_min": 10,
+    "txa_mantenimiento_g": 1,
+    "txa_mantenimiento_h": 8,
+    "txa_concentrado_mg_ml_ejemplo": 100,
+    "svs_iii_estable_h_mayor": 24,
+    "svs_iii_inestable_h_menor": 24
+  }
+}
