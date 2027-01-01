@@ -1,0 +1,1242 @@
+{
+  "version": 1,
+  "ruta": [
+    "Urgencias",
+    "Trauma",
+    "Pelvis"
+  ],
+  "fecha_revision": "2027-01-01",
+  "base_html": "20f0fa216eacd877463931d62d762bc5723aef22",
+  "solo_documental": true,
+  "aprobado": false,
+  "motor_modificado": false,
+  "dosis_activadas": false,
+  "entrada": "C01",
+  "nodos": [
+    {
+      "id": "C01",
+      "titulo": "Ámbito",
+      "texto": "Adulto de 18 años o más con sospecha de lesión traumática del anillo pélvico o acetábulo. Embarazo, pediatría y fractura de cadera aislada requieren ruta específica; estabilizar primero amenazas vitales.",
+      "fuentes": [
+        "WSES",
+        "N37",
+        "CO"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "adulto dentro del ámbito",
+          "destino": "C02"
+        },
+        {
+          "condicion": "fuera de alcance",
+          "destino": "C30"
+        }
+      ]
+    },
+    {
+      "id": "C02",
+      "titulo": "Valoración primaria",
+      "texto": "Controlar hemorragia externa crítica, vía aérea, ventilación, perfusión, Glasgow y exposición con prevención de hipotermia. Buscar lesiones torácicas, abdominales, craneales, vertebrales y de extremidades, simultáneamente.",
+      "fuentes": [
+        "N39",
+        "EU",
+        "R1",
+        "R2",
+        "R3",
+        "R4"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "amenaza vital respiratoria o sin pulso",
+          "destino": "C03"
+        },
+        {
+          "condicion": "choque o respuesta transitoria",
+          "destino": "C04"
+        },
+        {
+          "condicion": "sospecha de sangrado pélvico",
+          "destino": "C05"
+        },
+        {
+          "condicion": "estable",
+          "destino": "C10"
+        }
+      ]
+    },
+    {
+      "id": "C03",
+      "titulo": "Amenaza vital inmediata",
+      "texto": "Atender causas respiratorias, obstructivas y hemorrágicas con protocolos de trauma/reanimación y traslado. No demorar soporte para completar examen pélvico.",
+      "fuentes": [
+        "N39",
+        "EU",
+        "R2"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "choque o recuperación de circulación",
+          "destino": "C04"
+        },
+        {
+          "condicion": "reanimación en curso o recurso ausente",
+          "destino": "C28"
+        }
+      ]
+    },
+    {
+      "id": "C04",
+      "titulo": "Inestabilidad o respuesta transitoria",
+      "texto": "Valorar tendencia de presión, frecuencia, perfusión, conciencia, lactato y déficit de base, pérdidas y respuesta. Una presión normal luego de fluidos no garantiza estabilidad. Activar hemorragia mayor y remisión en paralelo.",
+      "fuentes": [
+        "WSES",
+        "EU",
+        "N39"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "sospecha pélvica",
+          "destino": "C05"
+        },
+        {
+          "condicion": "origen incierto o no pélvico",
+          "destino": "C07"
+        }
+      ]
+    },
+    {
+      "id": "C05",
+      "titulo": "Compresión temporal",
+      "texto": "Si se sospecha fractura pélvica con hemorragia importante, colocar cinturón pélvico específico por personal entrenado, a nivel de trocánteres mayores, siguiendo instrucciones del dispositivo. No aplicar sobre crestas ilíacas ni comprimir repetidamente para comprobar inestabilidad. No retrasar control de foco; si dispositivo no disponible, seguir protocolo entrenado y remitir.",
+      "fuentes": [
+        "WSES",
+        "N37",
+        "N39",
+        "EU",
+        "BIND",
+        "BIND2"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "colocado o no disponible y persiste inestabilidad",
+          "destino": "C06"
+        },
+        {
+          "condicion": "estabilidad sostenida con sospecha relevante",
+          "destino": "C08"
+        }
+      ]
+    },
+    {
+      "id": "C06",
+      "titulo": "Imagen inmediata si no retrasa",
+      "texto": "En inestable, radiografía de pelvis y ecografía enfocada en trauma (eFAST) pueden orientar a fuente pélvica o extrapélvica sin demorar control. Resultado negativo no excluye hemorragia intraabdominal ni retroperitoneal.",
+      "fuentes": [
+        "WSES",
+        "EAST",
+        "N39"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "eFAST positivo abdominal y choque",
+          "destino": "C09"
+        },
+        {
+          "condicion": "negativo o indeterminado",
+          "destino": "C07"
+        },
+        {
+          "condicion": "sin imagen o choque persistente",
+          "destino": "C09"
+        }
+      ]
+    },
+    {
+      "id": "C07",
+      "titulo": "Buscar origen simultáneo",
+      "texto": "Reevaluar tórax, abdomen, pelvis, retroperitoneo, extremidades y pérdidas externas; considerar causas no hemorrágicas sin presumir que la fractura explica todo. Hemoglobina inicial normal no descarta pérdida significativa.",
+      "fuentes": [
+        "EU",
+        "EAST",
+        "WSES",
+        "R1",
+        "R2"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "persistencia de choque o amenaza quirúrgica",
+          "destino": "C09"
+        },
+        {
+          "condicion": "fuente extra pélvica tratada y sigue riesgo",
+          "destino": "C09"
+        }
+      ]
+    },
+    {
+      "id": "C08",
+      "titulo": "Vigilancia del cinturón",
+      "texto": "Registrar hora, posición, piel, dolor y perfusión distal. Evitar giros rutinarios antes de imagen; si la vía aérea exige movilizarla, priorizarla con equipo entrenado. El cinturón puede ocultar desplazamiento en imagen; informar al radiólogo.",
+      "fuentes": [
+        "N37",
+        "WSES",
+        "BIND2"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "deterioro o pérdida de estabilidad",
+          "destino": "C09"
+        },
+        {
+          "condicion": "estable con lesión sospechada",
+          "destino": "C12"
+        }
+      ]
+    },
+    {
+      "id": "C09",
+      "titulo": "Control urgente de hemorragia",
+      "texto": "Centro con trauma, cirugía, traumatología, sangre y radiología intervencionista según necesidad. Compresión y resucitación en paralelo, no esperar TC si retrasa control. El plan invasivo es decisión especializada; no realizar maniobras improvisadas.",
+      "fuentes": [
+        "WSES",
+        "N37",
+        "EU",
+        "EAST"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "centro capaz y control inmediato",
+          "destino": "C18"
+        },
+        {
+          "condicion": "sin capacidad o demora",
+          "destino": "C28"
+        }
+      ]
+    },
+    {
+      "id": "C10",
+      "titulo": "Evaluación en estable",
+      "texto": "Determinar energía, dolor pélvico, incapacidad de apoyo, hematoma, deformidad, dolor sacro y lesiones asociadas; valorar pulsos, sensibilidad y movimiento distal. Examen no fiable o mecanismo relevante aumenta necesidad de imagen. No provocar dolor comprimiendo pelvis.",
+      "fuentes": [
+        "WSES",
+        "N37",
+        "EAST"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "sangrado activo sospechado",
+          "destino": "C05"
+        },
+        {
+          "condicion": "alto riesgo o dolor relevante",
+          "destino": "C11"
+        },
+        {
+          "condicion": "herida abierta o perineal",
+          "destino": "C15"
+        },
+        {
+          "condicion": "riesgo mínimo cerrado y examen fiable",
+          "destino": "C24"
+        }
+      ]
+    },
+    {
+      "id": "C11",
+      "titulo": "Laboratorio según riesgo",
+      "texto": "Hemograma y tendencia, lactato/déficit de base, coagulación, función renal, grupo/reserva si sospecha de hemorragia, orina si procede. No retrasar imagen o remisión por esperar resultados.",
+      "fuentes": [
+        "WSES",
+        "EU",
+        "R1"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "imagen indicada disponible",
+          "destino": "C12"
+        },
+        {
+          "condicion": "recurso ausente",
+          "destino": "C28"
+        },
+        {
+          "condicion": "deterioro",
+          "destino": "C09"
+        }
+      ]
+    },
+    {
+      "id": "C12",
+      "titulo": "TC con contraste en estable",
+      "texto": "Ante sospecha de fractura de alta energía, TC abdominopélvica con contraste IV para lesión ósea y sangrado, fases según pregunta clínica; en baja energía seleccionar imagen por evaluación. No sustituir por eFAST negativa, radiografía normal o TC sin contraste cuando se necesita estudio vascular.",
+      "fuentes": [
+        "N37",
+        "WSES",
+        "EAST"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "extravasación arterial",
+          "destino": "C18"
+        },
+        {
+          "condicion": "fractura/hematoma sin extravasación",
+          "destino": "C13"
+        },
+        {
+          "condicion": "lesión urinaria",
+          "destino": "C16"
+        },
+        {
+          "condicion": "herida/comunicación",
+          "destino": "C15"
+        },
+        {
+          "condicion": "sin lesión identificada pero sospecha inicial relevante",
+          "destino": "C28"
+        },
+        {
+          "condicion": "deterioro",
+          "destino": "C09"
+        }
+      ]
+    },
+    {
+      "id": "C13",
+      "titulo": "Fractura o hematoma",
+      "texto": "Clasificar estabilidad mecánica con traumatología y tendencia fisiológica independiente. La ausencia de extravasación no excluye sangrado activo. Lesión acetabular aislada también puede sangrar. No indicar apoyo libre ni alta por una sola imagen.",
+      "fuentes": [
+        "WSES",
+        "EAST"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "hemorragia o deterioro",
+          "destino": "C09"
+        },
+        {
+          "condicion": "estabilidad mantenida",
+          "destino": "C14"
+        },
+        {
+          "condicion": "lesión asociada urinaria",
+          "destino": "C16"
+        },
+        {
+          "condicion": "abierta o contaminación",
+          "destino": "C15"
+        }
+      ]
+    },
+    {
+      "id": "C14",
+      "titulo": "Asociaciones y perfusión distal",
+      "texto": "Explorar déficit neurológico, pulso ausente, isquemia, hematoma expansivo, sangrado y dolor desproporcionado. Valorar lesión rectal/vaginal y urinaria según signos; no atribuir déficit a compresión sin reevaluar.",
+      "fuentes": [
+        "N37",
+        "EAU",
+        "WSES"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "lesión vascular o isquemia",
+          "destino": "C17"
+        },
+        {
+          "condicion": "urinaria",
+          "destino": "C16"
+        },
+        {
+          "condicion": "rectal, vaginal o abierta",
+          "destino": "C15"
+        },
+        {
+          "condicion": "sin señal asociada y fractura confirmada",
+          "destino": "C21"
+        }
+      ]
+    },
+    {
+      "id": "C15",
+      "titulo": "Fractura abierta / comunicación perineal",
+      "texto": "Sospechar comunicación con piel, recto o vagina aun si no se ve hueso. Cubrir herida, controlar sangrado, valorar tétanos y antibiótico IV temprano según contaminación y alergias. Cirugía/traumatología y especialidades según lesión; evitar explorar a ciegas y no diferir remisión por completar curaciones.",
+      "fuentes": [
+        "N37",
+        "EAU",
+        "OPEN",
+        "OPEN2",
+        "ABX",
+        "TET"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "inestabilidad",
+          "destino": "C09"
+        },
+        {
+          "condicion": "estable con comunicación o sospecha",
+          "destino": "C20"
+        }
+      ]
+    },
+    {
+      "id": "C16",
+      "titulo": "Sospecha genitourinaria",
+      "texto": "Sangre meatal, hematuria macroscópica, retención, equimosis perineal o lesión vaginal sugieren daño urinario. Ausencia de sangre meatal no excluye. Si sospecha uretral, evitar sondaje ciego o intentos repetidos; consultar urología. Priorizar resucitación si inestable.",
+      "fuentes": [
+        "EAU",
+        "WSES",
+        "R1"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "inestable",
+          "destino": "C09"
+        },
+        {
+          "condicion": "sospecha uretral",
+          "destino": "C19"
+        },
+        {
+          "condicion": "hematuria visible con fractura o sospecha vesical",
+          "destino": "C22"
+        },
+        {
+          "condicion": "otra lesión urinaria",
+          "destino": "C20"
+        }
+      ]
+    },
+    {
+      "id": "C17",
+      "titulo": "Alarma vascular",
+      "texto": "Ausencia de pulso, sangrado persistente, hematoma expansivo o isquemia requieren evaluación vascular urgente. No retrasar traslado por pruebas que no cambiarán atención local.",
+      "fuentes": [
+        "N37",
+        "EU"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "control especializado o remisión",
+          "destino": "C28"
+        }
+      ]
+    },
+    {
+      "id": "C18",
+      "titulo": "Elección de control definitivo",
+      "texto": "NICE favorece radiología intervencionista para sangrado arterial sin necesidad de laparotomía y empaquetamiento pélvico si laparotomía necesaria. WSES/EU contemplan empaquetamiento si sangrado persistente y embolización no oportuna, con estabilización y equipo especializado. Las técnicas pueden complementarse; no imponer una secuencia universal.",
+      "fuentes": [
+        "N37",
+        "WSES",
+        "EU",
+        "EAST",
+        "AAST26",
+        "PSM",
+        "EAST26"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "control especializado logrado",
+          "destino": "C23"
+        },
+        {
+          "condicion": "persiste hemorragia o no hay capacidad",
+          "destino": "C28"
+        }
+      ]
+    },
+    {
+      "id": "C19",
+      "titulo": "Evaluación uretral especializada",
+      "texto": "En varón estable, uretrografía retrógrada y/o cistouretroscopia; en mujer, cistouretroscopia y vaginoscopia. Si inestable, diferir estudio hasta estabilizar; derivación urinaria por personal experto, no sonda a ciegas de rutina.",
+      "fuentes": [
+        "EAU",
+        "EAU26"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "lesión confirmada o no descartada",
+          "destino": "C20"
+        }
+      ]
+    },
+    {
+      "id": "C20",
+      "titulo": "Lesión abierta o asociada: ingreso/remisión",
+      "texto": "Coordinar cirugía, urología, ginecología o colorectal según hallazgos. Diferenciar profilaxis de infección establecida y control de foco. No existe pauta antibiótica universal para toda pelvis abierta ni indicación uniforme de derivación fecal.",
+      "fuentes": [
+        "EAU",
+        "OPEN",
+        "OPEN2",
+        "ABX",
+        "IAI"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "control y cuidado especializado",
+          "destino": "C28"
+        }
+      ]
+    },
+    {
+      "id": "C21",
+      "titulo": "Fractura confirmada estable",
+      "texto": "Traumatología define carga, estabilidad, cirugía o manejo conservador con imagen, analgesia, rehabilitación y vigilancia. Ausencia de recurso no equivale a candidato conservador. Evaluar riesgo de trombosis y sangrado posteriormente.",
+      "fuentes": [
+        "WSES",
+        "N37",
+        "VTE"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "manejo especializado",
+          "destino": "C23"
+        },
+        {
+          "condicion": "sin vigilancia o valoración",
+          "destino": "C28"
+        }
+      ]
+    },
+    {
+      "id": "C22",
+      "titulo": "Evaluación de vejiga",
+      "texto": "Hematuria macroscópica más fractura requiere cistografía retrógrada activa; fase excretora pasiva con vejiga llena no equivale. Extraperitoneal no complicada puede manejarse con drenaje y seguimiento especializado; intraperitoneal traumática o extraperitoneal complicada requiere cirugía.",
+      "fuentes": [
+        "EAU",
+        "R1"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "lesión o sospecha persistente",
+          "destino": "C20"
+        }
+      ]
+    },
+    {
+      "id": "C23",
+      "titulo": "Reevaluación tras control",
+      "texto": "Reevaluar hemostasia, perfusión, dolor, conciencia, temperatura, coagulación, imagen, heridas y complicaciones. Retirar cinturón solo de acuerdo con equipo y plan de estabilización; evitar permanencia innecesaria. NICE objetivo máximo 24 h, no retirar a ciegas en inestable.",
+      "fuentes": [
+        "N37",
+        "WSES",
+        "EU"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "hemorragia, deterioro o complicación",
+          "destino": "C28"
+        },
+        {
+          "condicion": "estabilización sostenida y plan definido",
+          "destino": "C26"
+        }
+      ]
+    },
+    {
+      "id": "C24",
+      "titulo": "Observación de menor riesgo",
+      "texto": "Solo trauma cerrado de baja energía, examen fiable, sin evidencia de fractura o lesión relevante, estudios indicados completos y evolución favorable. Si dolor o incapacidad de apoyo persiste, considerar fractura oculta y valoración adicional.",
+      "fuentes": [
+        "N37",
+        "WSES"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "alarma o estudio incompleto",
+          "destino": "C28"
+        },
+        {
+          "condicion": "reevaluación favorable",
+          "destino": "C25"
+        }
+      ]
+    },
+    {
+      "id": "C25",
+      "titulo": "Verificar alta de trauma menor",
+      "texto": "Cumplir todos los criterios acumulativos; no usar esta salida para fractura confirmada, sangrado sospechado, lesión abierta o examen no fiable.",
+      "fuentes": [
+        "N37",
+        "WSES"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "todos verificados por médico",
+          "destino": "C29"
+        },
+        {
+          "condicion": "alguno ausente",
+          "destino": "C28"
+        }
+      ]
+    },
+    {
+      "id": "C26",
+      "titulo": "Prevención secundaria",
+      "texto": "Con hemostasia sostenida y valoración de lesiones asociadas, considerar profilaxis mecánica cuando segura y farmacológica individualizada. No anticoagular por reloj en sangrado activo. Definir fármaco, dosis, renal, neuraxial, cirugía, duración y seguimiento con equipo.",
+      "fuentes": [
+        "EU",
+        "VTE",
+        "CLOT",
+        "R6"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "plan especializado documentado",
+          "destino": "C27"
+        },
+        {
+          "condicion": "riesgo o capacidad sin resolver",
+          "destino": "C28"
+        }
+      ]
+    },
+    {
+      "id": "C27",
+      "titulo": "Ingreso especializado / rehabilitación",
+      "texto": "Continuar vigilancia, plan de movilidad, dolor, piel, función urinaria, neurológica y prevención trombótica. Definir disposición con especialistas.",
+      "fuentes": [
+        "WSES",
+        "N37",
+        "EAU",
+        "VTE"
+      ],
+      "tipo": "terminal",
+      "salidas": []
+    },
+    {
+      "id": "C28",
+      "titulo": "Remisión o atención especializada urgente",
+      "texto": "Asegurar soporte, comunicación clínica y traslado según capacidad y prioridad; registrar constantes seriadas, medidas, horas, fármacos ya administrados, lesiones sospechadas, estudios y recursos ausentes. Si ya está en centro capaz, continuar control definitivo.",
+      "fuentes": [
+        "N37",
+        "N39",
+        "EU",
+        "WSES"
+      ],
+      "tipo": "terminal",
+      "salidas": []
+    },
+    {
+      "id": "C29",
+      "titulo": "Alta de trauma menor sin lesión confirmada",
+      "texto": "Instrucciones de retorno inmediato por empeoramiento, síncope, dolor abdominal/pélvico creciente, incapacidad de apoyo, hematuria, retención, debilidad o sangrado. Garantizar acompañamiento y seguimiento según juicio clínico.",
+      "fuentes": [
+        "N37",
+        "WSES"
+      ],
+      "tipo": "terminal",
+      "salidas": []
+    },
+    {
+      "id": "C30",
+      "titulo": "Ruta específica",
+      "texto": "Atender amenazas vitales y usar ruta apropiada para embarazo, pediatría o lesión fuera del alcance. No reutilizar esquemas adultos automáticamente.",
+      "fuentes": [
+        "N37",
+        "N39"
+      ],
+      "tipo": "terminal",
+      "salidas": []
+    }
+  ],
+  "tarjetas": [
+    {
+      "id": "T1",
+      "indicacion": "Hemorragia mayor y ácido tranexámico",
+      "pauta": "Guía europea: en trauma hemorrágico o riesgo importante, 1 g IV en 10 min, seguido de 1 g IV en 8 h; iniciar antes de superar 3 h desde lesión. Ejemplo si presentación confirmada 100 mg/mL: 10 mL contienen 1 g; es volumen de concentrado, no dilución final.",
+      "fuentes": [
+        "EU",
+        "R1",
+        "R5"
+      ],
+      "restriccion": "Registrar dosis y tiempos de otras rutas; no repetir carga por coexistencia de pelvis, abdomen o TCE. No retrasar control, ni aplicar por toda fractura estable."
+    },
+    {
+      "id": "T2",
+      "indicacion": "Resucitación hemostática",
+      "pauta": "NICE propone inicialmente plasma:eritrocitos 1:1 en adultos; EU propone al menos 1:2 o fibrinógeno/crioprecipitado con eritrocitos dentro de protocolo. Calentar, monitorizar calcio ionizado, coagulación y temperatura.",
+      "fuentes": [
+        "N39",
+        "EU",
+        "R1"
+      ],
+      "restriccion": "No asumir existencia de banco de sangre, ni extrapolar objetivos de hipotensión permisiva a lesión cerebral o medular."
+    },
+    {
+      "id": "T3",
+      "indicacion": "Analgesia titulada",
+      "pauta": "NICE: morfina IV titulada como primera línea en trauma mayor, ketamina en dosis analgésicas como segunda. Revisar indicación y monitorización, ventilación, hemodinamia y presentación.",
+      "fuentes": [
+        "N39",
+        "R7"
+      ],
+      "restriccion": "No seleccionar bolo fijo de otra ruta ni convertir analgesia en demora. Dosis local pendiente de validación específica trauma y preparación."
+    },
+    {
+      "id": "T4",
+      "indicacion": "Profilaxis de fractura abierta",
+      "pauta": "Antibiótico IV temprano al identificar comunicación abierta. NICE: considerar antes de llegada idealmente dentro de 1 h sin retrasar transporte; en urgencias inmediato si no se dio. AAST/SIS para extremidades no coinciden en cobertura de tipo III.",
+      "fuentes": [
+        "N37",
+        "ABX",
+        "SIS",
+        "OPEN"
+      ],
+      "restriccion": "Pelvis contaminada por recto o vagina requiere evaluación de aerobios/anaerobios, alergia y cirugía; no copiar esquema de extremidad ni prolongar por rutina. Régimen específico pendiente."
+    },
+    {
+      "id": "T5",
+      "indicacion": "Contaminación entérica e infección establecida",
+      "pauta": "Como contraste de rutas infección intraabdominal 2021, ceftriaxona 2 g IV cada 24 h más metronidazol 500 mg IV cada 8 h en escenario seleccionado con función renal normal; infección grave, riesgo de resistencia, alergias, función orgánica y foco cambian manejo.",
+      "fuentes": [
+        "IAI",
+        "R1",
+        "R8"
+      ],
+      "restriccion": "No usar como profilaxis universal de pelvis abierta; preparación metronidazol local pendiente y decisión por equipo de cirugía."
+    },
+    {
+      "id": "T6",
+      "indicacion": "Tétanos",
+      "pauta": "Revisar inmunización y tipo de herida. CDC: vacuna si herida sucia y última dosis hace 5 años o más con esquema completo; inmunoglobulina 250 UI IM en indicaciones de alto riesgo inmunitario/esquema desconocido o incompleto.",
+      "fuentes": [
+        "TET",
+        "PAI"
+      ],
+      "restriccion": "PAI histórico distingue 250 UI y 500 UI en alto riesgo; verificar guía nacional actual y producto; no administrar duplicado ni usar antibióticos para prevenir tétanos."
+    },
+    {
+      "id": "T7",
+      "indicacion": "Prevención trombótica",
+      "pauta": "EU: compresión neumática intermitente si segura mientras hay riesgo hemorrágico; combinar con profilaxis farmacológica dentro de 24 h después de controlar sangrado. Guía pelvis 2020 favorece heparina de bajo peso molecular precoz en estabilizados y duración >4 semanas con evidencia limitada.",
+      "fuentes": [
+        "EU",
+        "VTE",
+        "R6"
+      ],
+      "restriccion": "No convertir plazo desde lesión en mandato con sangrado activo; ajustar a función renal, peso, lesiones y procedimientos. No dosis automática."
+    },
+    {
+      "id": "T8",
+      "indicacion": "Contraste aspirina/enoxaparina",
+      "pauta": "PREVENT CLOT: en hospital, aspirina 81 mg vía oral cada 12 h o enoxaparina 30 mg SC cada 12 h en población de fracturas seleccionadas. Mortalidad 90 días 0,78% frente 0,73%; trombosis venosa profunda 2,51% frente 1,71%; embolia pulmonar 1,49% en ambos.",
+      "fuentes": [
+        "CLOT",
+        "VTE",
+        "R6"
+      ],
+      "restriccion": "No inferir equivalencia en choque, anticoagulación terapéutica, insuficiencia renal ni todas las fracturas pélvicas; no prescribe dosis local ni duración posalta."
+    }
+  ],
+  "hallazgos": [
+    {
+      "id": "H01",
+      "titulo": "Identidad",
+      "barrera": "Una sola ruta Urgencias/Trauma/Pelvis sin motor específico, separada de abdomen, cadera y extremidades.",
+      "fuentes": [
+        "WSES",
+        "N37"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H02",
+      "titulo": "Fisiología",
+      "barrera": "Inestabilidad y mecánica son ejes distintos; no usar presión aislada, mecanismo o patrón radiográfico como criterio de alta.",
+      "fuentes": [
+        "WSES",
+        "EAST"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H03",
+      "titulo": "Compresión",
+      "barrera": "NICE restringe a sospecha hemorragia tras trauma cerrado alta energía; EU R20 recomienda como complemento. Cohorte 2026 no mostró reducción de transfusión/mortalidad, no ensayo aleatorizado. Evitar rutina para todos.",
+      "fuentes": [
+        "N37",
+        "EU",
+        "BIND"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H04",
+      "titulo": "Seguridad mecánica",
+      "barrera": "Trocánteres, dispositivo adecuado, personal entrenado; no repetir compresión exploratoria. Registrar tiempo y piel; comunicar que reducción puede ocultar lesión.",
+      "fuentes": [
+        "WSES",
+        "N37",
+        "BIND2"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H05",
+      "titulo": "Retirada",
+      "barrera": "NICE retirar temprano si no necesaria y en 24 h frente a 24–48 h descritas por WSES 2017, que pide retirada tan pronto sea fisiológicamente posible; si fractura mecánicamente inestable acordar plan con cirujano antes. No retirar solo por reloj si no hay control/plan.",
+      "fuentes": [
+        "N37",
+        "BIND2"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H06",
+      "titulo": "Movilización",
+      "barrera": "NICE evita giro antes de imagen, salvo necesidad para vía aérea o sospecha lesión penetrante oculta en inestable; reevaluar hemodinamia.",
+      "fuentes": [
+        "N37"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H07",
+      "titulo": "eFAST",
+      "barrera": "EAST 2011 no excluye hemorragia intraperitoneal ni pélvica; positiva con choque orienta control urgente. No repetir hasta positiva como condición de traslado.",
+      "fuentes": [
+        "EAST",
+        "WSES"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H08",
+      "titulo": "TC",
+      "barrera": "Alta energía estable: TC con contraste según lesión; ausencia de extravasación o Rx estable no excluye sangrado. Extravasación arterial puede requerir angiografía incluso normotenso.",
+      "fuentes": [
+        "N37",
+        "EAST",
+        "WSES"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H09",
+      "titulo": "EAST pendiente",
+      "barrera": "Actualización 2026 en proceso, recomendaciones 2011 no revalidadas aún. Umbral hematoma >500 cm³ y edad >60 con fractura mayor son predictores/consideraciones históricas, no reglas únicas.",
+      "fuentes": [
+        "EAST",
+        "EAST26"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H10",
+      "titulo": "Control especializado",
+      "barrera": "NICE diferencia necesidad de laparotomía; EU R21 considera empaquetamiento si no hay embolización oportuna y sangrado continúa; no instrucción invasiva para baja complejidad.",
+      "fuentes": [
+        "N37",
+        "EU",
+        "WSES"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H11",
+      "titulo": "Comparación de técnicas",
+      "barrera": "AAST prospectivo 2026: 948 elegibles, 524 con intervención, 68 empaquetamiento, 390 angiografía ± embolización, 66 ambas. Mayor gravedad basal en empaquetamiento; ponderación asoció una probabilidad de muerte a 6 h 19,4% mayor según resumen del estudio. PSM retrospectivo 2023 no diferencia significativa en 220 comparables. No causalidad ni secuencia universal.",
+      "fuentes": [
+        "AAST26",
+        "PSM"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H12",
+      "titulo": "REBOA",
+      "barrera": "Oclusión endovascular de aorta con balón: EU2023 R21 sugerencia 2C para puente; UK-REBOA 90 aleatorizados, 89 evaluables, mortalidad 90 d 25/46 frente 18/43, OR1,58 intervalo creíble 0,72–3,52. EAST2025 PICO2 recomendación condicional en contra en pelvis inestable, OR2,15 IC1,35–3,42, certeza muy baja. No incorporar como rama rutinaria.",
+      "fuentes": [
+        "EU",
+        "REBOA",
+        "EASTR"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H13",
+      "titulo": "Uretra",
+      "barrera": "Ausencia de sangre meatal no descarta. Varón uretrografía retrógrada o cistouretroscopia; mujer endoscopia y vaginoscopia. Diferir estudio en inestable. EAU permite derivación urinaria por experto en inestable; no autoriza sondaje ciego rutinario.",
+      "fuentes": [
+        "EAU",
+        "EAU26"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H14",
+      "titulo": "Vejiga",
+      "barrera": "EAU hematuria visible más fractura: cistografía con llenado retrógrado activo 300–350 mL de contraste diluido por equipo entrenado; fase excretora pasiva insuficiente. Diferenciar extra/intraperitoneal y complicaciones.",
+      "fuentes": [
+        "EAU"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H15",
+      "titulo": "Recto/vagina",
+      "barrera": "Comunicación abierta, contaminación y lesiones asociadas requieren abordaje multidisciplinario. No alta con herida aparentemente pequeña ni derivación fecal universal.",
+      "fuentes": [
+        "EAU",
+        "OPEN",
+        "OPEN2"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H16",
+      "titulo": "Antibióticos",
+      "barrera": "Fractura abierta requiere inicio temprano; contraste AAST vs SIS de extremidad no resuelve pelvis contaminada. Cohorte 2026 describe variabilidad y no fija régimen universal.",
+      "fuentes": [
+        "N37",
+        "ABX",
+        "SIS",
+        "OPEN"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H17",
+      "titulo": "Infección establecida",
+      "barrera": "Pauta de infección intraabdominal no equivale a profilaxis pélvica. Validar foco, gravedad, renal, alergias, antibiograma, preparación y duración.",
+      "fuentes": [
+        "IAI",
+        "R1",
+        "R8"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H18",
+      "titulo": "TXA",
+      "barrera": "1 g/10 min + 1 g/8 h dentro de 3 h; verificar dosis prehospitalaria y rutas superpuestas. No administrar por patrón anatómico aislado.",
+      "fuentes": [
+        "EU",
+        "R5"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H19",
+      "titulo": "Hemoterapia",
+      "barrera": "Estrategias NICE y EU distintas; depende de recursos y coagulopatía. No fijar hipotensión permisiva en TCE/lesión medular.",
+      "fuentes": [
+        "N39",
+        "EU",
+        "R3",
+        "R4"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H20",
+      "titulo": "Analgesia",
+      "barrera": "Morfina IV titulada, ketamina alternativa de NICE; no extrapolar dosis de abdomen u otro contexto sin revisión, monitorizar.",
+      "fuentes": [
+        "N39",
+        "R7"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H21",
+      "titulo": "Tétanos",
+      "barrera": "CDC 250 UI si indicación vs PAI histórico 500 UI en alto riesgo. Confirmar esquema y productos nacionales, no usar antibiótico como profilaxis antitetánica.",
+      "fuentes": [
+        "TET",
+        "PAI"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H22",
+      "titulo": "Tromboprofilaxis",
+      "barrera": "EU desde control de sangrado dentro 24 h, guía pelvis desde lesión en estable y >4 semanas con evidencia muy baja para extensión. Sangrado activo y lesión cerebral modifican inicio.",
+      "fuentes": [
+        "EU",
+        "VTE",
+        "R6"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H23",
+      "titulo": "PREVENT CLOT",
+      "barrera": "12.211 participantes; no inferioridad mortalidad 90 d, margen 0,75 puntos porcentuales, diferencia 0,05 IC96,2% −0,27 a 0,38; TVP +0,80 IC95% 0,28–1,31. No extrapolar a sangrado activo ni duración uniforme.",
+      "fuentes": [
+        "CLOT"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H24",
+      "titulo": "Capacidad y alta",
+      "barrera": "Única salida de alta para trauma menor cerrado sin fractura confirmada y con diez criterios. Lesión confirmada/especialista/recursos ausentes no pueden alcanzar salida de alta. Validar capacidad IPS y clínica antes de integración.",
+      "fuentes": [
+        "N37",
+        "WSES",
+        "CO"
+      ],
+      "estado": "pendiente de validación"
+    }
+  ],
+  "barreras": {
+    "H01": false,
+    "H02": false,
+    "H03": false,
+    "H04": false,
+    "H05": false,
+    "H06": false,
+    "H07": false,
+    "H08": false,
+    "H09": false,
+    "H10": false,
+    "H11": false,
+    "H12": false,
+    "H13": false,
+    "H14": false,
+    "H15": false,
+    "H16": false,
+    "H17": false,
+    "H18": false,
+    "H19": false,
+    "H20": false,
+    "H21": false,
+    "H22": false,
+    "H23": false,
+    "H24": false
+  },
+  "fuentes": {
+    "WSES": {
+      "titulo": "WSES pelvis 2017, clasificación y recomendaciones",
+      "url": "https://link.springer.com/article/10.1186/s13017-017-0117-6",
+      "alcance": "Fisiología más anatomía, compresión, imagen, estabilización y control definitivo."
+    },
+    "N37": {
+      "titulo": "NICE NG37 §§1.2.9–1.2.22, 1.2.34",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK555104/",
+      "alcance": "Imagen, traslado, compresión, retirada coordinada, heridas; no extrapolar recomendaciones de extremidades a pelvis contaminada."
+    },
+    "N39": {
+      "titulo": "NICE NG39 §§1.1–1.5, 1.7",
+      "url": "https://www.nice.org.uk/guidance/ng39/resources/major-trauma-assessment-and-initial-management-pdf-1837400761285",
+      "alcance": "Valoración inicial, hemorragia, imagen, analgesia y resucitación."
+    },
+    "EU": {
+      "titulo": "Guía europea hemorragia traumática 2023 R13,20–23,25,37",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9977110/",
+      "alcance": "Compresión, control definitivo, ácido tranexámico y tromboprofilaxis."
+    },
+    "EAST": {
+      "titulo": "EAST trauma pélvico 2011, actualización en curso",
+      "url": "https://www.east.org/mobile/practice-management-guideline/116",
+      "alcance": "FAST insuficiente, contraste arterial, selección angiografía. No tratar como actualización moderna."
+    },
+    "EAST26": {
+      "titulo": "EAST actualización de guía en curso 2026",
+      "url": "https://www.east.org/education-resources/practice-management-guidelines/details/146/pelvic-fracture-hemorrhage-update-and-systematic-review",
+      "alcance": "Reevaluación de guía antigua, no recomendaciones finales disponibles en esta página."
+    },
+    "AAST26": {
+      "titulo": "AAST Harfouche et al 2026 PMID41533046",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41533046/",
+      "alcance": "Prospectivo observacional multicéntrico 2022–2024; selección por gravedad, no causalidad."
+    },
+    "PSM": {
+      "titulo": "Aoki et al 2023 PMID36115706",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36115706/",
+      "alcance": "Cohorte retrospectiva emparejada; sin diferencia significativa en mortalidad hospitalaria."
+    },
+    "REBOA": {
+      "titulo": "UK-REBOA ensayo aleatorizado 2023 PMID37824132",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37824132/",
+      "alcance": "90 pacientes aleatorizados, 89 evaluables, posible daño. No exclusivo de pelvis."
+    },
+    "EASTR": {
+      "titulo": "EAST guía REBOA 2025, PICO 2, PMID40166770",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40166770/",
+      "alcance": "En choque por fractura pélvica recomienda condicionalmente en contra, evidencia muy baja."
+    },
+    "EAU": {
+      "titulo": "EAU trauma urológico 2026 §§4.3.7,4.4.3,4.4.5",
+      "url": "https://uroweb.org/guidelines/urological-trauma/chapter/urogenital-trauma-guidelines",
+      "alcance": "Cistografía, lesión uretral masculina/femenina, derivación por especialista."
+    },
+    "EAU26": {
+      "titulo": "EAU cambios 2026",
+      "url": "https://uroweb.org/guidelines/urological-trauma/summary-of-changes",
+      "alcance": "Reestructuración de texto 2025, no toda evidencia es nueva."
+    },
+    "OPEN": {
+      "titulo": "Cohorte fractura abierta 2026 PMID42641233",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42641233/",
+      "alcance": "Regímenes heterogéneos, sin pauta profiláctica universal demostrada."
+    },
+    "OPEN2": {
+      "titulo": "Cohorte fractura abierta 2025 PMID40840317",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40840317/",
+      "alcance": "30 pacientes, centro nivel I; manejo multidisciplinario y complicaciones."
+    },
+    "ABX": {
+      "titulo": "AAST consenso profilaxis trauma 2024",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11149119/",
+      "alcance": "Contraste de fractura abierta de extremidades y lesión entérica; no extrapolación automática a pelvis."
+    },
+    "SIS": {
+      "titulo": "SIS guía fracturas abiertas extremidad 2022 PMID36350736",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36350736/",
+      "alcance": "No ampliar cobertura rutinaria por clasificación en fractura de extremidad; discrepancia con AAST en tipo III."
+    },
+    "IAI": {
+      "titulo": "WSES vías infección intraabdominal 2021",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8467193/",
+      "alcance": "Pautas para infección establecida, no profilaxis de pelvis abierta."
+    },
+    "VTE": {
+      "titulo": "Guía tromboprofilaxis pelvis/acetábulo 2020",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7656470/",
+      "alcance": "Estratifica sangrado activo, estabilizado y cirugía; incertidumbre duración."
+    },
+    "CLOT": {
+      "titulo": "PREVENT CLOT ensayo 2023 PMID36652352",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36652352/",
+      "alcance": "Fracturas extremidades operadas o pélvicas/acetabulares, mortalidad no inferior, mayor TVP con aspirina."
+    },
+    "TET": {
+      "titulo": "CDC prevención tétanos en heridas",
+      "url": "https://www.cdc.gov/tetanus/hcp/clinical-guidance/",
+      "alcance": "Vacuna e inmunoglobulina por riesgo; no antibiótico para prevenir tétanos."
+    },
+    "PAI": {
+      "titulo": "MinSalud PAI tomo 4 2016 §15.3.2",
+      "url": "https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/VS/PP/PAI/manual-ta-pai-tomo-4-2016.pdf#page=68",
+      "alcance": "Contraste histórico, requiere confirmar esquema nacional actual."
+    },
+    "CO": {
+      "titulo": "MinSalud Guías médicas atención prehospitalaria",
+      "url": "https://www.minsalud.gov.co/Documentos%20y%20Publicaciones/Guias%20Medicas%20de%20Atencion%20Prehospitalaria.pdf",
+      "alcance": "Fuente histórica; no se verificó texto específico de pelvis actualizado ni capacidad territorial."
+    },
+    "BIND": {
+      "titulo": "Estudio emparejado de compresión prehospitalaria 2026 PMID42480287",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42480287/",
+      "alcance": "Cohorte japonesa 2019–2023; no asociación con reducción transfusión 24 h ni mortalidad, confusión residual."
+    },
+    "BIND2": {
+      "titulo": "Consenso italiano multisociedad 2014",
+      "url": "https://link.springer.com/article/10.1186/1749-7922-9-18",
+      "alcance": "Compresión provisional y riesgo de presión, necesidad de estabilización/traslado."
+    }
+  },
+  "referencias": {
+    "R1": {
+      "path": "docs/revision-clinica/abdomen-trauma-candidato-matriz-v1.json",
+      "sha": "386c7c2b1b657f99a240883ef24d61d5a504db5d"
+    },
+    "R2": {
+      "path": "docs/revision-clinica/torax-candidato-matriz-v1.json",
+      "sha": "3ffcf093120bad00e727a0e8d13a8e9a342fb1f2"
+    },
+    "R3": {
+      "path": "docs/revision-clinica/craneo-cara-candidato-matriz-v1.json",
+      "sha": "feb95c9543050877ed8372cbf435a482b00081b7"
+    },
+    "R4": {
+      "path": "docs/revision-clinica/cuello-columna-candidato-matriz-v1.json",
+      "sha": "fc38ccfe2f3a1b5c4d684efc5ebbc9fd96f4eb86"
+    },
+    "R5": {
+      "path": "docs/revision-clinica/vademecum-productos-acido-tranexamico.json",
+      "sha": "7b53f83527abbd9529c09d679c3f0141ca7552b2"
+    },
+    "R6": {
+      "path": "docs/revision-clinica/vademecum-productos-heparinas.json",
+      "sha": "d587f8646c68250d45981f0214b954b32e9685a0"
+    },
+    "R7": {
+      "path": "docs/revision-clinica/vademecum-morfina-iv-colombia.json",
+      "sha": "c39b0603514d6a3f0b41f2c1dcbbea05cd9e972f"
+    },
+    "R8": {
+      "path": "docs/revision-clinica/vademecum-productos-ceftriaxona-iv.json",
+      "sha": "8ab88044de4f041f43ee2c48984d1194a810fdb0"
+    }
+  },
+  "criterios_alta": [
+    "trauma_cerrado_bajo_riesgo",
+    "estabilidad_sostenida",
+    "examen_fiable_repetido",
+    "sin_fractura_o_lesion_relevante",
+    "sin_hemorragia_sospechada",
+    "dolor_y_movilidad_aceptables",
+    "estudios_indicados_revisados",
+    "observacion_favorable",
+    "retorno_y_seguimiento_accesibles",
+    "decision_medica"
+  ],
+  "umbrales_documentales": {
+    "adulto_min": 18,
+    "nice_adulto_min": 16,
+    "binder_objetivo_max_h": 24,
+    "east_hematoma_historico_cm3": 500,
+    "east_edad_historica_gt": 60,
+    "cistografia_retrograda_ml": [
+      300,
+      350
+    ],
+    "txa_h_max": 3,
+    "txa_carga_g": 1,
+    "txa_carga_min": 10,
+    "txa_mantenimiento_g": 1,
+    "txa_mantenimiento_h": 8,
+    "txa_concentrado_mg_ml_ejemplo": 100,
+    "abx_preferible_h": 1,
+    "ceftriaxona_ciai_mg": 2000,
+    "ceftriaxona_intervalo_h": 24,
+    "metronidazol_ciai_mg": 500,
+    "metronidazol_intervalo_h": 8,
+    "cdc_tetanos_herida_sucia_años": 5,
+    "cdc_tig_ui": 250,
+    "pai_tig_alto_riesgo_ui": 500,
+    "vte_post_hemostasia_h": 24,
+    "vte_pelvis_extension_sem_gt": 4,
+    "clot_total": 12211,
+    "clot_aspirina_mg": 81,
+    "clot_enoxaparina_mg": 30,
+    "clot_intervalo_h": 12,
+    "clot_tvp_asp_pct": 2.51,
+    "clot_tvp_enox_pct": 1.71,
+    "reboa_n": 90,
+    "reboa_evaluable": 89
+  }
+}
