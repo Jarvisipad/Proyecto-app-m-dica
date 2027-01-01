@@ -1,0 +1,2252 @@
+{
+  "version": 1,
+  "fecha": "2027-01-01",
+  "padre": "f9bd7486434e07269d4f63808c00a12b6f5d091b",
+  "base_html": "20f0fa216eacd877463931d62d762bc5723aef22",
+  "solo_documental": true,
+  "aprobado": false,
+  "dosis_activadas": false,
+  "motor_modificado": false,
+  "rutas": [
+    [
+      "Urgencias",
+      "Trauma",
+      "Cráneo y cara"
+    ]
+  ],
+  "contrastes": [
+    [
+      "Urgencias",
+      "Trauma",
+      "Cuello y columna"
+    ],
+    [
+      "Urgencias",
+      "Trauma",
+      "Politrauma y evaluación inicial"
+    ],
+    [
+      "Urgencias",
+      "Endocrino y metabólico",
+      "Alteraciones de electrolitos"
+    ]
+  ],
+  "conteo": {
+    "busqueda_base_filas": 1904,
+    "busqueda_extra_filas": 346,
+    "exp_union": 138,
+    "filas_hidratadas_union": 8601,
+    "filas_objetivo": 23,
+    "control_atc_iv_total": 124,
+    "control_objetivo_filas": 13,
+    "objetivo": [
+      6,
+      22,
+      12,
+      1
+    ],
+    "excluidos": [
+      132,
+      1539,
+      1264
+    ],
+    "nuevos_acumulado": [
+      6,
+      22,
+      12,
+      1
+    ]
+  },
+  "productos": [
+    {
+      "expediente": "15679",
+      "producto": "NA-TROL®",
+      "titular": "LABORATORIOS BAXTER S.A.",
+      "registro": "INVIMA 2020M-010098-R2",
+      "atc": "B05XA03",
+      "registro_noviembre": [
+        "146422",
+        2,
+        21
+      ],
+      "ingrediente": [
+        "CLORURO DE SODIO (2 MEQ/ML DE SODIO)",
+        "117",
+        "mg",
+        "ML DE SOLUCIÓN"
+      ],
+      "nominal_mg_ml": 117,
+      "nominal_meq_ml": 2,
+      "clase": "concentrado",
+      "inserto_final_local_verificado": false,
+      "activacion": false,
+      "cum": [
+        {
+          "cum": "15679-1",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidadcum": "1",
+          "unidad": "U",
+          "descripcion": "AMPOLLETA DE VIDRIO 10 ML.. CAJA DE CARTON POR 25 AMPOLLETAS",
+          "volumen_unitario_ml": 10,
+          "via": "INTRAVENOSA"
+        },
+        {
+          "cum": "15679-2",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidadcum": "1",
+          "unidad": "U",
+          "descripcion": "BOLSA PLASTICA EN PVC GRADO MEDICO POR 50 ML CON SOBREBOLSA EN POLIETILENO DE ALTA DENSIDAD",
+          "volumen_unitario_ml": 50,
+          "via": "INTRAVENOSA"
+        },
+        {
+          "cum": "15679-3",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidadcum": "1",
+          "unidad": "U",
+          "descripcion": "BOLSA PLASTICA EN PVC GRADO MEDICO POR 100 ML CON SOBREBOLSA EN POLIETILENO DE ALTA DENSIDAD",
+          "volumen_unitario_ml": 100,
+          "via": "INTRAVENOSA"
+        }
+      ]
+    },
+    {
+      "expediente": "33517",
+      "producto": "CLORURO DE SODIO DE 2 MEQ/ML SOLUCIÓN INYECTABLE",
+      "titular": "LABORATORIOS RYAN DE COLOMBIA S.A.S",
+      "registro": "INVIMA 2018M-002218-R3",
+      "atc": "B05CB01",
+      "registro_noviembre": [
+        "146422",
+        12,
+        234
+      ],
+      "ingrediente": [
+        "CLORURO DE SODIO USP EQUIVALENTE A 2 MEQ/ML",
+        "1.1688",
+        "g",
+        "10 ML"
+      ],
+      "nominal_mg_ml": 116.88,
+      "nominal_meq_ml": 2,
+      "clase": "concentrado",
+      "inserto_final_local_verificado": false,
+      "activacion": false,
+      "cum": [
+        {
+          "cum": "33517-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidadcum": "2000",
+          "unidad": "ml",
+          "descripcion": "CAJA POR 200 AMPOLLAS DE VIDRIO TIPO I POR 10 ML .",
+          "volumen_unitario_ml": 10,
+          "via": "INTRAVENOSA"
+        },
+        {
+          "cum": "33517-2",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidadcum": "1000",
+          "unidad": "ml",
+          "descripcion": "CAJA POR 100 AMPOLLAS DE VIDRIO TIPO I POR 10 ML .",
+          "volumen_unitario_ml": 10,
+          "via": "INTRAVENOSA"
+        }
+      ]
+    },
+    {
+      "expediente": "211361",
+      "producto": "CLORURO DE SODIO INYECTABLE",
+      "titular": "ROPSOHN THERAPEUTICS S.A.S.",
+      "registro": "INVIMA 2020 M-011990- R2",
+      "atc": "B05CB01",
+      "registro_noviembre": [
+        "146422",
+        39,
+        808
+      ],
+      "ingrediente": [
+        "CLORURO DE SODIO (2MEQ/ºML)",
+        "116.9",
+        "mg",
+        "ML DE SOLUCIÓN"
+      ],
+      "nominal_mg_ml": 116.9,
+      "nominal_meq_ml": 2,
+      "clase": "concentrado",
+      "inserto_final_local_verificado": false,
+      "activacion": false,
+      "cum": [
+        {
+          "cum": "211361-3",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidadcum": "8",
+          "unidad": "U",
+          "descripcion": "CAJA POR 8 AMPOULEPACK POR 10 ML",
+          "volumen_unitario_ml": 10,
+          "via": "INTRAVENOSA"
+        },
+        {
+          "cum": "211361-4",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidadcum": "16",
+          "unidad": "U",
+          "descripcion": "CAJA POR 16 AMPOULEPACK POR 10 ML",
+          "volumen_unitario_ml": 10,
+          "via": "INTRAVENOSA"
+        },
+        {
+          "cum": "211361-5",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidadcum": "24",
+          "unidad": "U",
+          "descripcion": "CAJA POR 24 AMPOULEPACK POR 10 ML",
+          "volumen_unitario_ml": 10,
+          "via": "INTRAVENOSA"
+        },
+        {
+          "cum": "211361-6",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidadcum": "40",
+          "unidad": "U",
+          "descripcion": "CAJA POR 40 AMPOULEPACK POR 10 ML",
+          "volumen_unitario_ml": 10,
+          "via": "INTRAVENOSA"
+        },
+        {
+          "cum": "211361-7",
+          "estado": "Activo",
+          "muestra": "Si",
+          "cantidadcum": "40",
+          "unidad": "U",
+          "descripcion": "MUESTRA MÉDICA CAJA POR 40 AMPOULEPACK POR 10 ML",
+          "volumen_unitario_ml": 10,
+          "via": "INTRAVENOSA"
+        },
+        {
+          "cum": "211361-8",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidadcum": "40",
+          "unidad": "U",
+          "descripcion": "USO INSTITUCIONAL CAJA POR 40 AMPOULEPACK POR 10 ML",
+          "volumen_unitario_ml": 10,
+          "via": "INTRAVENOSA"
+        }
+      ]
+    },
+    {
+      "expediente": "19934265",
+      "producto": "SODIO CLORURO 2 MEQ/ML SOLUCION INYECTABLE",
+      "titular": "LABORATORIOS MEDIFARMA S.A.S",
+      "registro": "INVIMA 2021M-0002557-R2",
+      "atc": "B05XA03",
+      "registro_noviembre": [
+        "146422",
+        71,
+        1486
+      ],
+      "ingrediente": [
+        "SODIO CLORURO",
+        "0.1169",
+        "g",
+        "1 ML -2 MEQ"
+      ],
+      "nominal_mg_ml": 116.9,
+      "nominal_meq_ml": 2,
+      "clase": "concentrado",
+      "inserto_final_local_verificado": false,
+      "activacion": false,
+      "cum": [
+        {
+          "cum": "19934265-1",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidadcum": "100",
+          "unidad": "ml",
+          "descripcion": "CAJA POR 10 UNIDADES DE PRODUCTO EN AMPOLLAS PLASTICAS DE POLIETILENO DE BAJA DENSIDAD. POR 10 ML CADA UNA",
+          "volumen_unitario_ml": 10,
+          "via": "INTRAVENOSA"
+        },
+        {
+          "cum": "19934265-2",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidadcum": "250",
+          "unidad": "ml",
+          "descripcion": "CAJA POR 25 UNIDADES DE PRODUCTO EN AMPOLLAS PLASTICAS DE POLIETILENO DE BAJA DENSIDAD. POR 10 ML CADA UNA",
+          "volumen_unitario_ml": 10,
+          "via": "INTRAVENOSA"
+        },
+        {
+          "cum": "19934265-3",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidadcum": "50",
+          "unidad": "U",
+          "descripcion": "CAJA DE CARTON CON 50 AMPOLLAS EN POLIETILENO DE BAJA DENSIDAD (PEBD) POR 10 ML C/U.",
+          "volumen_unitario_ml": 10,
+          "via": "INTRAVENOSA"
+        },
+        {
+          "cum": "19934265-4",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidadcum": "100",
+          "unidad": "ml",
+          "descripcion": "BOLSA X 100 ML EN PE DE BAJA DENSIDAD.",
+          "volumen_unitario_ml": 100,
+          "via": "INTRAVENOSA"
+        },
+        {
+          "cum": "19934265-5",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidadcum": "24",
+          "unidad": "U",
+          "descripcion": "CAJA PLEGADIZA CON 24 AMPOLLAS EN POLIETILENO DE BAJA DENSIDAD (PEBD) POR 10 ML C/U.",
+          "volumen_unitario_ml": 10,
+          "via": "INTRAVENOSA"
+        },
+        {
+          "cum": "19934265-6",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidadcum": "48",
+          "unidad": "U",
+          "descripcion": "CAJA PLEGADIZA CON 48 AMPOLLAS EN POLIETILENO DE BAJA DENSIDAD (PEBD) POR 10 ML C/U.",
+          "volumen_unitario_ml": 10,
+          "via": "INTRAVENOSA"
+        }
+      ]
+    },
+    {
+      "expediente": "19943753",
+      "producto": "SODIOCLORUROAL 3 %",
+      "titular": "LABORATORIOS MEDIFARMA S.A.S",
+      "registro": "INVIMA 2023M-0003272-R2",
+      "atc": "B05XA03",
+      "registro_noviembre": [
+        "146422",
+        83,
+        1740
+      ],
+      "ingrediente": [
+        "SODIO CLORURO",
+        "3",
+        "g",
+        "100 ML DE SOLUCION"
+      ],
+      "nominal_mg_ml": 30,
+      "nominal_meq_ml": 0.513347022587269,
+      "clase": "solución 3%",
+      "inserto_final_local_verificado": false,
+      "activacion": false,
+      "cum": [
+        {
+          "cum": "19943753-1",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidadcum": "250",
+          "unidad": "ml",
+          "descripcion": "BOLSA X 250 ML EN POLIETILENO ATOXICO DE BAJA DENSIDAD",
+          "volumen_unitario_ml": 250,
+          "via": "INTRAVENOSA"
+        },
+        {
+          "cum": "19943753-2",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidadcum": "500",
+          "unidad": "ml",
+          "descripcion": "BOLSA X 500 ML EN POLIETILENO ATOXICO DE BAJA DENSIDAD (PEBD INCOLORO) CON TAPA EURO. CON ANILLO DE DESGARRE DE PEBD. CON DISCO DE CAUCHO NATURAL (GRIS O BEIGE).",
+          "volumen_unitario_ml": 500,
+          "via": "INTRAVENOSA"
+        },
+        {
+          "cum": "19943753-3",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidadcum": "5",
+          "unidad": "ml",
+          "descripcion": "AMPOLLA X 5ML EN POLIETILENO DE BAJA DENSIDAD (PEBD) ATÓXICO.SIN DATOCAJA CARTON LISO X 25 UNIDADES.",
+          "volumen_unitario_ml": 5,
+          "via": "INTRAVENOSA"
+        },
+        {
+          "cum": "19943753-4",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidadcum": "500",
+          "unidad": "ml",
+          "descripcion": "BOLSA POR 500 ML EN POLIETILENO DE BAJA DENSIDAD (PEBD) ATÓXICO CON TAPA CABEZA EURO CON FOIL",
+          "volumen_unitario_ml": 500,
+          "via": "INTRAVENOSA"
+        }
+      ]
+    },
+    {
+      "expediente": "19995788",
+      "producto": "CLORURO DE SODIO 11.7% SOLUCION INYECTABLE",
+      "titular": "LABORATORIO SANDERSON S.A.",
+      "registro": "INVIMA 2020M-0009117-R1",
+      "atc": "B05CB01",
+      "registro_noviembre": [
+        "146422",
+        145,
+        3027
+      ],
+      "ingrediente": [
+        "CLORURO DE SODIO",
+        "1.17",
+        "g",
+        "AMPOLLA DE 10ML"
+      ],
+      "nominal_mg_ml": 117,
+      "nominal_meq_ml": 2,
+      "clase": "concentrado",
+      "inserto_final_local_verificado": false,
+      "activacion": false,
+      "cum": [
+        {
+          "cum": "19995788-1",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidadcum": "100",
+          "unidad": "U",
+          "descripcion": "CAJA CON 100 AMPOLLAS DE POLIETILENO DE BAJA DENSIDAD. ATOXICO. SEMITRANSPARENTE Y ROTULADA POR 10ML CADA UNA",
+          "volumen_unitario_ml": 10,
+          "via": "INTRAVENOSA"
+        }
+      ]
+    }
+  ],
+  "excluidos": [
+    {
+      "expediente": "1980799",
+      "producto": "DEXTROSA AL 5% CON CLORURO DE SODIO AL 0.33%",
+      "filas": 6,
+      "cum": 3,
+      "activos": 1,
+      "vias": [
+        "INTRAVENOSA"
+      ]
+    },
+    {
+      "expediente": "19907869",
+      "producto": "SOLUCION FISIOLOGICA DE CLORURO DE SODIO AL 0.9%",
+      "filas": 14,
+      "cum": 7,
+      "activos": 3,
+      "vias": [
+        "INTRAVENOSA"
+      ]
+    },
+    {
+      "expediente": "19927200",
+      "producto": "CAPD/DPCA 2 SOLUCIÓN PARA DIÁLISIS PERITONEAL",
+      "filas": 115,
+      "cum": 23,
+      "activos": 9,
+      "vias": [
+        "INTRAPERITONEAL"
+      ]
+    },
+    {
+      "expediente": "19927201",
+      "producto": "CAPD/DPCA 3 SOLUCION ESTERIL PARA DIALISIS PERITONEAL",
+      "filas": 90,
+      "cum": 18,
+      "activos": 18,
+      "vias": [
+        "INTRAPERITONEAL"
+      ]
+    },
+    {
+      "expediente": "19932754",
+      "producto": "CLORURO DE SODIO 0.9%",
+      "filas": 16,
+      "cum": 16,
+      "activos": 16,
+      "vias": [
+        "INTRAVENOSA"
+      ]
+    },
+    {
+      "expediente": "19933210",
+      "producto": "MULTIELECTROLITOS TIPO 1",
+      "filas": 5,
+      "cum": 1,
+      "activos": 1,
+      "vias": [
+        "INTRAVENOSA"
+      ]
+    },
+    {
+      "expediente": "19942561",
+      "producto": "LACTATO DE RINGER SOLUCION INYECTABLE (SOLUCION HARTMANN)",
+      "filas": 44,
+      "cum": 11,
+      "activos": 8,
+      "vias": [
+        "INTRAVENOSA"
+      ]
+    },
+    {
+      "expediente": "19942695",
+      "producto": "SODIO CLORURO 0.45 %",
+      "filas": 4,
+      "cum": 4,
+      "activos": 2,
+      "vias": [
+        "INTRAVENOSA"
+      ]
+    },
+    {
+      "expediente": "19942966",
+      "producto": "SALYDRAT® POLVO",
+      "filas": 8,
+      "cum": 2,
+      "activos": 2,
+      "vias": [
+        "ORAL"
+      ]
+    },
+    {
+      "expediente": "19946047",
+      "producto": "HIPERVISC®",
+      "filas": 12,
+      "cum": 2,
+      "activos": 2,
+      "vias": [
+        "CONJUNTIVAL"
+      ]
+    },
+    {
+      "expediente": "19947843",
+      "producto": "DEXTROSA AL 5% Y CLORURO DE SODIO AL 0.9%",
+      "filas": 24,
+      "cum": 12,
+      "activos": 10,
+      "vias": [
+        "INTRAVENOSA"
+      ]
+    },
+    {
+      "expediente": "19950176",
+      "producto": "PEDIASOL 45",
+      "filas": 196,
+      "cum": 49,
+      "activos": 32,
+      "vias": [
+        "ORAL"
+      ]
+    },
+    {
+      "expediente": "19950325",
+      "producto": "SOLUCIONDP PISA 1.5 %",
+      "filas": 40,
+      "cum": 4,
+      "activos": 0,
+      "vias": [
+        "INTRAPERITONEAL"
+      ]
+    },
+    {
+      "expediente": "19950383",
+      "producto": "DEXTROSA AL 5% EN SODIO CLORURO AL 0.9%",
+      "filas": 16,
+      "cum": 8,
+      "activos": 2,
+      "vias": [
+        "INTRAVENOSA"
+      ]
+    },
+    {
+      "expediente": "19955699",
+      "producto": "NASIVIN® AQUA",
+      "filas": 7,
+      "cum": 7,
+      "activos": 2,
+      "vias": [
+        "INTRANASAL"
+      ]
+    },
+    {
+      "expediente": "19962004",
+      "producto": "HIDRASOL ® 45 SOLUCIÓN ORAL",
+      "filas": 36,
+      "cum": 9,
+      "activos": 6,
+      "vias": [
+        "ORAL"
+      ]
+    },
+    {
+      "expediente": "19963240",
+      "producto": "SOLUCION LACTATO DE RINGER",
+      "filas": 8,
+      "cum": 2,
+      "activos": 2,
+      "vias": [
+        "INTRAVENOSA"
+      ]
+    },
+    {
+      "expediente": "19963605",
+      "producto": "EXTRANEAL",
+      "filas": 60,
+      "cum": 4,
+      "activos": 4,
+      "vias": [
+        "INTRAPERITONEAL"
+      ]
+    },
+    {
+      "expediente": "19964561",
+      "producto": "GLUCOSAMINASULFATOSOBRE 1500 MG GRANULADO PARARECONSTITUIRA SOLUCION ORAL",
+      "filas": 18,
+      "cum": 9,
+      "activos": 6,
+      "vias": [
+        "ORAL"
+      ]
+    },
+    {
+      "expediente": "19976587",
+      "producto": "SOLHIDREX ®",
+      "filas": 200,
+      "cum": 25,
+      "activos": 23,
+      "vias": [
+        "ORAL"
+      ]
+    },
+    {
+      "expediente": "19978751",
+      "producto": "HIDRALITOS",
+      "filas": 25,
+      "cum": 5,
+      "activos": 4,
+      "vias": [
+        "ORAL"
+      ]
+    },
+    {
+      "expediente": "19979158",
+      "producto": "SOLUCION CS PISA 0.9 % (CLORURO DE SODIO SOLUCION INYECTABLE 0.9 G / 100 ML)",
+      "filas": 36,
+      "cum": 12,
+      "activos": 12,
+      "vias": [
+        "INTRAVENOSA"
+      ]
+    },
+    {
+      "expediente": "19979159",
+      "producto": "SOLUCION HT PISA (CLORURO CALCIO DIHIDRATO 0.02 G + CLORURO DE POTASIO 0.03 G + CLORURO DE SODIO 0.60 G + LACTATO DE SODIO 0.31 G POR CADA 100 ML DE SOLUCION INYECTABLE)",
+      "filas": 36,
+      "cum": 3,
+      "activos": 3,
+      "vias": [
+        "INTRAVENOSA"
+      ]
+    },
+    {
+      "expediente": "19981505",
+      "producto": "FREKAFLEX ®SOLUCIONINTRAVENOSA",
+      "filas": 15,
+      "cum": 15,
+      "activos": 11,
+      "vias": [
+        "INFUSIÓN INTRAVENOSA"
+      ]
+    },
+    {
+      "expediente": "19989114",
+      "producto": "CLORURO DE SODIO INFUSION INTRAVENOSA BP 0.9%",
+      "filas": 16,
+      "cum": 8,
+      "activos": 8,
+      "vias": [
+        "INTRAVENOSA"
+      ]
+    },
+    {
+      "expediente": "19989832",
+      "producto": "GLUCOSAMINASULFATO 1500 MG + CONDROITINA SULFATO1200 MG GRANULADO PARA RECONSTITUIR A SOLUCION ORAL",
+      "filas": 48,
+      "cum": 6,
+      "activos": 6,
+      "vias": [
+        "ORAL"
+      ]
+    },
+    {
+      "expediente": "19993795",
+      "producto": "BIOGLO-TEAR® SOLUCIÓN OFTÁLMICA",
+      "filas": 4,
+      "cum": 1,
+      "activos": 1,
+      "vias": [
+        "OFTÁLMICA"
+      ]
+    },
+    {
+      "expediente": "19993863",
+      "producto": "ELECTROLIT®",
+      "filas": 1128,
+      "cum": 94,
+      "activos": 68,
+      "vias": [
+        "ORAL"
+      ]
+    },
+    {
+      "expediente": "19999407",
+      "producto": "SALES DE REHIDRATACION ORAL",
+      "filas": 4,
+      "cum": 1,
+      "activos": 1,
+      "vias": [
+        "ORAL"
+      ]
+    },
+    {
+      "expediente": "20003804",
+      "producto": "RHIFISOLSUEROFISIOLOGICO",
+      "filas": 1,
+      "cum": 1,
+      "activos": 1,
+      "vias": [
+        "INTRANASAL"
+      ]
+    },
+    {
+      "expediente": "20003828",
+      "producto": "ENEMATROL®SALINO",
+      "filas": 1,
+      "cum": 1,
+      "activos": 1,
+      "vias": [
+        "RECTAL"
+      ]
+    },
+    {
+      "expediente": "20005003",
+      "producto": "ISOFUNDIN® SOLUCION INYECTABLE",
+      "filas": 60,
+      "cum": 10,
+      "activos": 2,
+      "vias": [
+        "INTRAVENOSA"
+      ]
+    },
+    {
+      "expediente": "20007871",
+      "producto": "SUERO FISIOLOGICO",
+      "filas": 1,
+      "cum": 1,
+      "activos": 1,
+      "vias": [
+        "INTRANASAL"
+      ]
+    },
+    {
+      "expediente": "20009963",
+      "producto": "DIANEAL BAJOCALCIO CON DEXTROSA AL 4.25%",
+      "filas": 120,
+      "cum": 24,
+      "activos": 24,
+      "vias": [
+        "INTRAPERITONEAL"
+      ]
+    },
+    {
+      "expediente": "20009964",
+      "producto": "DIANEAL BAJO CALCIO CON DEXTROSA AL 1.5%",
+      "filas": 120,
+      "cum": 24,
+      "activos": 24,
+      "vias": [
+        "INTRAPERITONEAL"
+      ]
+    },
+    {
+      "expediente": "20009965",
+      "producto": "DIANEAL BAJO CALCIO CON DEXTROSA AL 2.5%.",
+      "filas": 50,
+      "cum": 10,
+      "activos": 8,
+      "vias": [
+        "INTRAPERITONEAL"
+      ]
+    },
+    {
+      "expediente": "20018003",
+      "producto": "GLUCONITRIN F®",
+      "filas": 9,
+      "cum": 3,
+      "activos": 3,
+      "vias": [
+        "ORAL"
+      ]
+    },
+    {
+      "expediente": "20020097",
+      "producto": "PEDIALYTE ® MAX 60 MEQ CON ZINC",
+      "filas": 90,
+      "cum": 9,
+      "activos": 9,
+      "vias": [
+        "ORAL"
+      ]
+    },
+    {
+      "expediente": "20020607",
+      "producto": "PEDIALYTE® ACTIVE 45 MEQ.",
+      "filas": 60,
+      "cum": 6,
+      "activos": 6,
+      "vias": [
+        "ORAL"
+      ]
+    },
+    {
+      "expediente": "20020814",
+      "producto": "SOLUCION DE RINGER CON LACTATO",
+      "filas": 40,
+      "cum": 5,
+      "activos": 2,
+      "vias": [
+        "INTRAVENOSA"
+      ]
+    },
+    {
+      "expediente": "20021498",
+      "producto": "CLORURO DE SODIO AL 0.9% EN AGUA INYECTABLE",
+      "filas": 16,
+      "cum": 8,
+      "activos": 7,
+      "vias": [
+        "INTRAVENOSA"
+      ]
+    },
+    {
+      "expediente": "20022622",
+      "producto": "NUTRIFLEXLIPID SPECIAL",
+      "filas": 378,
+      "cum": 7,
+      "activos": 4,
+      "vias": [
+        "INTRAVENOSA"
+      ]
+    },
+    {
+      "expediente": "20022732",
+      "producto": "SOLUCIÓN SALINABALANCEADA ESTÉRIL",
+      "filas": 12,
+      "cum": 2,
+      "activos": 1,
+      "vias": [
+        "INTRAOCULAR"
+      ]
+    },
+    {
+      "expediente": "20029060",
+      "producto": "SOLUCIÓN SALINA BALANCEADA",
+      "filas": 6,
+      "cum": 1,
+      "activos": 1,
+      "vias": [
+        "INTRAOCULAR"
+      ]
+    },
+    {
+      "expediente": "20029994",
+      "producto": "GELOFUSINE® ISO 4%",
+      "filas": 36,
+      "cum": 3,
+      "activos": 1,
+      "vias": [
+        "INTRAVENOSA"
+      ]
+    },
+    {
+      "expediente": "20031519",
+      "producto": "SUERO FISIOLOGICO",
+      "filas": 1,
+      "cum": 1,
+      "activos": 1,
+      "vias": [
+        "INTRANASAL"
+      ]
+    },
+    {
+      "expediente": "20031675",
+      "producto": "FISIOLINE SOLUCION ESTERIL SPRAY X 120ML",
+      "filas": 1,
+      "cum": 1,
+      "activos": 1,
+      "vias": [
+        "TOPICA (EXTERNA)"
+      ]
+    },
+    {
+      "expediente": "20032682",
+      "producto": "FISIOLINE SOLUCION ESTERIL",
+      "filas": 2,
+      "cum": 2,
+      "activos": 2,
+      "vias": [
+        "INTRANASAL"
+      ]
+    },
+    {
+      "expediente": "20039588",
+      "producto": "HIDRAPLUS® 75 CON ZINC",
+      "filas": 710,
+      "cum": 142,
+      "activos": 142,
+      "vias": [
+        "ORAL"
+      ]
+    },
+    {
+      "expediente": "20039730",
+      "producto": "CLORURO DE POTASIO 20 MEQ EN SODIO CLORURO 0.9 % POR 100 ML",
+      "filas": 2,
+      "cum": 1,
+      "activos": 1,
+      "vias": [
+        "INTRAVENOSA"
+      ]
+    },
+    {
+      "expediente": "20040672",
+      "producto": "ENERSAL ®",
+      "filas": 112,
+      "cum": 28,
+      "activos": 3,
+      "vias": [
+        "ORAL"
+      ]
+    },
+    {
+      "expediente": "20042480",
+      "producto": "HIDRAPLUS® 45 CON ZINC",
+      "filas": 1505,
+      "cum": 301,
+      "activos": 301,
+      "vias": [
+        "ORAL"
+      ]
+    },
+    {
+      "expediente": "20042629",
+      "producto": "PEDIASOL® 30",
+      "filas": 72,
+      "cum": 12,
+      "activos": 12,
+      "vias": [
+        "ORAL"
+      ]
+    },
+    {
+      "expediente": "20046462",
+      "producto": "SUERO MAXLIT 45 MEQ CON ZINC",
+      "filas": 40,
+      "cum": 8,
+      "activos": 8,
+      "vias": [
+        "ORAL"
+      ]
+    },
+    {
+      "expediente": "20049617",
+      "producto": "HUMENAS ®SOLUCIÓN NASAL 0.65 G / 100 ML",
+      "filas": 12,
+      "cum": 12,
+      "activos": 3,
+      "vias": [
+        "INTRANASAL"
+      ]
+    },
+    {
+      "expediente": "20055558",
+      "producto": "SODIO CLORURO AL 0.9%",
+      "filas": 12,
+      "cum": 12,
+      "activos": 12,
+      "vias": [
+        "INTRAVENOSA"
+      ]
+    },
+    {
+      "expediente": "23282",
+      "producto": "DIANEAL PD- 2 CON DEXTROSAAL 2.5%",
+      "filas": 175,
+      "cum": 35,
+      "activos": 35,
+      "vias": [
+        "INTRAPERITONEAL"
+      ]
+    },
+    {
+      "expediente": "24068",
+      "producto": "BALANCED SALT SOLUTION B.S.S. ®",
+      "filas": 84,
+      "cum": 7,
+      "activos": 3,
+      "vias": [
+        "INTRAOCULAR"
+      ]
+    },
+    {
+      "expediente": "24281",
+      "producto": "DIANEAL PD-2 CON DEXTROSA AL 1.5%.",
+      "filas": 150,
+      "cum": 30,
+      "activos": 30,
+      "vias": [
+        "INTRAPERITONEAL"
+      ]
+    },
+    {
+      "expediente": "25503",
+      "producto": "DEXTROSA AL 5% Y CLORURO DE SODIO AL 0.9% USP",
+      "filas": 6,
+      "cum": 3,
+      "activos": 2,
+      "vias": [
+        "INTRAVENOSA"
+      ]
+    },
+    {
+      "expediente": "27133",
+      "producto": "DEXTROSA AL 5% Y CLORURO DE SODIO AL 0.45%",
+      "filas": 6,
+      "cum": 3,
+      "activos": 1,
+      "vias": [
+        "INTRAVENOSA"
+      ]
+    },
+    {
+      "expediente": "27858",
+      "producto": "OQ-BALANS",
+      "filas": 168,
+      "cum": 14,
+      "activos": 8,
+      "vias": [
+        "INTRAOCULAR"
+      ]
+    },
+    {
+      "expediente": "29523",
+      "producto": "CLORURO DE SODIO AL 0.9%",
+      "filas": 6,
+      "cum": 6,
+      "activos": 6,
+      "vias": [
+        "INTRAVENOSA"
+      ]
+    },
+    {
+      "expediente": "32606",
+      "producto": "INYECCION DE LACTATO DE RINGER",
+      "filas": 12,
+      "cum": 3,
+      "activos": 3,
+      "vias": [
+        "INTRAVENOSA"
+      ]
+    },
+    {
+      "expediente": "32611",
+      "producto": "SOLUCION RINGER USP",
+      "filas": 6,
+      "cum": 2,
+      "activos": 1,
+      "vias": [
+        "INTRAVENOSA"
+      ]
+    },
+    {
+      "expediente": "33661",
+      "producto": "SOLUCION SALINA HIPERTONICA AL 5% VISCOSA PARA USO OFTALMICO",
+      "filas": 20,
+      "cum": 5,
+      "activos": 3,
+      "vias": [
+        "CONJUNTIVAL"
+      ]
+    },
+    {
+      "expediente": "38608",
+      "producto": "DEXTROSA AL 5% EN SOLUCION SALINA",
+      "filas": 12,
+      "cum": 6,
+      "activos": 5,
+      "vias": [
+        "INTRAVENOSA"
+      ]
+    },
+    {
+      "expediente": "38907",
+      "producto": "SUERO FISIOLOGICO SOLUCION ISOTONICA DE CLORURO DE SODIO",
+      "filas": 13,
+      "cum": 13,
+      "activos": 12,
+      "vias": [
+        "PARENTERAL"
+      ]
+    },
+    {
+      "expediente": "41450",
+      "producto": "SOLUCIÓN 90 POLIELECTROLÍTICA",
+      "filas": 12,
+      "cum": 3,
+      "activos": 1,
+      "vias": [
+        "INTRAVENOSA"
+      ]
+    },
+    {
+      "expediente": "50476",
+      "producto": "NULYTELY POLVO PARA RECONSTITUIR",
+      "filas": 168,
+      "cum": 21,
+      "activos": 12,
+      "vias": [
+        "ORAL"
+      ]
+    },
+    {
+      "expediente": "200636",
+      "producto": "ENEMA SOLUCION SALINA 2.5%",
+      "filas": 2,
+      "cum": 1,
+      "activos": 1,
+      "vias": [
+        "RECTAL"
+      ]
+    },
+    {
+      "expediente": "206795",
+      "producto": "RINGER Y LACTATO DE SODIO PARA IRRIGACION",
+      "filas": 16,
+      "cum": 4,
+      "activos": 2,
+      "vias": [
+        "TOPICA (EXTERNA)"
+      ]
+    },
+    {
+      "expediente": "224040",
+      "producto": "AFRISAL® SOLUCION SALINA NASAL HUMECTANTE",
+      "filas": 2,
+      "cum": 2,
+      "activos": 2,
+      "vias": [
+        "INHALACION"
+      ]
+    },
+    {
+      "expediente": "20055559",
+      "producto": "LACTATO DE RINGER (SOLUCION HARTMANN)",
+      "filas": 72,
+      "cum": 18,
+      "activos": 5,
+      "vias": [
+        "INTRAVENOSA"
+      ]
+    },
+    {
+      "expediente": "20057155",
+      "producto": "PEDIASOL® 60 CON ZINC",
+      "filas": 50,
+      "cum": 10,
+      "activos": 6,
+      "vias": [
+        "ORAL"
+      ]
+    },
+    {
+      "expediente": "20057807",
+      "producto": "NUMETA® G 19% E",
+      "filas": 54,
+      "cum": 1,
+      "activos": 1,
+      "vias": [
+        "INTRAVENOSA"
+      ]
+    },
+    {
+      "expediente": "20060505",
+      "producto": "PEDIALYTE® ACTIVE 30 MEQ.",
+      "filas": 136,
+      "cum": 17,
+      "activos": 17,
+      "vias": [
+        "ORAL"
+      ]
+    },
+    {
+      "expediente": "20071540",
+      "producto": "HIDRASOL 45MEQ CON ZINC",
+      "filas": 25,
+      "cum": 5,
+      "activos": 4,
+      "vias": [
+        "ORAL"
+      ]
+    },
+    {
+      "expediente": "20071541",
+      "producto": "HIDRASOL ® 60 MEQ CON ZINC",
+      "filas": 25,
+      "cum": 5,
+      "activos": 5,
+      "vias": [
+        "ORAL"
+      ]
+    },
+    {
+      "expediente": "20071870",
+      "producto": "PEDIASOL 75 MEQ CON ZINC",
+      "filas": 70,
+      "cum": 14,
+      "activos": 14,
+      "vias": [
+        "ORAL"
+      ]
+    },
+    {
+      "expediente": "20073353",
+      "producto": "NASALER® SOLUCION",
+      "filas": 4,
+      "cum": 4,
+      "activos": 4,
+      "vias": [
+        "INTRANASAL"
+      ]
+    },
+    {
+      "expediente": "20081180",
+      "producto": "PLASMA LYTE",
+      "filas": 10,
+      "cum": 1,
+      "activos": 1,
+      "vias": [
+        "INTRAVENOSA"
+      ]
+    },
+    {
+      "expediente": "20092825",
+      "producto": "HIDRALITOS 45 MEQ/L + ZINC SABOR FRESA",
+      "filas": 5,
+      "cum": 1,
+      "activos": 0,
+      "vias": [
+        "ORAL"
+      ]
+    },
+    {
+      "expediente": "20130388",
+      "producto": "SUERO FISIOLOGICO",
+      "filas": 5,
+      "cum": 5,
+      "activos": 5,
+      "vias": [
+        "PARENTERAL"
+      ]
+    },
+    {
+      "expediente": "20134278",
+      "producto": "TRAVAD COLONPEG",
+      "filas": 8,
+      "cum": 2,
+      "activos": 2,
+      "vias": [
+        "ORAL"
+      ]
+    },
+    {
+      "expediente": "20135924",
+      "producto": "HUMENAS® GL",
+      "filas": 4,
+      "cum": 4,
+      "activos": 4,
+      "vias": [
+        "INTRANASAL"
+      ]
+    },
+    {
+      "expediente": "20144685",
+      "producto": "PEDIASOL® 30 ZINC",
+      "filas": 128,
+      "cum": 16,
+      "activos": 16,
+      "vias": [
+        "ORAL"
+      ]
+    },
+    {
+      "expediente": "20148384",
+      "producto": "ULTRA TECHNEKOW FM2.15 - 43.00 GBQ GENERADOR DE RADIONÚCLIDO.",
+      "filas": 24,
+      "cum": 1,
+      "activos": 1,
+      "vias": [
+        "INTRAOCULAR",
+        "INTRAVENOSA"
+      ]
+    },
+    {
+      "expediente": "20160183",
+      "producto": "LACTATO DE RINGER",
+      "filas": 8,
+      "cum": 2,
+      "activos": 2,
+      "vias": [
+        "INFUSIÓN INTRAVENOSA"
+      ]
+    },
+    {
+      "expediente": "20196076",
+      "producto": "HIDRASOL® 30 MEQ CON ZINC",
+      "filas": 99,
+      "cum": 11,
+      "activos": 11,
+      "vias": [
+        "ORAL"
+      ]
+    },
+    {
+      "expediente": "20196699",
+      "producto": "CLORURO DE SODIO 0.9% SOLUCION INYECTABLE",
+      "filas": 6,
+      "cum": 3,
+      "activos": 0,
+      "vias": [
+        "INTRAVENOSA"
+      ]
+    },
+    {
+      "expediente": "20197781",
+      "producto": "INYECCION MULTIPLE DE ELECTROLITOS TIPO I",
+      "filas": 10,
+      "cum": 1,
+      "activos": 1,
+      "vias": [
+        "INTRAVENOSA"
+      ]
+    },
+    {
+      "expediente": "20216935",
+      "producto": "NUTRIFLEX® OMEGA PERI",
+      "filas": 168,
+      "cum": 3,
+      "activos": 3,
+      "vias": [
+        "PERFUSION INTRAVENOSA"
+      ]
+    },
+    {
+      "expediente": "20216947",
+      "producto": "NUTRIFLEX® OMEGA SPECIAL NOVO",
+      "filas": 504,
+      "cum": 9,
+      "activos": 3,
+      "vias": [
+        "PERFUSION INTRAVENOSA"
+      ]
+    },
+    {
+      "expediente": "20225587",
+      "producto": "PLENVU® POLVO PARA SOLUCIÓN ORAL",
+      "filas": 12,
+      "cum": 1,
+      "activos": 1,
+      "vias": [
+        "ORAL"
+      ]
+    },
+    {
+      "expediente": "20227789",
+      "producto": "HIDRALITOS® 60 MEQ + ZINC",
+      "filas": 5,
+      "cum": 1,
+      "activos": 1,
+      "vias": [
+        "ORAL"
+      ]
+    },
+    {
+      "expediente": "20229751",
+      "producto": "HIDRAPLEN® MAX",
+      "filas": 10,
+      "cum": 2,
+      "activos": 2,
+      "vias": [
+        "ORAL"
+      ]
+    },
+    {
+      "expediente": "20229839",
+      "producto": "HIDRAPLEN®",
+      "filas": 14,
+      "cum": 2,
+      "activos": 2,
+      "vias": [
+        "ORAL"
+      ]
+    },
+    {
+      "expediente": "20230161",
+      "producto": "HIDRAPLEN® ULTRA",
+      "filas": 10,
+      "cum": 2,
+      "activos": 2,
+      "vias": [
+        "ORAL"
+      ]
+    },
+    {
+      "expediente": "20230346",
+      "producto": "HIDRAPLEN ACTIVE®",
+      "filas": 5,
+      "cum": 1,
+      "activos": 1,
+      "vias": [
+        "ORAL"
+      ]
+    },
+    {
+      "expediente": "20248626",
+      "producto": "PEDIASOL® POLVO PARA RECONSTITUCION.",
+      "filas": 16,
+      "cum": 4,
+      "activos": 4,
+      "vias": [
+        "ORAL"
+      ]
+    },
+    {
+      "expediente": "20256725",
+      "producto": "SUERO ORAL 75®",
+      "filas": 16,
+      "cum": 4,
+      "activos": 4,
+      "vias": [
+        "ORAL"
+      ]
+    },
+    {
+      "expediente": "20264068",
+      "producto": "SOLUCIÓN DE REHIDRATACIÓN ORAL 30 MEQ",
+      "filas": 56,
+      "cum": 8,
+      "activos": 8,
+      "vias": [
+        "ORAL"
+      ]
+    },
+    {
+      "expediente": "20264721",
+      "producto": "SOLUCIÓN DE REHIDRATACIÓN ORAL 30 MEQ",
+      "filas": 48,
+      "cum": 8,
+      "activos": 8,
+      "vias": [
+        "ORAL"
+      ]
+    },
+    {
+      "expediente": "20306067",
+      "producto": "SALES DE REHIDRATACION ORAL.CLORURO DE SODIO 2.6 G. CLORURO DE POTASIO 1.5 G. CITRATO DE SODIO DIHIDRATO 2.9 G Y DEXTROSA ANHIDRA 13.5 G.",
+      "filas": 12,
+      "cum": 3,
+      "activos": 3,
+      "vias": [
+        "ORAL"
+      ]
+    },
+    {
+      "expediente": "24283",
+      "producto": "DIANEAL PD-2 CON DEXTROSA AL 4.25% SOLUCION PARA DIALISIS PERITONEAL",
+      "filas": 90,
+      "cum": 18,
+      "activos": 18,
+      "vias": [
+        "INTRAPERITONEAL"
+      ]
+    },
+    {
+      "expediente": "215185",
+      "producto": "GEMZAR CHEPLAPHARM 200 MG",
+      "filas": 6,
+      "cum": 2,
+      "activos": 2,
+      "vias": [
+        "INTRAVENOSA"
+      ]
+    },
+    {
+      "expediente": "226438",
+      "producto": "AMITRIPTILINA 25 MG TABLETAS RECUBIERTAS",
+      "filas": 13,
+      "cum": 13,
+      "activos": 3,
+      "vias": [
+        "ORAL"
+      ]
+    },
+    {
+      "expediente": "19933337",
+      "producto": "ODONTOCAINA ® 2%",
+      "filas": 30,
+      "cum": 15,
+      "activos": 12,
+      "vias": [
+        "DENTAL"
+      ]
+    },
+    {
+      "expediente": "19938739",
+      "producto": "SEROXAT® CR 25 MG",
+      "filas": 22,
+      "cum": 11,
+      "activos": 6,
+      "vias": [
+        "ORAL"
+      ]
+    },
+    {
+      "expediente": "19938740",
+      "producto": "SEROXAT® CR 12.5 MG",
+      "filas": 14,
+      "cum": 7,
+      "activos": 2,
+      "vias": [
+        "ORAL"
+      ]
+    },
+    {
+      "expediente": "19962215",
+      "producto": "PAROXETINA20MG",
+      "filas": 4,
+      "cum": 4,
+      "activos": 4,
+      "vias": [
+        "ORAL"
+      ]
+    },
+    {
+      "expediente": "19962547",
+      "producto": "DIFENHIDRAMINA HCL SOLUCION INYECTABLE 10 MG/ ML",
+      "filas": 8,
+      "cum": 4,
+      "activos": 4,
+      "vias": [
+        "INTRAMUSCULAR",
+        "INTRAVENOSA"
+      ]
+    },
+    {
+      "expediente": "19963622",
+      "producto": "SERTRALINA 50 MG TABLETAS",
+      "filas": 5,
+      "cum": 5,
+      "activos": 5,
+      "vias": [
+        "ORAL"
+      ]
+    },
+    {
+      "expediente": "19965814",
+      "producto": "BETAHISTINA CLORHIDRATO 16 MG",
+      "filas": 11,
+      "cum": 11,
+      "activos": 11,
+      "vias": [
+        "ORAL"
+      ]
+    },
+    {
+      "expediente": "19969889",
+      "producto": "CLOPERAX®",
+      "filas": 39,
+      "cum": 39,
+      "activos": 2,
+      "vias": [
+        "ORAL"
+      ]
+    },
+    {
+      "expediente": "19980018",
+      "producto": "QUIMOX®",
+      "filas": 12,
+      "cum": 4,
+      "activos": 4,
+      "vias": [
+        "CONJUNTIVAL"
+      ]
+    },
+    {
+      "expediente": "19990842",
+      "producto": "GLUCOSAMINA 1500 MG POLVO",
+      "filas": 13,
+      "cum": 13,
+      "activos": 13,
+      "vias": [
+        "ORAL"
+      ]
+    },
+    {
+      "expediente": "19991864",
+      "producto": "GLUCOSAMINA + CONDROITINA POLVO",
+      "filas": 24,
+      "cum": 12,
+      "activos": 12,
+      "vias": [
+        "ORAL"
+      ]
+    },
+    {
+      "expediente": "19993385",
+      "producto": "METFORMINA 500 MG TABLETASRECUBIERTAS",
+      "filas": 21,
+      "cum": 7,
+      "activos": 7,
+      "vias": [
+        "ORAL"
+      ]
+    },
+    {
+      "expediente": "19995226",
+      "producto": "OMNIC OCAS® COMPRIMIDOS RECUBIERTOS DE LIBERACION PROLONGADA",
+      "filas": 8,
+      "cum": 4,
+      "activos": 4,
+      "vias": [
+        "ORAL"
+      ]
+    },
+    {
+      "expediente": "20011067",
+      "producto": "DOXORUBICINA SOLUCION PARA INYECCION VIAL POR 50 MG/25 ML",
+      "filas": 2,
+      "cum": 1,
+      "activos": 1,
+      "vias": [
+        "INTRAVENOSA"
+      ]
+    },
+    {
+      "expediente": "20018967",
+      "producto": "OXIMETAZOLINA HCI 0.025% SOLUCION NASAL",
+      "filas": 2,
+      "cum": 2,
+      "activos": 2,
+      "vias": [
+        "INTRANASAL"
+      ]
+    },
+    {
+      "expediente": "20042140",
+      "producto": "TRIANOREXIL ® TABLETAS",
+      "filas": 2,
+      "cum": 2,
+      "activos": 2,
+      "vias": [
+        "ORAL"
+      ]
+    },
+    {
+      "expediente": "20043363",
+      "producto": "METOCLOPRAMIDA INFUSION 10 MG / 100 ML DE SODIO CLORURO AL 0.9 %",
+      "filas": 4,
+      "cum": 4,
+      "activos": 2,
+      "vias": [
+        "INTRAVENOSA"
+      ]
+    },
+    {
+      "expediente": "20053491",
+      "producto": "B-PLEJ ® JARABE X 120 ML",
+      "filas": 4,
+      "cum": 1,
+      "activos": 1,
+      "vias": [
+        "ORAL"
+      ]
+    },
+    {
+      "expediente": "20053968",
+      "producto": "OXIFLED®400 MG TABLETA RECUBIERTA",
+      "filas": 20,
+      "cum": 10,
+      "activos": 8,
+      "vias": [
+        "ORAL"
+      ]
+    },
+    {
+      "expediente": "20112126",
+      "producto": "REDEXA ® DEXMEDETOMIDINA 100 MCG /ML POR 2 ML",
+      "filas": 5,
+      "cum": 5,
+      "activos": 5,
+      "vias": [
+        "INTRAVENOSA"
+      ]
+    },
+    {
+      "expediente": "20167246",
+      "producto": "ALLERZITINA ® SPRAY NASAL",
+      "filas": 1,
+      "cum": 1,
+      "activos": 1,
+      "vias": [
+        "INTRANASAL"
+      ]
+    },
+    {
+      "expediente": "20227419",
+      "producto": "METAGLICOZ XR500",
+      "filas": 34,
+      "cum": 17,
+      "activos": 17,
+      "vias": [
+        "ORAL"
+      ]
+    },
+    {
+      "expediente": "20252979",
+      "producto": "ONDANSETRÓN 8 MG/100 ML EN SODIO CLORURO AL 0.9%",
+      "filas": 1,
+      "cum": 1,
+      "activos": 1,
+      "vias": [
+        "INTRAVENOSA"
+      ]
+    },
+    {
+      "expediente": "20269583",
+      "producto": "LAPXINA® 500 MG TABLETAS RECUBIERTAS",
+      "filas": 6,
+      "cum": 3,
+      "activos": 3,
+      "vias": [
+        "ORAL"
+      ]
+    }
+  ],
+  "historicos": [
+    [
+      "19926048",
+      "cancelado",
+      0
+    ],
+    [
+      "55548",
+      "vencido",
+      0
+    ],
+    [
+      "215423",
+      "vencido",
+      0
+    ],
+    [
+      "19921727",
+      "vencido",
+      0
+    ],
+    [
+      "19935003",
+      "vencido",
+      0
+    ],
+    [
+      "19965954",
+      "vencido",
+      0
+    ]
+  ],
+  "fuentes": {
+    "CUM": {
+      "titulo": "INVIMA datos abiertos CUM 01/01/2027",
+      "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+      "alcance": "Dos consultas amplias ATC/texto, hidratación por expediente y control B05XA03 IV."
+    },
+    "VIG": {
+      "titulo": "INVIMA vigentes noviembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146422",
+      "alcance": "p2 #21, p12 #234, p39 #808, p71 #1486, p83 #1740, p145 #3027."
+    },
+    "VENC": {
+      "titulo": "INVIMA vencidos noviembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146421",
+      "alcance": "p425 #8496, p569 #11364, p732 #14634, p782 #15632, p885 #17692."
+    },
+    "CAN": {
+      "titulo": "INVIMA cancelados noviembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146416",
+      "alcance": "p21 #509; 19926048."
+    },
+    "NORM": {
+      "titulo": "INVIMA normas farmacológicas diciembre 2026, contenido septiembre",
+      "url": "https://www.invima.gov.co/biblioteca/download/145976",
+      "alcance": "p216 B05XA03 3%, 11,7% y 2mEq/mL."
+    },
+    "SUM": {
+      "titulo": "INVIMA abastecimiento noviembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146334",
+      "alcance": "No fila específica de hipertónica IV localizada."
+    },
+    "ROP": {
+      "titulo": "Ropsohn ficha técnica AR412 anexo020 V00, 2020 M-011990-R2",
+      "url": "https://www.ropsohn.com.co/wp-content/uploads/2024/10/Cloruro-de-sodio-solucion-inyectable.pdf",
+      "alcance": "116,9mg/mL, 2mEq/mL, diluido en dextrosa 5%; no inyección concentrada."
+    },
+    "ROPWEB": {
+      "titulo": "Ropsohn página de producto con título discordante",
+      "url": "https://www.ropsohn.com.co/productos/cloruro-de-sodio/",
+      "alcance": "Resultado indexado presenta título 0,9% con 116,9mg/mL y mismo registro. Página no accesible al abrir: no prueba de envase/0,9%."
+    },
+    "CO": {
+      "titulo": "GPC Colombia 2014-30 adultos TCE severo",
+      "url": "https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/DE/CA/gpc-profesionales-completa-adultos-trauma-craneoencefalico-severo.pdf",
+      "alcance": "PIC refractaria medida >25 por >5min, SS7,5% o manitol20%; no preparación local improvisada."
+    },
+    "BTF": {
+      "titulo": "BTF cuarta edición TCE grave §3,15–17",
+      "url": "https://braintrauma.org/coma/guidelines/severe-tbi",
+      "alcance": "No evidencia suficiente para preferencia de agente."
+    },
+    "NCS": {
+      "titulo": "NCS 2020 edema cerebral",
+      "url": "https://link.springer.com/article/10.1007/s12028-020-00959-7",
+      "alcance": "Preferencia condicional hipertónica en TCE; no resultados funcionales demostrados; vigilancia Na/Cl/renal."
+    },
+    "ACS": {
+      "titulo": "ACS 2024 TCE pp20–27",
+      "url": "https://www.facs.org/media/vgfgjpfk/best-practices-guidelines-traumatic-brain-injury.pdf",
+      "alcance": "Metas fisiológicas normales, evitar osmoterapia programada."
+    },
+    "ENLS6": {
+      "titulo": "ENLS 6.0 septiembre 2024 hipertensión intracraneal p6",
+      "url": "https://www.neurocriticalcare.org/Portals/0/ENLS%205.0/ENLS%206.0/Protocol%20V6_0_Intracranial%20Hypertension%20and%20Herniation.pdf",
+      "alcance": "Osmoterapia por escalones, intervalo controles Na4–6h, Na<160."
+    },
+    "ENLS5": {
+      "titulo": "ENLS 5.0 farmacoterapia p16 (comparador histórico)",
+      "url": "https://www.neurocriticalcare.org/Portals/0/ENLS%205.0/ENLS%205.0%20Protocol%20-%20Pharm.pdf",
+      "alcance": "3% 5mL/kg, 7,5% 2mL/kg, 23,4% 30mL; no extrapolar."
+    },
+    "LIMIT": {
+      "titulo": "ENLS recurso limitado hipertensión intracraneal p3",
+      "url": "https://www.neurocriticalcare.org/Portals/0/ENLS%205.0/Resource%20Limited/Resource%20Limited_Intracranial%20Hypertension%20and%20Herniation%202.08.pdf",
+      "alcance": "Sugiere osmoterapia programada por escalones, discordancia ACS; no activar."
+    },
+    "USA3": {
+      "titulo": "DailyMed BD 3% bolsa500mL, noviembre 2019",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=a8058593-48af-457a-b0f0-166935c7d10c",
+      "alcance": "30mg/mL, Na/Cl513mEq/L, 1027mOsm/L, vena grande; no mismo equipo sangre."
+    },
+    "USA23": {
+      "titulo": "DailyMed 23,4% concentrado",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=af6aebad-ef03-4d19-9a40-18e5a278b812",
+      "alcance": "Requiere dilución, no administración directa; contraste con uso especializado fuera de indicación."
+    },
+    "PER": {
+      "titulo": "Cohorte 23,4% periférica 2025 PMID40841787",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40841787/",
+      "alcance": "Reacciones de extravasación, sin necrosis observada; no generalizar a IPS de baja complejidad."
+    },
+    "COBI": {
+      "titulo": "COBI ECA2021 PMID34032829",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34032829/",
+      "alcance": "Infusión continua 20% no mejora significativa resultados funcionales a 6 meses; no prueba de bolos."
+    },
+    "EU": {
+      "titulo": "Guía europea hiponatremia 2014 §7.1,7.5",
+      "url": "https://academic.oup.com/ejendo/article/170/3/G1/6668028",
+      "alcance": "150mL 3%/20min, meta +5, límites 10/8, control."
+    },
+    "HYPO24": {
+      "titulo": "Tratamiento estándar hiponatremia 2024",
+      "url": "https://academic.oup.com/ndt/article/39/10/1583/7713921",
+      "alcance": "Meta +4–6, vigilancia frecuente, rescate por sobrecorrección."
+    },
+    "SALSA": {
+      "titulo": "SALSA ECA2021 PMID33104189",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33104189/",
+      "alcance": "178 adultos, sobrecorrección 17,2% vs24,2%, p0,26; no usar umbral de ensayo como límite clínico."
+    },
+    "HYPO26": {
+      "titulo": "Cohorte hiponatremia publicada online 14/10/2026 PMID42913073",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42913073/",
+      "alcance": "58 adultos; bolos vs3h; resultados exploratorios no alteran límites."
+    },
+    "HYPOUS": {
+      "titulo": "Expert panel US 2013 PMID24074529",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24074529/",
+      "alcance": "Contraste de recomendación estadounidense, no mezclar esquemas."
+    }
+  },
+  "referencias": {
+    "R1": {
+      "archivo": "craneo-cara-candidato-matriz-v1.json",
+      "sha": "feb95c9543050877ed8372cbf435a482b00081b7"
+    },
+    "R2": {
+      "archivo": "cuello-columna-candidato-matriz-v1.json",
+      "sha": "fc38ccfe2f3a1b5c4d684efc5ebbc9fd96f4eb86"
+    },
+    "R3": {
+      "archivo": "politrauma-candidato-matriz-v1.json",
+      "sha": "cad0cbb99095e9de3045587d2ba938a07fa108fa"
+    },
+    "R4": {
+      "archivo": "vademecum-manitol-iv-colombia.json",
+      "sha": "2f403dc270d1a988dd30e89e6be5d4c8c2282331"
+    }
+  },
+  "comparadores": {
+    "masa_molar_nacl": 58.44,
+    "mg_ml_3": 30,
+    "meq_l_3": 513,
+    "bolsa_3_ml": 500,
+    "concentrado_meq_ml": 2,
+    "ampolla_ml": 10,
+    "mg_ml_11_7": 117,
+    "mg_ml_23_4": 234,
+    "co_7_5_ml_kg": 2,
+    "co_pic_gt": 25,
+    "co_min_gt": 5,
+    "enls5_3_ml_kg": 5,
+    "enls5_23_4_ml": 30,
+    "enls5_inf_min": [
+      5,
+      20
+    ],
+    "enls5_23_4_inf_min": [
+      10,
+      20
+    ],
+    "ncs_na_limites": [
+      155,
+      160
+    ],
+    "ncs_cl_limites": [
+      110,
+      115
+    ],
+    "enls6_na_lt": 160,
+    "enls6_monitor_h": [
+      4,
+      6
+    ],
+    "eu_bolo_ml": 150,
+    "eu_bolo_min": 20,
+    "us_bolo_ml": 100,
+    "us_bolo_min": 10,
+    "eu_objetivo": 5,
+    "meta_hypo": [
+      4,
+      6
+    ],
+    "eu_lim_24h": 10,
+    "eu_lim_siguiente": 8,
+    "alto_riesgo_lim": 8,
+    "local_inserto_confirmado": false,
+    "local_preparacion_confirmada": false,
+    "ips_confirmada": false,
+    "redosis_automatica": false,
+    "concentrado_directo": false,
+    "mezcla_improvisada": false,
+    "profilaxis": false,
+    "mezclar_pauta_tce_hiponatremia": false,
+    "objetivo_na_neurocritico": false
+  },
+  "hallazgos": [
+    {
+      "id": "SH01",
+      "titulo": "Inventario",
+      "barrera": "Seis expedientes IV vigentes, 22 CUM únicos, 12 activos nominales (uno muestra), 10 inactivos. Una solución 3%: Medifarma 19943753, CUM 2 y 4 activos bolsa500mL; bolsa250 y ampolla5mL inactivas. Los cinco restantes son concentrados, no equivalentes a solución lista 3%.",
+      "fuentes": [
+        "CUM",
+        "VIG"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "SH02",
+      "titulo": "Concentrados",
+      "barrera": "Medifarma 19934265, Ryan 33517 y Ropsohn 211361: 2mEq/mL, ampolla10mL activa (20mEq Na y 20mEq Cl por ampolla). Baxter NA-TROL 15679 y Sanderson 19995788 11,7% todos CUM inactivos. No confundir 2mEq/mL con 2% o 20mEq/mL; no inyectar concentrado sin preparación autorizada.",
+      "fuentes": [
+        "CUM",
+        "VIG",
+        "ROP"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "SH03",
+      "titulo": "Cobertura",
+      "barrera": "B05XA03 IV control detecta 13 filas objetivo de 23; otros tres expedientes B05CB01 se recuperan por texto. Dos consultas 138 expedientes/8601 filas hidratadas unión, 132 excluidos/1539 CUM/1264 activos, no sumarlos al inventario de hipertónica. Solución nasal/ocular, cristaloide isotónico, dializado, mezclas y vehículo farmacológico no equivalentes.",
+      "fuentes": [
+        "CUM"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "SH04",
+      "titulo": "Otras concentraciones",
+      "barrera": "No CUM IV 7,5%, 23,4%, 20% ni 5% monocomponente identificado. Históricos 55548 al 7,5% vencido; 215423,19921727,19935003,19965954 vencidos; 19926048 cancelado; consulta directa cero filas. Norma 3%, 11,7%, 2mEq/mL no acredita disponibilidad institucional.",
+      "fuentes": [
+        "CUM",
+        "VENC",
+        "CAN",
+        "NORM",
+        "SUM"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "SH05",
+      "titulo": "Conversión de unidades",
+      "barrera": "3% =30mg/mL NaCl, aproximadamente 0,513mEq/mL de cada ion, 513mEq/L y 15g/500mL. 11,7%≈117mg/mL≈2mEq/mL y 23,4%≈234mg/mL≈4mEq/mL. El mEq de sodio no es masa de NaCl ni suma de ambos iones. No usar equivalencias como receta.",
+      "fuentes": [
+        "CUM",
+        "USA3",
+        "USA23",
+        "ROP"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "SH06",
+      "titulo": "Discrepancia comercial",
+      "barrera": "Ropsohn web indexada titula 0,9% pero declara 116,9mg/mL y registro 2020M-011990-R2; ficha AR412 anexo020 V00 confirma concentrado 2mEq/mL y dilución en dextrosa 5%, no avala preparación de 3%/7,5% en salina. Verificar ampolla/envase real, no tratar como 0,9%. No se confirmó inserto final vigente de cada producto.",
+      "fuentes": [
+        "ROP",
+        "ROPWEB",
+        "VIG"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "SH07",
+      "titulo": "Preparación",
+      "barrera": "Preferir presentación 3% lista para perfusión cuando verificada y disponible; no añadir concentrado a bolsa ya llena, ni mezclar en cama, ni usar ampolla directa. La GPC colombiana histórica describe fórmula de preparación, no replicarla sin farmacia, estabilidad, volumen final, asepsia y doble comprobación. Volumen prescrito no equivale a toda bolsa.",
+      "fuentes": [
+        "CO",
+        "USA3",
+        "ROP"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "SH08",
+      "titulo": "Rescate en TCE",
+      "barrera": "Hipertensión intracraneal medida o deterioro compatible con herniación, tras evaluar hipoxia, hipotensión y otras causas. NCS prefiere hipertónica inicialmente de forma condicional, BTF sin agente superior comprobado. No profilaxis ni sustituto de vía aérea, perfusión, imagen, control de hemorragia o remisión urgente.",
+      "fuentes": [
+        "CO",
+        "BTF",
+        "NCS",
+        "ACS",
+        "ENLS6",
+        "R1",
+        "R4"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "SH09",
+      "titulo": "Dosis de contraste TCE",
+      "barrera": "CO2014 PIC medida refractaria >25 durante >5min: 7,5% 2mL/kg, no equivalente volumen de 3%. ENLS5 farmacoterapia 3% 5mL/kg en 5–20min, 7,5% 2mL/kg en 5–20min, 23,4% 30mL en 10–20min. Son alternativas de protocolos, no dosis acumulativas ni órdenes locales; ausencia 7,5/23,4 comercial no autoriza preparar.",
+      "fuentes": [
+        "CO",
+        "ENLS5",
+        "BTF"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "SH10",
+      "titulo": "Vía y acceso",
+      "barrera": "ENLS5 farmacoterapia reserva concentraciones >3% para vía central; otro módulo ENLS5 usa ≥7,5%, evidencia periférica reciente de centros especializados no habilita uso general. ENLS6 protocolo de hipertensión no especifica aquí el acceso. 3% en vena grande con vigilancia, preferir bomba y verificar acceso/local; no asumir vía intraósea ni 23,4% periférica.",
+      "fuentes": [
+        "ENLS5",
+        "ENLS6",
+        "USA3",
+        "PER"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "SH11",
+      "titulo": "Concentrado 23,4%",
+      "barrera": "DailyMed 23,4% exige diluir antes de administración; pauta neurocrítica especializada 30mL es contraste fuera de indicación usual de ese concentrado, no equivalente a ampollas locales 2mEq/mL. No inyección IV directa, ni sustituir por volumen/masa sin protocolo e inserto.",
+      "fuentes": [
+        "USA23",
+        "ENLS5",
+        "ROP"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "SH12",
+      "titulo": "Repetición y escalones",
+      "barrera": "ENLS6 contempla añadir hipertónica a manitol en neurocríticos; ENLS recurso limitado propone pautas programadas e infusión 3%; ACS desaconseja osmoterapia programada. No activar repetición automática ni combinación, y no duplicar durante traslado. Registrar dosis, hora, respuesta, balance y consultar especialista. COBI 370 adultos sin mejora funcional significativa con infusión continua de 20%; no generalizar a bolos.",
+      "fuentes": [
+        "ENLS6",
+        "LIMIT",
+        "ACS",
+        "COBI",
+        "R4"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "SH13",
+      "titulo": "Vigilancia neurocrítica",
+      "barrera": "Na y Cl, creatinina/diuresis, gasometría y equilibrio ácido–base, presión, estado neurológico y pulmonar, acceso. NCS propone rangos máximos orientativos Na155–160 y Cl110–115mEq/L de evidencia muy baja, no objetivos a alcanzar; ENLS6 Na<160 cada4–6h. NCS frecuencia según cambio desde cada2h a dos veces/día. No repetir sin controles adecuados.",
+      "fuentes": [
+        "NCS",
+        "ENLS6",
+        "ACS"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "SH14",
+      "titulo": "Riesgo hemodinámico",
+      "barrera": "Hipertónica expande volumen; precaución hipernatremia/hipercloremia, insuficiencia renal, edema pulmonar, falla cardíaca, fármacos que retienen sodio. No resucitación rutinaria del choque hemorrágico con hipertónica ni hipotensión permisiva en TCE grave. Suspender y valorar sobrecarga, reacción, extravasación o deterioro renal.",
+      "fuentes": [
+        "USA3",
+        "USA23",
+        "ROP",
+        "ACS",
+        "R2",
+        "R3"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "SH15",
+      "titulo": "Compatibilidad",
+      "barrera": "Verificar concentración, lote, integridad y vía IV. No utilizar mismo equipo con sangre/células; no reutilizar resto, presurizar ni conectar bolsas en serie. No añadir fármacos sin datos de compatibilidad; la ficha de Ropsohn exige dilución en D5, no intercambiar con otros diluyentes automáticamente.",
+      "fuentes": [
+        "USA3",
+        "ROP",
+        "USA23"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "SH16",
+      "titulo": "Hiponatremia, ruta separada",
+      "barrera": "No usar pauta de TCE para tratar sodio bajo. Confirmar hiponatremia hipotónica y síntomas atribuibles, glucosa/osmolalidad, aguda <48h vs crónica/desconocida, volumen, causas y fármacos. Convulsión/coma atribuibles requieren manejo urgente y remisión; no normalización rápida.",
+      "fuentes": [
+        "EU",
+        "HYPO24",
+        "HYPOUS"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "SH17",
+      "titulo": "Bolo hiponatremia grave",
+      "barrera": "Guía europea 150mL de 3% IV en20min; control de sodio a20min, repetir según síntomas y respuesta hasta aumento 5mmol/L, hasta tres bolos iniciales. US contraste 100mL en10min, objetivo +4–6; elegir único protocolo, no combinar. Tras respuesta detener hipertónica y continuar tratamiento etiológico. No usar bolsa completa ni pauta TCE.",
+      "fuentes": [
+        "EU",
+        "HYPOUS",
+        "HYPO24"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "SH18",
+      "titulo": "Límites de corrección",
+      "barrera": "Objetivo inicial +4–6mmol/L; límite europeo +10 en primeras24h, +8 por cada24h siguientes hasta Na130. Si alto riesgo desmielinización (Na muy bajo, alcoholismo, malnutrición, hepatopatía avanzada, hipopotasemia), límite más conservador ≤8/24h, objetivo +4–6. Si duración desconocida tratar límites de crónica. No confundir con Na155–160 de neurocríticos.",
+      "fuentes": [
+        "EU",
+        "HYPO24",
+        "HYPOUS"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "SH19",
+      "titulo": "Control y sobrecorrección",
+      "barrera": "Revisar sodio tras cada bolo y con frecuencia estrecha, diuresis acuosa y potasio (su reposición puede elevar sodio); si subida excesiva detener corrección, consultar experto para desmopresina/agua libre IV D5 y monitorizar. No activar dosis de rescate sin validación ni extrapolar a TCE con sodio normal. No mantener infusión si no se puede controlar.",
+      "fuentes": [
+        "EU",
+        "HYPO24"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "SH20",
+      "titulo": "Evidencia hiponatremia",
+      "barrera": "SALSA 178 adultos: sobrecorrección 17,2% bolos vs24,2% continua, p0,26; criterio ensayo >12/24 o >18/48 no límite clínico. Cohorte online octubre2026 n58 comparable corrección a24h y un evento, readmisión exploratoria 13,8 vs41,4%; no prueba superioridad universal ni justifica intensificar.",
+      "fuentes": [
+        "SALSA",
+        "HYPO26"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "SH21",
+      "titulo": "Remisión y alcance",
+      "barrera": "Conocer presentación y contar Na total, vigilar función renal y cardiopulmonar, disponer acceso y controles adecuados. No retrasar traslado neuroquirúrgico por falta de 7,5/23,4. No extrapolar a pediatría/obstetricia, hipernatremia o hemorragia cerebral no traumática. Pendiente inserto vigente y revisión médica, sin motor, aprobación ni publicación.",
+      "fuentes": [
+        "CO",
+        "NCS",
+        "EU",
+        "R1",
+        "R3",
+        "SUM"
+      ],
+      "estado": "pendiente de validación"
+    }
+  ],
+  "barreras": {
+    "SH01": false,
+    "SH02": false,
+    "SH03": false,
+    "SH04": false,
+    "SH05": false,
+    "SH06": false,
+    "SH07": false,
+    "SH08": false,
+    "SH09": false,
+    "SH10": false,
+    "SH11": false,
+    "SH12": false,
+    "SH13": false,
+    "SH14": false,
+    "SH15": false,
+    "SH16": false,
+    "SH17": false,
+    "SH18": false,
+    "SH19": false,
+    "SH20": false,
+    "SH21": false
+  }
+}
