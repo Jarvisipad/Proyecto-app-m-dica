@@ -1,0 +1,683 @@
+{
+  "version": 1,
+  "fecha": "2027-01-01",
+  "padre": "0c57031ed9d091b2a2bc89d356c2ab5d29a52923",
+  "base_html": "20f0fa216eacd877463931d62d762bc5723aef22",
+  "solo_documental": true,
+  "aprobado": false,
+  "dosis_activadas": false,
+  "motor_modificado": false,
+  "rutas": [
+    [
+      "Urgencias",
+      "Trauma",
+      "Cráneo y cara"
+    ]
+  ],
+  "contrastes": [
+    [
+      "Urgencias",
+      "Trauma",
+      "Cuello y columna"
+    ],
+    [
+      "Urgencias",
+      "Trauma",
+      "Politrauma y evaluación inicial"
+    ]
+  ],
+  "conteo": {
+    "filas_busqueda": 47,
+    "filas_hidratadas": 249,
+    "expedientes_busqueda": 7,
+    "filas_iv": 9,
+    "control_atc_iv": 7,
+    "objetivo_iv": [
+      2,
+      9,
+      5,
+      0
+    ],
+    "excluidos": [
+      5,
+      22,
+      22
+    ],
+    "nuevos_acumulado": [
+      2,
+      9,
+      5,
+      1
+    ]
+  },
+  "productos": [
+    {
+      "expediente": "29514",
+      "producto": "OSMORINMANITOL AL 20%EN AGUA U.S.P.",
+      "titular": "BAXTER INTERNATIONAL INC.",
+      "registro": "INVIMA 2022M-000921-R4",
+      "atc": "B05CX03",
+      "descripcion_atc": "GLICINA",
+      "registro_noviembre": [
+        "146422",
+        8,
+        153
+      ],
+      "ingrediente": [
+        "MANITOL",
+        "20",
+        "g",
+        "100 ML"
+      ],
+      "nominal_mg_ml": 200,
+      "inserto_final_local_verificado": false,
+      "activacion": false,
+      "cum": [
+        {
+          "cum": "29514-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidadcum": "250",
+          "unidad": "ml",
+          "descripcion": "BOLSAS PLASTICAS DE PVC POR 250 ML. DE DOS SALIDAS CON BOLSA EXTERNA DE POLIETILENO DE ALTA DENSIDAD.",
+          "volumen_unitario_ml": 250,
+          "masa_unitaria_g": 50.0,
+          "via": "INTRAVENOSA",
+          "fechaactivo": "11/10/2006",
+          "fechainactivo": null
+        },
+        {
+          "cum": "29514-2",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidadcum": "500",
+          "unidad": "ml",
+          "descripcion": "BOLSAS PLASTICAS DE PVC POR 500 ML. DE DOS SALIDAS CON BOLSA EXTERNA DE POLIETILENO DE ALTA DENSIDAD.",
+          "volumen_unitario_ml": 500,
+          "masa_unitaria_g": 100.0,
+          "via": "INTRAVENOSA",
+          "fechaactivo": "09/07/2007",
+          "fechainactivo": null
+        }
+      ]
+    },
+    {
+      "expediente": "38819",
+      "producto": "MANITOL AL 20% EN AGUA DESTILADA",
+      "titular": "LABORATORIOS MEDIFARMA S.A.S",
+      "registro": "INVIMA 2022M-012100-R4",
+      "atc": "B05BC01",
+      "descripcion_atc": "MANITOL",
+      "registro_noviembre": [
+        "146422",
+        19,
+        380
+      ],
+      "ingrediente": [
+        "MANITOL",
+        "100",
+        "g",
+        "BOLSA DE 500 ML DE SOLUCIÓN"
+      ],
+      "nominal_mg_ml": 200,
+      "inserto_final_local_verificado": false,
+      "activacion": false,
+      "cum": [
+        {
+          "cum": "38819-1",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidadcum": "12000",
+          "unidad": "ml",
+          "descripcion": "BOLSAS DE POLIETILENO ATOXICO DE BAJA DENSIDAD X 500 ML EN CAJA POR 24 UNIDADES.",
+          "volumen_unitario_ml": 500,
+          "masa_unitaria_g": 100.0,
+          "via": "INTRAVENOSA",
+          "fechaactivo": "11/10/2006",
+          "fechainactivo": "09/02/2011"
+        },
+        {
+          "cum": "38819-2",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidadcum": "35",
+          "unidad": "U",
+          "descripcion": "BOLSAS DE POLIETILENO ATOXICO DE BAJA DENSIDAD X 500 ML EN CAJA POR 35 UNIDADES.",
+          "volumen_unitario_ml": 500,
+          "masa_unitaria_g": 100.0,
+          "via": "INTRAVENOSA",
+          "fechaactivo": "11/10/2006",
+          "fechainactivo": null
+        },
+        {
+          "cum": "38819-3",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidadcum": "6000",
+          "unidad": "ml",
+          "descripcion": "CAJA POR 24 BOLSAS POR 250ML. POLIETILENO ATOXICO DE BAJA DENSIDAD",
+          "volumen_unitario_ml": 250,
+          "masa_unitaria_g": 50.0,
+          "via": "INTRAVENOSA",
+          "fechaactivo": "11/10/2006",
+          "fechainactivo": "09/02/2011"
+        },
+        {
+          "cum": "38819-4",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidadcum": "12000",
+          "unidad": "ml",
+          "descripcion": "CAJA POR 48 BOLSAS POR 250ML. POLIETILENO ATOXICO DE BAJA DENSIDAD",
+          "volumen_unitario_ml": 250,
+          "masa_unitaria_g": 50.0,
+          "via": "INTRAVENOSA",
+          "fechaactivo": "11/10/2006",
+          "fechainactivo": "09/02/2011"
+        },
+        {
+          "cum": "38819-5",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidadcum": "1",
+          "unidad": "U",
+          "descripcion": "BOLSA POR 500 ML EN POLIETILENO DE BAJA DENSIDAD (PEBD) ATÓXICO CON TAPA CABEZA EURO CON FOIL.",
+          "volumen_unitario_ml": 500,
+          "masa_unitaria_g": 100.0,
+          "via": "INTRAVENOSA",
+          "fechaactivo": "02/15/2018",
+          "fechainactivo": "09/24/2020"
+        },
+        {
+          "cum": "38819-6",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidadcum": "1",
+          "unidad": "U",
+          "descripcion": "BOLSA POR 500 ML EN POLIPROPILENO COEXTRUIDO CON SOBRE BOLSA EN POLIETILENO DE ALTA DENSIDAD (PEAD).",
+          "volumen_unitario_ml": 500,
+          "masa_unitaria_g": 100.0,
+          "via": "INTRAVENOSA",
+          "fechaactivo": "09/01/2021",
+          "fechainactivo": "09/24/2020"
+        },
+        {
+          "cum": "38819-7",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidadcum": "1",
+          "unidad": "U",
+          "descripcion": "BOLSA POR 500 ML EN POLIETILENO DE BAJA DENSIDAD (PEBD) ATÓXICO CON TAPA EURO CON ANILLO DE DESGARRE EN PEBD LA CUAL POSEE UN DISCO DE CAUCHO NATURAL.",
+          "volumen_unitario_ml": 500,
+          "masa_unitaria_g": 100.0,
+          "via": "INTRAVENOSA",
+          "fechaactivo": "08/22/2022",
+          "fechainactivo": "09/24/2020"
+        }
+      ]
+    }
+  ],
+  "excluidos": [
+    {
+      "expediente": "20014887",
+      "producto": "FERROPROTINA 40 MGGRANULADO PARA SOLUCION ORAL",
+      "filas": 4,
+      "cum": 2,
+      "activos": 2,
+      "vias": [
+        "ORAL"
+      ],
+      "motivo": "Otros principios activos o excipiente; formulación oral, no manitol IV."
+    },
+    {
+      "expediente": "20256468",
+      "producto": "DAPAGLICOZ® 10 MG",
+      "filas": 12,
+      "cum": 6,
+      "activos": 6,
+      "vias": [
+        "ORAL"
+      ],
+      "motivo": "Otros principios activos o excipiente; formulación oral, no manitol IV."
+    },
+    {
+      "expediente": "20294595",
+      "producto": "CONTROLURA®20 MG TABLETAS RECUBIERTAS",
+      "filas": 48,
+      "cum": 6,
+      "activos": 6,
+      "vias": [
+        "ORAL"
+      ],
+      "motivo": "Otros principios activos o excipiente; formulación oral, no manitol IV."
+    },
+    {
+      "expediente": "20297008",
+      "producto": "REBRIXE® 5MG TABLETA RECUBIERTA",
+      "filas": 88,
+      "cum": 4,
+      "activos": 4,
+      "vias": [
+        "ORAL"
+      ],
+      "motivo": "Otros principios activos o excipiente; formulación oral, no manitol IV."
+    },
+    {
+      "expediente": "20297803",
+      "producto": "REBRIXE®20MG TABLETA RECUBIERTA",
+      "filas": 88,
+      "cum": 4,
+      "activos": 4,
+      "vias": [
+        "ORAL"
+      ],
+      "motivo": "Otros principios activos o excipiente; formulación oral, no manitol IV."
+    }
+  ],
+  "historicos": [
+    [
+      "19976133",
+      "negado",
+      0
+    ],
+    [
+      "51752",
+      "vencido",
+      0
+    ],
+    [
+      "19907874",
+      "vencido",
+      0
+    ],
+    [
+      "20047282",
+      "vencido",
+      0
+    ],
+    [
+      "20051555",
+      "vencido",
+      0
+    ]
+  ],
+  "fuentes": {
+    "CUM": {
+      "titulo": "INVIMA CUM, consulta 01/01/2027",
+      "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+      "alcance": "ATC B05BC01 y texto amplio, hidratación y control IV."
+    },
+    "VIG": {
+      "titulo": "INVIMA vigentes noviembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146422",
+      "alcance": "p8 #153 y p19 #380."
+    },
+    "NEG": {
+      "titulo": "INVIMA negados noviembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146418",
+      "alcance": "p59 #1054, expediente 19976133."
+    },
+    "VENC": {
+      "titulo": "INVIMA vencidos noviembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146421",
+      "alcance": "p360 #7195, p695 #13884, p1043 #20838, p1050 #20979."
+    },
+    "NORM": {
+      "titulo": "INVIMA normas farmacológicas diciembre 2026, contenido septiembre",
+      "url": "https://www.invima.gov.co/biblioteca/download/145976",
+      "alcance": "p118 10% y 20%; p357 otros viales bajo ATC B05BC01, no prueba de existencia comercial."
+    },
+    "SUM": {
+      "titulo": "INVIMA abastecimiento noviembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146334",
+      "alcance": "No fila nominal por manitol ubicada; no demuestra stock."
+    },
+    "ACT": {
+      "titulo": "INVIMA Acta 17/2014 §3.13.33 p52",
+      "url": "https://www.invima.gov.co/invima_website/static/attachments/medicamentos_sala_especializada_medicamentos_sintesis/Acta_20No._2017_20de_202014_20SEMPB_1.pdf#page=52",
+      "alcance": "Radicado 2014065468: solicitud 28-Nov-2014 frente concepto 28-Feb-2014. No texto íntegro."
+    },
+    "CO": {
+      "titulo": "GPC Colombia 2014-30, adultos TCE severo",
+      "url": "https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/DE/CA/gpc-profesionales-completa-adultos-trauma-craneoencefalico-severo.pdf",
+      "alcance": "PIC refractaria >25 mmHg >5 min medida, bolo y posible repetición."
+    },
+    "FTN": {
+      "titulo": "Formulario terapéutico nacional, hipertensión intracraneal",
+      "url": "https://medicamentosaunclic.gov.co/consultas/frmsearchifrmgrupo.aspx?idgrupo=529",
+      "alcance": "Reproduce recomendación GPC20% 2mL/kg y segunda dosis 10min después de finalizar primera si no efectiva."
+    },
+    "BTF": {
+      "titulo": "Brain Trauma Foundation cuarta edición §§3,15–17",
+      "url": "https://braintrauma.org/coma/guidelines/severe-tbi",
+      "alcance": "No evidencia suficiente para agente óptimo; dosis histórica de tercera edición."
+    },
+    "NCS": {
+      "titulo": "NCS 2020 edema cerebral DOI 10.1007/s12028-020-00959-7",
+      "url": "https://link.springer.com/article/10.1007/s12028-020-00959-7",
+      "alcance": "Preferencia condicional por hipertónica; vigilancia renal y brecha osmolar, sin punto de corte demostrado."
+    },
+    "ACS": {
+      "titulo": "ACS 2024 TCE, pp20–27",
+      "url": "https://www.facs.org/media/vgfgjpfk/best-practices-guidelines-traumatic-brain-injury.pdf",
+      "alcance": "Manejo por escalones, evitar infusión continua y osmoterapia programada."
+    },
+    "USA": {
+      "titulo": "Baxter Osmitrol EE.UU. revisión agosto 2025 §§2–5",
+      "url": "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0d914965-7001-45cb-ba51-d7c5964b05bc",
+      "alcance": "Preparación, contraindicaciones, dosis general, cristales y filtro. No inserto colombiano."
+    },
+    "ESP": {
+      "titulo": "AEMPS Osmofundina 20%, revisión febrero 2020 §§4,6",
+      "url": "https://cima.aemps.es/cima/dochtml/ft/43560/FT_43560.html",
+      "alcance": "Preparación específica de envase, riesgo extravasación, filtro e incompatibilidades."
+    },
+    "COBI": {
+      "titulo": "COBI ECA 2021 PMID 34032829",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34032829/",
+      "alcance": "370 adultos, infusión salina hipertónica continua vs estándar; sin mejoría funcional significativa a 6 meses."
+    },
+    "REV": {
+      "titulo": "Metaanálisis 2026 PMID 43198284",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43198284/",
+      "alcance": "7 estudios equiosmolares, pequeña ventaja fisiológica, incertidumbre analítica, no superioridad funcional probada."
+    }
+  },
+  "referencias": {
+    "R1": {
+      "archivo": "craneo-cara-candidato-matriz-v1.json",
+      "sha": "feb95c9543050877ed8372cbf435a482b00081b7"
+    },
+    "R2": {
+      "archivo": "cuello-columna-candidato-matriz-v1.json",
+      "sha": "fc38ccfe2f3a1b5c4d684efc5ebbc9fd96f4eb86"
+    },
+    "R3": {
+      "archivo": "politrauma-candidato-matriz-v1.json",
+      "sha": "cad0cbb99095e9de3045587d2ba938a07fa108fa"
+    }
+  },
+  "comparadores": {
+    "mg_ml": 200,
+    "g_ml": 0.2,
+    "bolsas_ml": [
+      250,
+      500
+    ],
+    "co_ml_kg": 2,
+    "co_g_kg": 0.4,
+    "co_pic_gt": 25,
+    "co_min_gt": 5,
+    "co_redosis_min_tras_fin": 10,
+    "btf_pic_gt": 22,
+    "btf_historico_g_kg": [
+      0.25,
+      1
+    ],
+    "usa_g_kg": 0.25,
+    "usa_min": 30,
+    "usa_redosis_h": [
+      6,
+      8
+    ],
+    "usa_calor_c": 70,
+    "esp_calor_c": 50,
+    "local_inserto_confirmado": false,
+    "local_velocidad_confirmada": false,
+    "local_filtro_confirmado": false,
+    "ips_confirmada": false,
+    "redosis_automatica": false,
+    "profilaxis": false,
+    "mezcla_hipertonica": false,
+    "umbral_osmolar_universal": false,
+    "extrapolacion_pediatrica": false
+  },
+  "hallazgos": [
+    {
+      "id": "MN01",
+      "titulo": "Presentaciones",
+      "barrera": "Dos expedientes vigentes, 9 CUM únicos, 5 activos nominales sin muestra. Osmorin 250 y 500 mL; Medifarma activos exclusivamente 500 mL. Concentración 20% = 200 mg/mL = 0,2 g/mL; bolsas 250 y 500 mL contienen 50 y 100 g respectivamente.",
+      "fuentes": [
+        "CUM",
+        "VIG"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "MN02",
+      "titulo": "Error de clasificación",
+      "barrera": "Osmorin 29514 figura con ATC B05CX03 (glicina) pero principio activo manitol, vía intravenosa y registro vigente coinciden; control B05BC01 detecta solo 38819 y siete CUM. No clasificar por ATC aislado.",
+      "fuentes": [
+        "CUM",
+        "VIG"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "MN03",
+      "titulo": "Confusión de volumen",
+      "barrera": "Cantidad CUM comercial puede ser caja 12.000 mL o 35 unidades, no volumen unitario. Los códigos Medifarma 1–4 están inactivos; 5–7 tienen fecha de inactivación anterior a última activación en algunos casos. Contar estado nominal, no stock.",
+      "fuentes": [
+        "CUM"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "MN04",
+      "titulo": "Exclusiones",
+      "barrera": "Cinco expedientes orales con hierro, dapagliflozina, lurasidona o vortioxetina contienen manitol como parte de sal/excipiente. No son soluciones osmóticas. No se identificaron CUM de irrigación ni 10%, 15% o 25% IV en este cotejo.",
+      "fuentes": [
+        "CUM",
+        "NORM"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "MN05",
+      "titulo": "Históricos",
+      "barrera": "19976133 negado; 51752, 19907874, 20047282 y 20051555 vencidos. La consulta directa CUM no devolvió filas. Las concentraciones y formas de norma no prueban registro o comercialización vigente.",
+      "fuentes": [
+        "NEG",
+        "VENC",
+        "NORM"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "MN06",
+      "titulo": "Inserto colombiano",
+      "barrera": "Acta 17/2014, radicado 2014065468: versión solicitada 28-Nov-2014 y concepto recomienda 28-Feb-2014. No resuelve la versión final vigente 2022M-000921-R4 ni instrucciones de Medifarma 2022M-012100-R4. Confirmar con farmacia producto exacto.",
+      "fuentes": [
+        "ACT",
+        "VIG"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "MN07",
+      "titulo": "Indicación",
+      "barrera": "Trauma craneoencefálico grave con hipertensión intracraneal medida o deterioro agudo compatible con herniación tras evaluar otras causas. No administrar por traumatismo leve, Glasgow bajo aislado, cefalea aislada ni como profilaxis. No retrasar manejo de vía aérea, perfusión, control hemorrágico, imagen o remisión neuroquirúrgica.",
+      "fuentes": [
+        "CO",
+        "BTF",
+        "NCS",
+        "ACS",
+        "R1",
+        "R3"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "MN08",
+      "titulo": "Elección",
+      "barrera": "NCS favorece solución salina hipertónica sobre manitol inicialmente, recomendación condicional y evidencia baja. Manitol alternativa cuando hipertónica no es adecuada, por ejemplo hipernatremia marcada, siempre que permita función renal y situación hemodinámica. No atribuir a ninguno beneficio funcional demostrado.",
+      "fuentes": [
+        "NCS",
+        "BTF",
+        "REV"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "MN09",
+      "titulo": "Umbrales",
+      "barrera": "BTF cuarta edición propone tratar PIC medida >22 mmHg; GPC Colombia propone osmoterapia frente a PIC refractaria >25 mmHg durante más de 5 min con medición. No estimar PIC por clínica ni exigir medición para consultar/remitir ante sospecha de herniación.",
+      "fuentes": [
+        "BTF",
+        "CO",
+        "R1"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "MN10",
+      "titulo": "Dosis por indicación",
+      "barrera": "GPC Colombia: 2 mL/kg de manitol 20% = 0,4 g/kg. BTF reproduce dosis de tercera edición 0,25–1 g/kg (1,25–5 mL/kg al 20%) sin respaldo suficiente de estándar actual; no presentar como nueva recomendación fuerte. Osmitrol EE.UU. 0,25 g/kg en 30 min cada 6–8 h como orientación general no equivale a protocolo TCE.",
+      "fuentes": [
+        "CO",
+        "FTN",
+        "BTF",
+        "USA"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "MN11",
+      "titulo": "Repetición",
+      "barrera": "CO permite segunda dosis 10 min después de finalizar la primera si PIC refractaria no responde. ACS desaconseja osmoterapia programada y manitol continuo. No repetir automáticamente, no sumar hipertónica+manitol por defecto ni duplicar dosis durante traslado; reevaluar perfusión, balance, función renal, electrolitos, respuesta y dosis acumulada.",
+      "fuentes": [
+        "CO",
+        "FTN",
+        "ACS",
+        "NCS"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "MN12",
+      "titulo": "Velocidad y vía",
+      "barrera": "Solución IV lista en concentración nominal, volumen según peso; no inyección IV directa rápida ni dilución o mezcla improvisada. Osmitrol prefiere vena central grande y usa 30 min para su pauta general. No aplicar la velocidad o vía periférica extranjera automáticamente a producto colombiano; verificar acceso permeable, sitio y protocolo.",
+      "fuentes": [
+        "USA",
+        "ESP",
+        "R1"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "MN13",
+      "titulo": "Cristales",
+      "barrera": "Inspeccionar claridad, integridad, precipitados y fugas; usar filtro final adecuado al producto. Osmitrol EE.UU. permite calentamiento hasta70 °C con agitación, prohíbe agua/microondas y exige enfriar/reinspeccionar; Osmofundina España usa baño maría 50 °C. No trasladar estos métodos al envase local sin inserto; si persisten cristales, no administrar.",
+      "fuentes": [
+        "USA",
+        "ESP"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "MN14",
+      "titulo": "Compatibilidad",
+      "barrera": "No mezclar con fármacos o sangre en el mismo equipo; soluciones electrolíticas pueden precipitar manitol. No usar sangre en misma vía/equipo por pseudoaglutinación; no presurizar bolsas, conectar en serie ni reutilizar sobrante. Verificar requisitos de filtro y compatibilidad local.",
+      "fuentes": [
+        "USA",
+        "ESP"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "MN15",
+      "titulo": "Contraindicaciones",
+      "barrera": "Osmitrol EE.UU.: hipersensibilidad, anuria, hipovolemia grave, congestión/edema pulmonar grave, sangrado intracraneal activo salvo craneotomía. La última restricción entra en tensión con TCE hemorrágico y no debe ignorarse ni extrapolarse a todas las marcas; revisar inserto y alternativa hipertónica con especialista.",
+      "fuentes": [
+        "USA",
+        "CO",
+        "BTF",
+        "NCS"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "MN16",
+      "titulo": "Hemodinámica",
+      "barrera": "La expansión intravascular inicial puede deteriorar insuficiencia cardiaca y la diuresis posterior agravar hipovolemia/hipotensión. No usar para resucitar choque hemorrágico. Evitar hipotensión permisiva si TCE grave; mantener perfusión y reponer pérdidas según evaluación.",
+      "fuentes": [
+        "BTF",
+        "USA",
+        "R2",
+        "R3"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "MN17",
+      "titulo": "Monitorización",
+      "barrera": "Antes y durante: presión arterial, diuresis y balance, sodio/potasio, función renal, osmolaridad medida, brecha osmolar, estado neurológico, cardiopulmonar y sitio IV. NCS prefiere brecha osmolar frente a umbral aislado; no hay punto de corte universal válido de 20 mOsm/kg ni evidencia suficiente para 320 como límite único. No inventar permiso de redosis si controles ausentes.",
+      "fuentes": [
+        "NCS",
+        "USA",
+        "ACS"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "MN18",
+      "titulo": "Toxicidad",
+      "barrera": "Suspender y reevaluar ante empeoramiento renal, pulmonar o cardiaco, alteración electrolítica significativa, toxicidad neurológica, extravasación o reacción alérgica. Tener presente rebote de PIC; no cascada de bolos o diuréticos. No usar manitol rutinario como prevención/tratamiento de lesión renal.",
+      "fuentes": [
+        "USA",
+        "NCS",
+        "ACS"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "MN19",
+      "titulo": "Evidencia reciente",
+      "barrera": "COBI 370 adultos, infusión continua de hipertónica 20% frente a estándar: OR funcional ajustada 1,02 sin diferencia significativa a seis meses; no prueba equivalencia de bolos. Metaanálisis 2026 de 7 estudios equiosmolares: reducción PIC 0,80 mmHg y PPC +4,48 mmHg en análisis no ajustado, sensibles a método; no mejoría funcional demostrada.",
+      "fuentes": [
+        "COBI",
+        "REV",
+        "NCS"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "MN20",
+      "titulo": "Alcance",
+      "barrera": "Pauta adulta de rescate candidata solamente. No extrapolar a pediatría, obstetricia, glaucoma, hemorragia cerebral no traumática o indicación renal. Confirmar inserto, bomba/acceso/filtro, monitorización y disponibilidad IPS; remisión y respaldo especializado. No aprobación ni cambios terapéuticos activos.",
+      "fuentes": [
+        "CO",
+        "BTF",
+        "USA",
+        "ESP",
+        "R1",
+        "R2",
+        "R3",
+        "SUM"
+      ],
+      "estado": "pendiente de validación"
+    }
+  ],
+  "barreras": {
+    "MN01": false,
+    "MN02": false,
+    "MN03": false,
+    "MN04": false,
+    "MN05": false,
+    "MN06": false,
+    "MN07": false,
+    "MN08": false,
+    "MN09": false,
+    "MN10": false,
+    "MN11": false,
+    "MN12": false,
+    "MN13": false,
+    "MN14": false,
+    "MN15": false,
+    "MN16": false,
+    "MN17": false,
+    "MN18": false,
+    "MN19": false,
+    "MN20": false
+  }
+}
