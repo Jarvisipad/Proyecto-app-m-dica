@@ -1,0 +1,28 @@
+const a=require('node:assert/strict'),fs=require('fs'),path=require('path');
+const dir=path.join(__dirname,'../docs/revision-clinica'),d=fs.readFileSync(path.join(dir,'inmunoglobulina-antid-colombia-20270101.md'),'utf8'),m=JSON.parse(fs.readFileSync(path.join(dir,'vademecum-inmunoglobulina-antid-colombia.json'),'utf8'));
+const s=fs.readFileSync(path.join(__dirname,'inventory-final.cjs'),'utf8'),p=s.slice(0,s.indexOf("const rows=run('integralRows'),status=")),rows=new Function('require','__dirname',p+"\nreturn run('integralRows');")(require,__dirname);
+const ids=Array.from({length:22},(_,i)=>'AD'+String(i+1).padStart(2,'0')),guards=Object.keys(m.comparadores).filter(k=>typeof m.comparadores[k]==='boolean');
+function contract(x,doc){
+ a.equal(x.version,1);a.equal(x.solo_documental,true);for(const k of ['aprobado','dosis_activadas','motor_modificado'])a.equal(x[k],false);
+ a.equal(x.padre,'2ac8e19741e9d532a7b0b59b61d9bf10de76ebc5');a.equal(x.base_html,'20f0fa216eacd877463931d62d762bc5723aef22');a.equal(rows.length,94);
+ a.deepEqual(x.rutas,[['Consulta externa','Salud materna e infantil','Control prenatal'],['Consulta externa','Salud materna e infantil','Control del puerperio'],['Urgencias','Ginecoobstetricia','Sangrado durante el embarazo']]);
+ for(const [area,group,name] of x.rutas)a.equal(rows.filter(z=>z.area===area&&z.group===group&&z.name===name&&z.draft==='').length,1);
+ a.deepEqual(x.conteo,{raw:12,hydrate:12,control:12,historicos:0,alterno:0,objetivo:[2,4,3,0],nuevos_acumulado:[2,4,3,1]});
+ a.equal(x.productos.length,2);
+ const [i,r]=x.productos;a.deepEqual(x.productos,m.productos);a.equal(i.expediente,'19947719');a.equal(r.expediente,'19975089');
+ a.equal(i.registro,'INVIMA 2015MB-0004557-R2');a.equal(r.registro,'INVIMA 2019M-0007431-R1');a.equal(i.volumen_envase_ml,10);a.equal(i.solvente_ml,2);a.equal(r.volumen_envase_ml,2);a.equal(r.solvente_ml,null);
+ a.deepEqual(i.registro_noviembre,[87,1817]);a.deepEqual(r.registro_noviembre,[118,2472]);
+ const cums=x.productos.flatMap(z=>z.cum);a.deepEqual(cums.map(c=>c.cum),['19947719-1','19947719-2','19975089-1','19975089-2']);a.deepEqual(cums.map(c=>c.estado),['Activo','Activo','Activo','Inactivo']);a.equal(cums.reduce((n,c)=>n+c.filas,0),12);a.equal(cums.filter(c=>c.muestra==='No'&&c.estado==='Activo').length,3);
+ for(const z of x.productos){a.equal(z.mcg_unidad,300);a.equal(z.ui_unidad,1500);a.equal(z.activacion,false);a.equal(z.inserto_final_verificado,false);for(const c of z.cum){a.ok(doc.includes(c.cum));a.deepEqual(c.vias,z.expediente==='19947719'?['INTRAMUSCULAR']:['INTRAMUSCULAR','INTRAVENOSA']);}}
+ a.deepEqual(x.comparadores,m.comparadores);for(const k of guards)a.equal(x.comparadores[k],false);
+ a.equal(Object.keys(x.fuentes).length,27);for(const [k,v] of Object.entries(x.fuentes)){a.deepEqual(v,m.fuentes[k]);a.ok(doc.includes(v.url));}
+ a.equal(Object.keys(x.referencias).length,3);for(const [k,v] of Object.entries(x.referencias)){a.deepEqual(v,m.referencias[k]);a.ok(doc.includes(v.sha));}
+ a.deepEqual(x.hallazgos.map(z=>z.id),ids);for(const h of x.hallazgos){a.equal(h.estado,'pendiente de validación');a.equal(h.barrera,m.hallazgos.find(z=>z.id===h.id).barrera);a.ok(doc.split('\n').find(l=>l.startsWith('| '+h.id+' |'))?.includes(h.barrera));for(const k of h.fuentes)a.ok(x.fuentes[k]||x.referencias[k]);a.equal(x.barreras[h.id],false);}a.equal(Object.keys(x.barreras).length,22);
+}
+contract(m,d);
+const muts=[x=>x.aprobado=true,x=>x.dosis_activadas=true,x=>x.motor_modificado=true,x=>x.rutas.pop(),x=>x.rutas[0][2]='Control del puerperio',x=>x.conteo.objetivo=[2,12,12,0],x=>x.conteo.nuevos_acumulado=[2,12,12,1],x=>x.productos[0].volumen_envase_ml=2,x=>x.productos[0].solvente_ml=10,x=>x.productos[0].cum[0].vias.push('INTRAVENOSA'),x=>x.productos[1].cum[1].estado='Activo',x=>x.productos[0].inserto_final_verificado=true,x=>x.productos[1].activacion=true,x=>x.comparadores.dosis_ui=300,x=>x.comparadores.min_nice_mcg=250,x=>x.comparadores.nice_dias=[83,84,91],x=>x.comparadores.co_ive_semana=13,x=>x.comparadores.cobertura_eritrocitos_ml=4,x=>x.comparadores.cobertura_sangre_ml_aprox=15,x=>x.comparadores.tiempo_h=48,x=>x.comparadores.complemento_mcg_por_ml_eritros=10,x=>x.referencias.R1.sha='0'.repeat(40)];
+for(const k of guards)muts.push(x=>x.comparadores[k]=true);for(const id of ids)muts.push(x=>x.barreras[id]=true);
+for(const f of muts){const x=structuredClone(m);f(x);a.throws(()=>contract(x,d),a.AssertionError);}
+for(const h of m.hallazgos){const l=d.split('\n').find(s=>s.startsWith('| '+h.id+' |'));a.throws(()=>contract(m,d.replace(l,l.replace(h.barrera,'[omitida]'))),a.AssertionError);}
+const c=m.comparadores;const checks=[c.dosis_mcg*c.ui_por_mcg===c.dosis_ui,c.min_nice_mcg*c.ui_por_mcg===c.min_nice_ui,c.ref_500_mcg*c.ui_por_mcg===c.ref_500_ui,c.dosis_mcg/c.rhophylac_ml===c.rhophylac_mcg_ml,c.dosis_ui/c.rhophylac_ml===c.rhophylac_ui_ml,c.immunorho_envase_ml!==c.immunorho_solvente_ml,c.nice_dias[0]===11*7+6,c.nice_dias[1]===12*7,c.nice_dias[2]===12*7+6,c.co_ive_semana*7===c.nice_dias[1],c.cobertura_eritrocitos_ml*2===c.cobertura_sangre_ml_aprox,c.acta_sangre_ml_umbral!==c.cobertura_sangre_ml_aprox,c.complemento_mcg_por_ml_eritros*15===300,c.acta_mcg_por_ml_sangre*30===300,20*(20-15)===100,20*20===400,20*(20-15)!==20*20,c.prenatal_semanas[0]===28,c.prenatal_semanas[1]===30,c.tiempo_h===72,c.quant_bsh_semana===20,c.acta_observar_min===20,c.imc_considerar_iv===30,c.repeticion_acta_semanas[0]===6,c.repeticion_acta_semanas[1]===12];checks.forEach(z=>a.equal(z,true));
+console.log('PASS anti-D: 2 expedientes, 4 CUM únicos, 3 activos nominales, 22 hallazgos, '+(muts.length+ids.length)+' mutaciones rechazadas, '+checks.length+' contrastes sintéticos; sin aprobación clínica.');

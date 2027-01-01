@@ -1,0 +1,71 @@
+# Inmunoglobulina humana anti-D: conciliación obstétrica colombiana
+01/01/2027. Borrador privado, no integrado al motor asistencial.
+
+## Presentaciones identificadas
+| Producto | Registro | CUM | Estado | Vía |
+|---|---|---|---|---|
+| IMMUNORHO ®300 MCG POLVO ESTÉRIL PARA RECONSTITUIR A SOLUCIÓN INYECTABLE | INVIMA 2015MB-0004557-R2 | 19947719-1 | Activo | INTRAMUSCULAR |
+| IMMUNORHO ®300 MCG POLVO ESTÉRIL PARA RECONSTITUIR A SOLUCIÓN INYECTABLE | INVIMA 2015MB-0004557-R2 | 19947719-2 | Activo | INTRAMUSCULAR |
+| RHOPHYLAC(R) 300 | INVIMA 2019M-0007431-R1 | 19975089-1 | Activo | INTRAMUSCULAR, INTRAVENOSA |
+| RHOPHYLAC(R) 300 | INVIMA 2019M-0007431-R1 | 19975089-2 | Inactivo | INTRAMUSCULAR, INTRAVENOSA |
+
+## Hallazgos
+| ID | Tema | Análisis | Fuentes |
+|---|---|---|---|
+| AD01 | Inventario real | Dos expedientes vigentes; cuatro CUM únicos, tres activos nominales no muestra. Las 12 filas incluyen duplicación por vía y por rol; no son 12 presentaciones. No se localizaron CUM de siete expedientes históricos. | CUM VIG |
+| AD02 | Immunorho | 19947719-1 y -2 activos, ambos 300 µg por vial de polvo, envase de capacidad 10 mL y solvente agua para inyección 2 mL; solo IM. La capacidad de 10 mL no significa volumen de reconstitución de 10 mL. No se verificó inserto final 2015MB-0004557-R2. | CUM VIG ACT09 NORM |
+| AD03 | Rhophylac | 19975089-1 activo, -2 inactivo, jeringa prellenada 300 µg/1500 UI, 2 mL según acta y liberación de lote. Para profilaxis: IV lenta o IM según concepto; no requiere reconstitución, no improvisar dilución. Confirmar versión final vigente. | CUM VIG ACT26 QC UK |
+| AD04 | Otros productos | RhoGAM 19938618 temporalmente no comercializado vigente (2015MB-0003372 R-1); D-GAM 500 UI cancelado, otros vencidos/negados. No CUM activo confirmado de 50 µg, 100 µg o 250 UI. No asumir equivalencia o disponibilidad por normas. | NON CAN DEN EXP NORM CUM |
+| AD05 | ATC discordante | Normas p332 imprimen J06BB02 junto a anti-D 1500 UI/2 mL; CUM Rhophylac J06BB01, consulta alterna con identidad anti-D cero filas. Identificar por registro, principio activo y vía, no por ese código aislado. | NORM CUM |
+| AD06 | Abastecimiento | Acta 08/2026 estima IMMUNORHO agotamiento para septiembre/octubre y Rhophylac cobertura, con datos a 17/07 y SISMED abril; no incluye ambos en MVND. Listado noviembre trae monitorización histórica y no desabastecido 28/07. No afirmar existencia en enero o en IPS; inventarios eran proyecciones. | ACT08 SUM MVND |
+| AD07 | Unidades | 1 µg = 5 UI. 300 µg = 1500 UI; 100 µg = 500 UI; 50 µg = 250 UI. No confundir con mg ni convertir la dosis mínima de guías extranjeras en un fraccionamiento de una jeringa de uso único colombiana. | ACT26 NICE USA |
+| AD08 | Selección | Profilaxis para no sensibilizada RhD negativa con exposición posible a eritrocitos RhD positivos. Grupo/Rh y pesquisa de anticuerpos, tomar muestra antes de anti-D si factible sin retrasar manejo urgente. Anti-D inmune ya establecido requiere ruta de aloimunización, no profilaxis como tratamiento. Interpretar anti-D pasivo y variantes D con laboratorio. | BSH ACT26 CO3280 |
+| AD09 | Indicación histórica discordante | Acta Immunorho 2014 menciona mujeres D positivas; no interpretar como indicación indiscriminada en RhD positivas ni como tratamiento de aloimunización. Requiere aclarar variantes D y ficha vigente con hemoterapia; CUM confirma vía IM, no IV. | ACT09 BSH CUM |
+| AD10 | Profilaxis prenatal programada | Acta Rhophylac 2024: 300 µg/1500 UI IV lenta o IM entre 28 y 30 semanas; si se identifica después de 30, administrar cuanto antes. No convertir el esquema específico en indicación universal para otras formulaciones. | ACT26 USA BSH R1 |
+| AD11 | Puerperio | Resolución 3280: mujer Rh negativo sin anticuerpos anti-D, nacido Rh positivo, dentro de 72 h. Acta Rhophylac 300 µg/1500 UI también D débil/parcial; antecedente de profilaxis prenatal no elimina posparto. Si pasó el plazo, no descartar: concepto indica aplicación lo antes posible. Resultado neonatal desconocido requiere evaluación oportuna. No administrar al recién nacido. | CO3280 ACT26 USA R2 |
+| AD12 | IVE Colombia | Resolución 1575/2026 §4.2: ≥12 semanas, 300 µg si Rh negativa y pareja Rh positivo/desconocido. No exigir profilaxis rutinaria <12 semanas; no impedir atención urgente por falta de anti-D. Regla IVE no resuelve automáticamente amenaza, ectópico o pérdida espontánea. | CO1575 WHO R3 |
+| AD13 | Pérdida y ectópico tempranos | NICE 2026 no ofrece hasta 11+6; de 12+0 a 12+6 propone mínimo 250 UI (50 µg) para manejo médico/quirúrgico y considera si amenaza con sangrado abundante/recurrente. SMFM 2024 ofrece prueba y profilaxis <12 si factible sin obstáculo. No unificar recomendaciones ni usar el texto antiguo de solo cirugía. | NICE SMFM ACOG R3 |
+| AD14 | Eventos sensibilizantes posteriores | Sangrado posterior a 13 semanas, trauma, procedimientos invasivos, versión cefálica y complicaciones evaluados por obstetricia. Acta Rhophylac 300 µg dentro de 72 h o tan pronto posible si expiró; repetir 6–12 semanas si se requiere, no cronograma universal. La dosis y edad precisas dependen del evento y del producto. | ACT26 N201 SHOT R3 |
+| AD15 | Hemorragia fetomaterna | No confundir umbral para cuantificar (>4 mL sangre fetal en concepto 2024) con cobertura de dosis habitual (≤15 mL eritrocitos fetales, equivalente aproximado 30 mL sangre). En evento ≥20 semanas, guía británica pide cuantificación y dosis adicionales según laboratorio; ausencia de prueba no justifica asumir que una jeringa basta. Remisión/consulta hemoterapia. | ACT26 FMH SHOT USA |
+| AD16 | Discrepancia de cálculo adicional | Acta26 tabla gran hemorragia >4 mL y 10 µg por 0,5 mL hematíes o 1 mL sangre fetal; nota >15 mL hematíes. DailyMed calcula 20 µg por mL eritrocitos en exceso de 15 mL, o dosis adicional si no puede cuantificarse. Fórmulas de volumen total y exceso no son equivalentes. No habilitar calculadora de complemento ni redondeo sin conciliar ficha/laboratorio. | ACT26 USA FMH |
+| AD17 | Método y seguridad | Rhophylac IV lenta/IM: concepto contempla IV si IM contraindicada por trastorno hemorrágico, considerar IV si IMC ≥30 y dividir IM de volumen >5 mL. No trasplantar a Immunorho cuya única vía es IM; no improvisar velocidad IV con la pauta estadounidense de trombocitopenia. | ACT26 ACT09 UK USA |
+| AD18 | Reconstitución y vigilancia | Immunorho se suministra con 2 mL agua para inyección; confirmar técnica, volumen final, plazo tras reconstitución, temperatura y conservación en inserto. Rhophylac prellenada, inspección y técnica aséptica. Vigilar al menos 20 min según conceptos; suspender ante reacción, capacidad de tratar anafilaxia. Contraindicación por hipersensibilidad grave; valorar deficiencia IgA con anticuerpos. | ACT09 ACT26 USA UK |
+| AD19 | Transfusión incompatible | Indicación y cálculos separados bajo hemoterapia, con vigilancia hemolítica. No usar esquema obstétrico de 300 µg como tratamiento de exposición transfusional ni extrapolar conversión de componentes. Uso estadounidense IV para trombocitopenia inmune no figura en indicaciones locales revisadas y tiene riesgo de hemólisis grave. | ACT26 USA |
+| AD20 | Calidad de evidencia | Cohorte Horvath 506 abortos inducidos midió exposición a hematíes, no incidencia de sensibilización a largo plazo ni ectópico. OMS reconoce certeza muy baja para aborto temprano; divergencia SMFM/NICE delimita alcance. No trasladar la ausencia de profilaxis precoz a eventos posteriores. | HOR WHO SMFM NICE |
+| AD21 | Registro de atención | Registrar grupo materno/fetal si disponible, anticuerpos previos, edad gestacional, evento/parto y hora, producto, lote, dosis, vía, vigilancia, resultado de cuantificación y remisión. No demorar estabilización, ecografía o traslado por profilaxis; obstetricia y hemoterapia si no hay producto verificable. | BSH FMH CO3280 ACT26 |
+| AD22 | Cierre | Ficha final de ambas marcas, stock IPS, cuantificación y ajuste adicional, técnica específica y resolución de discordancias requieren revisión médica. Sin modificar motor, dosis activas, rama principal ni aprobación. | CUM ACT09 ACT26 FMH R1 R2 R3 |
+
+## Fuentes y trazabilidad
+- **CUM**. Consulta CUM INVIMA 01/01/2027. J06BB01, términos y marcas, hidratación por expediente y control independiente. 12 filas; se agrupan por CUM, no por vía ni funcionario del registro. Consulta específica J06BB02 con texto anti-D y siete expedientes históricos: cero filas. https://www.datos.gov.co/resource/i7cb-raxc.json
+- **VIG**. INVIMA vigentes noviembre 2026. p87 #1817 y p118 #2472. https://www.invima.gov.co/biblioteca/download/146422
+- **NON**. INVIMA temporal no comercializado noviembre 2026. p10 #201 RhoGAM 19938618. https://www.invima.gov.co/biblioteca/download/146420
+- **CAN**. INVIMA cancelados noviembre 2026. p39 #967 D-GAM 500 UI. https://www.invima.gov.co/biblioteca/download/146416
+- **DEN**. INVIMA negados noviembre 2026. p53 #950 y producto anterior. https://www.invima.gov.co/biblioteca/download/146418
+- **EXP**. INVIMA vencidos noviembre 2026. p346, 528, 884, 896: productos históricos. https://www.invima.gov.co/biblioteca/download/146421
+- **NORM**. Normas farmacológicas INVIMA diciembre 2026. pp331–332: presentaciones múltiples; código J06BB02 impreso junto a 1500 UI/2 mL discrepa del CUM J06BB01. https://www.invima.gov.co/biblioteca/download/145976
+- **MVND**. INVIMA medicamentos vitales no disponibles. p28 #144–151 excluidos por acta 07/2019. https://www.invima.gov.co/biblioteca/download/146189
+- **SUM**. INVIMA abastecimiento noviembre 2026. p32 #227 monitoreo histórico 28/11/2025; p81 #181 no desabastecido a 28/07/2026. https://www.invima.gov.co/biblioteca/download/146334
+- **ACT26**. Acta 26/2024 SEMNNIMB, 3.5.1, radicado 20221080035, pp67–71. Concepto favorable modificación de dosis e inserto Rhophylac rhophylac_latam_300_2ml_insert_mrb, pendiente de cotejo con documento final. https://www.invima.gov.co/biblioteca/download/124456
+- **ACT09**. Acta 09/2014 SEMPB, 3.1.3.6 radicado 2014033035 pp69–71. Immunorho 300 µg, solamente IM; indicación histórica textual D positiva discordante con profilaxis estándar. https://www.invima.gov.co/biblioteca/download/124416
+- **ACT08**. Acta 08/2026 SEMPB segunda parte pp52–54. Proyección julio–octubre 2026 y SISMED abril; no recomendó inclusión MVND. https://www.invima.gov.co/biblioteca/download/145673
+- **QC**. INVIMA liberación lote Rhophylac 2025. Jeringa 2 mL, lote P100830113, PR-202503460-D1 conforme, fecha 27/10/2025. No evidencia de inventario actual. https://www.invima.gov.co/biblioteca/preview/143783#page=1
+- **CO3280**. Resolución 3280/2018, ruta materno-perinatal §4.8. Puerperio Rh negativo no sensibilizada con recién nacido Rh positivo, primeras 72 h. https://normograma.supersalud.gov.co/compilacion/docs/resolucion_minsaludps_3280_2018.htm
+- **CO1575**. Resolución 1575/2026 numeral 4.2 IVE. Acto final; IVE desde 12 semanas, Rh negativo y pareja positiva o desconocida. No extiende a pérdida espontánea. https://normograma.supersalud.gov.co/compilacion/docs/resolucion_minsaludps_1575_2026.htm
+- **NICE**. NICE NG126 revisión junio 2026, §1.18. No profilaxis rutinaria hasta 11+6; desde 12+0 a 12+6 mínimo 250 UI en ectópico/pérdida médica o quirúrgica y considerar amenaza abundante/recurrente. https://www.nice.org.uk/guidance/ng126/resources/ectopic-pregnancy-and-miscarriage-diagnosis-and-initial-management-pdf-66141662244037
+- **N201**. NICE NG201 §§1.4.16–1.4.20. Sangrado inexplicado después de 13 semanas, evaluación secundaria y profilaxis en Rh negativo con riesgo. https://www.nice.org.uk/guidance/ng201/resources/antenatal-care-pdf-66143709695941
+- **WHO**. OMS guía aborto 2a ed 2025, recomendación 8. No profilaxis <12 semanas en aborto inducido; certeza muy baja. https://iris.who.int/bitstream/handle/10665/382157/9789240104204-eng.pdf?sequence=1#page=83
+- **SMFM**. SMFM 2024 PMID38417536. Ofrecer prueba Rh y anti-D si es factible sin obstaculizar atención en aborto espontáneo/inducido <12 semanas. https://pubmed.ncbi.nlm.nih.gov/38417536/
+- **ACOG**. ACOG 2024 actualización PMID39255498. Ámbito aborto/pérdida <12; resumen no basta para todas las excepciones. https://pubmed.ncbi.nlm.nih.gov/39255498/
+- **HOR**. Horvath et al 2023 PMID37750879. 506 abortos inducidos, exposición a eritrocitos por citometría, desenlace sustituto, no estudio de ectópico. https://pubmed.ncbi.nlm.nih.gov/37750879/
+- **BSH**. BSH anticuerpos eritrocitarios embarazo 2025. Grupo y anticuerpos al ingreso prenatal y 28 semanas; riesgo de anti-D, anti-K y anti-c. https://b-s-h.org.uk/guidelines/guidelines/guideline-for-the-investigation-and-management-of-red-cell-antibodies-in-pregnancy
+- **FMH**. BSH estimación hemorragia fetomaterna 2026. Elución ácida/citometría y cuantificación segura. https://b-s-h.org.uk/guidelines/guidelines/bsh-guideline-for-the-estimation-of-fetomaternal-haemorrhage
+- **SHOT**. BSH/SHOT aide-mémoire anti-D 2023. Eventos ≥20 semanas, cuantificación y consulta laboratorio; 500 UI no esquema colombiano automático. https://cms.b-s-h.org.uk/media/0prjqslj/shot-update-anti-d-aide-memoire-updated-august-2023final_.pdf#page=1
+- **USA**. DailyMed Rhophylac, ficha estadounidense. 300 µg/2 mL; >15 mL eritrocitos, IV o IM en profilaxis, ITP indicación distinta no comprobada local. https://www.dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=c1b5d801-336f-4541-a7d9-a8d4a110a4cc&type=display
+- **UK**. Rhophylac SmPC Reino Unido, CSL 2019. 150 µg/mL = 750 UI/mL, jeringa lista; método y vigilancia. https://www.medicines.org.uk/emc/medicine/12087/spc
+- **RHOG**. DailyMed RhoGAM, ficha estadounidense. Solo IM, no trasladar tiempos de repetición o excepción posparto a otros productos. https://www.dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=d87e4d0b-2442-4135-b3f9-5c4f74845b87&type=display
+- **R1**. control-prenatal-candidato-matriz-v1.json, SHA 79968fc81cfdb694a77fedfb2ad2ee3f4e4cae69.
+- **R2**. control-puerperio-candidato-matriz-v1.json, SHA b57dd1d515ae25918e3d8eb36911899c76135ff9.
+- **R3**. sangrado-embarazo-candidato-matriz-v1.json, SHA 4a6a4aba4cf30811c2b4ded63bddac77fa3eb070.
+
+## Estado
+Pendiente revisión profesional y disponibilidad institucional. No se activaron pautas ni se publicó nada.

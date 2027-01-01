@@ -1,0 +1,632 @@
+{
+  "version": 1,
+  "fecha": "2027-01-01",
+  "padre": "2ac8e19741e9d532a7b0b59b61d9bf10de76ebc5",
+  "base_html": "20f0fa216eacd877463931d62d762bc5723aef22",
+  "solo_documental": true,
+  "aprobado": false,
+  "dosis_activadas": false,
+  "motor_modificado": false,
+  "rutas": [
+    [
+      "Consulta externa",
+      "Salud materna e infantil",
+      "Control prenatal"
+    ],
+    [
+      "Consulta externa",
+      "Salud materna e infantil",
+      "Control del puerperio"
+    ],
+    [
+      "Urgencias",
+      "Ginecoobstetricia",
+      "Sangrado durante el embarazo"
+    ]
+  ],
+  "conteo": {
+    "raw": 12,
+    "hydrate": 12,
+    "control": 12,
+    "historicos": 0,
+    "alterno": 0,
+    "objetivo": [
+      2,
+      4,
+      3,
+      0
+    ],
+    "nuevos_acumulado": [
+      2,
+      4,
+      3,
+      1
+    ]
+  },
+  "productos": [
+    {
+      "expediente": "19947719",
+      "producto": "IMMUNORHO ®300 MCG POLVO ESTÉRIL PARA RECONSTITUIR A SOLUCIÓN INYECTABLE",
+      "registro": "INVIMA 2015MB-0004557-R2",
+      "titular": "KEDRION S.P.A.",
+      "forma": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "mcg_unidad": 300,
+      "ui_unidad": 1500,
+      "volumen_envase_ml": 10,
+      "solvente_ml": 2,
+      "registro_noviembre": [
+        87,
+        1817
+      ],
+      "cum": [
+        {
+          "cum": "19947719-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidadcum": "1",
+          "descripcion": "CAJA CON UN VIAL DE VIDRIOSIN DATOTIPO I BOROSILICATO NEUTRAL. CON 300 MCG DE POLVO Y CAPACIDAD 10 ML + UN VIAL DE VIDRIOSIN DATOTIPO I BOROSILICATO NEUTRAL CON 2 ML DE SOLVENTE (AGUA PARA INYECCIÓN)",
+          "vias": [
+            "INTRAMUSCULAR"
+          ],
+          "roles": [
+            "FABRICANTE: KEDRION S.P.A",
+            "IMPORTADOR: KEDRION DE COLOMBIA S.A.S."
+          ],
+          "filas": 2
+        },
+        {
+          "cum": "19947719-2",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidadcum": "1",
+          "descripcion": "USO INSTITUCIONAL: CAJA CON UN VIAL DE VIDRIOSIN DATOTIPO I BOROSILICATO NEUTRAL. CON 300 MCG DE POLVO Y CAPACIDAD 10 ML + UN VIAL DE VIDRIOSIN DATOTIPO I BOROSILICATO NEUTRAL CON 2 ML DE SOLVENTE (AGUA PARA INYECCIÓN)",
+          "vias": [
+            "INTRAMUSCULAR"
+          ],
+          "roles": [
+            "FABRICANTE: KEDRION S.P.A",
+            "IMPORTADOR: KEDRION DE COLOMBIA S.A.S."
+          ],
+          "filas": 2
+        }
+      ],
+      "inserto_final_verificado": false,
+      "activacion": false
+    },
+    {
+      "expediente": "19975089",
+      "producto": "RHOPHYLAC(R) 300",
+      "registro": "INVIMA 2019M-0007431-R1",
+      "titular": "CSL BEHRING A.G.",
+      "forma": "SOLUCION INYECTABLE",
+      "mcg_unidad": 300,
+      "ui_unidad": 1500,
+      "volumen_envase_ml": 2,
+      "solvente_ml": null,
+      "registro_noviembre": [
+        118,
+        2472
+      ],
+      "cum": [
+        {
+          "cum": "19975089-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidadcum": "1",
+          "descripcion": "CAJA PLEGADIZA CON UNA JERINGA PRELLENADA DE VIDRIO TIPO I. TAPON DE CLOROBUTILO. SELLO CON TAPA DE PUNTA DE BROMOBUTILO/ISOPRENO. TAPA RIGIDA DE POLIPROPILENO Y CIERRE TIPO LUER LOCK DE POLICARBONATO. EMBOLO DE POLIESTIRENO/POLIPROPILENO Y AGUJA DE ACERO INOXIDABLE.",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "roles": [
+            "FABRICANTE: CSL BEHRING A.G. (BULK SEMIELABORADO)",
+            "IMPORTADOR: BIOTOSCANA S.A."
+          ],
+          "filas": 4
+        },
+        {
+          "cum": "19975089-2",
+          "estado": "Inactivo",
+          "muestra": "No",
+          "cantidadcum": "2",
+          "descripcion": "CAJA DE CARTON CON JERINGA PRELLENADA X 2 ML EL CONTENEDOR ES UN CILINDRO DE VIDRIO TIPO I. TAPON PRECINTO. EMBOLO Y AGUJA.",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ],
+          "roles": [
+            "FABRICANTE: CSL BEHRING A.G. (BULK SEMIELABORADO)",
+            "IMPORTADOR: BIOTOSCANA S.A."
+          ],
+          "filas": 4
+        }
+      ],
+      "inserto_final_verificado": false,
+      "activacion": false
+    }
+  ],
+  "comparadores": {
+    "ui_por_mcg": 5,
+    "dosis_mcg": 300,
+    "dosis_ui": 1500,
+    "min_nice_mcg": 50,
+    "min_nice_ui": 250,
+    "ref_500_mcg": 100,
+    "ref_500_ui": 500,
+    "rhophylac_ml": 2,
+    "rhophylac_mcg_ml": 150,
+    "rhophylac_ui_ml": 750,
+    "immunorho_envase_ml": 10,
+    "immunorho_solvente_ml": 2,
+    "prenatal_semanas": [
+      28,
+      30
+    ],
+    "tiempo_h": 72,
+    "nice_dias": [
+      83,
+      84,
+      90
+    ],
+    "co_ive_semana": 12,
+    "quant_bsh_semana": 20,
+    "acta_sangre_ml_umbral": 4,
+    "cobertura_eritrocitos_ml": 15,
+    "cobertura_sangre_ml_aprox": 30,
+    "complemento_mcg_por_ml_eritros": 20,
+    "acta_mcg_por_ml_sangre": 10,
+    "acta_observar_min": 20,
+    "imc_considerar_iv": 30,
+    "repeticion_acta_semanas": [
+      6,
+      12
+    ],
+    "immunorho_iv": false,
+    "fraccionar_jeringa": false,
+    "calculo_adicional_activo": false,
+    "profilaxis_sensibilizada": false,
+    "administrar_neonato": false,
+    "trasladar_ive_a_ectopico": false,
+    "omitir_posparto_por_prenatal": false,
+    "descartar_por_72h": false,
+    "asumir_stock": false,
+    "usar_itp": false,
+    "inserto_final_confirmado": false,
+    "activacion": false
+  },
+  "fuentes": {
+    "CUM": {
+      "titulo": "Consulta CUM INVIMA 01/01/2027",
+      "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+      "alcance": "J06BB01, términos y marcas, hidratación por expediente y control independiente. 12 filas; se agrupan por CUM, no por vía ni funcionario del registro. Consulta específica J06BB02 con texto anti-D y siete expedientes históricos: cero filas."
+    },
+    "VIG": {
+      "titulo": "INVIMA vigentes noviembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146422",
+      "alcance": "p87 #1817 y p118 #2472."
+    },
+    "NON": {
+      "titulo": "INVIMA temporal no comercializado noviembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146420",
+      "alcance": "p10 #201 RhoGAM 19938618."
+    },
+    "CAN": {
+      "titulo": "INVIMA cancelados noviembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146416",
+      "alcance": "p39 #967 D-GAM 500 UI."
+    },
+    "DEN": {
+      "titulo": "INVIMA negados noviembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146418",
+      "alcance": "p53 #950 y producto anterior."
+    },
+    "EXP": {
+      "titulo": "INVIMA vencidos noviembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146421",
+      "alcance": "p346, 528, 884, 896: productos históricos."
+    },
+    "NORM": {
+      "titulo": "Normas farmacológicas INVIMA diciembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/145976",
+      "alcance": "pp331–332: presentaciones múltiples; código J06BB02 impreso junto a 1500 UI/2 mL discrepa del CUM J06BB01."
+    },
+    "MVND": {
+      "titulo": "INVIMA medicamentos vitales no disponibles",
+      "url": "https://www.invima.gov.co/biblioteca/download/146189",
+      "alcance": "p28 #144–151 excluidos por acta 07/2019."
+    },
+    "SUM": {
+      "titulo": "INVIMA abastecimiento noviembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146334",
+      "alcance": "p32 #227 monitoreo histórico 28/11/2025; p81 #181 no desabastecido a 28/07/2026."
+    },
+    "ACT26": {
+      "titulo": "Acta 26/2024 SEMNNIMB, 3.5.1, radicado 20221080035, pp67–71",
+      "url": "https://www.invima.gov.co/biblioteca/download/124456",
+      "alcance": "Concepto favorable modificación de dosis e inserto Rhophylac rhophylac_latam_300_2ml_insert_mrb, pendiente de cotejo con documento final."
+    },
+    "ACT09": {
+      "titulo": "Acta 09/2014 SEMPB, 3.1.3.6 radicado 2014033035 pp69–71",
+      "url": "https://www.invima.gov.co/biblioteca/download/124416",
+      "alcance": "Immunorho 300 µg, solamente IM; indicación histórica textual D positiva discordante con profilaxis estándar."
+    },
+    "ACT08": {
+      "titulo": "Acta 08/2026 SEMPB segunda parte pp52–54",
+      "url": "https://www.invima.gov.co/biblioteca/download/145673",
+      "alcance": "Proyección julio–octubre 2026 y SISMED abril; no recomendó inclusión MVND."
+    },
+    "QC": {
+      "titulo": "INVIMA liberación lote Rhophylac 2025",
+      "url": "https://www.invima.gov.co/biblioteca/preview/143783#page=1",
+      "alcance": "Jeringa 2 mL, lote P100830113, PR-202503460-D1 conforme, fecha 27/10/2025. No evidencia de inventario actual."
+    },
+    "CO3280": {
+      "titulo": "Resolución 3280/2018, ruta materno-perinatal §4.8",
+      "url": "https://normograma.supersalud.gov.co/compilacion/docs/resolucion_minsaludps_3280_2018.htm",
+      "alcance": "Puerperio Rh negativo no sensibilizada con recién nacido Rh positivo, primeras 72 h."
+    },
+    "CO1575": {
+      "titulo": "Resolución 1575/2026 numeral 4.2 IVE",
+      "url": "https://normograma.supersalud.gov.co/compilacion/docs/resolucion_minsaludps_1575_2026.htm",
+      "alcance": "Acto final; IVE desde 12 semanas, Rh negativo y pareja positiva o desconocida. No extiende a pérdida espontánea."
+    },
+    "NICE": {
+      "titulo": "NICE NG126 revisión junio 2026, §1.18",
+      "url": "https://www.nice.org.uk/guidance/ng126/resources/ectopic-pregnancy-and-miscarriage-diagnosis-and-initial-management-pdf-66141662244037",
+      "alcance": "No profilaxis rutinaria hasta 11+6; desde 12+0 a 12+6 mínimo 250 UI en ectópico/pérdida médica o quirúrgica y considerar amenaza abundante/recurrente."
+    },
+    "N201": {
+      "titulo": "NICE NG201 §§1.4.16–1.4.20",
+      "url": "https://www.nice.org.uk/guidance/ng201/resources/antenatal-care-pdf-66143709695941",
+      "alcance": "Sangrado inexplicado después de 13 semanas, evaluación secundaria y profilaxis en Rh negativo con riesgo."
+    },
+    "WHO": {
+      "titulo": "OMS guía aborto 2a ed 2025, recomendación 8",
+      "url": "https://iris.who.int/bitstream/handle/10665/382157/9789240104204-eng.pdf?sequence=1#page=83",
+      "alcance": "No profilaxis <12 semanas en aborto inducido; certeza muy baja."
+    },
+    "SMFM": {
+      "titulo": "SMFM 2024 PMID38417536",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38417536/",
+      "alcance": "Ofrecer prueba Rh y anti-D si es factible sin obstaculizar atención en aborto espontáneo/inducido <12 semanas."
+    },
+    "ACOG": {
+      "titulo": "ACOG 2024 actualización PMID39255498",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39255498/",
+      "alcance": "Ámbito aborto/pérdida <12; resumen no basta para todas las excepciones."
+    },
+    "HOR": {
+      "titulo": "Horvath et al 2023 PMID37750879",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37750879/",
+      "alcance": "506 abortos inducidos, exposición a eritrocitos por citometría, desenlace sustituto, no estudio de ectópico."
+    },
+    "BSH": {
+      "titulo": "BSH anticuerpos eritrocitarios embarazo 2025",
+      "url": "https://b-s-h.org.uk/guidelines/guidelines/guideline-for-the-investigation-and-management-of-red-cell-antibodies-in-pregnancy",
+      "alcance": "Grupo y anticuerpos al ingreso prenatal y 28 semanas; riesgo de anti-D, anti-K y anti-c."
+    },
+    "FMH": {
+      "titulo": "BSH estimación hemorragia fetomaterna 2026",
+      "url": "https://b-s-h.org.uk/guidelines/guidelines/bsh-guideline-for-the-estimation-of-fetomaternal-haemorrhage",
+      "alcance": "Elución ácida/citometría y cuantificación segura."
+    },
+    "SHOT": {
+      "titulo": "BSH/SHOT aide-mémoire anti-D 2023",
+      "url": "https://cms.b-s-h.org.uk/media/0prjqslj/shot-update-anti-d-aide-memoire-updated-august-2023final_.pdf#page=1",
+      "alcance": "Eventos ≥20 semanas, cuantificación y consulta laboratorio; 500 UI no esquema colombiano automático."
+    },
+    "USA": {
+      "titulo": "DailyMed Rhophylac, ficha estadounidense",
+      "url": "https://www.dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=c1b5d801-336f-4541-a7d9-a8d4a110a4cc&type=display",
+      "alcance": "300 µg/2 mL; >15 mL eritrocitos, IV o IM en profilaxis, ITP indicación distinta no comprobada local."
+    },
+    "UK": {
+      "titulo": "Rhophylac SmPC Reino Unido, CSL 2019",
+      "url": "https://www.medicines.org.uk/emc/medicine/12087/spc",
+      "alcance": "150 µg/mL = 750 UI/mL, jeringa lista; método y vigilancia."
+    },
+    "RHOG": {
+      "titulo": "DailyMed RhoGAM, ficha estadounidense",
+      "url": "https://www.dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=d87e4d0b-2442-4135-b3f9-5c4f74845b87&type=display",
+      "alcance": "Solo IM, no trasladar tiempos de repetición o excepción posparto a otros productos."
+    }
+  },
+  "referencias": {
+    "R1": {
+      "archivo": "control-prenatal-candidato-matriz-v1.json",
+      "sha": "79968fc81cfdb694a77fedfb2ad2ee3f4e4cae69"
+    },
+    "R2": {
+      "archivo": "control-puerperio-candidato-matriz-v1.json",
+      "sha": "b57dd1d515ae25918e3d8eb36911899c76135ff9"
+    },
+    "R3": {
+      "archivo": "sangrado-embarazo-candidato-matriz-v1.json",
+      "sha": "4a6a4aba4cf30811c2b4ded63bddac77fa3eb070"
+    }
+  },
+  "hallazgos": [
+    {
+      "id": "AD01",
+      "titulo": "Inventario real",
+      "barrera": "Dos expedientes vigentes; cuatro CUM únicos, tres activos nominales no muestra. Las 12 filas incluyen duplicación por vía y por rol; no son 12 presentaciones. No se localizaron CUM de siete expedientes históricos.",
+      "fuentes": [
+        "CUM",
+        "VIG"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "AD02",
+      "titulo": "Immunorho",
+      "barrera": "19947719-1 y -2 activos, ambos 300 µg por vial de polvo, envase de capacidad 10 mL y solvente agua para inyección 2 mL; solo IM. La capacidad de 10 mL no significa volumen de reconstitución de 10 mL. No se verificó inserto final 2015MB-0004557-R2.",
+      "fuentes": [
+        "CUM",
+        "VIG",
+        "ACT09",
+        "NORM"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "AD03",
+      "titulo": "Rhophylac",
+      "barrera": "19975089-1 activo, -2 inactivo, jeringa prellenada 300 µg/1500 UI, 2 mL según acta y liberación de lote. Para profilaxis: IV lenta o IM según concepto; no requiere reconstitución, no improvisar dilución. Confirmar versión final vigente.",
+      "fuentes": [
+        "CUM",
+        "VIG",
+        "ACT26",
+        "QC",
+        "UK"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "AD04",
+      "titulo": "Otros productos",
+      "barrera": "RhoGAM 19938618 temporalmente no comercializado vigente (2015MB-0003372 R-1); D-GAM 500 UI cancelado, otros vencidos/negados. No CUM activo confirmado de 50 µg, 100 µg o 250 UI. No asumir equivalencia o disponibilidad por normas.",
+      "fuentes": [
+        "NON",
+        "CAN",
+        "DEN",
+        "EXP",
+        "NORM",
+        "CUM"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "AD05",
+      "titulo": "ATC discordante",
+      "barrera": "Normas p332 imprimen J06BB02 junto a anti-D 1500 UI/2 mL; CUM Rhophylac J06BB01, consulta alterna con identidad anti-D cero filas. Identificar por registro, principio activo y vía, no por ese código aislado.",
+      "fuentes": [
+        "NORM",
+        "CUM"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "AD06",
+      "titulo": "Abastecimiento",
+      "barrera": "Acta 08/2026 estima IMMUNORHO agotamiento para septiembre/octubre y Rhophylac cobertura, con datos a 17/07 y SISMED abril; no incluye ambos en MVND. Listado noviembre trae monitorización histórica y no desabastecido 28/07. No afirmar existencia en enero o en IPS; inventarios eran proyecciones.",
+      "fuentes": [
+        "ACT08",
+        "SUM",
+        "MVND"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "AD07",
+      "titulo": "Unidades",
+      "barrera": "1 µg = 5 UI. 300 µg = 1500 UI; 100 µg = 500 UI; 50 µg = 250 UI. No confundir con mg ni convertir la dosis mínima de guías extranjeras en un fraccionamiento de una jeringa de uso único colombiana.",
+      "fuentes": [
+        "ACT26",
+        "NICE",
+        "USA"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "AD08",
+      "titulo": "Selección",
+      "barrera": "Profilaxis para no sensibilizada RhD negativa con exposición posible a eritrocitos RhD positivos. Grupo/Rh y pesquisa de anticuerpos, tomar muestra antes de anti-D si factible sin retrasar manejo urgente. Anti-D inmune ya establecido requiere ruta de aloimunización, no profilaxis como tratamiento. Interpretar anti-D pasivo y variantes D con laboratorio.",
+      "fuentes": [
+        "BSH",
+        "ACT26",
+        "CO3280"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "AD09",
+      "titulo": "Indicación histórica discordante",
+      "barrera": "Acta Immunorho 2014 menciona mujeres D positivas; no interpretar como indicación indiscriminada en RhD positivas ni como tratamiento de aloimunización. Requiere aclarar variantes D y ficha vigente con hemoterapia; CUM confirma vía IM, no IV.",
+      "fuentes": [
+        "ACT09",
+        "BSH",
+        "CUM"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "AD10",
+      "titulo": "Profilaxis prenatal programada",
+      "barrera": "Acta Rhophylac 2024: 300 µg/1500 UI IV lenta o IM entre 28 y 30 semanas; si se identifica después de 30, administrar cuanto antes. No convertir el esquema específico en indicación universal para otras formulaciones.",
+      "fuentes": [
+        "ACT26",
+        "USA",
+        "BSH",
+        "R1"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "AD11",
+      "titulo": "Puerperio",
+      "barrera": "Resolución 3280: mujer Rh negativo sin anticuerpos anti-D, nacido Rh positivo, dentro de 72 h. Acta Rhophylac 300 µg/1500 UI también D débil/parcial; antecedente de profilaxis prenatal no elimina posparto. Si pasó el plazo, no descartar: concepto indica aplicación lo antes posible. Resultado neonatal desconocido requiere evaluación oportuna. No administrar al recién nacido.",
+      "fuentes": [
+        "CO3280",
+        "ACT26",
+        "USA",
+        "R2"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "AD12",
+      "titulo": "IVE Colombia",
+      "barrera": "Resolución 1575/2026 §4.2: ≥12 semanas, 300 µg si Rh negativa y pareja Rh positivo/desconocido. No exigir profilaxis rutinaria <12 semanas; no impedir atención urgente por falta de anti-D. Regla IVE no resuelve automáticamente amenaza, ectópico o pérdida espontánea.",
+      "fuentes": [
+        "CO1575",
+        "WHO",
+        "R3"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "AD13",
+      "titulo": "Pérdida y ectópico tempranos",
+      "barrera": "NICE 2026 no ofrece hasta 11+6; de 12+0 a 12+6 propone mínimo 250 UI (50 µg) para manejo médico/quirúrgico y considera si amenaza con sangrado abundante/recurrente. SMFM 2024 ofrece prueba y profilaxis <12 si factible sin obstáculo. No unificar recomendaciones ni usar el texto antiguo de solo cirugía.",
+      "fuentes": [
+        "NICE",
+        "SMFM",
+        "ACOG",
+        "R3"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "AD14",
+      "titulo": "Eventos sensibilizantes posteriores",
+      "barrera": "Sangrado posterior a 13 semanas, trauma, procedimientos invasivos, versión cefálica y complicaciones evaluados por obstetricia. Acta Rhophylac 300 µg dentro de 72 h o tan pronto posible si expiró; repetir 6–12 semanas si se requiere, no cronograma universal. La dosis y edad precisas dependen del evento y del producto.",
+      "fuentes": [
+        "ACT26",
+        "N201",
+        "SHOT",
+        "R3"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "AD15",
+      "titulo": "Hemorragia fetomaterna",
+      "barrera": "No confundir umbral para cuantificar (>4 mL sangre fetal en concepto 2024) con cobertura de dosis habitual (≤15 mL eritrocitos fetales, equivalente aproximado 30 mL sangre). En evento ≥20 semanas, guía británica pide cuantificación y dosis adicionales según laboratorio; ausencia de prueba no justifica asumir que una jeringa basta. Remisión/consulta hemoterapia.",
+      "fuentes": [
+        "ACT26",
+        "FMH",
+        "SHOT",
+        "USA"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "AD16",
+      "titulo": "Discrepancia de cálculo adicional",
+      "barrera": "Acta26 tabla gran hemorragia >4 mL y 10 µg por 0,5 mL hematíes o 1 mL sangre fetal; nota >15 mL hematíes. DailyMed calcula 20 µg por mL eritrocitos en exceso de 15 mL, o dosis adicional si no puede cuantificarse. Fórmulas de volumen total y exceso no son equivalentes. No habilitar calculadora de complemento ni redondeo sin conciliar ficha/laboratorio.",
+      "fuentes": [
+        "ACT26",
+        "USA",
+        "FMH"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "AD17",
+      "titulo": "Método y seguridad",
+      "barrera": "Rhophylac IV lenta/IM: concepto contempla IV si IM contraindicada por trastorno hemorrágico, considerar IV si IMC ≥30 y dividir IM de volumen >5 mL. No trasplantar a Immunorho cuya única vía es IM; no improvisar velocidad IV con la pauta estadounidense de trombocitopenia.",
+      "fuentes": [
+        "ACT26",
+        "ACT09",
+        "UK",
+        "USA"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "AD18",
+      "titulo": "Reconstitución y vigilancia",
+      "barrera": "Immunorho se suministra con 2 mL agua para inyección; confirmar técnica, volumen final, plazo tras reconstitución, temperatura y conservación en inserto. Rhophylac prellenada, inspección y técnica aséptica. Vigilar al menos 20 min según conceptos; suspender ante reacción, capacidad de tratar anafilaxia. Contraindicación por hipersensibilidad grave; valorar deficiencia IgA con anticuerpos.",
+      "fuentes": [
+        "ACT09",
+        "ACT26",
+        "USA",
+        "UK"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "AD19",
+      "titulo": "Transfusión incompatible",
+      "barrera": "Indicación y cálculos separados bajo hemoterapia, con vigilancia hemolítica. No usar esquema obstétrico de 300 µg como tratamiento de exposición transfusional ni extrapolar conversión de componentes. Uso estadounidense IV para trombocitopenia inmune no figura en indicaciones locales revisadas y tiene riesgo de hemólisis grave.",
+      "fuentes": [
+        "ACT26",
+        "USA"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "AD20",
+      "titulo": "Calidad de evidencia",
+      "barrera": "Cohorte Horvath 506 abortos inducidos midió exposición a hematíes, no incidencia de sensibilización a largo plazo ni ectópico. OMS reconoce certeza muy baja para aborto temprano; divergencia SMFM/NICE delimita alcance. No trasladar la ausencia de profilaxis precoz a eventos posteriores.",
+      "fuentes": [
+        "HOR",
+        "WHO",
+        "SMFM",
+        "NICE"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "AD21",
+      "titulo": "Registro de atención",
+      "barrera": "Registrar grupo materno/fetal si disponible, anticuerpos previos, edad gestacional, evento/parto y hora, producto, lote, dosis, vía, vigilancia, resultado de cuantificación y remisión. No demorar estabilización, ecografía o traslado por profilaxis; obstetricia y hemoterapia si no hay producto verificable.",
+      "fuentes": [
+        "BSH",
+        "FMH",
+        "CO3280",
+        "ACT26"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "AD22",
+      "titulo": "Cierre",
+      "barrera": "Ficha final de ambas marcas, stock IPS, cuantificación y ajuste adicional, técnica específica y resolución de discordancias requieren revisión médica. Sin modificar motor, dosis activas, rama principal ni aprobación.",
+      "fuentes": [
+        "CUM",
+        "ACT09",
+        "ACT26",
+        "FMH",
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "estado": "pendiente de validación"
+    }
+  ],
+  "barreras": {
+    "AD01": false,
+    "AD02": false,
+    "AD03": false,
+    "AD04": false,
+    "AD05": false,
+    "AD06": false,
+    "AD07": false,
+    "AD08": false,
+    "AD09": false,
+    "AD10": false,
+    "AD11": false,
+    "AD12": false,
+    "AD13": false,
+    "AD14": false,
+    "AD15": false,
+    "AD16": false,
+    "AD17": false,
+    "AD18": false,
+    "AD19": false,
+    "AD20": false,
+    "AD21": false,
+    "AD22": false
+  }
+}
