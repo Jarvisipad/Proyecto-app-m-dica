@@ -1,0 +1,504 @@
+{
+  "version": 1,
+  "fecha": "2027-01-01",
+  "padre": "4d988e2528ff75121247c15ebcf84e9f9b334a34",
+  "base_html": "20f0fa216eacd877463931d62d762bc5723aef22",
+  "solo_documental": true,
+  "aprobado": false,
+  "dosis_activadas": false,
+  "motor_modificado": false,
+  "rutas": [
+    [
+      "Urgencias",
+      "Trauma",
+      "Quemaduras"
+    ]
+  ],
+  "conteo": {
+    "raw": 1,
+    "hydrate": 1,
+    "control": 1,
+    "nitrito": 0,
+    "objetivo": [
+      1,
+      1,
+      1,
+      0
+    ],
+    "nuevos_acumulado": [
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  "productos": [
+    {
+      "expediente": "20109827",
+      "producto": "TIOSULFATO DE SODIO 20%",
+      "titular": "ADS PHARMA S.A.S.",
+      "registro": "INVIMA 2018M-0018599",
+      "atc": "V03AB06",
+      "registro_noviembre": [
+        "146422",
+        279,
+        5848
+      ],
+      "nominal_mg_ml": 200,
+      "ampolla_ml": 5,
+      "masa_nominal_mg": 1000,
+      "via": "INTRAVENOSA",
+      "cum": [
+        {
+          "cum": "20109827-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidadcum": "5",
+          "descripcion": "CAJA POR 5 AMPOLLAS DE VIDRIOSIN DATOTRANSPARENTE TIPO I POR 5 ML"
+        }
+      ],
+      "inserto_local_verificado": false,
+      "activacion": false
+    }
+  ],
+  "comparadores": {
+    "dosis_adulto_g": 12.5,
+    "usa_mg_ml": 250,
+    "usa_ml": 50,
+    "local_mg_ml": 200,
+    "local_ampolla_ml": 5,
+    "local_masa_nominal_mg": 1000,
+    "acta_mg_ampolla": 200,
+    "acta_ml_ampolla": 5,
+    "acta_concentracion_mg_ml": 40,
+    "acta_20_ml": 50,
+    "acta_20_g": 10,
+    "acta_25_ml": 50,
+    "acta_25_g": 12.5,
+    "co_adulto_min": 30,
+    "acta_diluyente_ml": 200,
+    "acta_min": 25,
+    "acta_ml_min": 10,
+    "pediatria_aha_mg_kg": 250,
+    "pediatria_acta_mg_kg": 400,
+    "pediatria_acta_ml_kg": 1.65,
+    "pediatria_co_g_m2": 7,
+    "pediatria_max_g": 12.5,
+    "redosis_usa_fraccion": 0.5,
+    "monitor_h": [
+      24,
+      48
+    ],
+    "mvnd_mg_ml": [
+      250,
+      500
+    ],
+    "pedmark_mg_ml": 125,
+    "local_inserto_confirmado": false,
+    "local_preparacion_confirmada": false,
+    "ips_confirmada": false,
+    "acta_equivalente": false,
+    "usar_50ml_local": false,
+    "redosis_automatica": false,
+    "monoterapia_automatica": false,
+    "nitrito_rutinario_humo": false,
+    "nitrito_dosis_activada": false,
+    "calculo_pediatrico_activado": false,
+    "mezclar_misma_linea": false,
+    "pedmark_intercambiable": false,
+    "usar_dosis_calcifilaxis": false
+  },
+  "fuentes": {
+    "CUM": {
+      "titulo": "INVIMA CUM consulta 01/01/2027",
+      "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+      "alcance": "Búsqueda amplia V03AB06, tiosulfato/hiposulfito/thiosulfate y marcas, hidratación y control independiente. Nitrito V03AB08/texto, cero filas."
+    },
+    "VIG": {
+      "titulo": "INVIMA vigentes noviembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146422",
+      "alcance": "p279 #5848."
+    },
+    "TEMP": {
+      "titulo": "INVIMA temporal no comercializado noviembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146420",
+      "alcance": "No fila específica localizada."
+    },
+    "REN": {
+      "titulo": "INVIMA renovación noviembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146417",
+      "alcance": "No fila específica localizada."
+    },
+    "DEN": {
+      "titulo": "INVIMA negados noviembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146418",
+      "alcance": "No fila específica localizada."
+    },
+    "VENC": {
+      "titulo": "INVIMA vencidos noviembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146421",
+      "alcance": "No fila específica localizada."
+    },
+    "CAN": {
+      "titulo": "INVIMA cancelados noviembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146416",
+      "alcance": "No fila específica localizada."
+    },
+    "SUSP": {
+      "titulo": "INVIMA suspendidos noviembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146419",
+      "alcance": "No fila específica localizada."
+    },
+    "MVND": {
+      "titulo": "INVIMA medicamentos vitales no disponibles",
+      "url": "https://www.invima.gov.co/biblioteca/download/146189",
+      "alcance": "p18 #310 nitrito 30 mg/mL, #311–312 tiosulfato 250 y 500 mg/mL."
+    },
+    "SUM": {
+      "titulo": "INVIMA abastecimiento noviembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146334",
+      "alcance": "p88 #343 tiosulfato 200 mg/mL, no desabastecido a 31/08/2026."
+    },
+    "SUM25": {
+      "titulo": "INVIMA diciembre 2025 abastecimiento",
+      "url": "https://www.invima.gov.co/biblioteca/download/143667#page=58",
+      "alcance": "p58 #328, titular reportó temporalmente no comercializado a 29/08/2025."
+    },
+    "NORM": {
+      "titulo": "INVIMA normas farmacológicas diciembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/145976",
+      "alcance": "p357 V03AB06, 40/200/250/500 mg/mL; antimicótico no aceptado p250."
+    },
+    "ACT": {
+      "titulo": "INVIMA Acta 12/2018 SEM, numeral 3.1.13.2 radicado 2016068133 pp128–131",
+      "url": "https://www.invima.gov.co/biblioteca/download/90613",
+      "alcance": "Texto extraído directamente del PDF: concentración, pautas, dilución, contraindicaciones e incongruencias."
+    },
+    "ADS": {
+      "titulo": "ADS Pharma portafolio público",
+      "url": "https://www.adspharma.co/productos/",
+      "alcance": "20%, 5 mL; datos del detalle HTML indican 2019M-0018599, discordante con fuente regulatoria 2018. No ficha final."
+    },
+    "QC": {
+      "titulo": "INVIMA resultados vigilancia de calidad 2025",
+      "url": "https://www.invima.gov.co/biblioteca/preview/144450#page=1",
+      "alcance": "Muestra 202500897, lote ADS07TS25, ampolla 5 mL, esterilidad conforme; sin confirmación de stock actual ni otros lotes."
+    },
+    "CO": {
+      "titulo": "Minsalud/OPS guía emergencias toxicológicas 2017, tabla 66",
+      "url": "https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/DE/GT/guias-manejo-emergencias-toxicologicas-outpout.pdf#page=397",
+      "alcance": "Adulto 12,5 g IV en 30 min, volumen de 50 mL de 25%; pediatría 7 g/m². Remisión alta complejidad."
+    },
+    "AHA": {
+      "titulo": "AHA 2025 circunstancias especiales, cianuro",
+      "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-and-pediatric-special-circumstances-of-resuscitation",
+      "alcance": "Cianuro grave, CO concomitante, evidencia y alternativas."
+    },
+    "T4": {
+      "titulo": "AHA 2025 tabla 4",
+      "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-and-pediatric-special-circumstances-of-resuscitation/content/guidelines-accordion/toxicology-nested-section/table-4",
+      "alcance": "12,5 g adulto, 250 mg/kg pediatría sin superar dosis adulta, no infusión mantenimiento."
+    },
+    "USA": {
+      "titulo": "DailyMed Sodium Thiosulfate Injection, revisión 11/2023",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=82f55408-2de9-463d-85e8-b39c3b259f0b",
+      "alcance": "250 mg/mL, inyección IV lenta, monitorización, redosificación, precauciones y formulación."
+    },
+    "NITH": {
+      "titulo": "DailyMed Nithiodote, revisión 10/2025",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ff4941b3-9901-4aab-adcf-c5327bede34e",
+      "alcance": "Kit 30 mg/mL nitrito y 250 mg/mL tiosulfato; riesgo hipotensión/methemoglobina."
+    },
+    "PED": {
+      "titulo": "DailyMed Pedmark, revisión 06/2025",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f98c7076-2a7b-4fd7-ab90-eed5e9137bae",
+      "alcance": "125 mg/mL equivalente pentahidrato; indicación oncológica, no intercambiable."
+    },
+    "TOX": {
+      "titulo": "Minsalud Línea Nacional de Toxicología",
+      "url": "https://www.minsalud.gov.co/salud/prestacion-servicios/Paginas/linea-nacional-de-toxicologia.aspx",
+      "alcance": "Asesoría y disponibilidad de recursos, sin contacto ni verificación de stock."
+    }
+  },
+  "referencias": {
+    "R1": {
+      "archivo": "vademecum-hidroxocobalamina-antidoto-colombia.json",
+      "sha": "d2b4ea7d75ba2659858325d84a5db8baaaad01b5"
+    },
+    "R2": {
+      "archivo": "quemaduras-candidato-matriz-v1.json",
+      "sha": "39773cd535de66561653ba4a9894f2ba40970517"
+    }
+  },
+  "hallazgos": [
+    {
+      "id": "TS01",
+      "titulo": "Presentación colombiana",
+      "barrera": "Un expediente y un CUM activo nominal sin muestra: ADS Pharma 20%, registro 2018M-0018599, ampolla de 5 mL, caja de cinco. CUM declara 200 mg/mL, equivalente nominal a 1 g por ampolla. Registro y stock institucional no son equivalentes.",
+      "fuentes": [
+        "CUM",
+        "VIG"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "TS02",
+      "titulo": "Discrepancia crítica de concentración",
+      "barrera": "Acta 12/2018 p128 describe 200 mg en una ampolla de 5 mL (40 mg/mL), no los 200 mg/mL del CUM de ADS. La norma contempla ambas concentraciones. Diferencia de cinco veces; no corregir por suposición, ni calcular la preparación hasta confirmar el envase y el inserto vigente.",
+      "fuentes": [
+        "ACT",
+        "CUM",
+        "NORM"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "TS03",
+      "titulo": "Discrepancia de registro",
+      "barrera": "Portafolio ADS confirma 20% por 5 mL; el detalle HTML público identifica registro 2019M-0018599 mientras CUM y listado vigente indican 2018M-0018599. No sustituir registro ni inferir nueva resolución del titular. No se obtuvo el inserto final.",
+      "fuentes": [
+        "ADS",
+        "VIG",
+        "CUM"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "TS04",
+      "titulo": "Disponibilidad histórica",
+      "barrera": "INVIMA p88 #343 noviembre mantiene 200 mg/mL como no desabastecido según seguimiento 31/08/2026. En 2025 el titular informó no comercialización temporal; no extrapolar a 2027. Control de esterilidad del lote ADS07TS25 conforme en muestra 202500897 no prueba disponibilidad de ese lote ni todos los productos.",
+      "fuentes": [
+        "SUM",
+        "SUM25",
+        "QC",
+        "TEMP"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "TS05",
+      "titulo": "Otras concentraciones",
+      "barrera": "Norma V03AB06 admite soluciones 40, 200, 250 y 500 mg/mL. MVND 250 y 500 mg/mL, códigos IUM 1S102389 y 1S102390; no se encontró CUM de estas dos ni de 40 mg/mL. No asumir importación, stock o equivalencia; no extrapolar fórmula.",
+      "fuentes": [
+        "NORM",
+        "MVND",
+        "CUM"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "TS06",
+      "titulo": "Indicación y guía",
+      "barrera": "AHA 2025 prioriza hidroxocobalamina en cianuro potencialmente mortal (adulto clase 1 C-LD). Si falta y hay monóxido de carbono concomitante, tiosulfato solo razonable (2a C-EO). Acta2018 e indicación USA describen uso secuencial con nitrito; la alternativa sola se registra como discrepancia de guía frente a indicación histórica, requiere criterio toxicología.",
+      "fuentes": [
+        "AHA",
+        "ACT",
+        "USA",
+        "R1"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "TS07",
+      "titulo": "Nitrito, rama separada",
+      "barrera": "Sin hidroxocobalamina y sin CO, AHA recomienda nitrito más tiosulfato en cianuro grave; no usar de rutina en humo por riesgo de metahemoglobinemia y menor transporte de oxígeno. El nitrito 30 mg/mL figura en MVND #310, sin CUM hallado en consulta ATC/texto. No activar dosis del nitrito ni combinación automática.",
+      "fuentes": [
+        "AHA",
+        "NITH",
+        "MVND",
+        "CUM"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "TS08",
+      "titulo": "Selección y soporte vital",
+      "barrera": "En exposición grave sospechosa, asegurar vía aérea, oxígeno al 100%, ventilación, circulación, manejo de convulsiones y remisión; valorar lactato, gases y cooximetría si no retrasan manejo. No usar rutinariamente en humo leve ni esperar confirmación si sospecha alta.",
+      "fuentes": [
+        "USA",
+        "AHA",
+        "CO",
+        "R1"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "TS09",
+      "titulo": "Dosis comparadora adulta",
+      "barrera": "AHA tabla 4: 12,5 g inicial. Ficha USA 250 mg/mL: 50 mL IV lenta, no indica duración numérica para tiosulfato; la velocidad indicada en la tabla para nitrito no es transferible. Minsalud 2017 describe 12,5 g/50 mL en 30 min. No activar para otras concentraciones sin conciliación.",
+      "fuentes": [
+        "T4",
+        "USA",
+        "CO"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "TS10",
+      "titulo": "Incongruencia adulta del acta",
+      "barrera": "Acta 2018 p130 combina 12,5 g como dosis habitual con 10–12,5 g según solución 20% o 25%, ambas de 50 mL. En realidad 50 mL de 20% contienen 10 g; 50 mL de 25% contienen 12,5 g. No redondear a 50 mL ni administrar 10 g por error.",
+      "fuentes": [
+        "ACT",
+        "T4",
+        "CUM"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "TS11",
+      "titulo": "Dilución y velocidad",
+      "barrera": "Acta histórica p130 describe 50 mL de solución añadidos a 200 mL de salina o glucosa 5%, 25 min a 10 mL/min. Es una referencia discordante con la ficha USA (IV lenta, sin ese esquema de dilución) y con la presentación local no resuelta. No adoptar ese volumen, diluyente ni velocidad hasta verificar producto.",
+      "fuentes": [
+        "ACT",
+        "USA"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "TS12",
+      "titulo": "Prevención del error de unidades",
+      "barrera": "En la referencia de 250 mg/mL, 12,5 g equivalen a 50 mL. A 200 mg/mL esa misma masa no equivale a 50 mL; el CUM no es receta. Distinguir mg/mL de masa por ampolla y cantidad de unidades por caja, no convertir productos de distinta forma o sal, ni usar tiosulfato industrial.",
+      "fuentes": [
+        "CUM",
+        "ACT",
+        "USA",
+        "MVND"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "TS13",
+      "titulo": "Repetición y combinación",
+      "barrera": "La ficha USA de uso secuencial contempla repetir media dosis si reaparecen signos; acta histórica contempla repetir si persisten en 30 min a 2 h sin indicar media dosis. AHA no demuestra beneficio de combinación con hidroxocobalamina; no programar repeticiones ni extrapolar la media dosis a monoterapia sin toxicología. Documentar tiempo, cantidad y respuesta.",
+      "fuentes": [
+        "USA",
+        "ACT",
+        "AHA"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "TS14",
+      "titulo": "Pediatría discrepante",
+      "barrera": "AHA y ficha USA 250 mg/kg, techo 12,5 g; CO2017 7 g/m² y acta2018 400 mg/kg con 1,65 mL/kg para dos concentraciones (20 y25%), aritméticamente discordante. No usar tabla de hemoglobina del acta para tiosulfato; ficha USA ajuste por anemia pertenece a nitrito. No habilitar calculadora pediátrica.",
+      "fuentes": [
+        "T4",
+        "USA",
+        "CO",
+        "ACT"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "TS15",
+      "titulo": "Contraindicaciones y vigilancia",
+      "barrera": "Acta local considera hipersensibilidad a componentes; ficha USA antídoto no lista contraindicaciones absolutas, advierte trazas de sulfito y riesgo renal. Vigilar presión y perfusión, reducir velocidad ante hipotensión, valoración inmediata de reacción alérgica, cefalea/desorientación. No trasladar contraindicación de formulación oncológica.",
+      "fuentes": [
+        "ACT",
+        "USA",
+        "PED"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "TS16",
+      "titulo": "Función renal y electrolitos",
+      "barrera": "Excreción renal de tiosulfato y tiocianato; riesgo de acumulación con deterioro renal, especialmente exposición prolongada. Vigilar diuresis, creatinina, sodio, potasio, estado ácido-base y respuesta. No aplicar ajuste empírico porcentual, indicaciones de calcifilaxis ni dosis de mantenimiento automático.",
+      "fuentes": [
+        "USA",
+        "AHA",
+        "ACT"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "TS17",
+      "titulo": "Monitorización y disposición",
+      "barrera": "Ficha USA recomienda vigilancia 24–48 h para perfusión, oxigenación y recurrencia. Pulsioximetría no confiable con metahemoglobinemia ni suficiente para CO; cooximetría si disponible. Traslado alta complejidad/toxicología sin esperar laboratorio ni disponibilidad del antídoto.",
+      "fuentes": [
+        "USA",
+        "CO",
+        "AHA"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "TS18",
+      "titulo": "Compatibilidad",
+      "barrera": "No administrar simultáneamente en misma línea con hidroxocobalamina o hemocomponentes. El uso secuencial nitrito-tiosulfato del kit no implica compatibilidad universal con otras mezclas. Inspeccionar solución, conservar acceso independiente y seguir protocolo institucional verificado.",
+      "fuentes": [
+        "USA",
+        "NITH",
+        "R1"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "TS19",
+      "titulo": "Formulación no intercambiable",
+      "barrera": "Pedmark 125 mg/mL equivalente pentahidrato (80 mg/mL anhidro) es para otoprotección por cisplatino, no antídoto; ficha lo declara no intercambiable. No trasladar esquemas de diálisis/calcifilaxis, oncología, uso tópico o reactivos. No inferir forma de sal del producto local sin inserto.",
+      "fuentes": [
+        "PED",
+        "USA",
+        "CUM"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "TS20",
+      "titulo": "Embarazo y lactancia",
+      "barrera": "Intoxicación grave exige estabilización inmediata; valorar riesgo/beneficio y toxicología. Ficha USA no recomienda lactancia durante tratamiento, evidencia humana limitada; no extrapolar recomendaciones de uso crónico.",
+      "fuentes": [
+        "USA",
+        "NITH"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "TS21",
+      "titulo": "Límites de evidencia",
+      "barrera": "AHA 2025 señala ausencia de ensayos clínicos humanos de tiosulfato solo; estudios animales discrepantes y casos de supervivencia no equivalen a eficacia comparativa. No desplazar hidroxocobalamina ni usar tiosulfato como profilaxis.",
+      "fuentes": [
+        "AHA"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "TS22",
+      "titulo": "Cierre pendiente",
+      "barrera": "La presentación registrada 20% debe cotejarse con inserto, envase, dilución, indicación, stock real, capacidad de monitorización y especialista. Diferencias regulatorias no se esconden ni se presentan como pauta aprobada. Sin cambios del motor asistencial, dosis activas o publicación.",
+      "fuentes": [
+        "ACT",
+        "CUM",
+        "VIG",
+        "TOX",
+        "R1"
+      ],
+      "estado": "pendiente de validación"
+    }
+  ],
+  "barreras": {
+    "TS01": false,
+    "TS02": false,
+    "TS03": false,
+    "TS04": false,
+    "TS05": false,
+    "TS06": false,
+    "TS07": false,
+    "TS08": false,
+    "TS09": false,
+    "TS10": false,
+    "TS11": false,
+    "TS12": false,
+    "TS13": false,
+    "TS14": false,
+    "TS15": false,
+    "TS16": false,
+    "TS17": false,
+    "TS18": false,
+    "TS19": false,
+    "TS20": false,
+    "TS21": false,
+    "TS22": false
+  }
+}
