@@ -1,0 +1,1323 @@
+{
+  "version": 1,
+  "ruta": [
+    "Urgencias",
+    "Ginecoobstetricia",
+    "Sangrado durante el embarazo"
+  ],
+  "fecha_revision": "2027-01-01",
+  "padre": "d55c22013e1124ade2c8320b8e2cbcb04cbd02da",
+  "base_html": "20f0fa216eacd877463931d62d762bc5723aef22",
+  "solo_documental": true,
+  "aprobado": false,
+  "motor_modificado": false,
+  "dosis_activadas": false,
+  "entrada": "C01",
+  "nodos": [
+    {
+      "id": "C01",
+      "titulo": "Alcance",
+      "texto": "Sangrado vaginal o sospecha de hemorragia interna durante embarazo. Confirmar edad gestacional y si ya ocurrió nacimiento; no confundir con hemorragia posparto. Priorizar estabilidad materna.",
+      "fuentes": [
+        "CO",
+        "NICE",
+        "R63",
+        "R1"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "embarazo o sospecha",
+          "destino": "C02"
+        },
+        {
+          "condicion": "posparto confirmado",
+          "destino": "C33"
+        }
+      ]
+    },
+    {
+      "id": "C02",
+      "titulo": "Triage inmediato",
+      "texto": "Presión, pulso, respiración, saturación, temperatura, conciencia, perfusión, dolor y cuantificación aproximada de pérdida. Sangrado visible escaso no excluye hemorragia interna.",
+      "fuentes": [
+        "CO3280",
+        "R63",
+        "NICE"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "paro",
+          "destino": "C03"
+        },
+        {
+          "condicion": "choque o sangrado importante",
+          "destino": "C04"
+        },
+        {
+          "condicion": "estable",
+          "destino": "C07"
+        }
+      ]
+    },
+    {
+      "id": "C03",
+      "titulo": "Paro materno",
+      "texto": "Reanimación cardiopulmonar sin interrupciones, equipo obstétrico y neonatal. Si útero a nivel umbilical o superior, desplazamiento manual continuo a izquierda. Preparar parto de reanimación por equipo competente con objetivo 5 min si no retorno de circulación.",
+      "fuentes": [
+        "AHA"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "continuar soporte",
+          "destino": "C30"
+        }
+      ]
+    },
+    {
+      "id": "C04",
+      "titulo": "Hemorragia grave",
+      "texto": "Activar alerta/código rojo según choque, alertar receptor, vía aérea y ventilación, oxígeno si hipoxemia, dos accesos venosos gruesos, control térmico, monitorización. Si gestación avanzada, aliviar compresión aortocava.",
+      "fuentes": [
+        "CO3280",
+        "CO",
+        "R63"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "reanimar",
+          "destino": "C05"
+        }
+      ]
+    },
+    {
+      "id": "C05",
+      "titulo": "Reanimación y muestras",
+      "texto": "Cristaloide isotónico calentado en bolos pequeños titulados a perfusión, considerar sangre temprana/protocolo masivo según disponibilidad. Hemograma, grupo/Rh, pruebas cruzadas, coagulación/fibrinógeno, creatinina, lactato si disponibles. No esperar hemoglobina baja para reconocer choque.",
+      "fuentes": [
+        "CO3280",
+        "R63"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "control definitivo",
+          "destino": "C06"
+        }
+      ]
+    },
+    {
+      "id": "C06",
+      "titulo": "Control del foco urgente",
+      "texto": "Traslado y equipo quirúrgico/obstétrico según sospecha ectópico roto, desprendimiento, previa, ruptura uterina u otra fuente. No retrasar por ecografía, Rh, corticoides o transfusión si no disponibles. No uterotónico o ácido tranexámico de posparto por defecto.",
+      "fuentes": [
+        "CO",
+        "COE",
+        "R63",
+        "ACOGE",
+        "R1",
+        "R6"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "entrega urgente",
+          "destino": "C30"
+        }
+      ]
+    },
+    {
+      "id": "C07",
+      "titulo": "Historia y examen",
+      "texto": "Edad gestacional por ecografía/fecha menstrual, embarazos previos, cesáreas, cirugía uterina, ectópico/infección previa, reproducción asistida, cantidad/duración, dolor, fiebre, síncope, expulsión de tejido, movimientos fetales y rotura de membranas. Examen abdominal; no tacto digital hasta excluir previa si pertinente.",
+      "fuentes": [
+        "NICE",
+        "CO",
+        "R63"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "inestabilidad o sospecha hemorragia grave",
+          "destino": "C04"
+        },
+        {
+          "condicion": "dolor intenso o signos peritoneales sin choque",
+          "destino": "C29"
+        },
+        {
+          "condicion": "infección probable",
+          "destino": "C08"
+        },
+        {
+          "condicion": "estable",
+          "destino": "C09"
+        }
+      ]
+    },
+    {
+      "id": "C08",
+      "titulo": "Sepsis o pérdida infectada",
+      "texto": "Cultivos si no retrasan; antibiótico IV de amplio espectro idealmente en primera hora si alta sospecha/choque. Soporte y control urgente de foco uterino por equipo competente; no esperar fiebre ni respuesta a antibiótico. T6.",
+      "fuentes": [
+        "SEPS",
+        "WHOSEP",
+        "R3",
+        "R7"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "referencia urgente",
+          "destino": "C30"
+        }
+      ]
+    },
+    {
+      "id": "C09",
+      "titulo": "Edad y ubicación gestacional",
+      "texto": "Primera evaluación <13 semanas: localizar gestación y establecer viabilidad. ≥13 semanas o fecha incierta con útero avanzado: revisión obstétrica, localizar placenta, no tacto digital si previa posible. No dejar semanas 13–23 sin ruta.",
+      "fuentes": [
+        "NICE",
+        "N201",
+        "R63",
+        "CO"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "<13 semanas",
+          "destino": "C10"
+        },
+        {
+          "condicion": "≥13 o edad incierta",
+          "destino": "C21"
+        }
+      ]
+    },
+    {
+      "id": "C10",
+      "titulo": "Estudios tempranos",
+      "texto": "Ecografía transvaginal por personal entrenado, beta-hCG cuantitativa y hemograma, grupo/Rh y anticuerpos según riesgo; examinar anexos y líquido libre. La ecografía abdominal es alternativa menos sensible. Si no hay acceso a imagen, referir.",
+      "fuentes": [
+        "NICE",
+        "COE"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "ectópico o hemoperitoneo sospechado",
+          "destino": "C11"
+        },
+        {
+          "condicion": "ubicación desconocida",
+          "destino": "C13"
+        },
+        {
+          "condicion": "intrauterina confirmada",
+          "destino": "C15"
+        },
+        {
+          "condicion": "imagen no disponible o duda urgente",
+          "destino": "C29"
+        }
+      ]
+    },
+    {
+      "id": "C11",
+      "titulo": "Ectópico sospechado o confirmado",
+      "texto": "Sin embarazo intrauterino confirmado, considerar ectópico hasta aclarar. Signos peritoneales, dolor significativo, masa anexial/hemoperitoneo o sangrado importante: cirugía urgente, no metotrexato empírico.",
+      "fuentes": [
+        "NICE",
+        "ACOGE",
+        "COE"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "inestable o signos de ruptura",
+          "destino": "C04"
+        },
+        {
+          "condicion": "estable",
+          "destino": "C12"
+        }
+      ]
+    },
+    {
+      "id": "C12",
+      "titulo": "Ectópico estable, selección especializada",
+      "texto": "Consulta ginecoobstetricia urgente. NICE considera expectante si clínicamente estable, sin dolor, masa tubárica <35 mm, sin latido y hCG ≤1000, considerar si >1000 y <1500; metotrexato o cirugía se eligen solo con diagnóstico confirmado y seguimiento garantizado. T4.",
+      "fuentes": [
+        "NICE",
+        "MTXR",
+        "ACOGE"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "cualquier criterio quirúrgico o falta de seguimiento",
+          "destino": "C29"
+        },
+        {
+          "condicion": "criterios conservadores confirmados por especialista",
+          "destino": "C29"
+        }
+      ]
+    },
+    {
+      "id": "C13",
+      "titulo": "Gestación de localización desconocida",
+      "texto": "No usar un único valor de beta-hCG ni su zona discriminatoria como prueba de localización o pérdida. Si estable, dos mediciones con intervalo cercano a48 h y ecografía/seguimiento organizado; síntomas pesan más que curva.",
+      "fuentes": [
+        "NICE"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "no garantiza retorno o empeora",
+          "destino": "C29"
+        },
+        {
+          "condicion": "seguimiento garantizado y medición serial",
+          "destino": "C14"
+        }
+      ]
+    },
+    {
+      "id": "C14",
+      "titulo": "Reevaluar localización",
+      "texto": "NICE: aumento >63%/48h sugiere gestación en desarrollo pero no descarta ectópico, ecografía 7–14 d (considerar antes hCG≥1500). Caída >50% no prueba resolución; prueba urinaria a14d y reevaluar si positiva. Cambio intermedio o frontera exacta: valoración clínica ≤24 h.",
+      "fuentes": [
+        "NICE"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "ubicación aún desconocida o cambio intermedio",
+          "destino": "C29"
+        },
+        {
+          "condicion": "empeora",
+          "destino": "C04"
+        },
+        {
+          "condicion": "intrauterina confirmada",
+          "destino": "C15"
+        },
+        {
+          "condicion": "ectópico confirmado",
+          "destino": "C11"
+        }
+      ]
+    },
+    {
+      "id": "C15",
+      "titulo": "Viabilidad intrauterina",
+      "texto": "No diagnosticar pérdida de forma precipitada. Ecografía transvaginal: longitud cráneo-rabadilla <7 mm sin latido o saco <25 mm vacío, repetir ≥7d; si alcanza umbral, segunda opinión y/o repetir ≥7d. Transabdominal sin embrión/latido, repetir ≥14d.",
+      "fuentes": [
+        "NICE"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "viable con sangrado leve",
+          "destino": "C16"
+        },
+        {
+          "condicion": "viabilidad incierta",
+          "destino": "C17"
+        },
+        {
+          "condicion": "pérdida confirmada",
+          "destino": "C18"
+        },
+        {
+          "condicion": "hemorragia grave",
+          "destino": "C04"
+        }
+      ]
+    },
+    {
+      "id": "C16",
+      "titulo": "Amenaza de pérdida",
+      "texto": "Gestación intrauterina viable. Explicar signos de alarma y revisar antecedentes de pérdida; NICE favorece progesterona vaginal micronizada 400 mg cada12h si embarazo intrauterino ecográfico, sangrado y ≥1 pérdida previa. Si latido, continuar hasta16 semanas. T2.",
+      "fuentes": [
+        "NICE",
+        "PRISM"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "sangrado persistente/intenso o dolor",
+          "destino": "C29"
+        },
+        {
+          "condicion": "leve y cumple seguimiento",
+          "destino": "C27"
+        }
+      ]
+    },
+    {
+      "id": "C17",
+      "titulo": "Viabilidad incierta",
+      "texto": "Programar ecografía repetida por personal competente, explicar que esperar el intervalo no perjudica una gestación viable. No administrar misoprostol o metotrexato sin diagnóstico confirmado; retorno urgente ante síntomas.",
+      "fuentes": [
+        "NICE"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "seguimiento no garantizado/deterioro",
+          "destino": "C29"
+        },
+        {
+          "condicion": "seguimiento confiable",
+          "destino": "C29"
+        }
+      ]
+    },
+    {
+      "id": "C18",
+      "titulo": "Pérdida confirmada",
+      "texto": "Valorar sangrado, estabilidad, infección, anemia, preferencias y acceso. Distinguir pérdida diferida de incompleta o completa; atención respetuosa, analgesia y consejería.",
+      "fuentes": [
+        "NICE",
+        "MIFE",
+        "SFP"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "choque/hemorragia",
+          "destino": "C04"
+        },
+        {
+          "condicion": "infección",
+          "destino": "C08"
+        },
+        {
+          "condicion": "estable sin complicaciones",
+          "destino": "C19"
+        }
+      ]
+    },
+    {
+      "id": "C19",
+      "titulo": "Opciones de manejo",
+      "texto": "Con diagnóstico confirmado y tras información y consentimiento, considerar expectante 7–14 días según NICE, medicación o aspiración por personal formado; evitar expectante si riesgo hemorragia/infección o seguimiento imposible.",
+      "fuentes": [
+        "NICE",
+        "SFP",
+        "CO1575"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "necesidad de intervención urgente o seguimiento imposible",
+          "destino": "C29"
+        },
+        {
+          "condicion": "manejo previo completado y estable",
+          "destino": "C20"
+        },
+        {
+          "condicion": "selección de manejo por especialista",
+          "destino": "C29"
+        }
+      ]
+    },
+    {
+      "id": "C20",
+      "titulo": "Confirmar resolución",
+      "texto": "Si ecografía previa no documentó gestación intrauterina, útero vacío no basta para pérdida completa; seguir localización desconocida. Si resolución corroborada, valorar Rh según semana y evento.",
+      "fuentes": [
+        "NICE"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "localización no confirmada",
+          "destino": "C13"
+        },
+        {
+          "condicion": "infección o sangrado persistente",
+          "destino": "C29"
+        },
+        {
+          "condicion": "resolución confirmada",
+          "destino": "C27"
+        }
+      ]
+    },
+    {
+      "id": "C21",
+      "titulo": "Sangrado después de 13 semanas",
+      "texto": "Revisión obstétrica de nivel apropiado incluso si leve; localizar placenta con ecografía. Guardar registro de movimiento y frecuencia fetal según edad y disponibilidad. No tacto digital hasta excluir previa, no amniotomía ni exploración instrumental innecesaria.",
+      "fuentes": [
+        "N201",
+        "R63",
+        "R27",
+        "CO"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "inestabilidad",
+          "destino": "C04"
+        },
+        {
+          "condicion": "estable",
+          "destino": "C22"
+        }
+      ]
+    },
+    {
+      "id": "C22",
+      "titulo": "Caracterizar fuente",
+      "texto": "Cantidad, dolor constante y tono uterino, contracciones, cicatriz uterina, rotura membranas, signos fetales. Diferenciar previa, desprendimiento, vasa previa, ruptura uterina, parto y fuente cervical. Ecografía placentaria si disponible sin retrasar referencia.",
+      "fuentes": [
+        "R63",
+        "R27",
+        "R27B",
+        "CO"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "previa o placenta baja sospechada",
+          "destino": "C23"
+        },
+        {
+          "condicion": "dolor/útero hipertónico",
+          "destino": "C24"
+        },
+        {
+          "condicion": "membranas rotas con sangrado y compromiso fetal",
+          "destino": "C25"
+        },
+        {
+          "condicion": "sospecha ruptura uterina",
+          "destino": "C26"
+        },
+        {
+          "condicion": "otra o incierta",
+          "destino": "C29"
+        }
+      ]
+    },
+    {
+      "id": "C23",
+      "titulo": "Placenta previa o espectro acreta",
+      "texto": "Sangrado puede ser indoloro. No tacto digital; ecografía transvaginal por experto es útil. Cicatriz uterina o cirugía previa aumentan sospecha acreta; hospital con obstetricia, anestesia, hemoterapia y neonatología.",
+      "fuentes": [
+        "R27",
+        "R63",
+        "CO"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "referencia hospitalaria",
+          "destino": "C29"
+        }
+      ]
+    },
+    {
+      "id": "C24",
+      "titulo": "Desprendimiento placentario",
+      "texto": "Dolor continuo, hipertonía, contracciones, sangrado oculto o alteración fetal. Ecografía normal no excluye. Valorar coagulación/fibrinógeno y choque; mantener traslado urgente para decisión de parto.",
+      "fuentes": [
+        "R63",
+        "CO"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "urgencia",
+          "destino": "C30"
+        }
+      ]
+    },
+    {
+      "id": "C25",
+      "titulo": "Vasa previa",
+      "texto": "Sangrado tras rotura de membranas con deterioro fetal agudo puede ser pérdida sanguínea fetal aunque madre estable. No esperar pruebas para confirmar sangre fetal; requiere capacidad de cesárea y reanimación neonatal urgente.",
+      "fuentes": [
+        "R27B",
+        "R63"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "urgencia",
+          "destino": "C30"
+        }
+      ]
+    },
+    {
+      "id": "C26",
+      "titulo": "Ruptura uterina",
+      "texto": "Dolor brusco, alteración fetal, sangrado, pérdida de estación o choque, especialmente con cicatriz; puede ser oculta. Control quirúrgico urgente.",
+      "fuentes": [
+        "CO",
+        "R63"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "urgencia",
+          "destino": "C30"
+        }
+      ]
+    },
+    {
+      "id": "C27",
+      "titulo": "RhD y prevención",
+      "texto": "Revisar grupo/Rh, sensibilización, edad y evento. Documentar diferencias: NICE2026 <12 semanas no anti-D para ectópico/pérdida/amenaza; 12+0–12+6 manejo médico o quirúrgico ≥250UI; considerar en amenaza intensa/recurrente. CO1575 aplica IVE, 300µg ≥12 semanas si elegible; no trasladar a todo sangrado. T5.",
+      "fuentes": [
+        "NICE",
+        "N201",
+        "CO1575",
+        "SMFMD",
+        "RHIG",
+        "RHOG"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "requiere profilaxis/decisión no resuelta o seguimiento inseguro",
+          "destino": "C29"
+        },
+        {
+          "condicion": "caso temprano elegible y plan documentado",
+          "destino": "C28"
+        }
+      ]
+    },
+    {
+      "id": "C28",
+      "titulo": "Alta excepcional temprana",
+      "texto": "Solo estabilidad persistente, hemorragia escasa o resuelta, gestación viable confirmada o pérdida completa confirmada, no infección/ectópico, dolor controlado, Rh revisado y control seguro. Explicar retorno por dolor intenso, síncope, fiebre o sangrado creciente; apoyo emocional y anticoncepción o prenatal según preferencia.",
+      "fuentes": [
+        "NICE",
+        "CO1575"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "todos criterios",
+          "destino": "C32"
+        },
+        {
+          "condicion": "alguno ausente",
+          "destino": "C29"
+        }
+      ]
+    },
+    {
+      "id": "C29",
+      "titulo": "Valoración obstétrica o referencia",
+      "texto": "Coordinar evaluación con centro resolutivo; si riesgo de prematuridad y hospitalización, considerar corticoide antenatal según edad, infección y capacidad neonatal (T7), nunca demorar parto indicado. Si no existe ecografía/seguimiento confiable, no dar alta improvisada.",
+      "fuentes": [
+        "N201",
+        "WHOACS",
+        "CO",
+        "R63"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "entrega",
+          "destino": "C30"
+        }
+      ]
+    },
+    {
+      "id": "C30",
+      "titulo": "Entrega y disposición",
+      "texto": "Documentar edad, lateralidad/localización, signos vitales, pérdida, diuresis, hallazgos, exámenes, Rh, fármacos/dosis/hora, respuesta y motivo. Centro receptor define intervención/observación y seguimiento.",
+      "fuentes": [
+        "CO",
+        "CO3280",
+        "R63"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "fin",
+          "destino": "C31"
+        }
+      ]
+    },
+    {
+      "id": "C31",
+      "titulo": "Fin fase inicial, hospital",
+      "texto": "Continuidad obstétrica y neonatal según cuadro, sin alta automática.",
+      "fuentes": [
+        "CO",
+        "R63"
+      ],
+      "tipo": "terminal",
+      "salidas": []
+    },
+    {
+      "id": "C32",
+      "titulo": "Seguimiento ambulatorio pactado",
+      "texto": "Si gestación viable continuar prenatal; tras pérdida confirmada seguir resultado clínico y prueba indicada, apoyo y señales de alarma. Si empeora retornar inmediatamente.",
+      "fuentes": [
+        "NICE",
+        "CO1575"
+      ],
+      "tipo": "terminal",
+      "salidas": []
+    },
+    {
+      "id": "C33",
+      "titulo": "Posparto",
+      "texto": "Usar ruta específica Hemorragia posparto para sangrado después del nacimiento; no trasladar uterotónicos ni esquema de tranexámico a anteparto.",
+      "fuentes": [
+        "CO3280",
+        "R1",
+        "R6"
+      ],
+      "tipo": "terminal",
+      "salidas": []
+    }
+  ],
+  "tarjetas": [
+    {
+      "id": "T1",
+      "indicacion": "Soporte hemorrágico",
+      "pauta": "Cristaloides isotónicos calentados, reevaluación estrecha; CO3280 código rojo obstétrico describe bolos de 500mL titulados cada5min en choque posparto (contraste), no carga fija anteparto. Hemoderivados tempranos según laboratorio/estado y protocolo; no esperar isotermia o pruebas para orientar rescate.",
+      "fuentes": [
+        "CO3280",
+        "CO",
+        "R63",
+        "R1",
+        "R6"
+      ],
+      "restriccion": "No importar TXA 1g posparto ni uterotónicos a sangrado antes del nacimiento. No retrasar control definitivo."
+    },
+    {
+      "id": "T2",
+      "indicacion": "Progesterona amenaza de pérdida",
+      "pauta": "NICE: progesterona micronizada vaginal 400mg cada12h si sangrado, gestación intrauterina confirmada ecográficamente y antecedente de pérdida; si latido confirmado, continuar hasta16 semanas.",
+      "fuentes": [
+        "NICE",
+        "PRISM"
+      ],
+      "restriccion": "No para localización o viabilidad incierta, ectópico, todas las amenazas o formulaciones equivalentes no verificadas."
+    },
+    {
+      "id": "T3",
+      "indicacion": "Pérdida temprana confirmada",
+      "pauta": "NICE pérdida diferida: mifepristona 200mg oral y 48h después misoprostol 800µg vaginal/oral/sublingual salvo expulsión previa. Pérdida incompleta: misoprostol 600µg única dosis, 800µg alternativa, no mifepristona rutinaria. Control si no sangra 48h y prueba urinaria a3 semanas o antes si síntomas.",
+      "fuentes": [
+        "NICE",
+        "SFP",
+        "MIFE",
+        "R4",
+        "R5"
+      ],
+      "restriccion": "Esquemas de contraste, no extrapolar IVE, ectópico, gestación viable/incierta o hemorragia/sepsis; consentimiento, capacidad de evacuación, verificación producto y seguimiento."
+    },
+    {
+      "id": "T4",
+      "indicacion": "Metotrexato, selección especialista",
+      "pauta": "Ectópico tubárico confirmado, no roto, sin dolor significativo, masa <35mm, sin latido, no gestación intrauterina, retorno garantizado. NICE ofrece tratamiento médico si hCG<1500; médico o cirugía 1500–<5000 en seleccionadas; cirugía primero ≥5000, masa≥35, latido, dolor o seguimiento imposible. Contraste monodosis 50mg/m² IM, hCG días4/7 y semanal, descenso insuficiente 15% requiere revisión; no redosificar automáticamente.",
+      "fuentes": [
+        "NICE",
+        "MTX",
+        "MTXR",
+        "ACOGE"
+      ],
+      "restriccion": "No en diagnóstico incierto, inestabilidad, embarazo intrauterino, lactancia, disfunción renal/hepática o citopenia. Hemograma, creatinina y perfil hepático antes; interacciones y preparado citotóxico requieren protocolo especialista."
+    },
+    {
+      "id": "T5",
+      "indicacion": "Anti-D según evento",
+      "pauta": "NICE2026 no en ≤11+6 semanas para pérdida/ectópico/amenaza. 12+0–12+6 manejo médico o quirúrgico ≥250UI=50µg, considerar amenaza intensa/recurrente. CO1575 IVE ≥12 semanas 300µg=1500UI en elegibles. Ficha Rhophylac complicaciones obstétricas dentro72h 300µg IV/IM; RhoGAM solo IM. >15mL hematíes fetales exige ajuste por banco de sangre.",
+      "fuentes": [
+        "NICE",
+        "CO1575",
+        "N201",
+        "RHIG",
+        "RHOG",
+        "SMFMD"
+      ],
+      "restriccion": "No administrar para corregir sensibilización ya establecida ni a persona RhD positiva. Diferenciar indicación y producto; no demorar traslado. No usar test Kleihauer en ámbito temprano NICE; en hemorragia tardía, cuantificación especializada."
+    },
+    {
+      "id": "T6",
+      "indicacion": "Infección uterina/sepsis",
+      "pauta": "Antibiótico IV amplio sin demora. Contraste OMS: ampicilina 2g IV cada6h + gentamicina 5mg/kg IV cada24h + metronidazol 500mg IV cada8h. Individualizar renal, alergia, resistencia, foco y disponibilidad; considerar alternativas de protocolo local y especialista, no esperar esquema completo para traslado.",
+      "fuentes": [
+        "WHOSEP",
+        "SEPS",
+        "R3",
+        "R7"
+      ],
+      "restriccion": "No receta local: verificar presentación, dilución, velocidad y dosis según renal; no usar dos esquemas ni duración fija sin control de foco. Evacuación/drenaje urgente por equipo competente."
+    },
+    {
+      "id": "T7",
+      "indicacion": "Corticoide antenatal seleccionado",
+      "pauta": "OMS embarazo24–34 semanas, parto probable en7 días, edad confiable, sin infección y capacidad de parto/reanimación neonatal: betametasona 12mg IM cada24h ×2 o dexametasona 6mg IM cada12h ×4 (total24mg, no ambos). NICE sangrado inexplicado hospitalizado considera si parto probable dentro48h.",
+      "fuentes": [
+        "WHOACS",
+        "WHOC",
+        "N201",
+        "R27"
+      ],
+      "restriccion": "No demorar parto/traslado por completar esquema, no tocolisis ante compromiso materno/fetal. Preparación, presentación, vía y criterios institucionales por validar."
+    }
+  ],
+  "hallazgos": [
+    {
+      "id": "H01",
+      "titulo": "Identidad",
+      "barrera": "Sangrado durante embarazo, no hemorragia posparto. Sangrado temprano y tardío requieren ramas separadas sin vacío de 13 a23 semanas.",
+      "fuentes": [
+        "CO",
+        "N201",
+        "R63",
+        "R1"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H02",
+      "titulo": "Estabilidad",
+      "barrera": "Hemorragia oculta y compensación materna: presión inicial o hemoglobina normales no excluyen choque. Atención materna prioritaria, no retrasar control foco.",
+      "fuentes": [
+        "R63",
+        "CO3280"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H03",
+      "titulo": "Paro",
+      "barrera": "AHA2025 desplazamiento manual uterino si altura umbilical o superior y objetivo parto reanimación a5min por equipo. No sustituir maniobras con traslado ni instrucciones procedimentales sin capacidad.",
+      "fuentes": [
+        "AHA"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H04",
+      "titulo": "Cristaloides y sangre",
+      "barrera": "Código rojo 3280 bolos500mL cada5min en contexto posparto; no regla fija anteparto. Valorar perfusión, sangre y control hemorragia; no dilución excesiva ni demorar hemostasia.",
+      "fuentes": [
+        "CO3280",
+        "R63",
+        "R1"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H05",
+      "titulo": "No extrapolar TXA",
+      "barrera": "3280/OMS pauta tranexámico posparto tras nacimiento. No aplicar a toda hemorragia gestacional ni uterotónicos para previa, desprendimiento o ectópico.",
+      "fuentes": [
+        "CO3280",
+        "R1",
+        "R6"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H06",
+      "titulo": "Ectópico",
+      "barrera": "Sin ubicación documentada, no excluir por hCG baja/descenso ni ausencia de riesgo; embarazo intrauterino no excluye heterotópico si reproducción asistida/síntomas.",
+      "fuentes": [
+        "NICE",
+        "ACOGE"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H07",
+      "titulo": "Curva hCG",
+      "barrera": "48h: >63% aumento o >50% descenso orientan, no diagnostican. Fronteras exactas y valores intermedios, revisión clínica; síntomas prevalecen.",
+      "fuentes": [
+        "NICE"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H08",
+      "titulo": "Viabilidad",
+      "barrera": "Umbrales ecográficos 7mm embrión/25mm saco, segunda opinión y/o repetir ≥7d transvaginal; ≥14d transabdominal, no diagnóstico por fecha menstrual sola.",
+      "fuentes": [
+        "NICE"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H09",
+      "titulo": "Metotrexato",
+      "barrera": "NICE solo diagnóstico definitivo y criterios, masa<35 y hCG<1500, elección 1500–<5000, cirugía ≥5000 o alto riesgo. No uso en PUL.",
+      "fuentes": [
+        "NICE",
+        "ACOGE"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H10",
+      "titulo": "Seguimiento ectópico",
+      "barrera": "Expectante estable sin dolor, hCG ≤1000 y considerar 1000–<1500 con masa<35, sin latido, retornos. Metotrexato 50mg/m² día0 y control día4/7, descenso15% comparador; no repetir por algoritmo ni sin seguimiento.",
+      "fuentes": [
+        "NICE",
+        "MTX",
+        "MTXR"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H11",
+      "titulo": "Progesterona",
+      "barrera": "PRISM 75 vs72% nacido vivo ≥34 semanas, p0,08 en conjunto; NICE restringe a antecedente pérdida e intrauterina confirmada. No uso universal.",
+      "fuentes": [
+        "NICE",
+        "PRISM"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H12",
+      "titulo": "Pérdida confirmada",
+      "barrera": "Expectante 7–14d NICE si no riesgo; SFP permite hasta8 semanas en seleccionadas, no trasladar a contexto rural sin retorno. Evacuación urgente si sepsis/hemorragia.",
+      "fuentes": [
+        "NICE",
+        "SFP",
+        "SEPS"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H13",
+      "titulo": "Mifepristona y misoprostol",
+      "barrera": "Schreiber ECA300: expulsión 83,8% vs67,1%; NICE diferida 200mg oral +800µg a48h; SFP intervalo7–48h. Incompleta 600/800µg sin mifepristona rutinaria. No trasladar pauta de IVE a pérdida ni activar sin revisión local.",
+      "fuentes": [
+        "MIFE",
+        "NICE",
+        "SFP",
+        "R4",
+        "R5"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H14",
+      "titulo": "Anti-D actualización 2026",
+      "barrera": "NICE 1.18.1 no profilaxis hasta11+6 en ectópico/pérdida/amenaza. 12+0–12+6 ≥250UI médico/quirúrgico, considerar amenaza intensa/recurrente. Reemplaza antigua regla solo quirúrgica. No extender indiscriminadamente a 13+ semanas.",
+      "fuentes": [
+        "NICE"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H15",
+      "titulo": "Discrepancia internacional",
+      "barrera": "SMFM2024 ofrecer RhD/RhIg <12 cuando factible sin barrera en pérdida/aborto; OMS2025 no rutinaria en aborto inducido <12; ACOG2024 actualización limitada a aborto/pérdida <12. Cohorte506 citometría no desenlace sensibilización clínica, no prueba ectópico.",
+      "fuentes": [
+        "SMFMD",
+        "WHOAB",
+        "ACOGD",
+        "RHST"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H16",
+      "titulo": "Normativa colombiana actual",
+      "barrera": "Resolución1575/2026 final modifica 4.2 de 3280 y 051; IVE 300µg en elegibles ≥12 semanas, no rutina <12. No usar proyecto sin número ni extrapolar todo sangrado espontáneo.",
+      "fuentes": [
+        "CO1575",
+        "CO051"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H17",
+      "titulo": "RhIg dosis y vía",
+      "barrera": "250UI=50µg, 500UI=100µg, 1500UI=300µg. Rhophylac IV/IM vs RhoGAM solo IM. Referencia 72h, ajustar si >15mL hematíes fetales; RCOG63 histórico ≥500UI a partir20+ y cuantificar >4mL. No equiparar presentaciones, no cálculo automático y confirmar Rh/anticuerpos.",
+      "fuentes": [
+        "NICE",
+        "R63",
+        "RHIG",
+        "RHOG"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H18",
+      "titulo": "Tacto digital",
+      "barrera": "En sangrado tardío, evitar tacto digital hasta excluir previa; especuloscopia por competente si adecuada y no retrasa; no amniotomía en sospecha vasa previa.",
+      "fuentes": [
+        "R63",
+        "R27B"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H19",
+      "titulo": "Placenta previa/accreta",
+      "barrera": "RCOG27a nueva 2026 confirmada, enlace de contenido devuelve un artículo cardiológico discordante; no se verificó texto completo. No importar umbrales de parto de edición2018 como vigentes.",
+      "fuentes": [
+        "R27",
+        "R27P",
+        "CO"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H20",
+      "titulo": "Desprendimiento",
+      "barrera": "Diagnóstico clínico, ecografía normal no excluye. Sangrado oculto y coagulopatía; urgente. Test Kleihauer no diagnostica desprendimiento.",
+      "fuentes": [
+        "R63",
+        "CO"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H21",
+      "titulo": "Vasa previa y ruptura",
+      "barrera": "Compromiso fetal con madre estable puede ser hemorragia fetal tras rotura membranas; ruptura uterina puede tener hemorragia oculta. No alta ni esperar imagen confirmatoria ante sospecha grave.",
+      "fuentes": [
+        "R27B",
+        "CO",
+        "R63"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H22",
+      "titulo": "Sepsis",
+      "barrera": "SMFM2023 prioriza antibiótico ≤1h si alta probabilidad/choque y control de fuente uterina urgente sin importar edad. OMS triple esquema histórico requiere conciliación y no retrasar evacuación; no duración universal.",
+      "fuentes": [
+        "SEPS",
+        "WHOSEP",
+        "R3",
+        "R7"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H23",
+      "titulo": "Prematuridad",
+      "barrera": "OMS 24–34 semanas, parto probable ≤7d, sin infección, asistencia madre/neonato. NICE hospital si parto probable ≤48h. No demorar parto indicado por esteroide, ni tocolisis con compromiso.",
+      "fuentes": [
+        "WHOACS",
+        "WHOC",
+        "N201"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H24",
+      "titulo": "Alta y referencia",
+      "barrera": "Solo casos tempranos estables de diagnóstico aclarado, sin ectópico, infección o sangrado importante, plan Rh y seguimiento fiable. Sangrado >13 semanas requiere revisión secundaria; no alta local rutinaria.",
+      "fuentes": [
+        "NICE",
+        "N201",
+        "CO"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H25",
+      "titulo": "Capacidad y aprobación",
+      "barrera": "No se verificaron inserto y stock de anti-D, progesterona, metotrexato, mifepristona, misoprostol o esteroides para esta indicación; contrastes no activados. Priorizar validación clínica y recursos locales.",
+      "fuentes": [
+        "CO3280",
+        "CO1575",
+        "R4",
+        "R5"
+      ],
+      "estado": "pendiente de validación"
+    }
+  ],
+  "barreras": {
+    "H01": false,
+    "H02": false,
+    "H03": false,
+    "H04": false,
+    "H05": false,
+    "H06": false,
+    "H07": false,
+    "H08": false,
+    "H09": false,
+    "H10": false,
+    "H11": false,
+    "H12": false,
+    "H13": false,
+    "H14": false,
+    "H15": false,
+    "H16": false,
+    "H17": false,
+    "H18": false,
+    "H19": false,
+    "H20": false,
+    "H21": false,
+    "H22": false,
+    "H23": false,
+    "H24": false,
+    "H25": false
+  },
+  "fuentes": {
+    "CO": {
+      "titulo": "Colombia Guía atención complicaciones hemorrágicas del embarazo, §5.2 p19",
+      "url": "https://minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/VS/PP/28Atencion%20de%20las%20hemorragias%20embarazo.PDF",
+      "alcance": "Documento nacional histórico; previa, desprendimiento y ruptura requieren hospital alta complejidad."
+    },
+    "COE": {
+      "titulo": "Minsalud Guía urgencias tomo II 2009 pp342–345",
+      "url": "https://www.minsalud.gov.co/Documentos%20y%20Publicaciones/Gu%C3%ADa%20para%20manejo%20de%20urgencias%20tomo%20II.pdf#page=344",
+      "alcance": "Contraste histórico: ectópico y referencia, no adoptar retraso analgésico."
+    },
+    "CO3280": {
+      "titulo": "Colombia Resolución 3280/2018 ruta materno-perinatal, §4.9.4 y anexos",
+      "url": "https://www2.minsalud.gov.co/Normatividad_Nuevo/Resoluci%C3%B3n%20No.%203280%20de%2020183280.pdf",
+      "alcance": "Código rojo y capacidad baja complejidad; separar pauta específicamente posparto."
+    },
+    "CO1575": {
+      "titulo": "Colombia Resolución 1575/2026, anexo §4.2",
+      "url": "https://normograma.supersalud.gov.co/compilacion/docs/resolucion_minsaludps_1575_2026.htm",
+      "alcance": "Acto final, actualiza numeral IVE de 3280/051; anti-D en IVE ≥12 semanas y no rutinaria <12; no extrapolar toda hemorragia."
+    },
+    "CO051": {
+      "titulo": "Colombia Resolución 051/2023, pp19 y24",
+      "url": "https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/DE/DIJ/resolucion-051-de-2023.pdf",
+      "alcance": "Antecedente de IVE, anexo actualizado por 1575/2026."
+    },
+    "NICE": {
+      "titulo": "NICE NG126 actualización 2026, §§1.6–1.18",
+      "url": "https://www.nice.org.uk/guidance/ng126/resources/ectopic-pregnancy-and-miscarriage-diagnosis-and-initial-management-pdf-66141662244037",
+      "alcance": "Viabilidad, localización, pérdida, ectópico, anti-D actualizado."
+    },
+    "N201": {
+      "titulo": "NICE NG201, §§1.4.16–1.4.20",
+      "url": "https://www.nice.org.uk/guidance/ng201/resources/antenatal-care-pdf-66143709695941",
+      "alcance": "Sangrado inexplicado después de 13 semanas, evaluación secundaria, anti-D, localización placentaria."
+    },
+    "R63": {
+      "titulo": "RCOG Green-top 63, 2011, pp7–12",
+      "url": "https://www.rcog.org.uk/media/pwdi1tef/gtg_63.pdf",
+      "alcance": "Hemorragia anteparto ≥24 semanas; actualización en desarrollo, no tacto digital antes de excluir previa y ecografía no descarta desprendimiento."
+    },
+    "R27": {
+      "titulo": "RCOG Green-top 27a edición 2026",
+      "url": "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/placenta-praevia-and-placenta-accreta-diagnosis-and-management-green-top-guideline-no-27a/",
+      "alcance": "Versión vigente confirmada; enlace Wiley devuelve contenido discordante, no afirmar lectura de texto completo."
+    },
+    "R27P": {
+      "titulo": "Jauniaux et al 2026 PMID42374711",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42374711/",
+      "alcance": "Confirma DOI 10.1111/1471-0528.70239 y edición; no umbrales nuevos deducidos."
+    },
+    "R27B": {
+      "titulo": "RCOG 27b vasa previa, 2018 revisada 2024",
+      "url": "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/vasa-praevia-diagnosis-and-management-green-top-guideline-27b/",
+      "alcance": "Sangrado tras membranas y compromiso fetal, urgencia quirúrgica."
+    },
+    "ACOGE": {
+      "titulo": "ACOG PB193 2018 PMID29470343",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29470343/",
+      "alcance": "Ectópico inestable requiere cirugía urgente; resumen, no acceso completo."
+    },
+    "MTX": {
+      "titulo": "Kirk et al 2007, PMID17088266",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17088266/",
+      "alcance": "Validación del descenso 15% días4–7, pauta 50 mg/m²."
+    },
+    "MTXR": {
+      "titulo": "Jurkovic et al 2017 PMID27731538",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27731538/",
+      "alcance": "Ensayo controlado en ectópico tubárico estable hCG bajo, no universalizar metotrexato."
+    },
+    "PRISM": {
+      "titulo": "Coomarasamy et al 2019 PMID31067371",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31067371/",
+      "alcance": "Progesterona vaginal 400 mg dos veces/día; sin beneficio global significativo."
+    },
+    "MIFE": {
+      "titulo": "Schreiber et al 2018 PMID29874535",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29874535/",
+      "alcance": "ECA pérdida temprana confirmada, combinación comparada con misoprostol solo."
+    },
+    "SFP": {
+      "titulo": "Society of Family Planning 2025 PMID39710335",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39710335/",
+      "alcance": "Manejo expectante/médico/procedimental; regímenes contrastados."
+    },
+    "ACOGD": {
+      "titulo": "ACOG actualización anti-D 2024 PMID39255498",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39255498/",
+      "alcance": "Alcance aborto/pérdida <12 semanas; resumen no especifica todas excepciones."
+    },
+    "SMFMD": {
+      "titulo": "SMFM 2024 anti-D PMID38417536",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38417536/",
+      "alcance": "Ofrecer grupo Rh y profilaxis cuando sea factible, sin barreras."
+    },
+    "WHOAB": {
+      "titulo": "OMS guía aborto segunda edición 2025 R8",
+      "url": "https://iris.who.int/bitstream/handle/10665/382157/9789240104204-eng.pdf?sequence=1#page=82",
+      "alcance": "No anti-D rutinaria en aborto médico/quirúrgico <12; estándar ≥12."
+    },
+    "RHST": {
+      "titulo": "Horvath et al 2023 PMID37750879",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37750879/",
+      "alcance": "Cohorte citometría 506 abortos inducidos, desenlace sustituto, no generalizar ectópico."
+    },
+    "RHIG": {
+      "titulo": "DailyMed Rhophylac 300 µg/1500UI",
+      "url": "https://www.dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=c1b5d801-336f-4541-a7d9-a8d4a110a4cc&type=display",
+      "alcance": "Complicaciones obstétricas, 72h, IV/IM según producto, hemorragia fetomaterna >15mL hematíes."
+    },
+    "RHOG": {
+      "titulo": "DailyMed RhoGAM 300 µg/1500UI",
+      "url": "https://www.dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=d87e4d0b-2442-4135-b3f9-5c4f74845b87&type=display",
+      "alcance": "Solo IM, no intercambiar vía."
+    },
+    "SEPS": {
+      "titulo": "SMFM Consult 67 sepsis materna 2023 PMID37236495",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37236495/",
+      "alcance": "Antibióticos idealmente ≤1h, control foco uterino urgente, reanimación individual."
+    },
+    "WHOSEP": {
+      "titulo": "OMS manual formación manejo aborto incompleto p64",
+      "url": "https://cdn.who.int/media/docs/default-source/mca-documents/maternal-nb/managing-incomplete-abortion-module_6.pdf?download=true#page=71",
+      "alcance": "Comparador histórico antibiótico amplio, evacuación y remisión."
+    },
+    "WHOACS": {
+      "titulo": "OMS recomendaciones corticoide antenatal 2022 R1 y1.9",
+      "url": "https://iris.who.int/bitstream/handle/10665/363131/9789240057296-eng.pdf#page=10",
+      "alcance": "24–34 semanas, parto probable en7d, sin infección y capacidad materno-neonatal, 24mg totales IM."
+    },
+    "WHOC": {
+      "titulo": "OMS manual clínico 2020 p27",
+      "url": "https://iris.who.int/bitstream/handle/10665/331736/WHO-2019-nCoV-SARI_toolkit-2020.1-eng.pdf#page=41",
+      "alcance": "Betametasona12mg/24h×2 o dexametasona6mg/12h×4 IM; no combinar."
+    },
+    "AHA": {
+      "titulo": "AHA 2025 paro en embarazo",
+      "url": "https://cpr.heart.org/-/media/CPR-Files/CPR-Guidelines-Files/2025-Algorithms/Algorithm-SC-ACLS-CA-in-Pregnancy-250620.pdf",
+      "alcance": "Compresiones, desplazamiento uterino, equipo y parto de reanimación por personal competente."
+    }
+  },
+  "referencias": {
+    "R1": {
+      "path": "docs/revision-clinica/hemorragia-posparto-candidato-integrado-v1.md",
+      "sha": "73949ba2d1db2bfd5b299e22b7d35bfc448743ea"
+    },
+    "R2": {
+      "path": "docs/revision-clinica/disminucion-movimientos-fetales-candidato-integrado-v1.md",
+      "sha": "6435f22994c118e3d22bbc2599f618e3469c61b0"
+    },
+    "R3": {
+      "path": "docs/revision-clinica/sepsis-y-choque-septico-candidato-integrado-v2.md",
+      "sha": "b55a6b7f74abf8e6e866ca9f039c93f66fd168de"
+    },
+    "R4": {
+      "path": "docs/revision-clinica/vademecum-productos-misoprostol.json",
+      "sha": "fa0777c279ce821e671e745b2601cd45eb945dc6"
+    },
+    "R5": {
+      "path": "docs/revision-clinica/misoprostol-control-documental.json",
+      "sha": "d4f9708118c1c98d210829b1f66d6dee471448a5"
+    },
+    "R6": {
+      "path": "docs/revision-clinica/vademecum-productos-acido-tranexamico.json",
+      "sha": "7b53f83527abbd9529c09d679c3f0141ca7552b2"
+    },
+    "R7": {
+      "path": "docs/revision-clinica/vademecum-metronidazol-iv-colombia.json",
+      "sha": "a56316a4a82d81e0b45939efa9c5fc7ccd1175ee"
+    }
+  },
+  "criterios_alta": [
+    "estabilidad_sostenida",
+    "sangrado_escaso_o_resuelto",
+    "diagnostico_intrauterino_claro_o_perdida_completa",
+    "sin_ectopico",
+    "sin_infeccion",
+    "dolor_controlado",
+    "rh_revisado",
+    "seguimiento_y_retorno_seguro",
+    "decision_medica"
+  ],
+  "umbrales_documentales": {
+    "temprano_límite_sem": 13,
+    "nice_anti_d_no_hasta_dias": 83,
+    "nice_anti_d_oferta_desde_dias": 84,
+    "nice_anti_d_oferta_hasta_dias": 90,
+    "nice_anti_d_min_ui": 250,
+    "nice_anti_d_min_ug": 50,
+    "co_ive_anti_d_ug": 300,
+    "co_ive_anti_d_ui": 1500,
+    "rhig_h": 72,
+    "rhig_ml_hematíes": 15,
+    "rcog_anti_d_ui": 500,
+    "hcg_intervalo_h": 48,
+    "hcg_subida_gt_pct": 63,
+    "hcg_baja_gt_pct": 50,
+    "hcg_ubicacion_recheck_d": [
+      7,
+      14
+    ],
+    "hcg_revision_h": 24,
+    "eco_crl_mm": 7,
+    "eco_saco_mm": 25,
+    "eco_tv_d": 7,
+    "eco_ta_d": 14,
+    "ectopico_masa_lt_mm": 35,
+    "ectopico_expectante_le": 1000,
+    "ectopico_mtx_lt": 1500,
+    "ectopico_cirugia_ge": 5000,
+    "mtx_mg_m2": 50,
+    "mtx_dias": [
+      4,
+      7
+    ],
+    "mtx_descenso_pct": 15,
+    "progesterona_mg": 400,
+    "progesterona_h": 12,
+    "progesterona_fin_sem": 16,
+    "mife_mg": 200,
+    "miso_diferida_ug": 800,
+    "miso_incompleta_ug": 600,
+    "miso_alternativa_ug": 800,
+    "mife_intervalo_h": 48,
+    "perdida_test_sem": 3,
+    "ampicilina_mg": 2000,
+    "ampicilina_h": 6,
+    "gentamicina_mg_kg": 5,
+    "gentamicina_h": 24,
+    "metronidazol_mg": 500,
+    "metronidazol_h": 8,
+    "abx_ideal_h": 1,
+    "betametasona_mg": 12,
+    "betametasona_h": 24,
+    "betametasona_dosis": 2,
+    "dexametasona_mg": 6,
+    "dexametasona_h": 12,
+    "dexametasona_dosis": 4,
+    "esteroides_total_mg": 24,
+    "who_acs_sem": [
+      24,
+      34
+    ],
+    "who_acs_dias": 7,
+    "aha_parto_objetivo_min": 5,
+    "no_activacion": true
+  }
+}
