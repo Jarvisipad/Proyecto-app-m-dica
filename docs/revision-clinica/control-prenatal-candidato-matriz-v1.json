@@ -1,0 +1,1217 @@
+{
+  "version": 1,
+  "ruta": [
+    "Consulta externa",
+    "Salud materna e infantil",
+    "Control prenatal"
+  ],
+  "fecha_revision": "2027-01-01",
+  "padre": "d5278bf1ad285e14fc02dffbff275065a890c327",
+  "base_html": "20f0fa216eacd877463931d62d762bc5723aef22",
+  "solo_documental": true,
+  "aprobado": false,
+  "motor_modificado": false,
+  "dosis_activadas": false,
+  "entrada": "C01",
+  "nodos": [
+    {
+      "id": "C01",
+      "titulo": "Ingreso",
+      "texto": "Confirmar embarazo y motivo. Vincular pronto tras retraso menstrual, idealmente antes de 10 semanas. No rechazar captación tardía, barreras de acceso o llegada tarde.",
+      "fuentes": [
+        "CO",
+        "C22",
+        "IVE"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "urgencia o alarma",
+          "destino": "C02"
+        },
+        {
+          "condicion": "sin alarma",
+          "destino": "C03"
+        }
+      ]
+    },
+    {
+      "id": "C02",
+      "titulo": "Triage obstétrico",
+      "texto": "Sangrado, dolor intenso, síncope, dificultad respiratoria, convulsiones, cefalea intensa/visión alterada/epigastralgia, fiebre con mal estado, rotura membranas, contracciones prematuras o reducción movimientos: evaluación obstétrica urgente, estabilización y referencia según cuadro.",
+      "fuentes": [
+        "CO",
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "referencia urgente",
+          "destino": "C27"
+        }
+      ]
+    },
+    {
+      "id": "C03",
+      "titulo": "Autonomía y fecha",
+      "texto": "Entrevistar en privado, ofrecer consejería sobre opciones conforme 1575/2026; si solicita IVE, canalizar sin retraso. Registrar fecha última menstruación confiable, ciclos y ecografía temprana; discrepancia requiere datación obstétrica, no recalcular por tamaño tardío.",
+      "fuentes": [
+        "CO",
+        "IVE",
+        "WHO",
+        "NICE"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "interrupción solicitada",
+          "destino": "C28"
+        },
+        {
+          "condicion": "continúa embarazo",
+          "destino": "C04"
+        }
+      ]
+    },
+    {
+      "id": "C04",
+      "titulo": "Historia integral",
+      "texto": "Antecedentes médicos, medicamentos y alergias, obstétricos (cesáreas, preeclampsia, pérdida, ectópico, parto prematuro, hemorragia), familiares, trombosis, enfermedades infecciosas, hábitos, contexto rural, red de apoyo y transporte. Revisar fármacos por seguridad fetal, sin suspender abruptamente tratamiento esencial.",
+      "fuentes": [
+        "CO",
+        "NICE"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "continúa",
+          "destino": "C05"
+        }
+      ]
+    },
+    {
+      "id": "C05",
+      "titulo": "Evaluación psicosocial",
+      "texto": "Valorar violencia, depresión, sustancias, apoyo y barreras; escala Herrera y Hurtado cada trimestre. Si riesgo para seguridad o ideación suicida, evaluación urgente; adolescente acompañamiento multidisciplinario.",
+      "fuentes": [
+        "CO",
+        "C22"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "peligro inmediato",
+          "destino": "C02"
+        },
+        {
+          "condicion": "riesgo sin emergencia",
+          "destino": "C06"
+        },
+        {
+          "condicion": "sin riesgo",
+          "destino": "C06"
+        }
+      ]
+    },
+    {
+      "id": "C06",
+      "titulo": "Examen",
+      "texto": "Presión arterial con manguito apropiado, pulso, respiración, temperatura, peso, talla, índice de masa corporal y examen general/obstétrico pertinente. Altura uterina y fetocardia según edad; valorar síntomas y hallazgos.",
+      "fuentes": [
+        "CO",
+        "NICE"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "alarma",
+          "destino": "C02"
+        },
+        {
+          "condicion": "estable",
+          "destino": "C07"
+        }
+      ]
+    },
+    {
+      "id": "C07",
+      "titulo": "Riesgo obstétrico",
+      "texto": "Clasificar riesgo biológico/psicosocial, tromboembólico, preeclampsia y enfermedades previas. Riesgo alto requiere especialista y plan compartido, sin perder atención primaria. Revalorar en cada consulta.",
+      "fuentes": [
+        "CO",
+        "NG133"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "alto riesgo",
+          "destino": "C08"
+        },
+        {
+          "condicion": "bajo riesgo",
+          "destino": "C09"
+        }
+      ]
+    },
+    {
+      "id": "C08",
+      "titulo": "Atención compartida",
+      "texto": "Gestionar ginecoobstetricia, nutrición, salud mental u otros según necesidad, fecha concreta y comunicación. Mantener estudios preventivos mientras se concreta, no retrasar urgencias.",
+      "fuentes": [
+        "CO",
+        "C22"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "seguir plan",
+          "destino": "C09"
+        }
+      ]
+    },
+    {
+      "id": "C09",
+      "titulo": "Primeros estudios",
+      "texto": "En la captación: hemograma, grupo/Rh, glicemia, urocultivo y antibiograma, pruebas VIH y treponémica, antígeno superficie hepatitis B; rubéola IgG si no vacunada y antes16 semanas; toxoplasma si estado desconocido. Anticuerpos eritrocitarios según Rh y antecedentes. En zona endémica malaria y Chagas según exposición.",
+      "fuentes": [
+        "CO",
+        "WHOM",
+        "NICE"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "resultado anormal o no disponible",
+          "destino": "C10"
+        },
+        {
+          "condicion": "resultados revisados sin alarma",
+          "destino": "C15"
+        }
+      ]
+    },
+    {
+      "id": "C10",
+      "titulo": "Resultados y acceso",
+      "texto": "Registrar solicitud, responsable y fecha para revisar resultados; si falta prueba esencial, coordinar toma/traslado, no marcar como normal. Revisar infección, anemia, hiperglucemia, incompatibilidad Rh y hallazgos ecográficos. Puede requerir varias ramas.",
+      "fuentes": [
+        "CO",
+        "WHOM"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "infección",
+          "destino": "C11"
+        },
+        {
+          "condicion": "anemia",
+          "destino": "C12"
+        },
+        {
+          "condicion": "hiperglucemia",
+          "destino": "C13"
+        },
+        {
+          "condicion": "Rh o anticuerpos",
+          "destino": "C14"
+        },
+        {
+          "condicion": "otro riesgo o estudio faltante",
+          "destino": "C08"
+        },
+        {
+          "condicion": "emergencia",
+          "destino": "C02"
+        }
+      ]
+    },
+    {
+      "id": "C11",
+      "titulo": "Infecciones",
+      "texto": "Sífilis reactiva: revisar tratamientos previos, alergia, prueba no treponémica cuantitativa, aplicar primera dosis indicada el mismo día si procede, definir estadio y pareja. VIH reactivo requiere confirmación según ruta y enlace inmediato. Hepatitis B positiva, toxoplasma sugestivo o Chagas positivo: enlace especializado y neonatal. Bacteriuria por cultivo requiere tratamiento dirigido y cultivo de control; fiebre/dolor lumbar orientan pielonefritis.",
+      "fuentes": [
+        "CO",
+        "SIF",
+        "CDC",
+        "R5",
+        "R6"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "sepsis/compromiso",
+          "destino": "C02"
+        },
+        {
+          "condicion": "plan diagnóstico/terapéutico activo",
+          "destino": "C25"
+        }
+      ]
+    },
+    {
+      "id": "C12",
+      "titulo": "Anemia",
+      "texto": "Distinguir ferropenia de otras causas, hemograma, ferritina e inflamación; ajustar interpretación por altitud, trimestre y contexto. Si Hb <7 g/dL o compromiso cardiopulmonar, referencia urgente; hierro oral terapéutico en ferropenia estable, control respuesta a 2 semanas.",
+      "fuentes": [
+        "HB",
+        "FIGO",
+        "ASH"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "grave o sintomática",
+          "destino": "C02"
+        },
+        {
+          "condicion": "estable",
+          "destino": "C25"
+        }
+      ]
+    },
+    {
+      "id": "C13",
+      "titulo": "Hiperglucemia",
+      "texto": "Diferenciar diabetes manifiesta de gestacional; valor de ayuno ≥126 o 2h ≥200 mg/dL o aleatoria ≥200 con síntomas orienta diabetes manifiesta. Prueba oral 75 g a 24–28 semanas, si no diabetes conocida. Un valor alterado según criterio OMS 2013: ayuno 92–125, 1h≥180, 2h153–199 mg/dL. Confirmar condiciones de toma y clínica; no convertir automáticamente glucómetro en diagnóstico.",
+      "fuentes": [
+        "CO",
+        "DM",
+        "DM25",
+        "DM26"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "descompensación/cetosis",
+          "destino": "C02"
+        },
+        {
+          "condicion": "diagnóstico o estudio pendiente",
+          "destino": "C25"
+        }
+      ]
+    },
+    {
+      "id": "C14",
+      "titulo": "Rh y anticuerpos",
+      "texto": "RhD negativo no sensibilizada: coordinar profilaxis programada alrededor de 28 semanas, tras revisión anticuerpos y producto. Anticuerpos presentes: referencia especializada; anti-D no trata sensibilización. Eventos hemorrágicos se evalúan por ruta independiente.",
+      "fuentes": [
+        "WHOM",
+        "RH",
+        "R1"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "sangrado o alarma",
+          "destino": "C02"
+        },
+        {
+          "condicion": "plan Rh documentado",
+          "destino": "C25"
+        }
+      ]
+    },
+    {
+      "id": "C15",
+      "titulo": "Plan preventivo",
+      "texto": "Folato, hierro, calcio y ácido acetilsalicílico según indicación y edad gestacional; revisar consumo de alimentos y duplicidades. Plan de vacunación vigente, salud bucal, nutrición, preparación para maternidad y apoyo social.",
+      "fuentes": [
+        "CO",
+        "FE",
+        "CA",
+        "NG133",
+        "PAI"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "continúa",
+          "destino": "C16"
+        }
+      ]
+    },
+    {
+      "id": "C16",
+      "titulo": "Calendario por edad",
+      "texto": "Programar estudios y controles según semanas. Si captación después de 26, recuperar intervenciones omitidas pertinentes y las actuales; no repetir sin criterio ni realizar tamizaje fuera de ventana como si fuera válido.",
+      "fuentes": [
+        "CO",
+        "WHO",
+        "C22"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "primer trimestre",
+          "destino": "C17"
+        },
+        {
+          "condicion": "segundo",
+          "destino": "C18"
+        },
+        {
+          "condicion": "tercero",
+          "destino": "C19"
+        }
+      ]
+    },
+    {
+      "id": "C17",
+      "titulo": "Primer trimestre",
+      "texto": "Ecografía Colombia 10+6 a 13+6 para aneuploidía con consejería y eventual confirmación. Datación y localización antes si indicadas. Folato y prevención por riesgo; completar tamizajes iniciales.",
+      "fuentes": [
+        "CO",
+        "WHO",
+        "NICE"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "plan",
+          "destino": "C20"
+        }
+      ]
+    },
+    {
+      "id": "C18",
+      "titulo": "Segundo trimestre",
+      "texto": "Ecografía anatómica 18–23+6; prueba oral de tolerancia 75 g a 24–28; hemograma a 28. Repetir pruebas infecciosas según calendario y toxoplasma seronegativa mensual. Valorar crecimiento, hipertensión, vacuna influenza desde14 y Tdap desde20.",
+      "fuentes": [
+        "CO",
+        "PAI26",
+        "DM"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "plan",
+          "destino": "C20"
+        }
+      ]
+    },
+    {
+      "id": "C19",
+      "titulo": "Tercer trimestre",
+      "texto": "Hemograma a28 si no realizado, VIH y sífilis trimestre, Rh según riesgo, VSR semanas28–36, cultivo rectovaginal estreptococo B 35–37, presentación fetal desde36. Si gestación prolongada, plan con obstetricia y parto seguro.",
+      "fuentes": [
+        "CO",
+        "PAI26",
+        "WHOM",
+        "GBS"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "plan",
+          "destino": "C20"
+        }
+      ]
+    },
+    {
+      "id": "C20",
+      "titulo": "Seguimiento en cada consulta",
+      "texto": "Presión, peso, síntomas, altura uterina/fetocardia, movimientos según edad y resultados; reevaluar riesgo, adherencia, violencia y salud mental (preguntas a28). Si altura uterina <p10 o >p90, ecografía. VIH cada trimestre y parto; sífilis cada trimestre si inicial negativa; títulos si tratada; toxoplasma IgM mensual seronegativa, gota gruesa mensual en zona endémica.",
+      "fuentes": [
+        "CO",
+        "R2",
+        "R3"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "alarma",
+          "destino": "C02"
+        },
+        {
+          "condicion": "resultado no resuelto",
+          "destino": "C10"
+        },
+        {
+          "condicion": "riesgo nuevo",
+          "destino": "C08"
+        },
+        {
+          "condicion": "estable",
+          "destino": "C21"
+        }
+      ]
+    },
+    {
+      "id": "C21",
+      "titulo": "Vacunas y nutrición",
+      "texto": "Verificar dosis previas y elegibilidad. PAI: influenza desde14, Tdap desde20 cada embarazo, RSVpreF28–36, COVID desde12 según intervalo y antecedente, Td según esquema. No reiniciar series innecesariamente ni aplicar vacunas vivas rutinarias.",
+      "fuentes": [
+        "CO",
+        "PAI",
+        "PAI26",
+        "VSR"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "continúa",
+          "destino": "C22"
+        }
+      ]
+    },
+    {
+      "id": "C22",
+      "titulo": "Plan de parto y transporte",
+      "texto": "Último trimestre: definir prestador y ruta de transporte, acompañante, presentación, acceso a atención urgente, consejería lactancia y planificación posparto, signos de parto; gestionar casa materna o apoyo territorial si distancia. No esperar fecha programada cuando aparecen alarmas.",
+      "fuentes": [
+        "CO",
+        "C22",
+        "R4"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "continúa",
+          "destino": "C23"
+        }
+      ]
+    },
+    {
+      "id": "C23",
+      "titulo": "Frecuencia y continuidad",
+      "texto": "Colombia: ≥10 controles nulípara, ≥7 multípara, mensuales hasta36 y cada15 días hasta40; médico semanas36,38,40. Ajustar por riesgo y entrada tardía. OMS ocho contactos como comparador, no reducir el mínimo colombiano.",
+      "fuentes": [
+        "CO",
+        "C22",
+        "WHO"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "verificar cierre",
+          "destino": "C24"
+        }
+      ]
+    },
+    {
+      "id": "C24",
+      "titulo": "Verificación antes de terminar consulta",
+      "texto": "Estabilidad, riesgo reevaluado, estudios pendientes con responsable y fecha, tratamiento/preventivos revisados, próxima cita y ruta de retorno. Confirmar que la gestante entiende alarmas, sin sustituir valoración clínica.",
+      "fuentes": [
+        "CO",
+        "C22"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "criterios completos",
+          "destino": "C26"
+        },
+        {
+          "condicion": "pendientes con seguimiento reforzado",
+          "destino": "C25"
+        },
+        {
+          "condicion": "alarma",
+          "destino": "C02"
+        }
+      ]
+    },
+    {
+      "id": "C25",
+      "titulo": "Seguimiento reforzado",
+      "texto": "Asignar responsable, plazo clínico y mecanismo de recuperación del resultado o cita; documentar acceso, tratamiento/diagnóstico pendiente y comunicación. No declarar bajo riesgo ni normalidad por ausencia de disponibilidad.",
+      "fuentes": [
+        "CO",
+        "C22",
+        "FIGO",
+        "DM25"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "fin seguimiento reforzado",
+          "destino": "C29"
+        }
+      ]
+    },
+    {
+      "id": "C26",
+      "titulo": "Control programado",
+      "texto": "Final de consulta estable con próxima fecha, plan y retorno explícitos. No significa alta definitiva de embarazo ni aprobación clínica.",
+      "fuentes": [
+        "CO",
+        "WHO"
+      ],
+      "tipo": "fin",
+      "salidas": []
+    },
+    {
+      "id": "C27",
+      "titulo": "Entrega urgente",
+      "texto": "Comunicación médico a médico, transporte según gravedad y continuidad de soporte, documentar hora y receptor.",
+      "fuentes": [
+        "CO",
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "tipo": "fin",
+      "salidas": []
+    },
+    {
+      "id": "C28",
+      "titulo": "Ruta reproductiva",
+      "texto": "Atención confidencial y sin barreras conforme normativa actual, sin condicionar acceso a control prenatal.",
+      "fuentes": [
+        "IVE"
+      ],
+      "tipo": "fin",
+      "salidas": []
+    },
+    {
+      "id": "C29",
+      "titulo": "Control de riesgo activo",
+      "texto": "Cita priorizada, verificación de resultados y referencia según necesidad; la atención primaria continúa.",
+      "fuentes": [
+        "CO",
+        "C22"
+      ],
+      "tipo": "fin",
+      "salidas": []
+    }
+  ],
+  "tarjetas": [
+    {
+      "id": "T1",
+      "indicacion": "Folato",
+      "pauta": "Colombia 0,4 mg VO cada día hasta semana12 para prevención de defectos del tubo neural; alto riesgo 4 mg/día. FIGO 5 mg/día alto riesgo desde 2–3 meses antes hasta12, luego 0,4 mg asociado a hierro; algunas condiciones específicas continúan dosis alta.",
+      "fuentes": [
+        "CO",
+        "FIGO",
+        "FE"
+      ],
+      "restriccion": "No sumar multivitamínicos ni combinar 4 y 5 mg; conciliar alto riesgo y exposición a antifolatos."
+    },
+    {
+      "id": "T2",
+      "indicacion": "Hierro profiláctico",
+      "pauta": "Colombia hierro rutinario salvo Hb >14 g/dL. OMS/FIGO 30–60 mg de hierro elemental VO diarios con folato 0,4 mg. Ejemplo OMS 300 mg de sulfato ferroso heptahidratado =60 mg elemental; confirmar sal e hidratación. Separar calcio varias horas.",
+      "fuentes": [
+        "CO",
+        "FE",
+        "FIGO",
+        "CA"
+      ],
+      "restriccion": "No equiparar mg de sal y elemental, no utilizar dosis profiláctica para anemia confirmada."
+    },
+    {
+      "id": "T3",
+      "indicacion": "Ferropenia con anemia",
+      "pauta": "FIGO hierro elemental VO 60–120 mg/día, evaluar incremento Hb ≥1 g/dL a2 semanas, hasta Hb≥11, después 30–60 mg/día durante 3 meses o 6 semanas posparto, lo que sea mayor.",
+      "fuentes": [
+        "FIGO",
+        "ASH",
+        "HB"
+      ],
+      "restriccion": "Si respuesta insuficiente, evaluar adherencia, sangrado, malabsorción u otra etiología. IV en casos seleccionados después del primer trimestre y capacidad de reacción; dosis producto-específica no activada. Hb<7 o compromiso requiere referencia."
+    },
+    {
+      "id": "T4",
+      "indicacion": "Calcio",
+      "pauta": "Colombia 1200 mg/día desde semana14. OMS 1500–2000 mg/día de calcio elemental para ingesta dietaria baja, dividido en 3 tomas y separado del hierro. Ensayos 500 vs1500 mg no cambian automáticamente pauta colombiana.",
+      "fuentes": [
+        "CO",
+        "CA",
+        "CAT",
+        "CA26"
+      ],
+      "restriccion": "Confirmar calcio elemental y aporte total; carbonato de calcio 1250 mg equivale aproximadamente 500 mg elemental, no confundir. Revisar hipercalcemia, litiasis y renal."
+    },
+    {
+      "id": "T5",
+      "indicacion": "Prevención preeclampsia",
+      "pauta": "Colombia ácido acetilsalicílico 75–100 mg VO al día desde semana12 hasta parto, si un factor alto o ≥2 moderados. NICE 75–150 mg en mismo intervalo con criterios parcialmente distintos.",
+      "fuentes": [
+        "CO",
+        "NG133",
+        "R2"
+      ],
+      "restriccion": "No duplicar embarazo múltiple como dos factores, revisar sangrado activo, hipersensibilidad, anticoagulantes y criterio especializado. No sustituye valoración hipertensión."
+    },
+    {
+      "id": "T6",
+      "indicacion": "Desparasitación selectiva",
+      "pauta": "Colombia albendazol 400 mg VO una sola vez en segundo/tercer trimestre si reside en zona de alto riesgo de geohelmintos.",
+      "fuentes": [
+        "CO"
+      ],
+      "restriccion": "No primer trimestre ni repetición rutinaria. No prescribir a toda gestante."
+    },
+    {
+      "id": "T7",
+      "indicacion": "Sífilis gestacional",
+      "pauta": "Colombia penicilina G benzatínica 2.400.000 UI IM al conocer prueba rápida positiva si no alergia y tratamiento previo adecuado no documentado; continuar por estadio. Temprana una dosis según GPC, CDC permite segunda a7 días; tardía/duración desconocida semanal ×3 (7.200.000 UI total).",
+      "fuentes": [
+        "CO",
+        "SIF",
+        "CDC"
+      ],
+      "restriccion": "IM profunda, nunca IV; confirmar formulación, diluyente y concentración específica. Si alergia verdadera, desensibilizar bajo supervisión y tratar con penicilina; no doxiciclina sustituta. Intervalo >9 días en gestación tardía requiere reiniciar según CDC. No demorar tratamiento por eco."
+    },
+    {
+      "id": "T8",
+      "indicacion": "Profilaxis Rh",
+      "pauta": "Si RhD negativo no sensibilizada, coordinar dosis prenatal alrededor semana28 según protocolo/producto. Comparador Rhophylac 300 µg=1500 UI, IV/IM según producto, no asumir vía intercambiable.",
+      "fuentes": [
+        "WHOM",
+        "RH",
+        "R1"
+      ],
+      "restriccion": "Confirmar anticuerpos antes; eventos sensibilizantes y posparto tienen criterios y tiempos propios. No cálculo automático."
+    },
+    {
+      "id": "T9",
+      "indicacion": "VSR y otras vacunas",
+      "pauta": "PAI VSR RSVpreF 0,5 mL IM única semanas28–36; Tdap por embarazo desde20, influenza desde14, COVID desde12 con revisión de intervalo/antecedente.",
+      "fuentes": [
+        "PAI",
+        "PAI26",
+        "VSR"
+      ],
+      "restriccion": "Verificar biológico, cadena frío, dosis, elegibilidad y contraindicaciones; no aplicar intervalo internacional de32–36 en sustitución de PAI."
+    }
+  ],
+  "hallazgos": [
+    {
+      "id": "H01",
+      "titulo": "Captación y controles",
+      "barrera": "3280 y Circular22/2026 confirman <10 semanas, 10/7 controles mínimos; OMS ocho a12,20,26,30,34,36,38,40. No sustituir esquema colombiano.",
+      "fuentes": [
+        "CO",
+        "C22",
+        "WHO"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H02",
+      "titulo": "Tiempo de consulta",
+      "barrera": "Primera precoz ≥30 min, tardía especialmente >26 semanas ≥40 min, seguimiento ≥20 min; médico36,38,40.",
+      "fuentes": [
+        "CO"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H03",
+      "titulo": "Autonomía",
+      "barrera": "Texto antiguo 3280 cita causales C355; 1575/2026 actualiza §4.2 IVE. No usar texto antiguo como limitación y no mezclar rutas.",
+      "fuentes": [
+        "CO",
+        "IVE"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H04",
+      "titulo": "Datación",
+      "barrera": "Fecha menstrual y ecografía temprana, ventana local 10+6–13+6 distinta de eco antes24 OMS. No redatar por crecimiento tardío; falta conciliación específica de umbrales de redatación.",
+      "fuentes": [
+        "CO",
+        "WHO",
+        "NICE"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H05",
+      "titulo": "Toxoplasma",
+      "barrera": "IgG/IgM inicial si desconocido; ambos positivos <16 semanas avidez, >16 IgA según 3280; si negativos IgM mensual; IgG negativa/IgM positiva repetir IgG en2 semanas. Exactamente16 requiere interpretación clínica/laboratorio. No tratar por IgM aislada.",
+      "fuentes": [
+        "CO"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H06",
+      "titulo": "Tamizajes",
+      "barrera": "VIH cada trimestre y parto, sífilis negativa cada trimestre, positiva títulos no treponémicos según seguimiento; HBsAg primera. Chagas por exposición, malaria mensual endémica. No sustituir pruebas faltantes con normalidad.",
+      "fuentes": [
+        "CO",
+        "WHOM"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H07",
+      "titulo": "Urgencia hipertensiva",
+      "barrera": "3280 presión ≥140/90 en dos tomas≥4h después20, o ≥160/110 una toma, evaluación hospitalaria. Usar sistólica o diastólica; no esperar4h ante severidad/síntomas, referencia R2.",
+      "fuentes": [
+        "CO",
+        "R2"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H08",
+      "titulo": "Riesgo de preeclampsia",
+      "barrera": "Notas124–125 3280 duplican embarazo múltiple en riesgo alto y moderado, y diabetes tipo t errata; NICE incluye hipertensión crónica como alto, múltiple moderado. Conciliar explícitamente con médico, no contar dos veces.",
+      "fuentes": [
+        "CO",
+        "NG133",
+        "R2"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H09",
+      "titulo": "Aspirina",
+      "barrera": "75–100 local frente75–150 NICE. No subir por defecto ni usar en todo embarazo o tratar crisis. Evaluar riesgo hemorrágico y alergia.",
+      "fuentes": [
+        "CO",
+        "NG133"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H10",
+      "titulo": "Calcio",
+      "barrera": "Local1200 desde14; OMS1500–2000 mg elemental si bajo consumo, tres dosis. Ensayos 22.000 nulíparas 500 mg no inferior para preeclampsia, prematuridad no inferior en India pero no Tanzania. Revisión OMS agosto2026 no es recomendación final.",
+      "fuentes": [
+        "CO",
+        "CA",
+        "CA26",
+        "CAT"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H11",
+      "titulo": "Ácido fólico",
+      "barrera": "Local 4mg alto riesgo vs FIGO5mg; 400µg=0,4mg. FIGO continúa con hierro después12 para prevenir anemia. No mezclar indicaciones.",
+      "fuentes": [
+        "CO",
+        "FIGO"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H12",
+      "titulo": "Hierro profiláctico",
+      "barrera": "Hb>14 excepción en 3280, OMS/FIGO preventivo 30–60mg elemental. Evitar dosis acumulada de varias fuentes; no equivalencia de sales.",
+      "fuentes": [
+        "CO",
+        "FE",
+        "FIGO"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H13",
+      "titulo": "Anemia y ferritina",
+      "barrera": "OMS2024 <11, <10,5, <11 g/dL por trimestre; FIGO2025 <11 todos. Ambas <7 grave. ASH2026 sugiere ≤30 ng/mL ferritina (condicional), ≤50 en anemia/contexto seleccionado. Inflamación y altitud afectan interpretación.",
+      "fuentes": [
+        "HB",
+        "FIGO",
+        "ASH"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H14",
+      "titulo": "Tratamiento anemia",
+      "barrera": "FIGO 60–120mg elemental/día, respuesta ≥1g/dL a2 semanas, mantenimiento tras normalizar. IV no se recomienda primer trimestre; producto y dosis específica requieren nueva revisión.",
+      "fuentes": [
+        "FIGO"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H15",
+      "titulo": "Glucosa",
+      "barrera": "75g 24–28 semanas local, criterios OMS2013 ayuno92, 1h180, 2h153, diferenciar manifiesta126/200. OMS2025 manejo no modifica diagnóstico; actualización octubre2026 en curso sin nuevo texto final verificado.",
+      "fuentes": [
+        "CO",
+        "DM",
+        "DM25",
+        "DM26"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H16",
+      "titulo": "Tdap actual",
+      "barrera": "3280 decía26; PAI 2026 desde20 cada embarazo. Influenza14, VSR28–36 y COVID desde12 según indicación. No perpetuar calendario antiguo.",
+      "fuentes": [
+        "CO",
+        "PAI26",
+        "PAI"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H17",
+      "titulo": "VSR",
+      "barrera": "Vacuna materna RSVpreF 0,5mL IM única 28–36 Colombia, no la ventana de piloto 32–36. No equivalente a inmunización directa del lactante.",
+      "fuentes": [
+        "VSR",
+        "PAI26"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H18",
+      "titulo": "GBS",
+      "barrera": "Colombia cultivo rectal/vaginal 35–37 frente CDC36–37. Colonización implica plan profilaxis intraparto, no antibiótico prenatal automático salvo infección/bacteriuria indicada.",
+      "fuentes": [
+        "CO",
+        "GBS"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H19",
+      "titulo": "Sífilis",
+      "barrera": "GPC 2,4 millones UI IM en primera visita positiva elegible; tardía semanal3. CDC permite segunda temprana y >9 días reinicio esquema tardío. Alergia verdadera requiere desensibilización, no alternativa oral empírica.",
+      "fuentes": [
+        "CO",
+        "SIF",
+        "CDC"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H20",
+      "titulo": "Rh",
+      "barrera": "Programada 28 semanas, eventos sensibilizantes y puerperio separados; confirmar Rh y anticuerpos, producto y vía. No confundir anti-D 2026 de IVE con profilaxis prenatal.",
+      "fuentes": [
+        "WHOM",
+        "RH",
+        "IVE",
+        "R1"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H21",
+      "titulo": "Bacteriuria",
+      "barrera": "Urocultivo/antibiograma inicial y control si tratada. No extrapolar cistitis no complicada a embarazo; pielonefritis febril requiere evaluación hospitalaria.",
+      "fuentes": [
+        "CO",
+        "R5",
+        "R6"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H22",
+      "titulo": "Acceso rural",
+      "barrera": "Seguimiento de resultados anormales con responsable y citas, transporte y hogar materno. No declarar completa una consulta por marcar casillas faltando estudios o signos de alarma.",
+      "fuentes": [
+        "CO",
+        "C22"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H23",
+      "titulo": "Validación pendiente",
+      "barrera": "No verificación completa de presentaciones colombianas de micronutrientes, penicilina benzatínica o anti-D ni existencias IPS; no cambios en pautas activas, solo candidato.",
+      "fuentes": [
+        "CO",
+        "R1",
+        "SIF",
+        "RH"
+      ],
+      "estado": "pendiente de validación"
+    }
+  ],
+  "barreras": {
+    "H01": false,
+    "H02": false,
+    "H03": false,
+    "H04": false,
+    "H05": false,
+    "H06": false,
+    "H07": false,
+    "H08": false,
+    "H09": false,
+    "H10": false,
+    "H11": false,
+    "H12": false,
+    "H13": false,
+    "H14": false,
+    "H15": false,
+    "H16": false,
+    "H17": false,
+    "H18": false,
+    "H19": false,
+    "H20": false,
+    "H21": false,
+    "H22": false,
+    "H23": false
+  },
+  "fuentes": {
+    "CO": {
+      "titulo": "Resolución 3280/2018, anexo materno-perinatal §4.3 y notas 124–125",
+      "url": "https://normograma.supersalud.gov.co/compilacion/docs/resolucion_minsaludps_3280_2018.htm",
+      "alcance": "Texto consolidado consultado; frecuencia, evaluación, paraclínicos, micronutrientes y riesgo."
+    },
+    "C22": {
+      "titulo": "Circular 22 de 2026, detección temprana discapacidad",
+      "url": "https://normograma.supersalud.gov.co/compilacion/docs/circular_minsaludps_0022_2026.htm",
+      "alcance": "Reitera frecuencia prenatal colombiana, sin barreras y con ajustes razonables."
+    },
+    "IVE": {
+      "titulo": "Resolución 1575/2026, numeral 4.2",
+      "url": "https://normograma.supersalud.gov.co/compilacion/docs/resolucion_minsaludps_1575_2026.htm",
+      "alcance": "Actualización IVE; no sustituye numeral 4.3."
+    },
+    "WHO": {
+      "titulo": "OMS 2016 modelo de ocho contactos",
+      "url": "https://www.who.int/docs/default-source/reproductive-health/maternal-health/anc.pdf",
+      "alcance": "Comparación internacional de contactos y calendario."
+    },
+    "WHOM": {
+      "titulo": "OMS manual intervenciones curso de vida, salud materna",
+      "url": "https://www.who.int/teams/maternal-newborn-child-adolescent-health-and-ageing/handbooks/programme-manager-s-handbook-mncah/recommendations-on-interventions-along-life-course/maternal",
+      "alcance": "Tamizajes, ecografía, cuidado de bajo riesgo y Rh."
+    },
+    "NICE": {
+      "titulo": "NICE NG201, cuidado prenatal",
+      "url": "https://www.nice.org.uk/guidance/ng201/recommendations",
+      "alcance": "Plan de cuidados, riesgo, movimientos y estudios."
+    },
+    "NG133": {
+      "titulo": "NICE NG133, §1.1.2–1.1.3",
+      "url": "https://www.nice.org.uk/guidance/ng133/resources/hypertension-in-pregnancy-diagnosis-and-management-pdf-66141717671365#page=7",
+      "alcance": "Prevención preeclampsia por factores de riesgo."
+    },
+    "PAI": {
+      "titulo": "Ministerio de Salud, vacunación gestantes",
+      "url": "https://vacunacion.minsalud.gov.co/EV/Paginas/gestantes.aspx",
+      "alcance": "Calendario vigente publicado y contraindicaciones."
+    },
+    "PAI26": {
+      "titulo": "Ministerio de Salud, intensificación PAI 2026",
+      "url": "https://www.minsalud.gov.co/Comunicaciones/noticias/2026/Paginas/Colombia-fortalece-las-acciones-de-vacunacion-en-el-contexto-de-emergencia-nacional-por-el-terremoto-y-en-el-marco-del-Plan.aspx",
+      "alcance": "COVID desde 12, influenza 14, Tdap 20, VSR 28–36."
+    },
+    "VSR": {
+      "titulo": "Minsalud lineamiento operativo vacuna VSR 2025 tabla 6",
+      "url": "https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/VS/PP/PAI/lineamiento-tecnico-operativo-vacuna-materna-vsr-pai-gestantes-28-36.pdf#page=20",
+      "alcance": "RSVpreF, dosis única 0,5 mL y administración simultánea."
+    },
+    "FE": {
+      "titulo": "OMS hierro y folato, 2024",
+      "url": "https://www.who.int/tools/elena/interventions/daily-iron-pregnancy",
+      "alcance": "Prevención con 30–60 mg hierro elemental y 0,4 mg folato."
+    },
+    "HB": {
+      "titulo": "OMS 2024 umbrales hemoglobina tabla 3",
+      "url": "https://iris.who.int/bitstream/handle/10665/376196/9789240088542-eng.pdf#page=13",
+      "alcance": "Anemia por trimestre, gravedad y ajustes."
+    },
+    "FIGO": {
+      "titulo": "FIGO 2025 recomendaciones anemia, §§1.1–1.4 y figura 1",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12640178/",
+      "alcance": "Dosis preventivas/terapéuticas, diagnóstico y respuesta."
+    },
+    "ASH": {
+      "titulo": "ASH 2026 diagnóstico de ferropenia, R4",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13743953/",
+      "alcance": "Ferritina ≤30 ng/mL sugerida, ≤50 posible en anemia según contexto."
+    },
+    "CA": {
+      "titulo": "OMS calcio 2018, tabla 1",
+      "url": "https://iris.who.int/bitstream/handle/10665/277235/9789241550451-eng.pdf#page=8",
+      "alcance": "1,5–2 g elemental en poblaciones de bajo consumo."
+    },
+    "CA26": {
+      "titulo": "OMS revisión del grupo elaborador, agosto 2026",
+      "url": "https://www.who.int/news-room/articles-detail/guideline-development-group-calcium-supplementation-for-the-prevention-of-pre-eclampsia",
+      "alcance": "Revisión anunciada, no equivale a recomendación final nueva."
+    },
+    "CAT": {
+      "titulo": "Dwarkanath et al 2024, PMID38197817",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38197817/",
+      "alcance": "Ensayos no inferioridad 500 vs 1500 mg en nulíparas, no cambio normativo."
+    },
+    "DM": {
+      "titulo": "OMS criterios hiperglucemia 2013, incorporados en evaluación prenatal",
+      "url": "https://www.who.int/tools/elena/interventions/assessment-methods-pregnancy",
+      "alcance": "Diferenciar diabetes gestacional de diabetes manifiesta."
+    },
+    "DM25": {
+      "titulo": "OMS diabetes en embarazo 2025",
+      "url": "https://www.who.int/publications/i/item/9789240117044",
+      "alcance": "Guía de atención y tratamiento, no revisión de umbrales diagnósticos."
+    },
+    "DM26": {
+      "titulo": "OMS actualización diagnóstica en desarrollo, septiembre 2026",
+      "url": "https://www.who.int/news/item/25-09-2026-who-to-update-the-recommendations-on-criteria-and-diagnosis-of-hyperglycaemia-in-pregnancy",
+      "alcance": "Grupo elaborador octubre 2026; no se verificó nueva guía final."
+    },
+    "SIF": {
+      "titulo": "Colombia GPC sífilis gestacional/congénita 2014, p44",
+      "url": "https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/INEC/IETS/gpc-guia-completa-sifilis.pdf#page=44",
+      "alcance": "Tratamiento inmediato y por estadio."
+    },
+    "CDC": {
+      "titulo": "CDC 2021 sífilis en embarazo",
+      "url": "https://www.cdc.gov/std/treatment-guidelines/syphilis-pregnancy.htm",
+      "alcance": "Penicilina, desensibilización, adecuación temporal y seguimiento."
+    },
+    "GBS": {
+      "titulo": "CDC 2025 estreptococo B, tamizaje",
+      "url": "https://www.cdc.gov/group-b-strep/testing/",
+      "alcance": "Comparador 36–37 semanas y profilaxis intraparto."
+    },
+    "RH": {
+      "titulo": "DailyMed Rhophylac, indicación obstétrica",
+      "url": "https://www.dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=c1b5d801-336f-4541-a7d9-a8d4a110a4cc&type=display",
+      "alcance": "300 µg/1500 UI, profilaxis anteparto, vía según producto."
+    }
+  },
+  "referencias": {
+    "R1": {
+      "path": "docs/revision-clinica/sangrado-embarazo-candidato-integrado-v1.md",
+      "sha": "0ab847799a852499bd0e197e14c81329e5a4139b"
+    },
+    "R2": {
+      "path": "docs/revision-clinica/trastornos-hipertensivos-embarazo-candidato-integrado-v1.md",
+      "sha": "f7a775e8340cf1c30823820365dfae5bc2bd3ee6"
+    },
+    "R3": {
+      "path": "docs/revision-clinica/disminucion-movimientos-fetales-candidato-integrado-v1.md",
+      "sha": "6435f22994c118e3d22bbc2599f618e3469c61b0"
+    },
+    "R4": {
+      "path": "docs/revision-clinica/hemorragia-posparto-candidato-integrado-v1.md",
+      "sha": "73949ba2d1db2bfd5b299e22b7d35bfc448743ea"
+    },
+    "R5": {
+      "path": "docs/revision-clinica/pielonefritis-candidato-integrado-v1.md",
+      "sha": "04a42a6ce2a5989b369a42b1660b5c250051412d"
+    },
+    "R6": {
+      "path": "docs/revision-clinica/cistitis-no-complicada-candidato-integrado-v1.md",
+      "sha": "8613f8640f12c7ae4a99450d2598e01ff097aff9"
+    }
+  },
+  "criterios_alta": [
+    "estabilidad",
+    "riesgo_reclasificado",
+    "resultados_revisados_o_plan_documentado",
+    "micronutrientes_y_vacunas_revisados",
+    "cita_fecha_responsable",
+    "alarma_y_transporte_comprendidos",
+    "decision_medica"
+  ],
+  "umbrales_documentales": {
+    "captacion_antes_sem": 10,
+    "controles_nulipara": 10,
+    "controles_multipara": 7,
+    "mensual_hasta_sem": 36,
+    "quincenal_hasta_sem": 40,
+    "medico_sem": [
+      36,
+      38,
+      40
+    ],
+    "consulta_min": [
+      30,
+      40,
+      20
+    ],
+    "who_contactos": [
+      12,
+      20,
+      26,
+      30,
+      34,
+      36,
+      38,
+      40
+    ],
+    "eco_aneuplo_dias": [
+      76,
+      97
+    ],
+    "eco_anatomia_dias": [
+      126,
+      167
+    ],
+    "ptog_g": 75,
+    "ptog_sem": [
+      24,
+      28
+    ],
+    "ptog_mg_dl": [
+      92,
+      180,
+      153
+    ],
+    "diabetes_mg_dl": [
+      126,
+      200
+    ],
+    "hb_oms": [
+      11,
+      10.5,
+      11
+    ],
+    "hb_figo": 11,
+    "hb_grave_lt": 7,
+    "ferritina_ash_le": 30,
+    "fe_prev_mg": [
+      30,
+      60
+    ],
+    "fe_tx_mg": [
+      60,
+      120
+    ],
+    "fe_resp_g_dl": 1,
+    "fe_resp_sem": 2,
+    "folato_mg": 0.4,
+    "folato_co_alto_mg": 4,
+    "folato_figo_alto_mg": 5,
+    "calcio_co_mg": 1200,
+    "calcio_inicio_sem": 14,
+    "calcio_oms_mg": [
+      1500,
+      2000
+    ],
+    "asa_co_mg": [
+      75,
+      100
+    ],
+    "asa_nice_mg": [
+      75,
+      150
+    ],
+    "asa_inicio_sem": 12,
+    "albendazol_mg": 400,
+    "tdap_sem": 20,
+    "influenza_sem": 14,
+    "covid_sem": 12,
+    "vsr_sem": [
+      28,
+      36
+    ],
+    "vsr_ml": 0.5,
+    "gbs_sem": [
+      35,
+      37
+    ],
+    "penicilina_ui": 2400000,
+    "penicilina_tardia_dosis": 3,
+    "penicilina_intervalo_d": 7,
+    "penicilina_reinicio_gt_d": 9,
+    "rh_ug": 300,
+    "rh_ui": 1500,
+    "rh_sem": 28,
+    "no_activacion": true
+  }
+}
