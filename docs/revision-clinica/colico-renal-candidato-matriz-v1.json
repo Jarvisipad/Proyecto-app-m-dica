@@ -1,0 +1,1250 @@
+{
+  "version": 1,
+  "ruta": [
+    "Urgencias",
+    "Digestivo y urinario",
+    "Cólico renal"
+  ],
+  "fecha_revision": "2027-01-01",
+  "padre": "6b2785a8a5b93cb3ce0af3aac3dd9b25ae7fa369",
+  "base_html": "20f0fa216eacd877463931d62d762bc5723aef22",
+  "solo_documental": true,
+  "aprobado": false,
+  "motor_modificado": false,
+  "dosis_activadas": false,
+  "entrada": "C01",
+  "nodos": [
+    {
+      "id": "C01",
+      "titulo": "Ámbito",
+      "texto": "Adulto con dolor agudo lumbar o en flanco y sospecha de cálculo ureteral. Primero evaluar estabilidad; gestación, puerperio y pediatría requieren valoración específica.",
+      "fuentes": [
+        "EAU",
+        "NICE",
+        "CO"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "adulto no gestante",
+          "destino": "C02"
+        },
+        {
+          "condicion": "gestación posible o confirmada",
+          "destino": "C05"
+        },
+        {
+          "condicion": "menor de 18 años",
+          "destino": "C31"
+        }
+      ]
+    },
+    {
+      "id": "C02",
+      "titulo": "Valoración inicial",
+      "texto": "Medir presión, pulso, temperatura, respiración, saturación, conciencia, perfusión, intensidad del dolor y diuresis. Si inestable, iniciar soporte de vía aérea, respiración y circulación, acceso venoso, monitorización y traslado.",
+      "fuentes": [
+        "EAU",
+        "NSW",
+        "R7"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "inestabilidad o disfunción orgánica sospechada",
+          "destino": "C03"
+        },
+        {
+          "condicion": "estable",
+          "destino": "C04"
+        }
+      ]
+    },
+    {
+      "id": "C03",
+      "titulo": "Inestabilidad",
+      "texto": "Considerar sepsis urinaria, hemorragia, aneurisma aórtico, embarazo ectópico u otra emergencia. Reanimar en paralelo con diagnóstico y referencia; no asumir litiasis.",
+      "fuentes": [
+        "NSW",
+        "UTI",
+        "R1",
+        "R7"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "sospecha foco urinario y obstrucción",
+          "destino": "C09"
+        },
+        {
+          "condicion": "otra causa o incertidumbre grave",
+          "destino": "C28"
+        }
+      ]
+    },
+    {
+      "id": "C04",
+      "titulo": "Interrogatorio y examen",
+      "texto": "Inicio, irradiación, náuseas, hematuria, fiebre/escalofríos, síntomas urinarios, anuria, antecedentes de litiasis, riñón único, trasplante, enfermedad renal, inmunosupresión, fármacos y alergias. Examinar abdomen, flancos, genitales según síntomas, pulsos y signos peritoneales.",
+      "fuentes": [
+        "EAU",
+        "NSW",
+        "CO"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "gestación posible",
+          "destino": "C05"
+        },
+        {
+          "condicion": "diagnóstico alternativo peligroso",
+          "destino": "C06"
+        },
+        {
+          "condicion": "sin alarma alternativa",
+          "destino": "C07"
+        }
+      ]
+    },
+    {
+      "id": "C05",
+      "titulo": "Gestación posible",
+      "texto": "Determinar embarazo cuando proceda sin demorar estabilización. Descartar causa obstétrica, considerar ecografía renal y obstétrica, coordinar referencia. No aplicar esquema adulto de antiinflamatorios ni expulsivo.",
+      "fuentes": [
+        "EAU",
+        "NICE",
+        "NSW"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "inestabilidad/dolor con sangrado o sospecha ectópico",
+          "destino": "C28"
+        },
+        {
+          "condicion": "estable con embarazo probable o confirmado",
+          "destino": "C31"
+        },
+        {
+          "condicion": "embarazo excluido y sin alarmas obstétricas",
+          "destino": "C07"
+        }
+      ]
+    },
+    {
+      "id": "C06",
+      "titulo": "Diagnósticos diferenciales urgentes",
+      "texto": "Aneurisma aórtico, disección, apendicitis, torsión testicular/anexial, ectópico, pielonefritis, infarto renal y abdomen agudo. Primera consulta con dolor atípico en mayor de 50 años requiere especial atención a aorta.",
+      "fuentes": [
+        "NSW",
+        "CO",
+        "R1"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "amenaza o duda relevante",
+          "destino": "C28"
+        },
+        {
+          "condicion": "alternativas peligrosas razonablemente descartadas",
+          "destino": "C07"
+        }
+      ]
+    },
+    {
+      "id": "C07",
+      "titulo": "Complicación urinaria",
+      "texto": "Buscar fiebre o hipotermia, escalofríos, deterioro sistémico, oliguria/anuria, retención, riñón único/trasplantado, sospecha bilateral y deterioro renal. No exigir fiebre para sospechar infección grave.",
+      "fuentes": [
+        "EAU",
+        "UTI",
+        "IDSA"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "infección sistémica con obstrucción posible",
+          "destino": "C09"
+        },
+        {
+          "condicion": "anuria, riñón único o deterioro renal sin infección evidente",
+          "destino": "C08"
+        },
+        {
+          "condicion": "sin alto riesgo",
+          "destino": "C10"
+        }
+      ]
+    },
+    {
+      "id": "C08",
+      "titulo": "Obstrucción de alto riesgo sin infección evidente",
+      "texto": "Solicitar imagen y creatinina de inmediato si disponibles; gestionar evaluación urológica urgente. Medir diuresis, diferenciar retención vesical de anuria alta. No observar en casa.",
+      "fuentes": [
+        "EAU",
+        "NICE"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "sepsis/obstrucción infectada aparece",
+          "destino": "C09"
+        },
+        {
+          "condicion": "persiste riesgo o no capacidad",
+          "destino": "C28"
+        }
+      ]
+    },
+    {
+      "id": "C09",
+      "titulo": "Obstrucción infectada o sepsis",
+      "texto": "Urgencia urológica. Tomar urocultivo y hemocultivos si no retrasan antibiótico; iniciar antibiótico IV y soporte. Coordinar traslado urgente para drenaje; no esperar cultivo, respuesta analgésica ni expulsión.",
+      "fuentes": [
+        "EAU",
+        "UTI",
+        "IDSA",
+        "R6",
+        "R7"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "iniciar tratamiento y remisión",
+          "destino": "C27"
+        }
+      ]
+    },
+    {
+      "id": "C10",
+      "titulo": "Paraclínicos",
+      "texto": "Uroanálisis o tira si no microscopía; creatinina y electrolitos según riesgo, hemograma, proteína C reactiva si infección probable; cultivo si sospecha infección. Prueba de embarazo si procede. Hematuria ausente no descarta cálculo. Piuria aislada requiere interpretación clínica.",
+      "fuentes": [
+        "EAU",
+        "NSW",
+        "CO",
+        "UTI"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "infección con obstrucción posible",
+          "destino": "C09"
+        },
+        {
+          "condicion": "anuria/deterioro/riñón único",
+          "destino": "C08"
+        },
+        {
+          "condicion": "estable sin alarmas",
+          "destino": "C11"
+        }
+      ]
+    },
+    {
+      "id": "C11",
+      "titulo": "Analgesia temprana",
+      "texto": "Tratar dolor mientras se estudia causa. Valorar contraindicaciones, función renal, hidratación y dosis previas. No retrasar analgesia por radiología.",
+      "fuentes": [
+        "EAU",
+        "NICE",
+        "PATH"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "antiinflamatorio elegible",
+          "destino": "C12"
+        },
+        {
+          "condicion": "antiinflamatorio contraindicado o no disponible",
+          "destino": "C13"
+        }
+      ]
+    },
+    {
+      "id": "C12",
+      "titulo": "Primera línea",
+      "texto": "Seleccionar un antiinflamatorio no esteroideo. Candidato documental: ketorolaco 10 mg IV una vez (ensayo específico) o 10 mg IM una vez (NSW); seleccionar una vía, no ambas. En adulto elegible y si producto verificado, alternativa ibuprofeno 400 mg oral una vez. Véase tarjeta T1.",
+      "fuentes": [
+        "EAU",
+        "NICE",
+        "NSW",
+        "KET",
+        "R2"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "dolor insuficientemente controlado",
+          "destino": "C13"
+        },
+        {
+          "condicion": "respuesta adecuada",
+          "destino": "C15"
+        },
+        {
+          "condicion": "reacción grave",
+          "destino": "C28"
+        }
+      ]
+    },
+    {
+      "id": "C13",
+      "titulo": "Segunda línea no opioide",
+      "texto": "Acetaminofén IV si antiinflamatorio contraindicado o insuficiente: referencia 1 g/100 mL en adulto ≥50 kg, infusión 15 min; revisar peso, hígado y total previo. Concentrado requiere preparación distinta.",
+      "fuentes": [
+        "NICE",
+        "PATH",
+        "R3"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "alivio suficiente",
+          "destino": "C15"
+        },
+        {
+          "condicion": "insuficiente o contraindicado",
+          "destino": "C14"
+        },
+        {
+          "condicion": "reacción grave",
+          "destino": "C28"
+        }
+      ]
+    },
+    {
+      "id": "C14",
+      "titulo": "Rescate opioide",
+      "texto": "Si dolor intenso pese a alternativas o no elegibles, titular opioide IV con monitorización y rescate respiratorio disponible (T3). Reevaluar conciencia, respiración y perfusión; no sumar opioides ni repetir a ciegas.",
+      "fuentes": [
+        "NICE",
+        "EAU",
+        "NSW",
+        "PATH",
+        "R4"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "respuesta suficiente y sin complicaciones",
+          "destino": "C15"
+        },
+        {
+          "condicion": "dolor refractario, compromiso respiratorio o recurso ausente",
+          "destino": "C28"
+        }
+      ]
+    },
+    {
+      "id": "C15",
+      "titulo": "Vómito e hidratación",
+      "texto": "Corregir pérdidas o hipovolemia según evaluación; líquidos por vía oral si tolera. No forzar grandes volúmenes ni diuréticos para expulsar cálculo. Antiemético selectivo si vómito dificulta tolerancia (T4).",
+      "fuentes": [
+        "FLUID",
+        "NSW",
+        "R5"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "inestabilidad o deterioro",
+          "destino": "C28"
+        },
+        {
+          "condicion": "estable",
+          "destino": "C16"
+        }
+      ]
+    },
+    {
+      "id": "C16",
+      "titulo": "Imagen",
+      "texto": "Ecografía renal/vesical inicial si disponible; confirma dilatación o cálculo visible pero no descarta obstrucción. TC de baja dosis sin contraste para confirmar en adulto no gestante; NICE prioriza dentro de 24 h. Imagen inmediata si fiebre, riñón único, diagnóstico incierto.",
+      "fuentes": [
+        "EAU",
+        "NICE",
+        "IMG",
+        "CO"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "sospecha infección/obstrucción",
+          "destino": "C09"
+        },
+        {
+          "condicion": "alto riesgo sin infección",
+          "destino": "C08"
+        },
+        {
+          "condicion": "imagen no concluyente o no disponible",
+          "destino": "C17"
+        },
+        {
+          "condicion": "cálculo confirmado sin complicaciones",
+          "destino": "C18"
+        },
+        {
+          "condicion": "otro diagnóstico",
+          "destino": "C28"
+        }
+      ]
+    },
+    {
+      "id": "C17",
+      "titulo": "Imagen no concluyente o ausente",
+      "texto": "Reevaluar diagnóstico y signos de alarma, coordinar TC o evaluación presencial superior. No dar alta rutinaria por ecografía negativa, desaparición del dolor ni falta de imagen.",
+      "fuentes": [
+        "EAU",
+        "NICE",
+        "IMG"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "nuevo riesgo",
+          "destino": "C28"
+        },
+        {
+          "condicion": "imagen confirmatoria conseguida sin complicación",
+          "destino": "C18"
+        },
+        {
+          "condicion": "persisten dudas o recurso insuficiente",
+          "destino": "C28"
+        }
+      ]
+    },
+    {
+      "id": "C18",
+      "titulo": "Tamaño y localización",
+      "texto": "Registrar diámetro máximo en mm, uréter proximal/medio/distal, lateralidad, hidronefrosis y función renal. Diferenciar cálculo intrarrenal asintomático de ureteral sintomático.",
+      "fuentes": [
+        "EAU",
+        "NICE"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "infección/obstrucción de alto riesgo",
+          "destino": "C09"
+        },
+        {
+          "condicion": "persistente obstrucción o deterioro renal",
+          "destino": "C08"
+        },
+        {
+          "condicion": "baja probabilidad expulsión, dolor refractario o tamaño >10 mm",
+          "destino": "C19"
+        },
+        {
+          "condicion": "cálculo pequeño sin complicaciones",
+          "destino": "C20"
+        }
+      ]
+    },
+    {
+      "id": "C19",
+      "titulo": "Intervención precoz",
+      "texto": "Solicitar valoración urológica. Si dolor continuo no tolerado o cálculo improbable de expulsar, NICE propone tratamiento en 48 h; no demorar traslado si riesgo clínico. No usar expulsivo para sustituir intervención.",
+      "fuentes": [
+        "EAU",
+        "NICE",
+        "AUA26"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "referencia",
+          "destino": "C28"
+        }
+      ]
+    },
+    {
+      "id": "C20",
+      "titulo": "¿Observación segura?",
+      "texto": "Solo si dolor controlado, sin infección, sin deterioro renal ni obstrucción de alto riesgo, tolerancia oral, diagnóstico sustentado, seguimiento e instrucciones de retorno.",
+      "fuentes": [
+        "EAU",
+        "NICE"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "falta criterio o duda",
+          "destino": "C28"
+        },
+        {
+          "condicion": "distal 5–10 mm y elegible",
+          "destino": "C21"
+        },
+        {
+          "condicion": "otra localización/tamaño pequeño y elegible",
+          "destino": "C22"
+        }
+      ]
+    },
+    {
+      "id": "C21",
+      "titulo": "Terapia expulsiva selectiva",
+      "texto": "Valorar decisión compartida, especialmente cálculo distal >5 y hasta 10 mm. Tamsulosina 0,4 mg oral cada día hasta expulsión o 28 días fue estudiada; no usar automáticamente en 5 mm exactos, proximal, gestación, hipotensión o interacciones. Tarjeta T5.",
+      "fuentes": [
+        "EAU",
+        "NICE",
+        "YE",
+        "FURY",
+        "MELT",
+        "TAMS"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "contraindicación o no aceptada pero cumple observación",
+          "destino": "C22"
+        },
+        {
+          "condicion": "nuevo riesgo/complicación",
+          "destino": "C28"
+        },
+        {
+          "condicion": "selección médica",
+          "destino": "C22"
+        }
+      ]
+    },
+    {
+      "id": "C22",
+      "titulo": "Plan de observación",
+      "texto": "Analgesia oral individualizada de corta duración; no combinar antiinflamatorios ni dar opioides domiciliarios por defecto. Hidratación habitual, colar orina si posible, registrar expulsión. Acordar control temprano y nueva imagen según evolución.",
+      "fuentes": [
+        "EAU",
+        "NICE",
+        "NSW",
+        "PREV"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "dolor/vómito no controlado u otro riesgo",
+          "destino": "C28"
+        },
+        {
+          "condicion": "plan accesible y criterios completos",
+          "destino": "C23"
+        }
+      ]
+    },
+    {
+      "id": "C23",
+      "titulo": "Revisión de alta",
+      "texto": "Revisar los criterios acumulativos y confirmar comprensión de retorno. Si no puede regresar pronto desde zona apartada, elegir observación supervisada o referencia. No otorgar alta basada solo en ausencia de dolor.",
+      "fuentes": [
+        "EAU",
+        "NICE",
+        "CO"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "todos los criterios",
+          "destino": "C24"
+        },
+        {
+          "condicion": "alguno ausente",
+          "destino": "C28"
+        }
+      ]
+    },
+    {
+      "id": "C24",
+      "titulo": "Alta con instrucciones",
+      "texto": "Retornar inmediatamente por fiebre, escalofríos, empeoramiento, vómitos persistentes, anuria/oliguria, síncope o debilidad marcada. Control clínico temprano en 24–72 h según riesgo y acceso, imagen/función renal para confirmar paso; intervalo propuesto para adaptación territorial.",
+      "fuentes": [
+        "EAU",
+        "NICE",
+        "CO"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "seguimiento pactado",
+          "destino": "C25"
+        }
+      ]
+    },
+    {
+      "id": "C25",
+      "titulo": "Control posterior",
+      "texto": "Comprobar paso del cálculo y recuperación de función renal; desaparición de dolor no demuestra expulsión. Revisar síntomas, creatinina e imagen según evolución.",
+      "fuentes": [
+        "EAU",
+        "NICE"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "infección/obstrucción o empeoramiento",
+          "destino": "C28"
+        },
+        {
+          "condicion": "no expulsión o seguimiento perdido",
+          "destino": "C26"
+        },
+        {
+          "condicion": "expulsión y función conservada",
+          "destino": "C30"
+        }
+      ]
+    },
+    {
+      "id": "C26",
+      "titulo": "No expulsión",
+      "texto": "No prolongar observación sin reevaluar; referir a urología. AUA 2016 propuso 4–6 semanas como límite histórico, no plazo garantizado seguro; nueva guía 2026 requiere texto completo para umbrales.",
+      "fuentes": [
+        "EAU",
+        "NICE",
+        "AUA16",
+        "AUA26"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "evaluación urológica",
+          "destino": "C28"
+        }
+      ]
+    },
+    {
+      "id": "C27",
+      "titulo": "Traslado urgente para drenaje",
+      "texto": "Coordinar centro con nefrostomía o catéter ureteral; antibiótico IV inmediato según gravedad, alergia, renal y resistencia (T6/T7), soporte sepsis. Control definitivo de cálculo después de resolver sepsis. No intentar procedimiento fuera de competencia.",
+      "fuentes": [
+        "EAU",
+        "UTI",
+        "IDSA",
+        "HAAS",
+        "R7"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "fin tras entrega asistencial",
+          "destino": "C29"
+        }
+      ]
+    },
+    {
+      "id": "C28",
+      "titulo": "Remisión o valoración supervisada",
+      "texto": "Comunicar motivo, signos vitales y tendencias, diuresis, estudios, medidas, medicamentos y hora. No retrasar traslado por imagen, antibióticos de mayor espectro no disponibles o analgesia refractaria.",
+      "fuentes": [
+        "EAU",
+        "NICE",
+        "CO",
+        "NSW"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "fin tras entrega asistencial",
+          "destino": "C29"
+        }
+      ]
+    },
+    {
+      "id": "C29",
+      "titulo": "Fin de la fase inicial",
+      "texto": "Continuidad por centro receptor o evaluación especializada; conservar seguimiento de resultado.",
+      "fuentes": [
+        "EAU",
+        "CO"
+      ],
+      "tipo": "terminal",
+      "salidas": []
+    },
+    {
+      "id": "C30",
+      "titulo": "Prevención tras resolución",
+      "texto": "Analizar cálculo recuperado; según riesgo solicitar evaluación metabólica y consejería de líquidos, sal/dieta y seguimiento. No aplicar alcalinización empírica a cálculo de composición desconocida.",
+      "fuentes": [
+        "EAU",
+        "NICE",
+        "PREV"
+      ],
+      "tipo": "terminal",
+      "salidas": []
+    },
+    {
+      "id": "C31",
+      "titulo": "Población fuera de alcance",
+      "texto": "Pediatría, embarazo/puerperio: imagen inicial ecográfica, manejo clínico específico, considerar RM en embarazo y TC solo como último recurso especializado si procede. No activar dosis adulto ni expulsivo.",
+      "fuentes": [
+        "EAU",
+        "NICE"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "coordinar valoración específica",
+          "destino": "C28"
+        }
+      ]
+    }
+  ],
+  "tarjetas": [
+    {
+      "id": "T1",
+      "indicacion": "Antiinflamatorio elegido",
+      "pauta": "Ketorolaco 10 mg IV única dosis como referencia del ECA (10/20/30 mg comparados) o 10 mg IM una vez NSW. Si 30 mg/mL, volumen nominal 0,33 mL; confirmar concentración, vía, jeringa apropiada, administración IV lenta y preparación local. Otra opción en tolerancia oral: ibuprofeno 400 mg oral una vez NSW. Diclofenaco 75 mg/3 mL IM fue comparador en ECA; no usar junto con otro antiinflamatorio.",
+      "fuentes": [
+        "KET",
+        "PATH",
+        "NSW",
+        "R2",
+        "KETUS"
+      ],
+      "restriccion": "No usar en lesión renal, hipovolemia, sangrado/úlcera, alergia, cardiopatía grave, gestación o anticoagulación según producto. No activar dosis ni dilución mientras inserto/protocolo estén pendientes."
+    },
+    {
+      "id": "T2",
+      "indicacion": "Acetaminofén intravenoso",
+      "pauta": "Referencia 1 g IV/100 mL en ≥50 kg, pasar en 15 min; <50 kg, 15 mg/kg como referencia, no aplicar máximo de adulto sin peso. Diferenciar bolsa 10 mg/mL de concentrado 1 g/6,7 mL, no bolo ni dilución improvisada.",
+      "fuentes": [
+        "NICE",
+        "PATH",
+        "R3"
+      ],
+      "restriccion": "Revisar total de todas vías, alcohol, hígado, peso, desnutrición y función renal; no extrapolar límites diarios extranjeros a producto local."
+    },
+    {
+      "id": "T3",
+      "indicacion": "Morfina IV de rescate",
+      "pauta": "ECA renal 0,1 mg/kg IV (comparador, no bolo universal); NSW dolor en flanco 5 mg IV en adultos 16–65 y 2,5 mg IV ≥65, posible repetición única a 5 min con máximos 10 y 5 mg. Edad 65 solapa: aplicar criterio conservador y validar. Presentación local nominal 10 mg/mL, no usar ampolla completa.",
+      "fuentes": [
+        "PATH",
+        "NSW",
+        "R4"
+      ],
+      "restriccion": "Precisar dilución y velocidad local, titular si monitorización, evitar en depresión respiratoria/inestabilidad y riesgo de acumulación renal. No repetición automática ni alta mientras sedado."
+    },
+    {
+      "id": "T4",
+      "indicacion": "Antiemético",
+      "pauta": "Ondansetrón 4 mg oral o IV/IM según capacidad y presentación; comparador NSW, repetición única a 60 min si persiste (8 mg episodio). Ampolla 4 mg/2 mL no equivale a premezcla.",
+      "fuentes": [
+        "NSW",
+        "R5"
+      ],
+      "restriccion": "Revisar QT, potasio/magnesio, interacciones y presentación; no copiar tiempo de infusión oncológica a urgencias. No automatizar repetición."
+    },
+    {
+      "id": "T5",
+      "indicacion": "Expulsión selectiva",
+      "pauta": "Tamsulosina 0,4 mg oral cada 24 h hasta expulsión o máximo 28 días en ensayos; reevaluación según síntomas y riesgo. EAU 5–10 mm distal, narrativa >5 mm; NICE <10 mm.",
+      "fuentes": [
+        "EAU",
+        "NICE",
+        "FURY",
+        "YE",
+        "MELT",
+        "TAMS"
+      ],
+      "restriccion": "Uso fuera de indicación de fichas extranjeras; confirmar aprobación/inserto local, presión ortostática, síncope, interacciones (CYP3A4, otros alfa bloqueadores), cirugía de catarata. No usar en embarazo ni como sustituto de drenaje."
+    },
+    {
+      "id": "T6",
+      "indicacion": "Infección sistémica y obstrucción",
+      "pauta": "Antibiótico IV inmediato según gravedad, resistencia, alergia, función renal y disponibilidad. EAU crítica/obstrucción: ejemplo meropenem 1 g IV cada 8 h o imipenem 500 mg IV cada 6 h, ajustar renal. IDSA prioriza selección entre clases por riesgo y antibiograma.",
+      "fuentes": [
+        "UTI",
+        "IDSA",
+        "R7",
+        "R9"
+      ],
+      "restriccion": "No carbapenem universal ni añadir vancomicina a todos; valorar MRSA según contexto y experto. Si no disponible, iniciar opción local razonada y trasladar sin demora. Preparación, dilución y duración individualizadas. No sustituye drenaje."
+    },
+    {
+      "id": "T7",
+      "indicacion": "Pielonefritis sin choque ni obstrucción de alto riesgo",
+      "pauta": "EAU referencia ceftriaxona 2 g IV cada 24 h en pielonefritis hospitalaria; seleccionar si riesgo/resistencia permiten. Diferenciar esta vía de infección obstructiva crítica; revisar cultivos y desescalar.",
+      "fuentes": [
+        "UTI",
+        "IDSA",
+        "R6",
+        "R8"
+      ],
+      "restriccion": "No nitrofurantoína/fosfomicina oral para infección alta. No antibiótico profiláctico para litiasis no infectada ni duración corta automática con foco no controlado. Dilución según presentación IV verificada, no lidocaína IV."
+    }
+  ],
+  "hallazgos": [
+    {
+      "id": "H01",
+      "titulo": "Identidad y alcance",
+      "barrera": "Ruta exacta Cólico renal, adulto. No confundir con Dolor abdominal, Pielonefritis o población obstétrica/pediátrica.",
+      "fuentes": [
+        "CO",
+        "EAU",
+        "R1",
+        "R6"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H02",
+      "titulo": "Diagnóstico peligroso",
+      "barrera": "Dolor tipo cólico o hematuria no excluyen aneurisma, ectópico, torsión, infarto renal/abdomen agudo. Nueva presentación mayor de 50, signos peritoneales/inestabilidad obligan revisión diagnóstica.",
+      "fuentes": [
+        "NSW",
+        "CO",
+        "R1"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H03",
+      "titulo": "Sepsis y anuria",
+      "barrera": "Obstrucción con infección o anuria exige atención urgente. No usar ausencia de fiebre, hematuria o uroanálisis negativo como exclusión automática.",
+      "fuentes": [
+        "EAU",
+        "UTI"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H04",
+      "titulo": "Descompresión",
+      "barrera": "Drenaje urgente por centro especializado, catéter o nefrostomía. Extracción definitiva cuando sepsis resuelta. Cohorte Haas 311.100 admisiones OR ajustada muerte 1,29 (1,03–1,63) con demora ≥2 días; no esperar 48 h.",
+      "fuentes": [
+        "EAU",
+        "HAAS"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H05",
+      "titulo": "Imagen EAU vs NICE",
+      "barrera": "EAU ecografía primero y TC sin contraste confirmatoria; NICE TC baja dosis ≤24h en adulto. Imagen inmediata en fiebre, riñón único o duda. No trasladar demora 24h a alto riesgo ni permitir alta sin diagnóstico razonable.",
+      "fuentes": [
+        "EAU",
+        "NICE"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H06",
+      "titulo": "Evidencia ecografía",
+      "barrera": "ECA 2759, complicación diagnóstico alto riesgo 0,4% sin diferencia significativa, menor radiación con estrategia ecográfica y estudios adicionales a criterio médico. No demuestra que ecografía aislada excluya litiasis.",
+      "fuentes": [
+        "IMG"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H07",
+      "titulo": "Laboratorio",
+      "barrera": "Uroanálisis, creatinina, diuresis, hemograma y electrolitos según condición; cultivo/hemocultivos si infección. Prueba embarazo si procede. No retrasar antibiótico o traslado por toma de muestra.",
+      "fuentes": [
+        "EAU",
+        "NSW",
+        "UTI"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H08",
+      "titulo": "Analgesia y evidencia",
+      "barrera": "Pathan ECA 1645 aleatorizados, 1644 analizados: reducción de dolor ≥50% a30min 68% diclofenaco, 66% acetaminofén, 61% morfina; comparativos no significativos para acetaminofén vs morfina en intención tratar. No aplicar a todos los grupos excluidos.",
+      "fuentes": [
+        "PATH"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H09",
+      "titulo": "Ketorolaco dosis baja",
+      "barrera": "Eidinejad 165 pacientes, 10/20/30mg IV similares a30min. Excluyó >65, insuficiencia renal/hepática, úlcera, sangrado, embarazo, inestables y analgesia en últimas24h. No convertir en regla de uso universal.",
+      "fuentes": [
+        "KET",
+        "R2"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H10",
+      "titulo": "Ketorolaco preparación",
+      "barrera": "CUM 30mg/mL nominal; concepto Genfar 2022 propone inicio10mg, parenteral ≤2d, bolo ≥15s y límites 90/60mg diarios; no es inserto final y existe discordancia 30mg/5mL. FDA dosis distinta, 60mg solo IM. No apilar AINE, no activar pauta.",
+      "fuentes": [
+        "R2",
+        "KETUS"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H11",
+      "titulo": "Acetaminofén",
+      "barrera": "NICE IV como alternativa; RCT 1g/100mL. Peso, hígado y formulación modifican dosis y máximos. No administrar concentrado sin preparar o duplicar productos.",
+      "fuentes": [
+        "NICE",
+        "PATH",
+        "R3"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H12",
+      "titulo": "Opioide",
+      "barrera": "Morfina de rescate tras opciones no opioides. Riesgo renal, respiratorio y acumulación. NSW edad65 solapada, tiempos de repetición no equivalen a criterio universal. No aplicar a inestable o sin rescate disponible.",
+      "fuentes": [
+        "NSW",
+        "R4",
+        "NICE"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H13",
+      "titulo": "Antiemético",
+      "barrera": "Ondansetrón 4mg referencia, no automedicación por QT; riesgo electrolitos e interacciones. Presentaciones premezcladas no son bolos; no dispensación automática.",
+      "fuentes": [
+        "NSW",
+        "R5"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H14",
+      "titulo": "Hidratación",
+      "barrera": "Ensayo pequeño sin ventaja de bolos forzados; corregir déficit real. No administrar líquidos a todos con fin expulsivo ni diuréticos.",
+      "fuentes": [
+        "FLUID",
+        "EAU"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H15",
+      "titulo": "Umbral expulsivo",
+      "barrera": "EAU tabla 5–10mm distal, texto beneficio >5; NICE <10mm. En exactamente5 o10mm no ocultar discordancia y decidir con urología. No activar para uréter proximal ni por dolor sin imagen.",
+      "fuentes": [
+        "EAU",
+        "NICE"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H16",
+      "titulo": "Evidencia tamsulosina",
+      "barrera": "Furyk global negativo, subgrupo5–10mm 83,3 vs61%. Ye n3296 86 vs79%, beneficio >5mm; Meltzer n512 global negativo. No garantía de expulsión.",
+      "fuentes": [
+        "FURY",
+        "YE",
+        "MELT"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H17",
+      "titulo": "Seguridad expulsiva",
+      "barrera": "Tamsulosina 0,4mg/24h estudio hasta28d, sin verificación final colombiana de indicación/presentación. Hipotensión ortostática, interacción CYP3A4 fuerte, otros alfa bloqueadores y cirugía de catarata; no combinación con esteroide/PDE5 rutinaria.",
+      "fuentes": [
+        "TAMS",
+        "EAU",
+        "YE"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H18",
+      "titulo": "Antibiótico y resistencia",
+      "barrera": "EAU crítica/obstrucción propone carbapenem; IDSA 2025 pondera gravedad, resistencia, factores individuales y antibiograma. No universalizar carbapenem/vancomicina ni ceftriaxona en obstrucción crítica. No retrasar control foco ni insistir en fármacos ausentes.",
+      "fuentes": [
+        "UTI",
+        "IDSA",
+        "R7",
+        "R8",
+        "R9"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H19",
+      "titulo": "Duración",
+      "barrera": "IDSA permite transición oral y cursos cortos en respuesta favorable con foco controlado; ensayos excluyen obstrucción completa y sepsis grave. No fijar duración hasta drenaje, cultivos y evolución.",
+      "fuentes": [
+        "IDSA",
+        "UTI"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H20",
+      "titulo": "Intervención y límites",
+      "barrera": "NICE 48h si dolor continuo intolerable o cálculo improbable de pasar. AUA2016 4–6 semanas observación es comparador histórico, AUA2026 abstract no confirma mismo plazo. No demorar urgente por plazo programado.",
+      "fuentes": [
+        "NICE",
+        "AUA16",
+        "AUA26",
+        "EAU"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H21",
+      "titulo": "Embarazo y pediatría",
+      "barrera": "No aplicar adulto en embarazo, puerperio o niños; ecografía inicial, RM gestante y TC última opción bajo especialista, no AINE ni expulsivo de manera automática.",
+      "fuentes": [
+        "EAU",
+        "NICE"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H22",
+      "titulo": "Seguimiento y alta",
+      "barrera": "Confirmar paso/función renal, retorno accesible. Control temprano24–72h propuesto para baja complejidad, no plazo universal de guía. Dolor ausente no demuestra paso.",
+      "fuentes": [
+        "EAU",
+        "NICE",
+        "CO"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H23",
+      "titulo": "Alcance regulatorio",
+      "barrera": "Guía CO 2009 contraste histórico, no se encontró actualización nacional específica. Validar preparado, dosis, límites, disponibilidad y ruta de remisión; cero activación clínica.",
+      "fuentes": [
+        "CO",
+        "R2",
+        "R3",
+        "R4",
+        "R5",
+        "R8",
+        "R9"
+      ],
+      "estado": "pendiente de validación"
+    }
+  ],
+  "barreras": {
+    "H01": false,
+    "H02": false,
+    "H03": false,
+    "H04": false,
+    "H05": false,
+    "H06": false,
+    "H07": false,
+    "H08": false,
+    "H09": false,
+    "H10": false,
+    "H11": false,
+    "H12": false,
+    "H13": false,
+    "H14": false,
+    "H15": false,
+    "H16": false,
+    "H17": false,
+    "H18": false,
+    "H19": false,
+    "H20": false,
+    "H21": false,
+    "H22": false,
+    "H23": false
+  },
+  "fuentes": {
+    "EAU": {
+      "titulo": "EAU Urolithiasis 2026, §§3.3.1,3.3.2,3.4.1–3.4.3,3.4.9,3.4.14",
+      "url": "https://uroweb.org/guidelines/urolithiasis/chapter/guidelines",
+      "alcance": "Imagen, analgesia, descompresión, expulsión, gestación, seguimiento."
+    },
+    "EAU26": {
+      "titulo": "EAU introducción 2026",
+      "url": "https://uroweb.org/guidelines/Urolithiasis",
+      "alcance": "Edición 2026, revisión anual completa."
+    },
+    "NICE": {
+      "titulo": "NICE NG118, §§1.1–1.3,1.5.4,1.7",
+      "url": "https://www.nice.org.uk/guidance/ng118/chapter/recommendations",
+      "alcance": "TC 24 h, analgesia, expulsión, intervención 48 h, prevención."
+    },
+    "AUA26": {
+      "titulo": "AUA 2026 parte II, PMID41263322",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41263322/",
+      "alcance": "Evaluación/tratamiento y decisión compartida; abstract solamente, no atribuir umbrales a edición nueva sin texto."
+    },
+    "AUA16": {
+      "titulo": "AUA guía 2016 recomendaciones 7–9",
+      "url": "https://www.auanet.org/documents/guidelines/pdf/surgical-management-of-stones.pdf",
+      "alcance": "Comparador histórico: observación ≤10 mm, 4–6 semanas; no considerar versión actual."
+    },
+    "CO": {
+      "titulo": "Minsalud Guía manejo urgencias tomo II 2009 pp263–269",
+      "url": "https://www.minsalud.gov.co/Documentos%20y%20Publicaciones/Gu%C3%ADa%20para%20manejo%20de%20urgencias%20tomo%20II.pdf#page=263",
+      "alcance": "Fuente nacional histórica; no se localizó nueva GPC nacional específica."
+    },
+    "NSW": {
+      "titulo": "NSW Adult ECAT afebrile loin pain",
+      "url": "https://aci.health.nsw.gov.au/ecat/adult/afebrile-loin-pain",
+      "alcance": "Protocolo institucional de valoración y medicamentos únicos; no equivale a receta nacional."
+    },
+    "IMG": {
+      "titulo": "Smith-Bindman et al 2014 PMID25229916",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25229916/",
+      "alcance": "Ensayo pragmático 2.759; ecografía inicial redujo radiación sin diferencias significativas en complicaciones de diagnósticos de alto riesgo."
+    },
+    "PATH": {
+      "titulo": "Pathan et al 2016 PMID26993881",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26993881/",
+      "alcance": "ECA diclofenaco, acetaminofén y morfina en cólico; participantes 18–65 años."
+    },
+    "KET": {
+      "titulo": "Eidinejad et al 2021 PMID33370510",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33370510/",
+      "alcance": "ECA no inferioridad 165 adultos, 10/20/30 mg ketorolaco IV, exclusiones estrictas."
+    },
+    "KETUS": {
+      "titulo": "DailyMed ketorolaco inyectable",
+      "url": "https://www.dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=6f727e1f-2838-427b-a236-eeb0101b08f3&type=display",
+      "alcance": "Contraindicaciones y dosis según vía; no extrapolar 60 mg IM a IV."
+    },
+    "FLUID": {
+      "titulo": "Springhart et al 2006 PMID17094744",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17094744/",
+      "alcance": "Ensayo pequeño de líquidos forzados vs mínimos, sin beneficio analgésico demostrado."
+    },
+    "FURY": {
+      "titulo": "Furyk et al 2016 PMID26194935",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26194935/",
+      "alcance": "403 aleatorizados; resultado global negativo y subgrupo 5–10 mm positivo."
+    },
+    "YE": {
+      "titulo": "Ye et al 2018 PMID29137830",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29137830/",
+      "alcance": "3450 aleatorizados, 3296 analizados; beneficio principalmente >5 mm distal."
+    },
+    "MELT": {
+      "titulo": "Meltzer et al 2018 PMID29913020",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29913020/",
+      "alcance": "512 aleatorizados, 0,4 mg/día o placebo 28 días; no beneficio general."
+    },
+    "TAMS": {
+      "titulo": "DailyMed tamsulosina cápsulas 0,4 mg",
+      "url": "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fd73ddfd-3773-45b2-9795-9e58744a6803",
+      "alcance": "Indicación prostática, hipotensión, interacciones, iris flácido. No autorización colombiana de expulsión."
+    },
+    "UTI": {
+      "titulo": "EAU infecciones urológicas, §§3.6–3.7",
+      "url": "https://uroweb.org/guidelines/urological-infections/chapter/the-guideline",
+      "alcance": "Infección sistémica, obstrucción, espectro y dosis de referencia."
+    },
+    "IDSA": {
+      "titulo": "IDSA infección urinaria complicada 2025",
+      "url": "https://www.idsociety.org/practice-guideline/complicated-urinary-tract-infections",
+      "alcance": "Gravedad, resistencia, factores individuales, antibiograma; cambio oral y duración tras control foco."
+    },
+    "HAAS": {
+      "titulo": "Haas et al 2020 PMID32501124",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32501124/",
+      "alcance": "Cohorte administrativa: demora de descompresión ≥2 días y mayor mortalidad ajustada, no umbral seguro."
+    },
+    "PREV": {
+      "titulo": "EAU prevención de recurrencias",
+      "url": "https://uroweb.org/guidelines/urolithiasis/chapter/metabolic-evaluation-and-recurrence-prevention",
+      "alcance": "Prevención tras resolución; evaluación metabólica según riesgo, no tratamiento de obstrucción aguda."
+    }
+  },
+  "referencias": {
+    "R1": {
+      "path": "docs/revision-clinica/dolor-abdominal-agudo-candidato-matriz-v1.json",
+      "sha": "76887bdfad87c9cad774cae2c3ccfe227864ac55"
+    },
+    "R2": {
+      "path": "docs/revision-clinica/vademecum-metoclopramida-ketorolaco.json",
+      "sha": "9daaa23f7af36e356f0dc42615ba0509727cac88"
+    },
+    "R3": {
+      "path": "docs/revision-clinica/vademecum-acetaminofen-iv-colombia.json",
+      "sha": "cacf920cae6b3b2021d783fedefe9253f103b976"
+    },
+    "R4": {
+      "path": "docs/revision-clinica/vademecum-morfina-iv-colombia.json",
+      "sha": "c39b0603514d6a3f0b41f2c1dcbbea05cd9e972f"
+    },
+    "R5": {
+      "path": "docs/revision-clinica/vademecum-ondansetron-adulto-colombia.json",
+      "sha": "f24c798a295b5cab1683b033f8c3f03ba6ffd58a"
+    },
+    "R6": {
+      "path": "docs/revision-clinica/pielonefritis-candidato-integrado-v1.md",
+      "sha": "04a42a6ce2a5989b369a42b1660b5c250051412d"
+    },
+    "R7": {
+      "path": "docs/revision-clinica/sepsis-y-choque-septico-candidato-integrado-v2.md",
+      "sha": "b55a6b7f74abf8e6e866ca9f039c93f66fd168de"
+    },
+    "R8": {
+      "path": "docs/revision-clinica/vademecum-productos-ceftriaxona-iv.json",
+      "sha": "8ab88044de4f041f43ee2c48984d1194a810fdb0"
+    },
+    "R9": {
+      "path": "docs/revision-clinica/vademecum-productos-meropenem.json",
+      "sha": "fa6f9b572678de8c747b288f843f2942123e2883"
+    }
+  },
+  "criterios_alta": [
+    "adulto_no_gestante",
+    "estabilidad_sostenida",
+    "diagnostico_sustentado",
+    "sin_infeccion_sistemica",
+    "sin_alto_riesgo_obstructivo",
+    "funcion_renal_conservada",
+    "dolor_controlado",
+    "tolerancia_oral",
+    "retorno_y_control_accesibles",
+    "decision_medica"
+  ],
+  "umbrales_documentales": {
+    "adulto_min": 18,
+    "nice_tc_h": 24,
+    "nice_intervencion_h": 48,
+    "eaumet_min_mm": 5,
+    "eaumet_max_mm": 10,
+    "nice_met_lt_mm": 10,
+    "ensayo_tams_mg": 0.4,
+    "ensayo_tams_dias": 28,
+    "ketorolaco_mg": 10,
+    "ketorolaco_mg_ml_nominal": 30,
+    "ibuprofeno_mg": 400,
+    "diclofenaco_ensayo_mg": 75,
+    "acetaminofen_mg": 1000,
+    "acetaminofen_min": 15,
+    "acetaminofen_peso_kg": 50,
+    "acetaminofen_mg_kg": 15,
+    "morfina_ensayo_mg_kg": 0.1,
+    "morfina_nsw_mg": 5,
+    "morfina_nsw_mayor_mg": 2.5,
+    "morfina_edad_solapa": 65,
+    "ondansetron_mg": 4,
+    "ondansetron_repeticion_min": 60,
+    "meropenem_ref_mg": 1000,
+    "meropenem_h": 8,
+    "imipenem_ref_mg": 500,
+    "imipenem_h": 6,
+    "ceftriaxona_ref_mg": 2000,
+    "ceftriaxona_h": 24,
+    "control_propuesto_h": [
+      24,
+      72
+    ],
+    "aua16_semanas": [
+      4,
+      6
+    ],
+    "via_alta_unica": "C24",
+    "drenaje_urgente": "C27",
+    "no_activacion": true
+  }
+}
