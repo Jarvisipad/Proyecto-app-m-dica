@@ -1,0 +1,1580 @@
+{
+  "version": 1,
+  "ruta": [
+    "Urgencias",
+    "Trauma",
+    "Miembros inferiores"
+  ],
+  "fecha_revision": "2027-01-01",
+  "base_html": "20f0fa216eacd877463931d62d762bc5723aef22",
+  "solo_documental": true,
+  "aprobado": false,
+  "motor_modificado": false,
+  "dosis_activadas": false,
+  "entrada": "C01",
+  "nodos": [
+    {
+      "id": "C01",
+      "titulo": "Ámbito",
+      "texto": "Adulto ≥18 años con lesión aguda traumática de cadera, muslo, rodilla, pierna, tobillo o pie. Pediatría, embarazo, quemaduras, trauma pélvico principal y causas no traumáticas requieren ruta específica.",
+      "fuentes": [
+        "N37",
+        "N38",
+        "CO",
+        "R1"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "adulto dentro de ámbito",
+          "destino": "C02"
+        },
+        {
+          "condicion": "fuera de ámbito",
+          "destino": "C36"
+        }
+      ]
+    },
+    {
+      "id": "C02",
+      "titulo": "Valoración primaria",
+      "texto": "Priorizar hemorragia externa crítica, vía aérea, ventilación, circulación, conciencia, exposición y temperatura. Buscar pérdida oculta en muslo y pelvis, lesiones concomitantes y mecanismo; no atribuir choque solo a fractura visible.",
+      "fuentes": [
+        "N39",
+        "EU",
+        "R1"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "choque o hemorragia crítica",
+          "destino": "C03"
+        },
+        {
+          "condicion": "estabilidad sostenida",
+          "destino": "C04"
+        }
+      ]
+    },
+    {
+      "id": "C03",
+      "titulo": "Hemorragia mayor",
+      "texto": "Presión directa y torniquete comercial por personal entrenado si hemorragia de extremidad amenaza vida y no cede. Registrar tiempo y no aflojar por reloj ni pinzar a ciegas. Reanimación y control definitivo/remisión simultáneos.",
+      "fuentes": [
+        "N39",
+        "ART",
+        "EU",
+        "R3"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "control temporal o sangrado persistente",
+          "destino": "C33"
+        }
+      ]
+    },
+    {
+      "id": "C04",
+      "titulo": "Examen neurovascular",
+      "texto": "Documentar hora, pulsos pedio y tibial posterior bilaterales, relleno, temperatura, color, sensibilidad, dorsiflexión/flexión plantar y dolor. Examinar articulaciones vecinas; repetir tras inmovilización y reducción.",
+      "fuentes": [
+        "ART",
+        "COMP",
+        "NSW"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "isquemia o pulso asimétrico",
+          "destino": "C05"
+        },
+        {
+          "condicion": "sospecha compartimental",
+          "destino": "C07"
+        },
+        {
+          "condicion": "amputación o aplastamiento",
+          "destino": "C09"
+        },
+        {
+          "condicion": "herida con posible fractura",
+          "destino": "C10"
+        },
+        {
+          "condicion": "lesión cerrada estable",
+          "destino": "C13"
+        }
+      ]
+    },
+    {
+      "id": "C05",
+      "titulo": "Amenaza vascular",
+      "texto": "Ausencia o asimetría de pulso, isquemia, hematoma expansivo, sangrado o nuevo déficit requieren atención urgente. Pulso palpable, relleno o Doppler aislado no descartan lesión. Si deformidad sin pulso, realinear urgentemente solo por equipo competente con reevaluación.",
+      "fuentes": [
+        "ART",
+        "N37"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "sospecha vascular",
+          "destino": "C06"
+        }
+      ]
+    },
+    {
+      "id": "C06",
+      "titulo": "Control arterial urgente",
+      "texto": "Coordinar cirugía vascular y traumatología. Angio-TC si estable y no retrasa control. BOAST 2026 pide iniciar revascularización dentro de 1 h de llegada hospitalaria; no esperar plazo ni realizar cirugía improvisada.",
+      "fuentes": [
+        "ART",
+        "ARTOLD",
+        "N37"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "control especializado o recurso ausente",
+          "destino": "C33"
+        }
+      ]
+    },
+    {
+      "id": "C07",
+      "titulo": "Síndrome compartimental",
+      "texto": "Dolor desproporcionado/progresivo, dolor con estiramiento pasivo, tensión, déficit sensitivo o motor; pulso puede conservarse. Liberar compresión circunferencial según competencia, mantener perfusión y consulta urgente.",
+      "fuentes": [
+        "COMP",
+        "AAOSCOMP"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "diagnóstico clínico claro",
+          "destino": "C33"
+        },
+        {
+          "condicion": "duda o examen no fiable",
+          "destino": "C08"
+        }
+      ]
+    },
+    {
+      "id": "C08",
+      "titulo": "Evaluación compartimental seriada",
+      "texto": "Riesgo: examen horario, BOAST reevaluación en 30 min tras liberar compresión si síntomas; medición repetida con presión arterial simultánea si duda y disponibilidad. No esperar medición si diagnóstico claro; no alta por cifra aislada.",
+      "fuentes": [
+        "COMP",
+        "AAOSCOMP"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "duda, deterioro o falta de vigilancia",
+          "destino": "C33"
+        }
+      ]
+    },
+    {
+      "id": "C09",
+      "titulo": "Amputación o aplastamiento",
+      "texto": "Control de sangrado, referencia urgente. Segmento amputado separado protegido con gasa húmeda, bolsa limpia cerrada y frío indirecto sin hielo directo; no completar amputación parcial. Crush/isquemia prolongada: evaluar potasio, ECG, CK, creatinina, diuresis y riesgo de rabdomiólisis.",
+      "fuentes": [
+        "NSW",
+        "ART",
+        "RHAB"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "atención urgente especializada",
+          "destino": "C33"
+        }
+      ]
+    },
+    {
+      "id": "C10",
+      "titulo": "Fractura abierta sospechada",
+      "texto": "Herida cercana a fractura puede comunicar aunque no se vea hueso. No introducir fragmentos ni desbridar a ciegas; cubrir con gasa estéril salina y película oclusiva en hueso largo/retropié/mediopié, valorar antibiótico precoz y tétanos.",
+      "fuentes": [
+        "N37",
+        "OPEN",
+        "AAST",
+        "TET"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "hueso largo, retropié o mediopié",
+          "destino": "C11"
+        },
+        {
+          "condicion": "antepié o dedo",
+          "destino": "C12"
+        }
+      ]
+    },
+    {
+      "id": "C11",
+      "titulo": "Fractura abierta mayor",
+      "texto": "Antibiótico IV ideal primera hora desde lesión sin retrasar traslado; inmovilizar, revisar perfusión, alergia y estado antitetánico. BOAST: manejo inmediato si contaminación intensa/isquemia, 12 h alta energía restante, 24 h baja energía; cobertura en 72 h si no inicial.",
+      "fuentes": [
+        "OPEN",
+        "N37",
+        "AAST",
+        "SIS",
+        "EMS",
+        "AAOSAB"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "cirugía especializada",
+          "destino": "C33"
+        }
+      ]
+    },
+    {
+      "id": "C12",
+      "titulo": "Fractura abierta antepié/dedos",
+      "texto": "Evaluar contaminación, perfusión, diabetes/neuropatía, herida y articulación. BOAST abierta no incluye antepié/dedos; referencia según gravedad y capacidad; no extrapolar esquema de hueso largo a todo dedo.",
+      "fuentes": [
+        "OPEN",
+        "N37",
+        "AAST"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "valoración especializada",
+          "destino": "C33"
+        }
+      ]
+    },
+    {
+      "id": "C13",
+      "titulo": "Lesión cerrada estable",
+      "texto": "Analgesia, soporte, evitar carga hasta determinar estabilidad; precisar localización, mecanismo, incapacidad funcional, comorbilidad, osteoporosis/fragilidad y uso de anticoagulantes. Explorar cadera/rodilla, pierna, tobillo/pie y zonas de dolor.",
+      "fuentes": [
+        "N38",
+        "NSW",
+        "HIP"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "cadera o fémur proximal",
+          "destino": "C14"
+        },
+        {
+          "condicion": "luxación cadera",
+          "destino": "C16"
+        },
+        {
+          "condicion": "fémur diafisario o pierna",
+          "destino": "C17"
+        },
+        {
+          "condicion": "rodilla",
+          "destino": "C18"
+        },
+        {
+          "condicion": "tobillo/pie",
+          "destino": "C21"
+        },
+        {
+          "condicion": "lesión menor sin sospecha estructural",
+          "destino": "C28"
+        },
+        {
+          "condicion": "alarma",
+          "destino": "C05"
+        }
+      ]
+    },
+    {
+      "id": "C14",
+      "titulo": "Sospecha fractura de cadera",
+      "texto": "Dolor inguinal/cadera, deformidad o imposibilidad de marcha tras caída, incluso sin deformidad. Analgesia inmediata, radiografía de pelvis/cadera adecuada; no forzar apoyo ni dar alta por imagen inicial negativa. Valorar fragilidad, delirium y causas de caída.",
+      "fuentes": [
+        "HIP",
+        "ACRHIP",
+        "AAOSHIP"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "fractura confirmada",
+          "destino": "C15"
+        },
+        {
+          "condicion": "Rx negativa y sospecha persiste",
+          "destino": "C15"
+        },
+        {
+          "condicion": "imagen ausente o compromiso",
+          "destino": "C33"
+        }
+      ]
+    },
+    {
+      "id": "C15",
+      "titulo": "Cadera confirmada u oculta",
+      "texto": "NICE: RM si Rx adecuada negativa con sospecha, TC si RM no disponible en 24 h o contraindicada. ACR admite TC/RM sin contraste; si TC negativa y sospecha persiste, RM. Ingreso/remisión para cirugía día de ingreso o siguiente según NICE, AAOS mayores 24–48 h desde ingreso.",
+      "fuentes": [
+        "HIP",
+        "ACRHIP",
+        "AAOSHIP"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "ingreso, estudio avanzado o traslado",
+          "destino": "C33"
+        }
+      ]
+    },
+    {
+      "id": "C16",
+      "titulo": "Luxación traumática de cadera",
+      "texto": "Urgencia ortopédica; evaluar lesión acetabular/femoral y nervio ciático, estado vascular. Reducción por personal competente lo antes posible con analgesia/sedación y rescate, no maniobras repetidas. Confirmar congruencia e imagen posterior y remitir.",
+      "fuentes": [
+        "HIPD",
+        "ACRHIP",
+        "SEDA"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "atención de especialista",
+          "destino": "C33"
+        }
+      ]
+    },
+    {
+      "id": "C17",
+      "titulo": "Fémur diafisario / tibia / peroné",
+      "texto": "Buscar sangrado oculto, otra lesión del cuello femoral ipsilateral en trauma alta energía, lesión de rodilla/tobillo y compartimentos. Radiografías adecuadas incluyendo articulaciones vecinas. Férula apropiada por equipo entrenado sin tracción improvisada ni aplicar a toda fractura.",
+      "fuentes": [
+        "N37",
+        "ACRHIP",
+        "COMP",
+        "NSW"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "fractura mayor o inestabilidad",
+          "destino": "C33"
+        },
+        {
+          "condicion": "riesgo vascular",
+          "destino": "C05"
+        },
+        {
+          "condicion": "riesgo compartimental",
+          "destino": "C07"
+        },
+        {
+          "condicion": "lesión menor estable con plan especializado",
+          "destino": "C30"
+        }
+      ]
+    },
+    {
+      "id": "C18",
+      "titulo": "Rodilla: ¿lesión de alto riesgo?",
+      "texto": "Buscar luxación incluso reducida espontáneamente, inestabilidad importante, lesión vascular o peroneal, incapacidad de extensión activa, bloqueo, derrame importante. No provocar maniobras dolorosas si lesión mayor sospechada.",
+      "fuentes": [
+        "ACRK",
+        "KABI",
+        "KABI2",
+        "ART"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "luxación o sospecha",
+          "destino": "C19"
+        },
+        {
+          "condicion": "lesión extensora/estructural relevante",
+          "destino": "C20"
+        },
+        {
+          "condicion": "trauma cerrado aislado elegible Ottawa",
+          "destino": "C25"
+        },
+        {
+          "condicion": "no elegible o duda",
+          "destino": "C26"
+        }
+      ]
+    },
+    {
+      "id": "C19",
+      "titulo": "Luxación rodilla e índice tobillo-brazo",
+      "texto": "Evaluación neurovascular completa y seriada, reducción urgente por personal capaz, medir índice tobillo-brazo si estable. <0,90 exige estudio vascular; ≥0,90 con pulsos simétricos no descarta por sí solo, requiere vigilancia y criterio especialista; índice no interpretable tampoco excluye.",
+      "fuentes": [
+        "ART",
+        "KABI",
+        "KABI2",
+        "ACRK"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "urgencia vascular u ortopédica/observación especializada",
+          "destino": "C33"
+        }
+      ]
+    },
+    {
+      "id": "C20",
+      "titulo": "Lesión estructural rodilla",
+      "texto": "Valorar fractura patela/meseta tibial, aparato extensor, lesiones ligamentarias o menisco con bloqueo. Rx y estudios adicionales según sospecha; no alta como esguince ante incapacidad de extensión, inestabilidad o dolor importante persistente.",
+      "fuentes": [
+        "ACRK",
+        "N38"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "inestabilidad, déficit o lesión mayor",
+          "destino": "C33"
+        },
+        {
+          "condicion": "lesión estable seleccionada",
+          "destino": "C30"
+        },
+        {
+          "condicion": "Rx negativa con sospecha",
+          "destino": "C26"
+        }
+      ]
+    },
+    {
+      "id": "C21",
+      "titulo": "Tobillo/pie: localización y alarma",
+      "texto": "Examen piel, perfusión, sensibilidad, zona maleolar, mediopié, base quinto metatarsiano, navicular, peroné proximal y Aquiles. Buscar deformidad, amenaza de piel, síndrome compartimental, lesión sindesmótica o de Lisfranc, también si puede caminar.",
+      "fuentes": [
+        "ANK",
+        "ACRF",
+        "ACRA",
+        "COMP"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "deformidad/luxación o amenaza",
+          "destino": "C22"
+        },
+        {
+          "condicion": "sospecha Lisfranc",
+          "destino": "C23"
+        },
+        {
+          "condicion": "sospecha Aquiles",
+          "destino": "C24"
+        },
+        {
+          "condicion": "trauma aislado elegible Ottawa",
+          "destino": "C25"
+        },
+        {
+          "condicion": "regla no aplicable o dolor en otra zona",
+          "destino": "C26"
+        }
+      ]
+    },
+    {
+      "id": "C22",
+      "titulo": "Deformidad tobillo / luxación",
+      "texto": "Reducción urgente por personal entrenado, obtener Rx previa salvo que cause demora inaceptable, revisar piel, pulsos, sensibilidad y repetir Rx después. Sin capacidad, remisión urgente con soporte; si compromiso vascular, priorizarlo.",
+      "fuentes": [
+        "ANK",
+        "ART",
+        "SEDA"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "atención especializada",
+          "destino": "C33"
+        }
+      ]
+    },
+    {
+      "id": "C23",
+      "titulo": "Sospecha Lisfranc / mediopié inestable",
+      "texto": "Dolor de mediopié, equimosis plantar, edema, dolor a apoyo o mecanismo compatible. Radiografías con carga solo si posible y seguro; si normales/equívocas pero alta sospecha, TC o RM sin contraste, proteger sin carga y derivar. Ottawa negativa no excluye.",
+      "fuentes": [
+        "ACRF",
+        "OA"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "sospecha significativa o imagen no disponible",
+          "destino": "C33"
+        },
+        {
+          "condicion": "lesión estable seleccionada con plan especialista",
+          "destino": "C30"
+        }
+      ]
+    },
+    {
+      "id": "C24",
+      "titulo": "Rotura tendón de Aquiles",
+      "texto": "Historia de chasquido, dolor posterior y pérdida de impulso; valorar defecto, prueba de compresión de pantorrilla y flexión plantar. Flexión presente o Rx normal no excluyen rotura parcial; si sospecha proteger en flexión plantar según protocolo, no estirar y consultar; ecografía/RM si duda.",
+      "fuentes": [
+        "ACHD",
+        "ACH",
+        "UKSTAR",
+        "ACRF"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "herida abierta, isquemia o lesión compleja",
+          "destino": "C33"
+        },
+        {
+          "condicion": "lesión cerrada con plan especializado",
+          "destino": "C30"
+        },
+        {
+          "condicion": "falta de protección/seguimiento",
+          "destino": "C33"
+        }
+      ]
+    },
+    {
+      "id": "C25",
+      "titulo": "Ottawa: decidir imagen, no alta",
+      "texto": "Solo trauma cerrado aislado de región cubierta, examen fiable. Rodilla: ≥55 años, dolor óseo aislado patela, cabeza peroné, flexión <90° o incapacidad cuatro pasos inmediatamente y en urgencias; cualquiera indica Rx. Tobillo con dolor maleolar: dolor borde posterior distal 6 cm/punta de maléolos o incapacidad cuatro pasos en ambos momentos; mediopié: navicular/base quinto metatarsiano o misma incapacidad. Si faltan datos, riesgo relevante o lesión fuera de alcance, no concluir negativa.",
+      "fuentes": [
+        "OK",
+        "OKVAL",
+        "OA",
+        "OAVAL",
+        "ACRA",
+        "ACRF"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "criterio positivo, duda o variante más conservadora",
+          "destino": "C26"
+        },
+        {
+          "condicion": "negativa válida sin otra sospecha",
+          "destino": "C28"
+        }
+      ]
+    },
+    {
+      "id": "C26",
+      "titulo": "Imagen y lesión oculta",
+      "texto": "Rx de región y otras según sospecha; tobillo verdadero lateral y mortaja, peroné completo si sospecha Maisonneuve. Si Rx negativa pero dolor focal persistente, incapacidad, sospecha meseta/talo/navicular/Lisfranc o lesión tendinosa, elegir TC/RM según región y especialista; no alta solo por radiografía normal.",
+      "fuentes": [
+        "ACRK",
+        "ACRA",
+        "ACRF",
+        "ANK",
+        "N38"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "fractura inestable/lesión mayor o recursos ausentes",
+          "destino": "C33"
+        },
+        {
+          "condicion": "lesión estable seleccionada o sospecha con plan",
+          "destino": "C27"
+        },
+        {
+          "condicion": "lesión menor descartada estructural y examen fiable",
+          "destino": "C28"
+        }
+      ]
+    },
+    {
+      "id": "C27",
+      "titulo": "Fractura estable / sospecha oculta protegida",
+      "texto": "Traumatología define soporte, carga y seguimiento. BOAST tobillo cerrado estable: carga tolerada en seleccionados; estabilidad dudosa revisión dentro 2 semanas con Rx. No aplicar a pilón, abierta, neuropatía o fijación no estable; sospecha oculta sin diagnóstico necesita protección y control.",
+      "fuentes": [
+        "ANK",
+        "N38",
+        "WB",
+        "OUT"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "plan confirmado y capacidad",
+          "destino": "C30"
+        },
+        {
+          "condicion": "duda no resuelta o riesgo",
+          "destino": "C33"
+        }
+      ]
+    },
+    {
+      "id": "C28",
+      "titulo": "Lesión menor sin sospecha estructural",
+      "texto": "Confirmar examen neurovascular normal, sin sospecha de fractura, lesión extensor/tendón, inestabilidad, herida profunda, trombosis o compartimental. Analgesia y movilización protegida según tolerancia y lesión, revisar instrucciones y capacidad de marcha. Documentar valoración de riesgo trombótico y hemorrágico incluso en lesiones menores.",
+      "fuentes": [
+        "NSW",
+        "N38",
+        "WB",
+        "OUT",
+        "VTE"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "criterios de lesión menor aparentes",
+          "destino": "C29"
+        },
+        {
+          "condicion": "incertidumbre o alarma",
+          "destino": "C33"
+        }
+      ]
+    },
+    {
+      "id": "C29",
+      "titulo": "Verificar alta de lesión menor",
+      "texto": "Cumplir todos los criterios acumulativos de salida menor. No utilizar para fractura confirmada, lesión oculta sospechada, luxación, Aquiles o Lisfranc.",
+      "fuentes": [
+        "OUT",
+        "N38",
+        "NSW"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "todos verificados",
+          "destino": "C34"
+        },
+        {
+          "condicion": "alguno ausente",
+          "destino": "C33"
+        }
+      ]
+    },
+    {
+      "id": "C30",
+      "titulo": "Plan de inmovilización y seguimiento",
+      "texto": "Documentar soporte, carga permitida, ayudas y control. Evaluar riesgo trombótico y hemorrágico, comorbilidad, adherencia, disponibilidad de imagen/revisión. Lesión confirmada u oculta no equivale a alta sin lesión.",
+      "fuentes": [
+        "WB",
+        "OUT",
+        "VTE",
+        "CAST"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "plan y capacidad completos",
+          "destino": "C31"
+        },
+        {
+          "condicion": "incumplimiento o alarma",
+          "destino": "C33"
+        }
+      ]
+    },
+    {
+      "id": "C31",
+      "titulo": "Tromboprofilaxis individualizada",
+      "texto": "Diferenciar trauma mayor hospitalizado, fractura cadera frágil operada e inmovilización ambulatoria aislada. NICE valorar heparina de bajo peso molecular o fondaparinux si beneficio supera riesgo; TRiP(cast) solo población validada, sin prescribir por puntuación aislada. Sangrado activo o sospecha tromboembolismo requiere ruta diferente.",
+      "fuentes": [
+        "VTE",
+        "CAST",
+        "TRIP",
+        "POT",
+        "EU",
+        "CLOT",
+        "R12"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "plan de riesgo documentado",
+          "destino": "C32"
+        },
+        {
+          "condicion": "riesgo no resuelto, sangrado o sospecha trombosis",
+          "destino": "C33"
+        }
+      ]
+    },
+    {
+      "id": "C32",
+      "titulo": "Verificar salida con seguimiento",
+      "texto": "Confirmar todos los criterios específicos: neurovascular repetido, estabilidad, estudios revisados, protección, movilidad segura, riesgo trombótico, cita, retorno y decisión del médico. No disponer ambulatorio sin capacidad de seguimiento.",
+      "fuentes": [
+        "OUT",
+        "WB",
+        "VTE",
+        "N38"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "todos verificados",
+          "destino": "C35"
+        },
+        {
+          "condicion": "alguno ausente",
+          "destino": "C33"
+        }
+      ]
+    },
+    {
+      "id": "C33",
+      "titulo": "Ingreso, remisión o control urgente",
+      "texto": "Continuar soporte, control y referencia según recursos. Registrar hora lesión, constantes, perfusión, sensibilidad, dolor, inmovilización, torniquete si aplica, dosis, imagen, riesgos y lesiones asociadas. En centro con capacidad continuar atención definitiva.",
+      "fuentes": [
+        "N37",
+        "N39",
+        "ART",
+        "OPEN",
+        "COMP",
+        "CO"
+      ],
+      "tipo": "terminal",
+      "salidas": []
+    },
+    {
+      "id": "C34",
+      "titulo": "Alta lesión menor",
+      "texto": "Instrucciones y retorno por dolor creciente, dolor pasivo, pérdida de sensibilidad/movilidad, palidez/frialdad, incapacidad de apoyo, fiebre o edema de pantorrilla/disnea. Seguimiento según curso.",
+      "fuentes": [
+        "NSW",
+        "COMP",
+        "OUT"
+      ],
+      "tipo": "terminal",
+      "salidas": []
+    },
+    {
+      "id": "C35",
+      "titulo": "Salida con seguimiento especializado",
+      "texto": "Mantener protección y restricciones acordadas, revisar dispositivo, piel, imagen y evolución; retorno urgente por dolor progresivo, signos neurovasculares, dolor/edema de pantorrilla, disnea, síncope o sangrado.",
+      "fuentes": [
+        "OUT",
+        "WB",
+        "VTE",
+        "COMP"
+      ],
+      "tipo": "terminal",
+      "salidas": []
+    },
+    {
+      "id": "C36",
+      "titulo": "Ruta específica",
+      "texto": "Atender amenazas vitales y seguir ruta adecuada de embarazo, pediatría, quemadura, pelvis u otra condición. No extrapolar esquemas adultos.",
+      "fuentes": [
+        "N39",
+        "N38",
+        "R1"
+      ],
+      "tipo": "terminal",
+      "salidas": []
+    }
+  ],
+  "tarjetas": [
+    {
+      "id": "T1",
+      "indicacion": "Hemorragia mayor",
+      "pauta": "Ácido tranexámico si sangrado significativo o riesgo importante: EU 1 g IV en 10 min y 1 g IV en 8 h, dentro de 3 h de lesión. Si presentación confirmada 100 mg/mL, 1 g corresponde a 10 mL de concentrado, no volumen final.",
+      "fuentes": [
+        "EU",
+        "R3"
+      ],
+      "restriccion": "Registrar dosis anteriores y no duplicar por cada ruta. No indicación por cualquier lesión aislada."
+    },
+    {
+      "id": "T2",
+      "indicacion": "Analgesia simple",
+      "pauta": "NSW lesión aislada: acetaminofén 1.000 mg vía oral una sola vez; ibuprofeno 400 mg oral una sola vez si apropiado. NICE NG38 acetaminofén oral dolor leve y con codeína en moderado.",
+      "fuentes": [
+        "NSW",
+        "N38",
+        "R4"
+      ],
+      "restriccion": "No pauta diaria automática, verificar peso, hepatopatía, dosis previa, función renal, sangrado, edad, alergia, embarazo y contraindicaciones. En frágiles/mayores NICE evita antiinflamatorios. No aplicar a fractura cadera; ver T5."
+    },
+    {
+      "id": "T3",
+      "indicacion": "Analgesia intensa IV",
+      "pauta": "NSW: morfina 5 mg IV (16–65 años), repetir una vez tras 5 min si precisa, máximo 10 mg en episodio; ≥65 años 2,5 mg, repetir una vez, máximo 5 mg. Alternativa fentanilo 50 microgramos IV, repetir una vez tras 5 min, máximo 100; ≥65 años 25, máximo 50 microgramos.",
+      "fuentes": [
+        "NSW",
+        "R5",
+        "R6"
+      ],
+      "restriccion": "Límite de edad 65 aparece en ambas categorías, sin resolución automática. No sumar opioides ni usar como pauta de sedación o paciente en choque; monitorización y preparación local pendientes. Protocolo ECAT excluye cuello femoral; no extrapolar."
+    },
+    {
+      "id": "T4",
+      "indicacion": "Fractura abierta de hueso largo",
+      "pauta": "AAST tipos I–II: cefalosporina de primera generación, cefazolina; clindamicina alternativa según alergia. Tipo III: AAST propone cobertura grampositiva y gramnegativa (cefalosporina más aminoglucósido, piperacilina/tazobactam o ceftriaxona), SIS no amplía sistemáticamente. Inicio ideal ≤1 h. Contraste institucional UTHealth I–II: cefazolina 2 g IV inicial y cada 8 h hasta tres dosis totales, clindamicina 900 mg IV cada 8 h hasta tres dosis si alergia pertinente. UAB para ≥120 kg cefazolina 3 g IV inicial seguida 2 g cada 8 h; <120 kg 2 g cada 8 h.",
+      "fuentes": [
+        "AAST",
+        "SIS",
+        "EMS",
+        "OPEN",
+        "AAOSAB",
+        "UTH",
+        "UAB",
+        "R7",
+        "R8"
+      ],
+      "restriccion": "No fijar pauta local sin verificación específica cefazolina/clindamicina, función renal, peso y preparación; reconciliar cobertura/dilución, contaminación y antibiograma. Duración AAST 24 h, SIS ≤24 h después de lesión sin infección."
+    },
+    {
+      "id": "T5",
+      "indicacion": "Analgesia fractura de cadera",
+      "pauta": "NICE CG124: acetaminofén cada 6 h pre y posoperatorio salvo contraindicación; opioide inmediato adicional si insuficiente; bloqueo regional por entrenado para reducir opioides, nunca para retrasar cirugía. AAOS recomienda analgesia multimodal con bloqueo preoperatorio.",
+      "fuentes": [
+        "HIP",
+        "AAOSHIP",
+        "R4",
+        "R5"
+      ],
+      "restriccion": "No AINE en fractura cadera según NICE. Seleccionar dosis por peso, función hepática/renal, fragilidad y dosis acumulada; no copiar ECAT lesión aislada que excluye cuello femoral."
+    },
+    {
+      "id": "T6",
+      "indicacion": "Tétanos",
+      "pauta": "CDC herida sucia, esquema completo y última dosis ≥5 años: refuerzo; inmunoglobulina 250 UI IM si indicada por esquema desconocido/incompleto o inmunodeficiencia pertinente.",
+      "fuentes": [
+        "TET",
+        "PAI"
+      ],
+      "restriccion": "PAI histórico diferencia hasta 500 UI en alto riesgo; confirmar esquema nacional y producto. No antibiótico para prevenir tétanos."
+    },
+    {
+      "id": "T7",
+      "indicacion": "Inmovilización ambulatoria aislada",
+      "pauta": "NICE NG89: considerar heparina de bajo peso molecular o fondaparinux si riesgo trombótico supera hemorrágico; considerar suspensión si inmovilización supera 42 días. CASTING estudió omitir profilaxis con TRiP(cast)<7 en adultos inmovilizados ≥7 días.",
+      "fuentes": [
+        "VTE",
+        "CAST",
+        "TRIP",
+        "POT",
+        "R12"
+      ],
+      "restriccion": "No prescribir por puntuación aislada, no extrapolar a politrauma, cirugía cadera, embarazo, anticoagulación actual o trombosis sospechada. Validar herramienta y preparados locales; dosis/duración individualizadas."
+    },
+    {
+      "id": "T8",
+      "indicacion": "Fractura de cadera frágil e ingreso",
+      "pauta": "NICE NG89: si riesgo trombótico supera hemorrágico, ofrecer profilaxis durante un mes en fractura frágil pelvis/cadera/fémur proximal; heparina de bajo peso molecular inicio 6–12 h poscirugía o fondaparinux 6 h poscirugía si bajo riesgo de hemorragia. Si cirugía se retrasa más allá del día siguiente, considerar preoperatoria y última dosis ≥12 h antes para heparina o ≥24 h para fondaparinux.",
+      "fuentes": [
+        "VTE",
+        "R12"
+      ],
+      "restriccion": "Coordinar cirugía, función renal, sangrado y anestesia neuraxial; no extrapolar a toda caída ni usar dosis terapéutica; fondaparinux no conciliado localmente."
+    },
+    {
+      "id": "T9",
+      "indicacion": "Contraste trauma operado y prevención",
+      "pauta": "PREVENT CLOT comparó aspirina 81 mg oral cada 12 h y enoxaparina 30 mg SC cada 12 h durante ingreso en fractura extremidad operada o pelvis/acetábulo. Mortalidad a 90 días 0,78% vs 0,73%; TVP 2,51% vs 1,71%; embolia pulmonar 1,49% ambos.",
+      "fuentes": [
+        "CLOT",
+        "VTE",
+        "R12"
+      ],
+      "restriccion": "No equivalencia universal, no aplicar a sangrado activo ni a inmovilización aislada por Ottawa. No administrar aspirina más heparina automáticamente."
+    },
+    {
+      "id": "T10",
+      "indicacion": "Aplastamiento y rabdomiólisis",
+      "pauta": "AAST: creatina cinasa >5 veces límite superior o >1.000 UI/L orienta, medir seriada hasta pico y descenso; líquidos IV individualizados por perfusión, diuresis y sobrecarga, monitorizar potasio y ECG. No bicarbonato ni diuréticos rutinarios para prevenir lesión renal.",
+      "fuentes": [
+        "RHAB",
+        "EU"
+      ],
+      "restriccion": "No carga fija en cardiopatía, anuria o riesgo de congestión. Hipercalemia, arritmia, choque o lesión renal requieren rutas específicas y capacidad de referencia."
+    }
+  ],
+  "hallazgos": [
+    {
+      "id": "H01",
+      "titulo": "Identidad",
+      "barrera": "Urgencias/Trauma/Miembros inferiores sin motor específico. Separada de Pelvis, Miembros superiores y Quemaduras.",
+      "fuentes": [
+        "CO",
+        "N37",
+        "R1",
+        "R11"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H02",
+      "titulo": "Hemorragia",
+      "barrera": "Buscar pérdidas ocultas muslo/pelvis y otras fuentes; no aflojar torniquete por reloj ni pinzar a ciegas.",
+      "fuentes": [
+        "N39",
+        "ART",
+        "EU"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H03",
+      "titulo": "Arterial 2026",
+      "barrera": "BOAST objetivo revascularización dentro 1 h de llegada frente a 4 h desde lesión en guía archivada 2021. Sin plazo seguro y sin retrasar rescate por imagen.",
+      "fuentes": [
+        "ART",
+        "ARTOLD"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H04",
+      "titulo": "Compartimental",
+      "barrera": "Dolor desproporcionado y pasivo, reevaluación horaria riesgo y 30 min tras liberar compresión. BOAST delta <30 riesgo, absoluta >40 considerar cirugía, AAOS delta >30 repetido apoya exclusión; exacto30 no automatizar. Pie: BOAST sin consenso, especialista.",
+      "fuentes": [
+        "COMP",
+        "AAOSCOMP"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H05",
+      "titulo": "Crush/amputación",
+      "barrera": "Hielo indirecto, control urgente; CK, función renal y electrolitos ante aplastamiento/isquemia. No diuréticos/bicarbonato profilácticos rutinarios.",
+      "fuentes": [
+        "NSW",
+        "RHAB"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H06",
+      "titulo": "Fractura abierta",
+      "barrera": "BOAST incluye huesos largos/retropié/mediopié, excluye mano/antepié/dedos; no mini-lavados fuera quirófano vs NSW irrigación salina, distinguir manejo inicial de desbridamiento.",
+      "fuentes": [
+        "OPEN",
+        "N37",
+        "NSW"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H07",
+      "titulo": "Tiempos",
+      "barrera": "BOAST inmediata alta contaminación/isquemia, 12 h alta energía restante, 24 h baja y cobertura 72 h; AAST 24 h general, no esperar si amenaza.",
+      "fuentes": [
+        "OPEN",
+        "AAST"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H08",
+      "titulo": "Antibióticos",
+      "barrera": "AAST tipo III grampositivo+gramnegativo; SIS 2022 no ampliar rutina, AAOS2022 añade III y posiblemente II. Profilaxis ≠ tratamiento de infección. UTHealth/UAB dosis de contraste, no prescripción local.",
+      "fuentes": [
+        "AAST",
+        "SIS",
+        "AAOSAB",
+        "UTH",
+        "UAB",
+        "R11"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H09",
+      "titulo": "Cadera oculta",
+      "barrera": "NICE RM preferida, TC si contraindicada/no accesible en 24h. ACR TC o RM sin contraste tras Rx negativa y RM si TC negativa con persistencia. No alta por marcha o Rx negativa sola.",
+      "fuentes": [
+        "HIP",
+        "ACRHIP"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H10",
+      "titulo": "Cadera cirugía",
+      "barrera": "NICE día ingreso o siguiente; AAOS mayores 24–48h desde ingreso. Comorbilidad corregible y disponibilidad no justifican demoras evitables; no aplicar horario a revascularización.",
+      "fuentes": [
+        "HIP",
+        "AAOSHIP"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H11",
+      "titulo": "Luxación cadera",
+      "barrera": "Reducción urgente por especialista; estudios observacionales analizados comparan <6 frente >6 h, no plazo seguro ni maniobra automatizada. Confirmación posterior e ingreso.",
+      "fuentes": [
+        "HIPD",
+        "ACRHIP",
+        "SEDA"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H12",
+      "titulo": "Fémur/pierna",
+      "barrera": "Evaluar cuello femoral ipsilateral oculto y articulaciones vecinas; férula de tracción solo sospecha apropiada y por entrenado, no genérica.",
+      "fuentes": [
+        "N37",
+        "ACRHIP",
+        "NSW"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H13",
+      "titulo": "Luxación rodilla",
+      "barrera": "Mills 38 pacientes, 11 ITB<0,90; ≥0,90 ingresados con vigilancia y dúplex tardío; muestra pequeña. No salida ambulatoria con pulsos iguales, ITB normal aislado ni si no interpretable.",
+      "fuentes": [
+        "KABI",
+        "KABI2",
+        "ART"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H14",
+      "titulo": "Ottawa rodilla",
+      "barrera": "Edad≥55, cabeza peroné, dolor aislado patela, no flexión 90°, no cuatro pasos en ambos momentos; cualquiera indica Rx. Validación 1096 adultos 100% sensibilidad en muestra; no descarta tendón, ligamento ni vascular.",
+      "fuentes": [
+        "OK",
+        "OKVAL",
+        "ACRK"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H15",
+      "titulo": "Ottawa tobillo/pie",
+      "barrera": "Regla original refinada requiere dolor región + punto óseo correspondiente o no cuatro pasos en ambos momentos; ACR variante inicial más conservadora incluye incapacidad inmediata O cuatro pasos urgencias y talo/calcáneo. No automatizar negativa si una sola etapa incierta o positiva.",
+      "fuentes": [
+        "OA",
+        "OAVAL",
+        "ACRA",
+        "ACRF"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H16",
+      "titulo": "Exclusiones Ottawa",
+      "barrera": "No aplicar a lesión abierta/penetrante, alteración sensorial o neurológica, neuropatía, examen no fiable, politrauma, embarazo, retorno/persistencia o >10 días, enfermedad ósea, zona fuera del alcance. No usar en sospecha luxación o lesión significativa.",
+      "fuentes": [
+        "ACRF",
+        "ACRA",
+        "OK"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H17",
+      "titulo": "Lisfranc",
+      "barrera": "Equimosis plantar y dolor mediopié elevan sospecha; Rx en carga si segura, TC/RM si Rx negativa/equívoca con sospecha. No autorizar carga ni alta simple por Ottawa negativa.",
+      "fuentes": [
+        "ACRF",
+        "OA"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H18",
+      "titulo": "Aquiles diagnóstico",
+      "barrera": "Cohorte 174 roturas completas, 28 sin rotura; compresión pantorrilla sensibilidad 0,96, especificidad 0,93; Matles sensibilidad 0,88. No generalizar a parcial ni descartar por flexión plantar conservada.",
+      "fuentes": [
+        "ACHD",
+        "ACRF"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H19",
+      "titulo": "Aquiles tratamiento",
+      "barrera": "RCT 2022 554 aleatorizados/526 analizados, resultado funcional 12m sin diferencia significativa; rerrotura 6,2% no cirugía vs0,6% cada cirugía; lesión nerviosa 0,6/2,8/5,2%. UKSTAR 540, férula funcional vs yeso 8sem sin diferencia ATRS 9m ni rerrotura significativa. Selección y rehabilitación, no receta universal.",
+      "fuentes": [
+        "ACH",
+        "UKSTAR"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H20",
+      "titulo": "Tobillo estable/carga",
+      "barrera": "BOAST estable carga tolerada, estabilidad incierta revisión ≤2sem, no incluye pilón/abierta. WAX 561 operados, carga temprana mejor función 4m, complicaciones 16% vs14%; RCT2026 418, reoperación 2,3% vs3,4%. No extrapolar a fractura no fijada/inestable.",
+      "fuentes": [
+        "ANK",
+        "WB",
+        "WAX",
+        "WAX26"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H21",
+      "titulo": "Analgesia",
+      "barrera": "ECAT aislada excluye cuello femoral; paracetamol 1g/ibu400 una vez en seleccionados, morfina/fentanilo alternativas con edad65 solapada, no duplicación. NICE cadera acetaminofén q6h y no AINE.",
+      "fuentes": [
+        "NSW",
+        "N38",
+        "HIP",
+        "AAOSHIP",
+        "R4",
+        "R5",
+        "R6"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H22",
+      "titulo": "Tétanos",
+      "barrera": "CDC250 UI si indica; PAI histórico250/500 alto riesgo necesita actualización. Tétanos no se previene con antibiótico.",
+      "fuentes": [
+        "TET",
+        "PAI"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H23",
+      "titulo": "Trombosis inmovilización",
+      "barrera": "POT-CAST 1519 aleatorizados 1435 ITT, TEV 10/719 (1,4%) vs13/716 (1,8%), RR0,8 IC0,3–1,7 sin beneficio universal. TRiP(cast) 14 ítems, corte7, sensibilidad76,1%, especificidad51,2%, VPP2,5%, VPN99,2%. CASTING 1505 intervención, 1159 <7 sin anticoagulación, 8/1159 (0,7%, IC0,3–1,4); umbral no demuestra eficacia ≥7. NICE evaluación riesgo > sangrado, considerar suspensión >42d.",
+      "fuentes": [
+        "POT",
+        "TRIP",
+        "CAST",
+        "VTE"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H24",
+      "titulo": "Trombosis en cadera y trauma operado",
+      "barrera": "NICE cadera frágil 1 mes, HBPM 6–12h posoperatorio o fondaparinux 6h si bajo riesgo; última dosis preop ≥12/24h respectivamente. EU R37 trauma mayor tras controlar hemorragia dentro24h. PREVENT CLOT no inferior mortalidad, mayor TVP con aspirina; no extrapolar a toda inmovilización.",
+      "fuentes": [
+        "VTE",
+        "EU",
+        "CLOT",
+        "R12"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H25",
+      "titulo": "Salida segura",
+      "barrera": "11 criterios alta menor y 10 seguimiento; fracturas cadera/fémur mayor, amenazas, luxación rodilla/cadera y abiertas no alcanzan alta, lesión seleccionada sigue plan de carga y riesgo trombótico. BOAST no urgente plan 72h, no aplicar a emergencia.",
+      "fuentes": [
+        "OUT",
+        "WB",
+        "ART",
+        "COMP",
+        "HIP"
+      ],
+      "estado": "pendiente de validación"
+    }
+  ],
+  "barreras": {
+    "H01": false,
+    "H02": false,
+    "H03": false,
+    "H04": false,
+    "H05": false,
+    "H06": false,
+    "H07": false,
+    "H08": false,
+    "H09": false,
+    "H10": false,
+    "H11": false,
+    "H12": false,
+    "H13": false,
+    "H14": false,
+    "H15": false,
+    "H16": false,
+    "H17": false,
+    "H18": false,
+    "H19": false,
+    "H20": false,
+    "H21": false,
+    "H22": false,
+    "H23": false,
+    "H24": false,
+    "H25": false
+  },
+  "fuentes": {
+    "N37": {
+      "titulo": "NICE NG37 fracturas complejas, 2016 §§1.1–1.2",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK555104/",
+      "alcance": "Lesión vascular, fractura abierta, desbridamiento y derivación."
+    },
+    "N38": {
+      "titulo": "NICE NG38 fracturas no complejas, 2016 PDF 2025",
+      "url": "https://www.nice.org.uk/guidance/ng38/resources/fractures-noncomplex-assessment-and-management-pdf-1837399081669",
+      "alcance": "Analgesia, informe radiológico, escafoides, radio distal, húmero proximal."
+    },
+    "N39": {
+      "titulo": "NICE NG39 trauma mayor, 2016 PDF 2025",
+      "url": "https://www.nice.org.uk/guidance/ng39/resources/major-trauma-assessment-and-initial-management-pdf-1837400761285",
+      "alcance": "Evaluación primaria, hemorragia y analgesia."
+    },
+    "EU": {
+      "titulo": "Guía europea hemorragia trauma 2023 R23",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9977110/",
+      "alcance": "Ácido tranexámico, resucitación y control de foco."
+    },
+    "ART": {
+      "titulo": "BOAST arterial junio 2026, puntos 2–18",
+      "url": "https://www.boa.ac.uk/resource/diagnosis-and-management-of-arterial-injuries-associated-with-musculoskeletal-trauma.html",
+      "alcance": "Revascularización inmediata, iniciar dentro de 1 h de llegada a hospital; no tiempo seguro."
+    },
+    "ARTOLD": {
+      "titulo": "BOAST arterial 2021, archivado junio 2026",
+      "url": "https://www.boa.ac.uk/static/a50f058e-b5f7-46e9-803d2ac06ecc069b/BOASTArterialInjuries-v21-2021-FINAL.pdf",
+      "alcance": "Contraste histórico de 4 h desde lesión, no regla actual."
+    },
+    "COMP": {
+      "titulo": "BOAST síndrome compartimental julio 2025",
+      "url": "https://www.boa.ac.uk/resource/boast-10-pdf.html",
+      "alcance": "Vigilancia, reevaluación y descompresión urgente, criterios de presión no aislados."
+    },
+    "AAOSCOMP": {
+      "titulo": "AAOS síndrome compartimental agudo actualización 2025 pp9,30–31,44",
+      "url": "https://www.aaos.org/globalassets/quality-and-practice-resources/acute-compartment-syndrome/2025-acs-rapid-update/acs-cpg-2025.pdf",
+      "alcance": "Adultos; presión diferencial >30 como apoyo a exclusión con mediciones repetidas; no regla aislada."
+    },
+    "OPEN": {
+      "titulo": "BOAST fracturas abiertas 2017",
+      "url": "https://www.boa.ac.uk/resource/boast-4-pdf.html",
+      "alcance": "Huesos largos, incluye húmero/radio/cúbito; excluye mano, muñeca, dedos de alcance formal. Tiempos control de foco."
+    },
+    "AAST": {
+      "titulo": "AAST profilaxis antibiótica trauma 2024 tabla2, extremidades",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11149135/",
+      "alcance": "Consenso, no revisión sistemática; antibiótico temprano, tipo III cobertura adicional y contaminación."
+    },
+    "SIS": {
+      "titulo": "SIS fracturas abiertas 2022 PMID36350736",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36350736/",
+      "alcance": "No ampliar cobertura habitual incluso tipo III, ≤24 h después de lesión si sin infección. Discrepa AAST."
+    },
+    "EMS": {
+      "titulo": "COT/OTA/ACEP/NAEMSP/NAEMT consenso 2024 PMID39356234",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12080237/",
+      "alcance": "Cefazolina prehospitalaria precoz después de amenazas vitales sin retrasar traslado; alergia distinguir."
+    },
+    "SEDA": {
+      "titulo": "ACEP consenso sedación 2024",
+      "url": "https://www.acep.org/siteassets/new-pdfs/policy-statements/unscheduled-procedural-sedation---a-multidisciplinary-consensus-practice-guideline.pdf",
+      "alcance": "Competencia, vigilancia, recuperación y rescate."
+    },
+    "NSW": {
+      "titulo": "NSW ECAT lesión aislada extremidad adulto, actualización 2026",
+      "url": "https://aci.health.nsw.gov.au/ecat/adult/isolated-limb-injury",
+      "alcance": "Protocolo de enfermería entrenada; dosis de episodio y evaluación, no prescripción colombiana."
+    },
+    "TET": {
+      "titulo": "CDC prevención tétanos en heridas",
+      "url": "https://www.cdc.gov/tetanus/hcp/clinical-guidance/",
+      "alcance": "Vacunación/inmunoglobulina por riesgo, no antibióticos para tétanos."
+    },
+    "PAI": {
+      "titulo": "MinSalud PAI tomo4 2016 §15.3.2",
+      "url": "https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/VS/PP/PAI/manual-ta-pai-tomo-4-2016.pdf#page=68",
+      "alcance": "Fuente histórica, contraste con CDC, esquema nacional vigente por verificar."
+    },
+    "OUT": {
+      "titulo": "BOAST seguimiento lesión musculoesquelética marzo 2026",
+      "url": "https://www.boa.ac.uk/resource/boast-outpatient-and-on-call-services-for-people-with-fractures-or-musculoskeletal-injury.html",
+      "alcance": "Plan definitivo documentado dentro 72 h en no urgentes."
+    },
+    "AAOSAB": {
+      "titulo": "AAOS prevención infección quirúrgica trauma extremidades 2022 pp6–7,28",
+      "url": "https://www.aaos.org/globalassets/quality-and-practice-resources/surgical-site-infections/ssitraumacpg-corrected.pdf",
+      "alcance": "Cobertura adicional tipo III y posiblemente II; no incluye lesiones aisladas de dedos."
+    },
+    "UTH": {
+      "titulo": "UTHealth Houston protocolo institucional fractura abierta",
+      "url": "https://med.uth.edu/ortho/orthopedic-trauma-guideline-repository/orthopedic-trauma-open-fracture-antibiotic-guidelines/",
+      "alcance": "Dosis iniciales y repetición; contraste institucional no guía colombiana."
+    },
+    "UAB": {
+      "titulo": "UAB profilaxis fractura abierta 2022",
+      "url": "https://www.uab.edu/medicine/surgery/images/Trauma_and_Acute_Care_Surgery/Protocols/open-fracture-abx-and-mgt.pdf",
+      "alcance": "Dosis por peso, función renal, alergia; contraste institucional."
+    },
+    "CO": {
+      "titulo": "MinSalud guías atención prehospitalaria",
+      "url": "https://www.minsalud.gov.co/Documentos%20y%20Publicaciones/Guias%20Medicas%20de%20Atencion%20Prehospitalaria.pdf",
+      "alcance": "Fuente histórica; no acredita capacidad ni protocolo actual por IPS."
+    },
+    "HIP": {
+      "titulo": "NICE CG124 cadera actualización 2023 §§1.1–1.3,1.6",
+      "url": "https://www.nice.org.uk/guidance/cg124/resources/hip-fracture-management-pdf-35109449902789",
+      "alcance": "RM oculta, cirugía oportuna, analgesia específica; no AINE."
+    },
+    "AAOSHIP": {
+      "titulo": "AAOS fractura cadera 2021 adultos mayores",
+      "url": "https://www.aaos.org/globalassets/quality-and-practice-resources/hip-fractures-in-the-elderly/hip-fractures-impactful-statement.pdf",
+      "alcance": "Cirugía 24–48 h desde ingreso, bloqueo y cuidado interdisciplinario; población mayor."
+    },
+    "ACRHIP": {
+      "titulo": "ACR dolor agudo cadera 2024",
+      "url": "https://acsearch.acr.org/docs/3082587/Narrative/",
+      "alcance": "Rx inicial; TC/RM sin contraste tras Rx negativa. Si TC negativa y sospecha persiste, RM."
+    },
+    "HIPD": {
+      "titulo": "Ahmed et al 2017 PMID28578459",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28578459/",
+      "alcance": "Metaanálisis reducción luxación antes/después 6 h, evidencia observacional."
+    },
+    "ACRK": {
+      "titulo": "ACR trauma agudo rodilla",
+      "url": "https://acsearch.acr.org/docs/69419/Narrative/",
+      "alcance": "Rx inicial según clínica; TC/RM complementarias; lesión vascular en luxación."
+    },
+    "OK": {
+      "titulo": "Ottawa rodilla NSW 2023, regla adulta",
+      "url": "https://aci.health.nsw.gov.au/ecat/appendices/ottawa-knee",
+      "alcance": "Cinco criterios, indicación Rx, no examinar por fuerza."
+    },
+    "OKVAL": {
+      "titulo": "Stiell validación Ottawa rodilla 1996 PMID8594242",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8594242/",
+      "alcance": "1096 pacientes, sensibilidad 100% en muestra; no exclusión lesión ligamentaria."
+    },
+    "OA": {
+      "titulo": "Ottawa tobillo/pie NSW 2023, adulto",
+      "url": "https://aci.health.nsw.gov.au/ecat/appendices/ottawa-ankle-adult",
+      "alcance": "Dolor por región, puntos óseos y cuatro pasos en dos momentos."
+    },
+    "OAVAL": {
+      "titulo": "Stiell refinamiento 1993 PMID8433468",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8433468/",
+      "alcance": "Validación prospectiva histórica."
+    },
+    "ACRA": {
+      "titulo": "ACR trauma agudo tobillo",
+      "url": "https://acsearch.acr.org/docs/69436/Narrative/",
+      "alcance": "Variantes de imagen más conservadoras, persistencia, sospecha sindesmosis."
+    },
+    "ACRF": {
+      "titulo": "ACR trauma pie 2019",
+      "url": "https://acsearch.acr.org/docs/70546/Narrative/",
+      "alcance": "Exclusiones de Ottawa, zonas no cubiertas, Lisfranc y estudios avanzados."
+    },
+    "KABI": {
+      "titulo": "Mills et al 2004 PMID15211135",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15211135/",
+      "alcance": "38 luxaciones rodilla, ITB bajo requiere imagen; normal ingresado con evaluaciones seriadas."
+    },
+    "KABI2": {
+      "titulo": "Weinberg et al 2016 PMID26847454",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26847454/",
+      "alcance": "Cohorte de trauma, combina pulsos e ITB; no alta por examen normal aislado."
+    },
+    "ANK": {
+      "titulo": "BOAST tobillo cerrado 2016",
+      "url": "https://www.boa.ac.uk/resource/boast-12-pdf.html",
+      "alcance": "Excluye abiertas/pilón; estabilidad, radiografías y carga individualizada."
+    },
+    "WB": {
+      "titulo": "BOAST movilidad/carga 2024",
+      "url": "https://www.boa.ac.uk/resource/mobilisation-and-weightbearing-after-orthopaedic-surgery-musculoskeletal-injury-boast.html",
+      "alcance": "Plan explícito de carga, ayudas, reevaluación."
+    },
+    "WAX": {
+      "titulo": "WAX RCT 2024 PMID38848738",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38848738/",
+      "alcance": "561 adultos operados, carga temprana vs tardía; no lesión sin fijar."
+    },
+    "WAX26": {
+      "titulo": "RCT carga temprana 2026 PMID42873990",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42873990/",
+      "alcance": "418 análisis modificado, reoperación y retorno laboral, tras fijación."
+    },
+    "ACHD": {
+      "titulo": "Maffulli et al 1998 PMID9548122",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9548122/",
+      "alcance": "Pruebas clínicas rotura completa: compresión pantorrilla y Matles; no descarta parcial."
+    },
+    "ACH": {
+      "titulo": "Myhrvold et al RCT 2022 PMID35417636",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35417636/",
+      "alcance": "554 aleatorizados, resultado funcional 12 meses, nueva rotura y daño nervioso."
+    },
+    "UKSTAR": {
+      "titulo": "UKSTAR RCT 2020 PMID32035553",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32035553/",
+      "alcance": "540 aleatorizados, ortesis funcional vs yeso en manejo no quirúrgico."
+    },
+    "VTE": {
+      "titulo": "NICE NG89 §1.11.1–4",
+      "url": "https://www.nice.org.uk/guidance/ng89/resources/venous-thromboembolism-in-over16s-reducing-the-risk-of-hospitalacquired-deep-vein-thrombosis-or-pulmonary-embolism-pdf-1837703092165",
+      "alcance": "Inmovilización, cadera frágil, riesgo trombótico y hemorrágico."
+    },
+    "TRIP": {
+      "titulo": "TRiP(cast) desarrollo/validación 2020 PMID32300734",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32300734/",
+      "alcance": "14 ítems, umbral 7 y rendimiento; no implementar escala sin validación."
+    },
+    "CAST": {
+      "titulo": "CASTING ensayo 2024 PMID38368901",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38368901/",
+      "alcance": "Estrategia por riesgo inmovilización ≥7d; <7 sin anticoagulante, no demostrar beneficio en ≥7."
+    },
+    "POT": {
+      "titulo": "POT-CAST ensayo 2017 PMID27959702",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27959702/",
+      "alcance": "No beneficio demostrado con HBPM universal en yeso pierna."
+    },
+    "CLOT": {
+      "titulo": "PREVENT CLOT 2023 PMID36652352",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36652352/",
+      "alcance": "Fractura operada extremidad o pelvis/acetábulo; no inferir pauta en todos."
+    },
+    "RHAB": {
+      "titulo": "AAST rabdomiólisis 2022",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8804685/",
+      "alcance": "Aplastamiento, isquemia, CK y complicaciones; fluidos individualizados."
+    }
+  },
+  "referencias": {
+    "R1": {
+      "path": "docs/revision-clinica/pelvis-candidato-matriz-v1.json",
+      "sha": "e513216bc199e4137dcd0da7337eaffac851875a"
+    },
+    "R3": {
+      "path": "docs/revision-clinica/vademecum-productos-acido-tranexamico.json",
+      "sha": "7b53f83527abbd9529c09d679c3f0141ca7552b2"
+    },
+    "R4": {
+      "path": "docs/revision-clinica/vademecum-antipireticos-orales.json",
+      "sha": "c82a035925aae67f2db70e7f1e3f99107afe4a2d"
+    },
+    "R5": {
+      "path": "docs/revision-clinica/vademecum-morfina-iv-colombia.json",
+      "sha": "c39b0603514d6a3f0b41f2c1dcbbea05cd9e972f"
+    },
+    "R6": {
+      "path": "docs/revision-clinica/vademecum-fentanilo-iv-colombia.json",
+      "sha": "b86362071e792f747788345b77153752c4929902"
+    },
+    "R7": {
+      "path": "docs/revision-clinica/vademecum-productos-ceftriaxona-iv.json",
+      "sha": "8ab88044de4f041f43ee2c48984d1194a810fdb0"
+    },
+    "R8": {
+      "path": "docs/revision-clinica/vademecum-productos-piperacilina-tazobactam.json",
+      "sha": "fb482029fb7d04a0e95423e6795ce9fee1169971"
+    },
+    "R11": {
+      "path": "docs/revision-clinica/miembros-superiores-candidato-matriz-v1.json",
+      "sha": "76386f361055e714a9590e69d65945459ec37e98"
+    },
+    "R12": {
+      "path": "docs/revision-clinica/vademecum-productos-heparinas.json",
+      "sha": "d587f8646c68250d45981f0214b954b32e9685a0"
+    }
+  },
+  "criterios_alta_menor": [
+    "estabilidad_sostenida",
+    "examen_fiable_repetido",
+    "neurovascular_normal",
+    "sin_fractura_sospechada",
+    "sin_lesion_estructural_o_herida_alto_riesgo",
+    "dolor_y_marcha_aceptables",
+    "riesgo_trombotico_y_hemorragico_documentado",
+    "estudios_indicados_revisados",
+    "retorno_accesible",
+    "instrucciones",
+    "decision_medica"
+  ],
+  "criterios_salida_seguimiento": [
+    "estabilidad_sostenida",
+    "neurovascular_normal_repetido",
+    "lesion_estable_seleccionada",
+    "sin_alarma_compartimental_o_herida_alto_riesgo",
+    "dolor_controlado",
+    "estudios_indicados_revisados",
+    "proteccion_carga_y_ayudas",
+    "riesgo_trombotico_y_hemorragico_documentado",
+    "cita_imagen_y_retorno_garantizados",
+    "decision_medica_y_plan"
+  ],
+  "umbrales_documentales": {
+    "adulto_min": 18,
+    "art_revascularizar_llegada_h": 1,
+    "art_historico_desde_lesion_h": 4,
+    "comp_horas_riesgo": 1,
+    "comp_reevaluacion_min": 30,
+    "comp_delta_mmHg": 30,
+    "comp_absoluta_considerar_gt_mmHg": 40,
+    "abx_objetivo_h": 1,
+    "desbridar_alta_h": 12,
+    "desbridar_baja_h": 24,
+    "cobertura_h": 72,
+    "hip_rm_disponibilidad_h": 24,
+    "hip_aaos_cirugia_h": [
+      24,
+      48
+    ],
+    "hip_lux_contraste_h": 6,
+    "knee_itb_lt": 0.9,
+    "ottawa_knee_edad_ge": 55,
+    "ottawa_knee_flexion_lt": 90,
+    "ottawa_pasos": 4,
+    "ottawa_maleolo_cm": 6,
+    "ottawa_pie_demora_d_gt": 10,
+    "ank_revaluar_sem": 2,
+    "plan_no_urgente_h": 72,
+    "cast_triP_corte": 7,
+    "cast_inmovilizacion_d_min": 7,
+    "cast_sin_heparina_n": 1159,
+    "cast_eventos": 8,
+    "nice_inmovilizacion_d_gt": 42,
+    "hip_vte_mes": 1,
+    "hip_vte_hbpm_pos_h": [
+      6,
+      12
+    ],
+    "hip_vte_fonda_pos_h": 6,
+    "hip_vte_hbpm_pre_h": 12,
+    "hip_vte_fonda_pre_h": 24,
+    "txa_h_max": 3,
+    "txa_carga_g": 1,
+    "txa_carga_min": 10,
+    "txa_mantenimiento_g": 1,
+    "txa_mantenimiento_h": 8,
+    "txa_concentrado_mg_ml": 100,
+    "acetaminofen_una_mg": 1000,
+    "ibuprofeno_una_mg": 400,
+    "hip_acetaminofen_intervalo_h": 6,
+    "morfina_joven_mg": 5,
+    "morfina_mayor_mg": 2.5,
+    "fentanilo_joven_ug": 50,
+    "fentanilo_mayor_ug": 25,
+    "cefazolina_contraste_mg": 2000,
+    "cefazolina_carga_uab_ge120_mg": 3000,
+    "clindamicina_contraste_mg": 900,
+    "abx_contraste_intervalo_h": 8,
+    "abx_uth_dosis_totales": 3,
+    "cdc_tig_ui": 250,
+    "pai_tig_alto_riesgo_ui": 500,
+    "rhab_ck_veces": 5,
+    "rhab_ck_ui_l": 1000
+  }
+}
