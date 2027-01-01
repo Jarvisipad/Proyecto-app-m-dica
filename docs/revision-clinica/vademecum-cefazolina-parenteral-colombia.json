@@ -1,0 +1,1409 @@
+{
+  "version": 1,
+  "fecha": "2027-01-01",
+  "padre": "e6b8e5444f1adad72f9ea1357eff7e167ce1a4d9",
+  "base_html": "20f0fa216eacd877463931d62d762bc5723aef22",
+  "solo_documental": true,
+  "aprobado": false,
+  "dosis_activadas": false,
+  "motor_modificado": false,
+  "rutas": [
+    [
+      "Urgencias",
+      "Trauma",
+      "Miembros superiores"
+    ],
+    [
+      "Urgencias",
+      "Trauma",
+      "Miembros inferiores"
+    ],
+    [
+      "Urgencias",
+      "Trauma",
+      "Politrauma y evaluación inicial"
+    ]
+  ],
+  "contrastes": [
+    [
+      "Urgencias",
+      "Trauma",
+      "Cráneo y cara"
+    ],
+    [
+      "Urgencias",
+      "Trauma",
+      "Abdomen"
+    ]
+  ],
+  "conteo": {
+    "filas_busqueda": 232,
+    "filas_cefazolina": 178,
+    "filas_control_iv": 89,
+    "expedientes": 10,
+    "cum": 41,
+    "activos": 41,
+    "muestras": 0,
+    "excluidos_filas": 54,
+    "excluidos_expedientes": 2,
+    "nuevos_acumulado": [
+      10,
+      41,
+      41,
+      1
+    ]
+  },
+  "productos": [
+    {
+      "expediente": "53704",
+      "producto": "CEFAZOLINA 1 G",
+      "titular": "VITALIS S.A.C.I.",
+      "registro": "INVIMA 2020M-006186-R2",
+      "estado_registro": "Vigente",
+      "forma": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "ingredientes_literales": [
+        [
+          "CEFAZOLINA SODICA 1.048 G (EQUIVALENTE A CEFAZOLINA BASE",
+          "1",
+          "g",
+          "FRASCO AMPOLLA"
+        ]
+      ],
+      "registro_noviembre": [
+        "146422",
+        31,
+        638
+      ],
+      "masa_base_nominal_mg": 1000,
+      "concentracion_reconstituida_mg_ml": null,
+      "activacion": false,
+      "inserto_final_verificado": false,
+      "cum": [
+        {
+          "cum": "53704-2",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_envase": "1",
+          "descripcion": "CAJA POR 1 FRASCO AMPOLLA. FRASCO DE VIDRIO TIPO I. INCOLORO.TAPON GRIS Y AGRAFE EN ALUMINIO CON FLIP OFF",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "cum": "53704-3",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_envase": "2",
+          "descripcion": "CAJA POR 2 FRASCOS AMPOLLA. FRASCO DE VIDRIO TIPO I. INCOLORO.TAPON GRIS Y AGRAFE EN ALUMINIO CON FLIP OFF",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "cum": "53704-4",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_envase": "3",
+          "descripcion": "CAJA POR 3 FRASCOS AMPOLLA. FRASCO DE VIDRIO TIPO I. INCOLORO.TAPON GRIS Y AGRAFE EN ALUMINIO CON FLIP OFF",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "cum": "53704-5",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_envase": "5",
+          "descripcion": "CAJA POR 5 FRASCOS AMPOLLA. FRASCO DE VIDRIO TIPO I. INCOLORO.TAPON GRIS Y AGRAFE EN ALUMINIO CON FLIP OFF",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "cum": "53704-6",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_envase": "6",
+          "descripcion": "CAJA POR 6 FRASCOS AMPOLLA. FRASCO DE VIDRIO TIPO I. INCOLORO.TAPON GRIS Y AGRAFE EN ALUMINIO CON FLIP OFF",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "cum": "53704-7",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_envase": "10",
+          "descripcion": "CAJA POR 10 FRASCOS AMPOLLA. FRASCO DE VIDRIO TIPO I. INCOLORO.TAPON GRIS Y AGRAFE EN ALUMINIO CON FLIP OFF",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "cum": "53704-8",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_envase": "20",
+          "descripcion": "CAJA POR 20 FRASCOS AMPOLLA. FRASCO DE VIDRIO TIPO I. INCOLORO.TAPON GRIS Y AGRAFE EN ALUMINIO CON FLIP OFF",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "cum": "53704-9",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_envase": "50",
+          "descripcion": "CAJA POR 50 FRASCOS AMPOLLA. FRASCO DE VIDRIO TIPO I. INCOLORO.TAPON GRIS Y AGRAFE EN ALUMINIO CON FLIP OFF",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "cum": "53704-10",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_envase": "100",
+          "descripcion": "CAJA POR 100 FRASCOS AMPOLLA. FRASCO DE VIDRIO TIPO I. INCOLORO.TAPON GRIS Y AGRAFE EN ALUMINIO CON FLIP OFF",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "cum": "53704-11",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_envase": "1",
+          "descripcion": "USO INSTITUCIONAL: CAJA POR 1 FRASCO AMPOLLA. FRASCO DE VIDRIO TIPO I. INCOLORO.TAPON GRIS Y AGRAFE EN ALUMINIO CON FLIP OFF",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "cum": "53704-12",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_envase": "10",
+          "descripcion": "USO INSTITUCIONAL: CAJA POR 10 FRASCOS AMPOLLA. FRASCO DE VIDRIO TIPO I. INCOLORO.TAPON GRIS Y AGRAFE EN ALUMINIO CON FLIP OFF",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "cum": "53704-13",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_envase": "50",
+          "descripcion": "USO INSTITUCIONAL: CAJA POR 50 FRASCOS AMPOLLA. FRASCO DE VIDRIO TIPO I. INCOLORO.TAPON GRIS Y AGRAFE EN ALUMINIO CON FLIP OFF",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "cum": "53704-14",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_envase": "100",
+          "descripcion": "USO INSTITUCIONAL:CAJA POR 100 FRASCOS AMPOLLA. FRASCO DE VIDRIO TIPO I. INCOLORO.TAPON GRIS Y AGRAFE EN ALUMINIO CON FLIP OFF",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        }
+      ]
+    },
+    {
+      "expediente": "19961663",
+      "producto": "CEFAZOLINA PARA INYECCION 1000 MG",
+      "titular": "AUROBINDO PHARMA LTD",
+      "registro": "INVIMA 2016M-0005528-R1",
+      "estado_registro": "Vigente",
+      "forma": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "ingredientes_literales": [
+        [
+          "CEFAZOLINA SODICA EQUIVALENTE A CEFAZOLINA BASICA",
+          "1000",
+          "mg",
+          "FRASCO VIAL CON POLVO PARA INYECCION"
+        ]
+      ],
+      "registro_noviembre": [
+        "146422",
+        103,
+        2148
+      ],
+      "masa_base_nominal_mg": 1000,
+      "concentracion_reconstituida_mg_ml": null,
+      "activacion": false,
+      "inserto_final_verificado": false,
+      "cum": [
+        {
+          "cum": "19961663-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_envase": "50",
+          "descripcion": "PRESENTACION COMERCIAL: CAJA PLEGADIZA DE CARTÓN CON 50 VIALES DE VIDRIO TRANSPARENTE TIPO I CON CAPACIDAD PARA 10ML.. TAPÓN GRIS DE BROMOBUTILO. AGRAFE DE ALUMINIO Y FLIP OFF VIOLETA.",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "cum": "19961663-2",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_envase": "1",
+          "descripcion": "PRESENTACION COMERCIAL: CAJA PLEGADIZA CON UN VIAL DE VIDRIO TRANSPARENTE TIPO I CON CAPACIDAD PARA 10ML TAPÓN GRIS DE BROMOBUTILO. AGRAFE DE ALUMINIO Y FLIP OFF VIOLETA.",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "cum": "19961663-3",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_envase": "10",
+          "descripcion": "PRESENTACION COMERCIAL: CAJA PLEGADIZA CON 10 VIALES DE VIDRIO TRANSPARENTE TIPO I CON CAPACIDAD PARA 10ML TAPÓN GRIS DE BROMOBUTILO. AGRAFE DE ALUMINIO Y FLIP OFF VIOLETA.",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        }
+      ]
+    },
+    {
+      "expediente": "20057250",
+      "producto": "CEFAZOLINA 1.0 G",
+      "titular": "NCPC HEBEI HUAMIN PHARMACEUTICAL CO. LTD.",
+      "registro": "INVIMA 2013M-0014666",
+      "estado_registro": "Vigente",
+      "forma": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "ingredientes_literales": [
+        [
+          "CEFAZOLINA SÓDICA 1.048G EQUIVALENTE A CEFAZOLINA",
+          "1",
+          "g",
+          "VIAL"
+        ]
+      ],
+      "registro_noviembre": [
+        "146422",
+        217,
+        4538
+      ],
+      "masa_base_nominal_mg": 1000,
+      "concentracion_reconstituida_mg_ml": null,
+      "activacion": false,
+      "inserto_final_verificado": false,
+      "cum": [
+        {
+          "cum": "20057250-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_envase": "1",
+          "descripcion": "CAJA POR 1 VIAL DE VIDRIO BOROSILICATO TIPO I TRANSPARENTE CON TAPÓN DE CAUCHO DE BUTILO GRIS CON TAPA FLIP-OFF EN ALUMINIO-POLIPROPILENO AZUL.",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "cum": "20057250-2",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_envase": "2",
+          "descripcion": "CAJA POR 2 VIALES DE VIDRIO BOROSILICATO TIPO I TRANSPARENTE CON TAPÓN DE CAUCHO DE BUTILO GRIS CON TAPA FLIP-OFF EN ALUMINIO-POLIPROPILENO AZUL.",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "cum": "20057250-3",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_envase": "5",
+          "descripcion": "CAJA POR 5 VIALES DE VIDRIO BOROSILICATO TIPO I TRANSPARENTE CON TAPÓN DE CAUCHO DE BUTILO GRIS CON TAPA FLIP-OFF EN ALUMINIO-POLIPROPILENO AZUL.",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "cum": "20057250-4",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_envase": "10",
+          "descripcion": "CAJA POR 10 VIALES DE VIDRIO BOROSILICATO TIPO I TRANSPARENTE CON TAPÓN DE CAUCHO DE BUTILO GRIS CON TAPA FLIP-OFF EN ALUMINIO-POLIPROPILENO AZUL.",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "cum": "20057250-5",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_envase": "15",
+          "descripcion": "CAJA POR 15 VIALES DE VIDRIO BOROSILICATO TIPO I TRANSPARENTE CON TAPÓN DE CAUCHO DE BUTILO GRIS CON TAPA FLIP-OFF EN ALUMINIO-POLIPROPILENO AZUL.",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "cum": "20057250-6",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_envase": "20",
+          "descripcion": "CAJA POR 20 VIALES DE VIDRIO BOROSILICATO TIPO I TRANSPARENTE CON TAPÓN DE CAUCHO DE BUTILO GRIS CON TAPA FLIP-OFF EN ALUMINIO-POLIPROPILENO AZUL.",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "cum": "20057250-7",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_envase": "25",
+          "descripcion": "CAJA POR 25 VIALES DE VIDRIO BOROSILICATO TIPO I TRANSPARENTE CON TAPÓN DE CAUCHO DE BUTILO GRIS CON TAPA FLIP-OFF EN ALUMINIO-POLIPROPILENO AZUL.",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "cum": "20057250-8",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_envase": "50",
+          "descripcion": "CAJA POR 50 VIALES DE VIDRIO BOROSILICATO TIPO I TRANSPARENTE CON TAPÓN DE CAUCHO DE BUTILO GRIS CON TAPA FLIP-OFF EN ALUMINIO-POLIPROPILENO AZUL.",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        }
+      ]
+    },
+    {
+      "expediente": "20125214",
+      "producto": "ZOLIBIOS 1 G",
+      "titular": "BIOSELECT S.A.C.I.",
+      "registro": "INVIMA 2023M-0018363-R1",
+      "estado_registro": "Vigente",
+      "forma": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "ingredientes_literales": [
+        [
+          "CEFAZOLINA SODICA EQUIVALENTE A CEFAZOLINA BASE",
+          "1",
+          "g.",
+          "VIAL"
+        ]
+      ],
+      "registro_noviembre": [
+        "146422",
+        294,
+        6157
+      ],
+      "masa_base_nominal_mg": 1000,
+      "concentracion_reconstituida_mg_ml": null,
+      "activacion": false,
+      "inserto_final_verificado": false,
+      "cum": [
+        {
+          "cum": "20125214-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_envase": "1",
+          "descripcion": "1C1016781000100. CEFAZOLINA 1000.0000 MG POLVOS PARA RECONSTITUIR INTRAMUSCULAR INTRAVENOSA (ZOLIBIOS) VIAL 1.0000U / CAJA X 1. (CAJA PLEGADIZA CON UN (1) FRASCO VIAL DE VIDRIO TIPO I X 1 G.)",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "cum": "20125214-2",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_envase": "10",
+          "descripcion": "1C1016781000101 CEFAZOLINA 1000.0000 MG POLVOS PARA RECONSTITUIR INTRAMUSCULAR INTRAVENOSA (ZOLIBIOS) VIAL 1.0000U / CAJA X 10. CAJA PLEGADIZA POR 10 FRASCOS VIAL DE VIDRIO TIPO I POR 1 G.",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        }
+      ]
+    },
+    {
+      "expediente": "20129942",
+      "producto": "CEFAZOLINA SÓDICA 1 G / VIAL POLVO PARA RECONSTITUIR A SOLUCIÓN INYECTABLE",
+      "titular": "ANTIBIOTICOS DA COLOMBIA S.A.S",
+      "registro": "INVIMA 2019M-0018982",
+      "estado_registro": "Vigente",
+      "forma": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "ingredientes_literales": [
+        [
+          "CEFAZOLINA SÓDICA. EQUIVALENTE A CEFAZOLINA BASE",
+          "1",
+          "g",
+          "VIAL DE POLVO PARA RECONSTITUIR A SOLUCIÓN INYECTABLE"
+        ]
+      ],
+      "registro_noviembre": [
+        "146422",
+        298,
+        6254
+      ],
+      "masa_base_nominal_mg": 1000,
+      "concentracion_reconstituida_mg_ml": null,
+      "activacion": false,
+      "inserto_final_verificado": false,
+      "cum": [
+        {
+          "cum": "20129942-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_envase": "50",
+          "descripcion": "1C1016781001100. CAJA PLEGADIZA POR 50 VIALES EN VIDRIO TIPO III CON TAPÓN DE CAUCHO GRIS EN BROMOBUTILO CON AGRAFE EN ALUMINIO Y TAPA FLIPP OFF EN POLIPROPILENO POR 20 MM. (CADA VIAL CON CAPACIDAD DE 10 ML CON CONTENIDO DE 1 G DE POLVO PARA RECONSTITUIR) + INSERTO.",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        }
+      ]
+    },
+    {
+      "expediente": "20152146",
+      "producto": "CEFAZOLINA 1 G",
+      "titular": "FARMALOGICA S.A.",
+      "registro": "INVIMA 2019M-0019397",
+      "estado_registro": "Vigente",
+      "forma": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "ingredientes_literales": [
+        [
+          "CEFAZOLINA (EQUIVALENTE A CEFAZOLINA SÓDICA 1.048 G.)",
+          "1",
+          "g",
+          "VIAL"
+        ]
+      ],
+      "registro_noviembre": [
+        "146422",
+        325,
+        6814
+      ],
+      "masa_base_nominal_mg": 1000,
+      "concentracion_reconstituida_mg_ml": null,
+      "activacion": false,
+      "inserto_final_verificado": false,
+      "cum": [
+        {
+          "cum": "20152146-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_envase": "10",
+          "descripcion": "1C1016781002100 CAJA PLEGADIZA CON 10 FRASCOS VIAL DE VIDRIO TIPO I",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "cum": "20152146-2",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_envase": "1",
+          "descripcion": "CAJA PLEGADIZA CON 1 FRASCO VIAL DE VIDRIO TIPO I",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        }
+      ]
+    },
+    {
+      "expediente": "20160166",
+      "producto": "CEFAZOLINA 1G",
+      "titular": "NORSTRAY NUART S.A.S",
+      "registro": "INVIMA 2020M-0019892",
+      "estado_registro": "Vigente",
+      "forma": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "ingredientes_literales": [
+        [
+          "CEFAZOLINA SODICA 1.11 G EQUIVALENTE A CEFAZOLINA",
+          "1",
+          "g",
+          "VIAL"
+        ]
+      ],
+      "registro_noviembre": [
+        "146422",
+        333,
+        6971
+      ],
+      "masa_base_nominal_mg": 1000,
+      "concentracion_reconstituida_mg_ml": null,
+      "activacion": false,
+      "inserto_final_verificado": false,
+      "cum": [
+        {
+          "cum": "20160166-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_envase": "1",
+          "descripcion": "1C1016781003101: CAJA POR 1 FRASCO VIAL DE VIDRIO TIPO I TRANSPARENTE.TAPÓN DE GOMA DE BUTILO HALOGENADO (COLOR GRIS). TAPA (COLOR AZUL)",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "cum": "20160166-2",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_envase": "10",
+          "descripcion": "1C1016781003100: CAJA POR 10 FRASCOS VIALES DE VIDRIO TIPO I TRANSPARENTE.TAPÓN DE GOMA DE BUTILO HALOGENADO (COLOR GRIS). TAPA (COLOR AZUL)",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "cum": "20160166-3",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_envase": "50",
+          "descripcion": "1C1016781003102: CAJA POR 50 FRASCOS VIALES DE VIDRIO TIPO I TRANSPARENTE.TAPÓN DE GOMA DE BUTILO HALOGENADO (COLOR GRIS). TAPA (COLOR AZUL)",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        }
+      ]
+    },
+    {
+      "expediente": "20166492",
+      "producto": "CEFAZOLINA 1 G POLVO ESTERIL PARA RECONSTITUIR",
+      "titular": "PROCLIN PHARMA S.A.",
+      "registro": "INVIMA 2024M-0021262",
+      "estado_registro": "Vigente",
+      "forma": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "ingredientes_literales": [
+        [
+          "CEFAZOLINA SODICA EQUIVALENTE A CEFALOZINA",
+          "1",
+          "g",
+          "VIAL"
+        ]
+      ],
+      "registro_noviembre": [
+        "146422",
+        338,
+        7084
+      ],
+      "masa_base_nominal_mg": 1000,
+      "concentracion_reconstituida_mg_ml": null,
+      "activacion": false,
+      "inserto_final_verificado": false,
+      "cum": [
+        {
+          "cum": "20166492-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_envase": "10",
+          "descripcion": "CAJA CON 10 VIALES DE VIDRIO TIPO II TRANSPARENTES QUE CONTIENE 1 G DE CEFAZOLINA POLVO PARA RECONSTITUIR CON TAPÓN DE GOMA. Y SELLO DE ALUMINIO CON TAPA FLIP OFF DE POLIPROPILENO E INSERTO",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "cum": "20166492-2",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_envase": "25",
+          "descripcion": "CAJA CON 25 VIALES DE VIDRIO TIPO II TRANSPARENTES QUE CONTIENE 1 G DE CEFAZOLINA POLVO PARA RECONSTITUIR CON TAPÓN DE GOMA. Y SELLO DE ALUMINIO CON TAPA FLIP OFF DE POLIPROPILENO E INSERTO",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "cum": "20166492-3",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_envase": "50",
+          "descripcion": "CAJA CON 50 VIALES DE VIDRIO TIPO II TRANSPARENTES QUE CONTIENE 1 G DE CEFAZOLINA POLVO PARA RECONSTITUIR CON TAPÓN DE GOMA. Y SELLO DE ALUMINIO CON TAPA FLIP OFF DE POLIPROPILENO E INSERTO",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        }
+      ]
+    },
+    {
+      "expediente": "20197845",
+      "producto": "CEFAZOLINA 1G POLVO PARA RECONSTITUIR",
+      "titular": "VICARFARMACEUTICA S.A.",
+      "registro": "INVIMA 2021M-0020203",
+      "estado_registro": "Vigente",
+      "forma": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "ingredientes_literales": [
+        [
+          "CEFAZOLINA SODICA EQUIVALENTE A CEFAZOLINA BASE",
+          "1",
+          "g",
+          "CADA VIAL CONTIENE"
+        ]
+      ],
+      "registro_noviembre": [
+        "146422",
+        368,
+        7718
+      ],
+      "masa_base_nominal_mg": 1000,
+      "concentracion_reconstituida_mg_ml": null,
+      "activacion": false,
+      "inserto_final_verificado": false,
+      "cum": [
+        {
+          "cum": "20197845-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_envase": "1",
+          "descripcion": "1 VIAL DE CEFAZOLINA X 1G EN VIAL TRANSPARENTE DE VIDRIO TIPO 1 CON TAPON DE BROMOBUTILO Y AGRAFE DE ALUMINIO FLIPOFF AMARILLO.",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "cum": "20197845-2",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_envase": "10",
+          "descripcion": "10 VIALES DE CEFAZOLINA X 1G EN VIAL TRANSPARENTE DE VIDRIO TIPO 1 CON TAPON DE BROMOBUTILO Y AGRAFE DE ALUMINIO FLIPOFF AMARILLO",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "cum": "20197845-3",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_envase": "50",
+          "descripcion": "50 VIAL DE CEFAZOLINA X 1G EN VIAL TRANSPARENTE DE VIDRIO TIPO 1 CON TAPON DE BROMOBUTILO Y AGRAFE DE ALUMINIO FLIPOFF AMARILLO.",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        }
+      ]
+    },
+    {
+      "expediente": "20207128",
+      "producto": "CEFAZIDELT® POLVO ESTÉRIL PARA RECONSTITUIR A SOLUCIÓN INYECTABLE 1G",
+      "titular": "LABORATORIOS DELTA S.A.S.",
+      "registro": "INVIMA 2025M-0021838",
+      "estado_registro": "Vigente",
+      "forma": "POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "ingredientes_literales": [
+        [
+          "CEFAZOLINA SODICA 1.05 G EQUIVALENTE A CEFAZOLINA",
+          "1",
+          "g",
+          "CADA VIAL CONTIENE"
+        ]
+      ],
+      "registro_noviembre": [
+        "146422",
+        379,
+        7946
+      ],
+      "masa_base_nominal_mg": 1000,
+      "concentracion_reconstituida_mg_ml": null,
+      "activacion": false,
+      "inserto_final_verificado": false,
+      "cum": [
+        {
+          "cum": "20207128-1",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_envase": "1",
+          "descripcion": "CAJA CON UN (1) VIAL Y EL VIAL ES DE VIDRIO INCOLORO POR 10 ML. TIPO I CON TAPA ABATIBLE",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "cum": "20207128-2",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_envase": "10",
+          "descripcion": "CAJA CON UNA BANDEJA PLÁSTICA POR 10 VIALES Y CADA VIAL ES DE VIDRIO INCOLORO POR 10 ML. TIPO I CON TAPA ABATIBLE",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        },
+        {
+          "cum": "20207128-3",
+          "estado": "Activo",
+          "muestra": "No",
+          "cantidad_envase": "50",
+          "descripcion": "CAJA CON UNA BANDEJA PLÁSTICA POR 50 VIALES Y CADA VIAL ES DE VIDRIO INCOLORO POR 10 ML. TIPO I CON TAPA ABATIBLE",
+          "vias": [
+            "INTRAMUSCULAR",
+            "INTRAVENOSA"
+          ]
+        }
+      ]
+    }
+  ],
+  "excluidos": [
+    {
+      "expediente": "20122950",
+      "producto": "ANCEF ® R",
+      "atc": [
+        "J05AR23"
+      ],
+      "ingredientes": [
+        "ATAZANAVIR SULFATO342 MG EQUIVALENTE A ATAZANAVIR",
+        "RITONAVIR"
+      ],
+      "filas": 6,
+      "cum": 3
+    },
+    {
+      "expediente": "20199319",
+      "producto": "BALANCEFORTE",
+      "atc": [
+        "N02BE51"
+      ],
+      "ingredientes": [
+        "**COMPRESO PAP 90 CPF 361.11 MG EQUIVALENTE A ACETAMINOFEN . ** (COMPONENTES COMPRESO PAP 90 CPF ( ACETAMINOFEN 90%. ALMIDON PREGELATINIZADO 7.10%. PVP K-30 1.40%. CROSPOVIDONA 1.00%. ACIDO ESTEARICO 0.50%)",
+        "CAFEINA ANHIDRA."
+      ],
+      "filas": 48,
+      "cum": 12
+    }
+  ],
+  "historicos": [
+    {
+      "expediente": "20137215",
+      "estado": "concepto favorable evaluación, registro no localizado",
+      "cum_consulta": 0
+    },
+    {
+      "expediente": "20141442",
+      "estado": "negado noviembre 2026",
+      "cum_consulta": 0
+    }
+  ],
+  "comparadores": {
+    "nominal_vial_mg": 1000,
+    "presentaciones_norma_vial_mg": [
+      500,
+      1000,
+      2000
+    ],
+    "congelada_norma_mg_ml": 20,
+    "congelada_acta_presentaciones": [
+      [
+        1000,
+        50
+      ],
+      [
+        2000,
+        100
+      ]
+    ],
+    "proclin_diluyentes": [
+      "agua para inyección",
+      "cloruro de sodio 0,9%",
+      "glucosa 5%"
+    ],
+    "proclin_estabilidad_h": [
+      8,
+      12
+    ],
+    "proclin_temp_amb_C": 30,
+    "proclin_temp_refrig_C": [
+      2,
+      8
+    ],
+    "proclin_volumen_final_ml": null,
+    "proclin_velocidad_iv": null,
+    "proclin_inserto_aprobado_acto": true,
+    "proclin_inserto_texto_final": false,
+    "vial_usa_agua_agregada_ml": 2.5,
+    "vial_usa_volumen_disponible_ml": 3,
+    "vial_usa_mg_ml_aprox": 330,
+    "vial_sala_agua_agregada_ml": 4,
+    "vial_sala_infusiones_ml": [
+      50,
+      100
+    ],
+    "zep_gt_g_inf_min": [
+      30,
+      60
+    ],
+    "ut_cefazolina_mg": 2000,
+    "ut_intervalo_h": 8,
+    "ut_dosis_totales": 3,
+    "ut_clindamicina_mg": 900,
+    "uab_peso_umbral_kg": 120,
+    "uab_carga_mg": 3000,
+    "uab_mantenimiento_mg": 2000,
+    "acta_periop_mg": [
+      1000,
+      2000
+    ],
+    "acta_preincision_min": [
+      30,
+      60
+    ],
+    "acta_redosis_mg": [
+      500,
+      1000
+    ],
+    "acta_redosis_cirugia_ge_h": 2,
+    "acta_postop_h": 24,
+    "acta_excepcion_dias": [
+      3,
+      5
+    ],
+    "renal_adulto_crcl": [
+      [
+        ">",
+        55
+      ],
+      [
+        "35-54"
+      ],
+      [
+        "11-34"
+      ],
+      [
+        "<",
+        10
+      ]
+    ],
+    "renal_adulto_pct": [
+      100,
+      100,
+      50,
+      50
+    ],
+    "renal_adulto_intervalos": [
+      null,
+      [
+        8
+      ],
+      [
+        12
+      ],
+      [
+        18,
+        24
+      ]
+    ],
+    "renal_adulto_limites_no_resueltos": [
+      10,
+      55
+    ],
+    "renal_ped_crcl": [
+      [
+        40,
+        70
+      ],
+      [
+        20,
+        40
+      ],
+      [
+        5,
+        20
+      ]
+    ],
+    "renal_ped_pct_total_diario": [
+      60,
+      25,
+      10
+    ],
+    "renal_ped_intervalo_h": [
+      12,
+      12,
+      24
+    ],
+    "renal_ped_limites_solapados": [
+      20,
+      40
+    ],
+    "ped_edad_mayor_anos": 1,
+    "ped_mg_kg_dia": [
+      25,
+      50,
+      100
+    ],
+    "ped_dosis_dia": [
+      3,
+      4
+    ],
+    "no_lidocaina_iv": true,
+    "ips_confirmada": false,
+    "activar_preparacion": false
+  },
+  "fuentes": {
+    "CUM": {
+      "titulo": "INVIMA CUM datos abiertos, consulta 01/01/2027",
+      "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+      "alcance": "ATC J01DB04 + texto, hidratación expedientes y control IV. Filas no equivalen a CUM."
+    },
+    "VIG": {
+      "titulo": "INVIMA registros vigentes corte noviembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146422",
+      "alcance": "Diez expedientes objetivo, página y consecutivo."
+    },
+    "NEG": {
+      "titulo": "INVIMA registros negados noviembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146418",
+      "alcance": "CEFAZIDELT antiguo 20141442 negado, no transferir estado a nuevo."
+    },
+    "NORM": {
+      "titulo": "INVIMA normas farmacológicas diciembre 2026, contenido septiembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/145976",
+      "alcance": "J01DB04: polvo 500 mg, 1 g y 2 g por vial; solución congelada 20 mg/mL. Norma no acredita producto comercial."
+    },
+    "SUM": {
+      "titulo": "INVIMA abastecimiento noviembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146334",
+      "alcance": "Sin coincidencia textual cefazolina; no implica existencia ni ausencia de stock."
+    },
+    "ACT32": {
+      "titulo": "INVIMA Acta 32/2018 SEM §3.1.13.2 páginas 50–55",
+      "url": "https://www.invima.gov.co/invima_website/static/attachments/medicamentos_sala_especializada_medicamentos_sintesis/Acta-No-32-de-2018-SEM.pdf",
+      "alcance": "Unificación de 1 g polvo; indicación por sensibilidad, ajuste renal, edades, profilaxis, precauciones."
+    },
+    "PRO": {
+      "titulo": "INVIMA Resolución 2024003495, 30/01/2024, pp2–5, art. 3",
+      "url": "https://webservice.invima.gov.co/registros/pdf/16511237_2024003495.pdf",
+      "alcance": "20166492, Proclin 1 g, evidencia de inserto aprobado radicado 20231287324, no texto íntegro final. Estabilidad y tres diluyentes."
+    },
+    "ACT29": {
+      "titulo": "INVIMA Acta 29/2018 SEM, pp96 y106, expediente 20137215",
+      "url": "https://www.invima.gov.co/biblioteca/download/122875",
+      "alcance": "Concepto favorable a evaluación 1 g/50 mL y 2 g/100 mL congeladas; no CUM ni registro verificado."
+    },
+    "VIC": {
+      "titulo": "Vicar ficha de titular 2021M-0020203, CUM 20197845-2",
+      "url": "https://vicar.com.co/humana/producto/cefazolina-1g/",
+      "alcance": "1 g, IM/IV, indicaciones y dosificación general; sin preparación o ajuste renal detallado."
+    },
+    "AUR": {
+      "titulo": "Aurobindo Colombia cefazolina 1 g",
+      "url": "https://aurobindo.com.co/product/cefazolina-1g/",
+      "alcance": "Polvo 1000 mg caja 50; descripción comercial no inserto completo."
+    },
+    "AAOS": {
+      "titulo": "AAOS 2022 guía lesión extremidades, versión corregida p28",
+      "url": "https://www.aaos.org/globalassets/quality-and-practice-resources/surgical-site-infections/ssitraumacpg-corrected.pdf",
+      "alcance": "Cefazolina o clindamicina; tipo III y posiblemente II mayor cobertura gramnegativa."
+    },
+    "SIS": {
+      "titulo": "Surgical Infection Society 2022 PMID36350736",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36350736/",
+      "alcance": "No cobertura ampliada rutinaria I–III y ≤24 h desde lesión para III sin infección."
+    },
+    "AAST": {
+      "titulo": "AAST consenso trauma 2024",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11149135/",
+      "alcance": "I–II Gram positivos, III también negativos, inicio dentro de una hora y 24 h."
+    },
+    "BOAST": {
+      "titulo": "BOAST Open Fractures 2017",
+      "url": "https://www.boa.ac.uk/resource/boast-4-pdf.html",
+      "alcance": "IV temprana, idealmente dentro de 1 h desde lesión, remisión a ortoplastia."
+    },
+    "UT": {
+      "titulo": "UTHealth ortopedia protocolo fractura abierta",
+      "url": "https://med.uth.edu/ortho/orthopedic-trauma-guideline-repository/orthopedic-trauma-open-fracture-antibiotic-guidelines/",
+      "alcance": "I–II 2 g IV cada 8 h, 3 dosis totales; clindamicina 900 mg IV cada 8 h 3 dosis; institucional."
+    },
+    "UT26": {
+      "titulo": "UTHealth MH Katy protocolo 07/2026",
+      "url": "https://med.uth.edu/surgery/prophylactic-antibiotic-therapy/",
+      "alcance": "I–II cefazolina 2 g IV cada 8 h durante 24 h; III ceftriaxona/vancomicina en ese centro."
+    },
+    "UAB": {
+      "titulo": "UAB protocolo fractura abierta pp1–2",
+      "url": "https://www.uab.edu/medicine/surgery/images/Trauma_and_Acute_Care_Surgery/Protocols/open-fracture-abx-and-mgt.pdf",
+      "alcance": "<120 kg 2 g IV cada 8 h; ≥120 kg 3 g inicial luego 2 g cada 8 h, duración y tipo III propios."
+    },
+    "SHEA": {
+      "titulo": "SHEA/IDSA/APIC prevención sitio quirúrgico 2022, publicado 2023",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10867741/",
+      "alcance": "Profilaxis antes de incisión, suspender al cierre; no extrapolar a fractura contaminada abierta."
+    },
+    "AAP": {
+      "titulo": "AAAAI/ACAAI parámetro alergia 2022, CBS12–13",
+      "url": "https://www.aaaai.org/Aaaai/media/Media-Library-PDFs/Allergist%20Resources/Statements%20and%20Practice%20Parameters/Drug-Allergy-2022.pdf",
+      "alcance": "Cefalosporina no relacionada estructuralmente incluso antecedente anafilaxia a penicilina; no extrapolar reacciones tardías graves ni alergia cefazolina."
+    },
+    "META": {
+      "titulo": "Sousa-Pinto et al JAMA Surg 2021 PMID33729459",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33729459/",
+      "alcance": "Alergia dual baja pero no nula; no prueba seguridad individual."
+    },
+    "USA": {
+      "titulo": "DailyMed cefazolina inyectable, formulación extranjera 1 g",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9ea55207-6d86-401e-b9b9-73c9534a233f",
+      "alcance": "2,5 mL agregados, volumen aprox. 3 mL, 330 mg/mL; límites renal ≥55 y ≤10, estabilidad extranjera no aplicable al producto local."
+    },
+    "SALA": {
+      "titulo": "AEMPS Sala 1 g ficha técnica §6.6",
+      "url": "https://cima.aemps.es/cima/dochtml/ft/67022/FT_67022.html",
+      "alcance": "4 mL de agua para reconstitución, infusión 50–100 mL; no lidocaína IV."
+    },
+    "ZEP": {
+      "titulo": "AEMPS Zepilen 1 g ficha técnica",
+      "url": "https://cima.aemps.es/cima/dochtml/ft/83665/FT_83665.html",
+      "alcance": "Dosis >1 g administrar 30–60 min, producto específico."
+    },
+    "TOR": {
+      "titulo": "AEMPS LDP Torlan 1 g ficha técnica §4.2",
+      "url": "https://cima.aemps.es/cima/dochtml/ft/86541/FT_86541.html",
+      "alcance": "Pediatría >1 mes y tabla renal por dosis diaria; comparador no autorización colombiana."
+    }
+  },
+  "referencias": {
+    "R1": {
+      "path": "docs/revision-clinica/miembros-superiores-candidato-matriz-v1.json",
+      "sha": "76386f361055e714a9590e69d65945459ec37e98"
+    },
+    "R2": {
+      "path": "docs/revision-clinica/miembros-inferiores-candidato-matriz-v1.json",
+      "sha": "aad847375841d55e885479a6b0310baae8160185"
+    },
+    "R3": {
+      "path": "docs/revision-clinica/politrauma-candidato-matriz-v1.json",
+      "sha": "cad0cbb99095e9de3045587d2ba938a07fa108fa"
+    },
+    "R4": {
+      "path": "docs/revision-clinica/craneo-cara-candidato-matriz-v1.json",
+      "sha": "feb95c9543050877ed8372cbf435a482b00081b7"
+    },
+    "R5": {
+      "path": "docs/revision-clinica/abdomen-trauma-candidato-matriz-v1.json",
+      "sha": "386c7c2b1b657f99a240883ef24d61d5a504db5d"
+    },
+    "R6": {
+      "path": "docs/revision-clinica/vademecum-productos-ceftriaxona-iv.json",
+      "sha": "8ab88044de4f041f43ee2c48984d1194a810fdb0"
+    },
+    "R7": {
+      "path": "docs/revision-clinica/vademecum-productos-piperacilina-tazobactam.json",
+      "sha": "fb482029fb7d04a0e95423e6795ce9fee1169971"
+    },
+    "R8": {
+      "path": "docs/revision-clinica/registros-vademecum-noviembre-2026-manifiesto.json",
+      "sha": "48603ac05a329124d530b9b4a92878ab2a8c7e7c"
+    }
+  },
+  "hallazgos": [
+    {
+      "id": "CF01",
+      "titulo": "Identidad y conteo",
+      "barrera": "232 filas amplias, 178 de cefazolina; 89 IV por duplicación de roles. 10 expedientes y 41 CUM distintos, todos activos nominales, ninguno muestra. No contar vías, fabricantes o cajas como nuevas dosis.",
+      "fuentes": [
+        "CUM",
+        "VIG"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "CF02",
+      "titulo": "Falsas coincidencias",
+      "barrera": "ANCEF R 20122950 (atazanavir/ritonavir) y BALANCEFORTE 20199319 (acetaminofén/cafeína) excluidos por principio activo y ATC; 54 filas ajenas.",
+      "fuentes": [
+        "CUM"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "CF03",
+      "titulo": "Registros",
+      "barrera": "Los 10 expedientes aparecen vigentes en noviembre 2026, sin coincidencias exactas en los seis listados restantes por número. Registro y CUM no equivalen a existencia física; no coincidencia de texto cefazolina en abastecimiento no certifica stock.",
+      "fuentes": [
+        "VIG",
+        "SUM",
+        "CUM"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "CF04",
+      "titulo": "Presentaciones",
+      "barrera": "Norma permite 500 mg, 1 g, 2 g y congelada 20 mg/mL. Todo CUM objetivo consultado es polvo nominal 1 g por vial; no localizar 500 mg, 2 g, 3 g ni congeladas en esta consulta. No declarar inexistencia nacional.",
+      "fuentes": [
+        "NORM",
+        "CUM",
+        "ACT29"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "CF05",
+      "titulo": "Históricos",
+      "barrera": "20137215 Baxter congelada 1 g/50 mL y 2 g/100 mL, concepto favorable 2018 sin CUM devuelto ni registro localizado en los siete listados; 20141442 CEFAZIDELT antiguo negado en noviembre, sin CUM devuelto. No confundir 20207128 vigente con antiguo.",
+      "fuentes": [
+        "ACT29",
+        "NEG",
+        "VIG",
+        "CUM"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "CF06",
+      "titulo": "Masa base",
+      "barrera": "Cantidad nominal 1 g/1000 mg de cefazolina base; literales de sal 1,048 g, 1,11 g y 1,05 g en productos diferentes, no recálculo por masa de sal. 2 g = dos viales de 1 g, 3 g = tres solo aritmética, no orden de preparación.",
+      "fuentes": [
+        "CUM",
+        "PRO"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "CF07",
+      "titulo": "Proclin identificación",
+      "barrera": "20166492 2024M-0021262, resolución 2024003495 art. 3 aprueba inserto radicado 20231287324 del 10/11/2023; complementa Acta 32. CUM -1/-2/-3 corresponden 10/25/50 viales; no texto íntegro vigente verificado.",
+      "fuentes": [
+        "PRO",
+        "CUM",
+        "VIG"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "CF08",
+      "titulo": "Proclin preparación",
+      "barrera": "Resolución pp2 y5 documenta agua para inyección, salina 0,9% y glucosa 5%; vida útil reconstituida 8 h a 30°C y 12 h a 2–8°C. No se identifica volumen añadido/final, concentración obtenida, velocidad IV, preparación multivial o seguridad microbiológica. No extrapolar a otros titulares ni almacenar rutinariamente.",
+      "fuentes": [
+        "PRO"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "CF09",
+      "titulo": "Vicar y Aurobindo",
+      "barrera": "Vicar 20197845-2 caja 10, 1 g/vial IM/IV, web del titular indica 500 mg/8 h infecciones leves, 500–1000 mg/6–8 h moderadas-graves, 1–1,5 g/6 h graves; sin preparación ni renal. Aurobindo caja 50 web, no inserto.",
+      "fuentes": [
+        "VIC",
+        "AUR",
+        "CUM"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "CF10",
+      "titulo": "Preparación comparativa",
+      "barrera": "DailyMed 1 g +2,5 mL agua, volumen disponible aprox.3 mL, 330 mg/mL; AEMPS Sala 1 g +4 mL agua y dilución 50–100 mL, IV directa dilución adicional ≥10 mL/3–5 min; Zepilen >1 g infusión 30–60 min. No importar a vial colombiano; volumen añadido no es final, lidocaína nunca IV.",
+      "fuentes": [
+        "USA",
+        "SALA",
+        "ZEP",
+        "PRO"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "CF11",
+      "titulo": "Fractura abierta I–II",
+      "barrera": "BOAST/AAST antibiótico IV temprano idealmente ≤1 h desde lesión; no esperar imagen/clasificación definitiva, no retrasar soporte vital. UTHealth 2 g IV cada 8 h tres dosis totales, clindamicina 900 mg IV cada 8 h tres como alternativa institucional por alergia; MH Katy julio 2026 misma dosis durante 24 h desde protocolo. No sumar esquemas. Verificar preparación y alergia; no extender profilaxis por espera de cirugía.",
+      "fuentes": [
+        "AAOS",
+        "SIS",
+        "AAST",
+        "BOAST",
+        "UT",
+        "UT26",
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "CF12",
+      "titulo": "Peso y redosis",
+      "barrera": "UAB <120 kg 2 g IV cada 8 h, ≥120 kg carga 3 g seguida 2 g cada 8 h; no 3 g en cada dosis. Contraste local Acta 32 perioperatoria 1–2 g 30–60 min antes de incisión, 0,5–1 g intraoperatorio si ≥2 h. No convertir 3 g en pauta general del vial local o duplicar dosis de urgencias con quirófano.",
+      "fuentes": [
+        "UAB",
+        "ACT32",
+        "PRO",
+        "R1",
+        "R2"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "CF13",
+      "titulo": "Tipo III y contaminación",
+      "barrera": "AAOS III y posiblemente II amplía Gram negativos; AAST III sí, SIS III no expansión rutinaria y ≤24 h desde lesión si no infección; UT26 usa ceftriaxona/vancomicina localmente. No sumar todos, ni aplicar cefazolina sola por defecto a III, agua, granja, víscera hueca, mordedura; seleccionar con red asistencial.",
+      "fuentes": [
+        "AAOS",
+        "AAST",
+        "SIS",
+        "UT26",
+        "R4",
+        "R5",
+        "R6",
+        "R7"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "CF14",
+      "titulo": "Profilaxis y duración",
+      "barrera": "Acta 32 y Proclin 1–2 g perioperatorio, 0,5–1 g cada 6–8 h por 24 h tras cirugía, antiguo permiso 3–5 días en cirugía de consecuencias graves. SHEA 2022 suspende al cierre, AAOS/AAST y SIS diferencian trauma abierto. No prolongar profilaxis de forma automática y separar infección activa de profilaxis.",
+      "fuentes": [
+        "ACT32",
+        "PRO",
+        "SHEA",
+        "AAST",
+        "SIS"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "CF15",
+      "titulo": "Tratamiento adulto",
+      "barrera": "Acta 32 tabla 1: 500 mg cada 8 h cocos grampositivos sensibles leves; 1 g cada 12 h IVU no complicada por agente susceptible; 500–1000 mg cada 6–8 h gramnegativos moderada/grave susceptible; 1–1,5 g cada 6 h infección de alto riesgo. Hasta 12 g/día uso excepcional histórico, no máximo rutinario. No trasladar a tratamiento empírico universal ni a endocarditis sin ruta especializada.",
+      "fuentes": [
+        "ACT32",
+        "VIC"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "CF16",
+      "titulo": "Renal adulto",
+      "barrera": "Acta 32 tabla 2 después de carga según gravedad: aclaramiento >55 estándar, 35–54 estándar cada 8 h, 11–34 50% cada 12 h, <10 50% cada 18–24 h. Literal deja sin cubrir 55 y 10 exactos y valores fraccionarios entre cortes; creatinina sérica también huecos. DailyMed ≥55 y ≤10 contraste, no corregir local por inferencia. Lesión renal aguda/diálisis requiere criterio individual.",
+      "fuentes": [
+        "ACT32",
+        "USA",
+        "TOR"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "CF17",
+      "titulo": "Pediatría y renal",
+      "barrera": "Acta 32 >1 año 25–50 mg/kg/día en 3–4 dosis, ≤100 mg/kg/día; menor de un mes/prematuro no recomendado y 1 mes–1 año sin pauta local unificada. Renal 40–70/20–40/5–20: 60%/25%/10% de dosis diaria total, intervalos 12/12/24 h respectivamente, no porcentaje de cada dosis; solapamientos a 40 y 20, <5 no definido, no resolución automática.",
+      "fuentes": [
+        "ACT32",
+        "TOR",
+        "USA"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "CF18",
+      "titulo": "Alergia",
+      "barrera": "Acta 32/Proclin contraindicación hipersensibilidad cefalosporinas/principio/excipiente, advertencia reacción cruzada. AAAAI 2022 CBS12–13 permite cefalosporina de cadena lateral distinta en antecedentes penicilina incluso anafilaxia, condicional; diferenciar anafilaxia a cefazolina, otra cefalosporina y reacciones tardías graves. No prueba de exposición improvisada ni sustitución indiscriminada.",
+      "fuentes": [
+        "ACT32",
+        "PRO",
+        "AAP",
+        "META"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "CF19",
+      "titulo": "Seguridad y vigilancia",
+      "barrera": "Suspender ante reacción alérgica y tratar; monitorizar renal y estado neurológico por acumulación, diarrea asociada antibiótico, hemograma/Coombs si sospecha hemólisis, coagulación/tiempo de protrombina si riesgo (renal/hepático, desnutrición, prolongado, anticoagulación). Nunca intratecal.",
+      "fuentes": [
+        "ACT32",
+        "PRO"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "CF20",
+      "titulo": "Interacciones y duración",
+      "barrera": "Acta 32 registra probenecid eleva exposición; antagonismo bacteriostáticos in vitro, evitar combinación según concepto sin inferir contraindicación absoluta de todo protocolo especializado. Duración según diagnóstico y control fuente, no regla genérica 2–3 d afebril para profilaxis.",
+      "fuentes": [
+        "ACT32",
+        "PRO",
+        "SHEA"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "CF21",
+      "titulo": "Población especial",
+      "barrera": "Embarazo solo indicación clínica, atraviesa placenta; en lactancia baja concentración y precaución. No asumir ajuste por edad si renal normal; disfunción hepática/renal y anticoagulación vigilar coagulación. No trasladar profilaxis obstétrica a trauma.",
+      "fuentes": [
+        "ACT32",
+        "PRO"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "CF22",
+      "titulo": "Cierre pendiente",
+      "barrera": "Revisión documental nueva, faltan volúmenes finales y velocidad de administración por producto, verificación de formulación, compatibilidad, algoritmo de renal/edad y protocolo de trauma local; falta validación médica. No modificado motor ni pauta asistencial ni ficha aprobada.",
+      "fuentes": [
+        "PRO",
+        "ACT32",
+        "NORM",
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "estado": "pendiente de validación"
+    }
+  ],
+  "barreras": {
+    "CF01": false,
+    "CF02": false,
+    "CF03": false,
+    "CF04": false,
+    "CF05": false,
+    "CF06": false,
+    "CF07": false,
+    "CF08": false,
+    "CF09": false,
+    "CF10": false,
+    "CF11": false,
+    "CF12": false,
+    "CF13": false,
+    "CF14": false,
+    "CF15": false,
+    "CF16": false,
+    "CF17": false,
+    "CF18": false,
+    "CF19": false,
+    "CF20": false,
+    "CF21": false,
+    "CF22": false
+  }
+}
