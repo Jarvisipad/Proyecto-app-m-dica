@@ -1,0 +1,1215 @@
+{
+  "version": 1,
+  "fecha": "2027-01-01",
+  "padre": "94c0c6e682cc5036f3e0198d53107147667c21dc",
+  "base_html": "20f0fa216eacd877463931d62d762bc5723aef22",
+  "solo_documental": true,
+  "aprobado": false,
+  "dosis_activadas": false,
+  "motor_modificado": false,
+  "ruta": [
+    "Salud territorial",
+    "Zoonosis y exposiciones",
+    "Exposición a rabia"
+  ],
+  "entrada": "C01",
+  "nodos": [
+    {
+      "id": "C01",
+      "titulo": "Ingreso",
+      "texto": "Agresión/contacto con mamífero o material potencialmente infectante, exposición laboral o sospecha clínica. Registrar fecha real de contacto y primera atención.",
+      "fuentes": [
+        "INS",
+        "WHO"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "síntomas neurológicos compatibles",
+          "destino": "C02"
+        },
+        {
+          "condicion": "herida grave o inestabilidad",
+          "destino": "C03"
+        },
+        {
+          "condicion": "estable sin síntomas de rabia",
+          "destino": "C04"
+        }
+      ]
+    },
+    {
+      "id": "C02",
+      "titulo": "Sospecha de rabia clínica",
+      "texto": "Fiebre con parestesias en sitio de agresión, hidrofobia, aerofobia, disfagia, agitación, parálisis o encefalitis inexplicada: hospitalización urgente, precauciones estándar y protección ante secreciones, notificar inmediatamente y coordinar diagnóstico con salud pública. No ofrecer profilaxis como tratamiento curativo.",
+      "fuentes": [
+        "INS",
+        "WHOF",
+        "IPC",
+        "MMWR"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "traslado y coordinación",
+          "destino": "C27"
+        }
+      ]
+    },
+    {
+      "id": "C03",
+      "titulo": "Trauma significativo",
+      "texto": "Asegurar vía aérea, respiración, circulación, controlar sangrado y perfusión, revisar lesión neurovascular, fractura, tendón, cara, ojo y articulación. Trasladar si requiere cirugía o soporte; iniciar lavado/profilaxis o coordinar en traslado, sin demoras.",
+      "fuentes": [
+        "INS",
+        "NICE",
+        "NICES",
+        "R5"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "emergencia o lesión compleja",
+          "destino": "C27"
+        },
+        {
+          "condicion": "estabilizado y manejable",
+          "destino": "C04"
+        }
+      ]
+    },
+    {
+      "id": "C04",
+      "titulo": "Lavado",
+      "texto": "Lavar todas las heridas con agua abundante y jabón durante 15 min (CO 10–15); yodopovidona si disponible y adecuada para piel. Irrigar mucosas con agua o solución apropiada, no sustancias cáusticas; retirar material extraño y tejido necrótico según competencia.",
+      "fuentes": [
+        "CO13",
+        "WHO",
+        "WHOS"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "continuar",
+          "destino": "C05"
+        }
+      ]
+    },
+    {
+      "id": "C05",
+      "titulo": "Historia dirigida",
+      "texto": "Especie, identificación, comportamiento, lugar y tiempo, si animal vivo/sano y observable, contacto con saliva o tejido nervioso, número y profundidad de heridas, localización, inmunidad y registro vacunal. No confiar exclusivamente en relato de vacunación animal.",
+      "fuentes": [
+        "INS",
+        "CO16",
+        "CDCA"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "continuar",
+          "destino": "C06"
+        }
+      ]
+    },
+    {
+      "id": "C06",
+      "titulo": "Definir contacto real",
+      "texto": "Piel intacta sin contaminación mucosa o lesión, o lesión por roedor pequeño habitual sin evidencia epidemiológica excepcional: evaluar no exposición. Si murciélago directo o contacto no descartable (niño que no puede relatar), silvestre, material infectante en mucosa/piel lesionada, dirigir a riesgo grave.",
+      "fuentes": [
+        "INS",
+        "WHOD",
+        "CDCA"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "sin exposición verificable",
+          "destino": "C07"
+        },
+        {
+          "condicion": "perro/gato con agresión/contacto",
+          "destino": "C08"
+        },
+        {
+          "condicion": "otros mamíferos o material de riesgo",
+          "destino": "C09"
+        },
+        {
+          "condicion": "información insuficiente",
+          "destino": "C10"
+        }
+      ]
+    },
+    {
+      "id": "C07",
+      "titulo": "No exposición comprobada",
+      "texto": "No iniciar biológicos antirrábicos si no hubo contacto capaz de transmitir. Evaluar heridas, tétanos, vigilancia según definición de caso. Inmunosupresión no convierte contacto de piel verdaderamente intacta en infección.",
+      "fuentes": [
+        "INS",
+        "WHOS",
+        "TET"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "manejo herida y registro",
+          "destino": "C19"
+        }
+      ]
+    },
+    {
+      "id": "C08",
+      "titulo": "Perro o gato observable",
+      "texto": "Colombia permite clasificación no exposición si está identificado, vivo, sano y observación real garantizada, aun sin vacuna; animal diferente no es observable por esta regla. Coordinar vigilancia 10 días a partir de agresión, no de consulta. Si previamente inmunocomprometido o incertidumbre de riesgo, consultar antes de omitir profilaxis.",
+      "fuentes": [
+        "INS",
+        "CO13",
+        "CO16"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "observación garantizada sin signos y sin excepción",
+          "destino": "C11"
+        },
+        {
+          "condicion": "no observable o enfermo/muere",
+          "destino": "C09"
+        },
+        {
+          "condicion": "riesgo dudoso o inmunosupresión",
+          "destino": "C10"
+        }
+      ]
+    },
+    {
+      "id": "C09",
+      "titulo": "Clasificar gravedad",
+      "texto": "INS tabla 4: mordedura única en área cubierta, erosión sin sangrado o lamedura de piel lesionada de perro/gato no observable: leve si no cumple criterio grave. Grave: animal probable/confirmado o silvestre, mordedura en cabeza/cara/cuello/manos/dedos/pies/genitales o múltiple de perro/gato no observable, mucosas o exposición ocupacional relevante. No aplicar categoría OMS como idéntica a CO.",
+      "fuentes": [
+        "INS",
+        "WHOS",
+        "CO13"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "grave",
+          "destino": "C13"
+        },
+        {
+          "condicion": "leve",
+          "destino": "C12"
+        },
+        {
+          "condicion": "duda",
+          "destino": "C10"
+        }
+      ]
+    },
+    {
+      "id": "C10",
+      "titulo": "Riesgo no resuelto",
+      "texto": "Contactar referente de zoonosis/urgencias ese mismo día; si no puede garantizar observación o descartar exposición grave, iniciar manejo oportuno según evaluación médica. No permitir espera pasiva de información, ni alta sin plan de profilaxis y acceso.",
+      "fuentes": [
+        "INS",
+        "CO13",
+        "WHOD",
+        "CDCA"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "riesgo grave/no excluido",
+          "destino": "C13"
+        },
+        {
+          "condicion": "leve confirmado",
+          "destino": "C12"
+        },
+        {
+          "condicion": "no exposición documentada",
+          "destino": "C07"
+        },
+        {
+          "condicion": "requiere referencia para decisión",
+          "destino": "C27"
+        }
+      ]
+    },
+    {
+      "id": "C11",
+      "titulo": "Observación animal",
+      "texto": "Notificar de inmediato a autoridad local, garantizar seguimiento por 10 días desde agresión; no capturar/manipular por cuenta propia. Si animal enferma, muere, desaparece o no se puede vigilar, reclasificar inmediatamente. Suspensión de profilaxis ya iniciada solo con resultado confiable del referente y decisión médica.",
+      "fuentes": [
+        "INS",
+        "CO16",
+        "HAN"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "seguimiento garantizado",
+          "destino": "C19"
+        },
+        {
+          "condicion": "signos/muerte/pérdida de seguimiento",
+          "destino": "C09"
+        }
+      ]
+    },
+    {
+      "id": "C12",
+      "titulo": "Exposición leve",
+      "texto": "Vacuna inmediata según historial. Si inmunocompromiso relevante tratar como grave y consultar infectología. Diferenciar lesión local de infección clínica.",
+      "fuentes": [
+        "INS",
+        "CO16",
+        "WHOD"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "inmunocompromiso",
+          "destino": "C13"
+        },
+        {
+          "condicion": "inmunocompetente",
+          "destino": "C14"
+        }
+      ]
+    },
+    {
+      "id": "C13",
+      "titulo": "Exposición grave",
+      "texto": "Vacunación inmediata y valorar inmunoglobulina según antecedente y respuesta inmunitaria. En inmunocompromiso se requiere esquema completo más inmunoglobulina según lineamiento; no omitir por carné sin evaluación. Verificar acceso a suero sin retrasar vacuna.",
+      "fuentes": [
+        "INS",
+        "CO16",
+        "CO17",
+        "WHOD"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "inmunocompromiso",
+          "destino": "C16"
+        },
+        {
+          "condicion": "sin inmunocompromiso",
+          "destino": "C14"
+        }
+      ]
+    },
+    {
+      "id": "C14",
+      "titulo": "Antecedente vacunal",
+      "texto": "Confirmar carné o registro nominal, tipo y fechas. Esquema completo posexposición terminado hace <3 meses: lavado sin nueva profilaxis según CO; >3 meses, 2 refuerzos; preexposición documentada de dos dosis, refuerzos días 0 y 3. Exactamente 3 meses, esquemas parciales/insuficientes o documentación dudosa: evaluación experta; no omitir dosis por recuerdo.",
+      "fuentes": [
+        "CO16",
+        "WHO",
+        "HAN"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "no vacunado o sin prueba de esquema",
+          "destino": "C15"
+        },
+        {
+          "condicion": "reexposición con esquema completo <3 meses",
+          "destino": "C19"
+        },
+        {
+          "condicion": "refuerzo indicado",
+          "destino": "C17"
+        },
+        {
+          "condicion": "límite/antecedente incierto",
+          "destino": "C10"
+        }
+      ]
+    },
+    {
+      "id": "C15",
+      "titulo": "Primera vacunación",
+      "texto": "Vacuna antirrábica humana de cultivo celular, vial completo 0,5 o 1 mL según presentación, IM días 0, 3, 7, 14 (día 0 = primera dosis). Deltoides desde 2 años, cara anterolateral muslo en <2 años; nunca glúteo. No reducir por peso, embarazo o lactancia.",
+      "fuentes": [
+        "CO15",
+        "CO16",
+        "ETV",
+        "WHO",
+        "CDC"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "grave",
+          "destino": "C18"
+        },
+        {
+          "condicion": "leve",
+          "destino": "C19"
+        },
+        {
+          "condicion": "vacuna no disponible",
+          "destino": "C26"
+        }
+      ]
+    },
+    {
+      "id": "C16",
+      "titulo": "Inmunocompromiso",
+      "texto": "Esquema completo IM días 0, 3, 7, 14 y quinta entre 21–28 según CO, frente a CDC día 28; inmunoglobulina en exposición según lineamiento, valoración infectología y anticuerpos neutralizantes 2–4 semanas después. No confundir con regla abreviada CDC para respuesta anterior demostrada; no asumirla.",
+      "fuentes": [
+        "CO16",
+        "CDC",
+        "IMM",
+        "WHOD"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "vacunación disponible y suero valorado",
+          "destino": "C18"
+        },
+        {
+          "condicion": "falta vacuna o suero",
+          "destino": "C26"
+        }
+      ]
+    },
+    {
+      "id": "C17",
+      "titulo": "Refuerzo",
+      "texto": "Inmunocompetente previamente vacunado, esquema de refuerzo indicado: vial completo IM días 0 y 3 sin inmunoglobulina. No aplicar a inmunocomprometidos sin evaluación.",
+      "fuentes": [
+        "CO16",
+        "WHO",
+        "CDC"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "biológico disponible",
+          "destino": "C19"
+        },
+        {
+          "condicion": "falta vacuna",
+          "destino": "C26"
+        }
+      ]
+    },
+    {
+      "id": "C18",
+      "titulo": "Inmunoglobulina",
+      "texto": "Humana 20 UI/kg una vez, dentro y alrededor de todas las heridas, el día 0 o hasta día 7 desde primera vacuna. CO indica remanente IM separado; OMS no recomienda remanente IM rutinario, no cambiar política local por defecto. No mezclar con vacuna ni aplicar primera dosis en mismo sitio. Evitar presión/ischemia en dedos, confirmar concentración, diluyente, producto y disponibilidad.",
+      "fuentes": [
+        "CO17",
+        "CO18",
+        "WHOS",
+        "CDC",
+        "CDCB"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "administrada o no indicada tras evaluación",
+          "destino": "C19"
+        },
+        {
+          "condicion": "falta suero o técnica/volumen no seguros",
+          "destino": "C26"
+        },
+        {
+          "condicion": "día >7",
+          "destino": "C24"
+        }
+      ]
+    },
+    {
+      "id": "C19",
+      "titulo": "Herida y tétanos",
+      "texto": "Examinar signos de infección, profundidad, función y riesgo tetánico; verificar inmunización y valorar refuerzo o inmunoglobulina tetánica. No sutura formal inmediata de mordedura de riesgo, si indispensable aproximar después infiltración y esperar una hora según CO; lesiones complejas remitir.",
+      "fuentes": [
+        "CO13",
+        "CO15",
+        "INS",
+        "TET",
+        "NICE"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "herida compleja o infección grave",
+          "destino": "C27"
+        },
+        {
+          "condicion": "antibiótico indicado",
+          "destino": "C20"
+        },
+        {
+          "condicion": "sin indicación antibiótica",
+          "destino": "C21"
+        }
+      ]
+    },
+    {
+      "id": "C20",
+      "titulo": "Antibiótico selectivo",
+      "texto": "Herida infectada, mordedura de gato con sangre o perro profunda, contaminada, aplastamiento, estructura profunda o paciente/área de alto riesgo: valorar profilaxis o tratamiento. Amoxicilina/clavulanato VO si apto; alergia, embarazo, función renal y edad determinan alternativa. Si toxicidad sistémica, sepsis, absceso o estructura profunda, referencia.",
+      "fuentes": [
+        "CO15",
+        "NICE",
+        "NICES",
+        "R1",
+        "R2",
+        "R3",
+        "R4"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "grave o no apto oral",
+          "destino": "C27"
+        },
+        {
+          "condicion": "plan oral seguro",
+          "destino": "C21"
+        }
+      ]
+    },
+    {
+      "id": "C21",
+      "titulo": "Reconciliación de biológicos",
+      "texto": "Registrar vacuna y suero por separado: producto, concentración, cantidad, lote, vencimiento, fecha, vía, sitio, evidencia de frío, reacción adversa y próxima dosis. Cadena 2–8 °C según ficha, no intercambiar solventes ni conservar vial IM para otra persona.",
+      "fuentes": [
+        "CO15",
+        "CO17",
+        "CO18",
+        "WHOQ",
+        "CDCB"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "error o incertidumbre",
+          "destino": "C24"
+        },
+        {
+          "condicion": "datos comprobados/plan definido",
+          "destino": "C22"
+        }
+      ]
+    },
+    {
+      "id": "C22",
+      "titulo": "Vigilancia territorial",
+      "texto": "Evento 300 si cumple definición de agresión/contacto, aviso inmediato local y registro semanal Sivigila; asegurar contacto de seguimiento y recategorización ante información animal. Rabia clínica probable se escala de inmediato/superinmediato, no espera consolidado semanal.",
+      "fuentes": [
+        "INS",
+        "ETV"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "continuar",
+          "destino": "C23"
+        }
+      ]
+    },
+    {
+      "id": "C23",
+      "titulo": "Plan y controles",
+      "texto": "Programar vacunas por fecha de primera dosis; si atraso, completar sin reinicio empírico; no suprimir profilaxis porque herida cicatrizó. Revisar infección en 24–48 h si indicada, verificar observación animal, retorno inmediato por fiebre/dolor progresivo, pérdida de seguimiento o síntomas neurológicos.",
+      "fuentes": [
+        "CO16",
+        "INS",
+        "CDC",
+        "NICE"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "todo resuelto y citas garantizadas",
+          "destino": "C25"
+        },
+        {
+          "condicion": "seguimiento no garantizado/error",
+          "destino": "C24"
+        },
+        {
+          "condicion": "alarma",
+          "destino": "C27"
+        }
+      ]
+    },
+    {
+      "id": "C24",
+      "titulo": "Consulta especializada",
+      "texto": "Resolver día >7 para suero, esquema incompleto o error de lugar/dosis, conservación, reacción grave, serología inmunocompromiso o reexposición ambigua. Conseguir plan documentado antes de omitir o repetir dosis; continuar lo indicado de forma segura y remitir si no se puede resolver.",
+      "fuentes": [
+        "CO16",
+        "CO18",
+        "CDCB",
+        "HAN",
+        "IMM"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "referencia/seguimiento activo",
+          "destino": "C26"
+        }
+      ]
+    },
+    {
+      "id": "C25",
+      "titulo": "Egreso con seguimiento",
+      "texto": "Estabilidad, lesión manejada, clasificación sustentada, biológicos indicados iniciados o plan oportuno documentado, citas y referencia/observación real garantizadas, educación y notificación. No implica que profilaxis esté completa ni cierre epidemiológico.",
+      "fuentes": [
+        "INS",
+        "CO16",
+        "CDC"
+      ],
+      "tipo": "terminal",
+      "salidas": []
+    },
+    {
+      "id": "C26",
+      "titulo": "Referencia por acceso o conciliación",
+      "texto": "Asegurar acceso inmediato al biológico faltante o atención competente; no esperar suero para dar vacuna disponible, no usar veterinaria, productos no confirmados o intercambios improvisados. Coordinación con IPS/asegurador/salud pública, registrar entrega a responsable y seguimiento.",
+      "fuentes": [
+        "CO18",
+        "WHO",
+        "CDCB",
+        "INS"
+      ],
+      "tipo": "terminal",
+      "salidas": []
+    },
+    {
+      "id": "C27",
+      "titulo": "Remisión urgente",
+      "texto": "Traslado a nivel resolutivo por rabia clínica, sepsis, trauma o lesión compleja, evaluación de alto riesgo sin capacidad; medidas iniciales y notificación sin retrasar traslado.",
+      "fuentes": [
+        "INS",
+        "IPC",
+        "NICES",
+        "R5"
+      ],
+      "tipo": "terminal",
+      "salidas": []
+    }
+  ],
+  "criterios_alta": [
+    "Clasificación epidemiológica fundamentada",
+    "Estabilidad y lesiones atendidas",
+    "Inmunidad y vacunación verificadas",
+    "Biológicos indicados iniciados/plan accesible",
+    "Observación animal real si aplica",
+    "Fecha de siguientes dosis y control registrado",
+    "Tétanos e infección evaluados",
+    "Notificación y responsable de seguimiento",
+    "Instrucciones de alarma y acceso a referencia"
+  ],
+  "umbrales_documentales": {
+    "lavado_co_min": [
+      10,
+      15
+    ],
+    "lavado_objetivo_min": 15,
+    "obs_animal_d": 10,
+    "espera_sutura_h": 1,
+    "im_vial_ml": [
+      0.5,
+      1
+    ],
+    "im_muslo_lt_a": 2,
+    "im_dias": [
+      0,
+      3,
+      7,
+      14
+    ],
+    "inmuno_quinta_co": [
+      21,
+      28
+    ],
+    "inmuno_quinta_cdc": 28,
+    "serologia_sem": [
+      2,
+      4
+    ],
+    "refuerzo_dias": [
+      0,
+      3
+    ],
+    "reexposicion_meses": 3,
+    "rig_humana_ui_kg": 20,
+    "rig_equina_ui_kg": 40,
+    "rig_dia_max": 7,
+    "rig_conc_ref": [
+      150,
+      300
+    ],
+    "who_id_ml": 0.1,
+    "who_id_sitios": 2,
+    "who_id_dias": [
+      0,
+      3,
+      7
+    ],
+    "frio_c": [
+      2,
+      8
+    ],
+    "tet_refuerzo_herida_a": 5,
+    "tet_ig_ui": 250,
+    "amoxi_clav_co": [
+      875,
+      125,
+      12,
+      500,
+      125,
+      8
+    ],
+    "ab_profilaxis_d": 3,
+    "ab_tratamiento_d": 5,
+    "ab_max_revision_d": 7,
+    "antibiotico_iv_control_h": 48,
+    "codigo_agresion": 300,
+    "observacion_no_perro_gato": false,
+    "suspender_por_vacuna_animal": false,
+    "reiniciar_por_demora": false,
+    "esperar_suero_para_vacuna": false,
+    "vacuna_gluteo": false,
+    "rig_mismo_sitio": false,
+    "rig_iv": false,
+    "rig_despues_d7": false,
+    "diluyente_universal": false,
+    "fraccionar_vial_im": false,
+    "regla_3meses_automatica": false,
+    "cambiar_a_id_sin_autorizacion": false,
+    "antibiotico_universal": false,
+    "asumir_stock": false,
+    "activar_calculos": false,
+    "no_activacion": true
+  },
+  "tarjetas": [
+    {
+      "id": "M1",
+      "titulo": "Vacuna humana",
+      "pauta": "Vial completo 0,5 o 1 mL IM según producto días 0,3,7,14; en inmunocompromiso 5ª 21–28 en Colombia. Previamente vacunado y refuerzo indicado: días 0,3.",
+      "restriccion": "Reconstituir solo solvente correspondiente; no glúteo, no vacuna veterinaria; producto y esquema no activados.",
+      "fuentes": [
+        "CO15",
+        "CO16",
+        "ETV",
+        "WHO"
+      ]
+    },
+    {
+      "id": "M2",
+      "titulo": "Inmunoglobulina humana",
+      "pauta": "20 UI/kg única; infiltración local dentro y alrededor de heridas; CO remanente IM distante de vacuna. Hasta día 7 desde primera dosis.",
+      "restriccion": "Volumen = UI/concentración verificada. No administración IV, no exceder dosis, no mezclar ni repetir automáticamente; dedos y mucosas requieren competencia.",
+      "fuentes": [
+        "CO17",
+        "CO18",
+        "CDCB"
+      ]
+    },
+    {
+      "id": "M3",
+      "titulo": "Inmunoglobulina equina purificada",
+      "pauta": "40 UI/kg única, comparador internacional y CO 2022 refiere disponibilidad en otros países.",
+      "restriccion": "No asumir disponibilidad Colombia, preparación, intercambiabilidad, prueba cutánea ni autorización del producto.",
+      "fuentes": [
+        "CO17",
+        "WHO",
+        "WHOS"
+      ]
+    },
+    {
+      "id": "M4",
+      "titulo": "Amoxicilina/clavulanato adulto",
+      "pauta": "CO referencia 875/125 mg VO cada 12 h o 500/125 mg cada 8 h; NICE 500/125 mg cada 8 h, 3 días profilaxis, 5 tratamiento, hasta 7 con revisión.",
+      "restriccion": "No antibiótico universal; evaluar renal, alergia, tolerancia, embarazo y lesión; verificar presentaciones e inserto. No equiparar componente clavulanato.",
+      "fuentes": [
+        "CO15",
+        "NICE",
+        "R1"
+      ]
+    },
+    {
+      "id": "M5",
+      "titulo": "Alternativa oral adulto",
+      "pauta": "NICE doxiciclina 200 mg VO primer día, luego 100–200 mg/día, más metronidazol 400 mg VO cada 8 h. CO referencia clindamicina 300 mg VO cada 6 h con fluoroquinolona; esquemas no intercambiables.",
+      "restriccion": "No usar en embarazo sin especialista; evitar clindamicina sola por cobertura insuficiente; verificar medicamento 400 mg local y alternativa específica.",
+      "fuentes": [
+        "NICE",
+        "CO15",
+        "R3"
+      ]
+    },
+    {
+      "id": "M6",
+      "titulo": "Pediatría oral",
+      "pauta": "NICE 1–11 meses y 1–5 años, suspensión 125/31 mg por 5 mL, 0,25 mL/kg cada 8 h; 6–11 años 250/62 mg por 5 mL, 0,15 mL/kg cada 8 h; 12–17 años 250/125 o 500/125 cada 8 h.",
+      "restriccion": "Contraste, no calculadora activa; menores de un mes y alergia o enfermedad grave requieren especialista; no trasladar volumen entre concentraciones.",
+      "fuentes": [
+        "NICE",
+        "R2"
+      ]
+    },
+    {
+      "id": "M7",
+      "titulo": "Alternativa IV adulto hospital",
+      "pauta": "NICE amoxicilina/clavulanato 1,2 g IV cada 8 h, o ceftriaxona 2 g IV cada 24 h más metronidazol 500 mg IV cada 8 h si apropiada.",
+      "restriccion": "Sepsis/lesión profunda: remisión, control foco. Pauta comparadora, preparación/dilución por producto no verificada; revisar IV a 48 h si apto.",
+      "fuentes": [
+        "NICE",
+        "R4",
+        "R5"
+      ]
+    },
+    {
+      "id": "M8",
+      "titulo": "Tétanos",
+      "pauta": "CDC 2026: vacuna según esquema y herida, refuerzo en contaminada si última ≥5 años con serie completa, inmunoglobulina tetánica 250 UI IM si indicada.",
+      "restriccion": "No confundir con inmunoglobulina antirrábica, no sustituir por antibióticos. Confirmar PAI y producto colombiano.",
+      "fuentes": [
+        "TET",
+        "CO15"
+      ]
+    }
+  ],
+  "hallazgos": [
+    {
+      "id": "H01",
+      "titulo": "Alcance",
+      "barrera": "Identidad exacta Salud territorial/Zoonosis y exposiciones/Exposición a rabia. No crear ruta nueva ni confundir con rabia clínica o vacunación general.",
+      "fuentes": [
+        "INS"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H02",
+      "titulo": "Fuente colombiana",
+      "barrera": "INS PDF completo obtenido; lineamiento clínico Minsalud 2022 consultado en extractos oficiales por páginas, descarga completa devolvió 429/503. ETV 2026–2027 referencia esquema, extracto p77. Revisión final exige cotejo del documento integral y circular vigente de la entidad territorial.",
+      "fuentes": [
+        "INS",
+        "CO13",
+        "CO15",
+        "CO16",
+        "CO17",
+        "CO18",
+        "ETV"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H03",
+      "titulo": "Clasificación",
+      "barrera": "INS depende de animal, observación, localización y exposición; OMS categorías se basan en contacto. Una mordedura única cubierta de perro no observable puede ser leve en Colombia frente a III OMS. Registrar discrepancia, no usar equivalencia automática.",
+      "fuentes": [
+        "INS",
+        "WHOS"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H04",
+      "titulo": "Observación",
+      "barrera": "10 días desde agresión NUNCA para especies distintas de perro/gato. Estado sano, vivo, identificable y observación garantizada; vacuna del animal no exime vigilancia. Si enferma, muere o desaparece, reclasificar. No omitir biológico por observación incierta.",
+      "fuentes": [
+        "INS",
+        "CO16",
+        "HAN"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H05",
+      "titulo": "Roedores y murciélagos",
+      "barrera": "Pequeños roedores sinantrópicos usualmente no exposición INS, grandes silvestres grave. Contacto directo con murciélago es grave OMS y debe evaluarse incluso sin mordedura visible; no asumir contacto inexistente en niño incapaz de relatar.",
+      "fuentes": [
+        "INS",
+        "WHOD",
+        "CDCA"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H06",
+      "titulo": "Lavado y sutura",
+      "barrera": "Lavado 10–15 min CO, OMS 15. Si cierre indispensable en grave, infiltración previa y esperar 1 hora según CO. No retrasar hemostasia vital ni aplicar cáusticos a mucosa.",
+      "fuentes": [
+        "CO13",
+        "WHOS"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H07",
+      "titulo": "Vacuna",
+      "barrera": "0,3,7,14 días desde primera dosis; 0,5 o 1 mL IM vial completo según biológico. CO 2026–27 mantiene referencia al esquema; no usar siempre 1 mL estadounidense.",
+      "fuentes": [
+        "CO15",
+        "CO16",
+        "ETV",
+        "CDC",
+        "CDCB"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H08",
+      "titulo": "Inmunocompromiso",
+      "barrera": "CO cinco dosis, quinta entre 21–28; CDC quinta día 28. CO valoración infectología y serología 2–4 semanas; WHO II/III completo con inmunoglobulina. CDC admite refuerzo corto en ciertos previamente vacunados con respuesta demostrada; no trasladar esa excepción.",
+      "fuentes": [
+        "CO16",
+        "WHO",
+        "IMM",
+        "CDC"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H09",
+      "titulo": "Reexposición",
+      "barrera": "CO <3 meses después de pauta completa posexposición solo lavado; >3 meses refuerzo 0/3; preexposición completa dos dosis documentadas 0/3. Exactamente tres meses o parcial incierto requiere decisión, no una regla silenciosa. CDC no tiene excepción equivalente general por tres meses.",
+      "fuentes": [
+        "CO16",
+        "WHOS",
+        "CDC",
+        "HAN"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H10",
+      "titulo": "Demoras",
+      "barrera": "No reiniciar si dosis retrasada; reprogramar y evaluar lapse largo. RIG (inmunoglobulina antirrábica) no posterior día 7 desde primera dosis, no desde mordedura; si falta hoy dar vacuna y organizar suero oportuno. No negar inicio solo por exposición antigua sin signos.",
+      "fuentes": [
+        "CO16",
+        "CO18",
+        "WHO",
+        "CDC"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H11",
+      "titulo": "RIG por peso",
+      "barrera": "20 UI/kg humana, 40 UI/kg equina purificada como contraste. No dosis equina automática ni infusión IV, no exceder dosis ni repetir; confirmar producto local.",
+      "fuentes": [
+        "CO17",
+        "WHOS",
+        "CDCB"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H12",
+      "titulo": "Diluyente y volumen",
+      "barrera": "CDC 2026: humana 150 UI/mL suele usar salina, HyperRab 300 UI/mL requiere glucosa 5% en agua. A igual UI, concentración doble mitad volumen; no asumir disponibilidad nacional ni extrapolar diluyente. No activar cálculo sin inserto.",
+      "fuentes": [
+        "CDCB"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H13",
+      "titulo": "Remanente y mucosa",
+      "barrera": "CO 2022 indica infiltración local y remanente IM distante; OMS 2018 no requiere remanente IM. CO menciona exposición mucosa sin herida, infiltrar/aplicar donde anatómicamente posible y remanente IM; no inyectar en ojo ni cavidades sin técnica especializada. No mezclar vacuna ni forzar volumen en dedos.",
+      "fuentes": [
+        "CO18",
+        "WHOS",
+        "CDCB"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H14",
+      "titulo": "Vía intradérmica",
+      "barrera": "OMS 0,1 mL en dos sitios días 0,3,7, alternativa costo/visitas. Colombia 2022 IM y preexposición ID según programa autorizado; no improvisar cambio por falta de vacuna, sin verificación producto, programa y personal entrenado.",
+      "fuentes": [
+        "WHO",
+        "WHOS",
+        "CO19",
+        "ETV"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H15",
+      "titulo": "Embarazo y lactancia",
+      "barrera": "No contraindican profilaxis, ni infancia. Coagulopatía: no negar vacuna; técnica segura y valoración individual. Reacciones graves requieren tratamiento urgente y continuidad plan supervisado.",
+      "fuentes": [
+        "CO16",
+        "CDC"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H16",
+      "titulo": "Vacunas vivas",
+      "barrera": "CO 2022 menciona esperar 4 meses para triple viral y 5 meses varicela después de RIG. No trasplantar intervalos a todas las inmunoglobulinas; verificar PAI y producto.",
+      "fuentes": [
+        "CO18"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H17",
+      "titulo": "Tétanos",
+      "barrera": "Mordedura contaminada requiere evaluación de serie primaria/última dosis; CDC 250 UI IM si indicada, distinta RIG. CO Tdap gestantes >20 semanas si no recibida. No afirmar pauta colombiana tetánica completa sin cotejo PAI.",
+      "fuentes": [
+        "CO15",
+        "TET"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H18",
+      "titulo": "Antibióticos",
+      "barrera": "No previenen rabia ni tétanos. Distinguir profilaxis y tratamiento de infección bacteriana, preferir amoxi/clav si indicado, NICE 3 vs 5 días. No extrapolar esquemas a sepsis o hueso.",
+      "fuentes": [
+        "CO15",
+        "NICE",
+        "NICES",
+        "R1",
+        "R2"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H19",
+      "titulo": "Alternativas y presentaciones",
+      "barrera": "NICE doxiciclina + metronidazol 400 mg oral, CO clinda + fluoroquinolona distinto. Pediatría ajustar por presentación y no fraccionar comprimidos sin ficha. IV y diluciones requieren producto verificable; no usar las fichas respiratorias como autorización de mordedura.",
+      "fuentes": [
+        "NICE",
+        "CO15",
+        "R1",
+        "R2",
+        "R3",
+        "R4"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H20",
+      "titulo": "Riesgo nosocomial",
+      "barrera": "Rabia clínica sospechada: precauciones estándar con barrera de ojo/cara y guantes ante secreciones, personal expuesto requiere evaluación; contacto casual no justifica biológicos. MMWR 2026 investigación de contactos observacional, no eficacia causal.",
+      "fuentes": [
+        "IPC",
+        "MMWR"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H21",
+      "titulo": "Notificación",
+      "barrera": "INS tabla7: aviso inmediato de caso 300 a nivel municipal y notificación semanal a Sivigila; probable rabia humana superinmediata, animales probable inmediata. No confundir notificación y atención ni usar ficha animal como humana.",
+      "fuentes": [
+        "INS"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H22",
+      "titulo": "Stock y trazabilidad",
+      "barrera": "No se ha conciliado registro, CUM, concentración, lote ni inserto de antirrábicos humanos en 2027; ETV no demuestra disponibilidad IPS. Verificar y coordinar vacuna/suero sin postergar. Próximo lote farmacológico.",
+      "fuentes": [
+        "ETV",
+        "CO17",
+        "CDCB"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H23",
+      "titulo": "Cierre",
+      "barrera": "No aprobación ni activación clínica. Revisión íntegra Minsalud y PAI, conciliación de vacunas y RIG, concentraciones, disponibilidad, rutas de remisión y validación médica. No modificar tratamiento vigente.",
+      "fuentes": [
+        "INS",
+        "CO16",
+        "ETV"
+      ],
+      "estado": "pendiente de validación"
+    }
+  ],
+  "barreras": {
+    "H01": false,
+    "H02": false,
+    "H03": false,
+    "H04": false,
+    "H05": false,
+    "H06": false,
+    "H07": false,
+    "H08": false,
+    "H09": false,
+    "H10": false,
+    "H11": false,
+    "H12": false,
+    "H13": false,
+    "H14": false,
+    "H15": false,
+    "H16": false,
+    "H17": false,
+    "H18": false,
+    "H19": false,
+    "H20": false,
+    "H21": false,
+    "H22": false,
+    "H23": false
+  },
+  "fuentes": {
+    "INS": {
+      "titulo": "INS Protocolo de vigilancia integrada de rabia, PDF portada fecha 11/03/2022, tabla 4 pp12–13, tabla 7 pp24–25",
+      "url": "https://www.ins.gov.co/buscador-eventos/Lineamientos/Pro_Vigilancia%20Integrada%20Rabia.pdf",
+      "alcance": "PDF de 46 páginas extraído localmente. Clasificación colombiana, observación y notificación."
+    },
+    "CO13": {
+      "titulo": "Minsalud Lineamiento clínico 2022, p13 del PDF",
+      "url": "https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/VS/PP/lineamiento-atencion-clinica-integral-rabia-2022-msps.pdf#page=13",
+      "alcance": "Extracto oficial indexado: lavado 10–15 min, punto de aproximación una hora después de inmunoglobulina."
+    },
+    "CO15": {
+      "titulo": "Minsalud Lineamiento clínico 2022, p15 del PDF",
+      "url": "https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/VS/PP/lineamiento-atencion-clinica-integral-rabia-2022-msps.pdf?ID=26018#page=15",
+      "alcance": "Extracto oficial indexado: vial completo IM, edades y antibióticos."
+    },
+    "CO16": {
+      "titulo": "Minsalud Lineamiento clínico 2022, p16 del PDF",
+      "url": "https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/VS/PP/lineamiento-atencion-clinica-integral-rabia-2022-msps.pdf#page=16",
+      "alcance": "Extracto oficial indexado: 4 dosis; inmunocompromiso 5 dosis, última 21–28, serología 2–4 semanas; reexposición y demora."
+    },
+    "CO17": {
+      "titulo": "Minsalud Lineamiento clínico 2022, p17 del PDF",
+      "url": "https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/VS/PP/lineamiento-atencion-clinica-integral-rabia-2022-msps.pdf?ID=26018#page=17",
+      "alcance": "Extracto oficial indexado: inmunoglobulina humana 20 UI/kg, equina purificada 40 UI/kg, farmacovigilancia."
+    },
+    "CO18": {
+      "titulo": "Minsalud Lineamiento clínico 2022, p18 del PDF",
+      "url": "https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/VS/PP/lineamiento-atencion-clinica-integral-rabia-2022-msps.pdf?ID=26018#page=18",
+      "alcance": "Extracto oficial indexado: infiltración, remanente IM, límite día 7, diferir vacunas vivas específicas."
+    },
+    "CO19": {
+      "titulo": "Minsalud Lineamiento clínico 2022, p19 del PDF",
+      "url": "https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/VS/PP/lineamiento-atencion-clinica-integral-rabia-2022-msps.pdf?ID=26018#page=19",
+      "alcance": "Extracto oficial indexado: preexposición días 0 y 7, IM, otros esquemas en programas autorizados."
+    },
+    "ETV": {
+      "titulo": "Minsalud gestión programas ETV y zoonosis 2026–2027, Resolución 390/2026, p77",
+      "url": "https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/VS/PP/ET/lineamiento-programas-etv-zoonosis-2026-2027.pdf#page=77",
+      "alcance": "Extracto indexado confirma referencia al lineamiento clínico y dosis IM vial completo; no acredita stock."
+    },
+    "WHO": {
+      "titulo": "OMS posición vacunas rabia 2018, WER 93:201–220",
+      "url": "https://www.who.int/publications/i/item/who-wer9316",
+      "alcance": "Recomendaciones internacionales y evaluación de evidencia."
+    },
+    "WHOS": {
+      "titulo": "OMS resumen posición 2018, tabla 1",
+      "url": "https://www.who.int/docs/default-source/immunization/position_paper_documents/rabies/pp-rabies-summary-2018.pdf#page=2",
+      "alcance": "Categorías I/II/III, esquemas, inmunoglobulina, dosis y herida."
+    },
+    "WHOD": {
+      "titulo": "OMS árbol de decisiones 2024",
+      "url": "https://cdn.who.int/media/docs/default-source/searo/ntd/who-searo_rabies-pep-decision-tree-poster.pdf#page=1",
+      "alcance": "Riesgo, inmunocompromiso y priorización si escasez."
+    },
+    "WHOF": {
+      "titulo": "OMS ficha rabia 2026",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/rabies",
+      "alcance": "Enfermedad clínica casi siempre mortal y profilaxis inmediata; anticuerpos monoclonales como opción donde estén autorizados."
+    },
+    "WHOQ": {
+      "titulo": "OMS preguntas clínicas 2018",
+      "url": "https://www.who.int/docs/default-source/ntds/rabies/rabies-clinicians-faqs-20sep2018.pdf#page=14",
+      "alcance": "Cadena frío y dosis completa IM, reconstitución por producto."
+    },
+    "CDC": {
+      "titulo": "CDC profilaxis posexposición, revisión septiembre 2026",
+      "url": "https://cdc.gov/rabies/hcp/clinical-care/post-exposure-prophylaxis.html",
+      "alcance": "Esquema 0,3,7,14; inmunocompromiso 28; inmunoglobulina no demorar, antecedente."
+    },
+    "CDCB": {
+      "titulo": "CDC biológicos rabia, actualización 30/11/2026",
+      "url": "https://www.cdc.gov/rabies/hcp/clinical-care/biologics.html",
+      "alcance": "Dilución, sitio, concentraciones e incompatibilidades de producto."
+    },
+    "CDCA": {
+      "titulo": "CDC algoritmo evaluación 2026",
+      "url": "https://www.cdc.gov/rabies/media/pdfs/2026/09/CDC-RABIES-PEP-ALGORITHM.pdf",
+      "alcance": "Evaluación exposición, consulta y categorías de animal."
+    },
+    "CDCY": {
+      "titulo": "CDC Yellow Book rabia",
+      "url": "https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/rabies.html",
+      "alcance": "Vacunación, inmunoglobulina, diferencias formulación; no equivalencia local."
+    },
+    "HAN": {
+      "titulo": "CDC aviso HAN 00533, 2026",
+      "url": "https://www.cdc.gov/han/php/notices/han00533.html",
+      "alcance": "Errores de administración, historial y consulta con salud pública."
+    },
+    "IMM": {
+      "titulo": "CDC Yellow Book inmunocomprometidos",
+      "url": "https://www.cdc.gov/yellow-book/hcp/travelers-with-additional-considerations/immunocompromised-travelers.html",
+      "alcance": "Esquema especial y respuesta documentada; diferencia con Colombia."
+    },
+    "IPC": {
+      "titulo": "CDC control infección rabia 2024",
+      "url": "https://www.cdc.gov/infection-control/hcp/healthcare-personnel-epidemiology-control/rabies.html",
+      "alcance": "Precauciones estándar y exposición laboral."
+    },
+    "MMWR": {
+      "titulo": "CDC MMWR 2026 caso importado Kentucky/Ohio 2024",
+      "url": "https://www.cdc.gov/mmwr/volumes/75/wr/mm7502a3.htm",
+      "alcance": "Investigación observacional de contactos; no ensayo de profilaxis."
+    },
+    "NICE": {
+      "titulo": "NICE NG184 mordeduras, tablas 1 y 2",
+      "url": "https://www.nice.org.uk/guidance/ng184/resources/human-and-animal-bites-antimicrobial-prescribing-pdf-66142021681861",
+      "alcance": "Indicaciones y antibióticos adultos/pediatría; contraste, no prescripción local automática."
+    },
+    "NICES": {
+      "titulo": "NICE resumen visual NG184",
+      "url": "https://www.nice.org.uk/guidance/ng184/resources/visual-summary-pdf-8897023117",
+      "alcance": "Evaluación heridas, revisión y remisión."
+    },
+    "TET": {
+      "titulo": "CDC profilaxis tétanos en heridas, 08/09/2026",
+      "url": "https://www.cdc.gov/tetanus/hcp/clinical-guidance/index.html",
+      "alcance": "Heridas contaminadas, refuerzo, inmunoglobulina tetánica 250 UI IM si indicada."
+    }
+  },
+  "referencias": {
+    "R1": {
+      "archivo": "amoxicilina-clavulanato-respiratorio-20261227.md",
+      "sha": "ceaceae9799a9dd54991483fe022464af4af5fe5"
+    },
+    "R2": {
+      "archivo": "amoxicilina-clavulanato-liquido-pediatrico-colombia-20261230.md",
+      "sha": "668b0b8486d1fa83ba516e30882076f700c56b6c"
+    },
+    "R3": {
+      "archivo": "doxiciclina-respiratoria-20261227.md",
+      "sha": "a27e916e16d14c268688b08cdef3220434c44159"
+    },
+    "R4": {
+      "archivo": "metronidazol-iv-colombia-20270101.md",
+      "sha": "4fb8a5ad48e0f394a129b25a2092717638dd9d24"
+    },
+    "R5": {
+      "archivo": "sepsis-y-choque-septico-candidato-integrado-v2.md",
+      "sha": "b55a6b7f74abf8e6e866ca9f039c93f66fd168de"
+    }
+  }
+}
