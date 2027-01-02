@@ -1,0 +1,952 @@
+{
+  "version": 1,
+  "fecha": "2027-01-02",
+  "padre": "0bcc14e27fb20576195fe9a80fca1b56ba9408f2",
+  "solo_documental": true,
+  "aprobado": false,
+  "dosis_activadas": false,
+  "motor_modificado": false,
+  "rutas": [
+    [
+      "Consulta externa",
+      "Infecciones y exposiciones",
+      "Tuberculosis"
+    ],
+    [
+      "Salud territorial",
+      "Otros eventos de vigilancia",
+      "Tuberculosis"
+    ]
+  ],
+  "contraste_no_activar": [
+    [
+      "Consulta externa",
+      "Infecciones y exposiciones",
+      "Leishmaniasis"
+    ],
+    [
+      "Salud territorial",
+      "Vectores",
+      "Leishmaniasis"
+    ]
+  ],
+  "productos": [
+    {
+      "expediente": "20677",
+      "registro": "INVIMA 2008 M-008802 R2",
+      "titular": "Tecnoquímicas S.A.",
+      "pagina": 3,
+      "estado": "Vigente",
+      "cums": [
+        {
+          "expediente": "20677",
+          "producto": "RIFAMPICINA 300MG CAPSULAS",
+          "titular": "TECNOQUIMICAS S.A.",
+          "registrosanitario": "INVIMA 2008 M-008802 R2",
+          "fechaexpedicion": "04/15/1999",
+          "estadoregistro": "Vigente",
+          "expedientecum": "20677",
+          "consecutivocum": "1",
+          "cantidadcum": "10",
+          "descripcioncomercial": "CAJA X 10 CAPSULAS EN BLISTER PVC/PE/PVD",
+          "estadocum": "Activo",
+          "fechaactivo": "11/10/2006",
+          "muestramedica": "No",
+          "unidad": "U",
+          "atc": "J04AB02",
+          "descripcionatc": "RIFAMPICINA",
+          "viaadministracion": "ORAL",
+          "concentracion": "A",
+          "principioactivo": "RIFAMPICINA",
+          "unidadmedida": "mg",
+          "cantidad": "300",
+          "unidadreferencia": "CAPSULA",
+          "formafarmaceutica": "CAPSULA DURA",
+          "nombrerol": "TECNOQUIMICAS S.A. PLANTA JAMUNDI",
+          "tiporol": "FABRICANTE",
+          "modalidad": "FABRICAR Y VENDER"
+        },
+        {
+          "expediente": "20677",
+          "producto": "RIFAMPICINA 300MG CAPSULAS",
+          "titular": "TECNOQUIMICAS S.A.",
+          "registrosanitario": "INVIMA 2008 M-008802 R2",
+          "fechaexpedicion": "04/15/1999",
+          "estadoregistro": "Vigente",
+          "expedientecum": "20677",
+          "consecutivocum": "2",
+          "cantidadcum": "20",
+          "descripcioncomercial": "CAJA X 20 CAPSULAS EN BLISTER PVC/PE/PVD",
+          "estadocum": "Activo",
+          "fechaactivo": "11/10/2006",
+          "muestramedica": "No",
+          "unidad": "U",
+          "atc": "J04AB02",
+          "descripcionatc": "RIFAMPICINA",
+          "viaadministracion": "ORAL",
+          "concentracion": "A",
+          "principioactivo": "RIFAMPICINA",
+          "unidadmedida": "mg",
+          "cantidad": "300",
+          "unidadreferencia": "CAPSULA",
+          "formafarmaceutica": "CAPSULA DURA",
+          "nombrerol": "TECNOQUIMICAS S.A. PLANTA JAMUNDI",
+          "tiporol": "FABRICANTE",
+          "modalidad": "FABRICAR Y VENDER"
+        }
+      ],
+      "stock_confirmado": false,
+      "inserto_final_verificado": false
+    },
+    {
+      "expediente": "30168",
+      "registro": "INVIMA 2008 M-010529 R-1",
+      "titular": "Colmed Ltda.",
+      "pagina": 9,
+      "estado": "Vigente",
+      "cums": [
+        {
+          "expediente": "30168",
+          "producto": "RIFAMPICINA 300 MG",
+          "titular": "COLMED LTDA",
+          "registrosanitario": "INVIMA 2008 M-010529 R-1",
+          "fechaexpedicion": "01/01/1999",
+          "fechavencimiento": "01/01/3000",
+          "estadoregistro": "Vigente",
+          "expedientecum": "30168",
+          "consecutivocum": "1",
+          "cantidadcum": "20",
+          "descripcioncomercial": "CAJA POR 20 CAPSULAS EN BLISTER POR 10 TABLETAS EN BLISTER ALUMINIO - PVC POR 10 CAPSULAS CADA UNO.",
+          "estadocum": "Activo",
+          "fechaactivo": "11/10/2006",
+          "muestramedica": "No",
+          "unidad": "U",
+          "atc": "J04AB02",
+          "descripcionatc": "RIFAMPICINA",
+          "viaadministracion": "ORAL",
+          "concentracion": "A",
+          "principioactivo": "RIFAMPICINA",
+          "unidadmedida": "mg",
+          "cantidad": "300",
+          "unidadreferencia": "CAPSULA",
+          "formafarmaceutica": "CAPSULA DURA",
+          "nombrerol": "PROCAPS S.A.",
+          "tiporol": "FABRICANTE",
+          "modalidad": "FABRICAR Y VENDER"
+        },
+        {
+          "expediente": "30168",
+          "producto": "RIFAMPICINA 300 MG",
+          "titular": "COLMED LTDA",
+          "registrosanitario": "INVIMA 2008 M-010529 R-1",
+          "fechaexpedicion": "01/01/1999",
+          "fechavencimiento": "01/01/3000",
+          "estadoregistro": "Vigente",
+          "expedientecum": "30168",
+          "consecutivocum": "2",
+          "cantidadcum": "20",
+          "descripcioncomercial": "CAJA POR 20 CAPSULAS EN BLISTER POR 10 TABLETAS EN BLISTER ALUMINIO - PVC/PVDCSIN DATOPOR 10 CAPSULAS CADA UNO.",
+          "estadocum": "Activo",
+          "fechaactivo": "12/02/2008",
+          "muestramedica": "No",
+          "unidad": "U",
+          "atc": "J04AB02",
+          "descripcionatc": "RIFAMPICINA",
+          "viaadministracion": "ORAL",
+          "concentracion": "A",
+          "principioactivo": "RIFAMPICINA",
+          "unidadmedida": "mg",
+          "cantidad": "300",
+          "unidadreferencia": "CAPSULA",
+          "formafarmaceutica": "CAPSULA DURA",
+          "nombrerol": "PROCAPS S.A.",
+          "tiporol": "FABRICANTE",
+          "modalidad": "FABRICAR Y VENDER"
+        },
+        {
+          "expediente": "30168",
+          "producto": "RIFAMPICINA 300 MG",
+          "titular": "COLMED LTDA",
+          "registrosanitario": "INVIMA 2008 M-010529 R-1",
+          "fechaexpedicion": "01/01/1999",
+          "fechavencimiento": "01/01/3000",
+          "estadoregistro": "Vigente",
+          "expedientecum": "30168",
+          "consecutivocum": "3",
+          "cantidadcum": "200",
+          "descripcioncomercial": "CAJA POR 200 CAPSULAS DURAS EN EMPAQUE INDIVIDUAL TIPO BLISTER ALUMINIO /SIN DATOPVC POR 10 CAPSULAS DURAS CADA UNO. (USO INSTITUCIONAL)",
+          "estadocum": "Activo",
+          "fechaactivo": "12/01/2014",
+          "muestramedica": "No",
+          "unidad": "U",
+          "atc": "J04AB02",
+          "descripcionatc": "RIFAMPICINA",
+          "viaadministracion": "ORAL",
+          "concentracion": "A",
+          "principioactivo": "RIFAMPICINA",
+          "unidadmedida": "mg",
+          "cantidad": "300",
+          "unidadreferencia": "CAPSULA",
+          "formafarmaceutica": "CAPSULA DURA",
+          "nombrerol": "PROCAPS S.A.",
+          "tiporol": "FABRICANTE",
+          "modalidad": "FABRICAR Y VENDER"
+        },
+        {
+          "expediente": "30168",
+          "producto": "RIFAMPICINA 300 MG",
+          "titular": "COLMED LTDA",
+          "registrosanitario": "INVIMA 2008 M-010529 R-1",
+          "fechaexpedicion": "01/01/1999",
+          "fechavencimiento": "01/01/3000",
+          "estadoregistro": "Vigente",
+          "expedientecum": "30168",
+          "consecutivocum": "4",
+          "cantidadcum": "200",
+          "descripcioncomercial": "CAJA POR 200 CAPSULAS DURAS EN EMPAQUE INDIVIDUAL TIPO BLISTER ALUMINIO /SIN DATOPVDC POR 10 CAPSULAS DURAS CADA UNO. (USO INSTITUCIONAL)",
+          "estadocum": "Activo",
+          "fechaactivo": "12/01/2014",
+          "muestramedica": "No",
+          "unidad": "U",
+          "atc": "J04AB02",
+          "descripcionatc": "RIFAMPICINA",
+          "viaadministracion": "ORAL",
+          "concentracion": "A",
+          "principioactivo": "RIFAMPICINA",
+          "unidadmedida": "mg",
+          "cantidad": "300",
+          "unidadreferencia": "CAPSULA",
+          "formafarmaceutica": "CAPSULA DURA",
+          "nombrerol": "PROCAPS S.A.",
+          "tiporol": "FABRICANTE",
+          "modalidad": "FABRICAR Y VENDER"
+        }
+      ],
+      "stock_confirmado": false,
+      "inserto_final_verificado": false
+    }
+  ],
+  "historicos": [
+    {
+      "expediente": "33939",
+      "producto": "RIFADIN cápsulas 300 mg",
+      "registro": "M-13337",
+      "vencimiento": "2009-07-21",
+      "pagina": 105,
+      "estado": "Vencido",
+      "cum_localizado": 0
+    },
+    {
+      "expediente": "33942",
+      "producto": "RIFADIN suspensión",
+      "registro": "M-013353",
+      "vencimiento": "2009-07-20",
+      "pagina": 106,
+      "estado": "Vencido",
+      "cum_localizado": 0
+    },
+    {
+      "expediente": "35609",
+      "producto": "Rifampicina jarabe",
+      "registro": "M-011193 R1",
+      "vencimiento": "2009-08-02",
+      "pagina": 115,
+      "estado": "Vencido",
+      "cum_localizado": 0
+    },
+    {
+      "expediente": "41035",
+      "producto": "RIMACTAN jarabe",
+      "registro": "2002 M-004472 R-2",
+      "vencimiento": "2012-11-08",
+      "pagina": 172,
+      "estado": "Vencido",
+      "cum_localizado": 0
+    },
+    {
+      "expediente": "44427",
+      "producto": "Rifampicina cápsulas 300 mg",
+      "registro": "M-007217",
+      "vencimiento": "2007-12-07",
+      "pagina": 235,
+      "estado": "Vencido",
+      "cum_localizado": 0
+    },
+    {
+      "expediente": "51492",
+      "producto": "RIMACTAN 150 mg cápsulas",
+      "registro": "M-001509",
+      "vencimiento": "2009-12-20",
+      "pagina": 355,
+      "estado": "Vencido",
+      "cum_localizado": 0
+    },
+    {
+      "expediente": "226307",
+      "producto": "Rifampicina 150 mg cápsulas",
+      "registro": "M-010935",
+      "vencimiento": "2008-06-14",
+      "pagina": 606,
+      "estado": "Vencido",
+      "cum_localizado": 0
+    }
+  ],
+  "otros": [
+    {
+      "expediente": "20210334",
+      "registro": "2024M-0021654",
+      "estado": "Temp. no comerc - Vigente",
+      "pagina": 73,
+      "cum": 0,
+      "via": "IV",
+      "rifampicina_mg": 600,
+      "sal_mg": 616.4,
+      "ascorbato_mg": 10,
+      "stock": false
+    },
+    {
+      "expediente": "20088216",
+      "registro": "2021M-0016447-R1",
+      "estado": "Temp. no comercializado - En Trámite Renov",
+      "pagina": 40,
+      "cum": 0,
+      "via": "tópica",
+      "stock": false
+    },
+    {
+      "expediente": "20050866",
+      "registro": "2018M-0014573-R1",
+      "estado": "Temp. no comerc - Vigente",
+      "pagina": 30,
+      "cum": 0,
+      "via": "combinación RH",
+      "stock": false
+    }
+  ],
+  "excluidos": [
+    {
+      "expediente": "20229963",
+      "producto": "RIMACTAN® TABLETAS",
+      "titular": "ANGLOPHARMA S.A.",
+      "registrosanitario": "INVIMA 2024M-0021426",
+      "fechaexpedicion": "04/01/2024",
+      "fechavencimiento": "01/01/3000",
+      "estadoregistro": "Vigente",
+      "expedientecum": "20229963",
+      "consecutivocum": "3",
+      "cantidadcum": "28",
+      "descripcioncomercial": "CAJA PORSIN DATOX 28 TABLETAS RECUBIERTAS EN 3 BLISTER ALUMINIO / PVC TRANSPARENTE.",
+      "estadocum": "Activo",
+      "fechaactivo": "02/23/2024",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "A07AA11",
+      "descripcionatc": "RIFAXIMINA",
+      "viaadministracion": "ORAL",
+      "concentracion": "A",
+      "principioactivo": "RIFAXIMINA",
+      "unidadmedida": "mg",
+      "cantidad": "550",
+      "unidadreferencia": "TABLETA RECUBIERTA",
+      "formafarmaceutica": "TABLETA RECUBIERTA",
+      "nombrerol": "SERVICIO TECNICO GONHER FARMACEUTICA LTDA",
+      "tiporol": "FABRICANTE",
+      "modalidad": "FABRICAR Y VENDER"
+    },
+    {
+      "expediente": "20229963",
+      "producto": "RIMACTAN® TABLETAS",
+      "titular": "ANGLOPHARMA S.A.",
+      "registrosanitario": "INVIMA 2024M-0021426",
+      "fechaexpedicion": "04/01/2024",
+      "fechavencimiento": "01/01/3000",
+      "estadoregistro": "Vigente",
+      "expedientecum": "20229963",
+      "consecutivocum": "1",
+      "cantidadcum": "7",
+      "descripcioncomercial": "CAJA PORSIN DATOX 7 TABLETAS RECUBIERTAS EN 1 BLISTER ALUMINIO / PVC TRANSPARENTE.",
+      "estadocum": "Activo",
+      "fechaactivo": "02/01/2023",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "A07AA11",
+      "descripcionatc": "RIFAXIMINA",
+      "viaadministracion": "ORAL",
+      "concentracion": "A",
+      "principioactivo": "RIFAXIMINA",
+      "unidadmedida": "mg",
+      "cantidad": "550",
+      "unidadreferencia": "TABLETA RECUBIERTA",
+      "formafarmaceutica": "TABLETA RECUBIERTA",
+      "nombrerol": "SERVICIO TECNICO GONHER FARMACEUTICA LTDA",
+      "tiporol": "FABRICANTE",
+      "modalidad": "FABRICAR Y VENDER"
+    },
+    {
+      "expediente": "20229963",
+      "producto": "RIMACTAN® TABLETAS",
+      "titular": "ANGLOPHARMA S.A.",
+      "registrosanitario": "INVIMA 2024M-0021426",
+      "fechaexpedicion": "04/01/2024",
+      "fechavencimiento": "01/01/3000",
+      "estadoregistro": "Vigente",
+      "expedientecum": "20229963",
+      "consecutivocum": "2",
+      "cantidadcum": "14",
+      "descripcioncomercial": "CAJA PORSIN DATOX 14 TABLETAS RECUBIERTAS EN 2 BLISTER ALUMINIO / PVC TRANSPARENTE",
+      "estadocum": "Activo",
+      "fechaactivo": "02/23/2024",
+      "muestramedica": "No",
+      "unidad": "U",
+      "atc": "A07AA11",
+      "descripcionatc": "RIFAXIMINA",
+      "viaadministracion": "ORAL",
+      "concentracion": "A",
+      "principioactivo": "RIFAXIMINA",
+      "unidadmedida": "mg",
+      "cantidad": "550",
+      "unidadreferencia": "TABLETA RECUBIERTA",
+      "formafarmaceutica": "TABLETA RECUBIERTA",
+      "nombrerol": "SERVICIO TECNICO GONHER FARMACEUTICA LTDA",
+      "tiporol": "FABRICANTE",
+      "modalidad": "FABRICAR Y VENDER"
+    }
+  ],
+  "consultas": {
+    "atc": 6,
+    "texto_activo": 6,
+    "directa": 6,
+    "nombre_ampliado": 9,
+    "excluidos_rifaximina": 3
+  },
+  "conteo": {
+    "nuevos_acumulado": [
+      2,
+      6,
+      6,
+      1
+    ],
+    "acumulado": [
+      847,
+      6259,
+      4530,
+      100
+    ]
+  },
+  "comparadores": {
+    "caps_mg": 300,
+    "edad_caps_min": 6,
+    "renal_ci_lt": 25,
+    "renal_programa_lt": 30,
+    "tb_adulto_mgkg": 10,
+    "tb_ped_mgkg": 15,
+    "tb_max": 600,
+    "co_dosis": [
+      56,
+      112
+    ],
+    "transitoria": 48,
+    "liquido_norma_mgml": 20,
+    "liquido_us_mgml": 10,
+    "iv_mg": 600,
+    "sal_mg": 616.4,
+    "estab_mg": 10,
+    "iv_agua_ml": 10,
+    "eremfat_bolsa_ml": 500,
+    "eremfat_h": [
+      1,
+      3
+    ],
+    "eremfat_estabilidad_h": 4,
+    "rifadin_mgml": 60,
+    "rifadin_bolsas_ml": [
+      500,
+      100
+    ],
+    "rifadin_tiempos_min": [
+      180,
+      30
+    ],
+    "rifadin_estabilidad_h": [
+      8,
+      6
+    ],
+    "hep_alt_sint": 3,
+    "hep_alt_asint": 5,
+    "dtg_mg": 50,
+    "dtg_h": 12,
+    "dtg_despues_d": 14,
+    "harvest_n": [
+      249,
+      250
+    ],
+    "harvest_mgkg": [
+      35,
+      10
+    ],
+    "harvest_mortalidad": [
+      44.6,
+      40.7
+    ],
+    "harvest_hepatotoxicidad": [
+      8,
+      4.4
+    ],
+    "harvest_hr": 1.17,
+    "harvest_ci": [
+      0.89,
+      1.54
+    ],
+    "men_co_bandas": [
+      25,
+      50
+    ],
+    "men_co_mg": [
+      300,
+      600
+    ],
+    "men_d": 2,
+    "hib_d": 4,
+    "lep_m": [
+      6,
+      12
+    ],
+    "activar_iv": false,
+    "activar_4R": false,
+    "activar_altas_dosis": false,
+    "intercambiar_liquidos": false,
+    "intercambiar_iv": false,
+    "ignorar_renal_ci": false,
+    "monoterapia_activa": false
+  },
+  "hallazgos": [
+    {
+      "id": "H01",
+      "tema": "Identidad y CUM",
+      "barrera": "Dos expedientes vigentes, seis CUM activos, todos cápsulas duras orales 300 mg, no muestras. Paquetes 10/20/200 no son dosis. No acreditan inventario de IPS ni inserto final.",
+      "fuentes": [
+        "CUM",
+        "VIG"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H02",
+      "tema": "Nombre engañoso",
+      "barrera": "RIMACTAN tabletas 20229963, 2024M-0021426, 3 CUM activos son rifaximina 550 mg, A07AA11. Excluir de rifampicina aunque nombre histórico coincide.",
+      "fuentes": [
+        "CUM",
+        "VIG",
+        "VENC"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H03",
+      "tema": "Formulaciones nacionales",
+      "barrera": "Norma farmacológica pp.40,49–50 admite 150/300 cápsula, 150/300/600 tableta/gragea, jarabe 2% y suspensión 100/5 =20 mg/mL. Solo cápsula 300 confirmada por CUM. Siete expedientes históricos vencidos.",
+      "fuentes": [
+        "NOR",
+        "VENC",
+        "CUM"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H04",
+      "tema": "Formulación intravenosa",
+      "barrera": "EREMFAT 20210334, 2024M-0021654, vigente temporalmente no comercializado, p.73. No CUM localizado. 616,4 mg sal sódica =600 mg rifampicina +10 mg ascorbato; 626,4 mg masa total. No es inexistencia de registro ni disponibilidad.",
+      "fuentes": [
+        "IVACT",
+        "TEMP",
+        "CUM",
+        "NOR"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H05",
+      "tema": "Exclusiones",
+      "barrera": "IRUDERM crema 20088216 en trámite renovación no comercializado y combinación RH 20050866 temporalmente no comercializada. No equiparar tópica a oral/IV ni incorporar combinación al conteo mono.",
+      "fuentes": [
+        "TEMP",
+        "CUM"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H06",
+      "tema": "Abastecimiento",
+      "barrera": "Listados noviembre de seguimiento y MVND consultados sin coincidencia textual rifampicina/Rifadin. Esto no acredita suministro ni cese de la Res. 2451.",
+      "fuentes": [
+        "MVND",
+        "ABAST",
+        "CO24"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H07",
+      "tema": "Edad y presentación",
+      "barrera": "Acta unificada cápsula dura 300 mg contraindicada <6 años; PNPCT usa R pediátrica desde pesos bajos y dosis fija dispersable. No abrir/dividir cápsulas para obtener dosis de lactantes; confirmar farmacia y forma.",
+      "fuentes": [
+        "ACT",
+        "CO",
+        "NOR"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H08",
+      "tema": "Pauta TB",
+      "barrera": "Adultos CO 10 (8–12) mg/kg/día max600; niños <25 kg 15 (10–20) max600. Acta ≥6 años 15 (10–20), adulto 8–12 con texto 600 mg. Ponderar bandas y peso, no asumir cápsula fraccionable ni añadir a combinación que ya contiene R.",
+      "fuentes": [
+        "ACT",
+        "CO"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H09",
+      "tema": "Esquema inicial",
+      "barrera": "Acta 2023 propone tres fármacos iniciales en sensible no complicada, E en riesgo; 227 base cuatro; 2451 omisión excepcional con H y R sensibles acreditadas. No programar omisión a partir del acta ni R sensible sola.",
+      "fuentes": [
+        "ACT",
+        "CO",
+        "CO24",
+        "OMS"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H10",
+      "tema": "Continuación e interrupciones",
+      "barrera": "Acta menciona administración intermitente en continuación pero advierte reacciones renales por interrupción, no recomendada. 227 56/112 dosis lunes-sábado, 2451 48 intensiva temporal. No duplicar tras omisión, no reiniciar sin evaluar hipersensibilidad/resistencia.",
+      "fuentes": [
+        "ACT",
+        "CO",
+        "CO24",
+        "IVACT"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H11",
+      "tema": "Función renal",
+      "barrera": "Acta 300 mg contraindica CrCl <25 mL/min, aunque sección posológica contempla espaciar <30 en infección grave y diálisis; 227 no ajuste R en TB, Z/E sí <30. No resolver discrepancia con ficha USA o extrapolar IV. Requiere plan experto.",
+      "fuentes": [
+        "ACT",
+        "CO",
+        "US",
+        "IVACT"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H12",
+      "tema": "Hepatopatía",
+      "barrera": "Acta antecedente hepatitis medicamentosa y hepática aguda contraindicados; ejemplo 5 mg/kg/día con techo 900 en hepatopatía vs TB max600. No inferir que 900 es techo TB estándar. Vigilar y ajustar con especialista.",
+      "fuentes": [
+        "ACT",
+        "CO",
+        "HEP"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H13",
+      "tema": "Gestación y lactancia",
+      "barrera": "Acta oral considera uso sin alternativa y posible suspensión lactancia; PNPCT incluye R en embarazo y CDC permite lactancia con primera línea. IV concepto embarazo contraindicado pero texto advierte precaución. Reconciliar con obstetricia/infectología, vitamina K si indicado, no retirar tratamiento automáticamente.",
+      "fuentes": [
+        "ACT",
+        "IVACT",
+        "CO",
+        "GEST"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H14",
+      "tema": "Administración oral",
+      "barrera": "Acta ≥30 minutos antes comida; US 1 h antes o 2 después, antiácidos ≥1h después. No extrapolar pauta alimentaria de rifapentina. Educación: orina/lágrimas naranja habitual, ictericia/coluria acompañada de síntomas no banalizar.",
+      "fuentes": [
+        "ACT",
+        "US"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H15",
+      "tema": "Suspensión magistral",
+      "barrera": "INS meningococo requiere preparación magistral para pediatría; norma 2% =20 mg/mL, Rifadin EEUU magistral 1%=10 mg/mL. No intercambiar volumen ni copiar fórmula de marca/excipiente extranjero al producto local. Farmacia debe certificar concentración, estabilidad y dosis.",
+      "fuentes": [
+        "MEN",
+        "NOR",
+        "US"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H16",
+      "tema": "Infusión EREMFAT",
+      "barrera": "Fabricante DE feb2026: 600 mg +10 mL agua, agregar a 500 mL NaCl0,9% o glucosa5% o fructosa5%, 1–3 h; soluciones preparadas 4 h ambiente, uso inmediato. No afirmar instrucciones locales finales; no usar bolo, IM, bicarbonato/lactato o Y con diltiazem.",
+      "fuentes": [
+        "DE",
+        "IVACT",
+        "TEMP"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H17",
+      "tema": "Infusión Rifadin no equivalente",
+      "barrera": "US Rifadin 600 +10 mL agua =60 mg/mL; 500 mL en 3h o 100 mL en 30 min; D5 8h, NaCl 6h. Estabilizador formaldehído sulfoxilato vs ascorbato. No transferir 100mL/30min ni tiempos de estabilidad a EREMFAT ni convertir masa sal a dosis activa.",
+      "fuentes": [
+        "US",
+        "DE",
+        "IVACT"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H18",
+      "tema": "Monitorización hepática",
+      "barrera": "Acta basal adultos ALT/AST, bilirrubina, creatinina, cuadro hemático y plaquetas; hepatopatía semanal primeras2, quincenal otras6, diaria si reintroducción; control clínico mensual. OMS ALT >3 LSN con síntomas o >5 sin síntomas requiere evaluación/suspensión hepatotóxicos.",
+      "fuentes": [
+        "ACT",
+        "CO",
+        "HEP"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H19",
+      "tema": "Interacciones críticas",
+      "barrera": "Inducción CYP, UGT, P-gp: inhibidores de proteasa, bictegravir/cabotegravir, praziquantel, azoles, anticoagulantes directos, anticonceptivos hormonales, metadona, inmunosupresores, otros. Revisar antes y después; CO/NIH dolutegravir adulto 50 mg cada12 h durante y 2 semanas después en contexto compatible, no aplicar a todo ART.",
+      "fuentes": [
+        "ACT",
+        "US",
+        "NIH",
+        "INSTI",
+        "CO"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H20",
+      "tema": "Coagulación y reacciones graves",
+      "barrera": "Acta señala coagulopatía con cefazolina u otras cefalosporinas N-metiltiotetrazol; evitar si posible y vigilar INR si combinación necesaria. Warfarina puede perder efecto por inducción, no confundir ambos riesgos. Trombocitopenia, hemólisis, anafilaxia/reacción cutánea grave, lesión renal por reinicio requieren evaluación urgente.",
+      "fuentes": [
+        "ACT",
+        "US",
+        "IVACT"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H21",
+      "tema": "Prevención TB",
+      "barrera": "Acta quimioprofilaxis 6–12 meses, OMS 2024 4R y 3HR en elegibles, 227 tabla34 6H/3HP. Excluir TB activa y resistencia índice, establecer adopción operativa; no confundir rifampicina/rifapentina/rifabutina.",
+      "fuentes": [
+        "ACT",
+        "CO",
+        "PREV",
+        "PREVD"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H22",
+      "tema": "Meningitis TB dosis altas",
+      "barrera": "HARVEST 499 adultos, 35 vs10 mg/kg por 8 sem, mortalidad 6m 44,6% vs40,7%, HR1,17 IC0,89–1,54, p0,25; lesión hepática 8,0 vs4,4%. Fase II previa IV pequeña no confirma beneficio definitivo; OMS 2026 aún recopila datos. No elevar dosis por gravedad ni extrapolar a niños.",
+      "fuentes": [
+        "HARV",
+        "PH2",
+        "CALL",
+        "OMS"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H23",
+      "tema": "Profilaxis meningocócica",
+      "barrera": "INS 2024 tabla6: <1mes 5mg/kg c12h, >1mes hasta25kg 10mg/kg c12h max600, 25–50kg cápsula300 y >50kg600 c12h por2 días. CDC ≥1mes 10mg/kg max600, no esas bandas; 25kg y edad exacta1mes ambiguos CO, deglución y magistral. Gestantes ceftriaxona según INS. No retrasar profilaxis estrechos 24–48h por falta jarabe; alternativas protocolo y resistencia.",
+      "fuentes": [
+        "MEN",
+        "CDC",
+        "ACT"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H24",
+      "tema": "H. influenzae b y lepra",
+      "barrera": "INS tabla7 Hib <1mes10 y ≥1mes20mg/kg diarios máx600 por4 días en contactos indicados, no esquema meningococo. Acta lepra MB ≥2 años y PB dos fármacos vs OMS actual triple 12/6 meses. Indicación acta leishmaniasis mucocutánea no equivale a recomendación de guía vigente; no activar.",
+      "fuentes": [
+        "MEN",
+        "LEP",
+        "ACT",
+        "R2"
+      ],
+      "estado": "pendiente de validación"
+    }
+  ],
+  "barreras": {
+    "H01": false,
+    "H02": false,
+    "H03": false,
+    "H04": false,
+    "H05": false,
+    "H06": false,
+    "H07": false,
+    "H08": false,
+    "H09": false,
+    "H10": false,
+    "H11": false,
+    "H12": false,
+    "H13": false,
+    "H14": false,
+    "H15": false,
+    "H16": false,
+    "H17": false,
+    "H18": false,
+    "H19": false,
+    "H20": false,
+    "H21": false,
+    "H22": false,
+    "H23": false,
+    "H24": false
+  },
+  "fuentes": {
+    "CUM": {
+      "titulo": "Datos Abiertos INVIMA, CUM consulta 02/01/2027, i7cb-raxc",
+      "url": "https://www.datos.gov.co/resource/i7cb-raxc.json"
+    },
+    "VIG": {
+      "titulo": "INVIMA registros vigentes noviembre 2026, pp.3 y 9, expedientes 20677/30168",
+      "url": "https://www.invima.gov.co/biblioteca/download/146422"
+    },
+    "TEMP": {
+      "titulo": "INVIMA temporalmente no comercializados noviembre 2026 pp.30,40,73",
+      "url": "https://www.invima.gov.co/biblioteca/download/146420"
+    },
+    "VENC": {
+      "titulo": "INVIMA vencidos noviembre 2026 pp.105,106,115,172,235,355,606",
+      "url": "https://www.invima.gov.co/biblioteca/download/146421"
+    },
+    "REN": {
+      "titulo": "INVIMA en renovación noviembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146417"
+    },
+    "NEG": {
+      "titulo": "INVIMA negados noviembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146418"
+    },
+    "CAN": {
+      "titulo": "INVIMA cancelados noviembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146416"
+    },
+    "SUSP": {
+      "titulo": "INVIMA suspendidos noviembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146419"
+    },
+    "MVND": {
+      "titulo": "INVIMA listado medicamentos vitales no disponibles fecha interna 12/11/2026, búsqueda textual",
+      "url": "https://www.invima.gov.co/biblioteca/download/146189"
+    },
+    "ABAST": {
+      "titulo": "INVIMA abastecimiento en seguimiento noviembre 2026, búsqueda textual",
+      "url": "https://www.invima.gov.co/biblioteca/download/146334"
+    },
+    "NOR": {
+      "titulo": "INVIMA normas diciembre 2026, fecha interna septiembre 2026, pp.23,40,49–51,250",
+      "url": "https://www.invima.gov.co/biblioteca/download/145976"
+    },
+    "ACT": {
+      "titulo": "INVIMA Acta 14/2023 SEM §3.1.13.5, expediente 30168, concepto unificado cápsula dura 300 mg, pp.171–180",
+      "url": "https://www.invima.gov.co/invima_website/static/attachments/medicamentos_sala_especializada_medicamentos_sintesis/ACTA_20No._2014_20DE_202023_20SEM_1.pdf#page=172"
+    },
+    "IVACT": {
+      "titulo": "INVIMA Acta 02/2022 SEM §3.1.5.1, EREMFAT 20210334, concepto y condiciones; pp.63 y ss.",
+      "url": "https://invima.gov.co/biblioteca/download/122795#page=63"
+    },
+    "CO": {
+      "titulo": "Res. 227/2020, tablas 16,26–30,34, capítulo 4",
+      "url": "https://normograma.supersalud.gov.co/compilacion/docs/resolucion_minsaludps_0227_2020.htm"
+    },
+    "CO24": {
+      "titulo": "Res.2451/2024 art.1, modificación transitoria",
+      "url": "https://normograma.supersalud.gov.co/compilacion/docs/resolucion_minsaludps_2451_2024.htm"
+    },
+    "OMS": {
+      "titulo": "OMS tratamiento TB segunda edición septiembre 2026",
+      "url": "https://www.who.int/publications/i/item/9789240125124"
+    },
+    "PREV": {
+      "titulo": "OMS prevención TB segunda edición 2024",
+      "url": "https://www.who.int/publications/i/item/9789240096196"
+    },
+    "PREVD": {
+      "titulo": "OMS manual prevención dosificación",
+      "url": "https://tbksp.who.int/en/node/2067"
+    },
+    "DE": {
+      "titulo": "Esteve, Fachinformation EREMFAT IV 300/600, febrero 2026, §4.2,6.2,6.4,6.6",
+      "url": "https://www.esteve.com/GetFichero.do?con=7944&fichero=Ar_8_1_7944_MPP_11.pdf&idi=8&zon=1"
+    },
+    "US": {
+      "titulo": "DailyMed Rifadin/Rifadin IV revisión diciembre 2025, preparación, interacciones y posología",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=036ab68e-5085-4edc-bd83-784b43d64eab"
+    },
+    "NIH": {
+      "titulo": "NIH guía TB en personas con VIH, interacciones antirretrovirales",
+      "url": "https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-opportunistic-infections/mycobacterium?view=full"
+    },
+    "INSTI": {
+      "titulo": "NIH guía interacciones inhibidores de integrasa",
+      "url": "https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-arv/drug-interactions-insti?view=full"
+    },
+    "GEST": {
+      "titulo": "CDC, TB y embarazo/lactancia",
+      "url": "https://www.cdc.gov/tb/hcp/clinical-care/pregnancy.html"
+    },
+    "HEP": {
+      "titulo": "OMS manual monitorización hepatotoxicidad",
+      "url": "https://tbksp.who.int/en/node/2178"
+    },
+    "HARV": {
+      "titulo": "HARVEST, NEJM 2025, PMID 41406445 DOI 10.1056/NEJMoa2502866",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41406445/"
+    },
+    "PH2": {
+      "titulo": "Ensayo fase II meningitis tuberculosa 2013 PMID 23103177",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23103177/"
+    },
+    "CALL": {
+      "titulo": "OMS convocatoria revisión meningitis tuberculosa 16/09/2026",
+      "url": "https://www.who.int/news-room/articles-detail/public-call-for-individual-participant-data-on-the-treatment-of-tuberculosis-meningitis"
+    },
+    "MEN": {
+      "titulo": "INS protocolo meningitis bacteriana/enfermedad meningocócica 2024, tablas 6 y 7",
+      "url": "https://www.ins.gov.co/buscador-eventos/Lineamientos/Pro_Meningitis%202024.pdf"
+    },
+    "CDC": {
+      "titulo": "CDC manual vigilancia enfermedad meningocócica, tabla 1",
+      "url": "https://www.cdc.gov/surv-manual/php/table-of-contents/chapter-8-meningococcal-disease.html"
+    },
+    "LEP": {
+      "titulo": "OMS tabla tratamiento lepra 3 fármacos, 6/12 meses",
+      "url": "https://cdn.who.int/media/docs/default-source/ntds/leprosy/recommended-treatment-regimens-for-leprosy.pdf"
+    }
+  },
+  "referencias": {
+    "R1": {
+      "archivo": "tuberculosis-candidato-matriz-v1.json",
+      "sha": "f3da6253003a0041efded79d6ea00cd75a12cb1a"
+    },
+    "R2": {
+      "archivo": "leishmaniasis-candidato-matriz-v1.json",
+      "sha": "a9c3ff0151caf66311f9f324067dd955d2ad2dc1"
+    }
+  }
+}
