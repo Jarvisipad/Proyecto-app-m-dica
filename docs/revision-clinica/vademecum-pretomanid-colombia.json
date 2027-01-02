@@ -1,0 +1,558 @@
+{
+  "version": 1,
+  "fecha": "2027-01-02",
+  "padre": "0212b8929c99426669a175447c32af8b78b60a39",
+  "solo_documental": true,
+  "aprobado": false,
+  "dosis_activadas": false,
+  "motor_modificado": false,
+  "rutas": [
+    [
+      "Consulta externa",
+      "Infecciones y exposiciones",
+      "Tuberculosis"
+    ],
+    [
+      "Salud territorial",
+      "Otros eventos de vigilancia",
+      "Tuberculosis"
+    ]
+  ],
+  "consultas": {
+    "atc": "J04AK08",
+    "principio": "PRETOMAN",
+    "nombre": "PRETOMAN/DOVPRELA",
+    "filas": [
+      0,
+      0,
+      0
+    ],
+    "unicos": 0,
+    "activos": 0,
+    "directa_expediente": null,
+    "listados_sin_coincidencia": 7,
+    "mvnd_coincidencia": false,
+    "norma_coincidencia": false,
+    "abast_coincidencia": false
+  },
+  "acceso_programa": {
+    "res": "2765/2025",
+    "anexo": 4,
+    "pagina": 150,
+    "numero": 26,
+    "antecedente": "Auto 1175/2025 tabla 2 informe 16/02/2024",
+    "actualizacion_2027_verificada": false,
+    "producto_colombiano_verificado": false,
+    "stock_confirmado": false
+  },
+  "conteo": {
+    "nuevos_acumulado": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "acumulado": [
+      853,
+      6333,
+      4592,
+      103
+    ]
+  },
+  "referencias": {
+    "tuberculosis-candidato-matriz-v1.json": "f3da6253003a0041efded79d6ea00cd75a12cb1a",
+    "vademecum-bedaquilina-colombia.json": "17cafb06ddf8827c21d03259e9a380e69a3da8fe",
+    "vademecum-rifapentina-colombia.json": "046c230754d904bf46e291cc1a01129f99e9d6a2"
+  },
+  "comparadores": {
+    "dosis_mg": 200,
+    "intervalo_h": 24,
+    "semanas": [
+      26,
+      39
+    ],
+    "dosis_totales": [
+      182,
+      273
+    ],
+    "edad_pq_min": 14,
+    "peso_pq_min": 30,
+    "edad_ema_min": 18,
+    "edad_oms_min": 14,
+    "linezolid_ema_sem": 4,
+    "linezolid_oms_sem": 9,
+    "linezolid_reduccion_mg": 300,
+    "ema_hepatico_periodos_d": [
+      7,
+      14,
+      30
+    ],
+    "pq_hepatico_sem2": 2,
+    "bilirrubina_mayor_lsn": 2,
+    "alt_mayor_lsn": 8,
+    "alt_persistente_mayor_lsn": 5,
+    "persistencia_mayor_sem": 2,
+    "qt_riesgo_mayor_ms": 450,
+    "qt_interrumpir_mayor_ms": 500,
+    "hb_gL_menor": 80,
+    "hb_caida_pct_mayor": 25,
+    "neutro_menor_10e9": 0.75,
+    "plaquetas_menor_10e9": 50,
+    "rifampicina_auc_reduccion_pct": 66,
+    "efavirenz_auc_reduccion_pct": 35,
+    "lopinavir_ritonavir_auc_reduccion_pct": 17,
+    "alimentos_auc_aumento_pct": 88,
+    "fda_remojo_min": [
+      4,
+      5
+    ],
+    "fda_agua_ml": 5,
+    "ema_lactosa_mg": 294,
+    "ema_sodio_mg": 5,
+    "fecha_limite_2451": "2024-12-31",
+    "activar_dosis": false,
+    "activar_BPaLC_por_ema": false,
+    "monoterapia": false,
+    "sustituir_delamanid": false,
+    "doble_dosis": false,
+    "recuperar_linezolid_por_toxicidad": false,
+    "activar_pediatria": false,
+    "reiniciar_automatico": false,
+    "activar_renal": false,
+    "activar_gestacion": false,
+    "prorroga_2451_verificada": false,
+    "aplicar_2451_2027": false,
+    "confirmar_stock": false
+  },
+  "hallazgos": [
+    {
+      "id": "PRE01",
+      "tema": "Identificación nacional",
+      "barrera": "ATC OMS J04AK08; consulta exacta por ATC, principio PRETOMAN y nombre PRETOMAN/DOVPRELA devuelve 0 filas CUM cada una. Siete listados regulatorios noviembre sin coincidencias textuales. No expediente individual localizado para consulta directa, no asignar datos ficticios.",
+      "fuentes": [
+        "ATC",
+        "CUM",
+        "VIG",
+        "TEMP",
+        "REN",
+        "DEN",
+        "VEN",
+        "CAN",
+        "SUS"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "PRE02",
+      "tema": "Acceso por programa, no farmacia",
+      "barrera": "Resolución 2765/2025 anexo 4 p.150 n.26 incluye pretomanid para programas especiales según formas y concentraciones que determine el Ministerio. No equivale a registro comercial o stock. Auto Corte Constitucional 1175/2025 tabla 2 recoge informe MSPS de febrero 2024 sobre incorporación de pretomanid en suministro 2023; es antecedente, no inventario 2027. No se localizó actualización 2027 específica. Coordinar programa territorial.",
+      "fuentes": [
+        "CO26",
+        "CORTE",
+        "PN"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "PRE03",
+      "tema": "Presentación y registro",
+      "barrera": "Sin coincidencias en normas antiinfecciosos septiembre 2026, MVND noviembre ni seguimiento diciembre; no afirmar no disponibilidad nacional. Dovprela y precalificados TB386, TB397 Macleods, TB403 Lupin son tabletas orales 200 mg internacionales; no consta producto, lote, importación, registro/inserto colombiano o existencia en IPS.",
+      "fuentes": [
+        "NOR",
+        "MVND",
+        "ABA",
+        "EMA",
+        "PQ386",
+        "PQ397",
+        "PQ403"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "PRE04",
+      "tema": "Pauta local histórica",
+      "barrera": "2451/2024 art.6 límite 31/12/2024, advertencia BDQ01. Anexo de esquemas cortos es antecedente de uso, no norma vigente por sí sola. No copiar automáticamente sus dosis o criterios ni suspender terapias iniciadas. Verificar norma y comité territorial actuales.",
+      "fuentes": [
+        "CO24",
+        "PN"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "PRE05",
+      "tema": "Indicaciones divergentes",
+      "barrera": "EMA: adulto TB pulmonar resistente a rifampicina con o sin isoniazida BPaLM; si también resistente a quinolona BPaL. FDA 2024 indicación más restringida a BPaL adulto con TB extensamente resistente según definición histórica o MDR no tolerante/no respondedor; no extrapolar su definición a clasificación OMS 2026. OMS ≥14 años y perfiles MDR/RR, pre-XDR, gravedad.",
+      "fuentes": [
+        "EMA",
+        "FDA",
+        "OMS",
+        "FAQ"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "PRE06",
+      "tema": "Elección OMS 2026",
+      "barrera": "BPaLM (bedaquilina, pretomanid, linezolid, moxifloxacino) preferido en elegibles ≥14 años. Con resistencia a quinolona pulmonar no grave BPaL; grave BPaLC añade clofazimina, no moxifloxacino resistente. Si perfil de sensibilidad desconocido, BPaLM mientras se estudia en programa. Ficha EMA/PQ citada no incluye BPaLC: diferencia documental explícita, no autorizar por analogía.",
+      "fuentes": [
+        "OMS",
+        "OMS26",
+        "FAQ",
+        "EMA",
+        "PQ403",
+        "DST"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "PRE07",
+      "tema": "Resistencia cruzada",
+      "barrera": "Pretomanid y delamanid comparten mecanismos de activación; resistencia cruzada in vitro documentada, no asumir que delamanid es activo después de fracaso con pretomanid ni que todas las mutaciones son equivalentes. Revisar exposición previa ≥1 mes y sensibilidad específica; si sospecha resistencia, régimen individualizado experto. Nunca monoterapia ni añadir un solo fármaco al régimen fallido.",
+      "fuentes": [
+        "PQ403",
+        "PQ397",
+        "OMS",
+        "DST"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "PRE08",
+      "tema": "Dosis y vía",
+      "barrera": "200 mg (una tableta) oral cada 24 h con alimentos en combinaciones de referencia por 26 semanas (182 dosis; 36.400 mg). Prolongación BPaL a 39 semanas (273 dosis; 54.600 mg) bajo criterio especialista según persistencia cultivos meses 4–6 o falta de respuesta, no extensión automática a todas las pautas. No vía IV ni dilución parenteral.",
+      "fuentes": [
+        "EMA",
+        "PQ403",
+        "MAN"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "PRE09",
+      "tema": "Edad y peso",
+      "barrera": "EMA adultos, sin datos establecidos pediátricos; WHO-PQ TB403 ≥14 años y ≥30 kg, no recomendado <14 o <30 kg. OMS 2026 ≥14 no autoriza por sí sola presentación para peso inferior a 30 kg. No extrapolar pauta fija en niño ni fraccionar comprimido para pauta pediátrica. En menores valorar BDLLfx/C u otra opción con programa.",
+      "fuentes": [
+        "EMA",
+        "PQ403",
+        "OMS",
+        "FAQ"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "PRE10",
+      "tema": "Administración y excipientes",
+      "barrera": "EMA Dovprela permite triturar y mezclar con agua, consumo inmediato; FDA S-008 especifica remojo 4–5 min en aproximadamente 5 mL, triturar resto y administrar según ficha propia. TB403 recomienda tableta entera con agua. No equiparar dispersión, trituración o administración por sonda para todos los productos. Dovprela lactosa 294 mg, sodio 5 mg; forma y excipientes dependen de fabricante. Alimentos incrementan exposición AUC 88% en estudio EMA.",
+      "fuentes": [
+        "EMA",
+        "FDA",
+        "FDAAPP",
+        "PQ403"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "PRE11",
+      "tema": "Omisión e interrupción",
+      "barrera": "EMA las dosis perdidas de pretomanid/bedaquilina/moxifloxacino se recuperan al final; no duplicar, ni compensar linezolid omitido por toxicidad. TB403 prolonga por interrupción de 1–2 semanas consecutivas o hasta 4 no consecutivas; si mayor, reevaluación. OMS manual 2025 >7 días y <1 mes durante esquema: compensar con extensión, no por doble dosis. No aplicar a todos los regímenes sin verificar.",
+      "fuentes": [
+        "EMA",
+        "PQ403",
+        "MAN"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "PRE12",
+      "tema": "Interrupción de componentes",
+      "barrera": "EMA si se interrumpe pretomanid o bedaquilina, interrumpir combinación; si retirada permanente de linezolid durante primeras 4 semanas consecutivas, interrumpir todo; después puede continuar otros componentes según ficha. OMS manual 2025 fija ventana inicial 9 semanas para suspensión permanente linezolid y reevaluación del régimen, no intercambiar 4 y 9. No retirar/continuar automáticamente fármaco aislado; revisar toxicidad/alternativas con especialista.",
+      "fuentes": [
+        "EMA",
+        "MAN",
+        "ZEN"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "PRE13",
+      "tema": "Hígado, calendario y umbrales",
+      "barrera": "EMA ALT/AST/fosfatasa alcalina/bilirrubina al inicio, al menos semanal primer mes, cada 2 semanas segundo mes, mensual luego. Interrumpir régimen completo por elevación aminotransferasas con bilirrubina >2 LSN, o aminotransferasas >8 LSN, o >5 LSN persistente >2 semanas; síntomas/alteración aguda ameritan evaluación antes. TB403 basal, 2 semanas, mensual según necesidad; no adoptar pauta menos intensa sin validación. Evaluar hepatitis viral, alcohol, hepatotóxicos. Reinicio especialista una vez normalizados clínica/enzimas.",
+      "fuentes": [
+        "EMA",
+        "PQ403",
+        "MAN93"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "PRE14",
+      "tema": "QT y seguridad cardiaca",
+      "barrera": "Bedaquilina y moxifloxacino contribuyen; EMA ECG basal y al menos mensual, K/Ca/Mg basal y corregir. QTcF >450 ms repetido factor riesgo; >500 ms confirmado o arritmia ventricular relevante: ficha pretomanid indica interrupción completa, no sólo bedaquilina. Si síncope, arritmia o inestabilidad, evaluación inmediata, ECG y remisión según gravedad, sin esperar confirmación si inestable.",
+      "fuentes": [
+        "EMA",
+        "PQ403",
+        "MAN93"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "PRE15",
+      "tema": "Toxicidad por linezolid",
+      "barrera": "EMA hemograma basal, 2 semanas y mensual; Hb <80 g/L (8 g/dL) o caída >25%, neutrófilos <0,75×10^9/L, plaquetas <50×10^9/L (confirmar resultados según contexto), valorar reducir a 300 mg o interrumpir linezolid; no atribuir todo a pretomanid. Visual: interrumpir linezolid y examen oftalmológico inmediato; neuropatía periférica requiere reevaluación. Integrar reglas de ventana BDQ y PRE12, no activar reducción autónoma.",
+      "fuentes": [
+        "EMA",
+        "ZEN",
+        "MAN"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "PRE16",
+      "tema": "Renal y hepática especial",
+      "barrera": "EMA no recomienda pretomanid en insuficiencia renal, sin datos establecidos; TB403 seguridad/eficacia no establecidas en insuficiencia renal/hepática. No extrapolar ajuste de bedaquilina ni inferir umbral de depuración inexistente. Mayores ≥65 datos limitados. En disfunción renal/hepática, seleccionar régimen con experto.",
+      "fuentes": [
+        "EMA",
+        "PQ403"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "PRE17",
+      "tema": "Interacciones metabólicas",
+      "barrera": "Rifampicina y efavirenz reducen exposición pretomanid 66% y 35%, respectivamente; lopinavir/ritonavir reduce 17% según EMA, distinto de bedaquilina. Evitar inductores moderados/potentes (rifamicinas, carbamazepina, fenitoína, hipérico, efavirenz/etravirina; TB403 agrega nevirapina). No duplicar pretomanid para compensar ni cambiar antirretroviral sin equipo VIH/TB.",
+      "fuentes": [
+        "EMA",
+        "PQ403"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "PRE18",
+      "tema": "Transportadores y anticoagulantes",
+      "barrera": "Posible reducción eficacia warfarina por inducción CYP2C8/2C9/2C19 con evidencia in vitro/inconclusa, vigilar INR; inhibición OAT3 (metotrexato, ciprofloxacino, indometacina) y posible aumento exposición de digoxina, dabigatrán, rosuvastatina, valsartán/glibenclamida por transportadores; evaluar toxicidad/interacciones. No presentar como magnitud clínica demostrada ni ajustar dosis automáticamente.",
+      "fuentes": [
+        "EMA",
+        "PQ403",
+        "PQ397"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "PRE19",
+      "tema": "Gestación, lactancia y fertilidad",
+      "barrera": "EMA sólo si beneficio supera riesgo en gestación, lactancia valorar interrupción del fármaco o lactancia; TB403 no recomienda uso en gestantes o lactantes. OMS alternativas con delamanid según población y sensibilidad. Datos de fertilidad masculina adversa en ratas, sin resultados humanos concluyentes. No equiparar riesgos humanos a hallazgos animales ni interrumpir tratamiento/lactancia sin plan especializado.",
+      "fuentes": [
+        "EMA",
+        "PQ403",
+        "OMS",
+        "FAQ",
+        "BEAT"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "PRE20",
+      "tema": "Evidencia y seguimiento",
+      "barrera": "Nix-TB estudio de un grupo, cerca de 90% favorables (no ensayo comparativo). ZeNix evaluó dosis y duración linezolid y toxicidad con bedaquilina/pretomanid; TB-PRACTECAL compara combinación completa. OMS septiembre 2026 nueva selección grave/no grave; no inferir beneficio aislado de pretomanid. En baja complejidad coordinar confirmación rápida resistencia, aislamiento respiratorio, programa, ECG, hemograma/electrolitos/hepático, cultivo y vigilancia de respuesta/toxicidad, remisión/entrega y continuidad; no iniciar pauta sin capacidad de seguimiento.",
+      "fuentes": [
+        "NIX",
+        "ZEN",
+        "PRA",
+        "OMS26",
+        "DST",
+        "FAR",
+        "PN"
+      ],
+      "estado": "pendiente de validación"
+    }
+  ],
+  "barreras": {
+    "PRE01": false,
+    "PRE02": false,
+    "PRE03": false,
+    "PRE04": false,
+    "PRE05": false,
+    "PRE06": false,
+    "PRE07": false,
+    "PRE08": false,
+    "PRE09": false,
+    "PRE10": false,
+    "PRE11": false,
+    "PRE12": false,
+    "PRE13": false,
+    "PRE14": false,
+    "PRE15": false,
+    "PRE16": false,
+    "PRE17": false,
+    "PRE18": false,
+    "PRE19": false,
+    "PRE20": false
+  },
+  "fuentes": {
+    "CUM": {
+      "titulo": "INVIMA, CUM consultas por ATC, principio activo, nombres",
+      "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+      "consulta": "2027-01-02"
+    },
+    "ATC": {
+      "titulo": "Centro colaborador OMS, J04AK08",
+      "url": "https://atcddd.fhi.no/atc_ddd_index/?code=J04AK08",
+      "consulta": "2027-01-02"
+    },
+    "VIG": {
+      "titulo": "INVIMA noviembre 2026 vigentes",
+      "url": "https://www.invima.gov.co/biblioteca/download/146422",
+      "consulta": "2027-01-02"
+    },
+    "TEMP": {
+      "titulo": "INVIMA noviembre no comercializados temporalmente",
+      "url": "https://www.invima.gov.co/biblioteca/download/146420",
+      "consulta": "2027-01-02"
+    },
+    "REN": {
+      "titulo": "INVIMA noviembre renovación",
+      "url": "https://www.invima.gov.co/biblioteca/download/146417",
+      "consulta": "2027-01-02"
+    },
+    "DEN": {
+      "titulo": "INVIMA noviembre negados",
+      "url": "https://www.invima.gov.co/biblioteca/download/146418",
+      "consulta": "2027-01-02"
+    },
+    "VEN": {
+      "titulo": "INVIMA noviembre vencidos",
+      "url": "https://www.invima.gov.co/biblioteca/download/146421",
+      "consulta": "2027-01-02"
+    },
+    "CAN": {
+      "titulo": "INVIMA noviembre cancelados",
+      "url": "https://www.invima.gov.co/biblioteca/download/146416",
+      "consulta": "2027-01-02"
+    },
+    "SUS": {
+      "titulo": "INVIMA noviembre suspendidos",
+      "url": "https://www.invima.gov.co/biblioteca/download/146419",
+      "consulta": "2027-01-02"
+    },
+    "MVND": {
+      "titulo": "INVIMA vitales no disponibles 12/11/2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146189",
+      "consulta": "2027-01-02"
+    },
+    "NOR": {
+      "titulo": "INVIMA normas antiinfecciosos septiembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/145976",
+      "consulta": "2027-01-02"
+    },
+    "ABA": {
+      "titulo": "INVIMA abastecimiento diciembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146502",
+      "consulta": "2027-01-02"
+    },
+    "CO26": {
+      "titulo": "MinSalud Resolución 2765/2025 anexo 4 p.150 n.26",
+      "url": "https://www.minsalud.gov.co/Normatividad_Nuevo/Resoluci%C3%B3n%20No%202765%20de%202025.pdf#page=150",
+      "consulta": "2027-01-02"
+    },
+    "CO24": {
+      "titulo": "MinSalud Resolución 2451/2024, art.6 vigencia máxima 31/12/2024",
+      "url": "https://www.minsalud.gov.co/Normatividad_Nuevo/Resoluci%C3%B3n%20No%202451%20de%202024.pdf#page=8",
+      "consulta": "2027-01-02"
+    },
+    "CORTE": {
+      "titulo": "Corte Constitucional Auto 1175/2025, tabla 2 reporte MSPS 16/02/2024",
+      "url": "https://www.corteconstitucional.gov.co/relatoria/autos/2025/a1175-25.htm",
+      "consulta": "2027-01-02"
+    },
+    "PN": {
+      "titulo": "MinSalud Programa Nacional de Prevención y Control de TB y compra centralizada",
+      "url": "https://minsalud.gov.co/salud/publica/PET/Paginas/Tuberculosis.aspx",
+      "consulta": "2027-01-02"
+    },
+    "EMA": {
+      "titulo": "EMA Dovprela 200 mg ficha española §§2,4.1–4.6,5.1–5.2",
+      "url": "https://www.ema.europa.eu/es/documents/product-information/dovprela-epar-product-information_es.pdf",
+      "consulta": "2027-01-02"
+    },
+    "FDA": {
+      "titulo": "FDA Pretomanid NDA212862/S-008 revisión noviembre 2024 §§1,2,5",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/212862s008lbl.pdf",
+      "consulta": "2027-01-02"
+    },
+    "FDAAPP": {
+      "titulo": "FDA aprobación suplemento S-008 cambios linezolid, bedaquilina y triturado",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2024/212862Orig1s008ltr.pdf",
+      "consulta": "2027-01-02"
+    },
+    "PQ403": {
+      "titulo": "OMS precalificación Lupin TB403 parte 4 marzo 2026 §§4.1–4.6,5.1",
+      "url": "https://extranet.who.int/prequal/sites/default/files/whopar_files/TB403Part4v2.pdf",
+      "consulta": "2027-01-02"
+    },
+    "PQ397": {
+      "titulo": "OMS precalificación Macleods TB397 parte 4, sección 6 actualizada diciembre 2025",
+      "url": "https://extranet.who.int/prequal/sites/default/files/whopar_files/TB397part4v1_0.pdf",
+      "consulta": "2027-01-02"
+    },
+    "PQ386": {
+      "titulo": "OMS precalificación TB386 parte 1 actualizada 2026",
+      "url": "https://extranet.who.int/prequal/sites/default/files/whopar_files/TB386%20part1v4.pdf",
+      "consulta": "2027-01-02"
+    },
+    "OMS": {
+      "titulo": "OMS módulo 4 2ª edición 25/09/2026 ISBN9789240125124",
+      "url": "https://www.who.int/publications/i/item/9789240125124",
+      "consulta": "2027-01-02"
+    },
+    "OMS26": {
+      "titulo": "OMS actualización 30/09/2026 estratificación pre-XDR",
+      "url": "https://www.who.int/news/item/30-09-2026-who-updates-guidelines-on-drug-resistant-tuberculosis-and-palliative-care",
+      "consulta": "2027-01-02"
+    },
+    "FAQ": {
+      "titulo": "OMS preguntas frecuentes diciembre 2026 regímenes MDR/RR",
+      "url": "https://www.who.int/news-room/questions-and-answers/item/tuberculosis-multidrug-resistant-tuberculosis-%28MDR-TB%29",
+      "consulta": "2027-01-02"
+    },
+    "MAN": {
+      "titulo": "OMS manual operativo 2025 p.99, interrupción BPaL/M",
+      "url": "https://tbksp.who.int/sites/default/files/2025-06/3332%20HANDBOOK%20Module%204%20210525%20ACCESSIBLE%20ELECTRONIC.pdf#page=99",
+      "consulta": "2027-01-02"
+    },
+    "MAN93": {
+      "titulo": "OMS manual operativo 2025 p.93, criterios clínicos y exclusiones",
+      "url": "https://tbksp.who.int/sites/default/files/2025-06/3332%20HANDBOOK%20Module%204%20210525%20ACCESSIBLE%20ELECTRONIC.pdf#page=93",
+      "consulta": "2027-01-02"
+    },
+    "NIX": {
+      "titulo": "Nix-TB NEJM 2020 DOI10.1056/NEJMoa1901814",
+      "url": "https://doi.org/10.1056/NEJMoa1901814",
+      "consulta": "2027-01-02"
+    },
+    "ZEN": {
+      "titulo": "ZeNix NEJM 2022 DOI10.1056/NEJMoa2119430",
+      "url": "https://doi.org/10.1056/NEJMoa2119430",
+      "consulta": "2027-01-02"
+    },
+    "PRA": {
+      "titulo": "TB-PRACTECAL NEJM 2022 DOI10.1056/NEJMoa2117166",
+      "url": "https://doi.org/10.1056/NEJMoa2117166",
+      "consulta": "2027-01-02"
+    },
+    "BEAT": {
+      "titulo": "BEAT-TB NEJM DOI10.1056/NEJMoa2503687",
+      "url": "https://doi.org/10.1056/NEJMoa2503687",
+      "consulta": "2027-01-02"
+    },
+    "DST": {
+      "titulo": "OMS diagnóstico sensibilidad segunda línea algoritmo 2",
+      "url": "https://tbksp.who.int/en/node/3148",
+      "consulta": "2027-01-02"
+    },
+    "FAR": {
+      "titulo": "OMS farmacovigilancia activa en TB resistente",
+      "url": "https://tbksp.who.int/en/node/3052",
+      "consulta": "2027-01-02"
+    }
+  }
+}
