@@ -1,0 +1,551 @@
+{
+  "version": 1,
+  "fecha": "2027-01-02",
+  "padre": "cb3d998fbc7287a128dfb15f47d59eca2ff5653f",
+  "solo_documental": true,
+  "aprobado": false,
+  "dosis_activadas": false,
+  "motor_modificado": false,
+  "rutas": [
+    [
+      "Consulta externa",
+      "Infecciones y exposiciones",
+      "Tuberculosis"
+    ],
+    [
+      "Salud territorial",
+      "Otros eventos de vigilancia",
+      "Tuberculosis"
+    ]
+  ],
+  "consultas": {
+    "atc": "J04BA01",
+    "filas_atc_principio_marca_directa_combo": [
+      8,
+      8,
+      8,
+      8,
+      0
+    ],
+    "excluidas_clofarabina": 2,
+    "expediente": 20274960,
+    "registro": "2025M-0021821",
+    "cum": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "cantidad_caja": [
+      10,
+      30,
+      50,
+      100
+    ],
+    "mg": 100,
+    "activos": 4,
+    "muestras": 0,
+    "historicos": [
+      41866,
+      42664
+    ],
+    "mvnd_capsula_mg": 100,
+    "inserto_final": false,
+    "stock": false,
+    "registro_50mg": false,
+    "combinacion_registrada": false
+  },
+  "conteo": {
+    "nuevos_acumulado": [
+      1,
+      4,
+      4,
+      1
+    ],
+    "acumulado": [
+      854,
+      6337,
+      4596,
+      104
+    ]
+  },
+  "referencias": {
+    "tuberculosis-candidato-matriz-v1.json": "f3da6253003a0041efded79d6ea00cd75a12cb1a",
+    "vademecum-bedaquilina-colombia.json": "17cafb06ddf8827c21d03259e9a380e69a3da8fe",
+    "vademecum-delamanid-colombia.json": "404515ecac4d88a6da8572486998370b139582f5"
+  },
+  "comparadores": {
+    "adulto_mg": 100,
+    "semanas": [
+      24,
+      36
+    ],
+    "pq_bandas": [
+      3,
+      5,
+      10,
+      24,
+      46
+    ],
+    "pq_mg_sem": [
+      100,
+      150,
+      350,
+      700,
+      700
+    ],
+    "pq_alternativa_5_10_mg_sem": 200,
+    "dispersion_mg_ml": [
+      [
+        50,
+        5
+      ],
+      [
+        100,
+        10
+      ]
+    ],
+    "qt_riesgo_mayor": 450,
+    "qt_suspender_mayor_igual": 500,
+    "lepra_meses": [
+      6,
+      12
+    ],
+    "lepra_mensual": [
+      300,
+      150,
+      100
+    ],
+    "lepra_dosis_mantenimiento": [
+      50,
+      50,
+      50
+    ],
+    "reaccion_max_mg": 200,
+    "reaccion_max_meses": 3,
+    "acta_advertencia_general_meses": 12,
+    "anticoncepcion_meses": 4,
+    "fecha_limite_2451": "2024-12-31",
+    "activar_dosis": false,
+    "asumir_stock": false,
+    "activar_BDLC_grave": false,
+    "monoterapia": false,
+    "activar_ped": false,
+    "dispersion_generica": false,
+    "activar_lepra": false,
+    "doble_dosis": false,
+    "sustituir_fq": false,
+    "activar_gestacion": false,
+    "reiniciar_automatico": false,
+    "aplicar_2451_2027": false
+  },
+  "hallazgos": [
+    {
+      "id": "CFZ01",
+      "tema": "Registro y CUM",
+      "barrera": "J04BA01, principio CLOFAZ y marca CLOFZIM: 8 filas cada consulta, cuatro CUM únicos 20274960-1/2/3/4, todos activos nominales y no muestras, 10/30/50/100 tabletas por caja. CLOFZIMIN 100 mg oral recubierta INVIMA 2025M-0021821, VESALIUS, fabricante OXALIS LABS. Lista vigente noviembre p441 n9251; fecha CUM vencimiento 09/04/2030. No confundir cantidad de unidades con concentración.",
+      "fuentes": [
+        "CUM",
+        "VIG",
+        "ACT"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "CFZ02",
+      "tema": "Exclusiones",
+      "barrera": "Búsqueda nombre CLOFAZ/LAMPREN devuelve dos filas CLOFAZIC clofarabina 20094735, excluidas. Consulta combinaciones CLOFAZ con rifampicina/dapsona 0; consulta directa 20274960,42664,41866 ocho filas sólo vigente. Vencidos p187 n3729 LAMPREN 41866 M-004724-R1 09/05/2005, p197 n3920 LAMPREN 50mg 42664 M-013756 05/02/2003. Sin otros registros en cinco listas no vigentes restantes. Monocomponente vigente no acredita combinaciones de lepra.",
+      "fuentes": [
+        "CUM",
+        "VEN",
+        "TEMP",
+        "REN",
+        "DEN",
+        "CAN",
+        "SUS"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "CFZ03",
+      "tema": "Presentaciones y abastecimiento",
+      "barrera": "Norma antiinfecciosos p49 contempla cápsula blanda 100 mg y tableta recubierta 100 mg; MVND p5 n74 cápsula 100 mg/1U IUM1C100287 Acta07/2017. No equivale a tableta registrada ni stock. Seguimiento diciembre sin clofazimina. OMS TB361 50mg y TB362 100mg tableta, FDA Lamprene 50mg cápsula; no CUM nacional 50mg localizado. No se verificó inserto final colombiano ni autorización de fraccionamiento.",
+      "fuentes": [
+        "NOR",
+        "MVND",
+        "ABA",
+        "PQ",
+        "PQ50",
+        "FDA",
+        "ACT"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "CFZ04",
+      "tema": "Programa y vigencia",
+      "barrera": "Res2718/2024 anexo4 antecedente; Res2765/2025 anexo4 n6 clofazimina referenciada, página oficial no recuperable en esta consulta. Confirmar actualización 2027 y suministro territorial antes de activar ruta; no inferir stock ni financiación individual. Res2451/2024 art6 terminó 31/12/2024; históricas pautas no constituyen autorización actual.",
+      "fuentes": [
+        "CO23",
+        "CO25",
+        "CO24",
+        "PN"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "CFZ05",
+      "tema": "Indicación colombiana",
+      "barrera": "Acta10/2024 concepto favorable lepra multibacilar y eritema nudoso leproso, TB farmacorresistente difícil y esquema acortado MDR en combinación. La indicación propuesta para trastornos inflamatorios cutáneos no aparece en recomendación final; no habilitar uso general. Registro encontrado, inserto exacto pendiente. No monoterapia TB sensible ni resistente.",
+      "fuentes": [
+        "ACT",
+        "VIG"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "CFZ06",
+      "tema": "Selección TB 2026",
+      "barrera": "OMS estratifica pre-XDR pulmonar por gravedad: BPaL en no grave, BPaLC en grave si elegible ≥14; BDLLfx/C alternativa cuando BPaLM no elegible. Sensibilidad FQ desconocida cinco agentes; sensible BDLLfx; no grave resistente BDLC, contra BDLC grave por riesgo de amplificar resistencia. No sumar clofazimina a régimen fallido ni reemplazar quinolona sin evaluación. Esquema largo individualizado si no elegible.",
+      "fuentes": [
+        "OMS",
+        "OMS26",
+        "FAQ",
+        "DST",
+        "LONG"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "CFZ07",
+      "tema": "TB dosis y duración de referencia",
+      "barrera": "TB362 100 mg oral diario adultos/adolescentes ≥46kg con alimento. 24 semanas 168 dosis de 100mg; 36 semanas 252 dosis si extensión de régimen BDLLfx/C indicada por programa; no convertir 24 semanas a 26/39 de otros ensayos. No dosis de carga automática. No activación de esquema ni ajuste sin producto y equipo.",
+      "fuentes": [
+        "PQ",
+        "MAN",
+        "INT",
+        "OMS"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "CFZ08",
+      "tema": "Pediatría TB",
+      "barrera": "Acta menor15 años 2–5mg/kg/día máximo100 y precaución <12. TB362 3–<5kg 50mg dos días/sem; 5–<10kg 50mg tres días/sem o100mg dos días/sem (150 vs200mg/sem, no equivalencia aritmética); 10–<24kg 50mg/d; ≥24kg 100mg/d. <10kg consultar experto pediátrico; <3kg sin banda. Tabla distinta de fórmula 2–5mg/kg/d y de lepra. FDA pediatría no establecida. No usar cápsula 100 para preparar 50.",
+      "fuentes": [
+        "ACT",
+        "PQ",
+        "FDA"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "CFZ09",
+      "tema": "Administración específica",
+      "barrera": "TB362 ranura de división en iguales dosis: media tableta en5mL agua, entera en10mL, dispersar unos5min, agitar, ingerir toda mezcla y enjuagar recipiente. No es solución homogénea para medir alícuotas parciales; no trasladar a CLOFZIMIN por fabricante compartido ni abrir cápsula blanda. Oral con comida; acta acepta leche. Sin vía IV.",
+      "fuentes": [
+        "PQ",
+        "ACT",
+        "FDA"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "CFZ10",
+      "tema": "Vómito e interrupciones",
+      "barrera": "TB362 indica dosis adicional si vómito dentro de1h, después no. Este dato de producto no se generaliza a todo régimen ni episodios persistentes; valorar tolerancia/obstrucción. Si interrupción por RAM >7 consecutivos o acumuladas hasta4 semanas, prolongar para recuperar dosis según esquema; intervalos mayores reevaluar. No duplicación rutinaria ni reinicio automático.",
+      "fuentes": [
+        "PQ",
+        "INT"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "CFZ11",
+      "tema": "Lepra, diferencia de esquema",
+      "barrera": "OMS 2018 triple terapia rifampicina/dapsona/clofazimina durante6 meses paucibacilar y12 multibacilar. Adulto clofazimina 300mg mensual y50mg/día; 10–14 años 150mg mensual y50mg alternos; <10 años o <40kg 100mg mensual y50mg dos veces/semana. Confirmar banda y blíster con programa; no sumar dosis diaria a la supervisada sin verificar calendario. Guía colombiana histórica contempla variantes PB/MB; no asumir vigente. En inventario 94 no hay ruta independiente lepra: contraste separado, no agregar ruta.",
+      "fuentes": [
+        "LEP",
+        "LEPG",
+        "LEPA",
+        "COLEP"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "CFZ12",
+      "tema": "Lepra resistente y reacción",
+      "barrera": "Acta enumera lepra resistente dapsona 100mg/d combinación3 años seguida de monoterapia; FDA también contempla monoterapia posterior, OMS multiterapia actual evita monoterapia. No elegir pauta histórica automáticamente. Eritema nudoso leproso: acta 100–200mg/d máximo3 meses en reacción con requerimiento prolongado de esteroide, descenso a100 tras control, no >200. Evaluar neuropatía/ojos, remitir; no tratar reacción como fracaso ni suspender esquema básico sin especialista. FDA >100mg/d menos3 meses vs advertencia general acta máximo12 meses: no extrapolar este límite a reacción ni TB.",
+      "fuentes": [
+        "ACT",
+        "FDA",
+        "LEPA",
+        "LEPG"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "CFZ13",
+      "tema": "Toxicidad digestiva",
+      "barrera": "Depósito cristalino intestinal y visceral: dolor abdominal, diarrea, vómitos, sangrado, obstrucción e infarto esplénico; investigar de inmediato, valorar suspender/reducir por equipo. Acta hospitalizar si vómito/diarrea persistentes. No etiquetar dolor abdominal como mera intolerancia, no subir dosis ni retrasar remisión ante signos de obstrucción.",
+      "fuentes": [
+        "ACT",
+        "PQ",
+        "FDA"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "CFZ14",
+      "tema": "QT y electrolitos",
+      "barrera": "TB362 ECG basal, K/Mg/Ca y corregir alteraciones. QTcF >450ms repetido factor de riesgo; ≥500ms o arritmia ventricular significativa suspender clofazimina y otros QT del régimen con evaluación urgente. FDA ≥500, distinto del >500 de otras fichas. Evitar triple moxifloxacino/bedaquilina/clofazimina, revisar macrólidos, azoles, metoclopramida, metadona, antidepresivos, diuréticos. Síncope ECG inmediato. En niños <20kg PQ considerar reducir si QT; no cálculo automático.",
+      "fuentes": [
+        "PQ",
+        "FDA",
+        "MON"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "CFZ15",
+      "tema": "Pigmentación y salud mental",
+      "barrera": "Explicar cambios rojizos/marrones en piel, secreciones y conjuntivas, recuperación lenta meses/años; sequedad, ictiosis, fotoprotección. Vigilar depresión e ideación suicida, evaluar activamente. Alteraciones visuales, mareo y fatiga: no conducir si presentes. Frecuencias históricas principalmente lepra, no extrapolar a TB.",
+      "fuentes": [
+        "ACT",
+        "PQ",
+        "FDA",
+        "FAR"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "CFZ16",
+      "tema": "Riñón, hígado, gestación",
+      "barrera": "Acta y PQ no ajuste renal rutinario; FDA precaución renal grave. Acta precaución Child A/B/C; PQ hepática grave puede requerir ajuste y vigilancia enzimas. Embarazo beneficio/riesgo individual, no interrumpir por primer trimestre sin equipo; posible pigmentación neonatal y paso a leche, decisión lactancia individual. PQ anticoncepción durante y ≥4 meses después; FDA añade condón varones y prueba embarazo; no trasladar como norma nacional sin validación.",
+      "fuentes": [
+        "ACT",
+        "PQ",
+        "FDA",
+        "FAQ"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "CFZ17",
+      "tema": "Interacciones y persistencia",
+      "barrera": "CYP3A4/5 inhibición in vitro; vigilar sustratos y tratamiento VIH, sin ajuste empírico. Semivida 25 días (6,5–160) en lepra, no farmacocinética demostrada en pacientes TB para TB362. Efecto aditivo QT y acumulación tras retirada. No inferir sensibilidad a bedaquilina por clofazimina: posible resistencia cruzada, comprobar susceptibilidad/exposición.",
+      "fuentes": [
+        "PQ",
+        "FDA",
+        "DST"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "CFZ18",
+      "tema": "Evidencia y continuidad",
+      "barrera": "BEAT y endTB-Q evalúan esquemas completos, no efecto aislado de clofazimina; no inferioridad global endTB-Q no demostrada en análisis por protocolo. Coordinar sensibilidad, ECG, electrolitos, hemograma, función renal/hepática, cultivo, salud mental, farmacovigilancia y continuidad territorial. En baja complejidad sin monitorización o producto confirmado, gestionar remisión y suministro sin improvisar esquema.",
+      "fuentes": [
+        "BEAT",
+        "ENDQ",
+        "OMS26",
+        "MON",
+        "FAR",
+        "PN"
+      ],
+      "estado": "pendiente de validación"
+    }
+  ],
+  "barreras": {
+    "CFZ01": false,
+    "CFZ02": false,
+    "CFZ03": false,
+    "CFZ04": false,
+    "CFZ05": false,
+    "CFZ06": false,
+    "CFZ07": false,
+    "CFZ08": false,
+    "CFZ09": false,
+    "CFZ10": false,
+    "CFZ11": false,
+    "CFZ12": false,
+    "CFZ13": false,
+    "CFZ14": false,
+    "CFZ15": false,
+    "CFZ16": false,
+    "CFZ17": false,
+    "CFZ18": false
+  },
+  "fuentes": {
+    "CUM": {
+      "titulo": "INVIMA CUM consulta ATC, principio y nombres",
+      "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+      "consulta": "2027-01-02"
+    },
+    "VIG": {
+      "titulo": "INVIMA noviembre 2026 vigentes",
+      "url": "https://www.invima.gov.co/biblioteca/download/146422",
+      "consulta": "2027-01-02"
+    },
+    "TEMP": {
+      "titulo": "INVIMA noviembre no comercializados temporalmente",
+      "url": "https://www.invima.gov.co/biblioteca/download/146420",
+      "consulta": "2027-01-02"
+    },
+    "REN": {
+      "titulo": "INVIMA noviembre renovación",
+      "url": "https://www.invima.gov.co/biblioteca/download/146417",
+      "consulta": "2027-01-02"
+    },
+    "DEN": {
+      "titulo": "INVIMA noviembre negados",
+      "url": "https://www.invima.gov.co/biblioteca/download/146418",
+      "consulta": "2027-01-02"
+    },
+    "VEN": {
+      "titulo": "INVIMA noviembre vencidos",
+      "url": "https://www.invima.gov.co/biblioteca/download/146421",
+      "consulta": "2027-01-02"
+    },
+    "CAN": {
+      "titulo": "INVIMA noviembre cancelados",
+      "url": "https://www.invima.gov.co/biblioteca/download/146416",
+      "consulta": "2027-01-02"
+    },
+    "SUS": {
+      "titulo": "INVIMA noviembre suspendidos",
+      "url": "https://www.invima.gov.co/biblioteca/download/146419",
+      "consulta": "2027-01-02"
+    },
+    "MVND": {
+      "titulo": "INVIMA vitales no disponibles 12/11/2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146189",
+      "consulta": "2027-01-02"
+    },
+    "NOR": {
+      "titulo": "INVIMA normas antiinfecciosos septiembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/145976",
+      "consulta": "2027-01-02"
+    },
+    "ABA": {
+      "titulo": "INVIMA seguimiento diciembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146502",
+      "consulta": "2027-01-02"
+    },
+    "CO24": {
+      "titulo": "MinSalud Res2451/2024 art6 límite 31/12/2024",
+      "url": "https://www.minsalud.gov.co/Normatividad_Nuevo/Resoluci%C3%B3n%20No%202451%20de%202024.pdf#page=8",
+      "consulta": "2027-01-02"
+    },
+    "PN": {
+      "titulo": "MinSalud Programa Nacional TB, compra centralizada",
+      "url": "https://minsalud.gov.co/salud/publica/PET/Paginas/Tuberculosis.aspx",
+      "consulta": "2027-01-02"
+    },
+    "OMS": {
+      "titulo": "OMS módulo4 segunda edición 25/09/2026 ISBN9789240125124",
+      "url": "https://www.who.int/publications/i/item/9789240125124",
+      "consulta": "2027-01-02"
+    },
+    "OMS26": {
+      "titulo": "OMS 30/09/2026 actualizaciones pre-XDR grave/no grave",
+      "url": "https://www.who.int/news/item/30-09-2026-who-updates-guidelines-on-drug-resistant-tuberculosis-and-palliative-care",
+      "consulta": "2027-01-02"
+    },
+    "FAQ": {
+      "titulo": "OMS diciembre2026 selección de esquemas resistentes",
+      "url": "https://www.who.int/news-room/questions-and-answers/item/tuberculosis-multidrug-resistant-tuberculosis-%28MDR-TB%29",
+      "consulta": "2027-01-02"
+    },
+    "MAN": {
+      "titulo": "OMS manual operativo 2025 p108 posología BDLLfx/C",
+      "url": "https://tbksp.who.int/sites/default/files/2025-06/3332%20HANDBOOK%20Module%204%20210525%20ACCESSIBLE%20ELECTRONIC.pdf#page=108",
+      "consulta": "2027-01-02"
+    },
+    "INT": {
+      "titulo": "OMS manual operativo 2025 p110 interrupciones BDLLfx/C",
+      "url": "https://iris.who.int/bitstream/handle/10665/381095/9789240108141-eng.pdf?sequence=1#page=110",
+      "consulta": "2027-01-02"
+    },
+    "DST": {
+      "titulo": "OMS algoritmo 2 sensibilidad segunda línea",
+      "url": "https://tbksp.who.int/en/node/3148",
+      "consulta": "2027-01-02"
+    },
+    "MON": {
+      "titulo": "OMS seguimiento regímenes resistentes",
+      "url": "https://tbksp.who.int/en/node/3040",
+      "consulta": "2027-01-02"
+    },
+    "FAR": {
+      "titulo": "OMS farmacovigilancia activa",
+      "url": "https://tbksp.who.int/en/node/3052",
+      "consulta": "2027-01-02"
+    },
+    "BEAT": {
+      "titulo": "BEAT Tuberculosis NEJM 2026 DOI10.1056/NEJMoa2503687",
+      "url": "https://doi.org/10.1056/NEJMoa2503687",
+      "consulta": "2027-01-02"
+    },
+    "ENDQ": {
+      "titulo": "endTB-Q ensayo fase3 PMID40683298",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40683298/",
+      "consulta": "2027-01-02"
+    },
+    "ACT": {
+      "titulo": "INVIMA Acta 10/2024 SEM §3.1.5.2 pp4–7",
+      "url": "https://www.invima.gov.co/biblioteca/download/123343#page=4",
+      "consulta": "2027-01-02"
+    },
+    "PQ": {
+      "titulo": "OMS TB362 Macleods 100 mg WHOPAR parte4 abril2026 §§4–6",
+      "url": "https://extranet.who.int/prequal/sites/default/files/whopar_files/TB362part4v4.pdf",
+      "consulta": "2027-01-02"
+    },
+    "PQ50": {
+      "titulo": "OMS TB361 Macleods 50 mg producto precalificado",
+      "url": "https://extranet.who.int/prequal/medicines/tb361",
+      "consulta": "2027-01-02"
+    },
+    "FDA": {
+      "titulo": "FDA Lamprene 50 mg cápsula blanda 2026 §§2,5,7,8",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/019500s015lbl.pdf",
+      "consulta": "2027-01-02"
+    },
+    "LEP": {
+      "titulo": "OMS esquemas multiterapia lepra por edad/peso",
+      "url": "https://cdn.who.int/media/docs/default-source/ntds/leprosy/recommended-treatment-regimens-for-leprosy.pdf",
+      "consulta": "2027-01-02"
+    },
+    "LEPG": {
+      "titulo": "OMS guía diagnóstico tratamiento prevención lepra 2018",
+      "url": "https://iris.who.int/bitstream/handle/10665/274127/9789290226383-eng.pdf#page=36",
+      "consulta": "2027-01-02"
+    },
+    "LEPA": {
+      "titulo": "OMS programa multiterapia, no monoterapia",
+      "url": "https://www.who.int/teams/control-of-neglected-tropical-diseases/leprosy/treatment",
+      "consulta": "2027-01-02"
+    },
+    "COLEP": {
+      "titulo": "MinSalud guía lepra histórica p41",
+      "url": "https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/VS/PP/ET/guia-atencion-lepra.pdf#page=41",
+      "consulta": "2027-01-02"
+    },
+    "CO25": {
+      "titulo": "Res2765/2025 anexo4 n6; enlace oficial, página no recuperable hoy; referencia no demostrativa de vigencia 2027",
+      "url": "https://www.minsalud.gov.co/Normatividad_Nuevo/Resoluci%C3%B3n%20No%202765%20de%202025.pdf#page=149",
+      "consulta": "2027-01-02"
+    },
+    "CO23": {
+      "titulo": "Res2718/2024 anexo4 antecedente oficial",
+      "url": "https://normograma.supersalud.gov.co/compilacion/docs/resolucion_minsaludps_2718_2024.htm",
+      "consulta": "2027-01-02"
+    },
+    "LONG": {
+      "titulo": "OMS regímenes largos resistentes",
+      "url": "https://tbksp.who.int/en/node/3037",
+      "consulta": "2027-01-02"
+    }
+  }
+}
