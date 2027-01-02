@@ -1,0 +1,536 @@
+{
+  "version": 1,
+  "fecha": "2027-01-01",
+  "padre": "374c74ffdfd0e328e72e260998c0ec1b181b53ed",
+  "solo_documental": true,
+  "aprobado": false,
+  "dosis_activadas": false,
+  "motor_modificado": false,
+  "rutas": [
+    [
+      "Consulta externa",
+      "Infecciones y exposiciones",
+      "Enfermedad de Chagas"
+    ],
+    [
+      "Salud territorial",
+      "Vectores",
+      "Enfermedad de Chagas"
+    ]
+  ],
+  "conteo": {
+    "raw": 5,
+    "hydrate": 5,
+    "control": 5,
+    "historico": 4,
+    "expedientes_vencidos_sin_cum": 2,
+    "nuevos_acumulado": [
+      3,
+      3,
+      3,
+      2
+    ]
+  },
+  "productos": [
+    {
+      "expediente": "20215184",
+      "cum": "20215184-1",
+      "registro": "INVIMA 2026M-0022635",
+      "producto": "LAMPIT® 30MG COMPRIMIDOS",
+      "titular": "BAYER AG",
+      "atc": "P01CC01",
+      "mg": 30,
+      "via": "ORAL",
+      "estado": "Activo",
+      "muestra": "No",
+      "cantidadcum": 100,
+      "descripcion": "CAJA PLEGADIZA DE CARTÓN POR 1 FRASCO DE HDPE BLANCO OPACO CON 100 TABLETAS MAS DESECANTE DE 3 G CERRADO CON TAPA DE ROSCA PP/PP COLOR BLANCO OPACO CON PRECINTO DE SEGURIDAD Y CON PROTECCIÓN PARA NIÑOS.",
+      "filas": 2,
+      "roles": [
+        "FABRICANTE",
+        "IMPORTADOR"
+      ],
+      "stock": false
+    },
+    {
+      "expediente": "20215915",
+      "cum": "20215915-1",
+      "registro": "INVIMA 2026M-0022606",
+      "producto": "LAMPIT® 120MG",
+      "titular": "BAYER AG",
+      "atc": "P01CC01",
+      "mg": 120,
+      "via": "ORAL",
+      "estado": "Activo",
+      "muestra": "No",
+      "cantidadcum": 100,
+      "descripcion": "CAJA PLEGADIZA DE CARTÓN POR 1 FRASCO DE HDPE BLANCO OPACO CON 100 TABLETAS MAS DESECANTE DE 3 G CERRADO CON TAPA DE ROSCA PP/PP COLOR BLANCO OPACO CON PRECINTO DE SEGURIDAD Y CON PROTECCIÓN PARA NIÑOS.",
+      "filas": 2,
+      "roles": [
+        "FABRICANTE",
+        "IMPORTADOR"
+      ],
+      "stock": false
+    },
+    {
+      "expediente": "20320993",
+      "cum": "20320993-1",
+      "registro": "INVIMA 2026M-0022653",
+      "producto": "BENZNIDAZOL 100 MG TABLETA",
+      "titular": "PLANTA DE PRODUCCION DE MEDICAMENTOS ESENCIALES Y AFINES- FACULTAD DE CIENCIAS FARMACÉUTICA Y ALIMENTARIAS DE LA UNIVERSIDAD DE ANTIOQUIA.",
+      "atc": "P01CA02",
+      "mg": 100,
+      "via": "ORAL",
+      "estado": "Activo",
+      "muestra": "No",
+      "cantidadcum": 100,
+      "descripcion": "CAJA PLEGADIZA X 100 TABLETAS. 10 BLÍSTER (PP/AL/PVC/PVDC UV – TRIFLEZ II-. CON ALUMINIO) X 10 TABLETAS.",
+      "filas": 1,
+      "roles": [
+        "FABRICANTE"
+      ],
+      "stock": false
+    }
+  ],
+  "historicos": [
+    {
+      "expediente": "42704",
+      "registro": "INVIMA M-005127-R1",
+      "vencido": "2005-05-05",
+      "cum": 0
+    },
+    {
+      "expediente": "19906435",
+      "registro": "INVIMA M-014775",
+      "vencido": "2010-10-25",
+      "cum": 0
+    }
+  ],
+  "tabla2_co_contraste": [
+    [
+      "2,5–4,5",
+      15
+    ],
+    [
+      "4,6–<9",
+      30
+    ],
+    [
+      "9–<13",
+      45
+    ],
+    [
+      "13–<18",
+      60
+    ],
+    [
+      "18–<22",
+      75
+    ],
+    [
+      "22–<27",
+      90
+    ],
+    [
+      "27–<35",
+      120
+    ],
+    [
+      "35–<40",
+      180
+    ],
+    [
+      "40–<51",
+      120
+    ],
+    [
+      "51–<71",
+      180
+    ],
+    [
+      "71–<91",
+      240
+    ],
+    [
+      ">91",
+      300
+    ]
+  ],
+  "comparadores": {
+    "nif_co_umbral_kg": 40,
+    "nif_us_umbral_kg": 41,
+    "nif_co_adolescente_edad": 12,
+    "nif_termino_min_kg": 2.5,
+    "nif_adulto_rango": [
+      8,
+      10
+    ],
+    "nif_nino_rango": [
+      10,
+      20
+    ],
+    "nif_tomas_dia": 3,
+    "nif_dias_pediatria": 60,
+    "nif_co_dias_general": [
+      60,
+      90
+    ],
+    "nif_co_dias_max": 120,
+    "nif_co_dispersion_ml": 5,
+    "nif_us_dispersion_ml": 2.5,
+    "nif_mitades_mg": [
+      15,
+      60
+    ],
+    "nif_peso_cada_dias": 14,
+    "nif_olvido_horas": 3,
+    "nif_anticoncepcion_meses_mujer": 6,
+    "nif_preservativo_meses_hombre": 3,
+    "bz_co_mg": 100,
+    "bz_norma_mg": [
+      50,
+      100
+    ],
+    "bz_us_mg": [
+      12.5,
+      100
+    ],
+    "bz_us_cuarto_mg": 25,
+    "te_seo_adoptado": false,
+    "stock_confirmado": false,
+    "inserto_final_confirmado": false,
+    "indicacion_adulta_confirmada": false,
+    "calculo_automatico": false,
+    "regla_peso_solo": false,
+    "interpolar_bordes": false,
+    "transferir_dispersion": false,
+    "bz_cuarteo_local_confirmado": false,
+    "bz_suspension_casera": false,
+    "nif_alicuotas": false,
+    "duplicar_dosis": false,
+    "formula_peso_ideal_confirmada": false,
+    "nifuroxazida_sustituto": false
+  },
+  "fuentes": {
+    "CUM": {
+      "titulo": "CUM INVIMA, 01/01/2027 Colombia",
+      "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+      "alcance": "Búsqueda por ATC P01CA02/P01CC01/P01CA03, nombres y marcas, hidratación por expediente y control independiente; consulta histórica 42704/19906435."
+    },
+    "VIG": {
+      "titulo": "INVIMA vigentes noviembre 2026 pp388,453",
+      "url": "https://www.invima.gov.co/biblioteca/download/146422",
+      "alcance": "Filas 8129,8145,9506, tres registros vigentes."
+    },
+    "EXP": {
+      "titulo": "INVIMA vencidos noviembre 2026 pp198,689",
+      "url": "https://www.invima.gov.co/biblioteca/download/146421",
+      "alcance": "Filas 3941,13757, Lampit 42704 y Radanil 19906435 vencidos."
+    },
+    "NORM": {
+      "titulo": "Normas farmacológicas diciembre 2026 p67",
+      "url": "https://www.invima.gov.co/biblioteca/download/145976#page=67",
+      "alcance": "Benznidazol 50/100 mg y nifurtimox 30/120 mg; norma no acredita presentación comercial."
+    },
+    "MVND": {
+      "titulo": "Medicamentos vitales no disponibles, listado 2026 p2",
+      "url": "https://www.invima.gov.co/biblioteca/download/146189#page=2",
+      "alcance": "Fila 28 benznidazol 100 mg, Acta 25/2012, IUM 1B101272; coexistencia con registro nuevo."
+    },
+    "FEB": {
+      "titulo": "INVIMA registros febrero 2026",
+      "url": "https://webservice.invima.gov.co/registros/202602.htm",
+      "alcance": "Lampit 120 mg 2026M-0022606."
+    },
+    "MAR": {
+      "titulo": "INVIMA registros marzo 2026",
+      "url": "https://webservice.invima.gov.co/registros/202603.htm",
+      "alcance": "Benznidazol 2026M-0022653."
+    },
+    "ACT": {
+      "titulo": "Acta 09/2025 SEMPB primera parte §3.1.13.21 pp185–195",
+      "url": "https://www.invima.gov.co/biblioteca/download/123063#page=185",
+      "alcance": "Documento completo recuperado; tablas 1 y 2 de p193 inspeccionadas visualmente. Concepto farmacológico nifurtimox; no equivale al inserto final vigente."
+    },
+    "MS20": {
+      "titulo": "Minsalud boletín 040-2026, 20 de marzo",
+      "url": "https://www.minsalud.gov.co/Comunicaciones/noticias/2026/Paginas/colombia-aprueba-medicamento-clave-contra-chagas.aspx",
+      "alcance": "Primer registro nacional benznidazol 100 mg; producción nacional."
+    },
+    "MS14": {
+      "titulo": "Minsalud boletín 053-2026, 14 de abril",
+      "url": "https://www.minsalud.gov.co/Comunicaciones/noticias/2026/Paginas/avances-para-eliminar-la-enfermedad-de-chagas.aspx",
+      "alcance": "Acceso gratuito anunciado para ambos medicamentos; objetivo de eliminación según Resolución 119/2026."
+    },
+    "UDEA": {
+      "titulo": "Universidad de Antioquia anuncio registro sanitario 2026",
+      "url": "https://www.udea.edu.co/wps/portal/udea/web/generales/interna/Unidades%2BAcad%21c3%21a9micas/Ciencias%2BFarmac%21c3%21a9uticas%2By%2BAlimentarias/asContenidos/asListado/registro-sanitario-benznidazol",
+      "alcance": "Fabricante confirma registro de 100 mg; no aporta ranura ni preparación."
+    },
+    "COH": {
+      "titulo": "Guía clínica colombiana histórica, p77",
+      "url": "https://www.minsalud.gov.co/Documents/Salud%20P%C3%BAblica/Ola%20invernal/Clinica%20Chagas.pdf#page=77",
+      "alcance": "Adquisición ministerial y coordinación territorial para acceso urgente; no prueba inventario actual."
+    },
+    "NFUS": {
+      "titulo": "DailyMed Lampit, revisión clínica 2023 §§1–2, 5, 8",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=90d09714-a8b1-4696-8ada-f99dc54d0721",
+      "alcance": "Comparador estadounidense: pediatría con límite 41 kg, preparación en 2,5 mL, partición manual en mitades."
+    },
+    "BZUS": {
+      "titulo": "DailyMed benznidazol §§1–5, 8, 16",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8983d6a0-f63f-4f8e-bba4-38223f39e29b",
+      "alcance": "Comparador estadounidense, 12,5/100 mg, 2–12 años, vigilancia y preparación propia."
+    },
+    "BZFDA": {
+      "titulo": "FDA benznidazol 2017 §§2.4, 3",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2017/209570lbl.pdf#page=3",
+      "alcance": "Presentaciones y dispersión específicas por peso y producto; no extrapolar."
+    },
+    "WHO": {
+      "titulo": "OMS Chagas, ficha 2026",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/chagas-disease-%28american-trypanosomiasis%29",
+      "alcance": "Tratamiento etiológico precoz y evaluación individual en crónicos."
+    },
+    "TESEO": {
+      "titulo": "TESEO ensayo fase 2 2026, PMID 42772313",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42772313/",
+      "alcance": "Desenlace parasitológico en adultos, no pauta nacional aprobada."
+    }
+  },
+  "referencias": {
+    "R1": {
+      "archivo": "chagas-candidato-matriz-v1.json",
+      "sha": "fcc199432961621d78a95380935426f4de9100cd"
+    }
+  },
+  "hallazgos": [
+    {
+      "id": "TC01",
+      "titulo": "Identificación comercial",
+      "barrera": "Cinco filas en búsqueda amplia, cinco en control ATC e hidratación; tres CUM únicos activos no muestra, cada caja de 100 tabletas. Las dos filas de cada Lampit son roles fabricante/importador, no productos distintos.",
+      "fuentes": [
+        "CUM",
+        "VIG"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "TC02",
+      "titulo": "Benznidazol nacional",
+      "barrera": "20320993-1, 100 mg oral, UdeA, registro 2026M-0022653, caja 10 blísteres de 10. No se encontró CUM de 50 ni 12,5 mg; la norma incluye 50 mg, pero no demuestra disponibilidad.",
+      "fuentes": [
+        "CUM",
+        "NORM",
+        "MS20",
+        "MAR",
+        "UDEA"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "TC03",
+      "titulo": "Nifurtimox nacional",
+      "barrera": "20215184-1 30 mg y 20215915-1 120 mg, Bayer, frasco 100 tabletas, registros 2026M-0022635 y 2026M-0022606. No intercambiar fuerza por número de tabletas. IUM del 30 mg consignado; 120 mg sin campo IUM en las filas consultadas, no inventarlo.",
+      "fuentes": [
+        "CUM",
+        "VIG",
+        "FEB"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "TC04",
+      "titulo": "Históricos y acceso",
+      "barrera": "Lampit 42704 vencido 2005 y Radanil 19906435 vencido 2010; consulta exacta sin CUM. Benznidazol 100 mg permanece en listado MVND 2026 pese a registro nuevo: no inferir fecha de salida ni existencia en bodega. Nifuroxazida es otro principio activo.",
+      "fuentes": [
+        "CUM",
+        "EXP",
+        "MVND",
+        "MS20",
+        "NORM"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "TC05",
+      "titulo": "Provisión programática",
+      "barrera": "Minsalud anuncia entrega gratuita de ambos en abril de 2026. La guía anterior exige coordinación territorial inmediata en Chagas agudo; establecer contacto institucional y continuidad sin esperar dispensación habitual. No se constató inventario, lote o tiempos de entrega.",
+      "fuentes": [
+        "MS14",
+        "COH",
+        "WHO",
+        "R1"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "TC06",
+      "titulo": "Ámbito nifurtimox",
+      "barrera": "El concepto colombiano §3.1.13.21 p186 enuncia indicación pediátrica desde el nacimiento hasta antes de 18 años y peso ≥2,5 kg; la posología pp192–194 incluye adultos. Discrepancia interna: no convertir dosis de adulto en indicación aprobada ni tratarla como prohibición clínica absoluta; verificar ficha final y ruta médica.",
+      "fuentes": [
+        "ACT",
+        "NFUS",
+        "R1"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "TC07",
+      "titulo": "Dosis según edad y peso",
+      "barrera": "Tabla 1 colombiana p193: adolescentes 12–17 y adultos ≥18, 8–10 mg/kg/día, incluso si pesan <40 kg (nota al pie). Recién nacidos a término ≥2,5 kg, lactantes, niños 0–11 años <40 kg: 10–20 mg/kg/día. No cubre claramente niño 0–11 ≥40 kg; individualizar y no aplicar algoritmo automático.",
+      "fuentes": [
+        "ACT",
+        "NFUS"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "TC08",
+      "titulo": "Tabla por peso no es orden automática",
+      "barrera": "Tabla 2 colombiana da 180 mg por toma tres veces al día de 35 a <40 kg y 120 mg por toma de 40 a <51 kg. Un adolescente de 35 kg recibiría 540/35 = 15,43 mg/kg/día con la primera fila, fuera de 8–10. Validar edad y dosis diaria antes de elegir presentación; no redondear a partir de peso solo.",
+      "fuentes": [
+        "ACT",
+        "R1"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "TC09",
+      "titulo": "Umbral internacional distinto",
+      "barrera": "DailyMed usa <41 kg = 10–20 y ≥41 kg = 8–10 mg/kg/día en menores de 18, sin separar 12 años. No reemplaza tabla 1 local. A 40 kg la tabla 2 de CO muestra 120 mg/toma, US 180; 9 frente a 13,5 mg/kg/día. No promediar ni transferir a adulto.",
+      "fuentes": [
+        "ACT",
+        "NFUS"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "TC10",
+      "titulo": "Bordes y redondeo",
+      "barrera": "La tabla local escribe >91 kg, dejando 91 exactos sin fila; 4,5 y 4,6 kg dejan intervalo continuo sin regla declarada. No interpolar ni extrapolar; verificar fórmula por kg y edad. Ejemplo 51 kg con 180 mg/toma = 10,59 mg/kg/día, superior al límite 10 de tabla 1.",
+      "fuentes": [
+        "ACT",
+        "NFUS"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "TC11",
+      "titulo": "Administración y duración",
+      "barrera": "Nifurtimox oral tres veces al día con alimentos. Concepto local duración general 60–90 días, no más de 120; menores de 18, 60 días recomendados. Extranjeros pediátricos 60 días y guía adulta usual 60 días. No alargar automáticamente ante intolerancia o interrupción.",
+      "fuentes": [
+        "ACT",
+        "NFUS",
+        "R1"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "TC12",
+      "titulo": "Partición y dispersión",
+      "barrera": "Concepto local p194 permite tableta entera o mitad en aproximadamente 5 mL de agua, dispersión habitual <30 s e ingestión inmediata con alimento. Comparador US indica 2,5 mL y mitades manuales 15/60 mg; no usar divisor mecánico. No combinar volúmenes ni guardar suspensión o dosificar alícuotas; confirmar instrucciones del producto colombiano.",
+      "fuentes": [
+        "ACT",
+        "NFUS"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "TC13",
+      "titulo": "Dosis olvidada y seguimiento",
+      "barrera": "Concepto local: tomar con comida hasta tres horas antes de siguiente toma; si faltan menos de tres horas, omitir, no duplicar. Peso cada 14 días y ajuste si disminuye. En sobrepeso ≥10% sobre estándar para talla/edad concepto remite a peso según talla; no inventar fórmula de peso ideal.",
+      "fuentes": [
+        "ACT",
+        "NFUS"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "TC14",
+      "titulo": "Seguridad nifurtimox",
+      "barrera": "Hipersensibilidad y alcohol contraindicados; reacción grave, reevaluación urgente y suspensión según gravedad. Antecedentes convulsivos, psiquiátricos, porfiria, diálisis o enfermedad hepática requieren vigilancia estrecha. No inventar tabla de ajuste renal ni considerar ausencia de estudios de interacción como ausencia de riesgo.",
+      "fuentes": [
+        "ACT",
+        "NFUS"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "TC15",
+      "titulo": "Embarazo y lactancia nifurtimox",
+      "barrera": "Prueba previa, anticoncepción femenina durante y 6 meses después, masculina preservativo durante y 3 meses después en concepto colombiano. Embarazo: valoración excepcional beneficio-riesgo; no iniciar crónico de rutina. Lactancia: concepto exige balance individual, exposición relativa mediana 6,7%; no prohibir ni autorizar automáticamente.",
+      "fuentes": [
+        "ACT",
+        "WHO",
+        "R1"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "TC16",
+      "titulo": "Benznidazol: dosis de contraste",
+      "barrera": "Mapa anterior diferencia adulto convencional 5 mg/kg/día en dos tomas 60 días y tope histórico 300 mg/día, pediatría según fuente (FDA 2–12 años 5–8 mg/kg/día). No aplicar estas cifras a recién nacidos, adultos con bajo peso ni prolongar de modo automático. TESEO 2026 no sustituye esquema.",
+      "fuentes": [
+        "BZUS",
+        "R1",
+        "TESEO"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "TC17",
+      "titulo": "Benznidazol: fraccionamiento",
+      "barrera": "El fabricante colombiano ofrece 100 mg, sin documentación final de ranura funcional o dispersión. La tableta estadounidense de 100 mg dispone de cuartos nominales 25 mg y alternativa de 12,5 mg; su evidencia no acredita cuartear los blísteres UdeA. No preparar suspensión casera ni usar fracciones de volumen.",
+      "fuentes": [
+        "BZUS",
+        "BZFDA",
+        "CUM",
+        "UDEA"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "TC18",
+      "titulo": "Benznidazol: seguridad",
+      "barrera": "Contraste estadounidense: suspender ante neuropatía o reacción cutánea con compromiso sistémico; seguimiento hemograma diferencial antes/durante/después; vigilar función renal/hepática; disulfiram en dos semanas previas y alcohol/propilenglicol durante y hasta tres días después contraindicados. No asumir condiciones del inserto UdeA, evaluar embarazo y lactancia por fuente y caso.",
+      "fuentes": [
+        "BZUS",
+        "R1"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "TC19",
+      "titulo": "Validación y disponibilidad",
+      "barrera": "Conservar mapa previo y las dos entradas independientes; sin inserto final colombiano de cada fuerza, versión de ficha, indicaciones adultas y conciliación de bordes de dosificación, ninguna regla de cálculo queda activada. Mantener evidencia y discrepancias en auditoría separada de vista médica.",
+      "fuentes": [
+        "CUM",
+        "ACT",
+        "R1"
+      ],
+      "estado": "pendiente de validación"
+    }
+  ],
+  "barreras": {
+    "TC01": false,
+    "TC02": false,
+    "TC03": false,
+    "TC04": false,
+    "TC05": false,
+    "TC06": false,
+    "TC07": false,
+    "TC08": false,
+    "TC09": false,
+    "TC10": false,
+    "TC11": false,
+    "TC12": false,
+    "TC13": false,
+    "TC14": false,
+    "TC15": false,
+    "TC16": false,
+    "TC17": false,
+    "TC18": false,
+    "TC19": false
+  }
+}
