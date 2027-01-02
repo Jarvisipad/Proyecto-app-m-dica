@@ -1,0 +1,560 @@
+{
+  "version": 1,
+  "fecha": "2027-01-02",
+  "padre": "57163d7191e5add914b0de7e0215d5b648f31c37",
+  "solo_documental": true,
+  "aprobado": false,
+  "dosis_activadas": false,
+  "motor_modificado": false,
+  "rutas": [
+    [
+      "Consulta externa",
+      "Infecciones y exposiciones",
+      "Leishmaniasis"
+    ],
+    [
+      "Salud territorial",
+      "Vectores",
+      "Leishmaniasis"
+    ]
+  ],
+  "conteo": {
+    "raw": 0,
+    "control": 0,
+    "alterno": 0,
+    "historico": 0,
+    "cum": 0,
+    "activos": 0,
+    "expedientes_historicos": 2,
+    "nuevos_acumulado": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "historicos": [
+    {
+      "expediente": "40525",
+      "producto": "PENTACARINAT 300 MG",
+      "registro": "2019M-012751-R3",
+      "estado": "Histórico vigente, vencimiento nominal 2025-02-12; estado actual no resuelto",
+      "cum_confirmados": 0,
+      "stock": false
+    },
+    {
+      "expediente": "51294",
+      "producto": "PENTAMIDINA",
+      "registro": "M-006635",
+      "estado": "Vencido 2007-06-17",
+      "cum_confirmados": 0,
+      "stock": false
+    }
+  ],
+  "comparadores": {
+    "vial_sal_mg": 300,
+    "mw_sal": 592.68,
+    "mw_base": 340.4,
+    "base_teorica_mg": 172.3,
+    "co_cut_mgkg": [
+      3,
+      4
+    ],
+    "co_cut_dosis": 4,
+    "co_cut_h": 48,
+    "ops_cut_mgkg": [
+      4,
+      7
+    ],
+    "ops_cut_dosis": 3,
+    "ops_cut_h": 72,
+    "es_cut_mgkg": 4,
+    "es_cut_dosis": 3,
+    "es_cut_h": 48,
+    "ops_difusa_mgkg": 2,
+    "ops_difusa_dosis": [
+      3,
+      4
+    ],
+    "co_mucosa_dosis": [
+      7,
+      10
+    ],
+    "co_visceral_dosis": 15,
+    "im_agua_ml": 3,
+    "iv_reconst_ml": [
+      3,
+      5
+    ],
+    "iv_d5_ml": [
+      50,
+      250
+    ],
+    "es_iv_ss_ml": [
+      150,
+      300
+    ],
+    "iv_min": [
+      60,
+      120
+    ],
+    "inh_agua_ml": 6,
+    "inh_mg": 300,
+    "inh_intervalo_semanas": 4,
+    "nih_pcp_mgkg": 4,
+    "nih_pcp_tox_mgkg": 3,
+    "nih_pcp_dias": 21,
+    "nih_pcp_crcl_lt": 10,
+    "nih_pcp_renal_h": 48,
+    "es_qtc_mon_ms": 500,
+    "es_qtc_alt_ms": 550,
+    "suri_n": 163,
+    "suri_diff": -9.6,
+    "suri_ci": [
+      -22.3,
+      3.2
+    ],
+    "suri_margen": 15,
+    "amaz_n": 159,
+    "amaz_h": 168,
+    "registro_actual_confirmado": false,
+    "cum_actual_confirmado": false,
+    "stock_confirmado": false,
+    "inserto_final_confirmado": false,
+    "usar_dosis_base_como_sal": false,
+    "calculo_activado": false,
+    "usar_salina_inicial": false,
+    "autorizar_salina_iv_universal": false,
+    "usar_inhalado_iv": false,
+    "usar_iv_inhalado": false,
+    "usar_inhalada_tratamiento_agudo": false,
+    "usar_bolo_iv": false,
+    "usar_pauta_pcp_leish": false,
+    "usar_ajuste_renal_pcp_leish": false,
+    "omitir_glucemia_posterior": false,
+    "usar_ambulatoria_sin_monitor": false,
+    "embarazo_autorizado": false,
+    "usar_nebulizacion_norma_contradictoria": false
+  },
+  "fuentes": {
+    "CUM": {
+      "titulo": "CUM INVIMA 02/01/2027 Colombia",
+      "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+      "alcance": "ATC P01CX01, pentamidina/pentamidine, Pentacarinat, NebuPent, Pentam, control independiente y consulta directa 40525/51294; todas cero."
+    },
+    "VIG": {
+      "titulo": "INVIMA registros vigentes noviembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146422",
+      "alcance": "Sin coincidencia por principio, marca o expediente 40525."
+    },
+    "RE": {
+      "titulo": "INVIMA renovación noviembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146417",
+      "alcance": "Sin 40525/51294 por búsqueda nominal."
+    },
+    "TEMP": {
+      "titulo": "INVIMA temporal noviembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146420",
+      "alcance": "Sin 40525/51294."
+    },
+    "CAN": {
+      "titulo": "INVIMA cancelados noviembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146416",
+      "alcance": "Sin 40525/51294."
+    },
+    "SUS": {
+      "titulo": "INVIMA suspendidos noviembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146419",
+      "alcance": "Sin 40525/51294."
+    },
+    "NEG": {
+      "titulo": "INVIMA negados noviembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146418",
+      "alcance": "Sin 40525/51294."
+    },
+    "EXP": {
+      "titulo": "INVIMA vencidos noviembre 2026 p351 #7008",
+      "url": "https://www.invima.gov.co/biblioteca/download/146421#page=351",
+      "alcance": "51294 M-006635, vencido 17/06/2007; no 40525."
+    },
+    "HIST": {
+      "titulo": "INVIMA listado histórico vigente p20",
+      "url": "https://intranet.invima.gov.co/biblioteca/download/94273#page=20",
+      "alcance": "Pentacarinat 40525 2019M-012751-R3."
+    },
+    "HIST2": {
+      "titulo": "INVIMA listado histórico p17 con fecha de vencimiento",
+      "url": "https://mesagil.invima.gov.co/biblioteca/download/136215#page=17",
+      "alcance": "Pentacarinat vencimiento nominal 12/02/2025; no acto posterior verificado."
+    },
+    "ACT": {
+      "titulo": "Acta 04/2014 SEMPB §3.14.22 p108",
+      "url": "https://www.invima.gov.co/biblioteca/download/123380#page=108",
+      "alcance": "PDF completo cotejado: exp40525, aprueba concepto IPP GLUV04-LRC-16 Sep-2013 revisión diciembre 2013; no inserto actual."
+    },
+    "ACT2": {
+      "titulo": "Acta 41/2013 §3.14.31 p114",
+      "url": "https://www.invima.gov.co/biblioteca/download/124187#page=114",
+      "alcance": "Precedente del concepto Pentacarinat, distingue formas."
+    },
+    "NORM": {
+      "titulo": "INVIMA normas diciembre 2026 pp67 y402",
+      "url": "https://www.invima.gov.co/biblioteca/download/145976",
+      "alcance": "Tabla antiinfecciosos 300 mg polvo inyectable/inhalación y nebulización5–10%; apartado retirados septiembre2026 200 mg inyectable, solución inhalación300 mg y nebulización5–10%."
+    },
+    "AB": {
+      "titulo": "INVIMA abastecimiento noviembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146334",
+      "alcance": "Sin coincidencia nominal."
+    },
+    "MV": {
+      "titulo": "INVIMA listado vitales no disponibles noviembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146189",
+      "alcance": "Sin coincidencia nominal; no demuestra existencia ni ausencia de vías de importación especiales."
+    },
+    "SECOP": {
+      "titulo": "Documento público de provisión territorial 2026 p22",
+      "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocUniqueIdentifier=&DocumentId=857787776&InCommunity=False&InPaymentGateway=False#page=22",
+      "alcance": "Refiere distribución central de pentamidina 300 mg liofilizada; no demuestra stock, lote ni registro específico."
+    },
+    "CO": {
+      "titulo": "Minsalud lineamiento v4 2023 pp12–14,19,23–24",
+      "url": "https://observatoriosaludcauca.gov.co/wp-content/uploads/2025/10/1.-Lineamientos-leishmaniasis-2023.pdf",
+      "alcance": "Copia territorial íntegra; indicaciones alternativas y vigilancia."
+    },
+    "OPS": {
+      "titulo": "OPS directrices 2022 tabla3 p81 edición inglesa",
+      "url": "https://iris.paho.org/bitstream/handle/10665.2/56120/9789275125038_eng.pdf?isAllowed=y&sequence=1#page=81",
+      "alcance": "Condicional, baja certeza, L. guyanensis IM 4–7 mg/kg por 3 dosis cada72h."
+    },
+    "OPSM": {
+      "titulo": "OPS manual cuadro10 p56",
+      "url": "https://iris.paho.org/bitstream/handle/10665.2/57740/9789275327340_spa.pdf#page=72",
+      "alcance": "Dosis, casos especiales, remitir pentamidina segundo nivel por hipoglucemia/hipotensión."
+    },
+    "ES": {
+      "titulo": "AEMPS Pentacarinat ficha técnica §§2,4.1–4.6",
+      "url": "https://cima.aemps.es/cima/dochtml/ft/59621/fichatecnica_59621.html",
+      "alcance": "Comparador 300 mg isetionato, cutánea 4 mg/kg tres alternas, preparación, precauciones QT."
+    },
+    "US": {
+      "titulo": "DailyMed pentamidina inyectable Avet actualización 31/10/2025",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5c14fbf2-e21f-44b3-b35c-06919d40d7e0",
+      "alcance": "300 mg sal; IM/IV, reconstitución, hipotensión, glucosa tardía, toxicidad, incompatibilidades."
+    },
+    "INH": {
+      "titulo": "DailyMed NebuPent inhalación",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e2ad9d3c-b6c3-4f70-87e0-722a8ff94ccb",
+      "alcance": "300 mg/6 mL agua para inhalación, profilaxis, equipo específico."
+    },
+    "BASE": {
+      "titulo": "PubChem CID4735 pentamidina",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/4735",
+      "alcance": "340,4 g/mol base."
+    },
+    "SALT": {
+      "titulo": "PubChem CID8813 pentamidina isetionato",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/8813",
+      "alcance": "592,7 g/mol sal con dos isetionatos; US ficha 592,68."
+    },
+    "NIH": {
+      "titulo": "NIH guía neumonía por Pneumocystis adulto/adolescente VIH",
+      "url": "https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-opportunistic-infections/pneumocystis",
+      "alcance": "Contraste fuera de ruta específica: tratamiento IV alternativa, profilaxis con aerosol o IV seleccionada."
+    },
+    "NIHR": {
+      "titulo": "NIH ajustes renales infecciones oportunistas",
+      "url": "https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-opportunistic-infections/dosing-recommendations-drugs-used",
+      "alcance": "CrCl <10 o hemodiálisis 4 mg/kg IV cada48h para contexto OI."
+    },
+    "CO94": {
+      "titulo": "Ensayo cutánea Colombia 1994 PMID8304565",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8304565/",
+      "alcance": "Evidencia histórica, 2 mg/kg cuatro alternas 84% curación; autores proponen 3 mg/kg cuatro alternas."
+    },
+    "SURI": {
+      "titulo": "Ensayo Surinam 2015 DOI 10.1371/journal.pntd.0003592",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25793773/",
+      "alcance": "163 participantes; dos dosis 7 vs tres dosis 4 mg/kg, no se demuestra no inferioridad."
+    },
+    "AMAZ": {
+      "titulo": "Ensayo Amazonas 2018 PMID30379814",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30379814/",
+      "alcance": "159 aleatorizados a 1,2 o3 dosis 7 mg/kg con intervalo semanal, no cada72h."
+    }
+  },
+  "referencias": {
+    "R1": {
+      "archivo": "leishmaniasis-candidato-matriz-v1.json",
+      "sha": "a9c3ff0151caf66311f9f324067dd955d2ad2dc1"
+    },
+    "R2": {
+      "archivo": "vademecum-anfotericina-colombia.json",
+      "sha": "5a8049e618a5fffa363a6e4479c04c287335edd5"
+    }
+  },
+  "hallazgos": [
+    {
+      "id": "PE01",
+      "titulo": "Identidad nominal",
+      "barrera": "Cero filas en consulta amplia, ATC, alternativa y dos expedientes directos. No afirmar inexistencia del fármaco en el país ni sumar registros históricos al total CUM.",
+      "fuentes": [
+        "CUM"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "PE02",
+      "titulo": "Pentacarinat",
+      "barrera": "40525 2019M-012751-R3, Sanofi, antiguo listado vigente con vencimiento nominal 12/02/2025; no localizado por nombre ni expediente en los siete listados noviembre2026. No demostrar cancelación, renovación o vigencia actual.",
+      "fuentes": [
+        "HIST",
+        "HIST2",
+        "VIG",
+        "RE",
+        "TEMP",
+        "CAN",
+        "SUS",
+        "NEG",
+        "EXP"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "PE03",
+      "titulo": "Otro histórico",
+      "barrera": "51294 M-006635, Laboratorios Filaxis, vencido 17/06/2007; no CUM. Acta04/2014 40525 conceptúa IPP revisión diciembre2013; no documento final vigente, no copiar otras formas.",
+      "fuentes": [
+        "EXP",
+        "ACT",
+        "ACT2",
+        "CUM"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "PE04",
+      "titulo": "Norma contradictoria",
+      "barrera": "Norma diciembre2026 p67 admite polvo 300 mg inhalación e inyectable, solución nebulización5–10%; retirados p402 incluye inyectable200, solución inhalación300 y nebulización5–10%. Distinguir polvo de solución; contradicción exacta nebulización 5–10%, no usarla como presentación vigente.",
+      "fuentes": [
+        "NORM"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "PE05",
+      "titulo": "Disponibilidad por programa",
+      "barrera": "No coincidencia en abastecimiento ni MVND noviembre2026; documento territorial 2026 menciona suministro central de liofilizado 300 mg. Esto no acredita producto, lote, vía, registro o existencias en IPS; confirmar canal territorial y ficha del producto antes de administrar.",
+      "fuentes": [
+        "AB",
+        "MV",
+        "SECOP",
+        "CO"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "PE06",
+      "titulo": "Sal y base",
+      "barrera": "Acta y fichas documentan 300 mg isetionato/disetionato, no 300 mg base. Masas moleculares 592,68 y340,4: vial 300 mg sal equivale teóricamente a 172,3 mg base; 1 mg base ≈1,741 mg sal. No recalcular dosis por nombre abreviado sin confirmar unidad de fuente/producto.",
+      "fuentes": [
+        "ACT",
+        "ES",
+        "US",
+        "BASE",
+        "SALT"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "PE07",
+      "titulo": "Cutánea guía CO",
+      "barrera": "Lineamiento v4 2023 alternativa 3–4 mg/kg por dosis IM o IV, cuatro dosis en días alternos durante 5–7 días. Cuatro alternas día1,3,5,7: no interpretar como cuatro diarias ni 5–7 dosis. Acta histórica indica cutánea pero no establece la pauta en texto del concepto.",
+      "fuentes": [
+        "CO",
+        "ACT"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "PE08",
+      "titulo": "Cutánea OPS",
+      "barrera": "OPS 2022 L. guyanensis: condicional, baja certeza, IM 4–7 mg/kg por tres dosis cada72h; no diaria ni universal para otras especies. AEMPS cutánea 4 mg/kg tres dosis alternas IM/IV. Dosis/especie/intervalo difieren del lineamiento CO; revisión médica decide, no combinar.",
+      "fuentes": [
+        "OPS",
+        "OPSM",
+        "ES",
+        "CO"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "PE09",
+      "titulo": "Evidencia de intervalos",
+      "barrera": "Ensayo Surinam 163, 2×7 mg/kg en 3 días versus 3×4 mg/kg en 7, curación clínica a 6 semanas 39% versus49%, diferencia −9,6% IC90% −22,3 a3,2, margen15%; no probó no inferioridad. Ensayo Amazonas 159 evaluó 7 mg/kg a intervalos semanales, no cada72h. Colombia 1994 cuatro alternas 2 mg/kg cura84%; no extrapolar ni escoger pauta corta por comodidad.",
+      "fuentes": [
+        "SURI",
+        "AMAZ",
+        "CO94",
+        "OPS"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "PE10",
+      "titulo": "Cutánea difusa",
+      "barrera": "Manual OPS casos especiales: 2 mg/kg IV en 3–4 dosis alternas (opinión de expertos), distinto de localizada por L. guyanensis. Remitir a centro de referencia. No sustituir automáticamente ante falla.",
+      "fuentes": [
+        "OPSM"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "PE11",
+      "titulo": "Mucosa y visceral",
+      "barrera": "CO v4 mucosa alternativa de rescate 3–4 mg/kg, 7–10 dosis alternas; visceral segunda línea 3–4 mg/kg por 15 dosis. OPS no presenta pentamidina como opción habitual de mucosa o visceral en Américas; la preferencia liposomal no se reemplaza por antigüedad de indicación CO. Especialista, no activar.",
+      "fuentes": [
+        "CO",
+        "OPSM",
+        "ACT",
+        "R1"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "PE12",
+      "titulo": "Preparación IM/IV comparadores",
+      "barrera": "US 300 mg sal: IM profunda reconstituir 3 mL agua estéril; IV reconstituir 3–5 mL agua o glucosa5%, luego diluir en 50–250 mL glucosa5%; no salina inicial porque precipita. Infusión mínimo60 min (precauciones 60–120); AEMPS agua inicialmente, luego glucosa5% 50–250 mL o salina0,9% 150–300 mL. No considerar compatible salina en todo producto, no bolo.",
+      "fuentes": [
+        "US",
+        "ES"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "PE13",
+      "titulo": "Inhalación no intercambiable",
+      "barrera": "NebuPent 300 mg/6 mL agua estéril (50 mg/mL nominal), nebulizador Respirgard II, 300 mg cada4 semanas profilaxis Pneumocystis; no salina, no mezcla, no administración parenteral, no tratamiento agudo o leishmaniasis. No usar vial inhalado como inyectable ni viceversa.",
+      "fuentes": [
+        "INH",
+        "NIH",
+        "NORM"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "PE14",
+      "titulo": "Contraste Pneumocystis",
+      "barrera": "NIH VIH moderada-grave: alternativa 4 mg/kg IV diaria ≥60 min, 3 si toxicidad, duración21 días; ficha US 14–21 días. No corresponde a esquema de leishmaniasis. Inhalación solo profilaxis, no tratamiento; sin ruta específica de Pneumocystis en inventario, no crearla.",
+      "fuentes": [
+        "NIH",
+        "US",
+        "INH"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "PE15",
+      "titulo": "Riñón e hígado",
+      "barrera": "NIH OI CrCl<10/HD 4 mg/kg IV q48h; AEMPS PCP CrCl<10 diferencia por gravedad y dice no reducción en leishmaniasis; ficha US seguridad/eficacia de esquemas alternos renales/hepáticos no establecida. No importar ajuste renal de Pneumocystis a leishmaniasis ni presumir inocuidad.",
+      "fuentes": [
+        "NIHR",
+        "ES",
+        "US"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "PE16",
+      "titulo": "Glucemia y páncreas",
+      "barrera": "Hipoglucemia aguda grave por lesión de islotes e hiperinsulinemia; hiperglucemia/diabetes, incluso meses después y sin hipoglucemia previa. Glucosa basal/diaria y controles posteriores regulares; dolor abdominal intenso valorar pancreatitis. No limitar vigilancia a ingreso ni a glucemia baja.",
+      "fuentes": [
+        "US",
+        "ES",
+        "OPSM"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "PE17",
+      "titulo": "Hipotensión y vía",
+      "barrera": "Puede aparecer hipotensión grave desde primera dosis IM/IV, mayor con IV rápida. Paciente en decúbito, presión basal durante y después hasta estable, reanimación disponible. Extravasación puede causar necrosis; detener si ocurre y valorar localmente. Remitir a segundo nivel según OPS; no dosis desatendida sin capacidad.",
+      "fuentes": [
+        "US",
+        "ES",
+        "OPSM"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "PE18",
+      "titulo": "QT y electrolitos",
+      "barrera": "ECG basal y seguimiento, K/Mg/Ca, corregir alteraciones; bradicardia <50 y QT prolongado, fármacos QT. AEMPS QTc>500 ms considerar monitor continuo y >550 alternativa, no umbral universal sin contexto. CO ECG alterado remite y no administra pentamidina.",
+      "fuentes": [
+        "ES",
+        "CO",
+        "US"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "PE19",
+      "titulo": "Laboratorio e interacciones",
+      "barrera": "Renal y glucosa diarias durante pauta parenteral; hemograma/plaquetas, hepático, electrolitos antes/durante/después. AEMPS hemograma/urianálisis/electrolitos diarios, Ca semanal Mg dos/semana, hígado semanal si normal. Evitar nefrotóxicos concomitantes incluidos anfotericina y aminoglucósidos; incompatibilidad IV fluconazol/foscarnet, revisar QT.",
+      "fuentes": [
+        "US",
+        "ES",
+        "R2"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "PE20",
+      "titulo": "Gestación y pediatría",
+      "barrera": "Acta histórica contraindica embarazo y lactancia; CO no recomienda pentamidina durante embarazo, remite casos especiales. AEMPS solo si imprescindible; US PCP pediátrico >4 meses no prueba pauta cutánea; CO contempla alternativa <10 kg según edad/contexto. No iniciar automáticamente ni aplicar edad de PCP a leishmaniasis.",
+      "fuentes": [
+        "ACT",
+        "CO",
+        "ES",
+        "US",
+        "NIH"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "PE21",
+      "titulo": "Cierre",
+      "barrera": "Sin CUM actual, registro vigente verificado, ficha exacta del producto y conciliación de pauta, no activar cálculo, dilución, indicación o sustituciones. Mantener evidencia separada de interfaz clínica y priorizar remisión cuando no hay monitorización.",
+      "fuentes": [
+        "CUM",
+        "ACT",
+        "OPSM",
+        "R1"
+      ],
+      "estado": "pendiente de validación"
+    }
+  ],
+  "barreras": {
+    "PE01": false,
+    "PE02": false,
+    "PE03": false,
+    "PE04": false,
+    "PE05": false,
+    "PE06": false,
+    "PE07": false,
+    "PE08": false,
+    "PE09": false,
+    "PE10": false,
+    "PE11": false,
+    "PE12": false,
+    "PE13": false,
+    "PE14": false,
+    "PE15": false,
+    "PE16": false,
+    "PE17": false,
+    "PE18": false,
+    "PE19": false,
+    "PE20": false,
+    "PE21": false
+  }
+}
