@@ -1,0 +1,690 @@
+{
+  "version": 1,
+  "padre": "6a693bef6a71e0026fe705a659960917e136582b",
+  "solo_documental": true,
+  "aprobado": false,
+  "dosis_activadas": false,
+  "motor_modificado": false,
+  "rutas": [
+    [
+      "Consulta externa",
+      "Infecciones y exposiciones",
+      "Tuberculosis"
+    ],
+    [
+      "Salud territorial",
+      "Otros eventos de vigilancia",
+      "Tuberculosis"
+    ]
+  ],
+  "productos": [],
+  "temporales": [
+    {
+      "expediente": "20272629",
+      "registro": "INVIMA 2024M-0021449",
+      "producto": "ECOX 400 mg clorhidrato tableta recubierta",
+      "pagina": 84,
+      "cum": 0,
+      "estado": "Vigente temporalmente no comercializado",
+      "stock_confirmado": false,
+      "inserto_final_verificado": false
+    }
+  ],
+  "historicos": [
+    {
+      "expediente": "16111",
+      "registro": "M-04715-R1",
+      "vencimiento": "2012-02-08",
+      "pagina": 23,
+      "estado": "Vencido",
+      "cum": 0
+    },
+    {
+      "expediente": "224754",
+      "registro": "M-013366",
+      "vencimiento": "2009-07-21",
+      "pagina": 594,
+      "estado": "Vencido",
+      "cum": 0
+    },
+    {
+      "expediente": "1980739",
+      "registro": "M-004503",
+      "vencimiento": "2006-03-19",
+      "pagina": 643,
+      "estado": "Vencido",
+      "cum": 0
+    },
+    {
+      "expediente": "19908323",
+      "registro": "M-014614",
+      "vencimiento": "2010-09-13",
+      "pagina": 703,
+      "estado": "Vencido",
+      "cum": 0
+    },
+    {
+      "expediente": "19926047",
+      "registro": "2002M-0000909",
+      "vencimiento": "2012-03-13",
+      "pagina": 742,
+      "estado": "Vencido",
+      "cum": 0
+    }
+  ],
+  "combinaciones": [
+    {
+      "expediente": "20003165",
+      "registro": "INVIMA 2017M-0012420-R1",
+      "estado": "Vigente temporalmente no comercializado",
+      "pagina": 22,
+      "cum": 0
+    },
+    {
+      "expediente": "19997501",
+      "registro": "INVIMA 2009M-0009734",
+      "estado": "Vencido",
+      "pagina": 946,
+      "cum": 0
+    }
+  ],
+  "excluidos": [
+    {
+      "expediente": "19914681",
+      "producto": "CELECOXIB 200 MG CÁPSULAS",
+      "principios": [
+        "CELECOXIB"
+      ],
+      "filas": 3,
+      "cums": 3
+    },
+    {
+      "expediente": "19914682",
+      "producto": "CELECOXIB 100 MG CAPSULAS.",
+      "principios": [
+        "CELECOXIB"
+      ],
+      "filas": 3,
+      "cums": 3
+    },
+    {
+      "expediente": "19926701",
+      "producto": "CELECOXIB 200 MG CAPSULAS",
+      "principios": [
+        "CELECOXIB"
+      ],
+      "filas": 5,
+      "cums": 5
+    },
+    {
+      "expediente": "19933716",
+      "producto": "CELECOXIB 200 MG CÁPSULA.",
+      "principios": [
+        "CELECOXIB"
+      ],
+      "filas": 2,
+      "cums": 2
+    },
+    {
+      "expediente": "20064702",
+      "producto": "TAMSECOX 0.4 MG CAPSULA DE LIBERACIÓN MODIFICADA",
+      "principios": [
+        "TAMSULOSINA CLORHIDRATO"
+      ],
+      "filas": 152,
+      "cums": 38
+    },
+    {
+      "expediente": "20127514",
+      "producto": "CELECOXIB 200 MG CAPSULA",
+      "principios": [
+        "CELECOXIB"
+      ],
+      "filas": 2,
+      "cums": 2
+    },
+    {
+      "expediente": "20136000",
+      "producto": "CELECOXIB 200 MG",
+      "principios": [
+        "CELECOXIB"
+      ],
+      "filas": 36,
+      "cums": 9
+    }
+  ],
+  "consultas": {
+    "atc": 0,
+    "texto": 0,
+    "nombre_especifico": 0,
+    "directa_ocho": 0,
+    "nombre_amplio_filas": 203,
+    "nombre_amplio_cums": 62,
+    "excluidos_expedientes": 7
+  },
+  "conteo": {
+    "nuevos_acumulado": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "acumulado": [
+      852,
+      6331,
+      4590,
+      102
+    ]
+  },
+  "comparadores": {
+    "norma_tableta_mg": 400,
+    "jarabe_mgml": 40,
+    "co_ped_mg": 100,
+    "adulto_mgkg": [
+      15,
+      20
+    ],
+    "ped_mgkg": [
+      15,
+      20,
+      25
+    ],
+    "corte_kg": 25,
+    "acta_peso_min_diario": 40,
+    "acta_peso_min_intermitente": 25,
+    "acta_diario_tabletas": [
+      2,
+      3,
+      4
+    ],
+    "transitoria_tabletas": [
+      2,
+      2,
+      3
+    ],
+    "co_ped_tabletas": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "co_renal_lt": 30,
+    "acta_renal_texto_mg": [
+      15,
+      20
+    ],
+    "acta_renal_unidad_literal": "mg cada 48 horas",
+    "oms_renal_mgkg": [
+      15,
+      25
+    ],
+    "renal_frec_semanal": 3,
+    "acta_renal_bandas": [
+      [
+        20,
+        50
+      ],
+      [
+        10,
+        20
+      ],
+      [
+        0,
+        10
+      ]
+    ],
+    "acta_intermitente_max_mg": 2500,
+    "acta_intermitente_tabletas": [
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "acta_edad_visual": 6,
+    "us_edad": 13,
+    "control_visual_sem": [
+      4,
+      2
+    ],
+    "antiacido_h": [
+      1,
+      4
+    ],
+    "meta_estudios": 22,
+    "meta_total": 260430,
+    "meta_incidencia_pct": 1.54,
+    "meta_ci": [
+      0.81,
+      2.49
+    ],
+    "meta_i2": 98.2,
+    "meta_renal_or": 3.73,
+    "meta_renal_ci": [
+      1.78,
+      7.83
+    ],
+    "meta_recuperacion_pct": 52.4,
+    "low_dose_casos": [
+      3,
+      415
+    ],
+    "abast_estado_fecha": "2025-07-31",
+    "mvnd_estado": "Excluido",
+    "activar_400_stock": false,
+    "activar_100_stock": false,
+    "equivalencia_sal_base": false,
+    "corregir_unidad_renal_sin_fuente": false,
+    "autorizar_dosis_transitoria_25kg": false,
+    "ignorar_visual": false,
+    "reinicio_automatico": false,
+    "omitir_e_automatico": false,
+    "monoterapia_activa": false
+  },
+  "hallazgos": [
+    {
+      "id": "EMB01",
+      "tema": "CUM y registro",
+      "barrera": "Cero filas por ATC J04AK02, texto español/inglés, nombres específicos y consulta directa de ocho expedientes. ECOX 20272629 INVIMA 2024M-0021449, clorhidrato 400 mg tableta recubierta, Vesalius; vigente temporalmente no comercializado, p.84. Ausencia de CUM no significa registro inexistente ni stock cero en todos los canales.",
+      "fuentes": [
+        "CUM",
+        "TEMP",
+        "REG24",
+        "ACT25"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "EMB02",
+      "tema": "Nombres falsos positivos",
+      "barrera": "ECOX como fragmento de nombre recupera 203 filas/62 CUM de siete expedientes, principios celecoxib y tamsulosina; no recupera etambutol. Excluir todos; no añadir al acumulado.",
+      "fuentes": [
+        "CUM"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "EMB03",
+      "tema": "Históricos y combinaciones",
+      "barrera": "Cinco monocomponentes vencidos sin CUM; 1980739 decía equivalente a 400 mg base, no igualar al clorhidrato 400 de ECOX. FORECOX-TRAC 20003165 combinación RHZE temporal vigente p.22; 19997501 combinación vencida p.946; no incorporarlas al inventario mono. Los otros estados no aportan nuevo mono.",
+      "fuentes": [
+        "VEN",
+        "TEMP",
+        "REN",
+        "NEG",
+        "CAN",
+        "SUS",
+        "VIG"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "EMB04",
+      "tema": "Cronología vital no disponible",
+      "barrera": "Acta 04/2023 recomendó inclusión temporal de 400 mg sin registro vigente entonces; registro ECOX mayo 2024; Acta10/2025 §3.1.12.2 recomienda exclusión (solicitud dice inclusión pero concepto y conclusión exclusión). MVND noviembre 2026 p.26 n.104 excluido. No afirmar hoy vía de importación excepcional vigente por Acta 2023.",
+      "fuentes": [
+        "ACT23",
+        "REG24",
+        "ACT25",
+        "MVND"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "EMB05",
+      "tema": "Abastecimiento y discrepancia temporal",
+      "barrera": "Acta2025 titular informó/proyectó 225.600 unidades julio–octubre comercial, institucional junio–septiembre, capacidad 225.000, ventas SISMED marzo 3.810 cajas de30 frente a 630 promedio mayo; datos históricos, no sumar canales ni asumir existencias. Noviembre y diciembre2026 dicen no desabastecido con última fecha 31/07/2025; diciembre p.91 n.139; estado temporal no comercializado reciente y cero CUM. No resolver discrepancia afirmando disponibilidad ni desabastecimiento nacional actual; verificar programa territorial, proveedor y presentación.",
+      "fuentes": [
+        "ACT25",
+        "ABAST",
+        "ABNOV",
+        "TEMP",
+        "CUM"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "EMB06",
+      "tema": "Presentaciones nacionales",
+      "barrera": "Norma 4.1.1.4.N10 clorhidrato jarabe200 mg/5mL =40 mg/mL y tableta400 mg; CO tabla29 pediátrica100 mg. Ningún CUM de esas formas identificado. No hacer suspensiones improvisadas ni transferir dosis de 400 mg base histórico a 400 mg sal; farmacia debe confirmar forma y concentración.",
+      "fuentes": [
+        "NOR",
+        "CUM",
+        "CO",
+        "VEN"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "EMB07",
+      "tema": "Dosis inicial",
+      "barrera": "CO tabla26 adulto y niño≥25kg 15 (15–20) mg/kg/día, tabla27 niño<25kg 20 (15–25); Acta2021 400 mg inicial 15–20 mg/kg/día, bandas40–54/55–80/>80: 2/3/4 tabletas; no permite ajustes adecuados <40 kg. No usar pauta de retratamiento histórica (25 mg/kg 60 días luego15) sin sensibilidad y criterio experto.",
+      "fuentes": [
+        "ACT21",
+        "CO",
+        "OMS"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "EMB08",
+      "tema": "Transitorio y límites",
+      "barrera": "Res.2451 mono400 mg bandas25–39/40–54/≥55: 2/2/3 tabletas =800/800/1.200 mg. A25kg 32 mg/kg excede rango15–20 y acta no considera tableta adecuada <40kg. A40kg20 exactos; a55kg21,82 supera20. No redondear ni individualizar sin resolución del programa; no sustituir 400 por 100 mediante conteo sin validar presentación.",
+      "fuentes": [
+        "CO",
+        "CO24",
+        "ACT21"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "EMB09",
+      "tema": "Dosis fija pediátrica",
+      "barrera": "CO tabla29 E100 mg, bandas4–7/8–11/12–15/16–20/21–24: 1/2/3/4/5. A4kg25 mg/kg, a7kg14,29 debajo de15; a8kg25. Peso fraccionario y <4kg no definidos en tabla. No extrapolar 400 mg, priorizar forma pediátrica y verificar dosis por peso con programa.",
+      "fuentes": [
+        "CO",
+        "ACT21",
+        "PQ100"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "EMB10",
+      "tema": "Función renal: discrepancia literal",
+      "barrera": "Acta2021 tabla CrCl<30 imprime 15–20 mg cada48h, sin /kg. No completar unidad por conjetura. Alternativa acta CrCl20–50 normal,10–20 7,5–15 mg/kg/día,<10 5–7,5 mg/kg/día; solapa exacto20 y contradice umbral <30 de ajuste por intervalo. CO mantiene dosis por peso tres veces/semana bajo30 y posdiálisis, exacto30 no explícito. OMS y PQ 15–25 mg/kg/dosis tres veces/semana, después de diálisis; evaluación renal/monitorización, no activar regla ambigua.",
+      "fuentes": [
+        "ACT21",
+        "CO",
+        "RENAL",
+        "PQ100",
+        "PQ400"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "EMB11",
+      "tema": "Régimen intermitente",
+      "barrera": "Acta 20–35 mg/kg tres veces/semana máximo2,5g; bandas25–34/35–49/50–64/65–79/≥80: 2/3/4/5/6 tabletas400, no adecuado <25kg. No confundir pauta intermitente histórica con ajuste renal ni sustituir esquema diario nacional (56 o 48 dosis intensivas).",
+      "fuentes": [
+        "ACT21",
+        "CO",
+        "CO24"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "EMB12",
+      "tema": "Edad y capacidad de prueba visual",
+      "barrera": "Acta2021 usualmente no recomienda en menores de6 o quienes no pueden controlar visión, evidencia hasta13 insuficiente; US no recomienda <13 y CI incapacidad de reportar. OMS usa en todas edades cuando indicado, riesgo bajo con dosis recomendada por 2 meses, pruebas adaptadas. CO prevé E desde4kg. No excluir automáticamente un niño por edad ni aplicar contraindicaciones extranjeras como norma local; asegurar alternativa y seguimiento especializado.",
+      "fuentes": [
+        "ACT21",
+        "US",
+        "PED",
+        "CO"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "EMB13",
+      "tema": "Fraccionamiento y administración",
+      "barrera": "Acta tableta400 no adecuada <40kg día ni <25kg intermitente. PQ400 Cadila permite dispersar tableta propia en10mL y medir volumen; PQ100 presentación específica. ECOX recubierta y norma jarabe no prueban equivalencia de formulación, exactitud o estabilidad. Vía oral con o sin comida; no copiar método de otra marca.",
+      "fuentes": [
+        "ACT21",
+        "PQ400",
+        "PQ100",
+        "ACT25",
+        "NOR"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "EMB14",
+      "tema": "Vigilancia ocular",
+      "barrera": "Acta basal y cada4 semanas agudeza visual, color y oftalmoscopia, cada2 semanas si defecto visual previo o renal, más si precisa. OMS basal y mensual, cada ojo separado y juntos; PQ riesgo cada2–3 semanas. Documentar síntomas, visión por ojo, color rojo-verde, campos cuando indicado y referir si no es medible. Retinopatía diabética/neuritis óptica contraindicadas en acta salvo valoración médica.",
+      "fuentes": [
+        "ACT21",
+        "OMSP",
+        "PQ100",
+        "US",
+        "DM"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "EMB15",
+      "tema": "Toxicidad y acción inmediata",
+      "barrera": "Visión borrosa, menor agudeza, escotoma, alteración de color o campo o dolor ocular durante terapia: suspender E de inmediato y evaluación urgente por oftalmología y equipo TB para ajustar régimen completo; puede ser unilateral o bilateral, irreversible. No demorar por ausencia de dolor ni reiniciar sin especialista. Diferenciar manifestaciones de TB meníngea y otras causas; no usar OCT casero como sustituto.",
+      "fuentes": [
+        "ACT21",
+        "OMSP",
+        "US"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "EMB16",
+      "tema": "Magnitud de riesgo",
+      "barrera": "Metaanálisis 2026 22 estudios 260.430 participantes combinados, incidencia agrupada neuropatía1,54% (IC95%0,81–2,49, I²98,2%), renal OR3,73 (1,78–7,83); recuperación visual52,4%. No convertir estimado heterogéneo en riesgo individual. Cohorte 2016 dosis≤15 mg/kg 3/415 casos (0,7%) incluyó TB y micobacterias no tuberculosas; riesgo no cero a dosis baja. Monitorización no se elimina.",
+      "fuentes": [
+        "META",
+        "LOW",
+        "ACT21",
+        "OMSP"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "EMB17",
+      "tema": "Hepática, embarazo y lactancia",
+      "barrera": "Acta no ajuste hepático aislado, vigilar en uso prolongado; no implica ausencia de hepatotoxicidad. Embarazo/lactancia balance riesgo-beneficio; CO mismo esquema gestación y control obstétrico, CDC permite lactancia con primera línea (no tratamiento del lactante). Evaluar régimen completo y compromiso renal concomitante.",
+      "fuentes": [
+        "ACT21",
+        "CO",
+        "GEST",
+        "OMSP"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "EMB18",
+      "tema": "Interacciones y otros eventos",
+      "barrera": "Antiácidos reducen absorción: Acta al menos1h después si antiácido general, hidróxido aluminio separar al menos4h después de E; OMS coincide aluminio4h. Disulfiram posible aumento toxicidad ocular, etionamida adición neuro/hepática, uricosúricos e hiperuricemia/gota. Vigilar diabetes y neuropatía, función renal y otros fármacos; no extrapolar contraindicaciones de pirazinamida.",
+      "fuentes": [
+        "ACT21",
+        "OMSP",
+        "US",
+        "DM"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "EMB19",
+      "tema": "Resistencia y reposición del cuarto fármaco",
+      "barrera": "E protege contra resistencia inicial a H en esquema completo. CO2451 excepción RHZ sólo con H y R sensibles acreditadas, si desconocida alternativa programa con quinolona; al disponer E integrarlo según227 y retirar quinolona como indica norma. No inferir H sensible por R sensible ni sumar E si ya RHZE. OMS E grupo C en régimen prolongado resistente; no extrapolar a todo esquema ni monoterapia.",
+      "fuentes": [
+        "CO",
+        "CO24",
+        "OMS",
+        "RES"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "EMB20",
+      "tema": "Duración y alternativa pediátrica",
+      "barrera": "CO E en fase intensiva del esquema sensible, no añadir prolongación rutinaria. OMS esquema corto pediátrico no grave 2HRZ(E)/2HR, E condicionado por VIH y resistencia; criterios nacionales operativos pendientes según mapa TB. No retirar por edad, indisponibilidad o falta de prueba sin plan; no activar indicaciones de micobacterias no tuberculosas por evidencia de toxicidad.",
+      "fuentes": [
+        "CO",
+        "CO24",
+        "SHORT",
+        "OMS",
+        "PED",
+        "LOW"
+      ],
+      "estado": "pendiente de validación"
+    }
+  ],
+  "barreras": {
+    "EMB01": false,
+    "EMB02": false,
+    "EMB03": false,
+    "EMB04": false,
+    "EMB05": false,
+    "EMB06": false,
+    "EMB07": false,
+    "EMB08": false,
+    "EMB09": false,
+    "EMB10": false,
+    "EMB11": false,
+    "EMB12": false,
+    "EMB13": false,
+    "EMB14": false,
+    "EMB15": false,
+    "EMB16": false,
+    "EMB17": false,
+    "EMB18": false,
+    "EMB19": false,
+    "EMB20": false
+  },
+  "fuentes": {
+    "CUM": {
+      "titulo": "Datos Abiertos INVIMA CUM, consulta 02/01/2027",
+      "url": "https://www.datos.gov.co/resource/i7cb-raxc.json"
+    },
+    "VIG": {
+      "titulo": "INVIMA registros vigentes noviembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146422"
+    },
+    "TEMP": {
+      "titulo": "INVIMA temporalmente no comercializados noviembre 2026 pp.22,84",
+      "url": "https://www.invima.gov.co/biblioteca/download/146420"
+    },
+    "VEN": {
+      "titulo": "INVIMA vencidos noviembre 2026 pp.23,594,643,703,742,946",
+      "url": "https://www.invima.gov.co/biblioteca/download/146421"
+    },
+    "NEG": {
+      "titulo": "INVIMA negados noviembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146418"
+    },
+    "REN": {
+      "titulo": "INVIMA en renovación noviembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146417"
+    },
+    "CAN": {
+      "titulo": "INVIMA cancelados noviembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146416"
+    },
+    "SUS": {
+      "titulo": "INVIMA suspendidos noviembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146419"
+    },
+    "NOR": {
+      "titulo": "INVIMA norma farmacológica diciembre 2026, p.50",
+      "url": "https://www.invima.gov.co/biblioteca/download/145976#page=50"
+    },
+    "MVND": {
+      "titulo": "INVIMA vitales no disponibles fecha interna 12/11/2026, excluidos n.104 p.26",
+      "url": "https://www.invima.gov.co/biblioteca/download/146189#page=26"
+    },
+    "ABAST": {
+      "titulo": "INVIMA abastecimiento diciembre 2026 p.91 n.139, fecha de estado 31/07/2025",
+      "url": "https://www.invima.gov.co/biblioteca/download/146502#page=91"
+    },
+    "ABNOV": {
+      "titulo": "INVIMA abastecimiento noviembre 2026 p.79 n.139",
+      "url": "https://www.invima.gov.co/biblioteca/download/146334#page=79"
+    },
+    "ACT21": {
+      "titulo": "INVIMA Acta 10/2021 §3.1.13.1, radicado 2017091884, pp.246–251",
+      "url": "https://intranet.invima.gov.co/invima_website/static/attachments/medicamentos_sala_especializada_medicamentos_sintesis/Acta_20No._2010_20de_202021_20SEM_1.pdf#page=246"
+    },
+    "ACT23": {
+      "titulo": "INVIMA Acta 04/2023 SEM séptima parte, p.5, inclusión temporal",
+      "url": "https://www.invima.gov.co/biblioteca/download/122630#page=5"
+    },
+    "ACT25": {
+      "titulo": "INVIMA Acta 10/2025 SEMPB tercera parte §3.1.12.2, radicado 20251110676, pp.38–41",
+      "url": "https://www.invima.gov.co/biblioteca/download/122929#page=38"
+    },
+    "REG24": {
+      "titulo": "INVIMA registros mayo 2024, ECOX 20272629",
+      "url": "https://webservice.invima.gov.co/registros/202405.htm"
+    },
+    "CO": {
+      "titulo": "Resolución 227/2020 tablas 16,26–29, cap.4",
+      "url": "https://normograma.supersalud.gov.co/compilacion/docs/resolucion_minsaludps_0227_2020.htm"
+    },
+    "CO24": {
+      "titulo": "Resolución 2451/2024 art.1 alternativas y restablecimiento E",
+      "url": "https://normograma.supersalud.gov.co/compilacion/docs/resolucion_minsaludps_2451_2024.htm"
+    },
+    "OMS": {
+      "titulo": "OMS tratamiento y atención de TB edición 2026",
+      "url": "https://www.who.int/publications/i/item/9789240125124"
+    },
+    "OMSP": {
+      "titulo": "OMS manual tratamiento 2025, monografía p.280",
+      "url": "https://tbksp.who.int/sites/default/files/2025-06/3332%20HANDBOOK%20Module%204%20210525%20ACCESSIBLE%20ELECTRONIC.pdf#page=280"
+    },
+    "RENAL": {
+      "titulo": "OMS situaciones especiales, renal/hepática",
+      "url": "https://tbksp.who.int/en/node/3025"
+    },
+    "PED": {
+      "titulo": "OMS neuritis óptica pediátrica §5.2.10.3",
+      "url": "https://tbksp.who.int/en/node/2156"
+    },
+    "PQ100": {
+      "titulo": "OMS precalificación TB226 100 mg, Macleods, abril 2021",
+      "url": "https://extranet.who.int/prequal/sites/default/files/whopar_files/TB226part4v2.pdf#page=3"
+    },
+    "PQ400": {
+      "titulo": "OMS precalificación TB008 400 mg, Cadila, enero 2021",
+      "url": "https://extranet.who.int/prequal/sites/default/files/whopar_files/TB008part4v2WHO.pdf#page=3"
+    },
+    "US": {
+      "titulo": "DailyMed etambutol clorhidrato, vigilancia y contraindicaciones",
+      "url": "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e0d4a594-d3e0-47b0-9f11-f4dbd4552d5a"
+    },
+    "GEST": {
+      "titulo": "CDC TB durante embarazo y lactancia",
+      "url": "https://www.cdc.gov/tb/hcp/clinical-care/pregnancy.html"
+    },
+    "DM": {
+      "titulo": "OMS tuberculosis y diabetes, riesgo ocular",
+      "url": "https://tbksp.who.int/en/node/2896"
+    },
+    "RES": {
+      "titulo": "OMS regímenes prolongados TB farmacorresistente",
+      "url": "https://tbksp.who.int/en/node/3037"
+    },
+    "META": {
+      "titulo": "Alessa et al., 2026, revisión sistemática y metaanálisis PMID42293031, DOI 10.3389/fopht.2026.1818640",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42293031/"
+    },
+    "LOW": {
+      "titulo": "Incidence of toxic optic neuropathy with low-dose ethambutol, 2016, PMID26792482",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26792482/"
+    },
+    "SHORT": {
+      "titulo": "OMS esquemas de cuatro meses, criterios pediátricos",
+      "url": "https://tbksp.who.int/en/node/2963"
+    }
+  },
+  "referencias": {
+    "R1": {
+      "archivo": "tuberculosis-candidato-matriz-v1.json",
+      "sha": "f3da6253003a0041efded79d6ea00cd75a12cb1a"
+    },
+    "R2": {
+      "archivo": "vademecum-pirazinamida-colombia.json",
+      "sha": "7cceec4eadeb082b17666e40a1496c640253991f"
+    },
+    "R3": {
+      "archivo": "vademecum-isoniazida-colombia.json",
+      "sha": "956e1a82e0bdf60007c100561f0f01c0ed1befbb"
+    }
+  }
+}
