@@ -1,0 +1,1038 @@
+{
+  "version": 1,
+  "fecha": "2027-01-02",
+  "padre": "c0f158733fd3e508e0b2e385a499ac1b08a79d70",
+  "solo_documental": true,
+  "aprobado": false,
+  "dosis_activadas": false,
+  "motor_modificado": false,
+  "rutas": [
+    [
+      "Consulta externa",
+      "Infecciones y exposiciones",
+      "Leishmaniasis"
+    ],
+    [
+      "Salud territorial",
+      "Vectores",
+      "Leishmaniasis"
+    ]
+  ],
+  "conteo": {
+    "raw": 25,
+    "control": 25,
+    "alterno": 25,
+    "hydrate": 25,
+    "cum": 25,
+    "activos": 7,
+    "muestras": 3,
+    "expedientes": 2,
+    "historicos": 19,
+    "nuevos_acumulado": [
+      2,
+      25,
+      7,
+      1
+    ]
+  },
+  "productos": [
+    {
+      "cum": "19922528-1",
+      "expediente": "19922528",
+      "producto": "PENTOXIFILINA TABLETAS DE LIBERACIÓN PROLONGADA X 400MG",
+      "registro": "INVIMA 2022M-0000546-R3",
+      "titular": "GENFAR S.A",
+      "mg": 400,
+      "unidades": 20,
+      "via": "ORAL",
+      "forma": "TABLETA DE LIBERACION PROLONGADA",
+      "estado": "Activo",
+      "muestra": "No",
+      "stock": false,
+      "inserto_final": false
+    },
+    {
+      "cum": "19922528-2",
+      "expediente": "19922528",
+      "producto": "PENTOXIFILINA TABLETAS DE LIBERACIÓN PROLONGADA X 400MG",
+      "registro": "INVIMA 2022M-0000546-R3",
+      "titular": "GENFAR S.A",
+      "mg": 400,
+      "unidades": 30,
+      "via": "ORAL",
+      "forma": "TABLETA DE LIBERACION PROLONGADA",
+      "estado": "Activo",
+      "muestra": "No",
+      "stock": false,
+      "inserto_final": false
+    },
+    {
+      "cum": "19952616-1",
+      "expediente": "19952616",
+      "producto": "PENTOXIFILINA 400 MG",
+      "registro": "INVIMA 2023M-0004953-R2",
+      "titular": "TECNOQUIMICAS S.A.",
+      "mg": 400,
+      "unidades": 2,
+      "via": "ORAL",
+      "forma": "TABLETA DE LIBERACION PROLONGADA",
+      "estado": "Inactivo",
+      "muestra": "No",
+      "stock": false,
+      "inserto_final": false
+    },
+    {
+      "cum": "19952616-2",
+      "expediente": "19952616",
+      "producto": "PENTOXIFILINA 400 MG",
+      "registro": "INVIMA 2023M-0004953-R2",
+      "titular": "TECNOQUIMICAS S.A.",
+      "mg": 400,
+      "unidades": 4,
+      "via": "ORAL",
+      "forma": "TABLETA DE LIBERACION PROLONGADA",
+      "estado": "Inactivo",
+      "muestra": "No",
+      "stock": false,
+      "inserto_final": false
+    },
+    {
+      "cum": "19952616-3",
+      "expediente": "19952616",
+      "producto": "PENTOXIFILINA 400 MG",
+      "registro": "INVIMA 2023M-0004953-R2",
+      "titular": "TECNOQUIMICAS S.A.",
+      "mg": 400,
+      "unidades": 5,
+      "via": "ORAL",
+      "forma": "TABLETA DE LIBERACION PROLONGADA",
+      "estado": "Inactivo",
+      "muestra": "No",
+      "stock": false,
+      "inserto_final": false
+    },
+    {
+      "cum": "19952616-4",
+      "expediente": "19952616",
+      "producto": "PENTOXIFILINA 400 MG",
+      "registro": "INVIMA 2023M-0004953-R2",
+      "titular": "TECNOQUIMICAS S.A.",
+      "mg": 400,
+      "unidades": 6,
+      "via": "ORAL",
+      "forma": "TABLETA DE LIBERACION PROLONGADA",
+      "estado": "Inactivo",
+      "muestra": "No",
+      "stock": false,
+      "inserto_final": false
+    },
+    {
+      "cum": "19952616-5",
+      "expediente": "19952616",
+      "producto": "PENTOXIFILINA 400 MG",
+      "registro": "INVIMA 2023M-0004953-R2",
+      "titular": "TECNOQUIMICAS S.A.",
+      "mg": 400,
+      "unidades": 8,
+      "via": "ORAL",
+      "forma": "TABLETA DE LIBERACION PROLONGADA",
+      "estado": "Inactivo",
+      "muestra": "No",
+      "stock": false,
+      "inserto_final": false
+    },
+    {
+      "cum": "19952616-6",
+      "expediente": "19952616",
+      "producto": "PENTOXIFILINA 400 MG",
+      "registro": "INVIMA 2023M-0004953-R2",
+      "titular": "TECNOQUIMICAS S.A.",
+      "mg": 400,
+      "unidades": 10,
+      "via": "ORAL",
+      "forma": "TABLETA DE LIBERACION PROLONGADA",
+      "estado": "Inactivo",
+      "muestra": "No",
+      "stock": false,
+      "inserto_final": false
+    },
+    {
+      "cum": "19952616-7",
+      "expediente": "19952616",
+      "producto": "PENTOXIFILINA 400 MG",
+      "registro": "INVIMA 2023M-0004953-R2",
+      "titular": "TECNOQUIMICAS S.A.",
+      "mg": 400,
+      "unidades": 16,
+      "via": "ORAL",
+      "forma": "TABLETA DE LIBERACION PROLONGADA",
+      "estado": "Inactivo",
+      "muestra": "No",
+      "stock": false,
+      "inserto_final": false
+    },
+    {
+      "cum": "19952616-8",
+      "expediente": "19952616",
+      "producto": "PENTOXIFILINA 400 MG",
+      "registro": "INVIMA 2023M-0004953-R2",
+      "titular": "TECNOQUIMICAS S.A.",
+      "mg": 400,
+      "unidades": 20,
+      "via": "ORAL",
+      "forma": "TABLETA DE LIBERACION PROLONGADA",
+      "estado": "Inactivo",
+      "muestra": "No",
+      "stock": false,
+      "inserto_final": false
+    },
+    {
+      "cum": "19952616-9",
+      "expediente": "19952616",
+      "producto": "PENTOXIFILINA 400 MG",
+      "registro": "INVIMA 2023M-0004953-R2",
+      "titular": "TECNOQUIMICAS S.A.",
+      "mg": 400,
+      "unidades": 24,
+      "via": "ORAL",
+      "forma": "TABLETA DE LIBERACION PROLONGADA",
+      "estado": "Inactivo",
+      "muestra": "No",
+      "stock": false,
+      "inserto_final": false
+    },
+    {
+      "cum": "19952616-10",
+      "expediente": "19952616",
+      "producto": "PENTOXIFILINA 400 MG",
+      "registro": "INVIMA 2023M-0004953-R2",
+      "titular": "TECNOQUIMICAS S.A.",
+      "mg": 400,
+      "unidades": 30,
+      "via": "ORAL",
+      "forma": "TABLETA DE LIBERACION PROLONGADA",
+      "estado": "Activo",
+      "muestra": "Si",
+      "stock": false,
+      "inserto_final": false
+    },
+    {
+      "cum": "19952616-11",
+      "expediente": "19952616",
+      "producto": "PENTOXIFILINA 400 MG",
+      "registro": "INVIMA 2023M-0004953-R2",
+      "titular": "TECNOQUIMICAS S.A.",
+      "mg": 400,
+      "unidades": 32,
+      "via": "ORAL",
+      "forma": "TABLETA DE LIBERACION PROLONGADA",
+      "estado": "Inactivo",
+      "muestra": "No",
+      "stock": false,
+      "inserto_final": false
+    },
+    {
+      "cum": "19952616-12",
+      "expediente": "19952616",
+      "producto": "PENTOXIFILINA 400 MG",
+      "registro": "INVIMA 2023M-0004953-R2",
+      "titular": "TECNOQUIMICAS S.A.",
+      "mg": 400,
+      "unidades": 40,
+      "via": "ORAL",
+      "forma": "TABLETA DE LIBERACION PROLONGADA",
+      "estado": "Inactivo",
+      "muestra": "No",
+      "stock": false,
+      "inserto_final": false
+    },
+    {
+      "cum": "19952616-13",
+      "expediente": "19952616",
+      "producto": "PENTOXIFILINA 400 MG",
+      "registro": "INVIMA 2023M-0004953-R2",
+      "titular": "TECNOQUIMICAS S.A.",
+      "mg": 400,
+      "unidades": 500,
+      "via": "ORAL",
+      "forma": "TABLETA DE LIBERACION PROLONGADA",
+      "estado": "Inactivo",
+      "muestra": "No",
+      "stock": false,
+      "inserto_final": false
+    },
+    {
+      "cum": "19952616-14",
+      "expediente": "19952616",
+      "producto": "PENTOXIFILINA 400 MG",
+      "registro": "INVIMA 2023M-0004953-R2",
+      "titular": "TECNOQUIMICAS S.A.",
+      "mg": 400,
+      "unidades": 1000,
+      "via": "ORAL",
+      "forma": "TABLETA DE LIBERACION PROLONGADA",
+      "estado": "Inactivo",
+      "muestra": "No",
+      "stock": false,
+      "inserto_final": false
+    },
+    {
+      "cum": "19952616-15",
+      "expediente": "19952616",
+      "producto": "PENTOXIFILINA 400 MG",
+      "registro": "INVIMA 2023M-0004953-R2",
+      "titular": "TECNOQUIMICAS S.A.",
+      "mg": 400,
+      "unidades": 30,
+      "via": "ORAL",
+      "forma": "TABLETA DE LIBERACION PROLONGADA",
+      "estado": "Activo",
+      "muestra": "Si",
+      "stock": false,
+      "inserto_final": false
+    },
+    {
+      "cum": "19952616-16",
+      "expediente": "19952616",
+      "producto": "PENTOXIFILINA 400 MG",
+      "registro": "INVIMA 2023M-0004953-R2",
+      "titular": "TECNOQUIMICAS S.A.",
+      "mg": 400,
+      "unidades": 4,
+      "via": "ORAL",
+      "forma": "TABLETA DE LIBERACION PROLONGADA",
+      "estado": "Inactivo",
+      "muestra": "No",
+      "stock": false,
+      "inserto_final": false
+    },
+    {
+      "cum": "19952616-17",
+      "expediente": "19952616",
+      "producto": "PENTOXIFILINA 400 MG",
+      "registro": "INVIMA 2023M-0004953-R2",
+      "titular": "TECNOQUIMICAS S.A.",
+      "mg": 400,
+      "unidades": 8,
+      "via": "ORAL",
+      "forma": "TABLETA DE LIBERACION PROLONGADA",
+      "estado": "Inactivo",
+      "muestra": "No",
+      "stock": false,
+      "inserto_final": false
+    },
+    {
+      "cum": "19952616-18",
+      "expediente": "19952616",
+      "producto": "PENTOXIFILINA 400 MG",
+      "registro": "INVIMA 2023M-0004953-R2",
+      "titular": "TECNOQUIMICAS S.A.",
+      "mg": 400,
+      "unidades": 8,
+      "via": "ORAL",
+      "forma": "TABLETA DE LIBERACION PROLONGADA",
+      "estado": "Inactivo",
+      "muestra": "No",
+      "stock": false,
+      "inserto_final": false
+    },
+    {
+      "cum": "19952616-19",
+      "expediente": "19952616",
+      "producto": "PENTOXIFILINA 400 MG",
+      "registro": "INVIMA 2023M-0004953-R2",
+      "titular": "TECNOQUIMICAS S.A.",
+      "mg": 400,
+      "unidades": 16,
+      "via": "ORAL",
+      "forma": "TABLETA DE LIBERACION PROLONGADA",
+      "estado": "Inactivo",
+      "muestra": "No",
+      "stock": false,
+      "inserto_final": false
+    },
+    {
+      "cum": "19952616-20",
+      "expediente": "19952616",
+      "producto": "PENTOXIFILINA 400 MG",
+      "registro": "INVIMA 2023M-0004953-R2",
+      "titular": "TECNOQUIMICAS S.A.",
+      "mg": 400,
+      "unidades": 24,
+      "via": "ORAL",
+      "forma": "TABLETA DE LIBERACION PROLONGADA",
+      "estado": "Inactivo",
+      "muestra": "No",
+      "stock": false,
+      "inserto_final": false
+    },
+    {
+      "cum": "19952616-21",
+      "expediente": "19952616",
+      "producto": "PENTOXIFILINA 400 MG",
+      "registro": "INVIMA 2023M-0004953-R2",
+      "titular": "TECNOQUIMICAS S.A.",
+      "mg": 400,
+      "unidades": 30,
+      "via": "ORAL",
+      "forma": "TABLETA DE LIBERACION PROLONGADA",
+      "estado": "Activo",
+      "muestra": "No",
+      "stock": false,
+      "inserto_final": false
+    },
+    {
+      "cum": "19952616-22",
+      "expediente": "19952616",
+      "producto": "PENTOXIFILINA 400 MG",
+      "registro": "INVIMA 2023M-0004953-R2",
+      "titular": "TECNOQUIMICAS S.A.",
+      "mg": 400,
+      "unidades": 30,
+      "via": "ORAL",
+      "forma": "TABLETA DE LIBERACION PROLONGADA",
+      "estado": "Activo",
+      "muestra": "No",
+      "stock": false,
+      "inserto_final": false
+    },
+    {
+      "cum": "19952616-23",
+      "expediente": "19952616",
+      "producto": "PENTOXIFILINA 400 MG",
+      "registro": "INVIMA 2023M-0004953-R2",
+      "titular": "TECNOQUIMICAS S.A.",
+      "mg": 400,
+      "unidades": 10,
+      "via": "ORAL",
+      "forma": "TABLETA DE LIBERACION PROLONGADA",
+      "estado": "Activo",
+      "muestra": "Si",
+      "stock": false,
+      "inserto_final": false
+    }
+  ],
+  "historicos": [
+    {
+      "expediente": "13822",
+      "producto": "Perivax-R 400",
+      "estado": "Vencido",
+      "pagina": "21",
+      "fuente": "EXP",
+      "cum": 0
+    },
+    {
+      "expediente": "35945",
+      "producto": "Trental ampollas 100 mg/5 mL",
+      "estado": "Vencido 2010-05-19",
+      "pagina": "117",
+      "fuente": "EXP",
+      "cum": 0
+    },
+    {
+      "expediente": "51792",
+      "producto": "Pentoxil 400",
+      "estado": "Vencido",
+      "pagina": "361",
+      "fuente": "EXP",
+      "cum": 0
+    },
+    {
+      "expediente": "201393",
+      "producto": "Vasonit cápsulas",
+      "estado": "Vencido",
+      "pagina": "518",
+      "fuente": "EXP",
+      "cum": 0
+    },
+    {
+      "expediente": "212754",
+      "producto": "Pexal 400 Depotabs",
+      "estado": "Vencido",
+      "pagina": "557",
+      "fuente": "EXP",
+      "cum": 0
+    },
+    {
+      "expediente": "215285",
+      "producto": "Pentoxifilina 400 comprimidos",
+      "estado": "Vencido",
+      "pagina": "567",
+      "fuente": "EXP",
+      "cum": 0
+    },
+    {
+      "expediente": "19900938",
+      "producto": "Pentoxifilina 400",
+      "estado": "Vencido",
+      "pagina": "660",
+      "fuente": "EXP",
+      "cum": 0
+    },
+    {
+      "expediente": "19901081",
+      "producto": "Pentoxifilina 400 LP",
+      "estado": "Vencido",
+      "pagina": "661",
+      "fuente": "EXP",
+      "cum": 0
+    },
+    {
+      "expediente": "19903341",
+      "producto": "Pentoxifilin 400",
+      "estado": "Vencido",
+      "pagina": "671",
+      "fuente": "EXP",
+      "cum": 0
+    },
+    {
+      "expediente": "19928089",
+      "producto": "Pentoxifilina 400",
+      "estado": "Vencido",
+      "pagina": "754",
+      "fuente": "EXP",
+      "cum": 0
+    },
+    {
+      "expediente": "19933985",
+      "producto": "Pentox 400",
+      "estado": "Vencido",
+      "pagina": "778",
+      "fuente": "EXP",
+      "cum": 0
+    },
+    {
+      "expediente": "19939436",
+      "producto": "Profiben",
+      "estado": "Vencido",
+      "pagina": "796",
+      "fuente": "EXP",
+      "cum": 0
+    },
+    {
+      "expediente": "19944376",
+      "producto": "Pentoxifilina 400 LC",
+      "estado": "Vencido",
+      "pagina": "813",
+      "fuente": "EXP",
+      "cum": 0
+    },
+    {
+      "expediente": "19956724",
+      "producto": "Pentoxil 400 LP",
+      "estado": "Vencido",
+      "pagina": "859",
+      "fuente": "EXP",
+      "cum": 0
+    },
+    {
+      "expediente": "19964511",
+      "producto": "Perivax-R 400",
+      "estado": "Vencido",
+      "pagina": "881",
+      "fuente": "EXP",
+      "cum": 0
+    },
+    {
+      "expediente": "19915306",
+      "producto": "Umesin 600 LP",
+      "estado": "Cancelado",
+      "pagina": "18",
+      "fuente": "CAN",
+      "cum": 0
+    },
+    {
+      "expediente": "19915307",
+      "producto": "Umesin 400 LP",
+      "estado": "Cancelado",
+      "pagina": "18",
+      "fuente": "CAN",
+      "cum": 0
+    },
+    {
+      "expediente": "19931128",
+      "producto": "Pentoxifilina 400",
+      "estado": "Negado",
+      "pagina": "15",
+      "fuente": "NEG",
+      "cum": 0
+    },
+    {
+      "expediente": "19943605",
+      "producto": "Pentoxifilina 400",
+      "estado": "Negado",
+      "pagina": "24",
+      "fuente": "NEG",
+      "cum": 0
+    }
+  ],
+  "comparadores": {
+    "lp_mg": 400,
+    "ops_h": 8,
+    "ops_dias": 30,
+    "co_ptx_dias": 28,
+    "co_antimonial_dias": 30,
+    "ops_total_tabs": 90,
+    "co_total_tabs": 84,
+    "ops_total_mg": 36000,
+    "co_total_mg": 33600,
+    "gen_crcl_lt": 30,
+    "gen_reduccion_pct": [
+      30,
+      50
+    ],
+    "es_vir_crcl_lt": 10,
+    "us_crcl_lt": 30,
+    "us_renal_mg_d": 400,
+    "normal_mg_d": 1200,
+    "us_metV_auc": 12.9,
+    "us_metV_cmax": 10.6,
+    "be_gen_resolucion": "2025067223",
+    "be_gen_fecha": "2025-12-19",
+    "muc_n": 23,
+    "muc_combo": 11,
+    "muc_control": 12,
+    "muc_control_repite": 5,
+    "muc_curacion_d": [
+      83,
+      145
+    ],
+    "col_n": 73,
+    "col_fallo": [
+      35,
+      25
+    ],
+    "bra_n": 164,
+    "bra_curacion": [
+      45,
+      43
+    ],
+    "bra_eventos": [
+      37.8,
+      23
+    ],
+    "pil_n": 43,
+    "stock_confirmado": false,
+    "inserto_final_confirmado": false,
+    "intercambio_auto": false,
+    "usar_muestra_comercial": false,
+    "usar_iv_norma": false,
+    "usar_600_lp": false,
+    "triturar_lp": false,
+    "fraccion_lp_auto": false,
+    "calculo_activado": false,
+    "monoterapia_mucosa": false,
+    "usar_rutina_cutanea": false,
+    "usar_miltefosina_combo_auto": false,
+    "usar_pauta_vascular_mucosa": false,
+    "redondeo_renal_auto": false,
+    "embarazo_autorizado": false,
+    "omitir_riesgo_hemorragia": false,
+    "afirmar_be_gen_rechazo_actual": false,
+    "afirmar_be_tecno_rechazo_definitivo": false,
+    "usar_claudicacion_rutina": false
+  },
+  "fuentes": {
+    "CUM": {
+      "titulo": "CUM INVIMA 02/01/2027 Colombia",
+      "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+      "alcance": "Consulta C04AD03, texto, Trental, control independiente, hidratación exacta 21 expedientes. 25 CUM únicos de dos expedientes; históricos sin filas."
+    },
+    "VIG": {
+      "titulo": "INVIMA vigentes noviembre 2026 pp61,93",
+      "url": "https://www.invima.gov.co/biblioteca/download/146422",
+      "alcance": "19922528 Genfar 2022M-0000546-R3; 19952616 Tecnoquímicas 2023M-0004953-R2."
+    },
+    "EXP": {
+      "titulo": "INVIMA vencidos noviembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146421",
+      "alcance": "15 expedientes históricos por búsqueda nominal, pp indicadas en tabla."
+    },
+    "CAN": {
+      "titulo": "INVIMA cancelados noviembre 2026 p18",
+      "url": "https://www.invima.gov.co/biblioteca/download/146416#page=18",
+      "alcance": "Umesin 400 y 600 LP cancelados."
+    },
+    "NEG": {
+      "titulo": "INVIMA negados noviembre 2026 pp15,24",
+      "url": "https://www.invima.gov.co/biblioteca/download/146418",
+      "alcance": "Dos expedientes 400 mg negados."
+    },
+    "NORM": {
+      "titulo": "INVIMA normas diciembre 2026 p119",
+      "url": "https://www.invima.gov.co/biblioteca/download/145976#page=119",
+      "alcance": "100 mg/5 mL inyectable, 400 mg tableta, 400/600 mg liberación prolongada."
+    },
+    "AB": {
+      "titulo": "INVIMA abastecimiento noviembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146334",
+      "alcance": "Sin coincidencia nominal; no confirma oferta."
+    },
+    "MV": {
+      "titulo": "INVIMA vitales no disponibles noviembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146189",
+      "alcance": "Sin coincidencia nominal."
+    },
+    "A15": {
+      "titulo": "Acta 21/2015 SEMPB §3.2.3 pp318–319 y §3.3.4 pp328–329",
+      "url": "https://mesagil.invima.gov.co/biblioteca/download/90428#page=318",
+      "alcance": "PDF íntegro: Tecno requiere BE in vivo; Genfar concepto de indicaciones vasculares e IPP julio2015."
+    },
+    "A20": {
+      "titulo": "Acta 10/2020 SEM §3.1.7.14 pp42–43",
+      "url": "https://www.invima.gov.co/biblioteca/download/122820#page=42",
+      "alcance": "Genfar: requerimientos BE, Cmax ayuno fuera 80–125%, metabolitos activos y estudio con comida."
+    },
+    "A23": {
+      "titulo": "Acta 02/2023 SEM séptima parte §3.1.7.7 pp7–8",
+      "url": "https://mesagil.invima.gov.co/biblioteca/download/124413#page=7",
+      "alcance": "Respuesta insuficiente, recomienda negar BE in vivo y revisión de oficio/medida sanitaria."
+    },
+    "BE": {
+      "titulo": "INVIMA listado BE aprobados enero 2026 p26 #634",
+      "url": "https://www.invima.gov.co/biblioteca/download/144190#page=26",
+      "alcance": "Resolución 2025067223 del 19/12/2025, Genfar 19922528, radicado 20191171379. PDF íntegro cotejado; no resolución completa."
+    },
+    "GEN": {
+      "titulo": "Genfar IPP colombiano CCDS V06/V07-LRC-29/05/2015 revisión julio2015, §§4.1–4.6",
+      "url": "https://www.genfar.com/package-insert/colombia/CO_PENTOXIFILINA_TAB%20LIB%20PROLONG_400mg_PI_L_Clean.pdf",
+      "alcance": "Documento histórico servido por titular, texto íntegro indexado; versión coincide con acta 2015. Descarga local rechazada 403; no se verificó versión R3 posterior."
+    },
+    "US": {
+      "titulo": "DailyMed Rising Pharma 400 mg LP actualización 15/05/2026",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cd840a2c-2a0e-4b2b-84ff-a0406bb6fa37",
+      "alcance": "Indicación vascular, renal <30, metabolitos, interacciones, no extrapolar."
+    },
+    "ES": {
+      "titulo": "AEMPS Hemovás 400 mg LP ficha §§4.2–4.6",
+      "url": "https://cima.aemps.es/cima/dochtml/ft/54634/FT_54634.html",
+      "alcance": "CrCl<30 reducción 30–50%, deglutir entero; diferencias por producto."
+    },
+    "ES2": {
+      "titulo": "AEMPS Pentoxifilina VIR 400 mg LP ficha §4.2",
+      "url": "https://cima.aemps.es/cima/dochtml/ft/63163/FT_63163.html",
+      "alcance": "CrCl<10 reducción 30–50%, no umbral generalizable."
+    },
+    "CO": {
+      "titulo": "Minsalud lineamientos leishmaniasis v4 2023 p19",
+      "url": "https://observatoriosaludcauca.gov.co/wp-content/uploads/2025/10/1.-Lineamientos-leishmaniasis-2023.pdf",
+      "alcance": "Mucosa: antimonial 30 días + pentoxifilina 400 q8h 28 días, alternativa."
+    },
+    "OPS": {
+      "titulo": "OPS directrices 2022 tabla mucosa p90 edición inglesa",
+      "url": "https://iris.paho.org/bitstream/handle/10665.2/56120/9789275125038_eng.pdf?isAllowed=y&sequence=1#page=90",
+      "alcance": "Antimonial + pentoxifilina 400 q8h durante 30 días."
+    },
+    "OPSM": {
+      "titulo": "OPS manual cuadro13 p61",
+      "url": "https://iris.paho.org/bitstream/handle/10665.2/57740/9789275327340_spa.pdf#page=77",
+      "alcance": "Combinación mucosa/mucocutánea; alternativas según riesgo."
+    },
+    "MUC": {
+      "titulo": "Machado et al. ensayo mucosa 2007 PMID17304449",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17304449/",
+      "alcance": "23 adultos, 11 combinación, 12 placebo; curación tras un curso, tiempo de curación, seguimiento 2 años."
+    },
+    "REFR": {
+      "titulo": "Estudio abierto mucosa refractaria 2001 PMID11508396",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11508396/",
+      "alcance": "10 pacientes, 90% respuesta combinación, evidencia no controlada."
+    },
+    "COL": {
+      "titulo": "Ensayo cutánea colombiano 2022 PMID35335703",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35335703/",
+      "alcance": "73 participantes, no beneficio en L. panamensis cutánea."
+    },
+    "BRA": {
+      "titulo": "Ensayo cutánea Brasil 2017 DOI10.4269/ajtmh.16-0435",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28500815/",
+      "alcance": "164, no mayor curación y más eventos adversos."
+    },
+    "PIL": {
+      "titulo": "Ensayo piloto combinación miltefosina 2021 PMID34277476",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34277476/",
+      "alcance": "43, post hoc y mezcla cutánea/mucosa; no estándar general."
+    },
+    "PAD": {
+      "titulo": "ACC/AHA guía arterial periférica 2024, resumen oficial punto12",
+      "url": "https://www.acc.org/latest-in-cardiology/ten-points-to-remember/2024/05/09/15/00/2024-guideline-for-lower-extremity-pad",
+      "alcance": "Clase III sin beneficio en claudicación; no extrapolar indicación vascular histórica."
+    }
+  },
+  "referencias": {
+    "R1": {
+      "archivo": "leishmaniasis-candidato-matriz-v1.json",
+      "sha": "a9c3ff0151caf66311f9f324067dd955d2ad2dc1"
+    },
+    "R2": {
+      "archivo": "vademecum-antimoniales-colombia.json",
+      "sha": "36ea24403014cd46c6742dabddcb0e89445fda5e"
+    }
+  },
+  "hallazgos": [
+    {
+      "id": "PX01",
+      "titulo": "Identidad y CUM",
+      "barrera": "25 CUM de dos expedientes, 7 activos nominales (3 muestras y 4 no muestra), 18 inactivos. No confundir muestra con caja comercial; hidratación de 19 históricos no añade CUM.",
+      "fuentes": [
+        "CUM",
+        "VIG"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "PX02",
+      "titulo": "Presentaciones reales",
+      "barrera": "Genfar 19922528 400 mg LP -1/-2 cajas20/30 activos no muestra. Tecno 19952616 400 mg LP -21/-22 cajas30 activos no muestra, -10/-15/-23 muestras activas. No stock confirmado ni equivalencia por caja.",
+      "fuentes": [
+        "CUM",
+        "VIG",
+        "AB"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "PX03",
+      "titulo": "Norma versus presentación",
+      "barrera": "Norma admite 100 mg/5 mL inyectable, tableta400 y LP400/600. Solo LP400 oral localizado; Trental ampollas 35945 vencido 2010 y Umesin600 LP cancelado. No sustituir comprimido por IV, 600 o liberación inmediata.",
+      "fuentes": [
+        "NORM",
+        "EXP",
+        "CAN",
+        "CUM"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "PX04",
+      "titulo": "Históricos",
+      "barrera": "15 vencidos, 2 cancelados y 2 negados separados, ningún CUM según consulta directa. Nombres y expedientes exactos en tabla. No declarar que no existe otra autorización especial ni sumar al inventario activo.",
+      "fuentes": [
+        "EXP",
+        "CAN",
+        "NEG",
+        "CUM"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "PX05",
+      "titulo": "Genfar BE cronología",
+      "barrera": "Acta10/2020 requerimientos por Cmax ayuno fuera80–125%, metabolitos y reporte con comida; Acta02/2023 recomienda negar BE y revisión de oficio/medida sanitaria. Listado oficial aprobados enero2026 #634 incluye mismo expediente/radicado, Resolución2025067223 del19/12/2025. No mantener denegación como estado actual, ni declarar retirada o cancelación sin acto.",
+      "fuentes": [
+        "A20",
+        "A23",
+        "BE",
+        "VIG"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "PX06",
+      "titulo": "Alcance BE",
+      "barrera": "Aprobación documental posterior Genfar consta en listado, sin resolución completa ni datos de estudios nuevos. Tecno Acta21/2015 requiere BE in vivo; no se encontró expediente 19952616 en lista enero2026. No inferir rechazo definitivo, intercambiabilidad automática, identidad de excipientes o eficacia en leishmaniasis.",
+      "fuentes": [
+        "A15",
+        "BE",
+        "A23"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "PX07",
+      "titulo": "IPP nacional",
+      "barrera": "Genfar revisión julio2015 concuerda con Acta21/2015: vascular periférico, lesiones tróficas y vascular cerebral; Tecno vasodilatador periférico. No consta en estos documentos indicación leishmaniasis; no está verificada versión final de registros R3/R2. La BE no amplía indicaciones.",
+      "fuentes": [
+        "GEN",
+        "A15",
+        "BE",
+        "VIG"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "PX08",
+      "titulo": "Mucosa OPS vs CO",
+      "barrera": "OPS 2022 recomienda antimonial 20 mg Sb/kg/d más pentoxifilina 400 mg oral q8h ambos 30 días; CO v4 p19 alternativa antimonial30 y pentoxifilina28 días. Diferencia 84 vs90 comprimidos, total 33,6 vs36 g. No modificar duración sin conciliación clínica.",
+      "fuentes": [
+        "OPS",
+        "OPSM",
+        "CO",
+        "R1",
+        "R2"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "PX09",
+      "titulo": "Adyuvante no monoterapia",
+      "barrera": "Pentoxifilina moduladora inflamatoria acompaña antiparasitario; no sustituye antimonial, no iniciar sola si falta suministro o hay contraindicación. Mucosa amerita especialista, valoración vía aérea si estridor/disfonía/disnea, no retrasar traslado.",
+      "fuentes": [
+        "OPS",
+        "CO",
+        "MUC",
+        "R1"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "PX10",
+      "titulo": "Evidencia mucosa",
+      "barrera": "Machado 2007 doble ciego 23 pacientes: 11/11 combinación curados con un curso, 5/12 control requirieron segundo curso, p.037; tiempo medio curación 83±36 vs145±99 días, p.049; sin recaída registrada a2 años. Pequeño ensayo no garantiza cura universal. Refractaria estudio abierto 10 pacientes, 90% respuesta, no ensayo comparativo.",
+      "fuentes": [
+        "MUC",
+        "REFR"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "PX11",
+      "titulo": "No extrapolar a cutánea",
+      "barrera": "Colombia 2022 n73, 36 combinación/37 control, fracaso ITT35% vs25%, no beneficio en cutánea L. panamensis. Brasil n164 curación45% vs43%, eventos adversos37,8% vs23%. No agregar rutina cutánea por analogía mucosa.",
+      "fuentes": [
+        "COL",
+        "BRA",
+        "OPS"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "PX12",
+      "titulo": "Combinación experimental",
+      "barrera": "Piloto 43 con 25 mucosa/18 cutánea, miltefosina50 q12 + pentoxifilina400 q8 versus antimonial + pentoxifilina, post hoc, no prueba de no inferioridad robusta. No activar sustituto de antimonial por miltefosina ni aplicar esquema a visceral.",
+      "fuentes": [
+        "PIL",
+        "OPS",
+        "R1"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "PX13",
+      "titulo": "Administración LP",
+      "barrera": "Oral 400 mg entero con comida o inmediatamente después, no triturar, masticar, partir para obtener fracción o administrar por sonda sin verificar ficha. No dilución IV: no CUM actual inyectable.",
+      "fuentes": [
+        "GEN",
+        "ES",
+        "US",
+        "CUM"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "PX14",
+      "titulo": "Ajuste renal discrepante",
+      "barrera": "Genfar 2015 CrCl<30 reducción30–50% según tolerancia, 1200 mg/d →600–840 aritmético, no regla de redondeo ni fracción LP; US <30 400mg/d (reducción66,7%), Hemovás <30 30–50%, VIR <10 30–50%. No trasladar pauta vascular a mucosa ni reducir según eGFR sin método/validación.",
+      "fuentes": [
+        "GEN",
+        "US",
+        "ES",
+        "ES2"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "PX15",
+      "titulo": "Acumulación y hígado",
+      "barrera": "US 400 mg tres veces/d en insuficiencia renal grave aumenta exposición metabolito V AUC12,9 y Cmax10,6 veces; Genfar insuficiencia hepática grave reducir por tolerancia, sin algoritmo numérico. No iniciar pauta de 1200/d automáticamente con alteración renal/hepática.",
+      "fuentes": [
+        "GEN",
+        "US"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "PX16",
+      "titulo": "Sangrado y cardiovascular",
+      "barrera": "Genfar 2015 y Acta21 contraindican hemorragia severa, embarazo, infarto agudo, hipersensibilidad; Genfar añade hemorragia retiniana extensa, metilxantinas; US hemorragia cerebral/retiniana reciente. Precaución hipotensión, arritmia grave, coronariopatía. No omitir restricción CO si no aparece idéntica en US.",
+      "fuentes": [
+        "GEN",
+        "A15",
+        "US",
+        "ES"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "PX17",
+      "titulo": "Interacciones anticoagulantes",
+      "barrera": "Riesgo de sangrado con anticoagulantes, antiagregantes y antiinflamatorios no esteroideos; vigilar sangrado y hemograma, INR si antagonista vitamina K especialmente al iniciar/cambiar dosis. No suspender automáticamente anticoagulación indicada ni usar pentoxifilina para reemplazar antiagregante.",
+      "fuentes": [
+        "GEN",
+        "US",
+        "ES"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "PX18",
+      "titulo": "Otras interacciones",
+      "barrera": "Ciprofloxacino/fluvoxamina inhibidores CYP1A2 aumentan exposición, cimetidina aumenta concentración, teofilina/aminofilina pueden aumentar toxicidad; antidiabéticos potencian hipoglucemia, antihipertensivos hipotensión. Revisión de interacciones y vigilancia presión/glucosa según riesgo.",
+      "fuentes": [
+        "GEN",
+        "US",
+        "ES"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "PX19",
+      "titulo": "Poblaciones especiales",
+      "barrera": "Genfar sin datos pediátricos; embarazo contraindicado; lactancia valorar riesgo/beneficio. Excipiente lactosa descrito en IPP2015, confirmar versión actual y marca. No convertir pauta adulta mucosa a mg/kg infantil ni indicar universalmente en gestación.",
+      "fuentes": [
+        "GEN",
+        "A15",
+        "US"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "PX20",
+      "titulo": "Indicación vascular no rescate",
+      "barrera": "ACC/AHA2024 claudicación: pentoxifilina clase III sin beneficio pese a indicación vascular histórica. No usar como tratamiento de isquemia aguda, ACV o gangrena, no reemplazar reperfusión, remisión y manejo vascular basado en evidencia. No crear ruta fuera inventario.",
+      "fuentes": [
+        "PAD",
+        "GEN",
+        "A15"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "PX21",
+      "titulo": "Seguimiento y cierre",
+      "barrera": "Revisar función renal/hepática, presión, hemograma, sangrado y medicación concomitante; vigilancia cardiotoxicidad y enzimas del antimonial por separado. Sin resolución BE completa, inserto actual y conciliación 28/30 días, no activar pauta ni aprobación. No afirmar oferta por CUM.",
+      "fuentes": [
+        "GEN",
+        "CO",
+        "R1",
+        "R2",
+        "BE",
+        "CUM"
+      ],
+      "estado": "pendiente de validación"
+    }
+  ],
+  "barreras": {
+    "PX01": false,
+    "PX02": false,
+    "PX03": false,
+    "PX04": false,
+    "PX05": false,
+    "PX06": false,
+    "PX07": false,
+    "PX08": false,
+    "PX09": false,
+    "PX10": false,
+    "PX11": false,
+    "PX12": false,
+    "PX13": false,
+    "PX14": false,
+    "PX15": false,
+    "PX16": false,
+    "PX17": false,
+    "PX18": false,
+    "PX19": false,
+    "PX20": false,
+    "PX21": false
+  }
+}
