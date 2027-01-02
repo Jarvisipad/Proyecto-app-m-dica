@@ -1,0 +1,1252 @@
+{
+  "version": 1,
+  "fecha": "2027-01-01",
+  "padre": "d33775afededaefbfb8faff673546799807d9a37",
+  "base_html": "20f0fa216eacd877463931d62d762bc5723aef22",
+  "solo_documental": true,
+  "aprobado": false,
+  "dosis_activadas": false,
+  "motor_modificado": false,
+  "rutas": [
+    {
+      "identidad": [
+        "Consulta externa",
+        "Infecciones y exposiciones",
+        "Leishmaniasis"
+      ],
+      "entrada": "L01"
+    },
+    {
+      "identidad": [
+        "Salud territorial",
+        "Vectores",
+        "Leishmaniasis"
+      ],
+      "entrada": "L02"
+    }
+  ],
+  "nodos": [
+    {
+      "id": "L01",
+      "titulo": "Consulta individual",
+      "texto": "Lesión cutánea, nasal/oral o fiebre persistente con visceromegalia. Registrar exposición, edad, estado inmune, gestación, signos vitales.",
+      "fuentes": [
+        "INS",
+        "IDSA"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "alarma",
+          "destino": "L03"
+        },
+        {
+          "condicion": "estable",
+          "destino": "L04"
+        }
+      ]
+    },
+    {
+      "id": "L02",
+      "titulo": "Salud territorial",
+      "texto": "Caso comunitario, contacto epidemiológico, brote o nuevo foco. Coordinar evaluación clínica, transporte y laboratorio sin demorar atención.",
+      "fuentes": [
+        "INS",
+        "COD",
+        "MS"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "alarma",
+          "destino": "L03"
+        },
+        {
+          "condicion": "estable",
+          "destino": "L04"
+        }
+      ]
+    },
+    {
+      "id": "L03",
+      "titulo": "Estabilización y remisión",
+      "texto": "Estridor, disnea, sangrado, choque, sepsis, alteración neurológica o sospecha visceral grave: ABCDE, glucemia, acceso según necesidad y traslado urgente; no esperar confirmación o ficha.",
+      "fuentes": [
+        "INS",
+        "IDSA",
+        "OPSVIS"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "remitir",
+          "destino": "L31"
+        }
+      ]
+    },
+    {
+      "id": "L04",
+      "titulo": "Identificar forma clínica",
+      "texto": "Historia de residencia, viaje a área endémica, trabajo rural, lesiones previas, cicatrices, exposición vectorial, síntomas nasales y fiebre. Evaluar piel, mucosa, hígado, bazo, nutrición y adenopatías.",
+      "fuentes": [
+        "INS",
+        "IDSA"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "fiebre y sospecha visceral",
+          "destino": "L08"
+        },
+        {
+          "condicion": "mucosa",
+          "destino": "L07"
+        },
+        {
+          "condicion": "cutánea",
+          "destino": "L05"
+        },
+        {
+          "condicion": "alternativo razonable",
+          "destino": "L29"
+        }
+      ]
+    },
+    {
+      "id": "L05",
+      "titulo": "Sospecha cutánea",
+      "texto": "Úlcera de borde infiltrado, nódulo o placa, evolución >2 semanas sin trauma, satélites o adenopatía. Considerar infección bacteriana, esporotricosis, micobacterias, micosis profundas, úlcera vascular y neoplasia. Confirmación no solo aspecto.",
+      "fuentes": [
+        "INS",
+        "IDSA"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "muestreo",
+          "destino": "L06"
+        },
+        {
+          "condicion": "signos mucosos",
+          "destino": "L07"
+        }
+      ]
+    },
+    {
+      "id": "L06",
+      "titulo": "Confirmación cutánea",
+      "texto": "Tomar muestra de lesión activa limpia para frotis directo; si negativa con sospecha persistente, repetir/biopsia, histología, cultivo o PCR de referencia. No usar rK39/serología para diagnosticar cutánea.",
+      "fuentes": [
+        "INS",
+        "IDSA"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "confirmado",
+          "destino": "L11"
+        },
+        {
+          "condicion": "negativo persistente",
+          "destino": "L30"
+        },
+        {
+          "condicion": "diagnóstico alternativo sustentado",
+          "destino": "L29"
+        }
+      ]
+    },
+    {
+      "id": "L07",
+      "titulo": "Sospecha mucosa",
+      "texto": "Congestión nasal persistente, epistaxis, ulceración, perforación septal, disfonía o disfagia; buscar historia de cutánea incluso remota. Examen otorrinolaringológico y muestra de lesión para histología, parasitología/PCR. IFI tiene umbral de vigilancia discrepante.",
+      "fuentes": [
+        "INS",
+        "IDSA"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "compromiso vía aérea",
+          "destino": "L03"
+        },
+        {
+          "condicion": "confirmación y plan",
+          "destino": "L12"
+        },
+        {
+          "condicion": "negativo o duda",
+          "destino": "L30"
+        }
+      ]
+    },
+    {
+      "id": "L08",
+      "titulo": "Sospecha visceral",
+      "texto": "Fiebre persistente, esplenomegalia y/o hepatomegalia, al menos una citopenia configuran caso probable INS incluso sin área conocida. Evaluar malaria, histoplasmosis, TB, infección bacteriana, enfermedad hematológica; no exigir triada completa para remitir si sospecha grave.",
+      "fuentes": [
+        "INS",
+        "IDSA",
+        "OPSVIS"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "probable o sospecha alta",
+          "destino": "L09"
+        },
+        {
+          "condicion": "alarma",
+          "destino": "L03"
+        }
+      ]
+    },
+    {
+      "id": "L09",
+      "titulo": "Notificar y referir visceral",
+      "texto": "Notificar probable 440 de inmediato y remitir a nivel con capacidad diagnóstica/hospitalaria. Hemograma, renal/hepático, albúmina, coagulación, VIH con consentimiento, cultivos según cuadro, rK39 en contexto; no retrasar traslado.",
+      "fuentes": [
+        "INS",
+        "COD",
+        "IDSA"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "evaluación referencia",
+          "destino": "L10"
+        },
+        {
+          "condicion": "inestabilidad",
+          "destino": "L31"
+        }
+      ]
+    },
+    {
+      "id": "L10",
+      "titulo": "Confirmar visceral en referencia",
+      "texto": "rK39 reactiva detecta anticuerpos contra antígeno recombinante, no antígeno circulante; INS admite rK39 positiva o parasitología/IFI. Correlacionar clínica, falsos positivos y negativos en VIH. Aspirado medular por equipo entrenado, PCR/cultivo; no aspirado esplénico en baja complejidad.",
+      "fuentes": [
+        "INS",
+        "IDSA"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "confirmada",
+          "destino": "L13"
+        },
+        {
+          "condicion": "indeterminada",
+          "destino": "L30"
+        },
+        {
+          "condicion": "descartada en referencia",
+          "destino": "L29"
+        }
+      ]
+    },
+    {
+      "id": "L11",
+      "titulo": "Cutánea confirmada y notificación",
+      "texto": "Notificar 420 semanal confirmado por laboratorio. Medir diámetro y ancho incluyendo induración, contar lesiones, distribución, satélites, linfangitis e inmunidad. Registrar con consentimiento y valorar riesgo mucoso/especie.",
+      "fuentes": [
+        "INS",
+        "COD",
+        "SU",
+        "OPS"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "valorar elegibilidad",
+          "destino": "L14"
+        }
+      ]
+    },
+    {
+      "id": "L12",
+      "titulo": "Mucosa confirmada",
+      "texto": "Notificar 430 semanal; derivar a especialista/hospital para extensión, vía aérea y tratamiento sistémico. No tratar con infiltración cutánea.",
+      "fuentes": [
+        "INS",
+        "COD",
+        "OPSMU"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "terapia especializada",
+          "destino": "L21"
+        },
+        {
+          "condicion": "alarma",
+          "destino": "L31"
+        }
+      ]
+    },
+    {
+      "id": "L13",
+      "titulo": "Visceral confirmada",
+      "texto": "Ajustar ficha 440 dentro de 4 semanas; investigación de campo y unidad análisis según INS. Hospitalizar y tratar con equipo de referencia; evaluar coinfección VIH e inmunosupresión, gravedad, nutrición, infecciones y función renal.",
+      "fuentes": [
+        "INS",
+        "OPSV",
+        "OPSH"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "inmunocompetente",
+          "destino": "L22"
+        },
+        {
+          "condicion": "inmunodeprimido",
+          "destino": "L23"
+        }
+      ]
+    },
+    {
+      "id": "L14",
+      "titulo": "Candidatura intralesional CO",
+      "texto": "Confirmada, 1–3 lesiones, diámetro mayor <30 mm de cada una, suma área rectangular <1875 mm², fuera de cabeza y periarticular, sin satélites/linfangitis/inmunosupresión, seguimiento cada 3–5 días. Embarazo, cardiopatía/QT prolongado o VIH excluyen.",
+      "fuentes": [
+        "SU",
+        "CO",
+        "OPSM"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "elegible",
+          "destino": "L15"
+        },
+        {
+          "condicion": "no elegible o caso especial",
+          "destino": "L17"
+        }
+      ]
+    },
+    {
+      "id": "L15",
+      "titulo": "Seguridad del procedimiento",
+      "texto": "Identificar sobreinfección bacteriana y tratar antes de infiltración si presente; no antibiótico rutinario. >45 años con alto riesgo cardiovascular, ECG previo; prueba embarazo y anticoncepción conforme guía. Confirmar medicamento, personal entrenado y consentimiento.",
+      "fuentes": [
+        "SU",
+        "CO"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "requisitos completos",
+          "destino": "L16"
+        },
+        {
+          "condicion": "infección o falta requisito",
+          "destino": "L30"
+        },
+        {
+          "condicion": "contraindicación",
+          "destino": "L17"
+        }
+      ]
+    },
+    {
+      "id": "L16",
+      "titulo": "Tratamiento local documentado",
+      "texto": "Guía CO refiere Glucantime 1500 mg sal/5 mL equivalentes a 405 mg antimonio (81 mg/mL). Área mm² ×0,008 mL, 3–5 sesiones cada 3–5 días, total ≤15 mL/sesión. No activar cálculo hasta validar presentación y elegibilidad; técnica por personal entrenado.",
+      "fuentes": [
+        "SU",
+        "CO"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "seguimiento",
+          "destino": "L25"
+        },
+        {
+          "condicion": "reacción grave",
+          "destino": "L24"
+        }
+      ]
+    },
+    {
+      "id": "L17",
+      "titulo": "Selección sistémica cutánea",
+      "texto": "Valorar especie/epidemiología; OPS favorece miltefosina en especies específicas o antimoniales según riesgo; niños, embarazo, inmunosupresión, mucosa y falla requieren ruta diferenciada. No exigir especiación para toda primera decisión si no disponible.",
+      "fuentes": [
+        "OPS",
+        "OPSM",
+        "OPSP",
+        "IDSA"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "evaluación basal",
+          "destino": "L18"
+        },
+        {
+          "condicion": "caso especial",
+          "destino": "L20"
+        }
+      ]
+    },
+    {
+      "id": "L18",
+      "titulo": "Evaluación previa sistémica",
+      "texto": "Peso, función renal/hepática, hemograma, amilasa/lipasa y ECG para antimoniales/pentamidina según riesgo; electrolitos, glucosa y embarazo; medicamentos QT, acceso a controles y producto concreto. Si no hay vigilancia, remisión.",
+      "fuentes": [
+        "IDSA",
+        "SU",
+        "MILT",
+        "OPSM"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "apto y seguimiento",
+          "destino": "L19"
+        },
+        {
+          "condicion": "contraindicación o riesgo alto",
+          "destino": "L20"
+        },
+        {
+          "condicion": "no capacidad",
+          "destino": "L30"
+        }
+      ]
+    },
+    {
+      "id": "L19",
+      "titulo": "Tratamiento sistémico cutáneo",
+      "texto": "Tarjetas documentales por especie, edad y riesgo. Miltefosina 28 días o antimonial 20 días según fuente, no usar ketoconazol ni esquema abreviado universal. Pentamidina u opciones lipídicas requieren evaluación específica.",
+      "fuentes": [
+        "OPS",
+        "OPSM",
+        "OPSP",
+        "MILT"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "pauta verificada por tratante",
+          "destino": "L25"
+        },
+        {
+          "condicion": "no conciliada",
+          "destino": "L30"
+        },
+        {
+          "condicion": "toxicidad",
+          "destino": "L24"
+        }
+      ]
+    },
+    {
+      "id": "L20",
+      "titulo": "Población especial",
+      "texto": "Gestante, lactante, inmunodeprimido, cardiopatía, renal/hepática, niño fuera de rangos de presentación o lesión compleja: consulta especializada. Miltefosina contraindicada en embarazo; no antimonial intralesional si embarazo, VIH o cardiopatía.",
+      "fuentes": [
+        "SU",
+        "OPS",
+        "IDSA",
+        "MILT"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "referencia",
+          "destino": "L30"
+        },
+        {
+          "condicion": "urgencia",
+          "destino": "L31"
+        }
+      ]
+    },
+    {
+      "id": "L21",
+      "titulo": "Mucosa: tratamiento en referencia",
+      "texto": "OPS antimonio pentavalente 20 mg Sb5+/kg/día IV o IM 30 días; con o sin pentoxifilina oral 400 mg cada 8 h x30 días en contexto elegido. En embarazo/especiales, liposomal según especialista. No iniciar sin vigilancia de vía aérea y toxicidad.",
+      "fuentes": [
+        "OPSMU",
+        "OPS",
+        "IDSA"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "seguimiento equipo",
+          "destino": "L26"
+        },
+        {
+          "condicion": "toxicidad",
+          "destino": "L24"
+        },
+        {
+          "condicion": "sin capacidad",
+          "destino": "L31"
+        }
+      ]
+    },
+    {
+      "id": "L22",
+      "titulo": "Visceral inmunocompetente",
+      "texto": "OPS recomienda anfotericina B liposomal IV 3 mg/kg/día durante 7 días hasta acumulado 20 mg/kg: 7×3=21, aclarar esquema exacto antes de prescribir. Alternativas condicionales antimonial o desoxicolato. No miltefosina para visceral regional.",
+      "fuentes": [
+        "OPSV",
+        "OPS",
+        "AMB"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "supervisión especialista",
+          "destino": "L26"
+        },
+        {
+          "condicion": "toxicidad",
+          "destino": "L24"
+        }
+      ]
+    },
+    {
+      "id": "L23",
+      "titulo": "Visceral inmunodeprimido",
+      "texto": "OPS liposomal 3 mg/kg/día hasta 20–40 mg/kg total, otras formulaciones solo si no disponible con pauta propia; no antimonial en inmunodeprimido. VIH: coordinar tratamiento y profilaxis secundaria si CD4 <350 según OPS; no importar esquema de otra región.",
+      "fuentes": [
+        "OPSH",
+        "OPS",
+        "WHO"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "supervisión especialista",
+          "destino": "L26"
+        },
+        {
+          "condicion": "toxicidad",
+          "destino": "L24"
+        }
+      ]
+    },
+    {
+      "id": "L24",
+      "titulo": "Reacción adversa o deterioro",
+      "texto": "Síncope/QT, arritmia, pancreatitis, lesión renal/hepática, hipotensión, hipoglucemia o reacción grave de infusión: suspender agente sospechoso y evaluar urgencia, ECG, glucosa/electrolitos según caso. No reiniciar o sustituir por cuenta propia.",
+      "fuentes": [
+        "IDSA",
+        "MILT",
+        "AMB"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "urgencia",
+          "destino": "L31"
+        },
+        {
+          "condicion": "estable evaluación prioritaria",
+          "destino": "L30"
+        }
+      ]
+    },
+    {
+      "id": "L25",
+      "titulo": "Seguimiento cutáneo",
+      "texto": "Documentar tamaño, bordes, epitelización y nuevas lesiones, adherencia y tolerancia. CO intralesional final tratamiento y al menos 90 días desde primera dosis; 100% reepitelización, bordes planos, sin inflamación ni nuevas lesiones. Control a seis meses y anual, vigilar mucosa.",
+      "fuentes": [
+        "SU",
+        "IDSA"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "curación clínica",
+          "destino": "L28"
+        },
+        {
+          "condicion": "falla o recidiva",
+          "destino": "L27"
+        },
+        {
+          "condicion": "toxicidad",
+          "destino": "L24"
+        }
+      ]
+    },
+    {
+      "id": "L26",
+      "titulo": "Seguimiento mucoso/visceral",
+      "texto": "Equipo de referencia evalúa evolución mucosa, fiebre, peso, bazo, hemograma y función renal/hepática; documentar recaída y plan de controles. No usar serología persistente como prueba de falla o curación. VIH: seguimiento de CD4 y antirretroviral.",
+      "fuentes": [
+        "IDSA",
+        "OPSH",
+        "OPSVIS"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "evolución favorable con plan",
+          "destino": "L28"
+        },
+        {
+          "condicion": "falla",
+          "destino": "L27"
+        },
+        {
+          "condicion": "deterioro",
+          "destino": "L31"
+        }
+      ]
+    },
+    {
+      "id": "L27",
+      "titulo": "Falla o recaída",
+      "texto": "CO local: nuevas lesiones o área >50% al terminar, persistencia al día90 o más, linfangitis/adenopatía. Revalorar adherencia, especie, reinfección, diagnóstico alternativo; protocolo local no exige repetir frotis de rutina en falla, si duda diagnóstica obtener muestras. Ajuste ficha inicial; no duplicar esquema sin revisión.",
+      "fuentes": [
+        "SU",
+        "INS",
+        "IDSA"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "referencia",
+          "destino": "L30"
+        },
+        {
+          "condicion": "alarma",
+          "destino": "L31"
+        }
+      ]
+    },
+    {
+      "id": "L28",
+      "titulo": "Criterios de continuidad",
+      "texto": "Estado clínico estable, plan por forma clínica, control de toxicidad, seguimiento documentado, notificación/ajustes, educación sobre síntomas mucosos y nueva fiebre, prevención.",
+      "fuentes": [
+        "INS",
+        "SU",
+        "OPSVIS"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "completos",
+          "destino": "L32"
+        },
+        {
+          "condicion": "incompletos",
+          "destino": "L30"
+        }
+      ]
+    },
+    {
+      "id": "L29",
+      "titulo": "Diagnóstico alternativo sustentado",
+      "texto": "Tratar según diagnóstico alternativo, documentar evidencia suficiente, no cerrar con sospecha visceral/mucosa persistente. Coordinar reevaluación si cambios.",
+      "fuentes": [
+        "IDSA",
+        "INS"
+      ],
+      "tipo": "paso",
+      "salidas": [
+        {
+          "condicion": "revisión y seguimiento",
+          "destino": "L32"
+        },
+        {
+          "condicion": "persiste sospecha",
+          "destino": "L30"
+        }
+      ]
+    },
+    {
+      "id": "L30",
+      "titulo": "Referencia activa / no cierre",
+      "texto": "Cita/responsable, muestras y disponibilidad, asegurar comunicación con laboratorio y programa territorial. No declarar caso curado ni dar alta clínica sin resolver.",
+      "fuentes": [
+        "INS",
+        "IDSA",
+        "MS"
+      ],
+      "tipo": "pendiente",
+      "salidas": []
+    },
+    {
+      "id": "L31",
+      "titulo": "Remisión urgente",
+      "texto": "Continuar estabilización, informar hallazgos, fármacos y pruebas disponibles, coordinar traslado.",
+      "fuentes": [
+        "INS",
+        "IDSA"
+      ],
+      "tipo": "urgencia",
+      "salidas": []
+    },
+    {
+      "id": "L32",
+      "titulo": "Seguimiento ambulatorio documentado",
+      "texto": "Plan individual validado, prevención de picaduras y consulta por signos de alarma; no equivale a aprobación del algoritmo.",
+      "fuentes": [
+        "SU",
+        "INS",
+        "IDSA"
+      ],
+      "tipo": "egreso",
+      "salidas": []
+    }
+  ],
+  "criterios_alta": [
+    "Estabilidad, forma clínica y diagnóstico documentados",
+    "Evaluación mucosa y visceral según riesgo",
+    "Tratamiento o referencia con responsable y fecha",
+    "Monitorización y señales de alarma",
+    "Notificación y ajustes sin retrasar atención",
+    "Criterios de respuesta y seguimiento según forma",
+    "Prevención de vector, educación y continuidad"
+  ],
+  "umbrales_documentales": {
+    "codigos": [
+      420,
+      430,
+      440
+    ],
+    "ajuste_sem": 4,
+    "unidad_analisis_sem": 5,
+    "bai_meses": 3,
+    "ifi_mucosa_tabla": 16,
+    "ifi_visceral_tabla": 32,
+    "local_lesiones": [
+      1,
+      3
+    ],
+    "local_diametro_lt_mm": 30,
+    "local_area_lt_mm2": 1875,
+    "local_ml_mm2": 0.008,
+    "local_max_ml": 15,
+    "local_sesiones": [
+      3,
+      5
+    ],
+    "local_intervalo_co": [
+      3,
+      5
+    ],
+    "local_intervalo_ops": [
+      3,
+      7
+    ],
+    "local_area_ops": 900,
+    "sal_mg": 1500,
+    "sb_mg": 405,
+    "amp_ml": 5,
+    "sb_mg_ml": 81,
+    "sb_tres_amp_mg": 1215,
+    "sb_ref_mgkg": 20,
+    "sb_cutanea_d": 20,
+    "sb_mucosa_d": 30,
+    "milte_adulto_mgkg": 2.5,
+    "milte_ped": [
+      1.5,
+      2.5
+    ],
+    "milte_max_mg": 150,
+    "milte_d": 28,
+    "milte_us_anti_m": 5,
+    "ptx_mg": 400,
+    "ptx_h": 8,
+    "lipo_ops_mgkg": 3,
+    "lipo_ops_d": 7,
+    "lipo_ops_total": 20,
+    "lipo_us_total": 21,
+    "lipo_inmunodep": [
+      20,
+      40
+    ],
+    "lipo_us_vial": 50,
+    "lipo_us_agua": 12,
+    "lipo_us_mgml": 4,
+    "cd4_profilaxis_lt": 350,
+    "local_control_d": 90,
+    "falla_area_gt_pct": 50,
+    "local_control_m": 6,
+    "term_calor_c": 50,
+    "term_seg": 30,
+    "trial_n": 130,
+    "trial_res": [
+      [
+        37,
+        64
+      ],
+      [
+        53,
+        66
+      ]
+    ],
+    "trial_d": 21,
+    "activar_calculo": false,
+    "usar_sb_sal": false,
+    "usar_tope_mgkg_1215": false,
+    "activar_curso_abreviado": false,
+    "usar_rk39_cutanea": false,
+    "serologia_sola_visceral": false,
+    "aspirado_bazo_baja": false,
+    "intralesional_mucosa": false,
+    "intralesional_inmunosupresion": false,
+    "intralesional_gestante": false,
+    "milte_visceral": false,
+    "antimonial_inmunodep": false,
+    "anfotericina_intercambio": false,
+    "stock_confirmado": false,
+    "ifu_local_confirmado": false,
+    "aprobar_por_serologia": false
+  },
+  "tarjetas": [
+    {
+      "id": "T1",
+      "titulo": "Antimoniato intralesional",
+      "pauta": "Minsalud v2: 81 mg antimonio/mL, área ×0,008 mL por lesión, máximo total 15 mL por sesión, 3–5 cada 3–5 días.",
+      "restriccion": "Solo elegibilidad CO, confirmación de producto y personal entrenado; no cálculo clínico activado.",
+      "fuentes": [
+        "SU",
+        "CO"
+      ]
+    },
+    {
+      "id": "T2",
+      "titulo": "Antimonial sistémico cutáneo",
+      "pauta": "OPS 20 mg de Sb5+ elemental/kg/día IV/IM por 20 días; 10 días solo especies L. braziliensis/panamensis con evidencia muy baja y decisión individual. Tres ampollas de 405 mg = 1215 mg de Sb5+ total, no mg/kg; cuadro contiene unidad contradictoria.",
+      "restriccion": "Confirmar límite, vía, velocidad, presentación y seguimiento; no usar mg de sal en vez de Sb.",
+      "fuentes": [
+        "OPSM",
+        "OPSP",
+        "SU"
+      ]
+    },
+    {
+      "id": "T3",
+      "titulo": "Miltefosina cutánea",
+      "pauta": "Adulto OPS 2,5 mg/kg/día oral máximo 150 mg/d 28 días; pediatría 1,5–2,5 mg/kg/día 28 días según OPS. Adultos panamensis, mexicana, guyanensis, braziliensis; niños panamensis, guyanensis, braziliensis.",
+      "restriccion": "US 50 mg 30–44 kg 100 mg/d, ≥45 kg 150 mg/d, ≥12 años/≥30 kg, no importar umbrales. Embarazo no; prueba y anticoncepción, renal semanal y 4 semanas después según US, función hepática.",
+      "fuentes": [
+        "OPSM",
+        "OPSP",
+        "MILT"
+      ]
+    },
+    {
+      "id": "T4",
+      "titulo": "Terapias locales alternativas",
+      "pauta": "OPS termoterapia 50 °C 30 segundos por aplicación en sesión única en lesiones elegibles, paromomicina tópica 15% una vez al día 20 días en especies seleccionadas.",
+      "restriccion": "Solo dispositivo médico y personal entrenado, disponibilidad/registro por confirmar; no fuentes caseras de calor ni uso en mucosa.",
+      "fuentes": [
+        "OPSM",
+        "OPS"
+      ]
+    },
+    {
+      "id": "T5",
+      "titulo": "Mucosa",
+      "pauta": "Antimonial 20 mg Sb5+/kg/d IV preferible o IM 30 días, con o sin pentoxifilina 400 mg oral cada 8 h durante 30 días.",
+      "restriccion": "Especialista, vía aérea, ECG, renal, hepática, pancreática, sangrado e interacciones; confirmar máximo y dilución local.",
+      "fuentes": [
+        "OPSMU",
+        "IDSA"
+      ]
+    },
+    {
+      "id": "T6",
+      "titulo": "Anfotericina B liposomal visceral",
+      "pauta": "OPS 3 mg/kg/día IV hasta 20 mg/kg acumulados inmunocompetente (expresa 7 días), inmunodeprimido 3 mg/kg/día hasta 20–40. US AmBisome inmunocompetente 3 mg/kg días 1–5,14,21 (21 mg/kg); inmunodeprimido 4 mg/kg días 1–5,10,17,24,31,38 (40 mg/kg).",
+      "restriccion": "No mezclar esquemas. US vial50 mg, agua estéril 12 mL →4 mg/mL, no salino, dilución glucosa 5% y filtro específico; confirmar ficha colombiana, infusión y electrolitos.",
+      "fuentes": [
+        "OPSV",
+        "OPSH",
+        "AMB"
+      ]
+    },
+    {
+      "id": "T7",
+      "titulo": "Alternativas visceral",
+      "pauta": "OPS antimonial 20 mg Sb5+/kg/d 20 días o desoxicolato 1 mg/kg/d IV niño 14 días hasta 800 mg, adulto 14–21 días máximo 50 mg/d; solo inmunocompetente y alternativa seleccionada; en inmunodeprimido desoxicolato/complejo lipídico si liposomal no disponible.",
+      "restriccion": "No intercambiables mg por mg y nunca antimonial en inmunodeprimido. No activar preparación ni dosis acumulada sin ficha local.",
+      "fuentes": [
+        "OPSV",
+        "OPSH",
+        "OPS"
+      ]
+    },
+    {
+      "id": "T8",
+      "titulo": "Profilaxis secundaria visceral/VIH",
+      "pauta": "OPS anfotericina B liposomal 3 mg/kg/dosis IV cada 2–3 semanas tras primer episodio si CD4 <350/mm³.",
+      "restriccion": "Plan especialista, antirretroviral, función renal/electrolitos, criterio de suspensión por conciliar, no aplicar a todo paciente.",
+      "fuentes": [
+        "OPSH"
+      ]
+    },
+    {
+      "id": "T9",
+      "titulo": "Pentamidina y casos especiales",
+      "pauta": "OPS sugiere isetionato en cutánea por L. guyanensis; no extrapolar esquemas de neumocistosis; liposomal 2–3 mg/kg/d hasta 20–40 mg/kg en mucosa gestante/lactante como contraste regional.",
+      "restriccion": "Dosis y preparación pentamidina pendientes de fuente íntegra actual y producto local; no activar.",
+      "fuentes": [
+        "OPS",
+        "OPSMU",
+        "NORM"
+      ]
+    }
+  ],
+  "hallazgos": [
+    {
+      "id": "H01",
+      "titulo": "Identidades y flujo",
+      "barrera": "Una matriz con dos entradas distintas; conservar tipos cutánea, mucosa y visceral. No duplicar identidad ni mezclar notificación con decisión clínica.",
+      "fuentes": [
+        "INS",
+        "COD"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H02",
+      "titulo": "Criterios de vigilancia",
+      "barrera": "Cutánea confirmada 3 o más de criterios INS y laboratorio; no descartar lesión temprana o atípica por no cumplir definición. Mucosa confirma con métodos/IFI; visceral probable fiebre, megalias y citopenia, no exige proveniencia endémica.",
+      "fuentes": [
+        "INS"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H03",
+      "titulo": "IFI discrepante",
+      "barrera": "INS tabla2 mucosa ≥1:16 y visceral ≥1:32; sección7.4.3 escribe >1:16 y >1:32. No resolver automáticamente títulos exactos; correlación/reference laboratorio.",
+      "fuentes": [
+        "INS"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H04",
+      "titulo": "rK39",
+      "barrera": "INS usa expresión antígeno rK39; tira detecta anticuerpos frente a antígeno recombinante. IDSA no admite serología como única prueba clínica, falsos positivos Chagas y cutánea, falsos negativos inmunosupresión.",
+      "fuentes": [
+        "INS",
+        "IDSA"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H05",
+      "titulo": "Muestreo seguro",
+      "barrera": "Frotis de lesión activa, histología/cultivo/PCR en negativos persistentes. Mucosa biopsia otorrino; visceral aspirado medular más seguro que esplénico; no hacer punción esplénica en centros básicos.",
+      "fuentes": [
+        "INS",
+        "IDSA"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H06",
+      "titulo": "Notificación",
+      "barrera": "420/430 confirmados semanales; 440 probable inmediato no superinmediato, ajuste a 4 semanas, unidad análisis confirmados vivos/muertos dentro de 5 semanas; búsqueda activa trimestral.",
+      "fuentes": [
+        "INS",
+        "COD"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H07",
+      "titulo": "Criterios locales CO",
+      "barrera": "1–3 lesiones, diámetro mayor estrictamente <30 mm y suma <1875 mm², ausencia satélites o linfangitis, inmunosupresión, cabeza/periarticular. OPS 1–3 hasta 900 mm² por lesión dimensión 3 cm, no reemplazar regla CO.",
+      "fuentes": [
+        "SU",
+        "OPSM"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H08",
+      "titulo": "Barrera seguridad intralesional",
+      "barrera": "Embarazo, cardiopatía/QT, VIH excluyen, >45 con alto riesgo ECG previo. Si sobreinfección bacteriana tratar primero y reprogramar; no antibiótico universal.",
+      "fuentes": [
+        "SU"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H09",
+      "titulo": "Concentración antimonio",
+      "barrera": "1500 mg de sal/5 mL = 300 mg sal/mL, 405 mg Sb elemental/5 mL = 81 mg Sb/mL. Nunca dosis por kg de sal. Tres ampollas 1215 mg Sb total.",
+      "fuentes": [
+        "SU",
+        "NORM"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H10",
+      "titulo": "Límite y cálculo local",
+      "barrera": "Área largo×ancho incluyendo induración, suma <1875; 0,008 mL/mm², máximo total 15 mL/sesión. 1875×0,008=15 pero elegibilidad es estricta <1875. OPS 1–5 mL/lesión y 3–7 días vs Colombia fórmula y 3–5 días; no combinar.",
+      "fuentes": [
+        "SU",
+        "OPSM"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H11",
+      "titulo": "Antimonial sistémico",
+      "barrera": "OPS manual expresa 1215 mg Sb/kg/d o 3 ampollas, unidades materialmente incompatibles; 1215 mg es cantidad total nominal en 3×405. No aplicar 1215 mg/kg ni asumir límite universal para mucosa/visceral.",
+      "fuentes": [
+        "OPSM",
+        "SU"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H12",
+      "titulo": "Miltefosina por especie y edad",
+      "barrera": "OPS 2,5 mg/kg/d adulto tope150, niño 1,5–2,5 x28; US 12 años/30 kg y 50 mg cápsula, peso 30–44 vs ≥45. No extrapolar indicación o cápsula a niño pequeño, no abrir sin evidencia.",
+      "fuentes": [
+        "OPSM",
+        "OPSP",
+        "MILT"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H13",
+      "titulo": "Miltefosina seguridad",
+      "barrera": "Embarazo contraindicado; prueba embarazo, US anticoncepción 5 meses, renal semanal durante y 4 semanas después, función hepática; vómito/diarrea comprometen anticoncepción oral. Confirmar inserto local.",
+      "fuentes": [
+        "MILT"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H14",
+      "titulo": "Mucosa",
+      "barrera": "OPS antimonial 20 mg Sb/kg/d x30 con o sin pentoxifilina 400 cada8h x30; evaluar vía aérea, riesgo de sangrado/contraindicaciones; no tratamiento intralesional.",
+      "fuentes": [
+        "OPSMU",
+        "IDSA"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H15",
+      "titulo": "Visceral liposomal",
+      "barrera": "OPS 3 mg/kg/d durante7 hasta20 total (aritmética 21); US días1–5,14,21 total21. No corregir fuente ni calcular séptima dosis en app sin esquema aprobado.",
+      "fuentes": [
+        "OPSV",
+        "AMB"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H16",
+      "titulo": "Formulaciones anfotericina",
+      "barrera": "Liposomal, complejo lipídico y desoxicolato no son sustituibles automáticamente. AmBisome US vial50 mg, agua12 mL 4 mg/mL (volumen final12,5), no salina, glucosa 5%, filtro y velocidad según producto.",
+      "fuentes": [
+        "AMB",
+        "OPSH"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H17",
+      "titulo": "Visceral inmunodeprimido",
+      "barrera": "Antimonial no recomendado, liposomal preferida, alternativas solo ausencia; miltefosina no recomendada en visceral regional (L. infantum), no importar guía OMS VIH de África/Asia.",
+      "fuentes": [
+        "OPS",
+        "OPSV",
+        "OPSH",
+        "WHO"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H18",
+      "titulo": "Profilaxis VIH",
+      "barrera": "OPS CD4 <350/mm³ profilaxis secundaria liposomal 3 mg/kg cada2–3 semanas; no usar corte sin criterios completos de inicio/retirada y especialidad.",
+      "fuentes": [
+        "OPSH"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H19",
+      "titulo": "Seguimiento y falla local",
+      "barrera": "Final de terapia y ≥90 días desde primera dosis; 100% reepitelización, bordes planos, sin inflamación ni nuevas lesiones. Área >50% al finalizar, persistencia en día90; texto también dice 90 días postratamiento, no recalcular origen automáticamente. Control6 meses y anual.",
+      "fuentes": [
+        "SU"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H20",
+      "titulo": "Ensayo termoterapia",
+      "barrera": "Fase II Colombia/Perú, 130 sujetos, termoterapia sola 37/64 (57,8%) vs termoterapia+miltefosina 21 días 53/66 (80,3%), p0,0055; comparador no estándar de 28 días. No adoptar curso corto.",
+      "fuentes": [
+        "TRIAL"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H21",
+      "titulo": "Guía Francia 2026",
+      "barrera": "Resumen de guía de Francia propone enfoque por especie y riesgo mucoso, contexto distinto. Crioterapia en Viejo Mundo no generalizar al paciente Colombia.",
+      "fuentes": [
+        "FR26",
+        "OPS"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "H22",
+      "titulo": "Disponibilidad y validación",
+      "barrera": "No se han conciliado antimoniales, miltefosina, anfotericina liposomal/desoxicolato/complejo, pentamidina, pentoxifilina ni paromomicina por CUM/inserto. Fuente OPS íntegra no recuperada; contraste manual indexado. No integrar motor ni prescripción.",
+      "fuentes": [
+        "NORM",
+        "OPS",
+        "MS"
+      ],
+      "estado": "pendiente de validación"
+    }
+  ],
+  "barreras": {
+    "H01": false,
+    "H02": false,
+    "H03": false,
+    "H04": false,
+    "H05": false,
+    "H06": false,
+    "H07": false,
+    "H08": false,
+    "H09": false,
+    "H10": false,
+    "H11": false,
+    "H12": false,
+    "H13": false,
+    "H14": false,
+    "H15": false,
+    "H16": false,
+    "H17": false,
+    "H18": false,
+    "H19": false,
+    "H20": false,
+    "H21": false,
+    "H22": false
+  },
+  "fuentes": {
+    "INS": {
+      "titulo": "INS protocolo Leishmaniasis 30/05/2024 pp9–10,15–16,23–24",
+      "url": "https://www.ins.gov.co/buscador-eventos/Lineamientos/PRO_Leishmaniasis.pdf",
+      "alcance": "PDF completo consultado; definiciones, códigos, periodicidad, laboratorios."
+    },
+    "COD": {
+      "titulo": "INS anexo 2 codificación Sivigila 2026 p6",
+      "url": "https://www.ins.gov.co/BibliotecaDigital/anexo-2-codificacion-sivigila-2026.pdf#page=6",
+      "alcance": "420 y 430 confirmados, 440 probable inmediato; extracto indexado."
+    },
+    "CO": {
+      "titulo": "Minsalud guía intralesional v2 2024 §§6,9",
+      "url": "https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/VS/PP/ET/guia-administracion-terapia-intralesional-antimoniato-meglumina-tratamiento-leishmaniasis-cutanea.pdf",
+      "alcance": "Original no descargó; copia oficial territorial completa SU."
+    },
+    "SU": {
+      "titulo": "Secretaría de Salud Sucre, copia íntegra Minsalud v2 2024 pp6,9–11,16–17",
+      "url": "https://saludsucre.micolombiadigital.gov.co/sites/saludsucre/content/files/000412/20552_guiaadministracionterapiaintralesionalantimoniatomegluminatratamientoleishmaniasiscutane.pdf",
+      "alcance": "PDF completo cotejado; criterios, cálculo, contraindicaciones, seguimiento."
+    },
+    "MS": {
+      "titulo": "Minsalud portal leishmaniasis, consultado 01/01/2027",
+      "url": "https://www.minsalud.gov.co/salud/publica/PET/Paginas/Leishmaniasis.aspx",
+      "alcance": "Extractos oficiales; lineamientos y plan eliminación visceral 2025–2031. No certifica stock."
+    },
+    "OPS": {
+      "titulo": "OPS directrices segunda edición 2022, DOI 10.37774/9789275325032",
+      "url": "https://www.paho.org/es/documentos/directrices-para-tratamiento-leishmaniasis-region-americas-segunda-edicion",
+      "alcance": "Resumen oficial; PDF íntegro no accesible; esquemas contrastados en manual OPS posterior."
+    },
+    "OPSM": {
+      "titulo": "OPS manual de procedimientos, cuadro 10 p56",
+      "url": "https://iris.paho.org/bitstream/handle/10665.2/57740/9789275327340_spa.pdf#page=72",
+      "alcance": "Extractos oficiales del cuadro 10, adultos cutánea local/sistémica."
+    },
+    "OPSP": {
+      "titulo": "OPS manual de procedimientos, cuadro 11 p57",
+      "url": "https://iris.paho.org/bitstream/handle/10665.2/57740/9789275327340_spa.pdf#page=73",
+      "alcance": "Extracto oficial pediatría cutánea."
+    },
+    "OPSMU": {
+      "titulo": "OPS manual de procedimientos, cuadros 13–14 p61",
+      "url": "https://iris.paho.org/bitstream/handle/10665.2/57740/9789275327340_spa.pdf#page=77",
+      "alcance": "Mucosa 20 mg Sb5+/kg/d 30 días, con o sin pentoxifilina, poblaciones especiales."
+    },
+    "OPSV": {
+      "titulo": "OPS manual de procedimientos, cuadro 16 p63",
+      "url": "https://iris.paho.org/bitstream/handle/10665.2/57740/9789275327340_spa.pdf#page=79",
+      "alcance": "Visceral inmunocompetente: liposomal, alternativas condicionales y contra miltefosina."
+    },
+    "OPSH": {
+      "titulo": "OPS manual de procedimientos, cuadro 16 continuación p64",
+      "url": "https://iris.paho.org/bitstream/handle/10665.2/57740/9789275327340_spa.pdf#page=80",
+      "alcance": "Visceral inmunodeprimida, profilaxis secundaria CD4 <350, liposomal."
+    },
+    "OPSVIS": {
+      "titulo": "OPS portal leishmaniasis visceral",
+      "url": "https://www.paho.org/es/temas/leishmaniasis/leishmaniasis-visceral",
+      "alcance": "Diagnóstico, urgencia y recomendaciones regionales."
+    },
+    "OPSCL": {
+      "titulo": "OPS portal leishmaniasis cutánea y mucosa",
+      "url": "https://www.paho.org/es/temas/leishmaniasis/leishmaniasis-cutanea-mucosa",
+      "alcance": "Diferencia especie, edad y tratamiento local/sistémico."
+    },
+    "IDSA": {
+      "titulo": "IDSA/ASTMH guía clínica 2016, recomendaciones 1–28, 30–42",
+      "url": "https://www.idsociety.org/practice-guideline/leishmaniasis/",
+      "alcance": "Muestras, diagnóstico diferencial, riesgo de especie, no serología como prueba única, no aspirado esplénico en primer nivel."
+    },
+    "WHO": {
+      "titulo": "OMS ficha leishmaniasis",
+      "url": "https://www.who.int/en/news-room/fact-sheets/detail/leishmaniasis",
+      "alcance": "Tratamiento temprano visceral, prevención; guía VIH África oriental y sudeste asiático no extrapolable."
+    },
+    "MILT": {
+      "titulo": "DailyMed Impavido, revisión 26/09/2026",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=57c515c8-f4af-b876-e063-6394a90af0cc",
+      "alcance": "Ficha US 50 mg, ≥12 años/≥30 kg, dosificación y embarazo; no inserto colombiano."
+    },
+    "AMB": {
+      "titulo": "DailyMed AmBisome actualizado 02/10/2026",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f7be6506-4d20-401e-a0ff-02ad7c33158a",
+      "alcance": "Vial liposomal 50 mg, reconstitución específica y esquemas US distintos de OPS."
+    },
+    "TRIAL": {
+      "titulo": "Ensayo fase II Colombia/Perú 2022 PMID35255096",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35255096/",
+      "alcance": "Termoterapia más miltefosina 21 días vs termoterapia sola, 130 sujetos."
+    },
+    "FR26": {
+      "titulo": "Guía cutánea Francia 2026 PMID42025013",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42025013/",
+      "alcance": "Resumen, algoritmo para Francia, no reemplaza recomendaciones colombianas."
+    },
+    "NORM": {
+      "titulo": "INVIMA normas farmacológicas diciembre 2026 p67",
+      "url": "https://www.invima.gov.co/biblioteca/download/145976#page=67",
+      "alcance": "Presentaciones antimoniales, miltefosina, pentamidina; no implica CUM vigente o stock."
+    }
+  },
+  "referencias": {}
+}
