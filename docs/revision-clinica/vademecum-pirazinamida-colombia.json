@@ -1,0 +1,939 @@
+{
+  "version": 1,
+  "padre": "af1ae8207812d5bbe6e327d3392db4d991b36110",
+  "solo_documental": true,
+  "aprobado": false,
+  "dosis_activadas": false,
+  "motor_modificado": false,
+  "rutas": [
+    [
+      "Consulta externa",
+      "Infecciones y exposiciones",
+      "Tuberculosis"
+    ],
+    [
+      "Salud territorial",
+      "Otros eventos de vigilancia",
+      "Tuberculosis"
+    ]
+  ],
+  "productos": [
+    {
+      "expediente": "20045833",
+      "pagina": 203,
+      "registro": "INVIMA 2013M-0014180",
+      "producto": "MACROZIDE® 500 MG TABLETA",
+      "cums": [
+        {
+          "expediente": "20045833",
+          "consecutivocum": "1",
+          "producto": "MACROZIDE® 500 MG TABLETA",
+          "registrosanitario": "INVIMA 2013M-0014180",
+          "estadoregistro": "Vigente",
+          "cantidad": "500",
+          "unidadmedida": "mg",
+          "cantidadcum": "50",
+          "descripcioncomercial": "CAJA POR 50 TABLETAS FOIL DE ALUMINIO/BLISTER EN PVC POR 10 TABLETAS",
+          "principioactivo": "PIRAZINAMIDA",
+          "atc": "J04AK01",
+          "viaadministracion": "ORAL",
+          "formafarmaceutica": "TABLETA",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "fechainactivo": "06/17/2018"
+        },
+        {
+          "expediente": "20045833",
+          "consecutivocum": "2",
+          "producto": "MACROZIDE® 500 MG TABLETA",
+          "registrosanitario": "INVIMA 2013M-0014180",
+          "estadoregistro": "Vigente",
+          "cantidad": "500",
+          "unidadmedida": "mg",
+          "cantidadcum": "10",
+          "descripcioncomercial": "CAJA POR 10 TABLETAS FOIL DE ALUMINIO/BLISTER EN PVC POR 10 TABLETAS",
+          "principioactivo": "PIRAZINAMIDA",
+          "atc": "J04AK01",
+          "viaadministracion": "ORAL",
+          "formafarmaceutica": "TABLETA",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "fechainactivo": "06/17/2018"
+        },
+        {
+          "expediente": "20045833",
+          "consecutivocum": "3",
+          "producto": "MACROZIDE® 500 MG TABLETA",
+          "registrosanitario": "INVIMA 2013M-0014180",
+          "estadoregistro": "Vigente",
+          "cantidad": "500",
+          "unidadmedida": "mg",
+          "cantidadcum": "20",
+          "descripcioncomercial": "CAJA POR 20 TABLETAS FOIL DE ALUMINIO/BLISTER EN PVC POR 10 TABLETAS",
+          "principioactivo": "PIRAZINAMIDA",
+          "atc": "J04AK01",
+          "viaadministracion": "ORAL",
+          "formafarmaceutica": "TABLETA",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "fechainactivo": "06/17/2018"
+        },
+        {
+          "expediente": "20045833",
+          "consecutivocum": "4",
+          "producto": "MACROZIDE® 500 MG TABLETA",
+          "registrosanitario": "INVIMA 2013M-0014180",
+          "estadoregistro": "Vigente",
+          "cantidad": "500",
+          "unidadmedida": "mg",
+          "cantidadcum": "500",
+          "descripcioncomercial": "CAJA POR 500 TABLETAS FOIL DE ALUMINIO/BLISTER EN PVC POR 10 TABLETAS",
+          "principioactivo": "PIRAZINAMIDA",
+          "atc": "J04AK01",
+          "viaadministracion": "ORAL",
+          "formafarmaceutica": "TABLETA",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "fechainactivo": "06/17/2018"
+        },
+        {
+          "expediente": "20045833",
+          "consecutivocum": "5",
+          "producto": "MACROZIDE® 500 MG TABLETA",
+          "registrosanitario": "INVIMA 2013M-0014180",
+          "estadoregistro": "Vigente",
+          "cantidad": "500",
+          "unidadmedida": "mg",
+          "cantidadcum": "100",
+          "descripcioncomercial": "CAJA POR 100 TABLETAS FOIL DE ALUMINIO/BLISTER EN PVC POR 10 TABLETAS",
+          "principioactivo": "PIRAZINAMIDA",
+          "atc": "J04AK01",
+          "viaadministracion": "ORAL",
+          "formafarmaceutica": "TABLETA",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "fechainactivo": "06/17/2018"
+        },
+        {
+          "expediente": "20045833",
+          "consecutivocum": "6",
+          "producto": "MACROZIDE® 500 MG TABLETA",
+          "registrosanitario": "INVIMA 2013M-0014180",
+          "estadoregistro": "Vigente",
+          "cantidad": "500",
+          "unidadmedida": "mg",
+          "cantidadcum": "200",
+          "descripcioncomercial": "USO INSTITUCIONAL: CAJA POR 200 TABLETAS FOIL DE ALUMINIO/BLISTER EN PVC POR 10 TABLETAS.",
+          "principioactivo": "PIRAZINAMIDA",
+          "atc": "J04AK01",
+          "viaadministracion": "ORAL",
+          "formafarmaceutica": "TABLETA",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "fechainactivo": "06/17/2018"
+        },
+        {
+          "expediente": "20045833",
+          "consecutivocum": "8",
+          "producto": "MACROZIDE® 500 MG TABLETA",
+          "registrosanitario": "INVIMA 2013M-0014180",
+          "estadoregistro": "Vigente",
+          "cantidad": "500",
+          "unidadmedida": "mg",
+          "cantidadcum": "300",
+          "descripcioncomercial": "USO INSTITUCIONAL: CAJA POR 300 TABLETAS FOIL DE ALUMINIO/BLISTER EN PVC POR 10 TABLETAS.",
+          "principioactivo": "PIRAZINAMIDA",
+          "atc": "J04AK01",
+          "viaadministracion": "ORAL",
+          "formafarmaceutica": "TABLETA",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "fechainactivo": "06/17/2018"
+        },
+        {
+          "expediente": "20045833",
+          "consecutivocum": "9",
+          "producto": "MACROZIDE® 500 MG TABLETA",
+          "registrosanitario": "INVIMA 2013M-0014180",
+          "estadoregistro": "Vigente",
+          "cantidad": "500",
+          "unidadmedida": "mg",
+          "cantidadcum": "400",
+          "descripcioncomercial": "USO INSTITUCIONAL: CAJA POR 400 TABLETAS FOIL DE ALUMINIO/BLISTER EN PVC POR 10 TABLETAS.",
+          "principioactivo": "PIRAZINAMIDA",
+          "atc": "J04AK01",
+          "viaadministracion": "ORAL",
+          "formafarmaceutica": "TABLETA",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "fechainactivo": "06/17/2018"
+        },
+        {
+          "expediente": "20045833",
+          "consecutivocum": "10",
+          "producto": "MACROZIDE® 500 MG TABLETA",
+          "registrosanitario": "INVIMA 2013M-0014180",
+          "estadoregistro": "Vigente",
+          "cantidad": "500",
+          "unidadmedida": "mg",
+          "cantidadcum": "500",
+          "descripcioncomercial": "USO INSTITUCIONAL: CAJA POR 500 TABLETAS FOIL DE ALUMINIO/BLISTER EN PVC POR 10 TABLETAS",
+          "principioactivo": "PIRAZINAMIDA",
+          "atc": "J04AK01",
+          "viaadministracion": "ORAL",
+          "formafarmaceutica": "TABLETA",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "fechainactivo": "06/17/2018"
+        },
+        {
+          "expediente": "20045833",
+          "consecutivocum": "11",
+          "producto": "MACROZIDE® 500 MG TABLETA",
+          "registrosanitario": "INVIMA 2013M-0014180",
+          "estadoregistro": "Vigente",
+          "cantidad": "500",
+          "unidadmedida": "mg",
+          "cantidadcum": "600",
+          "descripcioncomercial": "USO INSTITUCIONAL: CAJA POR 600 TABLETAS FOIL DE ALUMINIO/BLISTER EN PVC POR 10 TABLETAS",
+          "principioactivo": "PIRAZINAMIDA",
+          "atc": "J04AK01",
+          "viaadministracion": "ORAL",
+          "formafarmaceutica": "TABLETA",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "fechainactivo": "06/17/2018"
+        },
+        {
+          "expediente": "20045833",
+          "consecutivocum": "12",
+          "producto": "MACROZIDE® 500 MG TABLETA",
+          "registrosanitario": "INVIMA 2013M-0014180",
+          "estadoregistro": "Vigente",
+          "cantidad": "500",
+          "unidadmedida": "mg",
+          "cantidadcum": "1000",
+          "descripcioncomercial": "USO INSTITUCIONAL: CAJA POR 1000 TABLETAS FOIL DE ALUMINIO/BLISTER EN PVC POR 10 TABLETAS",
+          "principioactivo": "PIRAZINAMIDA",
+          "atc": "J04AK01",
+          "viaadministracion": "ORAL",
+          "formafarmaceutica": "TABLETA",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "fechainactivo": "06/17/2018"
+        },
+        {
+          "expediente": "20045833",
+          "consecutivocum": "13",
+          "producto": "MACROZIDE® 500 MG TABLETA",
+          "registrosanitario": "INVIMA 2013M-0014180",
+          "estadoregistro": "Vigente",
+          "cantidad": "500",
+          "unidadmedida": "mg",
+          "cantidadcum": "1200",
+          "descripcioncomercial": "USO INSTITUCIONAL: CAJA POR 1200 TABLETAS FOIL DE ALUMINIO/BLISTER EN PVC POR 10 TABLETAS",
+          "principioactivo": "PIRAZINAMIDA",
+          "atc": "J04AK01",
+          "viaadministracion": "ORAL",
+          "formafarmaceutica": "TABLETA",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "fechainactivo": "06/17/2018"
+        },
+        {
+          "expediente": "20045833",
+          "consecutivocum": "14",
+          "producto": "MACROZIDE® 500 MG TABLETA",
+          "registrosanitario": "INVIMA 2013M-0014180",
+          "estadoregistro": "Vigente",
+          "cantidad": "500",
+          "unidadmedida": "mg",
+          "cantidadcum": "100",
+          "descripcioncomercial": "USO INSTITUCIONAL: CAJA POR 100 TABLETAS FOIL DE ALUMINIO/BLISTER EN PVC POR 10 TABLETAS.",
+          "principioactivo": "PIRAZINAMIDA",
+          "atc": "J04AK01",
+          "viaadministracion": "ORAL",
+          "formafarmaceutica": "TABLETA",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "fechainactivo": "06/17/2018"
+        },
+        {
+          "expediente": "20045833",
+          "consecutivocum": "15",
+          "producto": "MACROZIDE® 500 MG TABLETA",
+          "registrosanitario": "INVIMA 2013M-0014180",
+          "estadoregistro": "Vigente",
+          "cantidad": "500",
+          "unidadmedida": "mg",
+          "cantidadcum": "10",
+          "descripcioncomercial": "USO INSTITUCIONAL: CAJA POR 10 TABLETAS FOIL DE ALUMINIO/BLISTER EN PVC POR 10 TABLETAS.",
+          "principioactivo": "PIRAZINAMIDA",
+          "atc": "J04AK01",
+          "viaadministracion": "ORAL",
+          "formafarmaceutica": "TABLETA",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "fechainactivo": "06/17/2018"
+        },
+        {
+          "expediente": "20045833",
+          "consecutivocum": "16",
+          "producto": "MACROZIDE® 500 MG TABLETA",
+          "registrosanitario": "INVIMA 2013M-0014180",
+          "estadoregistro": "Vigente",
+          "cantidad": "500",
+          "unidadmedida": "mg",
+          "cantidadcum": "5",
+          "descripcioncomercial": "USO INSTITUCIONAL: CAJA POR 50 TABLETAS FOIL DE ALUMINIO/BLISTER EN PVC POR 10 TABLETAS.",
+          "principioactivo": "PIRAZINAMIDA",
+          "atc": "J04AK01",
+          "viaadministracion": "ORAL",
+          "formafarmaceutica": "TABLETA",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "fechainactivo": "06/17/2018"
+        },
+        {
+          "expediente": "20045833",
+          "consecutivocum": "17",
+          "producto": "MACROZIDE® 500 MG TABLETA",
+          "registrosanitario": "INVIMA 2013M-0014180",
+          "estadoregistro": "Vigente",
+          "cantidad": "500",
+          "unidadmedida": "mg",
+          "cantidadcum": "20",
+          "descripcioncomercial": "USO INSTITUCIONAL: CAJA POR 20 TABLETAS FOIL DE ALUMINIO/BLISTER EN PVC POR 10 TABLETAS.",
+          "principioactivo": "PIRAZINAMIDA",
+          "atc": "J04AK01",
+          "viaadministracion": "ORAL",
+          "formafarmaceutica": "TABLETA",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "fechainactivo": "06/17/2018"
+        },
+        {
+          "expediente": "20045833",
+          "consecutivocum": "18",
+          "producto": "MACROZIDE® 500 MG TABLETA",
+          "registrosanitario": "INVIMA 2013M-0014180",
+          "estadoregistro": "Vigente",
+          "cantidad": "500",
+          "unidadmedida": "mg",
+          "cantidadcum": "30",
+          "descripcioncomercial": "USO INSTITUCIONAL: CAJA POR 30 TABLETAS FOIL DE ALUMINIO/BLISTER EN PVC POR 10 TABLETAS.",
+          "principioactivo": "PIRAZINAMIDA",
+          "atc": "J04AK01",
+          "viaadministracion": "ORAL",
+          "formafarmaceutica": "TABLETA",
+          "estadocum": "Inactivo",
+          "muestramedica": "No",
+          "fechainactivo": "06/17/2018"
+        },
+        {
+          "expediente": "20045833",
+          "consecutivocum": "19",
+          "producto": "MACROZIDE® 500 MG TABLETA",
+          "registrosanitario": "INVIMA 2013M-0014180",
+          "estadoregistro": "Vigente",
+          "cantidad": "500",
+          "unidadmedida": "mg",
+          "cantidadcum": "30",
+          "descripcioncomercial": "CAJA POR 30 TABLETAS FOIL DE ALUMINIO/BLISTER EN PVC POR 10 TABLETAS",
+          "principioactivo": "PIRAZINAMIDA",
+          "atc": "J04AK01",
+          "viaadministracion": "ORAL",
+          "formafarmaceutica": "TABLETA",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "fechainactivo": "06/17/2018"
+        },
+        {
+          "expediente": "20045833",
+          "consecutivocum": "20",
+          "producto": "MACROZIDE® 500 MG TABLETA",
+          "registrosanitario": "INVIMA 2013M-0014180",
+          "estadoregistro": "Vigente",
+          "cantidad": "500",
+          "unidadmedida": "mg",
+          "cantidadcum": "200",
+          "descripcioncomercial": "CAJA POR 200 TABLETAS FOIL DE ALUMINIO/BLISTER EN PVC POR 10 TABLETAS",
+          "principioactivo": "PIRAZINAMIDA",
+          "atc": "J04AK01",
+          "viaadministracion": "ORAL",
+          "formafarmaceutica": "TABLETA",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "fechainactivo": "06/17/2018"
+        }
+      ],
+      "stock_confirmado": false,
+      "inserto_final_verificado": false
+    }
+  ],
+  "historicos": [
+    {
+      "expediente": "43105",
+      "registro": "M-013807",
+      "vencimiento": "2003-02-19",
+      "pagina": 204,
+      "estado": "Vencido",
+      "cum": 0
+    },
+    {
+      "expediente": "49330",
+      "registro": "M-004527",
+      "vencimiento": "2006-03-22",
+      "pagina": 316,
+      "estado": "Vencido",
+      "cum": 0
+    },
+    {
+      "expediente": "209813",
+      "registro": "M-006593",
+      "vencimiento": "2007-06-20",
+      "pagina": 546,
+      "estado": "Vencido",
+      "cum": 0
+    },
+    {
+      "expediente": "226297",
+      "registro": "M-010981",
+      "vencimiento": "2008-06-17",
+      "pagina": 606,
+      "estado": "Vencido",
+      "cum": 0
+    },
+    {
+      "expediente": "1980476",
+      "registro": "M-006131-R1",
+      "vencimiento": "1999-01-01",
+      "pagina": 639,
+      "estado": "Vencido",
+      "cum": 0
+    },
+    {
+      "expediente": "19907866",
+      "registro": "M-14411",
+      "vencimiento": "2010-05-25",
+      "pagina": 695,
+      "estado": "Vencido",
+      "cum": 0
+    },
+    {
+      "expediente": "19916670",
+      "registro": "2012M-0000477-R1",
+      "vencimiento": "2017-02-24",
+      "pagina": 724,
+      "estado": "Vencido",
+      "cum": 0
+    },
+    {
+      "expediente": "19927447",
+      "registro": "2002M-0001345",
+      "vencimiento": "2012-05-10",
+      "pagina": 750,
+      "estado": "Vencido",
+      "cum": 0
+    },
+    {
+      "expediente": "19953982",
+      "registro": "2006M-0005435",
+      "vencimiento": "2016-03-14",
+      "pagina": 847,
+      "estado": "Vencido",
+      "cum": 0
+    }
+  ],
+  "excluido": {
+    "expediente": "19980110",
+    "principio": "ISONIAZIDA",
+    "estado": "Negado"
+  },
+  "consultas": {
+    "atc_filas": 38,
+    "texto_filas": 38,
+    "nombre_filas": 38,
+    "directa_filas": 38,
+    "unicos": 19,
+    "activos": 7,
+    "inactivos": 12,
+    "muestras": 0
+  },
+  "conteo": {
+    "nuevos_acumulado": [
+      1,
+      19,
+      7,
+      1
+    ],
+    "acumulado": [
+      852,
+      6331,
+      4590,
+      102
+    ]
+  },
+  "comparadores": {
+    "mono_cum_mg": 500,
+    "norma_mg": [
+      300,
+      500
+    ],
+    "programa_z_mg": 400,
+    "bandas_tabletas": [
+      2,
+      3,
+      4
+    ],
+    "adulto_mgkg": [
+      20,
+      25,
+      30
+    ],
+    "ped_mgkg": [
+      30,
+      35,
+      40
+    ],
+    "ped_edad_meses": 3,
+    "corte_peso_kg": 25,
+    "acta_max_diario": [
+      1500,
+      2000
+    ],
+    "acta_max_3sem": [
+      2000,
+      2500
+    ],
+    "acta_ped_3sem": 50,
+    "acta_corte_kg": 50,
+    "co_renal_lt": 30,
+    "oms_renal_mgkg": [
+      25,
+      35
+    ],
+    "oms_mono_renal_mgkg": 25,
+    "renal_frec_semanal": 3,
+    "co_intensiva": [
+      56,
+      48
+    ],
+    "co_ast_sint": 3,
+    "co_alt_asint": 5,
+    "co_bilirrubina_mgdl": 2,
+    "co_reinicio_lt": 2,
+    "co_no_reinicio_alt_gt": 10,
+    "co_z_reinicio_mg": [
+      400,
+      800,
+      1200
+    ],
+    "acta_labs_semanas": [
+      2,
+      4
+    ],
+    "omitir_z_min_meses": 9,
+    "s31_n": 2516,
+    "s31_elegibles": 2343,
+    "s31_desfavorables_pct": [
+      15.5,
+      14.6
+    ],
+    "activar_mono400": false,
+    "equivalencia_400_500": false,
+    "autorizar_renal_grave": false,
+    "ignorar_hiperuricemia_basal": false,
+    "suspender_por_urato_aislado": false,
+    "reinicio_z_automatico": false,
+    "lactancia_automatica": false,
+    "monoterapia_activa": false,
+    "prevencion_rz": false,
+    "prolongar_z_automatico": false
+  },
+  "hallazgos": [
+    {
+      "id": "PZA01",
+      "tema": "Identidad y duplicados",
+      "barrera": "Un expediente vigente, 20045833 MACROZIDE 500 mg tableta oral, Vesalius, 2013M-0014180. 38 filas y 19 CUM únicos en cuatro consultas concordantes; 7 activos nominales, 12 inactivos, ninguna muestra. No contar doble por rol ni tratar la fecha de inactivación histórica común como estado actual.",
+      "fuentes": [
+        "CUM",
+        "VIG",
+        "ACT"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "PZA02",
+      "tema": "Inconsistencia empaque",
+      "barrera": "CUM 20045833-16 inactivo: cantidad estructurada 5, descripción 50 tabletas. No corregir sin confirmación, no usar como inventario. Concentración por tableta 500 mg no cambia por empaque.",
+      "fuentes": [
+        "CUM"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "PZA03",
+      "tema": "Históricos y homónimo",
+      "barrera": "Nueve expedientes vencidos sin CUM localizado; MACROZIDE 19980110 era isoniazida negada, no pirazinamida. No contar el expediente histórico 19927447 como otro producto disponible. Los restantes listados de estado no muestran nuevo mono.",
+      "fuentes": [
+        "VEN",
+        "NEG",
+        "TEMP",
+        "REN",
+        "CAN",
+        "SUS"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "PZA04",
+      "tema": "Presentaciones y régimen transitorio",
+      "barrera": "Norma lista 300 y 500 mg tabletas. No CUM mono 300/400 ni pediátrico dispersable identificado. Res.2451 exige mono 400 mg en alternativas 2 y 3; el único mono registrado hallado es 500 mg, no equivalencia tableta a tableta. El programa puede disponer de otros canales; verificar forma exacta y autorización antes de calcular.",
+      "fuentes": [
+        "NOR",
+        "CUM",
+        "CO24"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "PZA05",
+      "tema": "Abastecimiento",
+      "barrera": "Sin coincidencia textual pirazinamida/MACROZIDE en seguimiento noviembre y MVND de noviembre. No acredita suministro ni final de medida transitoria. No agregar combinaciones RHZ/RHZE al conteo mono.",
+      "fuentes": [
+        "MVND",
+        "ABAST",
+        "CO24",
+        "NOR"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "PZA06",
+      "tema": "Pauta diaria activa",
+      "barrera": "CO tabla26 adultos y niños ≥25 kg: Z 25 (20–30) mg/kg/día; tabla27 <25 kg 35 (30–40). No techo explícito en tabla26/27; Acta 500 mg adulto <50 kg máximo1.500 y ≥50 máximo2.000 mg, niños ≥3 meses 35 mg/kg/día. No aplicar techos de adulto a pediatría ni concluir que 1.500 es dosis usual de todo <50 kg.",
+      "fuentes": [
+        "ACT",
+        "CO"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "PZA07",
+      "tema": "Dosis fija y peso",
+      "barrera": "CO tablas28/29 y 2451: 400 mg en tetraconjugado y mono transitorio, 2/3/4 tabletas = 800/1.200/1.600 mg por bandas 25–39/40–54/≥55. A 25 kg son 32 mg/kg, por encima del intervalo 20–30; a 40 kg 30 exactos. 500 mg por mismo número daría 1.000/1.500/2.000 (25% más). No redondear, sustituir ni añadir tableta mono automáticamente.",
+      "fuentes": [
+        "CO",
+        "CO24",
+        "ACT"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "PZA08",
+      "tema": "Duración y supervisión",
+      "barrera": "Base 56 dosis intensivas de lunes a sábado; transitoria 48. Acta describe 2 meses sin supervisión y pautas intermitentes, no sustituye tratamiento supervisado nacional. Z estándar en fase intensiva, no prolongar por defecto al tratamiento de continuación.",
+      "fuentes": [
+        "CO",
+        "CO24",
+        "ACT",
+        "OMS"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "PZA09",
+      "tema": "Intermitente, renal y diálisis",
+      "barrera": "Acta contraindica insuficiencia renal grave pero admite disminuir dosis/ajustar frecuencia en insuficiencia renal no especificada; indica esquemas intermitentes adultos <50 máximo2 g y ≥50 máximo2,5 g tres veces/semana, niño ≥3 meses 50 mg/kg tres veces/semana. CO <30 mL/min mantiene dosis por peso tres veces/semana (lunes, miércoles, viernes), después de diálisis; exacto30 no explícito. OMS situación especial 25–35 mg/kg/dosis tres veces/semana posdiálisis; monografía 25 mg/kg/dosis. No activar por extrapolación, conciliar contraindicación y dispensación.",
+      "fuentes": [
+        "ACT",
+        "CO",
+        "RENAL",
+        "OMSP",
+        "PQ"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "PZA10",
+      "tema": "Pediatría",
+      "barrera": "Acta comienza a 3 meses, la norma nacional contempla bandas pediátricas de peso desde 4 kg. OMS 2025 describe dispersar 400/500 no recubiertas en 10 mL, biodisponibilidad incierta, preferir dispersable. No aplicar a tableta local sin comprobar fraccionabilidad, estabilidad y preparación; lactantes <3 meses requieren plan experto.",
+      "fuentes": [
+        "ACT",
+        "CO",
+        "OMSP"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "PZA11",
+      "tema": "Hiperuricemia versus gota",
+      "barrera": "Acta contraindica hiperuricemia basal, pero reconoce elevación asintomática frecuente durante tratamiento; suspender sin reinicio si artritis gotosa aguda. OMS/US distinguen elevación aislada de gota, US CI gota aguda. No normalizar hiperuricemia basal ni suspender automáticamente por aumento aislado, evaluar síntomas, valor basal y criterio experto. La ficha OMS TB243 indica alopurinol no eficaz para hiperuricemia por Z, no indicar rutinariamente.",
+      "fuentes": [
+        "ACT",
+        "OMSP",
+        "US",
+        "PQ"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "PZA12",
+      "tema": "Hepatotoxicidad y vigilancia",
+      "barrera": "Acta contraindica insuficiencia hepática; basal renal/hepática y ácido úrico; aminotransferasas cada 2–4 semanas, observación diaria. CO §4.2 evalúa suspensión con AST tres veces normal sintomático, ALT cinco veces sin síntomas, bilirrubina >2 mg/dL o reacción cutánea grave. PQ >5 incluso sin síntomas o >3 con síntomas; no fusionar umbrales como idénticos. Ictericia, vómito persistente, astenia marcada o lesión severa exige evaluación inmediata.",
+      "fuentes": [
+        "ACT",
+        "CO",
+        "US",
+        "PQ",
+        "RENAL"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "PZA13",
+      "tema": "Reinicio tras lesión hepática",
+      "barrera": "Acta indica suspender y no restablecer si daño hepatocelular. CO tabla12 permite reintroducción seleccionada bajo especialista, tras transaminasas <2 veces normal, función hepática dos veces por semana; Z día9–14 ejemplo400/800/1.200, no dosis universales, no reintroducir con ALT >10 veces normal o hepatopatía basal. No automatizar reinicio, ni reemplazar 400 por 500.",
+      "fuentes": [
+        "ACT",
+        "CO"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "PZA14",
+      "tema": "Hepatopatía preexistente",
+      "barrera": "CO tabla15 Child A prefiere R,H,E sin Z, al menos nueve meses; Child B/C requiere individualización. OMS 2025 también evita Z en hepatopatía estable según reserva. No extrapolar régimen de seis meses tras omisión ni usar sustitutos obsoletos sin guía reciente.",
+      "fuentes": [
+        "CO",
+        "RENAL",
+        "OMS"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "PZA15",
+      "tema": "Embarazo y lactancia",
+      "barrera": "Acta embarazo caso por caso, lactancia contraindicada en sección CI pero texto riesgo-beneficio individual. CO mismo esquema embarazo con seguimiento obstétrico; OMS uso habitual, CDC decisión caso a caso y si se excluye Z mínimo nueve meses (2 RHE/7 RH en mayoría sensible). CDC permite lactancia con primera línea sin cubrir dosis del lactante. No omitir ni autorizar automáticamente sin conciliar contradicción.",
+      "fuentes": [
+        "ACT",
+        "CO",
+        "OMSP",
+        "GEST"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "PZA16",
+      "tema": "Interacciones y otros riesgos",
+      "barrera": "Acta antagoniza uricosúricos, posible descenso ciclosporina, zidovudina puede bajar Z, advertencia estrógenos y vacuna tifoidea oral 3 días antes/después. H/rifampicina/etionamida hepatotóxicos concomitantes. En diabetes seguimiento glucosa y posible cetonuria falsamente positiva; no descartar cetoacidosis por la interferencia. Porfiria/hipersensibilidad contraindicadas; no ajustar otros fármacos automáticamente.",
+      "fuentes": [
+        "ACT",
+        "US"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "PZA17",
+      "tema": "Farmacorresistencia y especie",
+      "barrera": "No monoterapia en TB activa. Z grupo C en esquemas prolongados resistentes, contar como efectivo solo con sensibilidad demostrada según OMS para dicho régimen; no extrapolar esta regla a todos los esquemas cortos. M. bovis generalmente resistente a Z, coordinar especie y susceptibilidad con referencia y régimen completo.",
+      "fuentes": [
+        "MDR",
+        "OMS",
+        "BOV",
+        "ACT"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "PZA18",
+      "tema": "Prevención",
+      "barrera": "Z no forma parte de esquemas habituales de infección latente. CDC/NTCA excluye RZ de dos meses por hepatotoxicidad grave; no confundir eficacia esterilizante en TB activa con indicación preventiva.",
+      "fuentes": [
+        "LAT",
+        "CO"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "PZA19",
+      "tema": "Esquemas de cuatro meses",
+      "barrera": "SHINE pediátrico no grave usó misma fase intensiva de 8 semanas con Z; acortó continuación. OMS2026 informe reporta Colombia usando esquema pediátrico corto al cierre de 2025; falta documento operativo nacional exacto. Study31 2.516 aleatorizados, 2.343 elegibles: régimen rifapentina+moxifloxacina 15,5% desenlace desfavorable vs 14,6% control, no inferior; rifapentina sola sin moxi no demostró no inferioridad. No generalizar ni acortar Z por esos ensayos.",
+      "fuentes": [
+        "SHINE",
+        "S31",
+        "SHORT",
+        "REP",
+        "OMS"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "PZA20",
+      "tema": "Extrapulmonar y corticoides",
+      "barrera": "Acta recomienda corticoide en meningitis y pericarditis; CO meningitis 6–8 semanas, esquema 2+10 meses. OMS distingue recomendación fuerte meningitis y posibilidad en pericarditis (condicional); no iniciar corticoide sólo por prescribir Z. Valorar gravedad y remisión.",
+      "fuentes": [
+        "ACT",
+        "CO",
+        "CORT",
+        "OMS"
+      ],
+      "estado": "pendiente de validación"
+    }
+  ],
+  "barreras": {
+    "PZA01": false,
+    "PZA02": false,
+    "PZA03": false,
+    "PZA04": false,
+    "PZA05": false,
+    "PZA06": false,
+    "PZA07": false,
+    "PZA08": false,
+    "PZA09": false,
+    "PZA10": false,
+    "PZA11": false,
+    "PZA12": false,
+    "PZA13": false,
+    "PZA14": false,
+    "PZA15": false,
+    "PZA16": false,
+    "PZA17": false,
+    "PZA18": false,
+    "PZA19": false,
+    "PZA20": false
+  },
+  "fuentes": {
+    "CUM": {
+      "titulo": "Datos Abiertos INVIMA CUM, consulta 02/01/2027",
+      "url": "https://www.datos.gov.co/resource/i7cb-raxc.json"
+    },
+    "VIG": {
+      "titulo": "INVIMA registros vigentes noviembre 2026 p.203",
+      "url": "https://www.invima.gov.co/biblioteca/download/146422#page=203"
+    },
+    "VEN": {
+      "titulo": "INVIMA registros vencidos noviembre 2026 pp.204,316,546,606,639,695,724,750,847",
+      "url": "https://www.invima.gov.co/biblioteca/download/146421"
+    },
+    "NEG": {
+      "titulo": "INVIMA negados noviembre 2026 p.62, homónimo",
+      "url": "https://www.invima.gov.co/biblioteca/download/146418#page=62"
+    },
+    "TEMP": {
+      "titulo": "INVIMA temporalmente no comercializados noviembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146420"
+    },
+    "REN": {
+      "titulo": "INVIMA en renovación noviembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146417"
+    },
+    "CAN": {
+      "titulo": "INVIMA cancelados noviembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146416"
+    },
+    "SUS": {
+      "titulo": "INVIMA suspendidos noviembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146419"
+    },
+    "NOR": {
+      "titulo": "INVIMA norma farmacológica diciembre 2026, fecha interna septiembre, p.50",
+      "url": "https://www.invima.gov.co/biblioteca/download/145976#page=50"
+    },
+    "MVND": {
+      "titulo": "INVIMA vitales no disponibles fecha interna 12/11/2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146189"
+    },
+    "ABAST": {
+      "titulo": "INVIMA seguimiento abastecimiento noviembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146334"
+    },
+    "ACT": {
+      "titulo": "INVIMA Acta 14/2023 §3.1.13.1 pp.147–153, expediente 20045833, radicado 20181047631",
+      "url": "https://www.invima.gov.co/invima_website/static/attachments/medicamentos_sala_especializada_medicamentos_sintesis/ACTA_20No._2014_20DE_202023_20SEM_1.pdf#page=147"
+    },
+    "CO": {
+      "titulo": "Resolución 227/2020 secciones 4.2,4.5, tablas 12,15,16,26–29,34",
+      "url": "https://normograma.supersalud.gov.co/compilacion/docs/resolucion_minsaludps_0227_2020.htm"
+    },
+    "CO24": {
+      "titulo": "Resolución 2451/2024 art.1, alternativas transitorias 400 mg",
+      "url": "https://normograma.supersalud.gov.co/compilacion/docs/resolucion_minsaludps_2451_2024.htm"
+    },
+    "OMS": {
+      "titulo": "OMS tratamiento y atención edición 2026",
+      "url": "https://www.who.int/publications/i/item/9789240125124"
+    },
+    "OMSP": {
+      "titulo": "OMS manual operacional tratamiento 2025, pp.307–309, monografía",
+      "url": "https://tbksp.who.int/sites/default/files/2025-06/3332%20HANDBOOK%20Module%204%20210525%20ACCESSIBLE%20ELECTRONIC.pdf#page=307"
+    },
+    "RENAL": {
+      "titulo": "OMS manual tratamiento situaciones especiales, insuficiencia renal y hepática",
+      "url": "https://tbksp.who.int/en/node/3025"
+    },
+    "PQ": {
+      "titulo": "OMS precalificación TB243, ficha 500 mg, contraste (no inserto colombiano)",
+      "url": "https://extranet.who.int/prequal/sites/default/files/whopar_files/TB243part4v2_0.pdf#page=4"
+    },
+    "US": {
+      "titulo": "DailyMed pirazinamida 500 mg, contraindicaciones, vigilancia y dosis",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=262d8829-728c-48db-b89b-88d13b87e684"
+    },
+    "GEST": {
+      "titulo": "CDC TB embarazo, lactancia y exclusión de Z",
+      "url": "https://www.cdc.gov/tb/hcp/clinical-care/pregnancy.html"
+    },
+    "AE": {
+      "titulo": "CDC efectos adversos TB",
+      "url": "https://www.cdc.gov/tb/hcp/treatment/adverse-events.html"
+    },
+    "LAT": {
+      "titulo": "CDC/NTCA 2020 infección latente, exclusión de RZ por hepatotoxicidad",
+      "url": "https://www.cdc.gov/mmwr/volumes/69/rr/rr6901a1.htm"
+    },
+    "BOV": {
+      "titulo": "CDC M. bovis y resistencia habitual a Z",
+      "url": "https://www.cdc.gov/tb/about/m-bovis.html"
+    },
+    "MDR": {
+      "titulo": "OMS esquemas prolongados tuberculosis resistente",
+      "url": "https://tbksp.who.int/en/node/3037"
+    },
+    "SHORT": {
+      "titulo": "OMS esquemas de 4 meses, criterios",
+      "url": "https://tbksp.who.int/en/node/2963"
+    },
+    "REP": {
+      "titulo": "OMS Global TB report 2026 §2.3, países con esquema pediátrico corto",
+      "url": "https://www.who.int/teams/global-programme-on-tuberculosis-and-lung-health/tb-reports/global-tuberculosis-report-2026/tb-diagnosis-and-treatment/2-3-tb-treatment-coverage-outcomes"
+    },
+    "SHINE": {
+      "titulo": "SHINE NEJM 2022 DOI 10.1056/NEJMoa2104535",
+      "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2104535"
+    },
+    "S31": {
+      "titulo": "Study31/A5349 NEJM 2021 PMID33951360",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33951360/"
+    },
+    "CORT": {
+      "titulo": "OMS indicaciones adyuvantes TB pediátrica; meningitis vs pericarditis",
+      "url": "https://tbksp.who.int/en/node/2151"
+    }
+  },
+  "referencias": {
+    "R1": {
+      "archivo": "tuberculosis-candidato-matriz-v1.json",
+      "sha": "f3da6253003a0041efded79d6ea00cd75a12cb1a"
+    },
+    "R2": {
+      "archivo": "vademecum-isoniazida-colombia.json",
+      "sha": "956e1a82e0bdf60007c100561f0f01c0ed1befbb"
+    },
+    "R3": {
+      "archivo": "vademecum-rifampicina-colombia.json",
+      "sha": "2e2d240226b4392bcf07a919a93a5606e5b614cb"
+    }
+  }
+}
