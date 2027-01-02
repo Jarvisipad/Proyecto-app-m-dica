@@ -1,0 +1,647 @@
+{
+  "version": 1,
+  "fecha": "2027-01-01",
+  "padre": "f46340cfb2f05f28eb42dff9e30a1d9ab95ec87d",
+  "solo_documental": true,
+  "aprobado": false,
+  "dosis_activadas": false,
+  "motor_modificado": false,
+  "rutas": [
+    [
+      "Consulta externa",
+      "Infecciones y exposiciones",
+      "Leishmaniasis"
+    ],
+    [
+      "Salud territorial",
+      "Vectores",
+      "Leishmaniasis"
+    ]
+  ],
+  "conteo": {
+    "raw": 10,
+    "control": 10,
+    "alterno": 2,
+    "hydrate": 10,
+    "cum": 9,
+    "activos": 9,
+    "muestras": 0,
+    "expedientes": 3,
+    "historicos": 2,
+    "nuevos_acumulado": [
+      3,
+      9,
+      9,
+      1
+    ]
+  },
+  "productos": [
+    {
+      "cum": "20131141-1",
+      "expediente": "20131141",
+      "producto": "ANTYLEX 50 MG CAPSULAS",
+      "registro": "INVIMA 2019M-0018739",
+      "titular": "GENYX S.A.S.",
+      "mg": 50,
+      "capsulas": 8,
+      "via": "ORAL",
+      "forma": "CAPSULA DURA",
+      "estado": "Activo",
+      "muestra": "No",
+      "roles": [
+        "FABRICANTE: COLOMPACK S.A."
+      ],
+      "stock": false,
+      "inserto_final": false
+    },
+    {
+      "cum": "20131141-2",
+      "expediente": "20131141",
+      "producto": "ANTYLEX 50 MG CAPSULAS",
+      "registro": "INVIMA 2019M-0018739",
+      "titular": "GENYX S.A.S.",
+      "mg": 50,
+      "capsulas": 16,
+      "via": "ORAL",
+      "forma": "CAPSULA DURA",
+      "estado": "Activo",
+      "muestra": "No",
+      "roles": [
+        "FABRICANTE: COLOMPACK S.A."
+      ],
+      "stock": false,
+      "inserto_final": false
+    },
+    {
+      "cum": "20131141-3",
+      "expediente": "20131141",
+      "producto": "ANTYLEX 50 MG CAPSULAS",
+      "registro": "INVIMA 2019M-0018739",
+      "titular": "GENYX S.A.S.",
+      "mg": 50,
+      "capsulas": 24,
+      "via": "ORAL",
+      "forma": "CAPSULA DURA",
+      "estado": "Activo",
+      "muestra": "No",
+      "roles": [
+        "FABRICANTE: COLOMPACK S.A."
+      ],
+      "stock": false,
+      "inserto_final": false
+    },
+    {
+      "cum": "20131141-4",
+      "expediente": "20131141",
+      "producto": "ANTYLEX 50 MG CAPSULAS",
+      "registro": "INVIMA 2019M-0018739",
+      "titular": "GENYX S.A.S.",
+      "mg": 50,
+      "capsulas": 32,
+      "via": "ORAL",
+      "forma": "CAPSULA DURA",
+      "estado": "Activo",
+      "muestra": "No",
+      "roles": [
+        "FABRICANTE: COLOMPACK S.A."
+      ],
+      "stock": false,
+      "inserto_final": false
+    },
+    {
+      "cum": "20131141-5",
+      "expediente": "20131141",
+      "producto": "ANTYLEX 50 MG CAPSULAS",
+      "registro": "INVIMA 2019M-0018739",
+      "titular": "GENYX S.A.S.",
+      "mg": 50,
+      "capsulas": 40,
+      "via": "ORAL",
+      "forma": "CAPSULA DURA",
+      "estado": "Activo",
+      "muestra": "No",
+      "roles": [
+        "FABRICANTE: COLOMPACK S.A."
+      ],
+      "stock": false,
+      "inserto_final": false
+    },
+    {
+      "cum": "20131141-6",
+      "expediente": "20131141",
+      "producto": "ANTYLEX 50 MG CAPSULAS",
+      "registro": "INVIMA 2019M-0018739",
+      "titular": "GENYX S.A.S.",
+      "mg": 50,
+      "capsulas": 48,
+      "via": "ORAL",
+      "forma": "CAPSULA DURA",
+      "estado": "Activo",
+      "muestra": "No",
+      "roles": [
+        "FABRICANTE: COLOMPACK S.A."
+      ],
+      "stock": false,
+      "inserto_final": false
+    },
+    {
+      "cum": "20131141-7",
+      "expediente": "20131141",
+      "producto": "ANTYLEX 50 MG CAPSULAS",
+      "registro": "INVIMA 2019M-0018739",
+      "titular": "GENYX S.A.S.",
+      "mg": 50,
+      "capsulas": 56,
+      "via": "ORAL",
+      "forma": "CAPSULA DURA",
+      "estado": "Activo",
+      "muestra": "No",
+      "roles": [
+        "FABRICANTE: COLOMPACK S.A."
+      ],
+      "stock": false,
+      "inserto_final": false
+    },
+    {
+      "cum": "20228850-1",
+      "expediente": "20228850",
+      "producto": "ANTYLEX® 10",
+      "registro": "INVIMA 2024M-0021608",
+      "titular": "GENYX S.A.S.",
+      "mg": 10,
+      "capsulas": 56,
+      "via": "ORAL",
+      "forma": "CAPSULA DURA",
+      "estado": "Activo",
+      "muestra": "No",
+      "roles": [
+        "FABRICANTE: COLOMPACK S.A."
+      ],
+      "stock": false,
+      "inserto_final": false
+    },
+    {
+      "cum": "20299349-1",
+      "expediente": "20299349",
+      "producto": "MILTEFOSINA 50 MG CÁPSULA DURA",
+      "registro": "INVIMA 2026M-0022875",
+      "titular": "MACLEODS PHARMACEUTICALS LIMITED",
+      "mg": 50,
+      "capsulas": 56,
+      "via": "ORAL",
+      "forma": "CAPSULA DURA",
+      "estado": "Activo",
+      "muestra": "No",
+      "roles": [
+        "FABRICANTE: MACLEODS PHARMACEUTICALS LIMITED",
+        "IMPORTADOR: VESALIUS PHARMA S.A.S."
+      ],
+      "stock": false,
+      "inserto_final": false
+    }
+  ],
+  "historicos": [
+    {
+      "expediente": "19907123",
+      "producto": "MILTEX SOLUCION TOPICA",
+      "registro": "M-014474",
+      "estado": "Vencido 2010-06-20",
+      "cum": 0
+    },
+    {
+      "expediente": "19952639",
+      "producto": "IMPAVIDO 50 MG CAPSULAS",
+      "registro": "2005M-0004231",
+      "estado": "Vencido 2015-03-17",
+      "cum": 0
+    }
+  ],
+  "comparadores": {
+    "norm_caps_mg": [
+      10,
+      50,
+      100
+    ],
+    "norm_top_mg_ml": 60,
+    "cum_caps_mg": [
+      10,
+      50
+    ],
+    "co_cut_edad_min": 12,
+    "co_cut_peso_min": 30,
+    "co_cut_peso_corte": 45,
+    "co_cut_45_definido": false,
+    "us_cut_45_incluido": true,
+    "co_cut_mg": [
+      100,
+      150
+    ],
+    "visceral_edad_min": 3,
+    "visceral_bandas": [
+      [
+        9,
+        11,
+        20
+      ],
+      [
+        12,
+        16,
+        30
+      ],
+      [
+        17,
+        20,
+        40
+      ],
+      [
+        21,
+        25,
+        50
+      ],
+      [
+        26,
+        31,
+        60
+      ],
+      [
+        32,
+        39,
+        80
+      ]
+    ],
+    "visceral_gt40": 100,
+    "visceral_gt67": 150,
+    "visceral_40_definido": false,
+    "co_ped_peso": 10,
+    "co_mgkg": [
+      1.5,
+      2.5
+    ],
+    "ops_mgkg": 2.5,
+    "max_mg": 150,
+    "dias": 28,
+    "co_anticoncepcion_meses": 3,
+    "us_anticoncepcion_meses": 5,
+    "us_lactancia_meses": 5,
+    "us_renal_post_semanas": 4,
+    "estudio_n": 58,
+    "completaron": 53,
+    "pct_reduccion": 26,
+    "pct_bajo": 8,
+    "seguimiento_meses": 6,
+    "stock_confirmado": false,
+    "capsula_abierta": false,
+    "topico_oral": false,
+    "calculo_activado": false,
+    "redondeo_auto": false,
+    "usar_visceral_infantum": false,
+    "acortar_anticoncepcion": false,
+    "afirmar_reversibilidad": false,
+    "inserto_final_confirmado": false,
+    "embarazo_autorizado": false,
+    "ajuste_renal_auto": false
+  },
+  "fuentes": {
+    "CUM": {
+      "titulo": "Consulta CUM 01/01/2027 Colombia",
+      "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+      "alcance": "Búsqueda por ATC L01XX09/P01CX04, nombre y principio, control independiente y cinco expedientes exactos. 10 filas de rol, 9 CUM únicos."
+    },
+    "VIG": {
+      "titulo": "INVIMA vigentes noviembre 2026 pp300,398,452",
+      "url": "https://www.invima.gov.co/biblioteca/download/146422",
+      "alcance": "Tres expedientes, registros vigentes nominales al corte."
+    },
+    "EXP": {
+      "titulo": "INVIMA vencidos noviembre 2026 pp691,841",
+      "url": "https://www.invima.gov.co/biblioteca/download/146421",
+      "alcance": "Miltex tópico e Impávido 50 mg vencidos, sin filas actuales."
+    },
+    "AB": {
+      "titulo": "INVIMA abastecimiento noviembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146334",
+      "alcance": "Ninguna coincidencia nominal por principio o productos; no equivale a stock."
+    },
+    "MV": {
+      "titulo": "INVIMA vitales no disponibles noviembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146189",
+      "alcance": "Sin coincidencia nominal."
+    },
+    "NORM": {
+      "titulo": "Normas farmacológicas diciembre 2026 pp67,92",
+      "url": "https://www.invima.gov.co/biblioteca/download/145976",
+      "alcance": "Cápsula dura 10,50,100 mg y solución tópica 60 mg/mL."
+    },
+    "ACT": {
+      "titulo": "Acta 08/2024 SEM §3.1.13.5 pp77–83",
+      "url": "https://www.invima.gov.co/biblioteca/download/90783#page=77",
+      "alcance": "PDF completo; unificación de cápsulas 10 y 50 mg, no 100 mg ni tópico; solicita ajuste inserto."
+    },
+    "US": {
+      "titulo": "DailyMed IMPAVIDO revisiones 09 y 11/2026, §§1–5,6.1,8,17",
+      "url": "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=57c515c8-f4af-b876-e063-6394a90af0cc",
+      "alcance": "Ficha completa de cápsula 50 mg, no producto colombiano; advertencias reproductivas actualizadas."
+    },
+    "USPDF": {
+      "titulo": "DailyMed PDF versión 11/2026",
+      "url": "https://www.dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=57c515c8-f4af-b876-e063-6394a90af0cc&type=pdf",
+      "alcance": "Texto cotejado localmente, incluido estudio 58 hombres."
+    },
+    "CO": {
+      "titulo": "Minsalud lineamientos leishmaniasis v4 2023 pp12–14,19,23–24, copia territorial Cauca",
+      "url": "https://observatoriosaludcauca.gov.co/wp-content/uploads/2025/10/1.-Lineamientos-leishmaniasis-2023.pdf",
+      "alcance": "Documento completo recuperado; diferenciar adulto, pediatría, mucosa y casos especiales."
+    },
+    "OPS": {
+      "titulo": "OPS directrices 2022, DOI 10.37774/9789275325032",
+      "url": "https://www.paho.org/es/documentos/directrices-para-tratamiento-leishmaniasis-region-americas-segunda-edicion",
+      "alcance": "Recomendaciones regionales por especie y condición inmunitaria."
+    },
+    "OPSA": {
+      "titulo": "OPS directrices 2022 tabla adultos, p81 edición inglesa",
+      "url": "https://iris.paho.org/bitstream/handle/10665.2/56120/9789275125038_eng.pdf?isAllowed=y&sequence=1#page=81",
+      "alcance": "2,5 mg/kg/día, máximo 150 mg, 28 días."
+    },
+    "OPSM": {
+      "titulo": "OPS manual cuadro13 p61",
+      "url": "https://iris.paho.org/bitstream/handle/10665.2/57740/9789275327340_spa.pdf#page=77",
+      "alcance": "Mucosa, 2,5 mg/kg/día, 150 máximo, 28 días en casos especiales."
+    },
+    "FORM": {
+      "titulo": "Formulario terapéutico nacional miltefosina",
+      "url": "https://medicamentosaunclic.gov.co/Consultas/frmBusquedasIfrm.aspx?idPpio=247",
+      "alcance": "Comparador de anticoncepción desde 4 semanas antes hasta 5 meses después, no fecha actual de inserto."
+    },
+    "EST": {
+      "titulo": "INVIMA estudio 20251162901 gel miltefosina",
+      "url": "https://www.invima.gov.co/estudio/20251162901-seguridad-y-dosis-terap%C3%A9utica-de-un-gel-de-miltefosina-g-mtf-en-pacientes-con-leishmania",
+      "alcance": "Abandono, concepto requerido, acto 2025068598 del 29/12/2025; no permiso comercial."
+    },
+    "IMP": {
+      "titulo": "INVIMA Acta 22/2013 p84",
+      "url": "https://invima.gov.co/biblioteca/preview/122453#page=84",
+      "alcance": "Impávido 10 mg para investigación, no registro comercial."
+    },
+    "ACTUAL": {
+      "titulo": "INVIMA Circular DG-1000-016-2025 comunicado 07/11/2025",
+      "url": "https://www.invima.gov.co/blog/sala-de-prensa-13/el-invima-emite-nuevos-lineamientos-para-la-actualizacion-de-informacion-farmacologica-sobre-seguridad-y-eficacia-de-los-medicamentos-370",
+      "alcance": "Actualización de seguridad no equivale a ampliar indicación o edad."
+    }
+  },
+  "referencias": {
+    "R1": {
+      "archivo": "leishmaniasis-candidato-matriz-v1.json",
+      "sha": "a9c3ff0151caf66311f9f324067dd955d2ad2dc1"
+    },
+    "R2": {
+      "archivo": "vademecum-antimoniales-colombia.json",
+      "sha": "36ea24403014cd46c6742dabddcb0e89445fda5e"
+    }
+  },
+  "hallazgos": [
+    {
+      "id": "MF01",
+      "titulo": "Identidad y CUM",
+      "barrera": "Tres expedientes con nueve CUM activos no muestra; ocho de 50 mg y uno de 10 mg. La segunda fila de 20299349-1 corresponde al importador, no otro CUM.",
+      "fuentes": [
+        "CUM",
+        "VIG"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "MF02",
+      "titulo": "Presentación colombiana",
+      "barrera": "Antylex 50 mg 20131141, cajas 8–56; Antylex 10 mg 20228850 caja 56; Macleods 50 mg 20299349 caja 56. Todos vía oral, cápsula dura. Existencia de registro no confirma despacho, ni stock de IPS.",
+      "fuentes": [
+        "CUM",
+        "VIG",
+        "AB",
+        "MV"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "MF03",
+      "titulo": "Históricos",
+      "barrera": "Impávido 50 mg 19952639 vencido 17/03/2015; Miltex tópico 19907123 vencido 20/06/2010. Ni la importación de investigación de 10 mg ni la propuesta de gel constituyen productos autorizados actuales.",
+      "fuentes": [
+        "EXP",
+        "IMP",
+        "EST",
+        "CUM"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "MF04",
+      "titulo": "Norma y forma",
+      "barrera": "100 mg oral y 60 mg/mL tópico figuran en norma, pero no en CUM vigente identificado. No usar tópico como oral, concentrado como dilución ni importar conversión de cápsulas.",
+      "fuentes": [
+        "NORM",
+        "CUM",
+        "ACT"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "MF05",
+      "titulo": "Indicación por especie",
+      "barrera": "Acta 2024: visceral L. donovani; mucosa L. braziliensis; cutánea L. braziliensis, L. guyanensis, L. panamensis. OPS incluye L. mexicana cutánea adulta, no consta en acta. No generalizar a L. infantum visceral en Colombia.",
+      "fuentes": [
+        "ACT",
+        "OPS",
+        "US",
+        "R1"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "MF06",
+      "titulo": "Adulto cutánea por peso",
+      "barrera": "Acta: ≥12 años y ≥30 kg, <45 kg 100 mg/día; >45 kg 150 mg/día. Exactamente 45 kg queda sin asignación por redacción; US incluye ≥45 kg en 150 mg. OPS 2,5 mg/kg/día, CO 1,5–2,5 mg/kg/día máximo 150 por 28 días. No fusionar algoritmo de rangos con mg/kg.",
+      "fuentes": [
+        "ACT",
+        "US",
+        "CO",
+        "OPSA"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "MF07",
+      "titulo": "Pediatría",
+      "barrera": "CO 2023 prefiere oral desde 10 kg, 1,5–2,5 mg/kg/día 28 días; dice >10 y desde 10 en el mismo apartado. Acta cutánea ≥12 años/30 kg, contempla considerar pauta visceral si <30 kg sin aval explícito de edad; US no establece seguridad <12. Requiere revisión de indicación y edad/forma, no extrapolar.",
+      "fuentes": [
+        "CO",
+        "ACT",
+        "US",
+        "OPS"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "MF08",
+      "titulo": "Visceral por edad/peso",
+      "barrera": "Acta ≥3 años, 9–11 kg 20, 12–16 30, 17–20 40, 21–25 50, 26–31 60, 32–39 80, >40 100 mg/día; >67 kg puede considerar 150 según tolerancia. Exacto 40 kg y pesos fraccionarios entre intervalos no definidos; no redondeo automático.",
+      "fuentes": [
+        "ACT"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "MF09",
+      "titulo": "Límite por kg",
+      "barrera": "En 30 kg pauta fija cutánea 100 mg equivale 3,33 mg/kg/día frente al máximo por kg OPS/CO de 2,5 (75 mg). No interpolar ni ajustar de manera autónoma por diferencias guía-acta; pauta de adulto no es pauta visceral pediátrica.",
+      "fuentes": [
+        "ACT",
+        "US",
+        "CO",
+        "OPSA"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "MF10",
+      "titulo": "Mucosa",
+      "barrera": "CO v4 contempla 1,5–2,5 mg/kg/día máximo 150 por 28 días en fracaso; OPS casos especiales 2,5 mg/kg/día; acta indica L. braziliensis, sin tabla separada de dosis mucosa. No copiar automáticamente pauta de mucosa a cutánea ni a visceral.",
+      "fuentes": [
+        "CO",
+        "OPSM",
+        "ACT"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "MF11",
+      "titulo": "Administración",
+      "barrera": "Oral con alimentos, duración 28 días, fraccionar 2–3 tomas según dosis y producto. Ficha US exige cápsula entera; no abrir, triturar o disolver 50 mg para obtener fracción pediátrica, no inventar suspensión. La cápsula nacional 10 mg existe nominalmente, verificar deglución y acceso.",
+      "fuentes": [
+        "ACT",
+        "US",
+        "CUM"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "MF12",
+      "titulo": "Embarazo y anticoncepción",
+      "barrera": "Contraindicado embarazo; prueba antes de inicio. Acta CO exige anticoncepción durante y 3 meses después; US actualizado 5 meses después de última dosis y método no oral adicional si vómito/diarrea. Formulario nacional menciona dos métodos 4 semanas antes y 5 meses después. Diferencia requiere conciliación, no acortar automáticamente el período.",
+      "fuentes": [
+        "ACT",
+        "US",
+        "FORM",
+        "ACTUAL"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "MF13",
+      "titulo": "Lactancia",
+      "barrera": "CO contraindica tratar durante lactancia o exige interrumpirla; US no amamantar durante tratamiento y 5 meses después. No asumir reinicio al terminar 28 días; verificar actualización colombiana y alternativa con especialista.",
+      "fuentes": [
+        "ACT",
+        "US"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "MF14",
+      "titulo": "Fertilidad masculina 2026",
+      "barrera": "US §5.2/6.1 estudio abierto no controlado 58 hombres bolivianos, 53 completaron; 26% con reducción ≥50% de concentración espermática y 8% con valor <20 millones/mL en último seguimiento, hasta 6 meses. No seguimiento posterior, causalidad/duración a largo plazo y efecto en fertilidad real no establecidos. No afirmar reversibilidad universal ni infertilidad irreversible; asesorar antes de iniciar.",
+      "fuentes": [
+        "US",
+        "USPDF",
+        "ACT"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "MF15",
+      "titulo": "Riñón/hígado",
+      "barrera": "Acta contraindica daño grave preexistente, excluyeron estudios creatinina/BUN 1,5 veces y enzimas hepáticas 3 veces rango normal. US no estudió farmacocinética en insuficiencia renal/hepática, exclusión bilirrubina ≥2 veces. No convertir exclusión del ensayo en fórmula de ajuste.",
+      "fuentes": [
+        "ACT",
+        "US"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "MF16",
+      "titulo": "Seguimiento",
+      "barrera": "Función renal y hepática basal, semanal en concepto; renal semanal y 4 semanas después en US, CO prolongar si alteración hasta normalización. Hemograma/plaquetas especialmente visceral, hidratación y vigilancia gastrointestinal. Confirmar paraclínicos locales y remitir si no disponibles.",
+      "fuentes": [
+        "ACT",
+        "US",
+        "CO"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "MF17",
+      "titulo": "Ocular y cutánea grave",
+      "barrera": "Queratitis, queratopatía, escleritis: suspender y valoración oftalmológica urgente por posible persistencia. Stevens-Johnson, diarrea grave, sangrado o trombocitopenia requieren atención y reevaluación. No continuar automáticamente hasta 28 días ante toxicidad grave.",
+      "fuentes": [
+        "ACT",
+        "US"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "MF18",
+      "titulo": "Inmunosupresión",
+      "barrera": "Acta restringe a fallo de tratamiento estándar, CO casos especiales menciona miltefosina o liposomal y terapia antirretroviral; OPS no recomienda miltefosina para visceral L. infantum. No convertir dato de serie VIH o prolongación en esquema universal.",
+      "fuentes": [
+        "ACT",
+        "CO",
+        "OPS",
+        "R1"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "MF19",
+      "titulo": "Cierre y nueva evidencia",
+      "barrera": "Concepto 2024 pide ajuste del inserto; no se verificó versión final de Genyx/Macleods ni acto local posterior que resuelva advertencias 2026. Mantener borrador separado, validar especie, elegibilidad, dosis, anticoncepción y disponibilidad antes de activar.",
+      "fuentes": [
+        "ACT",
+        "ACTUAL",
+        "US",
+        "CUM"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "MF20",
+      "titulo": "Control complementario antimoniales",
+      "barrera": "CO v4 2023 p12 confirma máximo adulto cutáneo de 15 mL de meglumina; no 1215 mg Sb/kg. No extrapolar a otras formas o a estibogluconato; el lineamiento no resuelve estado de registro o indicación IV del producto.",
+      "fuentes": [
+        "CO",
+        "R2"
+      ],
+      "estado": "pendiente de validación"
+    }
+  ],
+  "barreras": {
+    "MF01": false,
+    "MF02": false,
+    "MF03": false,
+    "MF04": false,
+    "MF05": false,
+    "MF06": false,
+    "MF07": false,
+    "MF08": false,
+    "MF09": false,
+    "MF10": false,
+    "MF11": false,
+    "MF12": false,
+    "MF13": false,
+    "MF14": false,
+    "MF15": false,
+    "MF16": false,
+    "MF17": false,
+    "MF18": false,
+    "MF19": false,
+    "MF20": false
+  }
+}
