@@ -1,0 +1,563 @@
+{
+  "version": 1,
+  "fecha": "2027-01-01",
+  "padre": "ef0d157a47a9c06fa03acd0fb6a4455aca46a33a",
+  "solo_documental": true,
+  "aprobado": false,
+  "dosis_activadas": false,
+  "motor_modificado": false,
+  "rutas": [
+    [
+      "Salud territorial",
+      "Zoonosis y exposiciones",
+      "Exposición a rabia"
+    ]
+  ],
+  "conteo": {
+    "raw": 32,
+    "hydrate": 32,
+    "control": 8,
+    "alterno": 18,
+    "excluidos_raw": 24,
+    "excluidos_alterno": 10,
+    "nuevos_acumulado": [
+      1,
+      2,
+      1,
+      1
+    ]
+  },
+  "producto": {
+    "expediente": "34332",
+    "registro": "INVIMA 2016MB-011546-R3",
+    "cum": [
+      {
+        "cum": "34332-1",
+        "estado": "Activo",
+        "muestra": "No",
+        "descripcion": "CAJA POR 1 FRASCO VIAL TIPO I CON TAPON DE CLOROBUTILO Y TAPA REMOVIBLE POR UNA DOSIS + JERINGA PRELLENADA DE VIDRIO TIPO I CON 0.5ML DE SOLVENTE.",
+        "vias": [
+          "INTRADERMAL",
+          "INTRAMUSCULAR"
+        ],
+        "filas": 4,
+        "cantidadcum": 1
+      },
+      {
+        "cum": "34332-2",
+        "estado": "Inactivo",
+        "muestra": "No",
+        "descripcion": "CAJA POR 5 FRASCOS VIALES DE VIDRIO TIPO I CON TAPÓN DE CLOROBUTILO Y TAPA REMOVIBLE POR UNA DOSIS + 5 JERINGA PRELLENADA DE VIDRIO TIPO I CON 0.5ML DE SOLVENTE.",
+        "vias": [
+          "INTRADERMAL",
+          "INTRAMUSCULAR"
+        ],
+        "filas": 4,
+        "cantidadcum": 5
+      }
+    ]
+  },
+  "lotes_pai": [
+    {
+      "fuente": "JUN",
+      "producto": "KamRAB",
+      "lote": "RF5370825B",
+      "certificado": "FR-202600393-D1",
+      "fecha": "2026-06-18",
+      "presentacion": "2 mL",
+      "registro": "No aplica",
+      "stock": false
+    },
+    {
+      "fuente": "AUG",
+      "producto": "KamRAB",
+      "lote": "RF5300725B",
+      "certificado": "FR-202505591-D-R1",
+      "fecha": "2026-08-13",
+      "presentacion": "2 mL",
+      "registro": "No aplica",
+      "stock": false
+    },
+    {
+      "fuente": "AUG",
+      "producto": "KamRAB",
+      "lote": "RF5340825B",
+      "certificado": "FR-202600394-D-R1",
+      "fecha": "2026-08-21",
+      "presentacion": "2 mL",
+      "registro": "No aplica",
+      "stock": false
+    },
+    {
+      "fuente": "SEP",
+      "producto": "KamRAB",
+      "lote": "RA5290725B",
+      "certificado": "FR-202601107-D1",
+      "fecha": "2026-09-02",
+      "presentacion": "2 mL",
+      "registro": "No aplica",
+      "stock": false
+    },
+    {
+      "fuente": "JUL",
+      "producto": "Berirab P",
+      "lote": "P100944336",
+      "certificado": "FR-202600839-D1",
+      "fecha": "2026-07-07",
+      "presentacion": "2 mL",
+      "registro": "No aplica",
+      "stock": false
+    },
+    {
+      "fuente": "JUL",
+      "producto": "Berirab P",
+      "lote": "P100944336",
+      "certificado": "FR-202600839-D-R1",
+      "fecha": "2026-07-24",
+      "presentacion": "2 mL",
+      "registro": "No aplica",
+      "stock": false
+    },
+    {
+      "fuente": "AUG",
+      "producto": "Berirab P",
+      "lote": "P100943574",
+      "certificado": "FR-202601030-D1",
+      "fecha": "2026-08-13",
+      "presentacion": "2 mL",
+      "registro": "No aplica",
+      "stock": false
+    },
+    {
+      "fuente": "JUN",
+      "producto": "Vacuna Pitman Moore",
+      "lote": "1485O088",
+      "certificado": "FR-202600495-D1",
+      "fecha": "2026-06-02",
+      "presentacion": "1 mL",
+      "registro": "No aplica",
+      "stock": false
+    },
+    {
+      "fuente": "SEP",
+      "producto": "Vacuna Pitman Moore",
+      "lote": "1485O041",
+      "certificado": "FR-202601564-D1",
+      "fecha": "2026-09-07",
+      "presentacion": "1 mL",
+      "registro": "No aplica",
+      "stock": false
+    }
+  ],
+  "comparadores": {
+    "humana_ui_kg": 20,
+    "equina_ui_kg": 40,
+    "kamrab_ui_ml": 150,
+    "berirab_ui_ml": 150,
+    "kamrab_ml": 2,
+    "berirab_ml": 2,
+    "kamrab_ui_vial": 300,
+    "berirab_ui_jeringa": 300,
+    "norma_500_ui": 500,
+    "norma_500_ml": 2,
+    "hyperrab_ui_ml": 300,
+    "verorab_ml": 0.5,
+    "pitman_ml": 1,
+    "verorab_elisa_ui": 3.25,
+    "verorab_id_ml": 0.1,
+    "dia_limite": 7,
+    "han_techo_error_ui_kg": 40,
+    "activacion": false,
+    "stock_confirmado": false,
+    "dilucion_universal": false,
+    "berirab_salino_automatico": false,
+    "hyperrab_pai_confirmado": false,
+    "repeticion_automatica": false,
+    "vacuna_veterinaria": false,
+    "vacuna_demora_rig": false,
+    "inserto_final_confirmado": false,
+    "identificar_vaxirab_por_cepa": false,
+    "esquema_id_automatico": false
+  },
+  "fuentes": {
+    "CUM": {
+      "titulo": "CUM INVIMA consulta 01/01/2027 Colombia",
+      "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+      "alcance": "Consulta J06BB05/J07BG01 y nombres, hidratación por expediente, control independiente; segundo control J06AA06, tildes, rabies y expediente histórico."
+    },
+    "VIG": {
+      "titulo": "INVIMA vigentes noviembre 2026 p13 #256",
+      "url": "https://www.invima.gov.co/biblioteca/download/146422",
+      "alcance": "Verorab 34332 vigente, 2016MB-011546-R3."
+    },
+    "EXP": {
+      "titulo": "INVIMA vencidos noviembre 2026 p983 #19649",
+      "url": "https://www.invima.gov.co/biblioteca/download/146421",
+      "alcance": "Rabipur 20015630 vencido el 01/10/2021."
+    },
+    "NORM": {
+      "titulo": "Normas farmacológicas diciembre 2026 pp318,329,332,436–437",
+      "url": "https://www.invima.gov.co/biblioteca/download/145976",
+      "alcance": "Presentaciones de vacunas y sueros; no implica registro o disponibilidad."
+    },
+    "ACT": {
+      "titulo": "Acta 25/2024 SEMNNIMB §3.5.1, pp7–13",
+      "url": "https://www.invima.gov.co/biblioteca/download/123389",
+      "alcance": "Concepto favorable modificaciones Verorab, radicados 20231155101/20231296666, inserto Rev Local 06 Oct 2023 e IPP Rev Local 11 Oct 2023; texto local descargado."
+    },
+    "HIST": {
+      "titulo": "INVIMA listado vacunas febrero 2021 #34",
+      "url": "https://www.invima.gov.co/biblioteca/download/136307#page=4",
+      "alcance": "Verorab IM, 0,5 mL, 2–8 °C, no congelar, uso inmediato tras reconstitución; versión histórica."
+    },
+    "JUN": {
+      "titulo": "INVIMA liberación junio 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/145205",
+      "alcance": "KamRAB RF5370825B y vacuna Pitman Moore 1485O088."
+    },
+    "JUL": {
+      "titulo": "INVIMA liberación julio 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/145550",
+      "alcance": "Berirab P P100944336; dos certificados, mismo lote; vacuna Pitman Moore."
+    },
+    "AUG": {
+      "titulo": "INVIMA liberación agosto 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/145785",
+      "alcance": "KamRAB RF5300725B, RF5340825B; Berirab P P100943574."
+    },
+    "SEP": {
+      "titulo": "INVIMA liberación septiembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146025",
+      "alcance": "KamRAB RA5290725B y vacuna Pitman Moore 1485O041."
+    },
+    "FIN": {
+      "titulo": "POS Pópuli SP15, Resolución 2765/2025",
+      "url": "https://pospopuli.minsalud.gov.co/PospopuliWeb/paginas/resultadomedicamentos.aspx?value=H4sIAAAAAAAEAGNgZGBg%2BA8EIBoE2EAMheT8lMz0fFsjI3MjY7Wk0uLC0tSURFtPP99QP393H38nbgDkP7sWOAAAAA%3D%3D",
+      "alcance": "Financia inmunoglobulina humana con salud pública/PAI, código J06AA06; no prueba stock 2027."
+    },
+    "CO": {
+      "titulo": "Minsalud lineamiento exposición rábica 2022 pp15–19",
+      "url": "https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/VS/PP/lineamiento-atencion-clinica-integral-rabia-2022-msps.pdf?ID=26018#page=17",
+      "alcance": "Extractos oficiales, acceso íntegro no logrado; esquema nacional, infiltración 20 UI/kg, día 7."
+    },
+    "ETV": {
+      "titulo": "Minsalud lineamientos ETV/zoonosis 2026–2027 p77",
+      "url": "https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/VS/PP/ET/lineamiento-programas-etv-zoonosis-2026-2027.pdf#page=77",
+      "alcance": "Vial completo por vía IM, 0,5 o 1 mL según fabricante."
+    },
+    "KAM": {
+      "titulo": "Kamada ficha de producto KamRAB",
+      "url": "https://www.kamada.com/product/kamrab/",
+      "alcance": "150 UI/mL solución inyectable."
+    },
+    "TGA": {
+      "titulo": "TGA evaluación KamRAB 2022 p13",
+      "url": "https://www.tga.gov.au/sites/default/files/auspar-rabies-immunoglobulin-220110.pdf#page=13",
+      "alcance": "150 UI/mL, 2/10 mL, 2–8°C no congelar."
+    },
+    "BER": {
+      "titulo": "CSL Behring Berirab P ficha de India",
+      "url": "https://hcp.cslbehring.co.in/-/media/cslb-singapore/products/india/berirab_pi_in.pdf#page=1",
+      "alcance": "150 UI/mL, 2 mL 300 UI; no mezclar con diluyentes/solventes sin estudios de compatibilidad."
+    },
+    "BER24": {
+      "titulo": "BASG Berirab 25/10/2024 pp4–5",
+      "url": "https://medikamente.basg.gv.at/documents/2-00158__DOTC_GEBR_INFO.pdf#page=4",
+      "alcance": "Jeringa 2 mL 300 UI, solución lista."
+    },
+    "ONT": {
+      "titulo": "Public Health Ontario guía administración 2021 p3",
+      "url": "https://www.publichealthontario.ca/-/media/Documents/R/2021/rabies-administrative-guide.PDF?rev=0b364c81b24648a9a9ca4b1b4b8ffc4c&sc_lang=fr#page=3",
+      "alcance": "KamRAB puede diluirse con NaCl 0,9% según comunicación fabricante, no transferir a Berirab."
+    },
+    "CDC": {
+      "titulo": "CDC biológicos 30/11/2026",
+      "url": "https://www.cdc.gov/rabies/hcp/clinical-care/biologics.html",
+      "alcance": "150 UI/mL usual NaCl; HyperRab 300 UI/mL requiere glucosa 5%, distinta de HyperRab S/D."
+    },
+    "HAN": {
+      "titulo": "CDC HAN00533 2026",
+      "url": "https://stacks.cdc.gov/view/cdc/265346/cdc_265346_DS1.pdf#page=3",
+      "alcance": "Corrección de error de infiltración bajo supervisión con techo 40 UI/kg; no es dosis inicial ni pauta colombiana. No demorar vacuna."
+    },
+    "WHO": {
+      "titulo": "OMS consulta expertos TRS1012 2018 p152",
+      "url": "https://iris.who.int/bitstream/handle/10665/272364/9789241210218-eng.pdf?sequence=1#page=162",
+      "alcance": "KamRAB y Berirab-P 150 UI/mL; múltiples marcas/concentraciones."
+    },
+    "VAX": {
+      "titulo": "OMS precalificación inserto VaxiRab N revisión 09/2024",
+      "url": "https://extranet.who.int/prequal/sites/default/files/vwa_vaccine/FVP-P-330_VaxiRabN_1dose_Zydus_PI-2025_1.pdf#page=1",
+      "alcance": "Pitman Moore potencia ≥2,5 UI, 1 mL agua estéril; no confirma fabricante del lote colombiano."
+    },
+    "AL1": {
+      "titulo": "INVIMA alerta 030-2019",
+      "url": "https://www.invima.gov.co/alertas-sanitarias/alerta-sanitaria-sobre-vacunas-antirrabicas-falsificadas-verorab-lotes-nie35-h1833-h7720",
+      "alcance": "Falsificaciones reportadas en Filipinas; registro de lote y autenticidad, no retirada general de marca."
+    },
+    "AL2": {
+      "titulo": "INVIMA actualización 2019 falsificación Verorab",
+      "url": "https://www.invima.gov.co/alertas-sanitarias/actualizacion-alerta-sanitaria-sobre-vacunas-antirrabicas-falsificadas-verorab-nuevos-lotes-falsificados-n1e353m-h1742-h",
+      "alcance": "Nuevos lotes identificados; alerta histórica, no presencia actual en Colombia."
+    }
+  },
+  "referencias": {
+    "R1": {
+      "archivo": "exposicion-rabia-candidato-matriz-v1.json",
+      "sha": "f9cdf8dc7eba52a5f1264903eb3c880e0ad5c5f1"
+    }
+  },
+  "hallazgos": [
+    {
+      "id": "RB01",
+      "titulo": "CUM y depuración",
+      "barrera": "32 filas amplias: 24 de cuatro expedientes RABICID (rivaroxabán), ocho de Verorab. Segundo control 18 filas: ocho Verorab y diez TRABIS (solifenacina). Excluir coincidencias léxicas; cero inmunoglobulina humana/equina en ambos controles; no equivale a ausencia de provisión.",
+      "fuentes": [
+        "CUM",
+        "FIN"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "RB02",
+      "titulo": "Vacuna con registro",
+      "barrera": "34332 vigente, dos CUM únicos: 34332-1 activo nominal y 34332-2 inactivo, cajas de 1 y 5 dosis. Cuatro filas por CUM por rol/vía; no multiplicar dosis. Rabipur 20015630 vencido; cero CUM en consulta histórica.",
+      "fuentes": [
+        "CUM",
+        "VIG",
+        "EXP"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "RB03",
+      "titulo": "Verorab reconstitución",
+      "barrera": "Vial con disolvente propio 0,5 mL, dosis IM completa 0,5 mL independientemente del peso; acta 2024 composición 3,25 UI según ELISA vs potencia >2,5 UI por NIH citada en CUM. No tratar unidades antigénicas como dosis de inmunoglobulina.",
+      "fuentes": [
+        "ACT",
+        "HIST",
+        "CUM"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "RB04",
+      "titulo": "Vía intradérmica",
+      "barrera": "CUM registra IM e ID; acta propone ID 0,1 mL por sitio, adultos/niños misma dosis, esquema según autoridad local. No activar esquema ID en app solo por registro; programa, capacitación, cadena de frío, ficha final y ruta vigente deben coincidir.",
+      "fuentes": [
+        "ACT",
+        "CUM",
+        "ETV",
+        "R1"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "RB05",
+      "titulo": "Enfermedad inmune",
+      "barrera": "Concepto Verorab incluye categorías OMS II/III en inmunodeficientes; no confundir con clasificación colombiana leve/grave. Contrastar quinta dosis y serología de guía nacional; antecedentes de dos dosis incompletas en concepto no equivalen automáticamente a esquema completo colombiano.",
+      "fuentes": [
+        "ACT",
+        "CO",
+        "R1"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "RB06",
+      "titulo": "PAI sin CUM",
+      "barrera": "Liberaciones INVIMA 2026 identifican KamRAB, Berirab P y vacuna Pitman Moore como suministros del programa, campo registro No aplica. No inventar expedientes, CUM o ausencia de autorización; documentar mecanismo de provisión y confirmar producto recibido.",
+      "fuentes": [
+        "JUN",
+        "JUL",
+        "AUG",
+        "SEP",
+        "FIN"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "RB07",
+      "titulo": "KamRAB liberado",
+      "barrera": "Vial 2 mL: junio RF5370825B, agosto RF5300725B/RF5340825B, septiembre RA5290725B. Certificados conformes no prueban stock en una IPS; 150 UI/mL según fabricante y TGA, 300 UI/vial como contraste, no inserto colombiano final.",
+      "fuentes": [
+        "JUN",
+        "AUG",
+        "SEP",
+        "KAM",
+        "TGA"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "RB08",
+      "titulo": "Berirab P liberado",
+      "barrera": "Jeringa 2 mL: P100944336 julio con dos certificados, P100943574 agosto. No sumar dos certificados como dos lotes ni inferir stock. Fichas CSL/BASG 150 UI/mL, 300 UI/2 mL; verificar concentración y ficha del lote PAI.",
+      "fuentes": [
+        "JUL",
+        "AUG",
+        "BER",
+        "BER24"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "RB09",
+      "titulo": "Vacuna PAI 1 mL",
+      "barrera": "Pitman Moore inactivada 2,5 UI, liofilizado y diluyente 1 mL liberados junio/septiembre. Marca/fabricante no identificado en esas filas; no asignar VaxiRab N por semejanza de cepa. Vial IM completo 1 mL según producto, no medio vial de Verorab.",
+      "fuentes": [
+        "JUN",
+        "SEP",
+        "VAX",
+        "ETV"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "RB10",
+      "titulo": "Concentraciones no intercambiables",
+      "barrera": "20 UI/kg humana, volumen calculado UI/concentración comprobada. Normas 150 UI/mL, 300 UI/2 mL y 500 UI/2 mL (250 UI/mL); no equivaler 500 UI/2 mL a 150 UI/mL. HyperRab 300 UI/mL contraste extranjero, no PAI identificado.",
+      "fuentes": [
+        "CO",
+        "NORM",
+        "CDC",
+        "WHO"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "RB11",
+      "titulo": "Dilución KamRAB",
+      "barrera": "Solución lista, no reconstituir. Ontario permite NaCl 0,9% según comunicación con fabricante cuando falta volumen para infiltrar; no aplicar una proporción universal ni activar hasta verificar instrucciones específicas del producto PAI.",
+      "fuentes": [
+        "KAM",
+        "TGA",
+        "ONT",
+        "CDC"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "RB12",
+      "titulo": "Dilución Berirab P",
+      "barrera": "CSL expresa que sin estudios de compatibilidad no debe mezclarse con diluyentes, solventes u otros fármacos. No importar la regla de NaCl de KamRAB a Berirab P; si volumen insuficiente consultar programa/farmacia, no aumentar dosis.",
+      "fuentes": [
+        "BER",
+        "BER24",
+        "ONT",
+        "CDC"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "RB13",
+      "titulo": "Diluyente HyperRab",
+      "barrera": "HyperRab 300 UI/mL requiere glucosa al 5% según CDC; HyperRab S/D 150 UI/mL no es lo mismo. No hay CUM/PAI confirmado de ambas. Evitar convertir comparador extranjero en sustituto local.",
+      "fuentes": [
+        "CDC",
+        "CUM"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "RB14",
+      "titulo": "Equina y humana",
+      "barrera": "Equina purificada 40 UI/kg es contraste, no dosis de humana. Normas pp329/332 incluyen fragmentos F(ab)2 y concentración discordante 1500 UI/ampolla 1 mL frente a 1000–2000 UI/5 mL; no calcular por norma ni usar producto veterinario.",
+      "fuentes": [
+        "NORM",
+        "CO",
+        "CUM"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "RB15",
+      "titulo": "Aplicación local",
+      "barrera": "Infiltrar heridas hasta lo anatómicamente seguro, no forzar volumen en dedos; remanente IM distante según CO, OMS no exige remanente IM. Nunca mezclar con vacuna ni mismo sitio ni vía IV; no asumir técnica de mucosa/ojos.",
+      "fuentes": [
+        "CO",
+        "CDC",
+        "R1"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "RB16",
+      "titulo": "Tiempo y dosis",
+      "barrera": "Primera dosis de vacuna sin esperar inmunoglobulina; RIG indicada una vez hasta día 7 desde primera vacuna. HAN estadounidense permite corrección de error previa evaluación con techo 40 UI/kg, no es dosis inicial ni autorización de repetición nacional.",
+      "fuentes": [
+        "CO",
+        "HAN",
+        "R1"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "RB17",
+      "titulo": "Cadena de frío y seguridad",
+      "barrera": "Verorab histórico 2–8 °C/no congelar/uso inmediato; KamRAB TGA 2–8 °C/no congelar. Mantener lote, fecha, vacuna/diluyente correspondientes, vigilancia reacciones, registrar evento y notificar según programa. No generalizar plazo de vial abierto a todos.",
+      "fuentes": [
+        "HIST",
+        "TGA",
+        "ACT",
+        "CO"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "RB18",
+      "titulo": "Autenticidad",
+      "barrera": "Alertas 2019 Verorab relativas a falsificaciones en Filipinas; no prueban circulación actual ni justifican retirar toda la marca. Si lote sospechoso, verificar autenticidad, aislar y coordinar dosis válida sin demora.",
+      "fuentes": [
+        "AL1",
+        "AL2"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "RB19",
+      "titulo": "Financiación y seguimiento",
+      "barrera": "POS Pópuli SP15 usa J06AA06 para humana aunque normas CUM J06BB05; programa financiado salud pública según fuente 2025. No inferir cobro/entrega efectiva 2027. Contactar autoridad territorial para aprovisionamiento institucional, no demorar vacunación ni atención.",
+      "fuentes": [
+        "FIN",
+        "CUM",
+        "NORM",
+        "ETV"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "RB20",
+      "titulo": "Cierre pendiente",
+      "barrera": "Consecución parcial documental: sin ficha final del producto efectivamente recibido, temperatura, cadena de frío, disponibilidad IPS y criterio médico no activar cálculo ni esquema. Conservar mapa anterior y motor sin cambios; cotejo completo lineamiento 2022 pendiente.",
+      "fuentes": [
+        "ACT",
+        "CO",
+        "R1"
+      ],
+      "estado": "pendiente de validación"
+    }
+  ],
+  "barreras": {
+    "RB01": false,
+    "RB02": false,
+    "RB03": false,
+    "RB04": false,
+    "RB05": false,
+    "RB06": false,
+    "RB07": false,
+    "RB08": false,
+    "RB09": false,
+    "RB10": false,
+    "RB11": false,
+    "RB12": false,
+    "RB13": false,
+    "RB14": false,
+    "RB15": false,
+    "RB16": false,
+    "RB17": false,
+    "RB18": false,
+    "RB19": false,
+    "RB20": false
+  }
+}
