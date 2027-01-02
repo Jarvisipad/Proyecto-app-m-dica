@@ -1,0 +1,1488 @@
+{
+  "version": 1,
+  "padre": "a69fd858afb5ac5a17ed7e0a59a2f94c34113a40",
+  "solo_documental": true,
+  "aprobado": false,
+  "dosis_activadas": false,
+  "motor_modificado": false,
+  "rutas": [
+    [
+      "Consulta externa",
+      "Infecciones y exposiciones",
+      "Tuberculosis"
+    ],
+    [
+      "Salud territorial",
+      "Otros eventos de vigilancia",
+      "Tuberculosis"
+    ]
+  ],
+  "productos": [
+    {
+      "expediente": "19927446",
+      "pagina": 64,
+      "registro": "INVIMA 2022M-0001344-R2",
+      "producto": "SOLONEX® 100 MG TABLETAS",
+      "cums": [
+        {
+          "expediente": "19927446",
+          "consecutivocum": "1",
+          "producto": "SOLONEX® 100 MG TABLETAS",
+          "registrosanitario": "INVIMA 2022M-0001344-R2",
+          "estadoregistro": "Vigente",
+          "cantidad": "100",
+          "unidadmedida": "mg",
+          "cantidadcum": "100",
+          "descripcioncomercial": "CAJA POR 10 TIRAS DE FOIL DE ALUMINIO POR 10 TABLETAS",
+          "principioactivo": "ISONIAZIDA",
+          "atc": "J04AC01",
+          "viaadministracion": "ORAL",
+          "formafarmaceutica": "TABLETA",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "expediente": "19927446",
+          "consecutivocum": "2",
+          "producto": "SOLONEX® 100 MG TABLETAS",
+          "registrosanitario": "INVIMA 2022M-0001344-R2",
+          "estadoregistro": "Vigente",
+          "cantidad": "100",
+          "unidadmedida": "mg",
+          "cantidadcum": "200",
+          "descripcioncomercial": "CAJA POR 20 TIRAS DE FOIL DE ALUMINIO POR 10 TABLETAS",
+          "principioactivo": "ISONIAZIDA",
+          "atc": "J04AC01",
+          "viaadministracion": "ORAL",
+          "formafarmaceutica": "TABLETA",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "expediente": "19927446",
+          "consecutivocum": "3",
+          "producto": "SOLONEX® 100 MG TABLETAS",
+          "registrosanitario": "INVIMA 2022M-0001344-R2",
+          "estadoregistro": "Vigente",
+          "cantidad": "100",
+          "unidadmedida": "mg",
+          "cantidadcum": "500",
+          "descripcioncomercial": "CAJA POR 50 TIRAS DE FOIL DE ALUMINIO POR 10 TABLETAS",
+          "principioactivo": "ISONIAZIDA",
+          "atc": "J04AC01",
+          "viaadministracion": "ORAL",
+          "formafarmaceutica": "TABLETA",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "expediente": "19927446",
+          "consecutivocum": "4",
+          "producto": "SOLONEX® 100 MG TABLETAS",
+          "registrosanitario": "INVIMA 2022M-0001344-R2",
+          "estadoregistro": "Vigente",
+          "cantidad": "100",
+          "unidadmedida": "mg",
+          "cantidadcum": "1000",
+          "descripcioncomercial": "CAJA POR 100 TIRAS DE FOIL DE ALUMINIO POR 10 TABLETAS",
+          "principioactivo": "ISONIAZIDA",
+          "atc": "J04AC01",
+          "viaadministracion": "ORAL",
+          "formafarmaceutica": "TABLETA",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "expediente": "19927446",
+          "consecutivocum": "5",
+          "producto": "SOLONEX® 100 MG TABLETAS",
+          "registrosanitario": "INVIMA 2022M-0001344-R2",
+          "estadoregistro": "Vigente",
+          "cantidad": "100",
+          "unidadmedida": "mg",
+          "cantidadcum": "50",
+          "descripcioncomercial": "CAJA POR 5 TIRAS DE FOIL DE ALUMINIO POR 10 TABLETAS",
+          "principioactivo": "ISONIAZIDA",
+          "atc": "J04AC01",
+          "viaadministracion": "ORAL",
+          "formafarmaceutica": "TABLETA",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "expediente": "19927446",
+          "consecutivocum": "6",
+          "producto": "SOLONEX® 100 MG TABLETAS",
+          "registrosanitario": "INVIMA 2022M-0001344-R2",
+          "estadoregistro": "Vigente",
+          "cantidad": "100",
+          "unidadmedida": "mg",
+          "cantidadcum": "100",
+          "descripcioncomercial": "INSTITUCIONAL: CAJA X 100 TABLETAS EN FOIL DE ALUMINIO X 10 TABLETAS",
+          "principioactivo": "ISONIAZIDA",
+          "atc": "J04AC01",
+          "viaadministracion": "ORAL",
+          "formafarmaceutica": "TABLETA",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "expediente": "19927446",
+          "consecutivocum": "7",
+          "producto": "SOLONEX® 100 MG TABLETAS",
+          "registrosanitario": "INVIMA 2022M-0001344-R2",
+          "estadoregistro": "Vigente",
+          "cantidad": "100",
+          "unidadmedida": "mg",
+          "cantidadcum": "200",
+          "descripcioncomercial": "INSTITUCIONAL: CAJA X 200SIN DATOTABLETAS EN FOIL DE ALUMINIO X 10 TABLETAS",
+          "principioactivo": "ISONIAZIDA",
+          "atc": "J04AC01",
+          "viaadministracion": "ORAL",
+          "formafarmaceutica": "TABLETA",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "expediente": "19927446",
+          "consecutivocum": "8",
+          "producto": "SOLONEX® 100 MG TABLETAS",
+          "registrosanitario": "INVIMA 2022M-0001344-R2",
+          "estadoregistro": "Vigente",
+          "cantidad": "100",
+          "unidadmedida": "mg",
+          "cantidadcum": "300",
+          "descripcioncomercial": "INSTITUCIONAL: CAJA X 300SIN DATOTABLETAS EN FOIL DE ALUMINIO X 10 TABLETAS",
+          "principioactivo": "ISONIAZIDA",
+          "atc": "J04AC01",
+          "viaadministracion": "ORAL",
+          "formafarmaceutica": "TABLETA",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "expediente": "19927446",
+          "consecutivocum": "9",
+          "producto": "SOLONEX® 100 MG TABLETAS",
+          "registrosanitario": "INVIMA 2022M-0001344-R2",
+          "estadoregistro": "Vigente",
+          "cantidad": "100",
+          "unidadmedida": "mg",
+          "cantidadcum": "400",
+          "descripcioncomercial": "INSTITUCIONAL: CAJA X 400SIN DATOTABLETAS EN FOIL DE ALUMINIO X 10 TABLETAS",
+          "principioactivo": "ISONIAZIDA",
+          "atc": "J04AC01",
+          "viaadministracion": "ORAL",
+          "formafarmaceutica": "TABLETA",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "expediente": "19927446",
+          "consecutivocum": "10",
+          "producto": "SOLONEX® 100 MG TABLETAS",
+          "registrosanitario": "INVIMA 2022M-0001344-R2",
+          "estadoregistro": "Vigente",
+          "cantidad": "100",
+          "unidadmedida": "mg",
+          "cantidadcum": "500",
+          "descripcioncomercial": "INSTITUCIONAL: CAJA X 500SIN DATOTABLETAS EN FOIL DE ALUMINIO X 10 TABLETAS",
+          "principioactivo": "ISONIAZIDA",
+          "atc": "J04AC01",
+          "viaadministracion": "ORAL",
+          "formafarmaceutica": "TABLETA",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "expediente": "19927446",
+          "consecutivocum": "11",
+          "producto": "SOLONEX® 100 MG TABLETAS",
+          "registrosanitario": "INVIMA 2022M-0001344-R2",
+          "estadoregistro": "Vigente",
+          "cantidad": "100",
+          "unidadmedida": "mg",
+          "cantidadcum": "600",
+          "descripcioncomercial": "INSTITUCIONAL: CAJA X 600 TABLETAS EN FOIL DE ALUMINIO X 10 TABLETAS",
+          "principioactivo": "ISONIAZIDA",
+          "atc": "J04AC01",
+          "viaadministracion": "ORAL",
+          "formafarmaceutica": "TABLETA",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "expediente": "19927446",
+          "consecutivocum": "12",
+          "producto": "SOLONEX® 100 MG TABLETAS",
+          "registrosanitario": "INVIMA 2022M-0001344-R2",
+          "estadoregistro": "Vigente",
+          "cantidad": "100",
+          "unidadmedida": "mg",
+          "cantidadcum": "1000",
+          "descripcioncomercial": "INSTITUCIONAL: CAJA X 1000 TABLETAS EN FOIL DE ALUMINIO X 10 TABLETAS",
+          "principioactivo": "ISONIAZIDA",
+          "atc": "J04AC01",
+          "viaadministracion": "ORAL",
+          "formafarmaceutica": "TABLETA",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "expediente": "19927446",
+          "consecutivocum": "13",
+          "producto": "SOLONEX® 100 MG TABLETAS",
+          "registrosanitario": "INVIMA 2022M-0001344-R2",
+          "estadoregistro": "Vigente",
+          "cantidad": "100",
+          "unidadmedida": "mg",
+          "cantidadcum": "1200",
+          "descripcioncomercial": "INSTITUCIONAL: CAJA X 1200 TABLETAS EN FOIL DE ALUMINIO X 10 TABLETAS",
+          "principioactivo": "ISONIAZIDA",
+          "atc": "J04AC01",
+          "viaadministracion": "ORAL",
+          "formafarmaceutica": "TABLETA",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "expediente": "19927446",
+          "consecutivocum": "14",
+          "producto": "SOLONEX® 100 MG TABLETAS",
+          "registrosanitario": "INVIMA 2022M-0001344-R2",
+          "estadoregistro": "Vigente",
+          "cantidad": "100",
+          "unidadmedida": "mg",
+          "cantidadcum": "10",
+          "descripcioncomercial": "CAJA POR 10 TABLETAS EN FOIL DE ALUMINIO/ALUMINIO POR 10 TABLETAS",
+          "principioactivo": "ISONIAZIDA",
+          "atc": "J04AC01",
+          "viaadministracion": "ORAL",
+          "formafarmaceutica": "TABLETA",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "expediente": "19927446",
+          "consecutivocum": "15",
+          "producto": "SOLONEX® 100 MG TABLETAS",
+          "registrosanitario": "INVIMA 2022M-0001344-R2",
+          "estadoregistro": "Vigente",
+          "cantidad": "100",
+          "unidadmedida": "mg",
+          "cantidadcum": "30",
+          "descripcioncomercial": "CAJA POR 30 TABLETAS EN FOIL DE ALUMINIO/ALUMINIO POR 10 TABLETAS",
+          "principioactivo": "ISONIAZIDA",
+          "atc": "J04AC01",
+          "viaadministracion": "ORAL",
+          "formafarmaceutica": "TABLETA",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "expediente": "19927446",
+          "consecutivocum": "16",
+          "producto": "SOLONEX® 100 MG TABLETAS",
+          "registrosanitario": "INVIMA 2022M-0001344-R2",
+          "estadoregistro": "Vigente",
+          "cantidad": "100",
+          "unidadmedida": "mg",
+          "cantidadcum": "50",
+          "descripcioncomercial": "CAJA POR 50 TABLETAS EN FOIL DE ALUMINIO/ALUMINIO POR 10 TABLETAS",
+          "principioactivo": "ISONIAZIDA",
+          "atc": "J04AC01",
+          "viaadministracion": "ORAL",
+          "formafarmaceutica": "TABLETA",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "expediente": "19927446",
+          "consecutivocum": "17",
+          "producto": "SOLONEX® 100 MG TABLETAS",
+          "registrosanitario": "INVIMA 2022M-0001344-R2",
+          "estadoregistro": "Vigente",
+          "cantidad": "100",
+          "unidadmedida": "mg",
+          "cantidadcum": "100",
+          "descripcioncomercial": "CAJA POR 100 TABLETAS EN FOIL DE ALUMINIO/ALUMINIO POR 10 TABLETAS",
+          "principioactivo": "ISONIAZIDA",
+          "atc": "J04AC01",
+          "viaadministracion": "ORAL",
+          "formafarmaceutica": "TABLETA",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "expediente": "19927446",
+          "consecutivocum": "18",
+          "producto": "SOLONEX® 100 MG TABLETAS",
+          "registrosanitario": "INVIMA 2022M-0001344-R2",
+          "estadoregistro": "Vigente",
+          "cantidad": "100",
+          "unidadmedida": "mg",
+          "cantidadcum": "200",
+          "descripcioncomercial": "CAJA POR 200 TABLETAS EN FOIL DE ALUMINIO/ALUMINIO POR 10 TABLETAS",
+          "principioactivo": "ISONIAZIDA",
+          "atc": "J04AC01",
+          "viaadministracion": "ORAL",
+          "formafarmaceutica": "TABLETA",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "expediente": "19927446",
+          "consecutivocum": "19",
+          "producto": "SOLONEX® 100 MG TABLETAS",
+          "registrosanitario": "INVIMA 2022M-0001344-R2",
+          "estadoregistro": "Vigente",
+          "cantidad": "100",
+          "unidadmedida": "mg",
+          "cantidadcum": "500",
+          "descripcioncomercial": "CAJA POR 500 TABLETAS EN FOIL DE ALUMINIO/ALUMINIO POR 10 TABLETAS",
+          "principioactivo": "ISONIAZIDA",
+          "atc": "J04AC01",
+          "viaadministracion": "ORAL",
+          "formafarmaceutica": "TABLETA",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "expediente": "19927446",
+          "consecutivocum": "20",
+          "producto": "SOLONEX® 100 MG TABLETAS",
+          "registrosanitario": "INVIMA 2022M-0001344-R2",
+          "estadoregistro": "Vigente",
+          "cantidad": "100",
+          "unidadmedida": "mg",
+          "cantidadcum": "1000",
+          "descripcioncomercial": "CAJA POR 1000 TABLETAS EN FOIL DE ALUMINIO/ALUMINIO POR 10 TABLETAS",
+          "principioactivo": "ISONIAZIDA",
+          "atc": "J04AC01",
+          "viaadministracion": "ORAL",
+          "formafarmaceutica": "TABLETA",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        }
+      ],
+      "stock_confirmado": false,
+      "inserto_final_verificado": false
+    },
+    {
+      "expediente": "20051587",
+      "pagina": 209,
+      "registro": "INVIMA 2013M-0014574",
+      "producto": "ISONIAZIDA 300 MG",
+      "cums": [
+        {
+          "expediente": "20051587",
+          "consecutivocum": "1",
+          "producto": "ISONIAZIDA 300 MG",
+          "registrosanitario": "INVIMA 2013M-0014574",
+          "estadoregistro": "Vigente",
+          "cantidad": "300",
+          "unidadmedida": "mg",
+          "cantidadcum": "3",
+          "descripcioncomercial": "CAJA POR 3 TABLETAS EN BLISTER AL/PVC/PVDC (CADA BLISTER POR 10 TABLETAS)",
+          "principioactivo": "ISONIAZIDA",
+          "atc": "J04AC01",
+          "viaadministracion": "ORAL",
+          "formafarmaceutica": "TABLETA",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "expediente": "20051587",
+          "consecutivocum": "2",
+          "producto": "ISONIAZIDA 300 MG",
+          "registrosanitario": "INVIMA 2013M-0014574",
+          "estadoregistro": "Vigente",
+          "cantidad": "300",
+          "unidadmedida": "mg",
+          "cantidadcum": "5",
+          "descripcioncomercial": "CAJA POR 5 TABLETAS EN BLISTER AL/PVC/PVDC (CADA BLISTER POR 10 TABLETAS)",
+          "principioactivo": "ISONIAZIDA",
+          "atc": "J04AC01",
+          "viaadministracion": "ORAL",
+          "formafarmaceutica": "TABLETA",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "expediente": "20051587",
+          "consecutivocum": "3",
+          "producto": "ISONIAZIDA 300 MG",
+          "registrosanitario": "INVIMA 2013M-0014574",
+          "estadoregistro": "Vigente",
+          "cantidad": "300",
+          "unidadmedida": "mg",
+          "cantidadcum": "6",
+          "descripcioncomercial": "CAJA POR 6 TABLETAS EN BLISTER AL/PVC/PVDC (CADA BLISTER POR 10 TABLETAS)",
+          "principioactivo": "ISONIAZIDA",
+          "atc": "J04AC01",
+          "viaadministracion": "ORAL",
+          "formafarmaceutica": "TABLETA",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "expediente": "20051587",
+          "consecutivocum": "4",
+          "producto": "ISONIAZIDA 300 MG",
+          "registrosanitario": "INVIMA 2013M-0014574",
+          "estadoregistro": "Vigente",
+          "cantidad": "300",
+          "unidadmedida": "mg",
+          "cantidadcum": "10",
+          "descripcioncomercial": "CAJA POR 10 TABLETAS EN BLISTER AL/PVC/PVDC (CADA BLISTER POR 10 TABLETAS)",
+          "principioactivo": "ISONIAZIDA",
+          "atc": "J04AC01",
+          "viaadministracion": "ORAL",
+          "formafarmaceutica": "TABLETA",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "expediente": "20051587",
+          "consecutivocum": "5",
+          "producto": "ISONIAZIDA 300 MG",
+          "registrosanitario": "INVIMA 2013M-0014574",
+          "estadoregistro": "Vigente",
+          "cantidad": "300",
+          "unidadmedida": "mg",
+          "cantidadcum": "20",
+          "descripcioncomercial": "CAJA POR 20 TABLETAS EN BLISTER AL/PVC/PVDC (CADA BLISTER POR 10 TABLETAS)",
+          "principioactivo": "ISONIAZIDA",
+          "atc": "J04AC01",
+          "viaadministracion": "ORAL",
+          "formafarmaceutica": "TABLETA",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "expediente": "20051587",
+          "consecutivocum": "6",
+          "producto": "ISONIAZIDA 300 MG",
+          "registrosanitario": "INVIMA 2013M-0014574",
+          "estadoregistro": "Vigente",
+          "cantidad": "300",
+          "unidadmedida": "mg",
+          "cantidadcum": "50",
+          "descripcioncomercial": "CAJA POR 50 TABLETAS EN BLISTER AL/PVC/PVDC (CADA BLISTER POR 10 TABLETAS)",
+          "principioactivo": "ISONIAZIDA",
+          "atc": "J04AC01",
+          "viaadministracion": "ORAL",
+          "formafarmaceutica": "TABLETA",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "expediente": "20051587",
+          "consecutivocum": "7",
+          "producto": "ISONIAZIDA 300 MG",
+          "registrosanitario": "INVIMA 2013M-0014574",
+          "estadoregistro": "Vigente",
+          "cantidad": "300",
+          "unidadmedida": "mg",
+          "cantidadcum": "100",
+          "descripcioncomercial": "CAJA POR 100 TABLETAS EN BLISTER AL/PVC/PVDC (CADA BLISTER POR 10 TABLETAS)",
+          "principioactivo": "ISONIAZIDA",
+          "atc": "J04AC01",
+          "viaadministracion": "ORAL",
+          "formafarmaceutica": "TABLETA",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "expediente": "20051587",
+          "consecutivocum": "8",
+          "producto": "ISONIAZIDA 300 MG",
+          "registrosanitario": "INVIMA 2013M-0014574",
+          "estadoregistro": "Vigente",
+          "cantidad": "300",
+          "unidadmedida": "mg",
+          "cantidadcum": "100",
+          "descripcioncomercial": "P. INSTITUCIONAL: CAJA POR 100 TABLETAS EN BLISTER AL/PVC/PVDC (CADA BLISTER POR 10 TABLETAS)",
+          "principioactivo": "ISONIAZIDA",
+          "atc": "J04AC01",
+          "viaadministracion": "ORAL",
+          "formafarmaceutica": "TABLETA",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "expediente": "20051587",
+          "consecutivocum": "9",
+          "producto": "ISONIAZIDA 300 MG",
+          "registrosanitario": "INVIMA 2013M-0014574",
+          "estadoregistro": "Vigente",
+          "cantidad": "300",
+          "unidadmedida": "mg",
+          "cantidadcum": "200",
+          "descripcioncomercial": "P. INSTITUCIONAL: CAJA POR 200 TABLETAS EN BLISTER AL/PVC/PVDC (CADA BLISTER POR 10 TABLETAS)",
+          "principioactivo": "ISONIAZIDA",
+          "atc": "J04AC01",
+          "viaadministracion": "ORAL",
+          "formafarmaceutica": "TABLETA",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "expediente": "20051587",
+          "consecutivocum": "10",
+          "producto": "ISONIAZIDA 300 MG",
+          "registrosanitario": "INVIMA 2013M-0014574",
+          "estadoregistro": "Vigente",
+          "cantidad": "300",
+          "unidadmedida": "mg",
+          "cantidadcum": "300",
+          "descripcioncomercial": "P. INSTITUCIONAL: CAJA POR 300 TABLETAS EN BLISTER AL/PVC/PVDC (CADA BLISTER POR 10 TABLETAS)",
+          "principioactivo": "ISONIAZIDA",
+          "atc": "J04AC01",
+          "viaadministracion": "ORAL",
+          "formafarmaceutica": "TABLETA",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "expediente": "20051587",
+          "consecutivocum": "11",
+          "producto": "ISONIAZIDA 300 MG",
+          "registrosanitario": "INVIMA 2013M-0014574",
+          "estadoregistro": "Vigente",
+          "cantidad": "300",
+          "unidadmedida": "mg",
+          "cantidadcum": "400",
+          "descripcioncomercial": "P. INSTITUCIONAL: CAJA POR 400 TABLETAS EN BLISTER AL/PVC/PVDC (CADA BLISTER POR 10 TABLETAS)",
+          "principioactivo": "ISONIAZIDA",
+          "atc": "J04AC01",
+          "viaadministracion": "ORAL",
+          "formafarmaceutica": "TABLETA",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "expediente": "20051587",
+          "consecutivocum": "12",
+          "producto": "ISONIAZIDA 300 MG",
+          "registrosanitario": "INVIMA 2013M-0014574",
+          "estadoregistro": "Vigente",
+          "cantidad": "300",
+          "unidadmedida": "mg",
+          "cantidadcum": "500",
+          "descripcioncomercial": "P. INSTITUCIONAL: CAJA POR 500 TABLETAS EN BLISTER AL/PVC/PVDC (CADA BLISTER POR 10 TABLETAS)",
+          "principioactivo": "ISONIAZIDA",
+          "atc": "J04AC01",
+          "viaadministracion": "ORAL",
+          "formafarmaceutica": "TABLETA",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "expediente": "20051587",
+          "consecutivocum": "13",
+          "producto": "ISONIAZIDA 300 MG",
+          "registrosanitario": "INVIMA 2013M-0014574",
+          "estadoregistro": "Vigente",
+          "cantidad": "300",
+          "unidadmedida": "mg",
+          "cantidadcum": "600",
+          "descripcioncomercial": "P. INSTITUCIONAL: CAJA POR 600 TABLETAS EN BLISTER AL/PVC/PVDC (CADA BLISTER POR 10 TABLETAS)",
+          "principioactivo": "ISONIAZIDA",
+          "atc": "J04AC01",
+          "viaadministracion": "ORAL",
+          "formafarmaceutica": "TABLETA",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "expediente": "20051587",
+          "consecutivocum": "14",
+          "producto": "ISONIAZIDA 300 MG",
+          "registrosanitario": "INVIMA 2013M-0014574",
+          "estadoregistro": "Vigente",
+          "cantidad": "300",
+          "unidadmedida": "mg",
+          "cantidadcum": "1000",
+          "descripcioncomercial": "P. INSTITUCIONAL: CAJA POR 1000 TABLETAS EN BLISTER AL/PVC/PVDC (CADA BLISTER POR 10 TABLETAS)",
+          "principioactivo": "ISONIAZIDA",
+          "atc": "J04AC01",
+          "viaadministracion": "ORAL",
+          "formafarmaceutica": "TABLETA",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "expediente": "20051587",
+          "consecutivocum": "15",
+          "producto": "ISONIAZIDA 300 MG",
+          "registrosanitario": "INVIMA 2013M-0014574",
+          "estadoregistro": "Vigente",
+          "cantidad": "300",
+          "unidadmedida": "mg",
+          "cantidadcum": "1200",
+          "descripcioncomercial": "P. INSTITUCIONAL: CAJA POR 1200 TABLETAS EN BLISTER AL/PVC/PVDC (CADA BLISTER POR 10 TABLETAS)",
+          "principioactivo": "ISONIAZIDA",
+          "atc": "J04AC01",
+          "viaadministracion": "ORAL",
+          "formafarmaceutica": "TABLETA",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        }
+      ],
+      "stock_confirmado": false,
+      "inserto_final_verificado": false
+    },
+    {
+      "expediente": "20190631",
+      "pagina": 358,
+      "registro": "INVIMA 2021M-0020155",
+      "producto": "GOTBISON® 100 MG. TABLETAS RECUBIERTAS",
+      "cums": [
+        {
+          "expediente": "20190631",
+          "consecutivocum": "1",
+          "producto": "GOTBISON® 100 MG. TABLETAS RECUBIERTAS",
+          "registrosanitario": "INVIMA 2021M-0020155",
+          "estadoregistro": "Vigente",
+          "cantidad": "100",
+          "unidadmedida": "mg",
+          "cantidadcum": "30",
+          "descripcioncomercial": "1I1030401001100. ISONIAZIDA 100.0000 MG TABLETAS DE LIBERACION NO MODIFICADA ORAL (GOTBISON) TABLETA 1.0000U / CAJA X 30. (CAJA X 30 TABLETAS RECUBIERTAS EN 3 BLISTER DE PVC ÁMBAR / ALUMINIO X 10 TABLETAS RECUBIERTAS C/U).",
+          "principioactivo": "ISONIAZIDA",
+          "atc": "J04AC01",
+          "viaadministracion": "ORAL",
+          "formafarmaceutica": "TABLETA RECUBIERTA",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "expediente": "20190631",
+          "consecutivocum": "2",
+          "producto": "GOTBISON® 100 MG. TABLETAS RECUBIERTAS",
+          "registrosanitario": "INVIMA 2021M-0020155",
+          "estadoregistro": "Vigente",
+          "cantidad": "100",
+          "unidadmedida": "mg",
+          "cantidadcum": "60",
+          "descripcioncomercial": "1I1030401001101. ISONIAZIDA 100.0000 MG TABLETAS DE LIBERACION NO MODIFICADA ORAL (GOTBISON) TABLETA 1.0000U / CAJA X 60. (CAJA X 60 TABLETAS RECUBIERTAS EN 6 BLISTER DE PVC ÁMBAR / ALUMINIO X 10 TABLETAS RECUBIERTAS C/U).",
+          "principioactivo": "ISONIAZIDA",
+          "atc": "J04AC01",
+          "viaadministracion": "ORAL",
+          "formafarmaceutica": "TABLETA RECUBIERTA",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "expediente": "20190631",
+          "consecutivocum": "3",
+          "producto": "GOTBISON® 100 MG. TABLETAS RECUBIERTAS",
+          "registrosanitario": "INVIMA 2021M-0020155",
+          "estadoregistro": "Vigente",
+          "cantidad": "100",
+          "unidadmedida": "mg",
+          "cantidadcum": "90",
+          "descripcioncomercial": "1I1030401001102. ISONIAZIDA 100.0000 MG TABLETAS DE LIBERACION NO MODIFICADA ORAL (GOTBISON) TABLETA 1.0000U / CAJA X 90. (CAJA X 90 TABLETAS RECUBIERTAS EN 9 BLISTER DE PVC ÁMBAR / ALUMINIO X 10 TABLETAS RECUBIERTAS C/U).",
+          "principioactivo": "ISONIAZIDA",
+          "atc": "J04AC01",
+          "viaadministracion": "ORAL",
+          "formafarmaceutica": "TABLETA RECUBIERTA",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "expediente": "20190631",
+          "consecutivocum": "4",
+          "producto": "GOTBISON® 100 MG. TABLETAS RECUBIERTAS",
+          "registrosanitario": "INVIMA 2021M-0020155",
+          "estadoregistro": "Vigente",
+          "cantidad": "100",
+          "unidadmedida": "mg",
+          "cantidadcum": "100",
+          "descripcioncomercial": "1I1030401001103. ISONIAZIDA 100.0000 MG TABLETAS DE LIBERACION NO MODIFICADA ORAL (GOTBISON) TABLETA 1.0000U / CAJA X 100. (CAJA X 100 TABLETAS RECUBIERTAS EN 10 BLISTER DE PVC ÁMBAR / ALUMINIO X 10 TABLETAS RECUBIERTAS C/U).",
+          "principioactivo": "ISONIAZIDA",
+          "atc": "J04AC01",
+          "viaadministracion": "ORAL",
+          "formafarmaceutica": "TABLETA RECUBIERTA",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "expediente": "20190631",
+          "consecutivocum": "5",
+          "producto": "GOTBISON® 100 MG. TABLETAS RECUBIERTAS",
+          "registrosanitario": "INVIMA 2021M-0020155",
+          "estadoregistro": "Vigente",
+          "cantidad": "100",
+          "unidadmedida": "mg",
+          "cantidadcum": "180",
+          "descripcioncomercial": "1I1030401001104. ISONIAZIDA 100.0000 MG TABLETAS DE LIBERACION NO MODIFICADA ORAL (GOTBISON) TABLETA 1.0000U / CAJA X 180. (CAJA X 180 TABLETAS RECUBIERTAS EN 18 BLISTER DE PVC ÁMBAR / ALUMINIO X 10 TABLETAS RECUBIERTAS C/U).",
+          "principioactivo": "ISONIAZIDA",
+          "atc": "J04AC01",
+          "viaadministracion": "ORAL",
+          "formafarmaceutica": "TABLETA RECUBIERTA",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "expediente": "20190631",
+          "consecutivocum": "6",
+          "producto": "GOTBISON® 100 MG. TABLETAS RECUBIERTAS",
+          "registrosanitario": "INVIMA 2021M-0020155",
+          "estadoregistro": "Vigente",
+          "cantidad": "100",
+          "unidadmedida": "mg",
+          "cantidadcum": "270",
+          "descripcioncomercial": "1I1030401001105. ISONIAZIDA 100.0000 MG TABLETAS DE LIBERACION NO MODIFICADA ORAL (GOTBISON) TABLETA 1.0000U / CAJA X 270. (CAJA X 270 TABLETAS RECUBIERTAS EN 27 BLISTER DE PVC ÁMBAR / ALUMINIO X 10 TABLETAS RECUBIERTAS C/U).",
+          "principioactivo": "ISONIAZIDA",
+          "atc": "J04AC01",
+          "viaadministracion": "ORAL",
+          "formafarmaceutica": "TABLETA RECUBIERTA",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "expediente": "20190631",
+          "consecutivocum": "7",
+          "producto": "GOTBISON® 100 MG. TABLETAS RECUBIERTAS",
+          "registrosanitario": "INVIMA 2021M-0020155",
+          "estadoregistro": "Vigente",
+          "cantidad": "100",
+          "unidadmedida": "mg",
+          "cantidadcum": "500",
+          "descripcioncomercial": "1I1030401001106. ISONIAZIDA 100.0000 MG TABLETAS DE LIBERACION NO MODIFICADA ORAL (GOTBISON) TABLETA 1.0000U / CAJA X 500. (CAJA X 500 TABLETAS RECUBIERTAS EN 50 BLISTER DE PVC ÁMBAR / ALUMINIO X 10 TABLETAS RECUBIERTAS C/U).",
+          "principioactivo": "ISONIAZIDA",
+          "atc": "J04AC01",
+          "viaadministracion": "ORAL",
+          "formafarmaceutica": "TABLETA RECUBIERTA",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "expediente": "20190631",
+          "consecutivocum": "8",
+          "producto": "GOTBISON® 100 MG. TABLETAS RECUBIERTAS",
+          "registrosanitario": "INVIMA 2021M-0020155",
+          "estadoregistro": "Vigente",
+          "cantidad": "100",
+          "unidadmedida": "mg",
+          "cantidadcum": "810",
+          "descripcioncomercial": "1I1030401001107. ISONIAZIDA 100.0000 MG TABLETAS DE LIBERACION NO MODIFICADA ORAL (GOTBISON) TABLETA 1.0000U / CAJA X 810. (CAJA X 810 TABLETAS RECUBIERTAS EN 81 BLISTER DE PVC ÁMBAR / ALUMINIO X 10 TABLETAS RECUBIERTAS C/U).",
+          "principioactivo": "ISONIAZIDA",
+          "atc": "J04AC01",
+          "viaadministracion": "ORAL",
+          "formafarmaceutica": "TABLETA RECUBIERTA",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "expediente": "20190631",
+          "consecutivocum": "9",
+          "producto": "GOTBISON® 100 MG. TABLETAS RECUBIERTAS",
+          "registrosanitario": "INVIMA 2021M-0020155",
+          "estadoregistro": "Vigente",
+          "cantidad": "100",
+          "unidadmedida": "mg",
+          "cantidadcum": "1000",
+          "descripcioncomercial": "1I1030401001108. ISONIAZIDA 100.0000 MG TABLETAS DE LIBERACION NO MODIFICADA ORAL (GOTBISON) TABLETA 1.0000U / CAJA X 1000. (CAJA X 1000 TABLETAS RECUBIERTAS EN 100 BLISTER DE PVC ÁMBAR / ALUMINIO X 10 TABLETAS RECUBIERTAS C/U).",
+          "principioactivo": "ISONIAZIDA",
+          "atc": "J04AC01",
+          "viaadministracion": "ORAL",
+          "formafarmaceutica": "TABLETA RECUBIERTA",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "expediente": "20190631",
+          "consecutivocum": "10",
+          "producto": "GOTBISON® 100 MG. TABLETAS RECUBIERTAS",
+          "registrosanitario": "INVIMA 2021M-0020155",
+          "estadoregistro": "Vigente",
+          "cantidad": "100",
+          "unidadmedida": "mg",
+          "cantidadcum": "10",
+          "descripcioncomercial": "MUESTRA MÉDICA: 1I1030401001109. ISONIAZIDA 100.0000 MG TABLETAS DE LIBERACION NO MODIFICADA ORAL (GOTBISON) TABLETA 1.0000U / CAJA X 10. (CAJA X 10 TABLETAS RECUBIERTAS EN 1 BLISTER DE PVC ÁMBAR / ALUMINIO X 10 TABLETAS RECUBIERTAS).",
+          "principioactivo": "ISONIAZIDA",
+          "atc": "J04AC01",
+          "viaadministracion": "ORAL",
+          "formafarmaceutica": "TABLETA RECUBIERTA",
+          "estadocum": "Activo",
+          "muestramedica": "Si"
+        }
+      ],
+      "stock_confirmado": false,
+      "inserto_final_verificado": false
+    },
+    {
+      "expediente": "20190638",
+      "pagina": 358,
+      "registro": "INVIMA 2021M-0020156",
+      "producto": "GOTBISON® 300 MG TABLETA RECUBIERTAS.",
+      "cums": [
+        {
+          "expediente": "20190638",
+          "consecutivocum": "1",
+          "producto": "GOTBISON® 300 MG TABLETA RECUBIERTAS.",
+          "registrosanitario": "INVIMA 2021M-0020156",
+          "estadoregistro": "Vigente",
+          "cantidad": "300",
+          "unidadmedida": "mg",
+          "cantidadcum": "500",
+          "descripcioncomercial": "1I1028121001100SIN DATOCAJA POR 500 TABLETAS RECUBIERTAS EN BLISTER ALUMINIO/PVC AMBAR POR 10 TABLETAS C/U.",
+          "principioactivo": "ISONIAZIDA",
+          "atc": "J04AC01",
+          "viaadministracion": "ORAL",
+          "formafarmaceutica": "TABLETA RECUBIERTA",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "expediente": "20190638",
+          "consecutivocum": "2",
+          "producto": "GOTBISON® 300 MG TABLETA RECUBIERTAS.",
+          "registrosanitario": "INVIMA 2021M-0020156",
+          "estadoregistro": "Vigente",
+          "cantidad": "300",
+          "unidadmedida": "mg",
+          "cantidadcum": "10",
+          "descripcioncomercial": "1I1028121001102SIN DATOCAJA POR 10 TABLETAS RECUBIERTAS EN BLISTER ALUMINIO/PVC AMBAR POR 10 TABLETAS C/U.",
+          "principioactivo": "ISONIAZIDA",
+          "atc": "J04AC01",
+          "viaadministracion": "ORAL",
+          "formafarmaceutica": "TABLETA RECUBIERTA",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "expediente": "20190638",
+          "consecutivocum": "3",
+          "producto": "GOTBISON® 300 MG TABLETA RECUBIERTAS.",
+          "registrosanitario": "INVIMA 2021M-0020156",
+          "estadoregistro": "Vigente",
+          "cantidad": "300",
+          "unidadmedida": "mg",
+          "cantidadcum": "30",
+          "descripcioncomercial": "1I1028121001103SIN DATOCAJA POR 30 TABLETAS RECUBIERTAS EN BLISTER ALUMINIO/PVC AMBAR POR 10 TABLETAS C/U.",
+          "principioactivo": "ISONIAZIDA",
+          "atc": "J04AC01",
+          "viaadministracion": "ORAL",
+          "formafarmaceutica": "TABLETA RECUBIERTA",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "expediente": "20190638",
+          "consecutivocum": "4",
+          "producto": "GOTBISON® 300 MG TABLETA RECUBIERTAS.",
+          "registrosanitario": "INVIMA 2021M-0020156",
+          "estadoregistro": "Vigente",
+          "cantidad": "300",
+          "unidadmedida": "mg",
+          "cantidadcum": "60",
+          "descripcioncomercial": "1I1028121001104SIN DATOCAJA POR 60 TABLETAS RECUBIERTAS EN BLISTER ALUMINIO/PVC AMBAR POR 10 TABLETAS C/U.",
+          "principioactivo": "ISONIAZIDA",
+          "atc": "J04AC01",
+          "viaadministracion": "ORAL",
+          "formafarmaceutica": "TABLETA RECUBIERTA",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "expediente": "20190638",
+          "consecutivocum": "5",
+          "producto": "GOTBISON® 300 MG TABLETA RECUBIERTAS.",
+          "registrosanitario": "INVIMA 2021M-0020156",
+          "estadoregistro": "Vigente",
+          "cantidad": "300",
+          "unidadmedida": "mg",
+          "cantidadcum": "90",
+          "descripcioncomercial": "1I1028121001105SIN DATOCAJA POR 90 TABLETAS RECUBIERTAS EN BLISTER ALUMINIO/PVC AMBAR POR 10 TABLETAS C/U.",
+          "principioactivo": "ISONIAZIDA",
+          "atc": "J04AC01",
+          "viaadministracion": "ORAL",
+          "formafarmaceutica": "TABLETA RECUBIERTA",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "expediente": "20190638",
+          "consecutivocum": "6",
+          "producto": "GOTBISON® 300 MG TABLETA RECUBIERTAS.",
+          "registrosanitario": "INVIMA 2021M-0020156",
+          "estadoregistro": "Vigente",
+          "cantidad": "300",
+          "unidadmedida": "mg",
+          "cantidadcum": "100",
+          "descripcioncomercial": "1I1028121001106SIN DATOCAJA POR 100 TABLETAS RECUBIERTAS EN BLISTER ALUMINIO/PVC AMBAR POR 10 TABLETAS C/U.",
+          "principioactivo": "ISONIAZIDA",
+          "atc": "J04AC01",
+          "viaadministracion": "ORAL",
+          "formafarmaceutica": "TABLETA RECUBIERTA",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "expediente": "20190638",
+          "consecutivocum": "7",
+          "producto": "GOTBISON® 300 MG TABLETA RECUBIERTAS.",
+          "registrosanitario": "INVIMA 2021M-0020156",
+          "estadoregistro": "Vigente",
+          "cantidad": "300",
+          "unidadmedida": "mg",
+          "cantidadcum": "270",
+          "descripcioncomercial": "1I1028121001107 CAJA POR 270 TABLETAS RECUBIERTAS EN BLISTER ALUMINIO/PVC AMBAR POR 10 TABLETAS C/U.",
+          "principioactivo": "ISONIAZIDA",
+          "atc": "J04AC01",
+          "viaadministracion": "ORAL",
+          "formafarmaceutica": "TABLETA RECUBIERTA",
+          "estadocum": "Activo",
+          "muestramedica": "No"
+        },
+        {
+          "expediente": "20190638",
+          "consecutivocum": "8",
+          "producto": "GOTBISON® 300 MG TABLETA RECUBIERTAS.",
+          "registrosanitario": "INVIMA 2021M-0020156",
+          "estadoregistro": "Vigente",
+          "cantidad": "300",
+          "unidadmedida": "mg",
+          "cantidadcum": "10",
+          "descripcioncomercial": "MUESTRA MEDICA: 1I1028121001101SIN DATOCAJA POR 10 TABLETAS RECUBIERTAS EN BLISTER ALUMINIO/PVC AMBAR POR 10 TABLETAS C/U.",
+          "principioactivo": "ISONIAZIDA",
+          "atc": "J04AC01",
+          "viaadministracion": "ORAL",
+          "formafarmaceutica": "TABLETA RECUBIERTA",
+          "estadocum": "Activo",
+          "muestramedica": "Si"
+        }
+      ],
+      "stock_confirmado": false,
+      "inserto_final_verificado": false
+    }
+  ],
+  "historicos": [
+    {
+      "expediente": "49236",
+      "registro": "M-000201",
+      "vencimiento": "2005-04-07",
+      "pagina": 313,
+      "estado": "Vencido",
+      "cum": 0
+    },
+    {
+      "expediente": "49326",
+      "registro": "M-014475",
+      "vencimiento": "2005-01-11",
+      "pagina": 316,
+      "estado": "Vencido",
+      "cum": 0
+    },
+    {
+      "expediente": "52009",
+      "registro": "M-006947",
+      "vencimiento": "2007-09-17",
+      "pagina": 365,
+      "estado": "Vencido",
+      "cum": 0
+    },
+    {
+      "expediente": "226226",
+      "registro": "M-010920",
+      "vencimiento": "2008-06-10",
+      "pagina": 604,
+      "estado": "Vencido",
+      "cum": 0
+    },
+    {
+      "expediente": "19945110",
+      "registro": "2004M-0003993",
+      "vencimiento": "2015-01-25",
+      "pagina": 815,
+      "estado": "Vencido",
+      "cum": 0
+    }
+  ],
+  "negados": [
+    "19980110",
+    "20123705"
+  ],
+  "excluidos": [
+    {
+      "expediente": "20242586",
+      "producto": "RIFANIL-INH",
+      "activos": [
+        "ISONIAZIDA",
+        "RIFAPENTINA"
+      ],
+      "cums": 2,
+      "estado": "Vigente",
+      "motivo": "Combinación, no monocomponente"
+    },
+    {
+      "expediente": "20045833",
+      "producto": "MACROZIDE 500 MG",
+      "activos": [
+        "PIRAZINAMIDA"
+      ],
+      "cums": 19,
+      "estado": "Separar",
+      "motivo": "Homónimo, otro fármaco"
+    }
+  ],
+  "otros": {
+    "RH_temp": "20050866",
+    "jarabe_mgml": 20,
+    "polvo_iv_mg": 500,
+    "mvnd": [
+      182,
+      183,
+      279
+    ],
+    "b6_contraste": {
+      "expediente": "20057639",
+      "mg": 50,
+      "cums": 29,
+      "iv_mgml_mvnd": 150
+    }
+  },
+  "consultas": {
+    "atc_filas": 88,
+    "atc_unicos": 53,
+    "texto_filas": 92,
+    "texto_unicos": 55,
+    "directa_filas": 96,
+    "directa_unicos": 55,
+    "nombre_filas": 134,
+    "nombre_unicos": 74,
+    "muestras": 2,
+    "no_muestras": 51
+  },
+  "conteo": {
+    "nuevos_acumulado": [
+      4,
+      53,
+      53,
+      1
+    ],
+    "acumulado": [
+      851,
+      6312,
+      4583,
+      101
+    ]
+  },
+  "comparadores": {
+    "tb_adulto_mgkg": 5,
+    "tb_ped_mgkg": 10,
+    "tb_max": 300,
+    "prev_6h_meses": 6,
+    "prev_3hp_dosis": 12,
+    "prev_3hp_max": 900,
+    "prev_3hp_gap_edad": 12,
+    "b6_co_diabetes_dialisis": 100,
+    "b6_co_lactancia_prev_ped": [
+      25,
+      50
+    ],
+    "b6_oms_riesgo": [
+      10,
+      25
+    ],
+    "b6_cdc_riesgo": [
+      25,
+      50
+    ],
+    "b6_oms_neuropatia": [
+      50,
+      75,
+      100,
+      200
+    ],
+    "alt_sint": 3,
+    "alt_asint": 5,
+    "iv_polvo_mg": 500,
+    "iv_reconst_ml": 10,
+    "iv_reconst_mgml": 50,
+    "iv_bolsas_ml": [
+      100,
+      250
+    ],
+    "rch_final_max_mgml": 5,
+    "rch_min": 60,
+    "filtro_um_max": 15,
+    "activar_iv": false,
+    "equivalencia_im_iv": false,
+    "monoterapia_activa": false,
+    "activar_3hp_embarazo": false,
+    "b6_universal": false,
+    "activar_antidoto": false,
+    "fraccionar_tableta": false,
+    "incorporar_comb": false
+  },
+  "hallazgos": [
+    {
+      "id": "INH01",
+      "tema": "Identidad y deduplicación",
+      "barrera": "88 filas ATC corresponden a 53 CUM únicos por duplicación de roles fabricante/importador. Cuatro registros vigentes: 100 mg 30 CUM y 300 mg 23 CUM, todos activos nominales, dos muestras y 51 no muestras. No confundir unidades de empaque con dosis ni inventario.",
+      "fuentes": [
+        "CUM",
+        "VIG",
+        "ACT"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "INH02",
+      "tema": "Formulaciones no equivalentes",
+      "barrera": "Solonex y Vesalius 300 son tabletas; Gotbison 100/300 recubiertas. Norma también lista gragea 150 mg, solución inyectable 500 mg, jarabe 100 mg/5 mL (20 mg/mL) y polvo perfusión 500 mg. Ningún CUM mono de estas otras formas; no inferir concentración de solución inyectable de masa de envase.",
+      "fuentes": [
+        "CUM",
+        "NOR"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "INH03",
+      "tema": "Exclusiones",
+      "barrera": "RIFANIL-INH 20242586 300/300 mg contiene rifapentina e isoniazida, 2 CUM, no 8 por roles y principios. RH 20050866 temporalmente no comercializado no tiene CUM localizado. MACROZIDE 20045833 es pirazinamida, 19 CUM, aunque homónimo de 19980110 negado para H. No contar combinaciones ni otros principios.",
+      "fuentes": [
+        "CUM",
+        "VIG",
+        "TEMP",
+        "NEG"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "INH04",
+      "tema": "Estados históricos",
+      "barrera": "Cinco registros monocomponente vencidos y dos conceptos negados 19980110 y 20123705; consulta directa sin CUM. Los otros listados revisados no aportan registro oral adicional. No convertir negación de un expediente en prohibición del principio.",
+      "fuentes": [
+        "VEN",
+        "NEG",
+        "REN",
+        "CAN",
+        "SUS",
+        "CUM"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "INH05",
+      "tema": "Abastecimiento",
+      "barrera": "Acta 06/2025 describe oferta oral primer trimestre 2025 (canales comercial/institucional) y ausencia de desabastecimiento abril 2025; no prueba disponibilidad actual. Seguimiento noviembre sin coincidencia textual; jarabe y polvo perfusión siguen en MVND.",
+      "fuentes": [
+        "ACT",
+        "ABAST",
+        "MVND"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "INH06",
+      "tema": "Vía intravenosa excepcional",
+      "barrera": "Acta 06/2025 reconoce ausencia de registro de solución inyectable 500 mg y recomienda incorporar polvo para perfusión 500 mg a norma y MVND (paciente sin tolerancia oral o absorción). Norma y listado noviembre confirman figura; no es registro comercial ni preparación genérica. Solicitar producto e instrucciones exactas por farmacia/programa.",
+      "fuentes": [
+        "ACT",
+        "NOR",
+        "MVND"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "INH07",
+      "tema": "Preparación comparativa",
+      "barrera": "Isozid alemán 500 mg polvo +10 mL agua para inyección: 50 mg/mL; transferir dosis a 100–250 mL NaCl 0,9%. Guía pediátrica RCH de polvo 500 mg indica diluir a 5 mg/mL o menos e infundir 1 h. No trasladar sin confirmar producto y condiciones; solución IM de EEUU no habilita IV.",
+      "fuentes": [
+        "DE",
+        "RCH",
+        "USIM"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "INH08",
+      "tema": "Alerta partículas",
+      "barrera": "BfArM septiembre 2025: lote 286490A Isozid polvo, partículas tras reconstitución; inspección y filtro integrado ≤15 µm, solo solución clara sin partículas. No extrapolar otros lotes/marcas ni interpretar como retirada de todo producto. Verificar alerta, lote y filtro antes de eventual importación.",
+      "fuentes": [
+        "ALERTA",
+        "DE"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "INH09",
+      "tema": "Tuberculosis activa",
+      "barrera": "Pauta nacional H adulto y niño ≥25 kg 5 (4–6) mg/kg/día, niño <25 kg 10 (7–15) mg/kg/día, máximo 300 mg; como parte de combinación. Res. 227/2020 fases de 56/112 dosis y Res.2451 temporal 48 intensiva; no duplicar H adicional al cálculo por bandas.",
+      "fuentes": [
+        "CO",
+        "CO24",
+        "OMS"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "INH10",
+      "tema": "Resistencia",
+      "barrera": "Resistencia a H con R sensible exige valoración experta, sensibilidad y régimen completo; OMS describe uso selectivo de dosis alta en mutación inhA aislada, no generalizar a katG ni tratar con monoterapia. No incorporar una pauta antigua de tres fármacos por ficha extranjera.",
+      "fuentes": [
+        "RES",
+        "OMS",
+        "CO",
+        "US"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "INH11",
+      "tema": "Prevención",
+      "barrera": "Exclusión de enfermedad activa y revisión de susceptibilidad del caso fuente. CO 6H adulto 5 mg/kg/d, niño 10 (7–15), máximo300, >30 kg dosis adulto; 3HP inicialmente en VIH, semanal 12 dosis, 2–11 años 25 y >12 años 15 mg/kg máximo900 (dosis por kg en ambos rangos). Edad exacta12 requiere reconciliación; 3HP no equivale a H diaria. No adoptar 1HP/4R automáticamente.",
+      "fuentes": [
+        "CO",
+        "PREV",
+        "CDC"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "INH12",
+      "tema": "Pediatría",
+      "barrera": "No inferir que tableta recubierta puede dividirse, triturarse o dispersarse con exactitud. La forma líquida nacional de norma 20 mg/mL está en MVND; verificar concentración y estabilidad magistral, no usar vía inyectable como jarabe.",
+      "fuentes": [
+        "NOR",
+        "MVND",
+        "CUM",
+        "CO"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "INH13",
+      "tema": "Función renal",
+      "barrera": "Tabla16 nacional mantiene H y R a dosis habitual y ajusta intervalo Z/E en depuración <30; exacto30 sin regla literal. Dar después de diálisis; riesgo de neuropatía. CO recomienda piridoxina 100 mg/d en diálisis; contraste fabricante alemán advierte función hepática y acetilación lenta.",
+      "fuentes": [
+        "CO",
+        "DE"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "INH14",
+      "tema": "Piridoxina profilaxis",
+      "barrera": "CO 100 mg/d en diabetes y diálisis; 25–50 mg/d en lactancia y niños en prevención, embarazo activa requiere suplementar. OMS 2024 identifica 10–25 mg/d en riesgo, CDC 25–50 mg/d; no normalizar una dosis universal. Revisar desnutrición, alcohol, VIH, insuficiencia renal, diabetes, embarazo, neuropatía.",
+      "fuentes": [
+        "CO",
+        "B6",
+        "AE",
+        "GEST"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "INH15",
+      "tema": "Neuropatía establecida",
+      "barrera": "OMS diferencia profilaxis de neuropatía establecida, 50–75 mg/d y en determinadas circunstancias hasta 100–200; CDC expertos 100 mg/d. Reevaluar H y otras causas; exceso sostenido de B6 también causa neuropatía. No confundir dosis oral con antídoto.",
+      "fuentes": [
+        "B6",
+        "AE"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "INH16",
+      "tema": "Piridoxina disponible",
+      "barrera": "Consulta CUM contraste aparte: 20057639, piridoxina clorhidrato 50 mg oral, 29 CUM activos, no muestras; registro INVIMA 2013M-0014343. No se encontró CUM monocomponente IV mediante ATC/texto consultados; MVND ítem279 solución 150 mg/1 mL. Complejos B IM no sustituyen la piridoxina IV; no añadir al conteo del lote.",
+      "fuentes": [
+        "CUM",
+        "VIG",
+        "MVND"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "INH17",
+      "tema": "Gestación",
+      "barrera": "TB activa requiere tratamiento inmediato y seguimiento obstétrico. CO prevención en riesgo alto/reciente incluso gestación, en riesgo menor diferir posparto; CDC excluye 3HP durante embarazo, aconseja piridoxina 25–50 mg/d con H y pruebas hepáticas si posparto <3 meses. Lactancia no cubre tratamiento del lactante.",
+      "fuentes": [
+        "CO",
+        "GEST",
+        "US"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "INH18",
+      "tema": "Hepatotoxicidad",
+      "barrera": "Evaluación inicial de hepatopatía, alcohol, otros fármacos, embarazo/posparto, VIH; función hepática basal en riesgo y controles clínicos mensuales. CDC suspender y evaluar si transaminasas >3 veces límite superior normal con síntomas o >5 sin síntomas; ictericia y síntomas requieren evaluación inmediata. Hepatopatía aguda y lesión previa atribuida a H contraindican en ficha US. Reinicio especializado, no automático.",
+      "fuentes": [
+        "CDC",
+        "US",
+        "USIM",
+        "HEP"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "INH19",
+      "tema": "Interacciones",
+      "barrera": "H puede aumentar fenitoína, carbamazepina, teofilina y posiblemente valproato: revisar niveles/toxicidad y ajustar por equipo; rifamicina concomitante cambia interacciones. Alcohol, acetaminofén y otros hepatotóxicos requieren evaluación. Alimentos reducen biodisponibilidad según ficha US; no asumir reglas de rifapentina ni tolerancia individual.",
+      "fuentes": [
+        "US",
+        "CO"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "INH20",
+      "tema": "Intoxicación",
+      "barrera": "Convulsiones, acidosis metabólica y alteración de conciencia requieren soporte urgente, toxicología y remisión. Piridoxina IV es antídoto; ficha US distingue dosis conocida, desconocida y presencia de síntomas; no usar complejos B IM, ni aplicar el régimen oral preventivo. La dosis y velocidad del antídoto deben reconciliarse con protocolo toxicológico y presentación importada antes de incorporar al motor.",
+      "fuentes": [
+        "US",
+        "MVND"
+      ],
+      "estado": "pendiente de validación"
+    }
+  ],
+  "barreras": {
+    "INH01": false,
+    "INH02": false,
+    "INH03": false,
+    "INH04": false,
+    "INH05": false,
+    "INH06": false,
+    "INH07": false,
+    "INH08": false,
+    "INH09": false,
+    "INH10": false,
+    "INH11": false,
+    "INH12": false,
+    "INH13": false,
+    "INH14": false,
+    "INH15": false,
+    "INH16": false,
+    "INH17": false,
+    "INH18": false,
+    "INH19": false,
+    "INH20": false
+  },
+  "fuentes": {
+    "CUM": {
+      "titulo": "Datos Abiertos INVIMA CUM, consulta 02/01/2027",
+      "url": "https://www.datos.gov.co/resource/i7cb-raxc.json"
+    },
+    "VIG": {
+      "titulo": "INVIMA vigentes noviembre 2026 pp.64,209,358,412",
+      "url": "https://www.invima.gov.co/biblioteca/download/146422"
+    },
+    "TEMP": {
+      "titulo": "INVIMA temporalmente no comercializados noviembre 2026 p.30",
+      "url": "https://www.invima.gov.co/biblioteca/download/146420"
+    },
+    "VEN": {
+      "titulo": "INVIMA vencidos noviembre 2026 pp.313,316,365,604,815",
+      "url": "https://www.invima.gov.co/biblioteca/download/146421"
+    },
+    "NEG": {
+      "titulo": "INVIMA negados noviembre 2026 pp.62,117",
+      "url": "https://www.invima.gov.co/biblioteca/download/146418"
+    },
+    "REN": {
+      "titulo": "INVIMA en renovación noviembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146417"
+    },
+    "CAN": {
+      "titulo": "INVIMA cancelados noviembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146416"
+    },
+    "SUS": {
+      "titulo": "INVIMA suspendidos noviembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146419"
+    },
+    "NOR": {
+      "titulo": "INVIMA norma farmacológica diciembre 2026, fecha interna septiembre, p.50",
+      "url": "https://www.invima.gov.co/biblioteca/download/145976#page=50"
+    },
+    "MVND": {
+      "titulo": "INVIMA vitales no disponibles fecha interna 12/11/2026, ítems 182,183,279",
+      "url": "https://www.invima.gov.co/biblioteca/download/146189"
+    },
+    "ABAST": {
+      "titulo": "INVIMA seguimiento abastecimiento noviembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146334"
+    },
+    "ACT": {
+      "titulo": "INVIMA Acta 06/2025 SEMPB primera parte §3.1.12.1 pp.3–6, radicado 20251068124",
+      "url": "https://www.invima.gov.co/biblioteca/download/122653#page=3"
+    },
+    "CO": {
+      "titulo": "Resolución 227/2020 tablas 16,26–29,34, secciones 4.5.3,4.5.4,5.1",
+      "url": "https://normograma.supersalud.gov.co/compilacion/docs/resolucion_minsaludps_0227_2020.htm"
+    },
+    "CO24": {
+      "titulo": "Resolución 2451/2024 art.1 esquema transitorio",
+      "url": "https://normograma.supersalud.gov.co/compilacion/docs/resolucion_minsaludps_2451_2024.htm"
+    },
+    "OMS": {
+      "titulo": "OMS tuberculosis tratamiento y atención edición 2026",
+      "url": "https://www.who.int/publications/i/item/9789240125124"
+    },
+    "PREV": {
+      "titulo": "OMS prevención TB segunda edición 2024",
+      "url": "https://www.who.int/publications/i/item/9789240096196"
+    },
+    "B6": {
+      "titulo": "OMS manual operacional prevención 2024 p.65, piridoxina",
+      "url": "https://iris.who.int/bitstream/handle/10665/378535/9789240097773-eng.pdf#page=65"
+    },
+    "CDC": {
+      "titulo": "CDC tratamiento infección latente, monitorización y suspensión",
+      "url": "https://www.cdc.gov/tb/hcp/treatment/latent-tuberculosis-infection.html"
+    },
+    "GEST": {
+      "titulo": "CDC TB durante embarazo y lactancia",
+      "url": "https://www.cdc.gov/tb/hcp/clinical-care/pregnancy.html"
+    },
+    "AE": {
+      "titulo": "CDC eventos adversos TB, piridoxina",
+      "url": "https://www.cdc.gov/tb/hcp/treatment/adverse-events.html"
+    },
+    "US": {
+      "titulo": "DailyMed isoniazid tableta, interacciones, reacciones y sobredosis",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=03bf3bd5-64f9-4491-89fd-96c5c10d0129"
+    },
+    "USIM": {
+      "titulo": "DailyMed isoniazid solución intramuscular, contraindicaciones",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=77795c31-1cdf-4a20-b4a1-cd15f5b310f1"
+    },
+    "DE": {
+      "titulo": "Esteve Isozid 0,5 N información de producto abril 2024 pp.13–14,20",
+      "url": "https://www.esteve.com/GetFichero.do?con=7951&fichero=Ar_8_1_7951_MPP_1.pdf&idi=8&zon=1#page=14"
+    },
+    "RCH": {
+      "titulo": "Royal Children’s Hospital, monografía inyectable isoniazida polvo 500 mg, contraste",
+      "url": "https://pig.rch.org.au/pages/isoniazid"
+    },
+    "ALERTA": {
+      "titulo": "BfArM 10/09/2025 advertencia partículas Isozid 0,5 N lote 286490A",
+      "url": "https://www.bfarm.de/SharedDocs/Risikoinformationen/Pharmakovigilanz/EN/RHB/2025/rhb-isozid.html?nn=702260"
+    },
+    "RES": {
+      "titulo": "OMS manual TB resistente a H sensible a R, sección 7",
+      "url": "https://tbksp.who.int/es/node/3038"
+    },
+    "HEP": {
+      "titulo": "OMS manual tratamiento situaciones especiales, hepatopatía",
+      "url": "https://tbksp.who.int/en/node/3025"
+    }
+  },
+  "referencias": {
+    "R1": {
+      "archivo": "tuberculosis-candidato-matriz-v1.json",
+      "sha": "f3da6253003a0041efded79d6ea00cd75a12cb1a"
+    },
+    "R2": {
+      "archivo": "vademecum-rifampicina-colombia.json",
+      "sha": "2e2d240226b4392bcf07a919a93a5606e5b614cb"
+    }
+  }
+}
