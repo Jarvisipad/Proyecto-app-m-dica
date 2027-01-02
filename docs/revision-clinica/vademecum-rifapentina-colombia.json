@@ -1,0 +1,706 @@
+{
+  "version": 1,
+  "padre": "cd24961b686053f65b5503a7b0ab61f066c1aa58",
+  "solo_documental": true,
+  "aprobado": false,
+  "dosis_activadas": false,
+  "motor_modificado": false,
+  "rutas": [
+    [
+      "Consulta externa",
+      "Infecciones y exposiciones",
+      "Tuberculosis"
+    ],
+    [
+      "Salud territorial",
+      "Otros eventos de vigilancia",
+      "Tuberculosis"
+    ]
+  ],
+  "productos": [
+    {
+      "expediente": "20242586",
+      "registro": "INVIMA 2025M-0021964",
+      "pagina": 412,
+      "cums": [
+        {
+          "expediente": "20242586",
+          "consecutivocum": "1",
+          "producto": "RIFANIL-INH® TABLETAS RECUBIERTAS.",
+          "registrosanitario": "INVIMA 2025M-0021964",
+          "estadoregistro": "Vigente",
+          "cantidadcum": "12",
+          "descripcioncomercial": "CAJA PLEGADIZA CON 1 BLISTER EN FOIL DE ALUMINIOSIN DATOLAMINADO CON PELICULA DE POLIETILENO POR 12 TABLETAS RECUBIERTAS.",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "atc": "J04AB05",
+          "viaadministracion": "ORAL",
+          "formafarmaceutica": "TABLETA RECUBIERTA",
+          "fechaactivo": "04/18/2024",
+          "fechaexpedicion": "05/15/2025",
+          "fechavencimiento": "05/29/2030",
+          "activos": [
+            [
+              "ISONIAZIDA",
+              "300",
+              "mg"
+            ],
+            [
+              "RIFAPENTINA",
+              "300",
+              "mg"
+            ]
+          ],
+          "roles": [
+            "FABRICANTE",
+            "IMPORTADOR"
+          ]
+        },
+        {
+          "expediente": "20242586",
+          "consecutivocum": "2",
+          "producto": "RIFANIL-INH® TABLETAS RECUBIERTAS.",
+          "registrosanitario": "INVIMA 2025M-0021964",
+          "estadoregistro": "Vigente",
+          "cantidadcum": "36",
+          "descripcioncomercial": "CAJA PLEGADIZA CON 3 BLISTER EN FOIL DE ALUMINIOSIN DATOLAMINADO CON PELICULA DE POLIETILENO POR 12 TABLETAS RECUBIERTAS C/U.",
+          "estadocum": "Activo",
+          "muestramedica": "No",
+          "atc": "J04AB05",
+          "viaadministracion": "ORAL",
+          "formafarmaceutica": "TABLETA RECUBIERTA",
+          "fechaactivo": "04/18/2024",
+          "fechaexpedicion": "05/15/2025",
+          "fechavencimiento": "05/29/2030",
+          "activos": [
+            [
+              "ISONIAZIDA",
+              "300",
+              "mg"
+            ],
+            [
+              "RIFAPENTINA",
+              "300",
+              "mg"
+            ]
+          ],
+          "roles": [
+            "FABRICANTE",
+            "IMPORTADOR"
+          ]
+        }
+      ],
+      "stock_confirmado": false,
+      "inserto_final_verificado": false
+    }
+  ],
+  "antecedente": {
+    "expediente": "20170720",
+    "acta": "18/2020",
+    "estado": "No localizado en siete listados",
+    "cum": 0
+  },
+  "consultas": {
+    "atc_filas": 8,
+    "texto_filas": 4,
+    "nombre_filas": 8,
+    "directa_filas": 8,
+    "directa_dos_filas": 8,
+    "unicos": 2,
+    "activos": 2,
+    "muestras": 0
+  },
+  "conteo": {
+    "nuevos_acumulado": [
+      1,
+      2,
+      2,
+      1
+    ],
+    "acumulado": [
+      853,
+      6333,
+      4592,
+      103
+    ]
+  },
+  "comparadores": {
+    "fdc_hp_mg": [
+      300,
+      300
+    ],
+    "co_p_bandas": [
+      10,
+      14.1,
+      25.1,
+      32.1,
+      50
+    ],
+    "co_p_dosis": [
+      300,
+      450,
+      600,
+      750,
+      900
+    ],
+    "co_p_50_mg": 750,
+    "acta_p_50_mg": 900,
+    "co_h_mgkg": [
+      25,
+      15
+    ],
+    "co_edad_gap": 12,
+    "acta_nino_edad_gt": 12,
+    "acta_nino_peso_gt": 50,
+    "3hp_dosis": 12,
+    "3hp_max": 900,
+    "pq412_disp_mgml": 15,
+    "pq412_3_6_meses_corte": 3,
+    "pq412_3_6_vol_ml": [
+      5,
+      7
+    ],
+    "pq412_3_6_mg": [
+      75,
+      105
+    ],
+    "pq412_bandas": [
+      6,
+      10,
+      15,
+      20,
+      30,
+      35
+    ],
+    "pq412_p_mg": [
+      225,
+      300,
+      450,
+      600,
+      750,
+      900
+    ],
+    "pq394_bandas": [
+      15,
+      20,
+      25,
+      30,
+      35
+    ],
+    "pq394_tabletas": [
+      1,
+      1.5,
+      2,
+      2.5,
+      3
+    ],
+    "1hp_edad_min": 13,
+    "1hp_dosis": 28,
+    "1hp_h_p": [
+      300,
+      600
+    ],
+    "dtg3hp_mg": 50,
+    "dtg1hp_intervalo_h": 12,
+    "dtg1hp_post_dias": 14,
+    "co_3hp_supervisada": true,
+    "alt_sint": 3,
+    "alt_asint": 5,
+    "pq421_hmzp": [
+      75,
+      100,
+      375,
+      300
+    ],
+    "pq422_hmp": [
+      75,
+      100,
+      300
+    ],
+    "pq415_moxi_sal": 109.093,
+    "hmpz_total": [
+      300,
+      400,
+      1500,
+      1200
+    ],
+    "hmp_total": [
+      300,
+      400,
+      1200
+    ],
+    "hmpz_sem": [
+      8,
+      9
+    ],
+    "hmpz_edad_peso": [
+      12,
+      40
+    ],
+    "activar_3hp_sin_exclusion": false,
+    "fraccionar_rifanil": false,
+    "activar_1hp_local": false,
+    "activar_pedi_rifanil": false,
+    "resolver_edad_peso_automatico": false,
+    "activar_hmpz_local": false,
+    "intercambiar_rifamicinas": false,
+    "reiniciar_fdc_automatico": false,
+    "activar_gestacion_3hp": false,
+    "duplicar_h": false
+  },
+  "hallazgos": [
+    {
+      "id": "RPT01",
+      "tema": "Registro y deduplicación",
+      "barrera": "RIFANIL-INH 20242586, INVIMA2025M-0021964, Vesalius, fabricante Oxalis Labs; 300 mg rifapentina (P)+300 mg isoniazida (H) por tableta recubierta oral. 8 filas ATC/nombre/directa =2 CUM con dos principios y dos roles; texto P4 filas. CUM -1 caja12 y -2 caja36, ambos activos no muestras; no contar dos veces ni confundir caja con dosis. No mono CUM localizado.",
+      "fuentes": [
+        "CUM",
+        "VIG"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "RPT02",
+      "tema": "Identidad y antecedente",
+      "barrera": "ATC CUM J04AB05 mientras norma combinación J04AC51; listado vigente p.412 sólo menciona H. CUM confirma ambos activos. Actas2019/2020 expediente 20170720, distinto del 20242586, sin CUM ni estado registrado en siete listados consultados. No atribuir el concepto a inserto final actual ni confundir inicio CUM 2024 con expedición registro2025.",
+      "fuentes": [
+        "CUM",
+        "VIG",
+        "ACT19",
+        "ACT20",
+        "NOR",
+        "TEMP",
+        "VEN",
+        "NEG",
+        "REN",
+        "CAN",
+        "SUS"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "RPT03",
+      "tema": "Presentaciones y abastecimiento",
+      "barrera": "Norma 150/150 y300/300 recubiertas. CUM confirma únicamente 300/300, no mono 150/300 ni dispersable. Listado MVND noviembre y abastecimiento diciembre sin coincidencia textual. La ausencia no confirma disponibilidad ni cese de medida de abastecimiento. No sustituir forma internacional por nacional sin confirmar registro/importación y stock territorial.",
+      "fuentes": [
+        "NOR",
+        "CUM",
+        "MVND",
+        "ABAST",
+        "PQ402"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "RPT04",
+      "tema": "Restricción de uso local",
+      "barrera": "Concepto final Acta18/2020 autoriza como alternativa para prevención de TB latente según guía nacional, no tratamiento de TB activa. Solicitud 2019 no prevalece sobre conclusión 2020. Excluir enfermedad activa y evaluar sensibilidad del caso fuente; no usar 3HP para enfermedad confirmada/sospechada ni contactos H/R resistentes sin plan experto.",
+      "fuentes": [
+        "ACT19",
+        "ACT20",
+        "CO",
+        "OMS24",
+        "CDC"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "RPT05",
+      "tema": "3HP nacional y límites",
+      "barrera": "CO tabla34 P 10–14kg300,14,1–25kg450,25,1–32kg600,32,1–50kg750,>50kg900; H2–11 años25 mg/kg y >12 años15, máximo900 ambos, 12 dosis semanales supervisadas inicialmente VIH. Acta20 p38 bandas P32,1–49,9kg750 y ≥50kg900, distinto exacto50; redondeo H50/100 mg, exacto12 sin criterio literal. No resolver automáticamente peso fraccionario, <10kg, edad12 ni punto50.",
+      "fuentes": [
+        "CO",
+        "COABC",
+        "ACT20"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "RPT06",
+      "tema": "Asociación de dosis iguales",
+      "barrera": "Acta20 p38 sólo recomienda comprimido fijo en niños mayores de12 y >50kg; ni a51kg H765 (antes de redondeo) y P900 son iguales, ni ambos máximos son regla universal. A60kg H900/P900 corresponden a tres 300/300, si elegibilidad y plan comprobados. A450 o750 se precisaría presentación diferente o división validada; no fraccionar RIFANIL 300/300 sin inserto actual.",
+      "fuentes": [
+        "ACT20",
+        "CO",
+        "CUM"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "RPT07",
+      "tema": "OMS 2024 pediatría actualizada",
+      "barrera": "Manual 2024 amplía 3HP a todas edades, incluidos <2 años desde3kg con forma adecuada. Contrasta CO2020/acta y ficha US ≥2 años. No aplicar comprimido local a lactante ni rechazar prevención sólo por edad; seleccionar esquema y formulación con programa pediátrico.",
+      "fuentes": [
+        "OMSH",
+        "OMSANN",
+        "ACT20",
+        "CO",
+        "US",
+        "PQ412"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "RPT08",
+      "tema": "Dispersable específica",
+      "barrera": "TB412 Macleods 150 mg dispersable: 3–<6kg <3 meses 5mL (75mg), ≥3 meses7mL (105mg) de 150/10=15mg/mL; 6–<10kg225,10–<15 300,15–<20 450,20–<30 600,30–<35 750,≥35 900 mg P semanal. H se calcula por separado, no igualar dosis. TB402 también precalificado, no CUM/registro colombiano confirmado. Forma propia, mínimo10mL por tableta máximo50 mL, administrar inmediatamente y desechar sobrante del lactante; no extrapolar.",
+      "fuentes": [
+        "PQ412",
+        "PQ402",
+        "OMSANN"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "RPT09",
+      "tema": "Contradicción FDC internacional",
+      "barrera": "TB394 ficha diciembre2024 permite tableta divisible, 15–19/20–24/25–29/30–34/≥35kg 1/1,5/2/2,5/3 tabletas; <15 otra forma. OMS anexo WA2.4 plantea no usar relación fija 300:300 en niños <50kg por exposición desigual. No importar bandas o división TB394 a RIFANIL ni elegir entre fuentes por conveniencia.",
+      "fuentes": [
+        "PQ394",
+        "OMSANN",
+        "ACT20",
+        "BE"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "RPT10",
+      "tema": "1HP vs 3HP",
+      "barrera": "OMS 2024 1HP ≥13 años, H300/P600 mg diarios 28 dosis; TB412 folleto añade peso≥25kg, no intercambiar criterios. FDC300/300 doble daría H600, no H300/P600. CO 227 describe 6H y 3HP, acta semanal; no localizado acto operativo 1HP colombiano. No habilitar uso diario del producto local.",
+      "fuentes": [
+        "OMS24",
+        "OMSH",
+        "PQ412",
+        "CO",
+        "ACT20"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "RPT11",
+      "tema": "Evidencia preventiva",
+      "barrera": "PREVENT TB 7/3.986 vs15/3.745 casos, acumulado0,19% vs0,43%, 3HP no inferior a9H, más finalización; suspensión por eventos4,9% vs3,7%. BRIEF TB VIH 32/1.488 vs33/1.498 compuesto primario, tasa0,65 vs0,67 por100 personas-año. Ultra-Curto Brasil 2026 ensayo fase IV VIH negativo, suspensión7,2%1HP vs4,4%3HP, diferencia seguridad ajustada3,4 puntos IC -2,3 a9,1; no equivalencia universal ni eficacia comparativa automática.",
+      "fuentes": [
+        "PREV",
+        "BRIEF",
+        "ULTRA"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "RPT12",
+      "tema": "VIH: actualización y régimen individual",
+      "barrera": "OMS guía24/12/2025 y anuncio07/01/2026 prefiere 3HP adultos/adolescentes VIH, sin asumir adopción nacional. CO 2020 no evidencia DTG; NIH admite 3HP con EFV600/d, RAL400 cada12h o DTG50/d si apropiado y supresión viral. DOLPHIN-TOO fase1/2 no aleatorizado 50 3HP y25 6H con inicio ART, apoya simultaneidad con DTG según OMS; no generalizar a resistencia integrasa ni a niños.",
+      "fuentes": [
+        "CO",
+        "OMSVIH",
+        "OMSNEWS",
+        "NIH",
+        "NIHOI",
+        "DOL"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "RPT13",
+      "tema": "Interacciones ART según frecuencia",
+      "barrera": "NIH 1HP en persona suprimida con DTG50/d: 50 cada12h durante 1HP y14 días después, luego diaria; EFV600/d sin ajuste, no 3HP/1HP en quien necesita DTG dos veces por resistencia. No usar con inhibidores de proteasa/nevirapina, bictegravir y otros según interacción específica; TAF puede disminuir, monitorizar carga viral. No aplicar regla rifampicina a P semanal ni a HMPZ diario.",
+      "fuentes": [
+        "NIH",
+        "NIHOI",
+        "OMSVIH",
+        "ACT20",
+        "PQ394"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "RPT14",
+      "tema": "Resto de interacciones",
+      "barrera": "Inducción enzimática P afecta anticonceptivos hormonales (método no hormonal o barrera), anticoagulantes cumarínicos, metadona, inmunosupresores y numerosos fármacos; H inhibe metabolismo fenitoína/carbamazepina. Porfiria evitar, hepatopatía aguda y lesión previa por H CI; revisar cada tratamiento y no ajustar automáticamente. Alimentos aumentan absorción de P; TB394/TB412 con comida, no regla ayuno rifampicina.",
+      "fuentes": [
+        "ACT20",
+        "US",
+        "PQ394",
+        "PQ412"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "RPT15",
+      "tema": "Gestación y lactancia",
+      "barrera": "Acta20 no recomienda embarazo ni búsqueda gestación durante12 semanas; CDC excluye 3HP embarazo y pondera diferir prevención a2–3 meses posparto salvo riesgo alto; OMS guía VIH no apoya 1HP rutinario en embarazo. PQ394 balance riesgo-beneficio, lactancia incertidumbre por P, evaluar madre/lactante y B6. No diferir TB activa, no suspender lactancia ni elegir P automáticamente.",
+      "fuentes": [
+        "ACT20",
+        "GEST",
+        "OMSVIH",
+        "PQ394"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "RPT16",
+      "tema": "Vigilancia hepática y reacción sistémica",
+      "barrera": "Acta20 hepatotoxicidad, hepatitis previa, síntomas severos; CDC basal en riesgo (hepatopatía, alcohol, VIH, embarazo/posparto), revisión mensual, suspender si transaminasas >3 LSN con síntomas o >5 sin síntomas. Reacción sistémica importante fiebre, hipotensión, síncope, disnea, urticaria/angioedema o lesiones mucosas: valoración urgente, suspender y no reiniciar FDC sin especialista. Control hemograma/renal cuando indicado.",
+      "fuentes": [
+        "ACT20",
+        "CDC",
+        "PQ394",
+        "US"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "RPT17",
+      "tema": "Piridoxina y renal",
+      "barrera": "Acta20 propone B6 10mg/d rutina; OMS riesgo10–25/d, CDC25–50/d, NIH 3HP VIH50mg semanal en guía OI; CO grupos específicos 25–50 o100/d según H. No confundir esquemas de suplementación. PQ394 vigilar hepatopatía crónica o renal severa, no regla de ajuste cuantificada por CUM; considerar monocomponentes y plan especialista.",
+      "fuentes": [
+        "ACT20",
+        "OMSH",
+        "CDC",
+        "NIHOI",
+        "CO",
+        "PQ394"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "RPT18",
+      "tema": "Dosis omitidas y vómito",
+      "barrera": "Programa CO pide12 supervisadas. PQ394/TB412: si recuerda hasta2 días conservar calendario, después cambiar día semanal, si omite≥4 reevaluar posible reinicio; vómito <1h reevaluación según ficha permite repetir. CDC criterio contraste 11/12 en16 semanas, recuperación no antes de72h, no declarar terminado según criterio extranjero. No duplicar ni ordenar recuperación automáticamente sin evaluar efectos adversos.",
+      "fuentes": [
+        "CO",
+        "COABC",
+        "PQ394",
+        "PQ412",
+        "CDCC"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "RPT19",
+      "tema": "TB activa: nuevo esquema distinto",
+      "barrera": "OMS26 HMPZ diario8sem y HMP diario9sem para elegibles, Study31: 2.343 microbiológicamente elegibles, HMPZ 15,5% desfavorable vs14,6% estándar, no inferior; no extrapolar a 3HP ni PRIFTIN histórico600 dos veces semanal. Anuncio OMS 14/12/2026 TB421 H75/M100/Z375/P300 y TB422 H75/M100/P300 recubiertas, ambos Macleods precalificados, 12 años o más y ≥40kg. No hay CUM/registro nacional ni ficha final de TB421/422 accesible en esta consulta.",
+      "fuentes": [
+        "OMS26",
+        "S31",
+        "NEW",
+        "PQ421",
+        "PQ422",
+        "US"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "RPT20",
+      "tema": "TB415 contraste y seguridad",
+      "barrera": "TB415 Lupin 23/09/2026, H75/M100/P300 (moxi base100 equivalente sal109,093), ficha noviembre2026 4 tabletas diarias con comida: H300 M400 P1200, tras2meses H300 M400 Z1500 P1200. Ficha duración 2 meses continuación vs anuncio TB4229 semanas; no programar equivalencia calendaria. CI QT prolongado, electrolitos no corregidos, bradicardia clínicamente relevante, falla cardiaca FE reducida, arritmia, tendinopatía fluoroquinolona, embarazo/lactancia, hepatopatía; CD4<100, <40kg y extrapulmonar no recomendado. No adoptar HMPZ/HMP hasta validar programa país y producto específico.",
+      "fuentes": [
+        "PQ415",
+        "NEW",
+        "PQ421",
+        "PQ422",
+        "OMS26"
+      ],
+      "estado": "pendiente de validación"
+    }
+  ],
+  "barreras": {
+    "RPT01": false,
+    "RPT02": false,
+    "RPT03": false,
+    "RPT04": false,
+    "RPT05": false,
+    "RPT06": false,
+    "RPT07": false,
+    "RPT08": false,
+    "RPT09": false,
+    "RPT10": false,
+    "RPT11": false,
+    "RPT12": false,
+    "RPT13": false,
+    "RPT14": false,
+    "RPT15": false,
+    "RPT16": false,
+    "RPT17": false,
+    "RPT18": false,
+    "RPT19": false,
+    "RPT20": false
+  },
+  "fuentes": {
+    "CUM": {
+      "titulo": "Datos Abiertos INVIMA CUM, consulta 02/01/2027",
+      "url": "https://www.datos.gov.co/resource/i7cb-raxc.json"
+    },
+    "VIG": {
+      "titulo": "INVIMA vigentes noviembre 2026 p.412",
+      "url": "https://www.invima.gov.co/biblioteca/download/146422#page=412"
+    },
+    "TEMP": {
+      "titulo": "INVIMA temporalmente no comercializados noviembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146420"
+    },
+    "VEN": {
+      "titulo": "INVIMA vencidos noviembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146421"
+    },
+    "NEG": {
+      "titulo": "INVIMA negados noviembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146418"
+    },
+    "REN": {
+      "titulo": "INVIMA en renovación noviembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146417"
+    },
+    "CAN": {
+      "titulo": "INVIMA cancelados noviembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146416"
+    },
+    "SUS": {
+      "titulo": "INVIMA suspendidos noviembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146419"
+    },
+    "NOR": {
+      "titulo": "INVIMA norma farmacológica diciembre 2026 p.51",
+      "url": "https://www.invima.gov.co/biblioteca/download/145976#page=51"
+    },
+    "MVND": {
+      "titulo": "INVIMA vitales no disponibles noviembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146189"
+    },
+    "ABAST": {
+      "titulo": "INVIMA abastecimiento diciembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146502"
+    },
+    "ACT19": {
+      "titulo": "INVIMA Acta 27/2019 §3.1.4.2, propuesta inicial, p.10",
+      "url": "https://observatorios.invima.gov.co/invima_website/static/attachments/medicamentos_sala_especializada_medicamentos_sintesis/Acta_No_27_de_2019_SEM.pdf#page=10"
+    },
+    "ACT20": {
+      "titulo": "INVIMA Acta18/2020 §3.1.4.3 pp.30–39, conclusión y tabla p.38 verificada visualmente, expediente 20170720",
+      "url": "https://www.invima.gov.co/biblioteca/download/90576#page=38"
+    },
+    "CO": {
+      "titulo": "Resolución 227/2020 cap.5, tabla34",
+      "url": "https://normograma.supersalud.gov.co/compilacion/docs/resolucion_minsaludps_0227_2020.htm"
+    },
+    "COABC": {
+      "titulo": "Ministerio Salud ABC tuberculosis p.7, prevención y supervisión",
+      "url": "https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/VS/PP/ET/abece-tuberculosis-msps.pdf#page=7"
+    },
+    "OMS24": {
+      "titulo": "OMS prevención TB segunda edición 2024",
+      "url": "https://www.who.int/publications/i/item/9789240096196"
+    },
+    "OMSH": {
+      "titulo": "OMS manual operacional prevención 2024, §5.1.2 p.59",
+      "url": "https://iris.who.int/bitstream/handle/10665/378535/9789240097773-eng.pdf?sequence=1#page=59"
+    },
+    "OMSANN": {
+      "titulo": "OMS manual prevención 2024 anexo WA2.4 p.38",
+      "url": "https://iris.who.int/bitstream/handle/10665/378537/B09127-eng.pdf?isAllowed=y&sequence=1#page=38"
+    },
+    "OMSVIH": {
+      "titulo": "OMS guía VIH 24/12/2025, actualización 07/01/2026",
+      "url": "https://www.who.int/publications/i/item/9789240119468"
+    },
+    "OMSNEWS": {
+      "titulo": "OMS anuncio 07/01/2026, preferencia 3HP en adultos/adolescentes VIH",
+      "url": "https://www.who.int/news/item/07-01-2026-who-releases-updated-recommendations-on-hiv-clinical-management"
+    },
+    "NIH": {
+      "titulo": "NIH coinfección VIH/TB, tabla de ART compatible",
+      "url": "https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-arv/coinfections-tuberculosis-hiv?view=full"
+    },
+    "NIHOI": {
+      "titulo": "NIH infecciones oportunistas TB, PDF 2026, 3HP piridoxina y DTG",
+      "url": "https://clinicalinfo.hiv.gov/sites/clinicalinfo/files/guidelines/documents/adult-adolescent-oi/mycobacterium-tuberculosis-adult-adolescent-oi.pdf?v=1797959699"
+    },
+    "DOL": {
+      "titulo": "DOLPHIN-TOO fase I/II no aleatorizada, PMID40349709",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40349709/"
+    },
+    "US": {
+      "titulo": "DailyMed PRIFTIN 150 mg monocomponente, contraste",
+      "url": "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3a64fb70-b85e-43d9-8bcd-7e893f568ae1"
+    },
+    "CDC": {
+      "titulo": "CDC infección TB latente tratamiento, evaluación y manejo",
+      "url": "https://www.cdc.gov/tb/hcp/treatment/latent-tuberculosis-infection.html"
+    },
+    "CDCC": {
+      "titulo": "CDC criterios finalización 3HP, p.21, contraste",
+      "url": "https://stacks.cdc.gov/view/cdc/90289/cdc_90289_DS1.pdf#page=21"
+    },
+    "GEST": {
+      "titulo": "CDC TB en embarazo, 3HP no recomendado",
+      "url": "https://www.cdc.gov/tb/hcp/clinical-care/pregnancy.html"
+    },
+    "PQ394": {
+      "titulo": "OMS TB394 Lupin H/P300/300, ficha diciembre 2024",
+      "url": "https://extranet.who.int/prequal/sites/default/files/whopar_files/TB394part4v2_2.pdf"
+    },
+    "PQ412": {
+      "titulo": "OMS TB412 Macleods 150 mg dispersable, folleto julio 2025, pp.6–8",
+      "url": "https://extranet.who.int/prequal/sites/default/files/whopar_files/TB412Part3v1.pdf"
+    },
+    "PQ402": {
+      "titulo": "OMS TB402 Lupin 150 mg dispersable, precalificación 21/11/2024",
+      "url": "https://extranet.who.int/prequal/medicines/tb402"
+    },
+    "BE": {
+      "titulo": "OMS diseño bioequivalencia rifapentina mayo 2025",
+      "url": "https://extranet.who.int/prequal/sites/default/files/document_files/BE_rifapentine_May2025.pdf"
+    },
+    "PREV": {
+      "titulo": "PREVENT TB ensayo 2011, PMID22150035",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22150035/"
+    },
+    "BRIEF": {
+      "titulo": "BRIEF TB ensayo 2019, PMID30865794",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30865794/"
+    },
+    "ULTRA": {
+      "titulo": "Ultra-Curto fase IV 2026, PMID41666121",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41666121/"
+    },
+    "OMS26": {
+      "titulo": "OMS tratamiento TB edición 2026",
+      "url": "https://www.who.int/publications/i/item/9789240125124"
+    },
+    "S31": {
+      "titulo": "Study31/A5349 PMID33951360",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33951360/"
+    },
+    "NEW": {
+      "titulo": "OMS anuncio precalificación HMPZ/HMP diciembre 2026",
+      "url": "https://extranet.who.int/prequal/news/macleods-two-fdc-products-containing-moxifloxacin-and-rifapentine-treatment-ds-tb-prequalified"
+    },
+    "PQ421": {
+      "titulo": "OMS TB421 H/M/Z/P 75/100/375/300, 14/12/2026",
+      "url": "https://extranet.who.int/prequal/medicines/tb421"
+    },
+    "PQ422": {
+      "titulo": "OMS TB422 H/M/P 75/100/300, 14/12/2026",
+      "url": "https://extranet.who.int/prequal/medicines/tb422"
+    },
+    "PQ415": {
+      "titulo": "OMS TB415 H/M/P, ficha noviembre 2026, pp.2–4",
+      "url": "https://extranet.who.int/prequal/sites/default/files/whopar_files/TB415part4v1.pdf"
+    }
+  },
+  "referencias": {
+    "R1": {
+      "archivo": "tuberculosis-candidato-matriz-v1.json",
+      "sha": "f3da6253003a0041efded79d6ea00cd75a12cb1a"
+    },
+    "R2": {
+      "archivo": "vademecum-isoniazida-colombia.json",
+      "sha": "956e1a82e0bdf60007c100561f0f01c0ed1befbb"
+    },
+    "R3": {
+      "archivo": "vademecum-combinaciones-rhze-rhz-rh-colombia.json",
+      "sha": "750571c811cb52a071cc18a57c57fa285dea60ae"
+    }
+  }
+}
