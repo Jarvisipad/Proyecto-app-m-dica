@@ -1,0 +1,521 @@
+{
+  "version": 1,
+  "fecha": "2027-01-02",
+  "padre": "4944bce049528d4dde0b8d1b6423ff9e142b7d33",
+  "solo_documental": true,
+  "aprobado": false,
+  "dosis_activadas": false,
+  "motor_modificado": false,
+  "rutas": [
+    [
+      "Consulta externa",
+      "Infecciones y exposiciones",
+      "Tuberculosis"
+    ],
+    [
+      "Salud territorial",
+      "Otros eventos de vigilancia",
+      "Tuberculosis"
+    ]
+  ],
+  "consultas": {
+    "atc": "J04AK05",
+    "principio": "BEDAQUIL",
+    "nombre": "SIRTURO/BEDAQUIL",
+    "expediente": "20068129",
+    "filas": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "unicos": 0,
+    "activos": 0,
+    "listados_sin_coincidencia": 7
+  },
+  "mvnd": {
+    "fecha": "2026-11-12",
+    "pagina": 2,
+    "numero": 27,
+    "mg": 100,
+    "ium": "1B101391",
+    "norma": "4.1.1.4.N10",
+    "registro_verificado": false,
+    "inserto_final_verificado": false,
+    "stock_confirmado": false
+  },
+  "conteo": {
+    "nuevos_acumulado": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "acumulado": [
+      853,
+      6333,
+      4592,
+      103
+    ]
+  },
+  "referencias": {
+    "tuberculosis-candidato-matriz-v1.json": "f3da6253003a0041efded79d6ea00cd75a12cb1a",
+    "vademecum-combinaciones-rhze-rhz-rh-colombia.json": "750571c811cb52a071cc18a57c57fa285dea60ae",
+    "vademecum-rifapentina-colombia.json": "046c230754d904bf46e291cc1a01129f99e9d6a2"
+  },
+  "comparadores": {
+    "fecha_limite_2451": "2024-12-31",
+    "prorroga_verificada": false,
+    "pauta_2451_vigente_2027": false,
+    "acta_adulto_mg": [
+      400,
+      200
+    ],
+    "carga_dias": 14,
+    "mantenimiento_semanas_ema": 22,
+    "mantenimiento_semanas_2451_historico": 24,
+    "tomas_semanales": 3,
+    "intervalo_h": 48,
+    "diaria_mg": [
+      200,
+      100
+    ],
+    "diaria_carga_sem": 8,
+    "diaria_total_sem": 26,
+    "ema_peso_min": [
+      7,
+      10,
+      15,
+      20,
+      30
+    ],
+    "ema_carga": [
+      80,
+      120,
+      160,
+      200,
+      400
+    ],
+    "ema_mantenimiento": [
+      40,
+      60,
+      80,
+      100,
+      200
+    ],
+    "pq16_carga_mant": [
+      200,
+      100
+    ],
+    "pq_mgml": 10,
+    "pq_120_ml": 12,
+    "ema_anios_min": 2,
+    "oms_bpal_edad_min": 14,
+    "qt_inicio_mayor_ms": 450,
+    "qt_interrumpir_mayor_ms": 500,
+    "ast_alt_mayor_lsn": 5,
+    "crcl_precaucion_menor": 30,
+    "recuperacion_min_h_ema": 24,
+    "rifampicina_auc_reduccion_pct": 52,
+    "semivida_meses": 5,
+    "activar_dosis": false,
+    "activar_pediatria": false,
+    "asumir_stock": false,
+    "monoterapia": false,
+    "reinicio_automatico": false,
+    "bdlc_grave": false,
+    "dispersion_generica": false,
+    "cambiar_art": false
+  },
+  "hallazgos": [
+    {
+      "id": "BDQ01",
+      "tema": "Vigencia nacional",
+      "barrera": "El artículo 6 de la Resolución 2451 de 2024 fija como límite el 31/12/2024; la nota del normograma de Supersalud coincide. No se identificó prórroga expresa en la búsqueda del 02/01/2027. Corrige H01 del mapa previo: no presentar 48 dosis, sustituciones por escasez ni anexo resistente como mandato vigente en 2027 sin otro acto. No inferir que desapareció el tratamiento resistente ni interrumpir tratamientos en curso. Solicitar confirmación del programa territorial y autoridad sanitaria.",
+      "fuentes": [
+        "CO24",
+        "SS",
+        "OMS"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "BDQ02",
+      "tema": "Registro y acceso",
+      "barrera": "ATC J04AK05, texto BEDAQUIL, nombres SIRTURO/BEDAQUIL y expediente 20068129 devolvieron cero filas CUM. Siete listados regulatorios de noviembre sin coincidencia por nombre/principio/expediente. No es prueba de inexistencia de suministros centralizados.",
+      "fuentes": [
+        "CUM",
+        "VIG",
+        "TEMP",
+        "REN",
+        "DEN",
+        "VEN",
+        "CAN",
+        "SUS"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "BDQ03",
+      "tema": "Acta e indicación",
+      "barrera": "Acta 03/2015 §3.8.1 expediente 20068129: la solicitud inicial MDR no es el concepto final, que restringió a adultos con TB pulmonar extensamente resistente. Acta 03/2017 §3.11.2 menciona que el producto no se sometió a registro y acepta ingreso temporal por vía de vitales no disponibles para adultos MDR según programa. No inventar registro ni inserto final.",
+      "fuentes": [
+        "A15",
+        "A17"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "BDQ04",
+      "tema": "Presentación colombiana",
+      "barrera": "MVND 12/11/2026 p.2 n.27: tableta 100 mg/1U, norma 4.1.1.4.N10, IUM 1B101391. La norma antiinfecciosos septiembre pp.50–51 no enumera bedaquilina por texto; conservar discrepancia. December listado abastecimiento sin coincidencia; no prueba de existencias. No hay confirmación de 20 mg ni de producto/lote importado.",
+      "fuentes": [
+        "MVND",
+        "NOR",
+        "ABA",
+        "A17"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "BDQ05",
+      "tema": "Indicación y sensibilidad",
+      "barrera": "Solo combinación activa en TB resistente; no monoterapia, prevención ni TB sensible. Confirmar resistencia a rifampicina, quinolonas y, según exposición, sensibilidad a bedaquilina y linezolid; resistencia a pretomanid/delamanid o clofazimina según esquema. No añadir un solo medicamento a un esquema que fracasa.",
+      "fuentes": [
+        "OMS",
+        "DST",
+        "EMA",
+        "MAN"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "BDQ06",
+      "tema": "Pauta intermitente y duración",
+      "barrera": "Acta 2015 y EMA adultos: 400 mg por vía oral diaria 14 días (4 tabletas 100 mg) y 200 mg tres veces por semana (2 tabletas; intervalo mínimo 48 h) 22 semanas, total 24 semanas. Con alimentos. En referencia 2451 histórica, anexo muestra 24 semanas de continuación y total 26; no confundir con pauta 24 semanas de ficha. Verificar duración del régimen completo.",
+      "fuentes": [
+        "A15",
+        "EMA",
+        "CO24",
+        "MAN"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "BDQ07",
+      "tema": "Pauta diaria alternativa",
+      "barrera": "OMS manual y ZeNix permiten esquema diario adulto 200 mg/día 8 semanas, después 100 mg/día, ligado a combinación concreta. Para 26 semanas son 2×56 + 126 = 238 tabletas de 100 mg frente a 4×14+2×3×24=200 de pauta intermitente de 26 semanas; no igualar por tabletas ni mezclar esquemas. No activar sin validación y producto confirmado.",
+      "fuentes": [
+        "MAN",
+        "ZEN",
+        "PQ"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "BDQ08",
+      "tema": "Selección actual OMS",
+      "barrera": "OMS 2026 prefiere BPaLM (bedaquilina, pretomanid, linezolid, moxifloxacino) en elegibles ≥14 años. En resistencia a quinolonas pulmonar no extensa BPaL; extensa BPaLC (clofazimina). BDLLfx/C alternativa: bedaquilina, delamanid, linezolid y levofloxacino o clofazimina; con sensibilidad desconocida ambos al inicio y adaptar. No usar BDLC en pre-XDR pulmonar grave; mayor riesgo de amplificar resistencia.",
+      "fuentes": [
+        "OMS",
+        "OMS26",
+        "OMSFAQ",
+        "DST"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "BDQ09",
+      "tema": "Otros esquemas y poblaciones",
+      "barrera": "OMS: 9 meses modificados BLMZ, BLLfxCZ o BDLLfxZ en sensibilidad a quinolonas confirmada, y regímenes largos individualizados si no elegible o resistencia/intolerancia crítica. BPaLM no es opción indistinta en embarazo, lactancia, menores de 14 ni enfermedad extrapulmonar complicada. BDLLfx/C puede ser opción especializada en estas poblaciones, no autorización colombiana automática.",
+      "fuentes": [
+        "OMS",
+        "OMSFAQ",
+        "BEAT",
+        "END"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "BDQ10",
+      "tema": "Pediatría y formulación",
+      "barrera": "EMA 2–<18 años ≥7 kg: bandas 7–<10,10–<15,15–<20,20–<30,≥30 kg con dosis de carga 80/120/160/200/400 mg diarias y mantenimiento 40/60/80/100/200 mg tres veces/semana. OMS TB396 distinto: 16–<30 kg 200/100 mg; <16 kg por edad/peso. En 16 kg EMA 160/80 frente a TB396 200/100. No transferir ni escoger por peso solo.",
+      "fuentes": [
+        "EMA",
+        "PQ"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "BDQ11",
+      "tema": "Dispersión y base",
+      "barrera": "EMA 20 y 100 mg expresan equivalencia en bedaquilina base; tableta 100 mg entera, 20 mg divisible o dispersable con alimentos. TB396 Lupin permite preparar 100 mg en 10 mL (10 mg/mL) para <16 kg; 120 mg requiere dos tabletas en 20 mL. No extrapolar preparación, volumen, fraccionamiento, sonda o sal a producto importado no identificado. No presentación IV ni dilución IV en las fuentes.",
+      "fuentes": [
+        "EMA",
+        "PQ",
+        "MVND"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "BDQ12",
+      "tema": "QT: valoración inicial",
+      "barrera": "Antes de iniciar: ECG con QT corregido por Fridericia, potasio, magnesio, calcio, medicamentos concomitantes y antecedentes de arritmia, bradicardia, insuficiencia cardiaca, hipotiroidismo o QT largo. EMA >450 ms repetido desaconseja inicio salvo balance individual. No tratar 450 como criterio universal ni iniciar si no hay capacidad de seguimiento.",
+      "fuentes": [
+        "A15",
+        "EMA",
+        "RAM"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "BDQ13",
+      "tema": "QT: vigilancia y urgencia",
+      "barrera": "EMA ECG basal y al menos mensual; más frecuente con otros fármacos que prolongan QT o factores de riesgo. Arritmia ventricular significativa o QTcF >500 ms confirmado por ECG repetido: interrumpir y evaluar; síncope/palpitaciones requieren evaluación inmediata, ECG, corrección electrolítica y remisión según gravedad. OMS contempla retener fármacos QT y reintroducción secuencial bajo especialista. No esperar repetición si inestabilidad. No reiniciar por cuenta propia.",
+      "fuentes": [
+        "A15",
+        "EMA",
+        "RAM",
+        "MON"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "BDQ14",
+      "tema": "Hepática y renal",
+      "barrera": "EMA basal y mensual ALT, AST, fosfatasa alcalina y bilirrubina; AST o ALT >5 veces límite normal exige reconsiderar/suspender bedaquilina y/o otros hepatotóxicos. Ictericia, síntomas y bilirrubina requieren evaluación antes de ese umbral. Sin ajuste leve/moderado renal; precaución <30 mL/min o diálisis; hepática grave no recomendada, moderada precaución. No extrapolar como contraindicación absoluta en todo paciente ni automatizar reinicio.",
+      "fuentes": [
+        "A15",
+        "EMA",
+        "MON"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "BDQ15",
+      "tema": "Interacciones",
+      "barrera": "CYP3A4: rifampicina reduce exposición 52% en estudio de dosis única; evitar rifampicina, rifapentina, rifabutina, efavirenz, etravirina, carbamazepina, fenitoína e hipérico. EMA permite inhibidores sin ajuste pero vigilar exposición y QT; no modificar antirretroviral sin revisión especializada. Delamanid, clofazimina y quinolonas suman riesgo QT; evaluar combinación y no excluir automáticamente las pautas OMS.",
+      "fuentes": [
+        "EMA",
+        "OMS",
+        "MAN"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "BDQ16",
+      "tema": "Gestación y lactancia",
+      "barrera": "EMA evita embarazo salvo beneficio superior al riesgo; recomienda no amamantar por exposición infantil potencialmente similar a la materna. OMS 2026 permite valorar BDLLfx/C en embarazadas o lactantes; no concluir que lactancia sea segura, ni imponer suspensión automática de alimentación sin plan individual y especialista.",
+      "fuentes": [
+        "EMA",
+        "OMSFAQ",
+        "BEAT"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "BDQ17",
+      "tema": "Omisiones y reinicio",
+      "barrera": "EMA primera quincena omitir dosis perdida sin compensar; desde semana 3 recuperar según límite semanal, intervalo mínimo 24 h en recuperación, frente a 48 h en pauta usual. TB396 tiene reglas distintas de omisión y reinicio según pauta e interrupción. No duplicar ni aplicar recarga automáticamente. Considerar semivida terminal ~5 meses y resistencia.",
+      "fuentes": [
+        "EMA",
+        "PQ",
+        "MAN"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "BDQ18",
+      "tema": "Evidencia y límites",
+      "barrera": "TB-PRACTECAL, fase 2–3, terminó reclutamiento temprano: desenlace compuesto desfavorable 11% con BPaLM frente a 48% estándar en análisis modificado, no reducción aislada de mortalidad. ZeNix estudió dosis/duración linezolid y bedaquilina diaria; BEAT y endTB aportan evidencia de combinaciones y poblaciones diferentes. No fusionar esquemas ni resultados.",
+      "fuentes": [
+        "PRA",
+        "ZEN",
+        "BEAT",
+        "END",
+        "OMS26"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "BDQ19",
+      "tema": "Baja complejidad y continuidad",
+      "barrera": "Confirmar acceso al programa territorial, medicamento exacto, lote, sensibilidad, ECG, electrolitos, hemograma, pruebas hepáticas, vigilancia microbiológica y farmacovigilancia activa antes de plan de tratamiento. Si falta recurso, coordinar remisión y continuidad con control respiratorio; no improvisar monoterapia ni suspender un régimen completo por barrera administrativa.",
+      "fuentes": [
+        "MVND",
+        "DST",
+        "MON",
+        "FAR"
+      ],
+      "estado": "pendiente de validación"
+    }
+  ],
+  "barreras": {
+    "BDQ01": false,
+    "BDQ02": false,
+    "BDQ03": false,
+    "BDQ04": false,
+    "BDQ05": false,
+    "BDQ06": false,
+    "BDQ07": false,
+    "BDQ08": false,
+    "BDQ09": false,
+    "BDQ10": false,
+    "BDQ11": false,
+    "BDQ12": false,
+    "BDQ13": false,
+    "BDQ14": false,
+    "BDQ15": false,
+    "BDQ16": false,
+    "BDQ17": false,
+    "BDQ18": false,
+    "BDQ19": false
+  },
+  "fuentes": {
+    "CUM": {
+      "titulo": "Datos abiertos INVIMA, CUM, consultas ATC, principio activo, nombre y expediente",
+      "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+      "consulta": "2027-01-02"
+    },
+    "VIG": {
+      "titulo": "INVIMA, registros vigentes noviembre, generado 03/12/2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146422",
+      "consulta": "2027-01-02"
+    },
+    "TEMP": {
+      "titulo": "INVIMA, no comercializados temporalmente noviembre",
+      "url": "https://www.invima.gov.co/biblioteca/download/146420",
+      "consulta": "2027-01-02"
+    },
+    "REN": {
+      "titulo": "INVIMA renovación noviembre",
+      "url": "https://www.invima.gov.co/biblioteca/download/146417",
+      "consulta": "2027-01-02"
+    },
+    "DEN": {
+      "titulo": "INVIMA negados noviembre",
+      "url": "https://www.invima.gov.co/biblioteca/download/146418",
+      "consulta": "2027-01-02"
+    },
+    "VEN": {
+      "titulo": "INVIMA vencidos noviembre",
+      "url": "https://www.invima.gov.co/biblioteca/download/146421",
+      "consulta": "2027-01-02"
+    },
+    "CAN": {
+      "titulo": "INVIMA cancelados noviembre",
+      "url": "https://www.invima.gov.co/biblioteca/download/146416",
+      "consulta": "2027-01-02"
+    },
+    "SUS": {
+      "titulo": "INVIMA suspendidos noviembre",
+      "url": "https://www.invima.gov.co/biblioteca/download/146419",
+      "consulta": "2027-01-02"
+    },
+    "MVND": {
+      "titulo": "INVIMA, vitales no disponibles 12/11/2026 p.2 n.27",
+      "url": "https://www.invima.gov.co/biblioteca/download/146189#page=2",
+      "consulta": "2027-01-02"
+    },
+    "NOR": {
+      "titulo": "INVIMA, normas antiinfecciosos septiembre 2026 pp.50–51",
+      "url": "https://www.invima.gov.co/biblioteca/download/145976#page=50",
+      "consulta": "2027-01-02"
+    },
+    "ABA": {
+      "titulo": "INVIMA, seguimiento abastecimiento diciembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146502",
+      "consulta": "2027-01-02"
+    },
+    "A15": {
+      "titulo": "INVIMA Acta 03/2015 segunda parte §3.8.1 pp.2–6, distinguir solicitud y concepto",
+      "url": "https://www.invima.gov.co/biblioteca/download/124599#page=4",
+      "consulta": "2027-01-02"
+    },
+    "A17": {
+      "titulo": "INVIMA Acta 03/2017 segunda parte §3.11.2 p.49",
+      "url": "https://www.invima.gov.co/biblioteca/download/124555#page=49",
+      "consulta": "2027-01-02"
+    },
+    "CO24": {
+      "titulo": "MinSalud Resolución 2451/2024 art.6 p.8, anexo p.9; límite temporal",
+      "url": "https://www.minsalud.gov.co/Normatividad_Nuevo/Resoluci%C3%B3n%20No%202451%20de%202024.pdf#page=8",
+      "consulta": "2027-01-02"
+    },
+    "SS": {
+      "titulo": "Supersalud, Diario Oficial 52958, art.6 y nota de vigencia",
+      "url": "https://normograma.supersalud.gov.co/compilacion/docs/resolucion_minsaludps_2451_2024.htm",
+      "consulta": "2027-01-02"
+    },
+    "OMS": {
+      "titulo": "OMS módulo 4 segunda edición 25/09/2026 ISBN 9789240125124",
+      "url": "https://www.who.int/publications/i/item/9789240125124",
+      "consulta": "2027-01-02"
+    },
+    "OMS26": {
+      "titulo": "OMS actualización 30/09/2026, pre-XDR según extensión",
+      "url": "https://www.who.int/news/item/30-09-2026-who-updates-guidelines-on-drug-resistant-tuberculosis-and-palliative-care",
+      "consulta": "2027-01-02"
+    },
+    "OMSFAQ": {
+      "titulo": "OMS preguntas MDR/RR-TB diciembre 2026, selección de regímenes",
+      "url": "https://www.who.int/news-room/questions-and-answers/item/tuberculosis-multidrug-resistant-tuberculosis-%28MDR-TB%29",
+      "consulta": "2027-01-02"
+    },
+    "DST": {
+      "titulo": "OMS algoritmo 2 sensibilidad de segunda línea",
+      "url": "https://tbksp.who.int/en/node/3148",
+      "consulta": "2027-01-02"
+    },
+    "MAN": {
+      "titulo": "OMS manual operativo sección 4, regímenes de 6 meses",
+      "url": "https://tbksp.who.int/en/node/3033",
+      "consulta": "2027-01-02"
+    },
+    "MON": {
+      "titulo": "OMS manual operativo sección 9 seguimiento",
+      "url": "https://tbksp.who.int/en/node/3040",
+      "consulta": "2027-01-02"
+    },
+    "RAM": {
+      "titulo": "OMS manual operativo 2025 p.353, manejo QT",
+      "url": "https://tbksp.who.int/sites/default/files/2025-06/3332%20HANDBOOK%20Module%204%20210525%20ACCESSIBLE%20ELECTRONIC.pdf#page=353",
+      "consulta": "2027-01-02"
+    },
+    "EMA": {
+      "titulo": "EMA Sirturo ficha técnica en español, §§2,4.1–4.6,5.2",
+      "url": "https://www.ema.europa.eu/es/documents/product-information/sirturo-epar-product-information_es.pdf",
+      "consulta": "2027-01-02"
+    },
+    "PQ": {
+      "titulo": "OMS precalificación TB396 Lupin 100 mg, WHOPAR parte 4 mayo 2026 §§4.2,6.6",
+      "url": "https://extranet.who.int/prequal/sites/default/files/whopar_files/TB396Part4v3.pdf",
+      "consulta": "2027-01-02"
+    },
+    "PRA": {
+      "titulo": "TB-PRACTECAL NEJM 2022 DOI 10.1056/NEJMoa2117166",
+      "url": "https://doi.org/10.1056/NEJMoa2117166",
+      "consulta": "2027-01-02"
+    },
+    "ZEN": {
+      "titulo": "ZeNix NEJM 2022 DOI 10.1056/NEJMoa2119430",
+      "url": "https://doi.org/10.1056/NEJMoa2119430",
+      "consulta": "2027-01-02"
+    },
+    "BEAT": {
+      "titulo": "BEAT Tuberculosis NEJM DOI 10.1056/NEJMoa2503687",
+      "url": "https://doi.org/10.1056/NEJMoa2503687",
+      "consulta": "2027-01-02"
+    },
+    "END": {
+      "titulo": "endTB NEJM DOI 10.1056/NEJMoa2400327",
+      "url": "https://doi.org/10.1056/NEJMoa2400327",
+      "consulta": "2027-01-02"
+    },
+    "FAR": {
+      "titulo": "OMS farmacovigilancia activa en TB resistente, anexo 3",
+      "url": "https://tbksp.who.int/en/node/3052",
+      "consulta": "2027-01-02"
+    }
+  }
+}

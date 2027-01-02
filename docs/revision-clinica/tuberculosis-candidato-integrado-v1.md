@@ -1,4 +1,6 @@
 # Tuberculosis: candidato integrado de revisión (02/01/2027)
+
+> **Actualización documental 02/01/2027 — H01 superado:** La Resolución 2451/2024, art. 6, limita expresamente su vigencia al 31/12/2024. No se verificó prórroga. Las referencias a sus alternativas son históricas; no activarlas en 2027 sin confirmación normativa y del programa territorial. Véase [BDQ01 y conciliación de bedaquilina](bedaquilina-colombia-20270102.md). El mapa y la matriz originales permanecen como registro histórico pendiente de validación.
 Borrador privado para validación médica. No modifica motor, dosis activas ni publicación. Dos identidades verificadas en el inventario de 94, un mapa documental. Las pautas nacionales se contrastan con OMS 2026 y prevención 2024; no se presentan como decisiones ya autorizadas. R/H/Z/E = rifampicina/isoniacida/pirazinamida/etambutol; VO = vía oral; CrCl = depuración de creatinina.
 ## Entradas
 - Consulta externa / Infecciones y exposiciones / Tuberculosis → T01
