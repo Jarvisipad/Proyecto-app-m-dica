@@ -1,0 +1,604 @@
+{
+  "version": 1,
+  "fecha": "2027-01-02",
+  "padre": "2e2e593a25c29a25da3a511365001eb313a159f9",
+  "solo_documental": true,
+  "aprobado": false,
+  "dosis_activadas": false,
+  "motor_modificado": false,
+  "rutas": [
+    [
+      "Consulta externa",
+      "Infecciones y exposiciones",
+      "Leishmaniasis"
+    ],
+    [
+      "Salud territorial",
+      "Vectores",
+      "Leishmaniasis"
+    ]
+  ],
+  "conteo": {
+    "raw": 0,
+    "control": 0,
+    "alterno": 0,
+    "historico": 0,
+    "dermal": 0,
+    "cum": 0,
+    "activos": 0,
+    "expedientes_historicos": 1,
+    "expediente_excluido": 1,
+    "nuevos_acumulado": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "historicos": [
+    {
+      "expediente": "223413",
+      "producto": "HUMATIN JARABE",
+      "registro": "M-011484",
+      "estado": "Vencido 2008-08-26",
+      "es_paromomicina": true,
+      "cum_confirmados": 0,
+      "stock": false
+    },
+    {
+      "expediente": "1983229",
+      "producto": "KLEAR UNGUENTO",
+      "registro": "M-007072",
+      "estado": "Vencido 2007-09-22, metilbencetonio solo",
+      "es_paromomicina": false,
+      "cum_confirmados": 0,
+      "stock": false
+    }
+  ],
+  "comparadores": {
+    "oral_norm_base_mg_ml": 25,
+    "oral_us_base_mg": 250,
+    "topico_pct": 15,
+    "combo_mbcl_pct": 12,
+    "combo_genta_pct": 0.5,
+    "topico_nom_mg_g": 150,
+    "mbcl_nom_mg_g": 120,
+    "genta_nom_mg_g": 5,
+    "ops_lesiones_max": 3,
+    "ops_area_max_mm2": 900,
+    "ops_diametro_max_cm": 3,
+    "ops_adulto_dias": 20,
+    "ops_adulto_aplicaciones_dia": 1,
+    "ops_ped_dias": 20,
+    "ops_ped_frecuencia_explicita": false,
+    "pan_n": 399,
+    "pan_tipificados": 398,
+    "pan_especies": [
+      312,
+      78,
+      8
+    ],
+    "pan_mucosa": 11,
+    "pan_index": [
+      79,
+      78
+    ],
+    "pan_todas": [
+      [
+        151,
+        201
+      ],
+      [
+        151,
+        198
+      ]
+    ],
+    "pan_mucosa_controles": [
+      63,
+      100,
+      168
+    ],
+    "guatemala_curacion": [
+      [
+        31,
+        35
+      ],
+      [
+        13,
+        33
+      ]
+    ],
+    "bolivia_curacion": [
+      [
+        31,
+        40
+      ],
+      [
+        2,
+        20
+      ],
+      [
+        14,
+        20
+      ]
+    ],
+    "col_n": 150,
+    "col_curacion": [
+      [
+        34,
+        59
+      ],
+      [
+        16,
+        30
+      ],
+      [
+        6,
+        30
+      ],
+      [
+        26,
+        31
+      ]
+    ],
+    "pk_fraccion": [
+      12,
+      9.68
+    ],
+    "pk_exposicion": [
+      5,
+      6
+    ],
+    "im_base_mg_ml": 375,
+    "im_amp_ml": 2,
+    "im_base_mg": 750,
+    "africa_sal_mgkg": [
+      20,
+      15
+    ],
+    "africa_base_mgkg": [
+      15,
+      11
+    ],
+    "africa_dias": [
+      14,
+      17
+    ],
+    "oral_ameb_mgkg": [
+      25,
+      35
+    ],
+    "oral_ameb_dias": [
+      5,
+      10
+    ],
+    "oral_ameb_tomas": 3,
+    "registro_actual_confirmado": false,
+    "cum_actual_confirmado": false,
+    "stock_confirmado": false,
+    "inserto_final_confirmado": false,
+    "usar_klear_como_paromomicina": false,
+    "usar_unguento_retirado": false,
+    "intercambio_topico": false,
+    "formula_magistral_auto": false,
+    "usar_oral_como_im": false,
+    "usar_im_como_oral": false,
+    "usar_sal_como_base": false,
+    "calculo_activado": false,
+    "usar_topico_mucosa": false,
+    "acortar_antimonial": false,
+    "usar_africa_en_colombia": false,
+    "afirmar_absorcion_cero": false,
+    "usar_ameb_invasiva_monoterapia": false,
+    "usar_cripto_sin_art": false,
+    "embarazo_autorizado": false
+  },
+  "fuentes": {
+    "CUM": {
+      "titulo": "Consulta CUM INVIMA 02/01/2027 Colombia",
+      "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+      "alcance": "Texto paromomicina/paromomycin/aminosidina/Humatin/Leshcutan, ATC A07AA06, P01CX02 de control y D06AX93; metilbencetonio y dos expedientes históricos. Cero filas."
+    },
+    "VIG": {
+      "titulo": "INVIMA vigentes noviembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146422",
+      "alcance": "Sin coincidencia nominal."
+    },
+    "EXP": {
+      "titulo": "INVIMA vencidos noviembre 2026 pp588,649",
+      "url": "https://www.invima.gov.co/biblioteca/download/146421",
+      "alcance": "Humatin jarabe sin CUM actual; Klear metilbencetonio solo, no paromomicina."
+    },
+    "NORM": {
+      "titulo": "Normas farmacológicas diciembre 2026 pp23,61,63,68,426",
+      "url": "https://www.invima.gov.co/biblioteca/download/145976",
+      "alcance": "Jarabe 2,5g/100mL base; combinado tópico 15%+12%; ungüento simple D06AX93 en retirados septiembre2026."
+    },
+    "RES": {
+      "titulo": "Resolución 620/2002 norma histórica 4.2.6.0.N30",
+      "url": "https://normograma.invima.gov.co/compilacion/docs/resolucion_minsalud_0620_2002.htm",
+      "alcance": "Admisión asociación tópica, no registro individual."
+    },
+    "AB": {
+      "titulo": "INVIMA abastecimiento noviembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146334",
+      "alcance": "Sin coincidencia nominal."
+    },
+    "MV": {
+      "titulo": "INVIMA vitales no disponibles noviembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146189",
+      "alcance": "Sin coincidencia nominal."
+    },
+    "CO": {
+      "titulo": "Minsalud lineamientos v4 2023 copia territorial Cauca",
+      "url": "https://observatoriosaludcauca.gov.co/wp-content/uploads/2025/10/1.-Lineamientos-leishmaniasis-2023.pdf",
+      "alcance": "Texto íntegro cotejado localmente; no pauta paromomicina localizada por búsqueda nominal."
+    },
+    "OPS": {
+      "titulo": "OPS directrices 2022 tabla2 p80 edición inglesa",
+      "url": "https://iris.paho.org/bitstream/handle/10665.2/56120/9789275125038_eng.pdf?isAllowed=y&sequence=1#page=80",
+      "alcance": "Adulto localizado 15% crema diaria20 días; especies y elegibilidad."
+    },
+    "OPSE": {
+      "titulo": "OPS directrices 2022 evidencia p53",
+      "url": "https://iris.paho.org/bitstream/handle/10665.2/56120/9789275125038_eng.pdf?isAllowed=y&sequence=1#page=53",
+      "alcance": "Evidencia de diferentes vehículos y combinaciones, certeza baja/muy baja."
+    },
+    "OPSM": {
+      "titulo": "OPS manual cuadro10–11 pp56–57",
+      "url": "https://iris.paho.org/bitstream/handle/10665.2/57740/9789275327340_spa.pdf#page=72",
+      "alcance": "Adulto condicional muy baja, pediatría condicional baja, 15%20 días, criterios locales."
+    },
+    "PAN": {
+      "titulo": "Sosa et al. Panamá 2019 fase III DOI10.1371/journal.pntd.0007253",
+      "url": "https://journals.plos.org/plosntds/article?id=10.1371%2Fjournal.pntd.0007253",
+      "alcance": "Artículo completo, 399 mITT, especies, lesiones mucosas, seguimiento."
+    },
+    "PAN2": {
+      "titulo": "Sosa et al. Panamá 2013 fase II PMID23857024",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23857024/",
+      "alcance": "30 participantes, índices y todas las lesiones, no extrapolar."
+    },
+    "BOL": {
+      "titulo": "Ensayo Bolivia 2018 PMID30260376",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30260376/",
+      "alcance": "80 participantes, vehículo hidrofílico, 31/40 vs2/20 vs14/20."
+    },
+    "GUA": {
+      "titulo": "Ensayo Guatemala 2001 PMID11716099",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11716099/",
+      "alcance": "Ungüento 15%+12% dos veces/día por20 días, 31/35 vs13/33 a12 meses."
+    },
+    "COL": {
+      "titulo": "Soto et al. Colombia 1998 DOI10.1086/516267",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9455509/",
+      "alcance": "150 participantes, combinación 15%+12% con antimonial abreviado no mejora respuesta."
+    },
+    "TUN": {
+      "titulo": "Ben Salah et al. Túnez 2013 PMID23388004",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23388004/",
+      "alcance": "375, L. major, comparador vehículo y dos cremas, no evidencia colombiana."
+    },
+    "PK": {
+      "titulo": "Estudio farmacocinético tópico PMID23877689",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23877689/",
+      "alcance": "Absorción no nula, exposición aumentó a día20."
+    },
+    "MA": {
+      "titulo": "Metanálisis 2 ensayos PMID41425839",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41425839/",
+      "alcance": "774 participantes, no diferencia significativa con gentamicina adicional."
+    },
+    "AFR": {
+      "titulo": "OMS 2026 guía visceral África oriental y Asia sudoriental p15",
+      "url": "https://www.afro.who.int/sites/default/files/2026-08/WHO%20guidelines%20on%20leishmaniasis%20treatment-VL%20and%20PKDL-July%202026.pdf#page=15",
+      "alcance": "África oriental VIH-negativo, combinaciones sal/base, criterios exclusión."
+    },
+    "AFRS": {
+      "titulo": "OMS 2026 misma guía p62",
+      "url": "https://www.afro.who.int/sites/default/files/2026-08/WHO%20guidelines%20on%20leishmaniasis%20treatment-VL%20and%20PKDL-July%202026.pdf#page=62",
+      "alcance": "Toxicidad, sal/base."
+    },
+    "AFRN": {
+      "titulo": "OMS 29/07/2026 actualización regional",
+      "url": "https://www.who.int/news/item/29-07-2026-who-updates-treatment-guidelines-on-visceral-and-post-kala-azar-dermal-leishmaniasis",
+      "alcance": "Diferencia región y formas, no actualización OPS Colombia."
+    },
+    "EOI": {
+      "titulo": "OMS invitación preclasificación 2017, 375 mg base/mL",
+      "url": "https://extranet.who.int/prequal/news/5th-invitation-manufacturers-medicinal-products-treatment-neglected-tropical-diseases",
+      "alcance": "Presentación de referencia propuesta, no aprobación nacional ni stock."
+    },
+    "EML": {
+      "titulo": "OMS lista esencial 2023 p25",
+      "url": "https://iris.who.int/bitstream/handle/10665/371090/WHO-MHP-HPS-EML-2023.02-eng.pdf?+sequence=1#page=25",
+      "alcance": "750 mg base en 2mL IM, no presentación Colombia."
+    },
+    "COMP": {
+      "titulo": "OMS comparadores tropicales 02/11/2026 p2",
+      "url": "https://extranet.who.int/prequal/sites/default/files/document_files/Comparator-Neglected%20Tropical%20Diseases_02%20Nov%202026_1.pdf#page=2",
+      "alcance": "Distingue solución IM de comparador cápsula para evaluación; no intercambiabilidad de vía."
+    },
+    "US": {
+      "titulo": "DailyMed Humatin cápsula 250 mg base como sulfato",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a725f022-ec3c-430d-8021-96c861b9893c",
+      "alcance": "Amebiasis intestinal, no extraintestinal; precaución absorción en ulceración."
+    },
+    "CDC": {
+      "titulo": "CDC Yellow Book 2026 diarrea del viajero",
+      "url": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/travelers-diarrhea.html",
+      "alcance": "Amebiasis invasiva tratamiento tisular seguido de luminal."
+    },
+    "NIH": {
+      "titulo": "NIH criptosporidiosis VIH adulto/adolescente",
+      "url": "https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-opportunistic-infections/cryptosporidiosis",
+      "alcance": "Evidencia limitada; no sustituye tratamiento antirretroviral ni rehidratación."
+    },
+    "NIHP": {
+      "titulo": "NIH criptosporidiosis pediátrica VIH",
+      "url": "https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-pediatric-opportunistic-infections/cryptosporidiosis?view=full",
+      "alcance": "No recomendación de paromomicina por eficacia inconsistente."
+    }
+  },
+  "referencias": {
+    "R1": {
+      "archivo": "leishmaniasis-candidato-matriz-v1.json",
+      "sha": "a9c3ff0151caf66311f9f324067dd955d2ad2dc1"
+    }
+  },
+  "hallazgos": [
+    {
+      "id": "PA01",
+      "titulo": "Consulta nominal",
+      "barrera": "Cero resultados de texto, ATC, controles alternativos y dos expedientes exactos. No significa ausencia absoluta del fármaco en Colombia ni existencia/ausencia de acceso especial. No sumar históricos al acumulado CUM.",
+      "fuentes": [
+        "CUM",
+        "VIG"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "PA02",
+      "titulo": "Históricos separados",
+      "barrera": "Humatin jarabe exp223413 M-011484 vencido 26/08/2008, 2,5 g de paromomicina base por presentación histórica; Klear exp1983229 M-007072 vencido 22/09/2007 contiene solo metilbencetonio, no es combinación paromomicina ni producto elegible. Ningún CUM actual.",
+      "fuentes": [
+        "EXP",
+        "CUM"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "PA03",
+      "titulo": "Norma y formas",
+      "barrera": "Norma pp23,61,63 jarabe 2,5g/100mL (25 mg base/mL según equivalencia p23), p68 ungüento sulfato15%+cloruro metilbencetonio12% A07AA06. D06AX93 ungüento paromomicina sola 15% en retirados p426 septiembre2026. No interpretar norma histórica como registro comercial ni usar monocomponente retirado.",
+      "fuentes": [
+        "NORM",
+        "RES"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "PA04",
+      "titulo": "Abastecimiento y acceso",
+      "barrera": "Sin coincidencia nominal en abastecimiento/MVND noviembre2026. Lineamientos nacionales v4 2023 no contienen pauta nominal paromomicina; OPS sí. Confirmar disponibilidad, formulación, autorización y canal territorial, no enviar al paciente a buscar preparado artesanal.",
+      "fuentes": [
+        "AB",
+        "MV",
+        "CO",
+        "OPS"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "PA05",
+      "titulo": "Elegibilidad local OPS",
+      "barrera": "Adulto con 1–3 lesiones hasta900 mm² por lesión, diámetro mayor indicado 3 cm, lesiones fuera de cabeza y regiones periarticulares, sin inmunodepresión y con posibilidad de seguimiento. Distinguir criterio guía local general de lineamiento colombiano intralesional v2 (<30mm y suma<1875); no aplicar este último a crema.",
+      "fuentes": [
+        "OPS",
+        "OPSM",
+        "R1"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "PA06",
+      "titulo": "Especie y población",
+      "barrera": "OPS adulto L. panamensis, L. braziliensis, L. mexicana, crema15% una aplicación diaria20 días, condicional certeza muy baja; pediatría mismas especies condicional baja, 20 días, sin frecuencia explícita en cuadro pediátrico. No asumir edad mínima o pautas pediátricas extrapoladas.",
+      "fuentes": [
+        "OPS",
+        "OPSM"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "PA07",
+      "titulo": "Vehículo y concentración",
+      "barrera": "15% crema hidrofílica estudiada, 15% sulfato+12% metilbencetonio ungüento y 15%+0,5% gentamicina son formulaciones distintas, no equivalentes por porcentaje. Si % m/m, 15%=150 mg/g del componente declarado, 12%=120 mg/g, 0,5%=5 mg/g; no convertir sal/base ni prescribir volumen/cantidad exacta sin producto. No mezclar crema, cápsula, jarabe, inyectable o antiséptico por cuenta propia.",
+      "fuentes": [
+        "NORM",
+        "OPS",
+        "PAN",
+        "GUA"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "PA08",
+      "titulo": "Panamá fase III",
+      "barrera": "399 mITT, crema hidrofílica 15% ±0,5% gentamicina una vez/día20, 312/398 identificados L.panamensis, 78 guyanensis, 8 braziliensis. Cura lesión índice 79% vs78%, p.84; todas lesiones 151/201 vs151/198. No probó superioridad gentamicina ni prevención de mucosa. No extrapolar 1–10 lesiones del ensayo a criterios OPS1–3.",
+      "fuentes": [
+        "PAN",
+        "OPS"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "PA09",
+      "titulo": "Seguimiento mucoso",
+      "barrera": "Panamá11/399 (2,8%) desarrollaron lesión mucosa nasal parasitológicamente confirmada, 4 combinación/7 sola, sin grupo sin tratamiento, no causalidad atribuible a crema. Examen mucosa basal y días63,100,168; ante obstrucción nasal, epistaxis, disfonía o lesión mucosa, remitir; no usar tópico para mucosa ni declarar curación definitiva al día20.",
+      "fuentes": [
+        "PAN",
+        "R1"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "PA10",
+      "titulo": "Fase II y síntesis",
+      "barrera": "Panamá2013 n30 13/15 vs9/15 índice, p.099, todas lesiones13/15 vs8/15 p.046; fase III mayor no confirmó superioridad; metanálisis de 2 ensayos774 RR1,030 IC95%0,950–1,117 cura índice. No añadir gentamicina rutinaria; diferentes especies/contextos.",
+      "fuentes": [
+        "PAN2",
+        "PAN",
+        "MA"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "PA11",
+      "titulo": "Bolivia y Guatemala",
+      "barrera": "Bolivia 80: crema15% aquafílica 31/40 cura a6 meses, vehículo2/20, pentamidina intralesional14/20; prueba no universal. Guatemala ungüento15/12 dos veces/día20, cura31/35 vs13/33 placebo a12 meses; distinta formulación y frecuencia. No convertir ensayo en fórmula magistral.",
+      "fuentes": [
+        "BOL",
+        "GUA",
+        "OPSE"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "PA12",
+      "titulo": "Colombia evidencia directa",
+      "barrera": "Ensayo1998 150 individuos, principalmente L.panamensis, ungüento15/12 diez días más antimonial7 días 34/59 cura, placebo+antimonial7 16/30, ungüento+antimonial3 6/30, antimonial20 26/31. No mejoró curso breve; no acortar antimonial por añadir ungüento ni extrapolar a crema15% sola.",
+      "fuentes": [
+        "COL",
+        "OPS"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "PA13",
+      "titulo": "Túnez contraste",
+      "barrera": "375 L.major, crema15% ±gentamicina0,5% y vehículo, cura82% sola,81% combinada,58% vehículo; especie Nuevo Mundo no representada. No usar resultado para garantizar eficacia Colombia.",
+      "fuentes": [
+        "TUN",
+        "PAN",
+        "OPS"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "PA14",
+      "titulo": "Absorción y toxicidad tópica",
+      "barrera": "Estudio PK día20 exposición AUC/Cmax 5–6 veces día1; fracción absorbida media12% sola y9,68% combinación; no absorción cero. Dermatitis, dolor, prurito/eritema, revisar lesión y tolerancia, enfermedad renal y aminoglucósidos concomitantes. No asumir ausencia de oto/nefrotoxicidad ni ampliar área/uso oclusivo sin ficha.",
+      "fuentes": [
+        "PK",
+        "PAN",
+        "AFRS"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "PA15",
+      "titulo": "Oral frente a IM",
+      "barrera": "Humatin cápsula US 250 mg base como sulfato; jarabe histórico CO25mg base/mL. OMS IM propuesta 375 mg base/mL ampolla2mL=750mg base. Distinta vía, excipiente y objetivo; documento comparadores noviembre2026 nombra oral para evaluación, no autoriza inyectar cápsula ni administrar IM por boca.",
+      "fuentes": [
+        "US",
+        "NORM",
+        "EOI",
+        "EML",
+        "COMP"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "PA16",
+      "titulo": "Amebiasis contraste",
+      "barrera": "US vía oral 25–35 mg base/kg/d repartidos3 con comidas durante5–10 días para amebiasis intestinal, no extraintestinal; CDC infección invasiva requiere agente tisular (metronidazol/tinidazol) seguido de luminal. No usar sola ante absceso hepático o disentería invasiva; hipersensibilidad/obstrucción intestinal y ulceración aumentan riesgo, revisar ficha. Sin ruta específica en inventario, no activarla.",
+      "fuentes": [
+        "US",
+        "CDC"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "PA17",
+      "titulo": "Criptosporidiosis contraste",
+      "barrera": "NIH adulto VIH considera curso de paromomicina con tratamiento antirretroviral, rehidratación y evidencia limitada; pediatría eficacia inconsistente y no recomienda. No adoptar indicación ni sustituir tratamiento antirretroviral.",
+      "fuentes": [
+        "NIH",
+        "NIHP"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "PA18",
+      "titulo": "OMS 2026 no Américas",
+      "barrera": "África oriental visceral VIH-negativo, combinación paromomicina sulfato20 mg/kg/d (15 base) IM14 días + miltefosina alométrica; alternativa estibogluconato20 mg Sb/kg/d+15 mg sulfato/kg/d (11 base)17 días. Exclusiones <4/>50 años, gestación/lactancia, hipoacusia, comorbilidad, enfermedad grave, VIH, etc. No adoptar en Colombia L.infantum ni extrapolar a cutánea/mucosa.",
+      "fuentes": [
+        "AFR",
+        "AFRN",
+        "AFRS",
+        "R1"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "PA19",
+      "titulo": "Sal/base y seguridad IM",
+      "barrera": "20 sal≈15 base,15 sal≈11 base no proporción exacta universal; confundir 20 mg base con20 sal en pauta 20/15 incrementa dosis base 33,3%. 375 mg/mL base no 375 sal; no cálculo ni dilución/volumen automático sin etiqueta. IM aminoglucósido requiere función renal, audición, hígado y vigilancia efectos locales, evitando nefrotóxicos; OMS describe ototoxicidad 2% reversible en experiencia, no promesa individual.",
+      "fuentes": [
+        "AFR",
+        "AFRS",
+        "EOI"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "PA20",
+      "titulo": "Gestación y edad",
+      "barrera": "No verificar seguridad de crema actual en gestantes, lactantes o lactantes pequeños por falta de ficha. Los ensayos y guías tienen exclusiones y poblaciones específicas; no transferir seguridad de oral mínimamente absorbida a piel ulcerada/IM. Remitir casos especiales.",
+      "fuentes": [
+        "OPS",
+        "OPSM",
+        "AFR",
+        "US",
+        "PK"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "PA21",
+      "titulo": "Cierre",
+      "barrera": "No CUM actual, registro producto, ficha vigente o equivalencia de formulación. Mantener borrador y controles, no habilitar crema, fórmula magistral, dosis oral/IM, ni aprobar uso clínico; remisión si no elegible o si falta seguimiento.",
+      "fuentes": [
+        "CUM",
+        "NORM",
+        "OPS",
+        "R1"
+      ],
+      "estado": "pendiente de validación"
+    }
+  ],
+  "barreras": {
+    "PA01": false,
+    "PA02": false,
+    "PA03": false,
+    "PA04": false,
+    "PA05": false,
+    "PA06": false,
+    "PA07": false,
+    "PA08": false,
+    "PA09": false,
+    "PA10": false,
+    "PA11": false,
+    "PA12": false,
+    "PA13": false,
+    "PA14": false,
+    "PA15": false,
+    "PA16": false,
+    "PA17": false,
+    "PA18": false,
+    "PA19": false,
+    "PA20": false,
+    "PA21": false
+  }
+}
