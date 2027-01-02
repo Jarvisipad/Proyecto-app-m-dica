@@ -1,0 +1,816 @@
+{
+  "version": 1,
+  "padre": "5da1ee30323516eaa4e0687981dd4957a9c1083b",
+  "solo_documental": true,
+  "aprobado": false,
+  "dosis_activadas": false,
+  "motor_modificado": false,
+  "rutas": [
+    [
+      "Consulta externa",
+      "Infecciones y exposiciones",
+      "Tuberculosis"
+    ],
+    [
+      "Salud territorial",
+      "Otros eventos de vigilancia",
+      "Tuberculosis"
+    ]
+  ],
+  "productos": [],
+  "temporales": [
+    {
+      "expediente": "20003165",
+      "registro": "INVIMA 2017M-0012420-R1",
+      "producto": "FORECOX-TRAC TABLETAS RECUBIERTAS",
+      "tipo": "RHZE",
+      "pagina": 22,
+      "cum": 0,
+      "stock_confirmado": false,
+      "inserto_final_verificado": false
+    },
+    {
+      "expediente": "20050866",
+      "registro": "INVIMA 2018M-0014573-R1",
+      "producto": "RIFAMPICINA 300 MG + ISONIAZIDA 150 MG",
+      "tipo": "RH 300/150",
+      "pagina": 30,
+      "cum": 0,
+      "stock_confirmado": false,
+      "inserto_final_verificado": false
+    }
+  ],
+  "historicos": [
+    {
+      "expediente": "35976",
+      "registro": "M-13961",
+      "vencimiento": "2009-12-03",
+      "pagina": 117,
+      "tipo": "RH",
+      "estado": "Vencido",
+      "cum": 0
+    },
+    {
+      "expediente": "47825",
+      "registro": "M-014210",
+      "vencimiento": "2003-05-28",
+      "pagina": 293,
+      "tipo": "RH",
+      "estado": "Vencido",
+      "cum": 0
+    },
+    {
+      "expediente": "59946",
+      "registro": "M-006069",
+      "vencimiento": "2006-12-11",
+      "pagina": 501,
+      "tipo": "RH",
+      "estado": "Vencido",
+      "cum": 0
+    },
+    {
+      "expediente": "209811",
+      "registro": "M-006595",
+      "vencimiento": "2007-06-20",
+      "pagina": 546,
+      "tipo": "RH 300/150",
+      "estado": "Vencido",
+      "cum": 0
+    },
+    {
+      "expediente": "19906781",
+      "registro": "M-14218",
+      "vencimiento": "2010-03-24",
+      "pagina": 690,
+      "tipo": "RH 300/150",
+      "estado": "Vencido",
+      "cum": 0
+    },
+    {
+      "expediente": "19907837",
+      "registro": "M-14420",
+      "vencimiento": "2010-05-25",
+      "pagina": 694,
+      "tipo": "RH 300/150",
+      "estado": "Vencido",
+      "cum": 0
+    },
+    {
+      "expediente": "19913399",
+      "registro": "M-015003",
+      "vencimiento": "2011-01-23",
+      "pagina": 716,
+      "tipo": "RH",
+      "estado": "Vencido",
+      "cum": 0
+    },
+    {
+      "expediente": "19995422",
+      "registro": "2009M-0009284",
+      "vencimiento": "2019-03-12",
+      "pagina": 942,
+      "tipo": "RHZ 150/75/400",
+      "estado": "Vencido",
+      "cum": 0
+    },
+    {
+      "expediente": "19997501",
+      "registro": "2009M-0009734",
+      "vencimiento": "2019-07-01",
+      "pagina": 946,
+      "tipo": "RHZE 150/75/400/275",
+      "estado": "Vencido",
+      "cum": 0
+    }
+  ],
+  "excluidos": [
+    {
+      "expediente": "19927446",
+      "producto": "SOLONEX® 100 MG TABLETAS",
+      "principios": [
+        "ISONIAZIDA"
+      ],
+      "cums": 20,
+      "texto_filas": 40,
+      "nombre_filas": 0,
+      "motivo": "Monocomponente ya contado"
+    },
+    {
+      "expediente": "20045833",
+      "producto": "MACROZIDE® 500 MG TABLETA",
+      "principios": [
+        "PIRAZINAMIDA"
+      ],
+      "cums": 19,
+      "texto_filas": 38,
+      "nombre_filas": 0,
+      "motivo": "Monocomponente ya contado"
+    },
+    {
+      "expediente": "20051587",
+      "producto": "ISONIAZIDA 300 MG",
+      "principios": [
+        "ISONIAZIDA"
+      ],
+      "cums": 15,
+      "texto_filas": 30,
+      "nombre_filas": 30,
+      "motivo": "Monocomponente ya contado"
+    },
+    {
+      "expediente": "20190631",
+      "producto": "GOTBISON® 100 MG. TABLETAS RECUBIERTAS",
+      "principios": [
+        "ISONIAZIDA"
+      ],
+      "cums": 10,
+      "texto_filas": 10,
+      "nombre_filas": 0,
+      "motivo": "Monocomponente ya contado"
+    },
+    {
+      "expediente": "20190638",
+      "producto": "GOTBISON® 300 MG TABLETA RECUBIERTAS.",
+      "principios": [
+        "ISONIAZIDA"
+      ],
+      "cums": 8,
+      "texto_filas": 8,
+      "nombre_filas": 0,
+      "motivo": "Monocomponente ya contado"
+    },
+    {
+      "expediente": "20242586",
+      "producto": "RIFANIL-INH® TABLETAS RECUBIERTAS.",
+      "principios": [
+        "ISONIAZIDA",
+        "RIFAPENTINA"
+      ],
+      "cums": 2,
+      "texto_filas": 4,
+      "nombre_filas": 8,
+      "motivo": "Rifapentina/isoniazida; lote separado"
+    },
+    {
+      "expediente": "20677",
+      "producto": "RIFAMPICINA 300MG CAPSULAS",
+      "principios": [
+        "RIFAMPICINA"
+      ],
+      "cums": 2,
+      "texto_filas": 2,
+      "nombre_filas": 2,
+      "motivo": "Monocomponente ya contado"
+    },
+    {
+      "expediente": "30168",
+      "producto": "RIFAMPICINA 300 MG",
+      "principios": [
+        "RIFAMPICINA"
+      ],
+      "cums": 4,
+      "texto_filas": 4,
+      "nombre_filas": 4,
+      "motivo": "Monocomponente ya contado"
+    }
+  ],
+  "consultas": {
+    "atc_j04am": 0,
+    "directa_11": 0,
+    "texto_filas": 136,
+    "texto_cums": 80,
+    "nombre_filas": 44,
+    "nombre_cums": 23,
+    "mono_excluidos_cums": 78,
+    "rifapentina_h_reservado": 2
+  },
+  "muestras_qc": [
+    {
+      "muestra": "202500308",
+      "lote": "AA04181",
+      "composicion": [
+        150,
+        75,
+        400,
+        275
+      ],
+      "registro": "No aplica",
+      "resultado": "Conforme"
+    },
+    {
+      "muestra": "202500377",
+      "lote": "SL3790",
+      "composicion": [
+        150,
+        75,
+        400,
+        275
+      ],
+      "registro": "No aplica",
+      "resultado": "Conforme"
+    }
+  ],
+  "conteo": {
+    "nuevos_acumulado": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "acumulado": [
+      852,
+      6331,
+      4590,
+      102
+    ]
+  },
+  "comparadores": {
+    "rhze": [
+      150,
+      75,
+      400,
+      275
+    ],
+    "rh_adulto": [
+      150,
+      75
+    ],
+    "rh_alterno": [
+      150,
+      150
+    ],
+    "rh_historico": [
+      300,
+      150
+    ],
+    "rhz_ped": [
+      75,
+      50,
+      150
+    ],
+    "rh_ped": [
+      75,
+      50
+    ],
+    "e_ped": 100,
+    "co_adulto_bandas": [
+      25,
+      40,
+      55
+    ],
+    "co_adulto_tabletas": [
+      2,
+      3,
+      4
+    ],
+    "pq070_bandas": [
+      25,
+      30,
+      35,
+      65
+    ],
+    "pq070_tabletas": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "co_ped_bandas": [
+      4,
+      8,
+      12,
+      16,
+      21
+    ],
+    "co_ped_tabletas": [
+      1,
+      2,
+      3,
+      4,
+      4
+    ],
+    "co_e_ped_tabletas": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "co_intensiva": [
+      56,
+      48
+    ],
+    "co_continuacion": 112,
+    "co_intermitente_continuacion": 56,
+    "trans_e_mg": 400,
+    "trans_z_mg": 400,
+    "trans_e_tabletas": [
+      2,
+      2,
+      3
+    ],
+    "trans_z_tabletas": [
+      2,
+      3,
+      4
+    ],
+    "trans_levo": [
+      500,
+      750,
+      1000
+    ],
+    "trans_moxi": 400,
+    "psf_horas": 48,
+    "renal_lt": 30,
+    "pq309_disp_ml": 50,
+    "pq360_disp_min_ml": 10,
+    "pq360_disp_max_ml": 50,
+    "pq360_enjuague_ml": 10,
+    "pq070_ayuno_h": [
+      1,
+      2
+    ],
+    "trial_n": [
+      798,
+      787
+    ],
+    "trial_no_inferior_analisis": [
+      2,
+      3
+    ],
+    "pq421_hmzp": [
+      75,
+      100,
+      375,
+      300
+    ],
+    "pq421_edad_peso": [
+      12,
+      40
+    ],
+    "pq421_semanas": [
+      8,
+      9
+    ],
+    "activar_stock": false,
+    "equiparar_concentraciones": false,
+    "activar_otra_banda": false,
+    "fraccionar_no_validado": false,
+    "omitir_e_sin_sensibilidad": false,
+    "duplicar_componentes": false,
+    "intermitente_automatico": false,
+    "activar_pq421_colombia": false,
+    "comparar_registro_conformes": false
+  },
+  "hallazgos": [
+    {
+      "id": "FDC01",
+      "tema": "Inventario y deduplicación",
+      "barrera": "J04AM% cero filas; consulta directa once expedientes cero. Texto ampliado 136 filas/80 CUM, nombres 44/23. De ambos, 78 CUM de siete expedientes monocomponente R/H/Z ya contados y 2 RIFANIL-INH 20242586 (Rifapentina/H, lote separado), no RHZE/RHZ/RH. No sumar principios ni roles ni registrar cero CUM como prohibición.",
+      "fuentes": [
+        "CUM"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "FDC02",
+      "tema": "Estados vigentes y temporales",
+      "barrera": "FORECOX-TRAC 20003165 INVIMA2017M-0012420-R1, RHZE recubierta, y RH 300/150 20050866 INVIMA2018M-0014573-R1, ambos Vesalius, vigentes temporalmente no comercializados pp.22/30. Para FORECOX no extrapolar composición exacta a partir del nombre o norma, falta inserto vigente. No stock ni CUM identificado.",
+      "fuentes": [
+        "TEMP",
+        "VIG",
+        "CUM",
+        "ACT13"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "FDC03",
+      "tema": "Históricos",
+      "barrera": "Nueve vencidos: siete RH, un RHZ150/75/400, un RHZE150/75/400/275 clorhidrato. Ningún CUM en consulta directa. Los demás listados no revelaron combinación adicional vigente en alcance. No rescatar por nombre comercial antiguo.",
+      "fuentes": [
+        "VEN",
+        "NEG",
+        "REN",
+        "CAN",
+        "SUS"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "FDC04",
+      "tema": "Norma frente al programa",
+      "barrera": "Norma p.51 RH60/60 tableta, 300/150 cápsula/gragea/recubierta, 150/100 gragea; RHZ60/30/150,150/75/400 y225/150/750 tabletas; RHZE150/75/400/275 recubierta. No explicita RH150/75, RH150/150, RH pedi75/50, RHZ pedi75/50/150 en esa tabla. CO227 sí usa las cuatro formas programáticas, sin inferir ausencia de suministro central ni equiparar norma y registro.",
+      "fuentes": [
+        "NOR",
+        "CO"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "FDC05",
+      "tema": "Evidencia de control de calidad",
+      "barrera": "INVIMA publicación primer trimestre 2026 consulta 02/06/2026 p.3: muestras 202500308 lote AA04181 recubierta y 202500377 lote SL3790 tableta, RHZE150/75/400/275, registro No aplica; ensayos de disolución/identidad/valoración conformes. Evidencia puntual de muestras, no CUM, stock, autorización de otra marca ni validez universal de lotes.",
+      "fuentes": [
+        "QC"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "FDC06",
+      "tema": "Abastecimiento",
+      "barrera": "MVND noviembre y listado diciembre no identifican combinación por texto buscado en alcance. Res2451 menciona escasez 2024 y compra centralizada; no se obtuvo acta de cese ni datos de existencias vigentes por territorio. No afirmar desabastecimiento nacional actual ni disponibilidad por ausencia de CUM. Verificar canal programa, concentración y lote.",
+      "fuentes": [
+        "MVND",
+        "ABAST",
+        "CO24",
+        "PDF24",
+        "QC"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "FDC07",
+      "tema": "Preferencia de formulaciones",
+      "barrera": "OMS 2025 recomendación 1.4 favorece FDC sobre formulaciones individuales (condicional, certeza baja); Study C 1.585 adultos, 798 FDC/787 separado, fase intensiva 8 semanas; cumplió no inferioridad en 2 de 3 análisis, no en todos. Beneficio adherencia/logística no acredita bioequivalencia de cualquier marca o presentación.",
+      "fuentes": [
+        "OMS25",
+        "OMSG",
+        "TRIAL"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "FDC08",
+      "tema": "Adulto pauta nacional",
+      "barrera": "CO227 tabla28 RHZE150/75/400/275 y RH150/75, bandas25–39,40–54,≥55 kg, 2/3/4 tabletas. Intensiva56 y continuación112 dosis lunes a sábado; 2451 intensiva48 transitoria. A25kg 2 RHZE =300/150/800/550 mg (R12,H6,Z32,E22 mg/kg), Z/E exceden intervalos CO tabla26; evaluar antes de automatizar. Peso exacto25 incluido en tabla26/nota pediátrica aunque título tabla28 dice mayor.",
+      "fuentes": [
+        "CO",
+        "CO24"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "FDC09",
+      "tema": "Contraste WHO específico",
+      "barrera": "TB070 recubierta Lupin mismo RHZE pero tabla25–29,9:2,30–34,9:3,35–64,9:4,≥65:5, diferente CO. No mezclar bandas ni adoptar 5 tabletas sólo porque producto internacional lo describe; confirmar programa y ficha exacta. TB070 y TB168 usan fase intensiva regular, no regímenes intermitentes, con dosis conjunta.",
+      "fuentes": [
+        "PQ070",
+        "PQ168",
+        "CO"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "FDC10",
+      "tema": "Alternativa transitoria",
+      "barrera": "CO2451 alternativa2 RH150/75 más E400 y Z400 separados: RH2/3/4, E2/2/3, Z2/3/4. A25kg E800=32mg/kg y Z800=32, exceden 15–20 y 20–30 respectivamente. Z500 (único mono CUM) no sustituye Z400 por número de tabletas, E400 estado no comercializado. No activar dosis hasta reconciliar disponibilidad y peso.",
+      "fuentes": [
+        "CO24",
+        "CO"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "FDC11",
+      "tema": "Sensibilidad y alternativas",
+      "barrera": "CO2451 alternativa3 RHZ sólo con sensibilidad H y R comprobadas; si desconocida, quinolona bajo programa, no omisión empírica: levofloxacina500/750/1000 o moxifloxacina400 según bandas, retirar al confirmar sensibilidad H o restablecer E según norma. Prueba molecular de ambas, máximo48h desde muestra. No confundir sensibilidad R sola con H, ni añadir a RHZE ya completo.",
+      "fuentes": [
+        "CO24"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "FDC12",
+      "tema": "RH 150/75 frente a 150/150",
+      "barrera": "CO tabla28 nota para 30–39kg admite RH150/150 diario, 2 tabletas equivalen H300 vs150 con RH150/75, no igual dosis H. Nota239 contempla trisemanal hasta agotar existencias: cambio a RH150/75 lunes-sábado duplica número restante de 56 (30 tomadas→26×2=52); no duplicar dosis en mg. OMS 2025 prefiere diario no intermitente habitual; verificar vigencia operativa actual.",
+      "fuentes": [
+        "CO",
+        "OMS25"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "FDC13",
+      "tema": "RH300/150 vs RH150/75",
+      "barrera": "Una RH300/150 tiene las mismas cantidades nominales de dos RH150/75; no equivale a RH150/150 ni a 75/50 pedi. OMS febrero2026 propone ensayo bioequivalencia 2 unidades 75H/150R vs 1 de150H/300R; no acredita equivalencia del producto local, ni fraccionabilidad. Acta13 300/150 contraindicaciones hipersensibilidad, ictericia, afección hepática, desnutrición, embarazo/lactancia; suspensión inmediata definitiva trombocitopenia/púrpura/insuficiencia renal/anemia hemolítica. No trasladar a todas RH.",
+      "fuentes": [
+        "ACT13",
+        "BE",
+        "CO",
+        "PQ068"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "FDC14",
+      "tema": "Pediatría: concentraciones",
+      "barrera": "CO tabla29 RHZ75/50/150 dispersable y RH75/50, E100 separado. Bandas4–7/8–11/12–15/16–20/21–24: RHZ/RH1/2/3/4/4, E1/2/3/4/5. Producto TB309 misma RHZ pero incluye16–24 una banda4; a4kg H12,5,Z37,5, R18,75; a7kg E14,29 por debajo15; a24kg R12,5,H8,33,Z25 por debajo30. No redondear automáticamente en extremos, <4kg/peso fraccionario requieren plan y forma adecuada.",
+      "fuentes": [
+        "CO",
+        "PQ309",
+        "PQ400"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "FDC15",
+      "tema": "Preparación oral específica",
+      "barrera": "TB309 dispersar dosis completa en unos50 mL agua, ranura sólo facilita deglución, no dividir partes iguales; TB360 RH75/50 mínimo10 mL/tableta máximo50 por dosis, enjuague10mL. TB070 tomar una vez al día en ayunas 1h antes o2h después; TB168 no dividir. No copiar volumen, estabilidad ni trituración a otra marca/formulación; no almacenar mezcla preparada sin evidencia.",
+      "fuentes": [
+        "PQ309",
+        "PQ360",
+        "PQ070",
+        "PQ168",
+        "BE3"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "FDC16",
+      "tema": "Renal y ajustes de componente",
+      "barrera": "CO tabla16 CrCl<30 usa RHZE por peso lunes/miércoles/viernes y RH martes/jueves/sábado en intensiva, tras diálisis; RH sin ajuste, espaciar Z/E. TB070 recomienda componentes separados si modificar uno, TB309 CrCl<30 usar separados. No usar días alternos de toda FDC ni omitir R/H; exacto30 no resuelto por tabla; conciliar con disponibilidad y farmacología.",
+      "fuentes": [
+        "CO",
+        "RENAL",
+        "PQ070",
+        "PQ309"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "FDC17",
+      "tema": "Toxicidad y comorbilidades",
+      "barrera": "Antes de régimen: función renal/hepática, VIH, interacciones, riesgo neuropatía y función visual. Daño hepático, reacción severa o pérdida visual requieren reevaluación y ajuste del régimen con componentes seleccionados; no suspender sólo una molécula partiendo tableta ni reiniciar FDC automáticamente. Embarazo CO tratamiento como no gestante con obstetricia; Acta13 RH300/150 CI, CDC decisión sobre Z y lactancia primera línea; reconciliar producto específico.",
+      "fuentes": [
+        "CO",
+        "ACT13",
+        "GEST",
+        "RENAL",
+        "PQ070",
+        "PQ309"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "FDC18",
+      "tema": "Esquemas de 4 meses",
+      "barrera": "OMS recomienda esquema pediátrico no grave 2HRZ(E)/2HR, informe 2026 indica uso Colombia al cierre2025, no localizado acto operativo específico. Adulto HPMZ distinto: OMS precalificó 14/12/2026 TB421 H75/M100/Z375/rifapentina300 y nueva HPM continuación, edad≥12 y peso≥40 según anuncio, 8+9 semanas. Son otros principios/concentraciones, no sustituir RHZE ni asumir registro colombiano. Revisar en lote rifapentina.",
+      "fuentes": [
+        "SHORT",
+        "REP",
+        "NEW",
+        "NEW421",
+        "OMS"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "FDC19",
+      "tema": "Dispensación y seguimiento",
+      "barrera": "Compra centralizada y distribución territorial, reempaque individual por entidad según 2451; verificar lote, vencimiento, composición física y conservación, cantidad de tabletas por dosis y dosis entregadas separadas de cajas. No afirmar que un CUM es stock, ni cambiar fase por sólo número de cajas; seguimiento bacteriológico y clínico exigido.",
+      "fuentes": [
+        "CO",
+        "CO24",
+        "PDF24",
+        "QC"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "FDC20",
+      "tema": "No extrapolación a prevención",
+      "barrera": "RHZ/RHZE son combinaciones de manejo de TB activa con evaluación completa, no prevención automática. RH corta preventiva es esquema distinto con exclusión de enfermedad activa y autorización nacional; RIFANIL-INH H/rifapentina, no R/H. No intercambiar, no monoterapia o duplicación por nombres.",
+      "fuentes": [
+        "CO",
+        "OMS",
+        "PQ070",
+        "PQ309",
+        "CUM"
+      ],
+      "estado": "pendiente de validación"
+    }
+  ],
+  "barreras": {
+    "FDC01": false,
+    "FDC02": false,
+    "FDC03": false,
+    "FDC04": false,
+    "FDC05": false,
+    "FDC06": false,
+    "FDC07": false,
+    "FDC08": false,
+    "FDC09": false,
+    "FDC10": false,
+    "FDC11": false,
+    "FDC12": false,
+    "FDC13": false,
+    "FDC14": false,
+    "FDC15": false,
+    "FDC16": false,
+    "FDC17": false,
+    "FDC18": false,
+    "FDC19": false,
+    "FDC20": false
+  },
+  "fuentes": {
+    "CUM": {
+      "titulo": "Datos Abiertos INVIMA CUM, consulta 02/01/2027",
+      "url": "https://www.datos.gov.co/resource/i7cb-raxc.json"
+    },
+    "VIG": {
+      "titulo": "INVIMA vigentes noviembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146422"
+    },
+    "TEMP": {
+      "titulo": "INVIMA temporalmente no comercializados noviembre 2026 pp.22,30",
+      "url": "https://www.invima.gov.co/biblioteca/download/146420"
+    },
+    "VEN": {
+      "titulo": "INVIMA vencidos noviembre 2026 pp.117,293,501,546,690,694,716,942,946",
+      "url": "https://www.invima.gov.co/biblioteca/download/146421"
+    },
+    "NEG": {
+      "titulo": "INVIMA negados noviembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146418"
+    },
+    "REN": {
+      "titulo": "INVIMA en renovación noviembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146417"
+    },
+    "CAN": {
+      "titulo": "INVIMA cancelados noviembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146416"
+    },
+    "SUS": {
+      "titulo": "INVIMA suspendidos noviembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146419"
+    },
+    "NOR": {
+      "titulo": "INVIMA norma farmacológica diciembre 2026, p.51",
+      "url": "https://www.invima.gov.co/biblioteca/download/145976#page=51"
+    },
+    "MVND": {
+      "titulo": "INVIMA listado vitales no disponibles, fecha interna 12/11/2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146189"
+    },
+    "ABAST": {
+      "titulo": "INVIMA abastecimiento diciembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146502"
+    },
+    "ACT13": {
+      "titulo": "INVIMA Acta 05/2013 §3.1.7.2 pp.4–5, radicado 2012084367",
+      "url": "https://www.invima.gov.co/biblioteca/download/124087#page=4"
+    },
+    "QC": {
+      "titulo": "INVIMA resultados laboratorio primer trimestre 2026, consulta 02/06/2026, p.3",
+      "url": "https://www.invima.gov.co/biblioteca/download/145135#page=3"
+    },
+    "CO": {
+      "titulo": "Resolución 227/2020 tablas 26–29 y nota239, cap.4",
+      "url": "https://normograma.supersalud.gov.co/compilacion/docs/resolucion_minsaludps_0227_2020.htm"
+    },
+    "CO24": {
+      "titulo": "Resolución 2451/2024 art.1–2, alternativas transitorias",
+      "url": "https://normograma.supersalud.gov.co/compilacion/docs/resolucion_minsaludps_2451_2024.htm"
+    },
+    "PDF24": {
+      "titulo": "Resolución 2451/2024 texto Ministerio Salud pp.3–7",
+      "url": "https://www.minsalud.gov.co/Normatividad_Nuevo/Resoluci%C3%B3n%20No%202451%20de%202024.pdf"
+    },
+    "OMS": {
+      "titulo": "OMS tratamiento TB edición 2026",
+      "url": "https://www.who.int/publications/i/item/9789240125124"
+    },
+    "OMS25": {
+      "titulo": "OMS tratamiento 2025 recomendación 1.3–1.4 frecuencia y combinación",
+      "url": "https://tbksp.who.int/sites/default/files/2025-06/3332%20HANDBOOK%20Module%204%20210525%20ACCESSIBLE%20ELECTRONIC.pdf#page=28"
+    },
+    "OMSG": {
+      "titulo": "OMS guías consolidadas 2025 p.26",
+      "url": "https://iris.who.int/bitstream/handle/10665/380799/9789240107243-eng.pdf#page=26"
+    },
+    "PQ070": {
+      "titulo": "OMS precalificación TB070 Lupin RHZE 150/75/400/275, pp.2–3",
+      "url": "https://extranet.who.int/prequal/sites/default/files/whopar_files/TB070part4.pdf"
+    },
+    "PQ168": {
+      "titulo": "OMS precalificación TB168 Macleods RHZE 150/75/400/275, pp.2–3",
+      "url": "https://extranet.who.int/prequal/sites/default/files/whopar_files/TB168part4v3.pdf"
+    },
+    "PQ309": {
+      "titulo": "OMS precalificación TB309 RHZ dispersable 75/50/150, pp.2–3",
+      "url": "https://extranet.who.int/prequal/sites/default/files/whopar_files/TB309part4.pdf"
+    },
+    "PQ400": {
+      "titulo": "OMS precalificación TB400 Lupin RHZ dispersable 75/50/150",
+      "url": "https://extranet.who.int/prequal/medicines/tb400"
+    },
+    "PQ360": {
+      "titulo": "OMS precalificación TB360 RH 75/50 dispersable preparación p.23",
+      "url": "https://extranet.who.int/prequal/sites/default/files/whopar_files/TB360part4v2.pdf#page=23"
+    },
+    "PQ068": {
+      "titulo": "OMS precalificación TB068 RH 150/75, etiquetado",
+      "url": "https://extranet.who.int/prequal/sites/default/files/whopar_files/TB068part5v2.pdf#page=1"
+    },
+    "BE": {
+      "titulo": "OMS diseño de estudios bioequivalencia H/R, febrero 2026",
+      "url": "https://extranet.who.int/prequal/sites/default/files/document_files/BE_isoniazid_rifampicin_February2026.pdf"
+    },
+    "BE3": {
+      "titulo": "OMS diseño bioequivalencia H/Z/R dispersable agosto 2024",
+      "url": "https://extranet.who.int/prequal/sites/default/files/document_files/be_iso-pyr-rifa_aug2024.pdf"
+    },
+    "TRIAL": {
+      "titulo": "Study C, JAMA 2011, PMID21486974, ensayo abierto no inferioridad",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21486974/"
+    },
+    "GEST": {
+      "titulo": "CDC TB gestación y lactancia",
+      "url": "https://www.cdc.gov/tb/hcp/clinical-care/pregnancy.html"
+    },
+    "RENAL": {
+      "titulo": "OMS situaciones especiales renal/hepática",
+      "url": "https://tbksp.who.int/en/node/3025"
+    },
+    "SHORT": {
+      "titulo": "OMS criterios esquemas acortados",
+      "url": "https://tbksp.who.int/en/node/2963"
+    },
+    "REP": {
+      "titulo": "OMS informe TB 2026 §2.3, uso pediátrico corto Colombia 2025",
+      "url": "https://www.who.int/teams/global-programme-on-tuberculosis-and-lung-health/tb-reports/global-tuberculosis-report-2026/tb-diagnosis-and-treatment/2-3-tb-treatment-coverage-outcomes"
+    },
+    "NEW": {
+      "titulo": "OMS precalificación nuevas combinaciones HPMZ y HPM diciembre 2026",
+      "url": "https://extranet.who.int/prequal/news/macleods-two-fdc-products-containing-moxifloxacin-and-rifapentine-treatment-ds-tb-prequalified"
+    },
+    "NEW421": {
+      "titulo": "OMS TB421 14/12/2026",
+      "url": "https://extranet.who.int/prequal/medicines/tb421"
+    }
+  },
+  "referencias": {
+    "R1": {
+      "archivo": "tuberculosis-candidato-matriz-v1.json",
+      "sha": "f3da6253003a0041efded79d6ea00cd75a12cb1a"
+    },
+    "R2": {
+      "archivo": "vademecum-rifampicina-colombia.json",
+      "sha": "2e2d240226b4392bcf07a919a93a5606e5b614cb"
+    },
+    "R3": {
+      "archivo": "vademecum-isoniazida-colombia.json",
+      "sha": "956e1a82e0bdf60007c100561f0f01c0ed1befbb"
+    },
+    "R4": {
+      "archivo": "vademecum-pirazinamida-colombia.json",
+      "sha": "7cceec4eadeb082b17666e40a1496c640253991f"
+    },
+    "R5": {
+      "archivo": "vademecum-etambutol-colombia.json",
+      "sha": "c63d207c9f85851e56496f28b6e9ca6a6209648d"
+    }
+  }
+}
