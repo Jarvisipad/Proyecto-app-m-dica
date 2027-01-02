@@ -1,0 +1,588 @@
+{
+  "version": 1,
+  "fecha": "2027-01-02",
+  "padre": "a913d5990b3ae2025a7444b4356f1c2bbadf66ff",
+  "solo_documental": true,
+  "aprobado": false,
+  "dosis_activadas": false,
+  "motor_modificado": false,
+  "rutas": [
+    [
+      "Consulta externa",
+      "Infecciones y exposiciones",
+      "Tuberculosis"
+    ],
+    [
+      "Salud territorial",
+      "Otros eventos de vigilancia",
+      "Tuberculosis"
+    ]
+  ],
+  "consultas": {
+    "atc": "J04AK06",
+    "principio": "DELAMAN/DELEMAN",
+    "nombre": "DELAMAN/DELEMAN/DELTYBA/DEL TYBA",
+    "filas": [
+      0,
+      0,
+      0
+    ],
+    "unicos": 0,
+    "activos": 0,
+    "directa_expediente": null,
+    "listados_sin_coincidencia": 7,
+    "mvnd_coincidencia": false,
+    "norma_coincidencia": false,
+    "abast_coincidencia": false
+  },
+  "acceso_programa": {
+    "res": "2765/2025",
+    "anexo": 4,
+    "pagina": 149,
+    "numero": 9,
+    "antecedente": "Auto 1175/2025 tabla 2 informe 16/02/2024",
+    "historico_2017": "sin registro sanitario tableta 50 mg",
+    "actualizacion_2027_verificada": false,
+    "producto_colombiano_verificado": false,
+    "stock_confirmado": false
+  },
+  "conteo": {
+    "nuevos_acumulado": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "acumulado": [
+      853,
+      6333,
+      4592,
+      103
+    ]
+  },
+  "referencias": {
+    "tuberculosis-candidato-matriz-v1.json": "f3da6253003a0041efded79d6ea00cd75a12cb1a",
+    "vademecum-bedaquilina-colombia.json": "17cafb06ddf8827c21d03259e9a380e69a3da8fe",
+    "vademecum-pretomanid-colombia.json": "091835bade402cf5b62ac76f40fa917796942b69"
+  },
+  "comparadores": {
+    "adulto_mg_d": 200,
+    "ema_adulto_mg": [
+      100,
+      100
+    ],
+    "oms_carga_sem": 8,
+    "oms_cont_mg": 200,
+    "semanas": [
+      24,
+      36
+    ],
+    "max_meses": [
+      7,
+      10
+    ],
+    "tableta_mg": 50,
+    "ema_ped_bandas": [
+      10,
+      20,
+      30,
+      50
+    ],
+    "ema_ped_mg": [
+      [
+        25,
+        25
+      ],
+      [
+        50,
+        25
+      ],
+      [
+        50,
+        50
+      ],
+      [
+        100,
+        100
+      ]
+    ],
+    "pq_bandas": [
+      3,
+      5,
+      10,
+      16,
+      30,
+      46
+    ],
+    "pq_corte_mes": 3,
+    "pq_corte_anio": 15,
+    "pq_bandas_mg_d": [
+      25,
+      50,
+      50,
+      75,
+      100,
+      200
+    ],
+    "disp_ema_mg": 25,
+    "disp_ema_ml": [
+      10,
+      15
+    ],
+    "pq_disp_mgml": 5,
+    "pq_25_ml": 5,
+    "albumina_ci_menor_gdl": 2.8,
+    "albumina_vig_menor_gdl": 3.4,
+    "qt_no_inicio_mayor_ms": 500,
+    "qt_vigilancia_h_mayor_ms": 450,
+    "qt_vigilancia_m_mayor_ms": 470,
+    "qt_progresion_sem": [
+      6,
+      10
+    ],
+    "rifampicina_auc_reduccion_pct": 45,
+    "lpvr_dm6705_aumento_pct": 30,
+    "etambutol_aumento_pct": 25,
+    "comida_biodisp_multiplo": 2.7,
+    "fecha_limite_2451": "2024-12-31",
+    "activar_dosis": false,
+    "asumir_stock": false,
+    "activar_BDLC_grave": false,
+    "monoterapia": false,
+    "activar_ped": false,
+    "dispersion_generica": false,
+    "doble_dosis": false,
+    "ignorar_albumina": false,
+    "sustituir_fq": false,
+    "activar_gestacion": false,
+    "reiniciar_automatico": false,
+    "cambiar_art": false,
+    "aplicar_2451_2027": false
+  },
+  "hallazgos": [
+    {
+      "id": "DLM01",
+      "tema": "Identificación colombiana",
+      "barrera": "ATC J04AK06, principio DELAMAN/DELEMAN, nombres DELAMAN/DELEMAN/DELTYBA/DEL TYBA: 0 filas CUM en cada consulta. Siete listados INVIMA noviembre sin coincidencia textual de esos términos o ATC. Sin expediente individual para consulta directa. Informe MinSalud 2017 p23 n32 delamanid tableta 50 mg sin registro: antecedente, no certificación actual.",
+      "fuentes": [
+        "CUM",
+        "VIG",
+        "TEMP",
+        "REN",
+        "DEN",
+        "VEN",
+        "CAN",
+        "SUS",
+        "CO17"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "DLM02",
+      "tema": "Acceso programático",
+      "barrera": "Res2765/2025 anexo4 p149 n9 delamanid J04AK06 suministrado por programa según formas/concentraciones definidas por Ministerio. Auto1175/2025 tabla2 informe MSPS febrero2024 refiere incorporación en suministro 2023 con grafía delemanid. No se confirmó norma actualizada 2027, producto, lote, stock o registro. No confundir disponibilidad programática con venta comercial.",
+      "fuentes": [
+        "CO26",
+        "CORTE",
+        "PN"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "DLM03",
+      "tema": "Presentaciones",
+      "barrera": "No se encontró delamanid en MVND 12/11/2026, norma antiinfecciosos septiembre ni seguimiento diciembre. EMA Deltyba 50 mg recubierta y 25 mg dispersable; Mylan WHO-PQ TB388 50 mg recubierta. No constan presentaciones importadas en Colombia; no inferir equivalencia de preparación o autorización por precalificación.",
+      "fuentes": [
+        "MVND",
+        "NOR",
+        "ABA",
+        "EMA",
+        "PQ388",
+        "PQBE"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "DLM04",
+      "tema": "Vigencia y población",
+      "barrera": "2451/2024 art6 límite 31/12/2024; BDQ01 corrige premisa anterior. EMA indicación pulmonar MDR cuando no pueda componerse régimen eficaz por resistencia/tolerabilidad, ≥10 kg; OMS 2026 contempla RR/MDR y otras poblaciones seleccionadas. No convertir antecedente 2451 en obligación actual, no interrumpir tratamiento en curso.",
+      "fuentes": [
+        "CO24",
+        "EMA",
+        "OMS",
+        "FAQ"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "DLM05",
+      "tema": "Selección de combinación",
+      "barrera": "OMS2026 alternativa BDLLfx/C (bedaquilina, delamanid, linezolid, levofloxacina y/o clofazimina) si no elegible BPaLM. Si sensibilidad FQ desconocida, cinco fármacos mientras se obtienen resultados; sensible BDLLfx; resistencia FQ pulmonar no grave BDLC; grave no BDLC, valorar BPaLC o esquema largo individualizado (especialmente <14). No usar delamanid solo ni añadir a régimen fallido.",
+      "fuentes": [
+        "OMS",
+        "OMS26",
+        "FAQ",
+        "DST"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "DLM06",
+      "tema": "Adulto pauta y duración",
+      "barrera": "EMA 100 mg oral cada 12 h 24 semanas, con comida; extensión >24 semanas sólo si se justifica, datos limitados. OMS BEAT régimen BDLLfx/C: 100 mg cada 12 h primeras 8 semanas, luego 200 mg cada 24 h hasta 24 semanas; misma dosis diaria pero horarios distintos. 4 tabletas 50 mg/día ×168 días=672 tabletas; 36 semanas=1.008 si extensión indicada. No mezclar pautas ni asumir 26/39 semanas de pretomanid.",
+      "fuentes": [
+        "EMA",
+        "MAN",
+        "INT"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "DLM07",
+      "tema": "Duración y episodios interrumpidos",
+      "barrera": "OMS manual 2025 BDLLfx/C 24 semanas, posible extensión a 36 por criterios de programa, oportunidad de conversión/ respuesta; 24/36 semanas de dosis en máximo 7/10 meses. Si interrupciones >7 días y <1 mes compensar al final, ≥4 semanas reevaluar régimen y sensibilidad; retiro permanente de bedaquilina/delamanid/clofazimina requiere revisar esquema. No equiparar con reglas BPaL ni duplicar dosis.",
+      "fuentes": [
+        "MAN",
+        "INT",
+        "BEAT"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "DLM08",
+      "tema": "Pediatría EMA",
+      "barrera": "Bandas pediátricas 10–<20 kg 25+25 mg/día, 20–<30 50+25, 30–<50 50+50, ≥50 100+100, siempre 24 semanas según ficha; <10 sin recomendación, adultos 100+100. No inferir dosis para menores de 10kg de la formulación dispersable.",
+      "fuentes": [
+        "EMA"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "DLM09",
+      "tema": "Pediatría OMS y contraste",
+      "barrera": "TB388 3–<5 kg 25 mg/d; 5–<10 kg <3 meses 25/d, ≥3 meses 25 cada12h; 10–<16 25 cada12h; 16–<30 50 mañana/25 noche; 30–<46 <15 años 50 cada12h, ≥15 años 100 cada12h; ≥46 100 cada12h. Diferencias en 16–<20 kg, 46–<50 kg y edad 15. Niños <3kg y 3–<5 requieren experto. No activar por peso solo ni copiar recomendaciones de marca extranjera.",
+      "fuentes": [
+        "PQ388",
+        "ANN",
+        "EMA"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "DLM10",
+      "tema": "Administración por presentación",
+      "barrera": "Deltyba dispersable 25 mg: 10–15 mL agua por tableta y repetir lavado mismo volumen, ingerir mezcla completa inmediatamente. TB388 50 mg permite dispersar 10 mL y medir 5 mL para 25 mg (5mg/mL). No asumir concentración del dispersable como alícuota ni trasladar método al comprimido local desconocido. Sólo vía oral; no dilución IV. Preferir formas pediátricas adecuadas.",
+      "fuentes": [
+        "EMA",
+        "PQ388",
+        "PQBE",
+        "ANN"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "DLM11",
+      "tema": "Comida y omisiones",
+      "barrera": "EMA biodisponibilidad con alimento aproximadamente 2,7 veces; TB388 aconseja idealmente separar una hora de otros fármacos incluso antituberculosos. Si olvida dosis, tomar al recordar salvo próxima cercana; no doble. Separación, horarios y recuperación del régimen se coordinan con equipo, no imponer a productos no verificados.",
+      "fuentes": [
+        "EMA",
+        "PQ388",
+        "INT"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "DLM12",
+      "tema": "Albúmina crítica",
+      "barrera": "Contraindicación EMA/PQ albúmina <2,8 g/dL (=28 g/L), ≥2,8 y <3,4 g/dL (=34 g/L) exige vigilancia electrocardiográfica muy frecuente. En límites exactos 2,8 no es la contraindicación textual, 3,4 no cumple ese factor aislado; evaluar demás riesgos. Medir basal, repetir según curso; albúmina baja no es sólo dato nutricional. Sin acceso a análisis no seleccionar automáticamente.",
+      "fuentes": [
+        "EMA",
+        "PQ388"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "DLM13",
+      "tema": "QT basal y seguimiento",
+      "barrera": "EMA ECG basal y mensual durante tratamiento; QTcF >500 ms antes o durante no iniciar/interrumpir. Durante tratamiento QTc >450 varón o >470 mujer, vigilancia más frecuente. K/Mg/Ca anormales corregir; historia QT largo, bradicardia, arritmia, cardiopatía estructural/FE reducida, medicamentos QT. Ante síncope/palpitaciones, ECG inmediato y remisión según gravedad. No convertir 450/470 en el umbral universal de suspensión.",
+      "fuentes": [
+        "EMA",
+        "PQ388",
+        "MON"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "DLM14",
+      "tema": "QT combinado",
+      "barrera": "Metabolito DM-6705 se asocia con QT, incremento progresivo 6–10 semanas. Bedaquilina, clofazimina y quinolonas suman riesgo; EMA/PQ no recomienda moxifloxacino con delamanid. OMS esquemas con levofloxacino y monitorización. DELIBERATE 84 adultos QT basal ≤450 excluyó clofazimina, usó levofloxacino en lugar de moxi, medias +12,3/+8,6/+20,7 ms (B/D/ambos); sin eventos grado3/4 en muestra. No declarar combinación universalmente segura ni sustituir FQ sin sensibilidad.",
+      "fuentes": [
+        "EMA",
+        "PQ388",
+        "QT",
+        "OMS"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "DLM15",
+      "tema": "Interacciones",
+      "barrera": "CYP3A4: rifampicina reduce exposición hasta45% (EMA); inductores potentes contraindicados (carbamazepina, revisar otros). Efavirenz no reducción clínicamente relevante de delamanid en estudio, distinto de bedaquilina/pretomanid; no trasladar regla aislada al régimen. Lopinavir/ritonavir +30% exposición DM-6705, vigilancia ECG muy frecuente. Etambutol exposición +25% relevancia incierta. No ajustar dosis empíricamente ni cambiar ART sin equipo.",
+      "fuentes": [
+        "EMA",
+        "PQ388"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "DLM16",
+      "tema": "Insuficiencia orgánica",
+      "barrera": "EMA/PQ sin ajuste renal leve/moderada o hepática leve; grave renal no recomendado; hepática moderada/grave no recomendada. Mayores >65 datos limitados. No aplicar umbral renal arbitrario ni extrapolar las reglas de bedaquilina. Vigilar nutrición, electrolitos, función hepática/renal, fármacos acompañantes.",
+      "fuentes": [
+        "EMA",
+        "PQ388",
+        "MON"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "DLM17",
+      "tema": "Embarazo y lactancia",
+      "barrera": "EMA/PQ desaconseja gestación/lactancia (toxicidad reproductiva animal, evidencia humana limitada); OMS2026 BDLLfx/C puede considerarse gestantes/lactantes y <14, BEAT incluyó ≥6 años y gestantes/lactantes. No equivale a autorización local o ausencia de riesgo; decisión individual multidisciplinaria, sin suspender lactancia o tratamiento automáticamente.",
+      "fuentes": [
+        "EMA",
+        "PQ388",
+        "OMS",
+        "FAQ",
+        "BEAT"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "DLM18",
+      "tema": "Resistencia, reacción paradójica y seguridad",
+      "barrera": "Delamanid y pretomanid resistencia cruzada in vitro por activación compartida; exposición previa ≥1 mes y sensibilidad específica antes de régimen. No asumir resistencia o sensibilidad por clase. Si empeora tras mejoría, diferenciar reacción paradójica de fracaso, adherencia, resistencia y complicación; no cambiar régimen por imagen aislada. Vigilar síntomas neuropsiquiátricos especialmente en niños con cicloserina.",
+      "fuentes": [
+        "EMA",
+        "PQ388",
+        "DST",
+        "OMS"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "DLM19",
+      "tema": "Evidencia delamanid y BEAT",
+      "barrera": "EMA ensayo204 conversión a 2 meses 64/141 frente37/125 (45,4/29,6%); ensayo213 mediana51 vs57 días p0,0562 y conversión seis meses198/226 vs87/101 (87,6/86,1%), no estatísticamente diferente. BEAT fase3 403 aleatorizados, diferencia ajustada −0,2 puntos (IC95 −6,9 a6,5), no inferioridad de estrategia; RAM grado≥3 63/202 vs74/200. No atribuir efecto a monoterapia ni extrapolar a cualquier gravedad.",
+      "fuentes": [
+        "EMA",
+        "EMAR",
+        "BEAT"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "DLM20",
+      "tema": "endTB-Q y enlace territorial",
+      "barrera": "endTB-Q pre-XDR pulmonar ≥15, asignación 24 semanas limitada/39 extensa; 141/163 vs75/84 favorables (mITT 87/89%), análisis por protocolo138/157 vs71/76 (88/93%), IC ajustado −12,8 a5,9 con margen −12: no confirmó no inferioridad global. Sustenta estratificación OMS 2026, no extender BDLC grave automáticamente. En baja complejidad coordinar programa, sensibilidad, ECG y albúmina/electrolitos, hemograma/hígado/riñón, cultivo, farmacovigilancia, remisión y continuidad; sin recursos no improvisar.",
+      "fuentes": [
+        "ENDQ",
+        "OMS26",
+        "END",
+        "MON",
+        "FAR",
+        "PN"
+      ],
+      "estado": "pendiente de validación"
+    }
+  ],
+  "barreras": {
+    "DLM01": false,
+    "DLM02": false,
+    "DLM03": false,
+    "DLM04": false,
+    "DLM05": false,
+    "DLM06": false,
+    "DLM07": false,
+    "DLM08": false,
+    "DLM09": false,
+    "DLM10": false,
+    "DLM11": false,
+    "DLM12": false,
+    "DLM13": false,
+    "DLM14": false,
+    "DLM15": false,
+    "DLM16": false,
+    "DLM17": false,
+    "DLM18": false,
+    "DLM19": false,
+    "DLM20": false
+  },
+  "fuentes": {
+    "CUM": {
+      "titulo": "INVIMA CUM consulta ATC, principio y nombres",
+      "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+      "consulta": "2027-01-02"
+    },
+    "VIG": {
+      "titulo": "INVIMA noviembre 2026 vigentes",
+      "url": "https://www.invima.gov.co/biblioteca/download/146422",
+      "consulta": "2027-01-02"
+    },
+    "TEMP": {
+      "titulo": "INVIMA noviembre no comercializados temporalmente",
+      "url": "https://www.invima.gov.co/biblioteca/download/146420",
+      "consulta": "2027-01-02"
+    },
+    "REN": {
+      "titulo": "INVIMA noviembre renovación",
+      "url": "https://www.invima.gov.co/biblioteca/download/146417",
+      "consulta": "2027-01-02"
+    },
+    "DEN": {
+      "titulo": "INVIMA noviembre negados",
+      "url": "https://www.invima.gov.co/biblioteca/download/146418",
+      "consulta": "2027-01-02"
+    },
+    "VEN": {
+      "titulo": "INVIMA noviembre vencidos",
+      "url": "https://www.invima.gov.co/biblioteca/download/146421",
+      "consulta": "2027-01-02"
+    },
+    "CAN": {
+      "titulo": "INVIMA noviembre cancelados",
+      "url": "https://www.invima.gov.co/biblioteca/download/146416",
+      "consulta": "2027-01-02"
+    },
+    "SUS": {
+      "titulo": "INVIMA noviembre suspendidos",
+      "url": "https://www.invima.gov.co/biblioteca/download/146419",
+      "consulta": "2027-01-02"
+    },
+    "MVND": {
+      "titulo": "INVIMA vitales no disponibles 12/11/2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146189",
+      "consulta": "2027-01-02"
+    },
+    "NOR": {
+      "titulo": "INVIMA normas antiinfecciosos septiembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/145976",
+      "consulta": "2027-01-02"
+    },
+    "ABA": {
+      "titulo": "INVIMA seguimiento diciembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146502",
+      "consulta": "2027-01-02"
+    },
+    "CO17": {
+      "titulo": "MinSalud informe medicamentos esenciales 2017 p.23 n.32",
+      "url": "https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/VP/RBC/informe-medicamentos-esenciales.pdf#page=23",
+      "consulta": "2027-01-02"
+    },
+    "CO26": {
+      "titulo": "MinSalud Res2765/2025 anexo4 p149 n9",
+      "url": "https://www.minsalud.gov.co/Normatividad_Nuevo/Resoluci%C3%B3n%20No%202765%20de%202025.pdf#page=149",
+      "consulta": "2027-01-02"
+    },
+    "CO24": {
+      "titulo": "MinSalud Res2451/2024 art6 límite 31/12/2024",
+      "url": "https://www.minsalud.gov.co/Normatividad_Nuevo/Resoluci%C3%B3n%20No%202451%20de%202024.pdf#page=8",
+      "consulta": "2027-01-02"
+    },
+    "CORTE": {
+      "titulo": "Corte Constitucional Auto1175/2025 tabla2 reporte MSPS febrero2024",
+      "url": "https://www.corteconstitucional.gov.co/relatoria/autos/2025/a1175-25.htm",
+      "consulta": "2027-01-02"
+    },
+    "PN": {
+      "titulo": "MinSalud Programa Nacional TB, compra centralizada",
+      "url": "https://minsalud.gov.co/salud/publica/PET/Paginas/Tuberculosis.aspx",
+      "consulta": "2027-01-02"
+    },
+    "EMA": {
+      "titulo": "EMA Deltyba 50/25 mg, fichas españolas §§4.1–4.6,5.1–5.2",
+      "url": "https://www.ema.europa.eu/es/documents/product-information/deltyba-epar-product-information_es.pdf",
+      "consulta": "2027-01-02"
+    },
+    "EMAR": {
+      "titulo": "EMA evaluación renovación R-0000293774 2026 p.12",
+      "url": "https://www.ema.europa.eu/en/documents/variation-report/deltyba-r-0000293774-epar-assessment-report_en.pdf#page=12",
+      "consulta": "2027-01-02"
+    },
+    "PQ388": {
+      "titulo": "WHO-PQ Mylan TB388 50mg, WHOPAR parte 4 diciembre2022 sección6 junio2025",
+      "url": "https://extranet.who.int/prequal/sites/default/files/whopar_files/TB388part4v1_0.pdf",
+      "consulta": "2027-01-02"
+    },
+    "PQBE": {
+      "titulo": "OMS nota bioequivalencia delamanid julio2025",
+      "url": "https://extranet.who.int/prequal/sites/default/files/document_files/BE_Delamanid_July2025.pdf",
+      "consulta": "2027-01-02"
+    },
+    "OMS": {
+      "titulo": "OMS módulo4 segunda edición 25/09/2026 ISBN9789240125124",
+      "url": "https://www.who.int/publications/i/item/9789240125124",
+      "consulta": "2027-01-02"
+    },
+    "OMS26": {
+      "titulo": "OMS 30/09/2026 actualizaciones pre-XDR grave/no grave",
+      "url": "https://www.who.int/news/item/30-09-2026-who-updates-guidelines-on-drug-resistant-tuberculosis-and-palliative-care",
+      "consulta": "2027-01-02"
+    },
+    "FAQ": {
+      "titulo": "OMS diciembre2026 selección de esquemas resistentes",
+      "url": "https://www.who.int/news-room/questions-and-answers/item/tuberculosis-multidrug-resistant-tuberculosis-%28MDR-TB%29",
+      "consulta": "2027-01-02"
+    },
+    "MAN": {
+      "titulo": "OMS manual operativo 2025 p108 posología BDLLfx/C",
+      "url": "https://tbksp.who.int/sites/default/files/2025-06/3332%20HANDBOOK%20Module%204%20210525%20ACCESSIBLE%20ELECTRONIC.pdf#page=108",
+      "consulta": "2027-01-02"
+    },
+    "INT": {
+      "titulo": "OMS manual operativo 2025 p110 interrupciones BDLLfx/C",
+      "url": "https://iris.who.int/bitstream/handle/10665/381095/9789240108141-eng.pdf?sequence=1#page=110",
+      "consulta": "2027-01-02"
+    },
+    "ANN": {
+      "titulo": "OMS manual pediátrico anexo6 bandas de peso",
+      "url": "https://hth-ksp.who.int/tb/operational-handbooks/children-and-adolescents/module-5-management-of-tuberculosis-in-children-and-adolescents/content?id=2033",
+      "consulta": "2027-01-02"
+    },
+    "DST": {
+      "titulo": "OMS algoritmo 2 sensibilidad segunda línea",
+      "url": "https://tbksp.who.int/en/node/3148",
+      "consulta": "2027-01-02"
+    },
+    "MON": {
+      "titulo": "OMS seguimiento regímenes resistentes",
+      "url": "https://tbksp.who.int/en/node/3040",
+      "consulta": "2027-01-02"
+    },
+    "FAR": {
+      "titulo": "OMS farmacovigilancia activa",
+      "url": "https://tbksp.who.int/en/node/3052",
+      "consulta": "2027-01-02"
+    },
+    "QT": {
+      "titulo": "ACTG A5343 DELIBERATE ensayo fase2 PMID33587897",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33587897/",
+      "consulta": "2027-01-02"
+    },
+    "BEAT": {
+      "titulo": "BEAT Tuberculosis NEJM 2026 DOI10.1056/NEJMoa2503687",
+      "url": "https://doi.org/10.1056/NEJMoa2503687",
+      "consulta": "2027-01-02"
+    },
+    "ENDQ": {
+      "titulo": "endTB-Q ensayo fase3 PMID40683298",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40683298/",
+      "consulta": "2027-01-02"
+    },
+    "END": {
+      "titulo": "endTB NEJM DOI10.1056/NEJMoa2400327",
+      "url": "https://doi.org/10.1056/NEJMoa2400327",
+      "consulta": "2027-01-02"
+    }
+  }
+}
