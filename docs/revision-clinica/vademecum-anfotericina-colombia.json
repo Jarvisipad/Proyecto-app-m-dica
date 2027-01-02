@@ -1,0 +1,1277 @@
+{
+  "version": 1,
+  "fecha": "2027-01-02",
+  "padre": "e965bacc70ab5f3e0966bac1cf7afabc03bd5c21",
+  "solo_documental": true,
+  "aprobado": false,
+  "dosis_activadas": false,
+  "motor_modificado": false,
+  "rutas": [
+    [
+      "Consulta externa",
+      "Infecciones y exposiciones",
+      "Leishmaniasis"
+    ],
+    [
+      "Salud territorial",
+      "Vectores",
+      "Leishmaniasis"
+    ]
+  ],
+  "conteo": {
+    "raw": 72,
+    "control": 72,
+    "alterno": 10,
+    "hydrate": 72,
+    "cum": 32,
+    "activos": 23,
+    "muestras": 0,
+    "expedientes": 6,
+    "historicos": 10,
+    "nuevos_acumulado": [
+      6,
+      32,
+      23,
+      1
+    ]
+  },
+  "productos": [
+    {
+      "cum": "19990851-1",
+      "expediente": "19990851",
+      "producto": "AMFOTERICINA B 50 MG",
+      "registro": "INVIMA 2009M-0009237",
+      "titular": "VITALIS S.A.C.I.",
+      "principio": "AMFOTERICINA B",
+      "mg": 50,
+      "unidades": 1,
+      "via": "INTRAVENOSA",
+      "forma": "POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "unidad": "FRASCO AMPOLLA POR 5 ML.",
+      "estado": "Activo",
+      "muestra": "No",
+      "formulacion": "convencional probable, excipiente no confirmado",
+      "roles": [
+        "FABRICANTE: VITALIS S.A.C.I. PLANTA 8"
+      ],
+      "stock": false,
+      "inserto_final": false
+    },
+    {
+      "cum": "19990851-2",
+      "expediente": "19990851",
+      "producto": "AMFOTERICINA B 50 MG",
+      "registro": "INVIMA 2009M-0009237",
+      "titular": "VITALIS S.A.C.I.",
+      "principio": "AMFOTERICINA B",
+      "mg": 50,
+      "unidades": 2,
+      "via": "INTRAVENOSA",
+      "forma": "POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "unidad": "FRASCO AMPOLLA POR 5 ML.",
+      "estado": "Activo",
+      "muestra": "No",
+      "formulacion": "convencional probable, excipiente no confirmado",
+      "roles": [
+        "FABRICANTE: VITALIS S.A.C.I. PLANTA 8"
+      ],
+      "stock": false,
+      "inserto_final": false
+    },
+    {
+      "cum": "19990851-3",
+      "expediente": "19990851",
+      "producto": "AMFOTERICINA B 50 MG",
+      "registro": "INVIMA 2009M-0009237",
+      "titular": "VITALIS S.A.C.I.",
+      "principio": "AMFOTERICINA B",
+      "mg": 50,
+      "unidades": 3,
+      "via": "INTRAVENOSA",
+      "forma": "POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "unidad": "FRASCO AMPOLLA POR 5 ML.",
+      "estado": "Activo",
+      "muestra": "No",
+      "formulacion": "convencional probable, excipiente no confirmado",
+      "roles": [
+        "FABRICANTE: VITALIS S.A.C.I. PLANTA 8"
+      ],
+      "stock": false,
+      "inserto_final": false
+    },
+    {
+      "cum": "19990851-4",
+      "expediente": "19990851",
+      "producto": "AMFOTERICINA B 50 MG",
+      "registro": "INVIMA 2009M-0009237",
+      "titular": "VITALIS S.A.C.I.",
+      "principio": "AMFOTERICINA B",
+      "mg": 50,
+      "unidades": 5,
+      "via": "INTRAVENOSA",
+      "forma": "POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "unidad": "FRASCO AMPOLLA POR 5 ML.",
+      "estado": "Activo",
+      "muestra": "No",
+      "formulacion": "convencional probable, excipiente no confirmado",
+      "roles": [
+        "FABRICANTE: VITALIS S.A.C.I. PLANTA 8"
+      ],
+      "stock": false,
+      "inserto_final": false
+    },
+    {
+      "cum": "19990851-5",
+      "expediente": "19990851",
+      "producto": "AMFOTERICINA B 50 MG",
+      "registro": "INVIMA 2009M-0009237",
+      "titular": "VITALIS S.A.C.I.",
+      "principio": "AMFOTERICINA B",
+      "mg": 50,
+      "unidades": 6,
+      "via": "INTRAVENOSA",
+      "forma": "POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "unidad": "FRASCO AMPOLLA POR 5 ML.",
+      "estado": "Activo",
+      "muestra": "No",
+      "formulacion": "convencional probable, excipiente no confirmado",
+      "roles": [
+        "FABRICANTE: VITALIS S.A.C.I. PLANTA 8"
+      ],
+      "stock": false,
+      "inserto_final": false
+    },
+    {
+      "cum": "19990851-6",
+      "expediente": "19990851",
+      "producto": "AMFOTERICINA B 50 MG",
+      "registro": "INVIMA 2009M-0009237",
+      "titular": "VITALIS S.A.C.I.",
+      "principio": "AMFOTERICINA B",
+      "mg": 50,
+      "unidades": 10,
+      "via": "INTRAVENOSA",
+      "forma": "POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "unidad": "FRASCO AMPOLLA POR 5 ML.",
+      "estado": "Activo",
+      "muestra": "No",
+      "formulacion": "convencional probable, excipiente no confirmado",
+      "roles": [
+        "FABRICANTE: VITALIS S.A.C.I. PLANTA 8"
+      ],
+      "stock": false,
+      "inserto_final": false
+    },
+    {
+      "cum": "19990851-7",
+      "expediente": "19990851",
+      "producto": "AMFOTERICINA B 50 MG",
+      "registro": "INVIMA 2009M-0009237",
+      "titular": "VITALIS S.A.C.I.",
+      "principio": "AMFOTERICINA B",
+      "mg": 50,
+      "unidades": 20,
+      "via": "INTRAVENOSA",
+      "forma": "POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "unidad": "FRASCO AMPOLLA POR 5 ML.",
+      "estado": "Activo",
+      "muestra": "No",
+      "formulacion": "convencional probable, excipiente no confirmado",
+      "roles": [
+        "FABRICANTE: VITALIS S.A.C.I. PLANTA 8"
+      ],
+      "stock": false,
+      "inserto_final": false
+    },
+    {
+      "cum": "19990851-8",
+      "expediente": "19990851",
+      "producto": "AMFOTERICINA B 50 MG",
+      "registro": "INVIMA 2009M-0009237",
+      "titular": "VITALIS S.A.C.I.",
+      "principio": "AMFOTERICINA B",
+      "mg": 50,
+      "unidades": 25,
+      "via": "INTRAVENOSA",
+      "forma": "POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "unidad": "FRASCO AMPOLLA POR 5 ML.",
+      "estado": "Activo",
+      "muestra": "No",
+      "formulacion": "convencional probable, excipiente no confirmado",
+      "roles": [
+        "FABRICANTE: VITALIS S.A.C.I. PLANTA 8"
+      ],
+      "stock": false,
+      "inserto_final": false
+    },
+    {
+      "cum": "19990851-9",
+      "expediente": "19990851",
+      "producto": "AMFOTERICINA B 50 MG",
+      "registro": "INVIMA 2009M-0009237",
+      "titular": "VITALIS S.A.C.I.",
+      "principio": "AMFOTERICINA B",
+      "mg": 50,
+      "unidades": 50,
+      "via": "INTRAVENOSA",
+      "forma": "POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "unidad": "FRASCO AMPOLLA POR 5 ML.",
+      "estado": "Activo",
+      "muestra": "No",
+      "formulacion": "convencional probable, excipiente no confirmado",
+      "roles": [
+        "FABRICANTE: VITALIS S.A.C.I. PLANTA 8"
+      ],
+      "stock": false,
+      "inserto_final": false
+    },
+    {
+      "cum": "19990851-10",
+      "expediente": "19990851",
+      "producto": "AMFOTERICINA B 50 MG",
+      "registro": "INVIMA 2009M-0009237",
+      "titular": "VITALIS S.A.C.I.",
+      "principio": "AMFOTERICINA B",
+      "mg": 50,
+      "unidades": 100,
+      "via": "INTRAVENOSA",
+      "forma": "POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "unidad": "FRASCO AMPOLLA POR 5 ML.",
+      "estado": "Activo",
+      "muestra": "No",
+      "formulacion": "convencional probable, excipiente no confirmado",
+      "roles": [
+        "FABRICANTE: VITALIS S.A.C.I. PLANTA 8"
+      ],
+      "stock": false,
+      "inserto_final": false
+    },
+    {
+      "cum": "20049640-1",
+      "expediente": "20049640",
+      "producto": "AMBISOME®",
+      "registro": "INVIMA 2021M-0014480-R1",
+      "titular": "GILEAD SCIENCES. INC.",
+      "principio": "ANFOTERICINA B LIPOSOMAL",
+      "mg": 50,
+      "unidades": 1,
+      "via": "INTRAVENOSA",
+      "forma": "POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "unidad": "VIAL",
+      "estado": "Activo",
+      "muestra": "No",
+      "formulacion": "liposomal",
+      "roles": [
+        "IMPORTADOR: STENDHAL COLOMBIA S.A.S",
+        "FABRICANTE: JUBILANT HOLLISTERSTIER LLC",
+        "FABRICANTE: GILEAD SCIENCES. INC."
+      ],
+      "stock": false,
+      "inserto_final": false
+    },
+    {
+      "cum": "20049640-2",
+      "expediente": "20049640",
+      "producto": "AMBISOME®",
+      "registro": "INVIMA 2021M-0014480-R1",
+      "titular": "GILEAD SCIENCES. INC.",
+      "principio": "ANFOTERICINA B LIPOSOMAL",
+      "mg": 50,
+      "unidades": 1,
+      "via": "INTRAVENOSA",
+      "forma": "POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "unidad": "VIAL",
+      "estado": "Activo",
+      "muestra": "No",
+      "formulacion": "liposomal",
+      "roles": [
+        "FABRICANTE: GILEAD SCIENCES. INC.",
+        "IMPORTADOR: STENDHAL COLOMBIA S.A.S",
+        "FABRICANTE: JUBILANT HOLLISTERSTIER LLC"
+      ],
+      "stock": false,
+      "inserto_final": false
+    },
+    {
+      "cum": "20049640-3",
+      "expediente": "20049640",
+      "producto": "AMBISOME®",
+      "registro": "INVIMA 2021M-0014480-R1",
+      "titular": "GILEAD SCIENCES. INC.",
+      "principio": "ANFOTERICINA B LIPOSOMAL",
+      "mg": 50,
+      "unidades": 1,
+      "via": "INTRAVENOSA",
+      "forma": "POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "unidad": "VIAL",
+      "estado": "Inactivo",
+      "muestra": "No",
+      "formulacion": "liposomal",
+      "roles": [
+        "IMPORTADOR: STENDHAL COLOMBIA S.A.S",
+        "FABRICANTE: GILEAD SCIENCES. INC.",
+        "FABRICANTE: JUBILANT HOLLISTERSTIER LLC"
+      ],
+      "stock": false,
+      "inserto_final": false
+    },
+    {
+      "cum": "20049640-4",
+      "expediente": "20049640",
+      "producto": "AMBISOME®",
+      "registro": "INVIMA 2021M-0014480-R1",
+      "titular": "GILEAD SCIENCES. INC.",
+      "principio": "ANFOTERICINA B LIPOSOMAL",
+      "mg": 50,
+      "unidades": 1,
+      "via": "INTRAVENOSA",
+      "forma": "POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "unidad": "VIAL",
+      "estado": "Inactivo",
+      "muestra": "No",
+      "formulacion": "liposomal",
+      "roles": [
+        "FABRICANTE: JUBILANT HOLLISTERSTIER LLC",
+        "FABRICANTE: GILEAD SCIENCES. INC.",
+        "IMPORTADOR: STENDHAL COLOMBIA S.A.S"
+      ],
+      "stock": false,
+      "inserto_final": false
+    },
+    {
+      "cum": "20049640-5",
+      "expediente": "20049640",
+      "producto": "AMBISOME®",
+      "registro": "INVIMA 2021M-0014480-R1",
+      "titular": "GILEAD SCIENCES. INC.",
+      "principio": "ANFOTERICINA B LIPOSOMAL",
+      "mg": 50,
+      "unidades": 10,
+      "via": "INTRAVENOSA",
+      "forma": "POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "unidad": "VIAL",
+      "estado": "Activo",
+      "muestra": "No",
+      "formulacion": "liposomal",
+      "roles": [
+        "FABRICANTE: JUBILANT HOLLISTERSTIER LLC",
+        "IMPORTADOR: STENDHAL COLOMBIA S.A.S",
+        "FABRICANTE: GILEAD SCIENCES. INC."
+      ],
+      "stock": false,
+      "inserto_final": false
+    },
+    {
+      "cum": "20049640-6",
+      "expediente": "20049640",
+      "producto": "AMBISOME®",
+      "registro": "INVIMA 2021M-0014480-R1",
+      "titular": "GILEAD SCIENCES. INC.",
+      "principio": "ANFOTERICINA B LIPOSOMAL",
+      "mg": 50,
+      "unidades": 10,
+      "via": "INTRAVENOSA",
+      "forma": "POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "unidad": "VIAL",
+      "estado": "Activo",
+      "muestra": "No",
+      "formulacion": "liposomal",
+      "roles": [
+        "FABRICANTE: JUBILANT HOLLISTERSTIER LLC",
+        "FABRICANTE: GILEAD SCIENCES. INC.",
+        "IMPORTADOR: STENDHAL COLOMBIA S.A.S"
+      ],
+      "stock": false,
+      "inserto_final": false
+    },
+    {
+      "cum": "20049640-7",
+      "expediente": "20049640",
+      "producto": "AMBISOME®",
+      "registro": "INVIMA 2021M-0014480-R1",
+      "titular": "GILEAD SCIENCES. INC.",
+      "principio": "ANFOTERICINA B LIPOSOMAL",
+      "mg": 50,
+      "unidades": 10,
+      "via": "INTRAVENOSA",
+      "forma": "POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "unidad": "VIAL",
+      "estado": "Inactivo",
+      "muestra": "No",
+      "formulacion": "liposomal",
+      "roles": [
+        "FABRICANTE: GILEAD SCIENCES. INC.",
+        "FABRICANTE: JUBILANT HOLLISTERSTIER LLC",
+        "IMPORTADOR: STENDHAL COLOMBIA S.A.S"
+      ],
+      "stock": false,
+      "inserto_final": false
+    },
+    {
+      "cum": "20049640-8",
+      "expediente": "20049640",
+      "producto": "AMBISOME®",
+      "registro": "INVIMA 2021M-0014480-R1",
+      "titular": "GILEAD SCIENCES. INC.",
+      "principio": "ANFOTERICINA B LIPOSOMAL",
+      "mg": 50,
+      "unidades": 10,
+      "via": "INTRAVENOSA",
+      "forma": "POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "unidad": "VIAL",
+      "estado": "Inactivo",
+      "muestra": "No",
+      "formulacion": "liposomal",
+      "roles": [
+        "FABRICANTE: GILEAD SCIENCES. INC.",
+        "FABRICANTE: JUBILANT HOLLISTERSTIER LLC",
+        "IMPORTADOR: STENDHAL COLOMBIA S.A.S"
+      ],
+      "stock": false,
+      "inserto_final": false
+    },
+    {
+      "cum": "20049640-9",
+      "expediente": "20049640",
+      "producto": "AMBISOME®",
+      "registro": "INVIMA 2021M-0014480-R1",
+      "titular": "GILEAD SCIENCES. INC.",
+      "principio": "ANFOTERICINA B LIPOSOMAL",
+      "mg": 50,
+      "unidades": 10,
+      "via": "INTRAVENOSA",
+      "forma": "POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "unidad": "VIAL",
+      "estado": "Activo",
+      "muestra": "No",
+      "formulacion": "liposomal",
+      "roles": [
+        "FABRICANTE: GILEAD SCIENCES. INC.",
+        "IMPORTADOR: STENDHAL COLOMBIA S.A.S",
+        "FABRICANTE: JUBILANT HOLLISTERSTIER LLC"
+      ],
+      "stock": false,
+      "inserto_final": false
+    },
+    {
+      "cum": "20049640-10",
+      "expediente": "20049640",
+      "producto": "AMBISOME®",
+      "registro": "INVIMA 2021M-0014480-R1",
+      "titular": "GILEAD SCIENCES. INC.",
+      "principio": "ANFOTERICINA B LIPOSOMAL",
+      "mg": 50,
+      "unidades": 10,
+      "via": "INTRAVENOSA",
+      "forma": "POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "unidad": "VIAL",
+      "estado": "Activo",
+      "muestra": "No",
+      "formulacion": "liposomal",
+      "roles": [
+        "FABRICANTE: JUBILANT HOLLISTERSTIER LLC",
+        "IMPORTADOR: STENDHAL COLOMBIA S.A.S",
+        "FABRICANTE: GILEAD SCIENCES. INC."
+      ],
+      "stock": false,
+      "inserto_final": false
+    },
+    {
+      "cum": "20049640-11",
+      "expediente": "20049640",
+      "producto": "AMBISOME®",
+      "registro": "INVIMA 2021M-0014480-R1",
+      "titular": "GILEAD SCIENCES. INC.",
+      "principio": "ANFOTERICINA B LIPOSOMAL",
+      "mg": 50,
+      "unidades": 10,
+      "via": "INTRAVENOSA",
+      "forma": "POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "unidad": "VIAL",
+      "estado": "Activo",
+      "muestra": "No",
+      "formulacion": "liposomal",
+      "roles": [
+        "FABRICANTE: GILEAD SCIENCES. INC.",
+        "FABRICANTE: JUBILANT HOLLISTERSTIER LLC",
+        "IMPORTADOR: STENDHAL COLOMBIA S.A.S"
+      ],
+      "stock": false,
+      "inserto_final": false
+    },
+    {
+      "cum": "20049640-12",
+      "expediente": "20049640",
+      "producto": "AMBISOME®",
+      "registro": "INVIMA 2021M-0014480-R1",
+      "titular": "GILEAD SCIENCES. INC.",
+      "principio": "ANFOTERICINA B LIPOSOMAL",
+      "mg": 50,
+      "unidades": 10,
+      "via": "INTRAVENOSA",
+      "forma": "POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "unidad": "VIAL",
+      "estado": "Inactivo",
+      "muestra": "No",
+      "formulacion": "liposomal",
+      "roles": [
+        "FABRICANTE: GILEAD SCIENCES. INC.",
+        "FABRICANTE: JUBILANT HOLLISTERSTIER LLC",
+        "IMPORTADOR: STENDHAL COLOMBIA S.A.S"
+      ],
+      "stock": false,
+      "inserto_final": false
+    },
+    {
+      "cum": "20049640-13",
+      "expediente": "20049640",
+      "producto": "AMBISOME®",
+      "registro": "INVIMA 2021M-0014480-R1",
+      "titular": "GILEAD SCIENCES. INC.",
+      "principio": "ANFOTERICINA B LIPOSOMAL",
+      "mg": 50,
+      "unidades": 10,
+      "via": "INTRAVENOSA",
+      "forma": "POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "unidad": "VIAL",
+      "estado": "Inactivo",
+      "muestra": "No",
+      "formulacion": "liposomal",
+      "roles": [
+        "FABRICANTE: JUBILANT HOLLISTERSTIER LLC",
+        "IMPORTADOR: STENDHAL COLOMBIA S.A.S",
+        "FABRICANTE: GILEAD SCIENCES. INC."
+      ],
+      "stock": false,
+      "inserto_final": false
+    },
+    {
+      "cum": "20049640-14",
+      "expediente": "20049640",
+      "producto": "AMBISOME®",
+      "registro": "INVIMA 2021M-0014480-R1",
+      "titular": "GILEAD SCIENCES. INC.",
+      "principio": "ANFOTERICINA B LIPOSOMAL",
+      "mg": 50,
+      "unidades": 10,
+      "via": "INTRAVENOSA",
+      "forma": "POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "unidad": "VIAL",
+      "estado": "Inactivo",
+      "muestra": "No",
+      "formulacion": "liposomal",
+      "roles": [
+        "FABRICANTE: GILEAD SCIENCES. INC.",
+        "IMPORTADOR: STENDHAL COLOMBIA S.A.S",
+        "FABRICANTE: JUBILANT HOLLISTERSTIER LLC"
+      ],
+      "stock": false,
+      "inserto_final": false
+    },
+    {
+      "cum": "20049640-15",
+      "expediente": "20049640",
+      "producto": "AMBISOME®",
+      "registro": "INVIMA 2021M-0014480-R1",
+      "titular": "GILEAD SCIENCES. INC.",
+      "principio": "ANFOTERICINA B LIPOSOMAL",
+      "mg": 50,
+      "unidades": 1,
+      "via": "INTRAVENOSA",
+      "forma": "POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "unidad": "VIAL",
+      "estado": "Activo",
+      "muestra": "No",
+      "formulacion": "liposomal",
+      "roles": [
+        "IMPORTADOR: STENDHAL COLOMBIA S.A.S",
+        "FABRICANTE: JUBILANT HOLLISTERSTIER LLC",
+        "FABRICANTE: GILEAD SCIENCES. INC."
+      ],
+      "stock": false,
+      "inserto_final": false
+    },
+    {
+      "cum": "20049640-16",
+      "expediente": "20049640",
+      "producto": "AMBISOME®",
+      "registro": "INVIMA 2021M-0014480-R1",
+      "titular": "GILEAD SCIENCES. INC.",
+      "principio": "ANFOTERICINA B LIPOSOMAL",
+      "mg": 50,
+      "unidades": 1,
+      "via": "INTRAVENOSA",
+      "forma": "POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "unidad": "VIAL",
+      "estado": "Inactivo",
+      "muestra": "No",
+      "formulacion": "liposomal",
+      "roles": [
+        "FABRICANTE: JUBILANT HOLLISTERSTIER LLC",
+        "IMPORTADOR: STENDHAL COLOMBIA S.A.S",
+        "FABRICANTE: GILEAD SCIENCES. INC."
+      ],
+      "stock": false,
+      "inserto_final": false
+    },
+    {
+      "cum": "20049640-17",
+      "expediente": "20049640",
+      "producto": "AMBISOME®",
+      "registro": "INVIMA 2021M-0014480-R1",
+      "titular": "GILEAD SCIENCES. INC.",
+      "principio": "ANFOTERICINA B LIPOSOMAL",
+      "mg": 50,
+      "unidades": 10,
+      "via": "INTRAVENOSA",
+      "forma": "POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "unidad": "VIAL",
+      "estado": "Activo",
+      "muestra": "No",
+      "formulacion": "liposomal",
+      "roles": [
+        "FABRICANTE: GILEAD SCIENCES. INC.",
+        "FABRICANTE: JUBILANT HOLLISTERSTIER LLC",
+        "IMPORTADOR: STENDHAL COLOMBIA S.A.S"
+      ],
+      "stock": false,
+      "inserto_final": false
+    },
+    {
+      "cum": "20049640-18",
+      "expediente": "20049640",
+      "producto": "AMBISOME®",
+      "registro": "INVIMA 2021M-0014480-R1",
+      "titular": "GILEAD SCIENCES. INC.",
+      "principio": "ANFOTERICINA B LIPOSOMAL",
+      "mg": 50,
+      "unidades": 10,
+      "via": "INTRAVENOSA",
+      "forma": "POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "unidad": "VIAL",
+      "estado": "Inactivo",
+      "muestra": "No",
+      "formulacion": "liposomal",
+      "roles": [
+        "FABRICANTE: JUBILANT HOLLISTERSTIER LLC",
+        "IMPORTADOR: STENDHAL COLOMBIA S.A.S",
+        "FABRICANTE: GILEAD SCIENCES. INC."
+      ],
+      "stock": false,
+      "inserto_final": false
+    },
+    {
+      "cum": "20081871-1",
+      "expediente": "20081871",
+      "producto": "AMPHOLIP ® 100MG/20ML",
+      "registro": "INVIMA 2021M-0016473-R1",
+      "titular": "BHARAT SERUM & VACCINES LIMITED",
+      "principio": "ANFOTERICINA B (MICRONIZADA)",
+      "mg": 100,
+      "unidades": 1,
+      "via": "INTRAVENOSA",
+      "forma": "SUSPENSION INYECTABLE",
+      "unidad": "CADA FRASCO VIAL",
+      "estado": "Activo",
+      "muestra": "No",
+      "formulacion": "complejo lipídico probable, verificar formulación exacta",
+      "roles": [
+        "IMPORTADOR: PHARMALAB PHL LABORATORIOSS.A.S.",
+        "FABRICANTE: BHARAT SERUMS AND VACCINES LIMITED"
+      ],
+      "stock": false,
+      "inserto_final": false
+    },
+    {
+      "cum": "20204367-1",
+      "expediente": "20204367",
+      "producto": "AMPHOSOM-B®",
+      "registro": "INVIMA 2025M-0022536",
+      "titular": "BHARAT SERUMS AND VACCINES LIMITED",
+      "principio": "ANFOTERICINA B LIPOSOMAL",
+      "mg": 50,
+      "unidades": 1,
+      "via": "INTRAVENOSA",
+      "forma": "POLVO LIOFILIZADO",
+      "unidad": "VIAL",
+      "estado": "Activo",
+      "muestra": "No",
+      "formulacion": "liposomal",
+      "roles": [
+        "FABRICANTE: BHARAT SERUMS AND VACCINES LIMITED",
+        "IMPORTADOR: PHARMALAB PHL LABORATORIOSS.A.S."
+      ],
+      "stock": false,
+      "inserto_final": false
+    },
+    {
+      "cum": "20257900-1",
+      "expediente": "20257900",
+      "producto": "LIMPERIC B®",
+      "registro": "INVIMA 2026M-0022638",
+      "titular": "EMCURE PHARMACEUTICALS LTD.",
+      "principio": "ANFOTERICINA B LIPOSOMAL 399.64 MG. EQUIVALENTE A ANFOTERICINA B",
+      "mg": 50,
+      "unidades": 1,
+      "via": "INFUSIÓN INTRAVENOSA",
+      "forma": "POLVO LIOFILIZADO",
+      "unidad": "VIAL",
+      "estado": "Activo",
+      "muestra": "No",
+      "formulacion": "liposomal",
+      "roles": [
+        "FABRICANTE: EMCURE PHARMACEUTICALS LIMITED",
+        "IMPORTADOR: GPC PHARMA S.A.S."
+      ],
+      "stock": false,
+      "inserto_final": false
+    },
+    {
+      "cum": "20276183-1",
+      "expediente": "20276183",
+      "producto": "FUNGIPLUS ® 50 MG POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "registro": "INVIMA 2026M-0022759",
+      "titular": "BHARAT SERUM & VACCINES LIMITED",
+      "principio": "ANFOTERICINA B (NO MICRONIZADA)",
+      "mg": 50,
+      "unidades": 1,
+      "via": "INTRAVENOSA",
+      "forma": "POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "unidad": "1 VIAL CONPOLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE",
+      "estado": "Activo",
+      "muestra": "No",
+      "formulacion": "convencional probable, excipiente no confirmado",
+      "roles": [
+        "FABRICANTE: BHARAT SERUMS AND VACCINES LIMITED",
+        "IMPORTADOR: SOLUCIONES INTEGRADAS & CONSTRUCCIONES BN S.A.S"
+      ],
+      "stock": false,
+      "inserto_final": false
+    }
+  ],
+  "historicos": [
+    [
+      "20081868",
+      "Ampholip 50/10",
+      "Temporal"
+    ],
+    [
+      "20147506",
+      "Phosome B",
+      "Temporal"
+    ],
+    [
+      "20197522",
+      "Therizyn VP",
+      "Temporal"
+    ],
+    [
+      "19968796",
+      "Amphotec 100",
+      "Negado"
+    ],
+    [
+      "19968797",
+      "Amphotec 50",
+      "Negado"
+    ],
+    [
+      "20118076",
+      "Amfotericina 50",
+      "Negado"
+    ],
+    [
+      "20002231",
+      "Fungiplus antiguo",
+      "Vencido"
+    ],
+    [
+      "20018847",
+      "Anfomyce-B",
+      "Vencido"
+    ],
+    [
+      "20060249",
+      "Ambullet",
+      "Vencido"
+    ],
+    [
+      "20081740",
+      "L-Amphoseven",
+      "Vencido"
+    ]
+  ],
+  "comparadores": {
+    "amb_mg": 50,
+    "amb_agua_ml": 12,
+    "amb_conc": 4,
+    "amb_final_ml": 12.5,
+    "amb_inf_mgml": [
+      1,
+      2
+    ],
+    "amb_filtro_trans_um": 5,
+    "amb_filtro_linea_min_um": 1,
+    "amb_inf_min": 120,
+    "amb_inf_tolerada_min": 60,
+    "complex_mg": 100,
+    "complex_ml": 20,
+    "complex_conc": 5,
+    "complex_ref_mgkg": 5,
+    "complex_rate_mgkgh": 2.5,
+    "complex_inf_mgml": [
+      1,
+      2
+    ],
+    "conv_mg": 50,
+    "conv_agua_ml": 10,
+    "conv_conc": 5,
+    "conv_inf_mgml": 0.1,
+    "conv_max_mgkg": 1.5,
+    "conv_inf_h": [
+      2,
+      6
+    ],
+    "ops_dose": 3,
+    "ops_days": 7,
+    "ops_until": 20,
+    "us_immunocompetent_days": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      14,
+      21
+    ],
+    "us_immunodep_days": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      10,
+      17,
+      24,
+      31,
+      38
+    ],
+    "us_immunodep_mgkg": 4,
+    "crypto_lipo_single": 10,
+    "crypto_conv_daily": 1,
+    "crypto_conv_days": 7,
+    "intervalo_estibogluconato_dias": 14,
+    "limperic_complejo_mg": 399.64,
+    "limperic_activo_mg": 50,
+    "stock_confirmado": false,
+    "intercambio_mg_mg": false,
+    "usar_salina_dilucion": false,
+    "usar_volumen_vial_reconstitucion": false,
+    "clasificar_conv_por_nombre": false,
+    "clasificar_ampholip_por_acta_otro_exp": false,
+    "calculo_activado": false,
+    "aplicar_etiqueta_extranjera": false,
+    "ajuste_renal_auto": false,
+    "usar_crypto_dosis_en_conv": false,
+    "mezclar_formulaciones": false,
+    "usar_regimen_africa_colombia": false,
+    "usar_399_64_como_activo": false,
+    "inserto_final_confirmado": false
+  },
+  "fuentes": {
+    "CUM": {
+      "titulo": "CUM INVIMA 02/01/2027 Colombia",
+      "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+      "alcance": "Búsqueda ATC J02AA01/A07AA07/D01AA10/G01AA03, nombres y principios; control J02AA02 y AMFOTERICINA, hidratación directa de expedientes. 72 filas de rol, 32 CUM únicos."
+    },
+    "VIG": {
+      "titulo": "INVIMA vigentes noviembre 2026 pp137,207,244,376,425,443",
+      "url": "https://www.invima.gov.co/biblioteca/download/146422",
+      "alcance": "Seis expedientes con CUM, vigentes nominales."
+    },
+    "TEMP": {
+      "titulo": "INVIMA temporales noviembre 2026 pp38,55,68",
+      "url": "https://www.invima.gov.co/biblioteca/download/146420",
+      "alcance": "Ampholip 50/10, Phosome B y Therizyn VP temporalmente no comercializados, sin CUM en consulta."
+    },
+    "EXP": {
+      "titulo": "INVIMA vencidos noviembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146421",
+      "alcance": "Fungiplus 20002231, Anfomyce-B, Ambullet y L-Amphoseven históricos. No equiparar a Fungiplus nuevo."
+    },
+    "NEG": {
+      "titulo": "INVIMA negados noviembre 2026",
+      "url": "https://www.invima.gov.co/biblioteca/download/146418",
+      "alcance": "Amphotec 50 y 100 mg, y amfotericina 20118076 negados."
+    },
+    "NORM": {
+      "titulo": "INVIMA normas diciembre 2026 pp51–52,383",
+      "url": "https://www.invima.gov.co/biblioteca/download/145976",
+      "alcance": "Presentaciones de complejo colesterol, desoxicolato, lipídica y liposomal; unidades y advertencia interacción."
+    },
+    "AB": {
+      "titulo": "INVIMA abastecimiento noviembre 2026 p6 #34",
+      "url": "https://www.invima.gov.co/biblioteca/download/146334#page=6",
+      "alcance": "Liposomal en monitorización; Gilead informa 03/06/2026, datos/proyecciones mayo–agosto 2026."
+    },
+    "MV": {
+      "titulo": "INVIMA listado vitales no disponibles noviembre 2026 p21 #18–22",
+      "url": "https://www.invima.gov.co/biblioteca/download/146189#page=21",
+      "alcance": "Exclusiones liposomal (2019) y desoxicolato (2024), no inventario de IPS."
+    },
+    "MVACT": {
+      "titulo": "Acta 01/2024 tercera parte p3",
+      "url": "https://www.invima.gov.co/biblioteca/download/124524#page=3",
+      "alcance": "Solicitud de exclusión desoxicolato 3,3 mg/mL."
+    },
+    "AMB": {
+      "titulo": "Acta 07/2018 SEMNNIMB §3.1.2.7 pp91–92",
+      "url": "https://www.invima.gov.co/invima_website/static/attachments/medicamentos_sala_especializada_medicamentos_sintesis/Acta-No-07-de-2018-SEMNNIMB.pdf#page=91",
+      "alcance": "Exp 20049640, concepto limita a toxicidad o disfunción renal que impida convencional; solicita ajuste del inserto. PDF íntegro."
+    },
+    "LIP": {
+      "titulo": "Acta 06/2016 SEMPB primera parte §3.13.73 pp92–93",
+      "url": "https://www.invima.gov.co/legacy-files/medicamentos_sala_especializada_medicamentos_sintesis/ActaNo06de2016SEMPBPRIMERAPARTE.pdf#page=92",
+      "alcance": "Exp 20081868, 50/10 suspensión complejo lipídico, no exp 100/20; remite al acta 24/2013. PDF íntegro."
+    },
+    "REF": {
+      "titulo": "Acta 02/2023 SEM novena parte p27",
+      "url": "https://mesagil.invima.gov.co/biblioteca/download/122890#page=27",
+      "alcance": "AmBisome referencia regulatoria liposomal, no intercambiabilidad automática."
+    },
+    "USL": {
+      "titulo": "DailyMed AmBisome 50 mg, actualización octubre 2026",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f7be6506-4d20-401e-a0ff-02ad7c33158a",
+      "alcance": "Comparador de preparación, infusión y dosis por indicación, no inserto CO."
+    },
+    "USC": {
+      "titulo": "DailyMed Abelcet 100 mg/20 mL",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/downloadpdffile.cfm?setId=5587db37-f21a-4a39-a319-e1077032ced9#page=11",
+      "alcance": "Complejo lipídico suspensión, 5 mg/mL, dosis y filtro exclusivos."
+    },
+    "USD": {
+      "titulo": "DailyMed amphotericin B convencional",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a0a54943-9ce4-4f3e-b681-a1a9144c16ce",
+      "alcance": "Desoxicolato 50 mg, 5 mg/mL reconstituido, 0,1 mg/mL final, prueba según producto, infusión lenta."
+    },
+    "USH": {
+      "titulo": "DailyMed Amphotec histórico",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=9b8ea543-1de8-472f-9666-34f99ca2f183",
+      "alcance": "Complejo colesteril sulfato distinto, no producto disponible."
+    },
+    "CO": {
+      "titulo": "Minsalud lineamientos leishmaniasis v4 2023 pp13,19,21–24",
+      "url": "https://observatoriosaludcauca.gov.co/wp-content/uploads/2025/10/1.-Lineamientos-leishmaniasis-2023.pdf",
+      "alcance": "Copia territorial íntegra, diferentes esquemas cutánea, mucosa y visceral."
+    },
+    "OPS": {
+      "titulo": "OPS directrices 2022 DOI 10.37774/9789275325032",
+      "url": "https://www.paho.org/es/documentos/directrices-para-tratamiento-leishmaniasis-region-americas-segunda-edicion",
+      "alcance": "Regional, inmunidad y forma."
+    },
+    "OMSP": {
+      "titulo": "OMS formulaciones pediátricas 2023 p30",
+      "url": "https://iris.who.int/bitstream/handle/10665/374270/9789240085176-eng.pdf#page=30",
+      "alcance": "Américas 3 mg/kg por 7 días hasta 20 mg/kg; no intercambiar formulaciones."
+    },
+    "OMS": {
+      "titulo": "OMS criptococosis VIH 2022",
+      "url": "https://www.who.int/publications/i/item/9789240052178/",
+      "alcance": "Inducción liposomal única 10 mg/kg en combinación, no otras formulaciones."
+    },
+    "OMS2": {
+      "titulo": "OMS manejo VIH avanzado, capítulo criptococosis",
+      "url": "https://hth-ksp.who.int/hiv/guidelines/prevention/who-guidelines-on-the-management-of-advanced-hiv-disease/content?id=1018914098628.8912",
+      "alcance": "Regímenes alternativos y vigilancia de toxicidad."
+    },
+    "AFR": {
+      "titulo": "OMS 2026 leishmaniasis visceral África oriental",
+      "url": "https://www.afro.who.int/sites/default/files/2026-08/WHO%20guidelines%20on%20leishmaniasis%20treatment-VL%20and%20PKDL-July%202026.pdf#page=15",
+      "alcance": "Recomendaciones específicas región/especie, no actualización de OPS para Colombia."
+    },
+    "WER": {
+      "titulo": "OMS WER 101-44 2026",
+      "url": "https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-44/",
+      "alcance": "Diferencia Américas y otras regiones en VIH."
+    }
+  },
+  "referencias": {
+    "R1": {
+      "archivo": "leishmaniasis-candidato-matriz-v1.json",
+      "sha": "a9c3ff0151caf66311f9f324067dd955d2ad2dc1"
+    },
+    "R2": {
+      "archivo": "vademecum-antimoniales-colombia.json",
+      "sha": "36ea24403014cd46c6742dabddcb0e89445fda5e"
+    }
+  },
+  "hallazgos": [
+    {
+      "id": "AF01",
+      "titulo": "Reconciliación nominal",
+      "barrera": "72 filas de roles (54 AmBisome corresponden a 18 CUM), 32 únicos, 23 activos no muestra, 9 inactivos. Seis expedientes, no sumar cada rol como producto.",
+      "fuentes": [
+        "CUM",
+        "VIG"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "AF02",
+      "titulo": "Liposomales",
+      "barrera": "AmBisome 50 mg exp20049640, Amphosom-B 50 mg exp20204367, Limperic B 50 mg exp20257900, total 20 CUM, 11 activos; filtros de 5 µm documentados en presentación. No inferir concentración final por capacidad del vial.",
+      "fuentes": [
+        "CUM",
+        "VIG"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "AF03",
+      "titulo": "Limperic unidades",
+      "barrera": "Principio descrito como complejo liposomal 399,64 mg equivalente a anfotericina B; cantidad CUM 50 mg/vial. No usar 399,64 mg como principio activo equivalente ni multiplicar dosis por 7,99.",
+      "fuentes": [
+        "CUM",
+        "VIG"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "AF04",
+      "titulo": "Complejo lipídico",
+      "barrera": "Ampholip 100 mg/20 mL exp20081871, suspensión, 5 mg/mL, 1 CUM activo, aguja filtrante. Acta 2016 identifica complejo lipídico 50/10 exp20081868 distinto y temporal no comercializado; no copiar su inserto al 100/20 sin confirmar.",
+      "fuentes": [
+        "CUM",
+        "LIP",
+        "TEMP"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "AF05",
+      "titulo": "Convencional probable",
+      "barrera": "Vitalis AMFOTERICINA B 50 mg exp19990851 (10 CUM activos) y Fungiplus 50 mg exp20276183 (1 activo) polvo IV. CUM no identifica desoxicolato o excipiente; no activar preparación convencional solo por ausencia de término liposomal. Vial 5/10 mL no volumen de reconstitución.",
+      "fuentes": [
+        "CUM",
+        "VIG",
+        "USD"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "AF06",
+      "titulo": "Históricos separados",
+      "barrera": "Ampholip 50/10, Phosome B, Therizyn VP temporales sin CUM; Amphotec 50/100 negados; Fungiplus 20002231 vencido no es Fungiplus 20276183; Ambullet, L-Amphoseven, Anfomyce vencidos. No inferir stock o formular desde registros antiguos.",
+      "fuentes": [
+        "TEMP",
+        "EXP",
+        "NEG",
+        "CUM"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "AF07",
+      "titulo": "Norma y abastecimiento",
+      "barrera": "Norma contiene 1,7/2,5/1 mg/mL liposomal, 5 mg/mL lipídica, 3,3 mg/mL desoxicolato y complejo colesterol 50/100 mg; no equivalen a preparación de todo vial. Listado vitales excluye formas desde 2019/2024; monitorización liposomal continúa en corte noviembre, reporte Gilead 03/06/2026 no inventario actual.",
+      "fuentes": [
+        "NORM",
+        "MV",
+        "MVACT",
+        "AB"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "AF08",
+      "titulo": "Restricción nacional",
+      "barrera": "Acta 2018 AmBisome recomienda indicación únicamente si toxicidad o disfunción renal impide convencional; guías OMS/OPS prefieren liposomal en escenarios específicos. No trasladar etiqueta US al registro CO ni forzar convencional por falta de dato; revisar acto/inserto R1 vigente.",
+      "fuentes": [
+        "AMB",
+        "OPS",
+        "OMS",
+        "REF"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "AF09",
+      "titulo": "No intercambiabilidad",
+      "barrera": "Liposomal, complejo lipídico, desoxicolato y dispersión colesteril-sulfato son diferentes en farmacocinética, dosis y toxicidad. No sustitución mg por mg; 10 mg/kg liposomal no es 10 mg/kg convencional. Referencia regulatoria AmBisome no constituye equivalencia automática entre marcas.",
+      "fuentes": [
+        "USL",
+        "USC",
+        "USD",
+        "USH",
+        "REF",
+        "OMS"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "AF10",
+      "titulo": "Liposomal preparación comparador",
+      "barrera": "US AmBisome: 50 mg +12 mL agua estéril sin bacteriostático → 4 mg/mL, volumen final 12,5 mL; filtro de transferencia 5 µm, diluir con glucosa 5% a 1–2 mg/mL (0,2–0,5 en pequeños). No solución salina, no mezcla. Infusión 120 min, hasta 60 si tolerada; filtro en línea si ≥1 µm. No aplicar a otras marcas sin ficha.",
+      "fuentes": [
+        "USL",
+        "CUM"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "AF11",
+      "titulo": "Complejo lipídico comparador",
+      "barrera": "Abelcet suspensión 100/20=5 mg/mL no se reconstituye. Referencia US 5 mg/kg/d, velocidad 2,5 mg/kg/h, glucosa 5% final 1 mg/mL o 2 en pediatría/cardiovascular, aguja filtrante 5 µm; no usar filtro en línea. No trasladar tiempos, dilución o dosis a Ampholip sin verificación.",
+      "fuentes": [
+        "USC",
+        "LIP"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "AF12",
+      "titulo": "Convencional comparador",
+      "barrera": "US desoxicolato 50 mg +10 mL agua estéril →5 mg/mL, glucosa 5% pH >4,2 final 0,1 mg/mL, infusión 2–6 h; filtro en línea poro ≥1 µm si se usa. Dosis de prueba 1 mg/20 mL en 20–30 min puede considerarse según producto, no regla de todas las formulaciones; límite convencional 1,5 mg/kg/d.",
+      "fuentes": [
+        "USD"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "AF13",
+      "titulo": "Controles de concentración",
+      "barrera": "50 mg a 4 mg/mL →12,5 mL reconstituido; a 5 mg/mL →10 mL; 50 mg a 0,1 mg/mL →500 mL finales, a 1–2 mg/mL →50–25 mL. Comparación matemática no prescripción ni volumen de diluyente a agregar. Evitar cálculo automático cruzado.",
+      "fuentes": [
+        "USL",
+        "USC",
+        "USD"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "AF14",
+      "titulo": "Leishmaniasis visceral",
+      "barrera": "OPS/OMS Américas liposomal 3 mg/kg/d durante 7 días hasta 20 mg/kg: 7×3=21, no ajustar última dosis sin aclaración. US AmBisome inmunocompetente 3 mg/kg días 1–5,14,21 =21 mg/kg, inmunocomprometido 4 mg/kg días 1–5,10,17,24,31,38 =40. No copiar días US a guía regional.",
+      "fuentes": [
+        "OPS",
+        "OMSP",
+        "USL",
+        "R1"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "AF15",
+      "titulo": "Cutánea y mucosa",
+      "barrera": "CO v4 alternativas cutánea liposomal 2–3 mg/kg/d hasta 60 mg/kg máximo250/d, mucosa 2–3 hasta 3,5 g máximo250/d durante al menos20 d; desoxicolato cutánea 0,5–1 alternos 30–40 días, mucosa 0,7–1 hasta25–30 dosis. No hacer equivalencias ni convertir textos en pauta única, remisión especialista.",
+      "fuentes": [
+        "CO",
+        "OPS"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "AF16",
+      "titulo": "VIH y geografía",
+      "barrera": "OMS 2026 África oriental y OMS 2022 Asia/África no sustituye recomendaciones Américas para L. infantum. WER 2026 confirma liposomal monoterapia regional en coinfección VIH; profilaxis secundaria individual según OPS/CD4. No extrapolar miltefosina combinada de otra región.",
+      "fuentes": [
+        "AFR",
+        "WER",
+        "OPS",
+        "R1"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "AF17",
+      "titulo": "Criptococosis contraste",
+      "barrera": "OMS en VIH inducción liposomal dosis única 10 mg/kg con 14 días flucitosina y fluconazol; alternativa desoxicolato 1 mg/kg/d siete días con flucitosina seguido de fluconazol; no monoterapia, no dosis única alta convencional, no aplicar automáticamente a otros cuadros, ni crear ruta nueva fuera inventario.",
+      "fuentes": [
+        "OMS",
+        "OMS2",
+        "USD"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "AF18",
+      "titulo": "Riñón y electrolitos",
+      "barrera": "Vigilar creatinina, diuresis, K, Mg, hemograma, pruebas hepáticas antes/durante según pauta y riesgo. Corregir alteraciones electrolíticas; hidratación individual, no mezclar salina de prehidratación con fármaco. Mayor toxicidad convencional, liposomal no exenta. No inventar ajuste renal o hidratación universal en falla cardíaca.",
+      "fuentes": [
+        "USL",
+        "USC",
+        "USD",
+        "OMS2"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "AF19",
+      "titulo": "Reacción a infusión",
+      "barrera": "Monitorizar signos vitales y tener recursos para anafilaxia; ante reacción grave suspender y tratar urgentemente. No reiniciar automáticamente ni sustituir producto por otro. Revisar nefrotóxicos, digoxina si hipopotasemia, transfusión leucocitaria y método de fosfato si discordante.",
+      "fuentes": [
+        "USL",
+        "USC",
+        "USD"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "AF20",
+      "titulo": "Interacción antimonial",
+      "barrera": "Advertencia INVIMA: intervalo 14 días estibogluconato y anfotericina; corregir electrolitos. No asumir seguridad de liposomal ni generalizar a meglumina; remisión/consulta urgente, no retrasar atención de visceral.",
+      "fuentes": [
+        "NORM",
+        "R2"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "AF21",
+      "titulo": "Embarazo y lactancia",
+      "barrera": "CO lineamiento remite casos especiales y contempla liposomal cuando tratamiento sistémico imprescindible; Acta Ampholip 50/10 antigua contraindica embarazo/lactancia. No trasladar seguridad liposomal a complejo lipídico o desoxicolato ni dejar visceral sin tratamiento por embarazo.",
+      "fuentes": [
+        "CO",
+        "LIP",
+        "OPS"
+      ],
+      "estado": "pendiente de validación"
+    },
+    {
+      "id": "AF22",
+      "titulo": "Cierre",
+      "barrera": "No se recuperaron insertos finales vigentes por producto 2026 que concilien indicaciones, formulación y preparación exacta. Preservar referencias y barreras; no activar dosis, diluciones/infusión, sustituciones ni aprobación asistencial.",
+      "fuentes": [
+        "CUM",
+        "AMB",
+        "LIP",
+        "REF"
+      ],
+      "estado": "pendiente de validación"
+    }
+  ],
+  "barreras": {
+    "AF01": false,
+    "AF02": false,
+    "AF03": false,
+    "AF04": false,
+    "AF05": false,
+    "AF06": false,
+    "AF07": false,
+    "AF08": false,
+    "AF09": false,
+    "AF10": false,
+    "AF11": false,
+    "AF12": false,
+    "AF13": false,
+    "AF14": false,
+    "AF15": false,
+    "AF16": false,
+    "AF17": false,
+    "AF18": false,
+    "AF19": false,
+    "AF20": false,
+    "AF21": false,
+    "AF22": false
+  }
+}
