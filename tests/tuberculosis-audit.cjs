@@ -1,0 +1,30 @@
+const a=require('node:assert/strict'),fs=require('fs'),path=require('path'),crypto=require('crypto');
+const dir=path.join(__dirname,'../docs/revision-clinica'),doc=fs.readFileSync(path.join(dir,'tuberculosis-candidato-integrado-v1.md'),'utf8'),m=JSON.parse(fs.readFileSync(path.join(dir,'tuberculosis-candidato-matriz-v1.json'),'utf8'));
+const s=fs.readFileSync(path.join(__dirname,'inventory-final.cjs'),'utf8'),p=s.slice(0,s.indexOf("const rows=run('integralRows'),status=")),rows=new Function('require','__dirname',p+"\nreturn run('integralRows');")(require,__dirname);
+const ids=Array.from({length:35},(_,i)=>'T'+String(i+1).padStart(2,'0'));
+function reach(x,start,exclude=[]){const map=new Map(x.nodos.map(n=>[n.id,n])),seen=new Set(),todo=[start];while(todo.length){const k=todo.pop();if(seen.has(k)||exclude.includes(k))continue;seen.add(k);for(const e of map.get(k).salidas)todo.push(e.destino);}return seen;}
+function contract(x,d){
+ a.equal(x.padre,'1c73aac0f1c6773778999fa5a51cdd57d01d1c48');a.equal(x.base_html,'20f0fa216eacd877463931d62d762bc5723aef22');
+ a.equal(x.version,1);a.equal(x.solo_documental,true);for(const k of ['aprobado','dosis_activadas','motor_modificado'])a.equal(x[k],false);
+ a.equal(rows.length,94);a.deepEqual(x.rutas,[{identidad:['Consulta externa','Infecciones y exposiciones','Tuberculosis'],entrada:'T01'},{identidad:['Salud territorial','Otros eventos de vigilancia','Tuberculosis'],entrada:'T02'}]);
+ for(const r of x.rutas){const [area,group,name]=r.identidad;a.equal(rows.filter(z=>z.area===area&&z.group===group&&z.name===name&&z.draft==='').length,1);a.ok(d.includes(r.identidad.join(' / ')+' → '+r.entrada));}
+ a.deepEqual(x.nodos.map(n=>n.id),ids);a.equal(x.nodos.reduce((n,z)=>n+z.salidas.length,0),71);
+ for(const n of x.nodos){a.deepEqual(n,m.nodos.find(z=>z.id===n.id));const line=d.split('\n').find(l=>l.startsWith('| '+n.id+' |'));a.ok(line?.includes(n.texto));for(const k of n.fuentes)a.ok(x.fuentes[k]);for(const e of n.salidas){a.ok(ids.includes(e.destino));a.ok(line.includes(e.condicion+' → '+e.destino));}}
+ for(const e of ['T01','T02']){let r=reach(x,e);a.equal(r.size,34);a.equal(r.has(e==='T01'?'T02':'T01'),false);for(const gate of ['T12','T13','T14','T15','T20'])a.equal(reach(x,e,[gate]).has('T21'),false);for(const gate of ['T10','T11','T25'])a.equal(reach(x,e,[gate]).has('T26'),false);a.equal(reach(x,e,['T26']).has('T35'),false);}
+ a.deepEqual([...reach(x,'T03')].sort(),['T03','T32']);a.deepEqual([...reach(x,'T16')].sort(),['T16','T31']);a.deepEqual([...reach(x,'T27')].sort(),['T27','T31']);a.deepEqual(x.nodos.filter(z=>z.salidas.length===0).map(z=>z.id),['T31','T32','T33']);
+ a.equal(reach(x,'T26',['T35']).has('T30'),false);a.equal(reach(x,'T23',['T34']).has('T24'),false);
+ a.equal(x.tarjetas.length,8);for(const c of x.tarjetas){a.deepEqual(c,m.tarjetas.find(z=>z.id===c.id));a.ok(d.includes(c.pauta)&&d.includes(c.restriccion));for(const k of c.fuentes)a.ok(x.fuentes[k]);}
+ a.equal(x.hallazgos.length,22);a.equal(Object.keys(x.barreras).length,22);for(const h of x.hallazgos){a.deepEqual(h,m.hallazgos.find(z=>z.id===h.id));a.equal(h.estado,'pendiente de validación');a.equal(x.barreras[h.id],false);a.ok(d.split('\n').find(l=>l.startsWith('| '+h.id+' |'))?.includes(h.barrera));for(const k of h.fuentes)a.ok(x.fuentes[k]);}
+ a.equal(Object.keys(x.fuentes).length,22);for(const [k,v] of Object.entries(x.fuentes)){a.deepEqual(v,m.fuentes[k]);a.ok(d.includes(v.url));}a.deepEqual(x.referencias,{});
+ a.deepEqual(x.umbrales_documentales,m.umbrales_documentales);for(const [k,v] of Object.entries(x.umbrales_documentales))if(typeof v==='boolean')a.equal(v,false);
+}
+contract(m,doc);
+const muts=[x=>x.aprobado=true,x=>x.dosis_activadas=true,x=>x.motor_modificado=true,x=>x.rutas.pop(),x=>x.rutas[1].entrada='T01',x=>x.nodos[2].salidas[0].destino='T30',x=>x.nodos[9].salidas[1].destino='T26',x=>x.nodos[13].salidas[1].destino='T17',x=>x.nodos[22].salidas[0].destino='T24',x=>x.nodos[25].salidas[0].destino='T30',x=>x.umbrales_documentales.base_intensiva=48,x=>x.umbrales_documentales.adulto_rh[1]=150,x=>x.umbrales_documentales.ped_bandas[4][3]=4,x=>x.umbrales_documentales.renal_lt=60,x=>x.umbrales_documentales.aislamiento_sensible_d=7,x=>x.tarjetas[3].restriccion='Quitar E si R sensible'];
+for(const [k,v] of Object.entries(m.umbrales_documentales))if(typeof v==='boolean')muts.push(x=>x.umbrales_documentales[k]=true);
+for(const id of ids)muts.push(x=>x.nodos.find(z=>z.id===id).texto='Omitido');for(const h of m.hallazgos)muts.push(x=>x.barreras[h.id]=true);
+for(const f of muts){const x=structuredClone(m);f(x);a.throws(()=>contract(x,doc),a.AssertionError);}
+for(const h of m.hallazgos)a.throws(()=>contract(m,doc.replace(h.barrera,'[omitida]')),a.AssertionError);
+const c=m.umbrales_documentales,w=k=>c.adulto_bandas.find(b=>k>=b[0]&&(b[1]===null||k<=b[1]))?.[2];
+const checks=[c.codigo===813,w(24)===undefined,w(25)===2,w(39)===2,w(40)===3,w(54)===3,w(55)===4,w(39.5)===undefined,w(54.5)===undefined,2*c.adulto_rhze[0]/25===12,2*c.adulto_rhze[1]/25===6,2*c.adulto_rhze[2]/25===32,2*c.adulto_rhze[3]/25===22,4*c.adulto_rh[0]===600,4*c.adulto_rh[1]===300,3*c.adulto_rh[1]===225,c.base_intensiva-c.transitoria_intensiva===8,c.base_intensiva+c.continuacion===168,c.transitoria_intensiva+c.continuacion===160,c.ped_bandas[4][2]*c.ped_rhz[0]===300,c.ped_bandas[4][3]*c.ped_e===500,c.ped_bandas[0][0]===4,c.ped_bandas[4][1]===24,c.transitoria_alt2[2].join()==='4,3,4',c.renal_lt===30,c.aislamiento_sensible_d===15,c.aislamiento_resistente_d===30,c.muestras_negativas===3,c.contacto_atencion_h===48,c.contacto_sensible_m.join()==='0,6,12',c.contacto_resistente_despues_total_m/c.contacto_resistente_despues_m===4,c.control_mg_m===2,c.control_enf_m===1,c.prev_h_m===6,c.prev_3hp_dosis===12,c.meningea_meses===12,c.art_oms_sem===2,c.art_meningea_oms_sem.join()==='4,8'];
+checks.forEach(z=>a.equal(z,true));
+console.log('PASS Tuberculosis: 2 identidades, 1 mapa, 35 nodos, 71 transiciones, 8 tarjetas, 22 hallazgos, 22 fuentes, '+(muts.length+m.hallazgos.length)+' mutaciones rechazadas, '+checks.length+' contrastes; sin aprobación.');

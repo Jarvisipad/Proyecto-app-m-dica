@@ -1,0 +1,1274 @@
+{
+  "version": 1,
+  "fecha": "2027-01-02",
+  "padre": "1c73aac0f1c6773778999fa5a51cdd57d01d1c48",
+  "base_html": "20f0fa216eacd877463931d62d762bc5723aef22",
+  "solo_documental": true,
+  "aprobado": false,
+  "dosis_activadas": false,
+  "motor_modificado": false,
+  "rutas": [
+    {
+      "identidad": [
+        "Consulta externa",
+        "Infecciones y exposiciones",
+        "Tuberculosis"
+      ],
+      "entrada": "T01"
+    },
+    {
+      "identidad": [
+        "Salud territorial",
+        "Otros eventos de vigilancia",
+        "Tuberculosis"
+      ],
+      "entrada": "T02"
+    }
+  ],
+  "nodos": [
+    {
+      "id": "T01",
+      "titulo": "Consulta individual",
+      "texto": "Tos, fiebre, sudoración nocturna, pérdida de peso, contacto o síntomas extrapulmonares. Valorar signos vitales, saturación, estado neurológico y gravedad.",
+      "fuentes": [
+        "CO",
+        "DX"
+      ],
+      "salidas": [
+        {
+          "condicion": "alarma",
+          "destino": "T03"
+        },
+        {
+          "condicion": "estable",
+          "destino": "T04"
+        }
+      ]
+    },
+    {
+      "id": "T02",
+      "titulo": "Salud territorial",
+      "texto": "Contacto, búsqueda activa, caso notificado, foco o pérdida de seguimiento. Identificar síntomas, exposición y vulnerabilidad; coordinar atención individual, sin duplicar registros.",
+      "fuentes": [
+        "INS",
+        "LEY"
+      ],
+      "salidas": [
+        {
+          "condicion": "alarma",
+          "destino": "T03"
+        },
+        {
+          "condicion": "estable",
+          "destino": "T04"
+        }
+      ]
+    },
+    {
+      "id": "T03",
+      "titulo": "Estabilizar y trasladar",
+      "texto": "Hipoxemia, dificultad respiratoria grave, hemoptisis importante, choque, alteración de conciencia, signos meníngeos, falla orgánica o niño gravemente enfermo: ABCDE, oxígeno según necesidad, acceso y remisión urgente con precauciones respiratorias. No esperar PCR o ficha.",
+      "fuentes": [
+        "CO",
+        "TX"
+      ],
+      "salidas": [
+        {
+          "condicion": "remisión urgente",
+          "destino": "T32"
+        }
+      ]
+    },
+    {
+      "id": "T04",
+      "titulo": "Precauciones y clasificación",
+      "texto": "Mascarilla quirúrgica al paciente presuntivo pulmonar, separar y ventilar, respirador N95 al trabajador. Considerar TB activa pulmonar/extrapulmonar frente a exposición sin enfermedad; no excluir por duración corta.",
+      "fuentes": [
+        "CO",
+        "DX"
+      ],
+      "salidas": [
+        {
+          "condicion": "pulmonar",
+          "destino": "T05"
+        },
+        {
+          "condicion": "extrapulmonar",
+          "destino": "T08"
+        },
+        {
+          "condicion": "contacto asintomático",
+          "destino": "T10"
+        }
+      ]
+    },
+    {
+      "id": "T05",
+      "titulo": "Sospecha pulmonar",
+      "texto": "Tos y expectoración >15 días en población general; en contactos desde 1 día, en zonas dispersas antes si sospecha. VIH: cualquiera de tos, fiebre, pérdida de peso o sudoración nocturna de cualquier duración. En menores de 15 años considerar tos ≥15 días, fiebre >8 días, pérdida/no ganancia de peso, menor juego o contacto. Diferenciales: neumonía, micosis, neoplasia, enfermedad pulmonar crónica.",
+      "fuentes": [
+        "CO",
+        "DX"
+      ],
+      "salidas": [
+        {
+          "condicion": "obtener muestras",
+          "destino": "T06"
+        },
+        {
+          "condicion": "alarma",
+          "destino": "T03"
+        }
+      ]
+    },
+    {
+      "id": "T06",
+      "titulo": "Muestras y métodos",
+      "texto": "Esputo de calidad, radiografía de tórax, prueba molecular rápida y cultivo líquido con especie y sensibilidad. CO admite baciloscopia inicial en población general con acceso limitado, pero positiva requiere molecular y negativa con sospecha requiere molecular/cultivo. En vulnerables, VIH, niños o tratamiento previo priorizar molecular/cultivo desde inicio.",
+      "fuentes": [
+        "CO",
+        "CO24",
+        "DX"
+      ],
+      "salidas": [
+        {
+          "condicion": "resultado",
+          "destino": "T07"
+        },
+        {
+          "condicion": "no acceso o muestra inadecuada",
+          "destino": "T28"
+        }
+      ]
+    },
+    {
+      "id": "T07",
+      "titulo": "Interpretar resultado",
+      "texto": "Molecular positiva detecta complejo M. tuberculosis; interpretar resultado traza y antecedente de TB previa con laboratorio; separar resistencia a rifampicina de sensibilidad a isoniazida. Baciloscopia no identifica especie/resistencia. Negativa no excluye en niños, VIH y paucibacilar. Radiografía sola no establece sensibilidad.",
+      "fuentes": [
+        "CO",
+        "DX"
+      ],
+      "salidas": [
+        {
+          "condicion": "confirmada",
+          "destino": "T12"
+        },
+        {
+          "condicion": "negativa o indeterminada con sospecha",
+          "destino": "T09"
+        },
+        {
+          "condicion": "diagnóstico alternativo sustentado",
+          "destino": "T29"
+        }
+      ]
+    },
+    {
+      "id": "T08",
+      "titulo": "Extrapulmonar",
+      "texto": "Adenopatías, derrame pleural, dolor vertebral, síntomas genitourinarios, meningitis o diseminación. Muestra del sitio (líquido, tejido, aspirado) para molecular/cultivo/histología según capacidad; no usar tuberculina como prueba de enfermedad. Evaluar afectación pulmonar concomitante.",
+      "fuentes": [
+        "CO",
+        "DX",
+        "EXTRA"
+      ],
+      "salidas": [
+        {
+          "condicion": "grave o meníngea",
+          "destino": "T03"
+        },
+        {
+          "condicion": "confirmación",
+          "destino": "T12"
+        },
+        {
+          "condicion": "duda o sin acceso",
+          "destino": "T09"
+        }
+      ]
+    },
+    {
+      "id": "T09",
+      "titulo": "Resolver sospecha persistente",
+      "texto": "Reevaluar calidad y repetir muestras, referir para cultivo, imagen y muestreo dirigido. VIH puede requerir prueba urinaria de lipoarabinomanano (LAM) y muestras simultáneas según elegibilidad OMS. No descartar por PCR negativa ni exigir microbiología positiva para decisión clínica especializada.",
+      "fuentes": [
+        "CO",
+        "DX"
+      ],
+      "salidas": [
+        {
+          "condicion": "confirmación clínica/laboratorio sustentada",
+          "destino": "T12"
+        },
+        {
+          "condicion": "pendiente diagnóstico",
+          "destino": "T28"
+        },
+        {
+          "condicion": "alternativo sustentado",
+          "destino": "T29"
+        },
+        {
+          "condicion": "alarma",
+          "destino": "T03"
+        }
+      ]
+    },
+    {
+      "id": "T10",
+      "titulo": "Evaluar contacto",
+      "texto": "Documentar caso índice, patrón de resistencia, tiempo e intensidad de exposición; priorizar menores de 5 años, personas con VIH e inmunosupresión. Contactos sintomáticos: atención antes de 48 h y toma de muestra en la visita rural si posible. Búsqueda según CO: semana inicial, 6 y 12 meses en sensible; resistente semana inicial, trimestral durante tratamiento índice y semestral 2 años después.",
+      "fuentes": [
+        "CO",
+        "PREV",
+        "LEY"
+      ],
+      "salidas": [
+        {
+          "condicion": "síntomas o sospecha activa",
+          "destino": "T05"
+        },
+        {
+          "condicion": "sin síntomas, completar exclusión",
+          "destino": "T11"
+        }
+      ]
+    },
+    {
+      "id": "T11",
+      "titulo": "Excluir enfermedad activa",
+      "texto": "Evaluación médica, radiografía y pruebas microbiológicas si indicadas. Tuberculina (PPD) o prueba de liberación de interferón gamma (IGRA) evalúan infección, no distinguen enfermedad y no descartan activa. No esperar prueba de infección en grupos elegibles si protocolo permite tras excluir enfermedad.",
+      "fuentes": [
+        "CO",
+        "PREV",
+        "DX"
+      ],
+      "salidas": [
+        {
+          "condicion": "activa no excluida",
+          "destino": "T09"
+        },
+        {
+          "condicion": "activa razonablemente excluida",
+          "destino": "T25"
+        },
+        {
+          "condicion": "duda",
+          "destino": "T28"
+        }
+      ]
+    },
+    {
+      "id": "T12",
+      "titulo": "Notificar y caracterizar caso",
+      "texto": "En caso confirmado clínico, laboratorio o nexo según definición INS, notificación semanal 813 y coordinación inmediata con programa; caracterizar pulmonar/extrapulmonar, nuevo/previamente tratado, resistencia y VIH. Control 2026 habilita resultados de sensibilidad aun en sensible.",
+      "fuentes": [
+        "INS",
+        "INS26",
+        "CO"
+      ],
+      "salidas": [
+        {
+          "condicion": "evaluación basal",
+          "destino": "T13"
+        }
+      ]
+    },
+    {
+      "id": "T13",
+      "titulo": "Evaluación basal",
+      "texto": "Peso exacto, edad, gestación/lactancia, tratamiento previo, medicamentos e interacciones, VIH con consejería, glucemia, hemograma y función renal/hepática según riesgo; valorar visión/agudeza y color para etambutol, nutrición y apoyo social.",
+      "fuentes": [
+        "CO",
+        "TX",
+        "REN"
+      ],
+      "salidas": [
+        {
+          "condicion": "clasificar sensibilidad",
+          "destino": "T14"
+        },
+        {
+          "condicion": "gravedad sobrevenida",
+          "destino": "T03"
+        }
+      ]
+    },
+    {
+      "id": "T14",
+      "titulo": "Puerta de sensibilidad",
+      "texto": "Revisar sensibilidad a rifampicina e isoniazida, cultivo/antibiograma y antecedente terapéutico. Rifampicina sensible no demuestra isoniazida sensible. El esquema empírico del programa no equivale a confirmación de sensibilidad.",
+      "fuentes": [
+        "CO",
+        "CO24",
+        "DX"
+      ],
+      "salidas": [
+        {
+          "condicion": "sensible o decisión empírica autorizada",
+          "destino": "T15"
+        },
+        {
+          "condicion": "resistencia confirmada/sospecha alta",
+          "destino": "T16"
+        },
+        {
+          "condicion": "indeterminada sin plan",
+          "destino": "T28"
+        }
+      ]
+    },
+    {
+      "id": "T15",
+      "titulo": "Plan sensible individual",
+      "texto": "Verificar programa, disponibilidad y aplicación vigente de la modificación transitoria de 2024. Identificar edad/peso, sitio, VIH, función renal/hepática y embarazo. No elegir régimen corto automáticamente.",
+      "fuentes": [
+        "CO",
+        "CO24",
+        "TX",
+        "REP"
+      ],
+      "salidas": [
+        {
+          "condicion": "adulto o niño ≥25 kg sin condición especial",
+          "destino": "T17"
+        },
+        {
+          "condicion": "niño <25 kg sin condición especial",
+          "destino": "T18"
+        },
+        {
+          "condicion": "condiciones especiales",
+          "destino": "T19"
+        }
+      ]
+    },
+    {
+      "id": "T16",
+      "titulo": "Farmacorresistencia",
+      "texto": "Resistencia rifampicina, isoniazida o patrón complejo: remisión coordinada a equipo experto/comité, pruebas adicionales (fluoroquinolonas y otras según patrón); preservar control de infección. OMS 2026 incluye BDLC para pre-XDR pulmonar no grave y desaconseja ese esquema en enfermedad grave. No iniciar, añadir o sustituir fármaco aislado por cuenta propia.",
+      "fuentes": [
+        "CO",
+        "CO24",
+        "TX",
+        "DR"
+      ],
+      "salidas": [
+        {
+          "condicion": "referencia especializada",
+          "destino": "T31"
+        }
+      ]
+    },
+    {
+      "id": "T17",
+      "titulo": "Pauta adulta nacional",
+      "texto": "Referencia 227 tabla 28: tetraconjugado rifampicina/isoniacida/pirazinamida/etambutol 150/75/400/275 mg, VO, 2/3/4 tabletas por bandas 25–39/40–54/≥55 kg; continuación RH 150/75 mg, mismas bandas, 112 dosis. Fase intensiva base 56 dosis lunes a sábado; 2451 modifica transitoriamente a 48. Confirmar vigencia operativa y sensibilidad.",
+      "fuentes": [
+        "CO",
+        "CO24"
+      ],
+      "salidas": [
+        {
+          "condicion": "plan comprobado",
+          "destino": "T20"
+        },
+        {
+          "condicion": "conflicto o falta suministro",
+          "destino": "T28"
+        }
+      ]
+    },
+    {
+      "id": "T18",
+      "titulo": "Pauta pediátrica nacional",
+      "texto": "Referencia 227 tabla 29: dispersables RHZ 75/50/150 mg y RH 75/50 mg; E 100 mg. Bandas 4–7/8–11/12–15/16–20/21–24 kg: RHZ y RH 1/2/3/4/4 tabletas; E 1/2/3/4/5. VO, base 56/112 dosis. <4 kg, límites de peso, régimen corto y modificación 2024 requieren confirmación individual.",
+      "fuentes": [
+        "CO",
+        "CO24",
+        "PED",
+        "REP"
+      ],
+      "salidas": [
+        {
+          "condicion": "plan comprobado",
+          "destino": "T20"
+        },
+        {
+          "condicion": "conflicto o falta suministro",
+          "destino": "T28"
+        }
+      ]
+    },
+    {
+      "id": "T19",
+      "titulo": "Condiciones especiales",
+      "texto": "Meníngea/ósea 227: 2 meses RHZE + 10 RH; meníngea corticoide gradual 6–8 semanas por especialista. Gestación, VIH, miliar, renal, hepática y desnutrición requieren plan específico. CrCl <30 mL/min modifica intervalo Z/E, no R/H en 227; diálisis después de sesión. En VIH resolver interacciones y plazos de antirretrovirales con equipo experto.",
+      "fuentes": [
+        "CO",
+        "EXTRA",
+        "REN",
+        "VIH",
+        "VIHM"
+      ],
+      "salidas": [
+        {
+          "condicion": "plan especializado confirmado",
+          "destino": "T20"
+        },
+        {
+          "condicion": "necesita referencia",
+          "destino": "T31"
+        },
+        {
+          "condicion": "alarma",
+          "destino": "T03"
+        }
+      ]
+    },
+    {
+      "id": "T20",
+      "titulo": "Puerta de entrega y adherencia",
+      "texto": "Verificar esquema completo, presentación, dosis según peso actual, vía oral y duración, revisión interacciones, supervisión del tratamiento y controles. Programa debe asegurar suministro ininterrumpido; inicio oportuno tras confirmación (meta nacional 24 h). No improvisar sustituciones.",
+      "fuentes": [
+        "CO",
+        "CO24",
+        "LEY"
+      ],
+      "salidas": [
+        {
+          "condicion": "plan y acceso garantizados",
+          "destino": "T21"
+        },
+        {
+          "condicion": "falta plan o insumos",
+          "destino": "T28"
+        }
+      ]
+    },
+    {
+      "id": "T21",
+      "titulo": "Controles durante tratamiento",
+      "texto": "Medicina general diagnóstico y cada 2 meses en sensible; enfermería mensual, toma supervisada según acuerdo, peso y tolerancia. Control bacteriológico al menos cada 2 meses, cultivo si diagnóstico por cultivo. No usar PCR para declarar curación. Aislamiento pulmonar: CO exige después de 15 días sensible o 30 resistente, además 3 muestras negativas en días distintos (una matutina), mejoría y tratamiento observado; no liberar automáticamente.",
+      "fuentes": [
+        "CO",
+        "TX"
+      ],
+      "salidas": [
+        {
+          "condicion": "toxicidad",
+          "destino": "T22"
+        },
+        {
+          "condicion": "control fase intensiva",
+          "destino": "T23"
+        },
+        {
+          "condicion": "fin del esquema completo, incluida continuación",
+          "destino": "T24"
+        },
+        {
+          "condicion": "alarma",
+          "destino": "T03"
+        }
+      ]
+    },
+    {
+      "id": "T22",
+      "titulo": "Toxicidad y fracaso",
+      "texto": "Ictericia, vómito persistente, dolor hepático, alteración visual, rash grave, neuropatía: evaluación inmediata según gravedad. OMS: ALT >3 veces límite con síntomas o >5 sin síntomas exige suspensión hepatotóxicos y revisión urgente; no reiniciar monoterapia aislada. Revalorar resistencia si persistencia/fracaso.",
+      "fuentes": [
+        "CO",
+        "HEP",
+        "REN",
+        "TX"
+      ],
+      "salidas": [
+        {
+          "condicion": "grave",
+          "destino": "T03"
+        },
+        {
+          "condicion": "especialista",
+          "destino": "T31"
+        }
+      ]
+    },
+    {
+      "id": "T23",
+      "titulo": "Cambio a continuación",
+      "texto": "No solo por calendario: revisar número de dosis, evolución y control bacteriológico. Si baciloscopia positiva al final de intensiva, CO indica revisar cultivo inicial, nueva molecular y cultivo líquido; mantener intensiva hasta perfil con equipo tratante. Si baciloscopia positiva pero cultivo negativo y mejoría, puede cambiarse tras evaluar resistencia y clínica; no automatizar.",
+      "fuentes": [
+        "CO",
+        "CO24",
+        "TX"
+      ],
+      "salidas": [
+        {
+          "condicion": "criterios cumplidos",
+          "destino": "T34"
+        },
+        {
+          "condicion": "persistencia o duda",
+          "destino": "T31"
+        }
+      ]
+    },
+    {
+      "id": "T24",
+      "titulo": "Resultado del tratamiento",
+      "texto": "Registrar resultado por criterios bacteriológicos y clínicos del programa, distinguir curado, tratamiento completado, fracaso o pérdida de seguimiento. Plan de control a 6 meses; mantener evaluación respiratoria si secuelas.",
+      "fuentes": [
+        "CO",
+        "INS",
+        "TX"
+      ],
+      "salidas": [
+        {
+          "condicion": "criterios completos",
+          "destino": "T30"
+        },
+        {
+          "condicion": "fracaso/pérdida",
+          "destino": "T31"
+        }
+      ]
+    },
+    {
+      "id": "T25",
+      "titulo": "Elegibilidad preventiva",
+      "texto": "Solo si enfermedad activa excluida y riesgo/indicación sustentada. Revisar edad, peso, embarazo, función hepática, VIH, interacciones y resistencia del índice.",
+      "fuentes": [
+        "CO",
+        "PREV",
+        "PD"
+      ],
+      "salidas": [
+        {
+          "condicion": "índice sensible o riesgo habitual",
+          "destino": "T26"
+        },
+        {
+          "condicion": "índice resistente o patrón incierto",
+          "destino": "T27"
+        },
+        {
+          "condicion": "no elegible, seguimiento",
+          "destino": "T29"
+        }
+      ]
+    },
+    {
+      "id": "T26",
+      "titulo": "Tratamiento preventivo sensible",
+      "texto": "Referencia 227 tabla 34: isoniacida VO 6 meses, adulto 5 mg/kg/día, niño 10 (7–15), máximo 300 mg, >30 kg dosis adulto; 3 meses isoniacida/rifapentina semanal 12 dosis, máximo 900 mg cada una, inicialmente VIH. Confirmar pauta nacional actual, interacciones y piridoxina cuando riesgo.",
+      "fuentes": [
+        "CO",
+        "PREV",
+        "PD"
+      ],
+      "salidas": [
+        {
+          "condicion": "plan preventivo verificado",
+          "destino": "T35"
+        },
+        {
+          "condicion": "duda o contraindicación",
+          "destino": "T28"
+        }
+      ]
+    },
+    {
+      "id": "T27",
+      "titulo": "Contacto de TB resistente",
+      "texto": "OMS 2024 recomienda levofloxacina diaria 6 meses en contactos MDR/RR tras excluir enfermedad y revisar sensibilidad del caso índice, con seguimiento; no trasladar automáticamente a Colombia. Coordinar especialista/programa.",
+      "fuentes": [
+        "PREV",
+        "PREVDR",
+        "CO"
+      ],
+      "salidas": [
+        {
+          "condicion": "referencia",
+          "destino": "T31"
+        }
+      ]
+    },
+    {
+      "id": "T28",
+      "titulo": "Estudio/plan pendiente",
+      "texto": "No dar alta definitiva sin cita y responsable: gestionar muestras, resultado, acceso, medicamentos y referencia; mantener precauciones si presunción pulmonar. Si empeora, urgencias.",
+      "fuentes": [
+        "CO",
+        "LEY",
+        "DX"
+      ],
+      "salidas": [
+        {
+          "condicion": "seguimiento activo",
+          "destino": "T33"
+        },
+        {
+          "condicion": "alarma",
+          "destino": "T32"
+        }
+      ]
+    },
+    {
+      "id": "T29",
+      "titulo": "Alternativo o sin indicación preventiva",
+      "texto": "Documentar por qué se descartó enfermedad o no procede tratamiento preventivo, revisar contactos y riesgo, instrucciones de retorno y seguimiento. No usar resultado aislado negativo como alta.",
+      "fuentes": [
+        "CO",
+        "PREV",
+        "DX"
+      ],
+      "salidas": [
+        {
+          "condicion": "control programado",
+          "destino": "T33"
+        }
+      ]
+    },
+    {
+      "id": "T30",
+      "titulo": "Cierre con seguimiento",
+      "texto": "Verificar que el tratamiento activo o preventivo se completó según su rama, resultado registrado, próximos controles y educación. No confundir inicio, entrega o notificación con curación; control posratamiento y manejo de secuelas.",
+      "fuentes": [
+        "CO",
+        "INS",
+        "PREV"
+      ],
+      "salidas": [
+        {
+          "condicion": "seguimiento programado",
+          "destino": "T33"
+        }
+      ]
+    },
+    {
+      "id": "T31",
+      "titulo": "Referencia coordinada",
+      "texto": "Entrega clínica y bacteriológica, tratamiento/medicación actual, precauciones respiratorias, contacto receptor. No equivale a egreso del programa; verificar recepción.",
+      "fuentes": [
+        "CO",
+        "INS",
+        "TX"
+      ],
+      "salidas": []
+    },
+    {
+      "id": "T32",
+      "titulo": "Urgencia remitida",
+      "texto": "Traslado prioritario tras estabilización posible, comunicación clínica y medidas de control; no demorar por trámite de vigilancia.",
+      "fuentes": [
+        "CO",
+        "LEY",
+        "TX"
+      ],
+      "salidas": []
+    },
+    {
+      "id": "T33",
+      "titulo": "Seguimiento activo",
+      "texto": "Registrar responsable, fecha, gestión de contactos, criterios de retorno y resultados pendientes; reabrir evaluación si aparecen síntomas. Cierre clínico separado de notificación y seguimiento.",
+      "fuentes": [
+        "CO",
+        "INS",
+        "PREV"
+      ],
+      "salidas": []
+    },
+    {
+      "id": "T34",
+      "titulo": "Fase de continuación",
+      "texto": "Administrar rifampicina/isoniacida por vía oral según pauta nacional confirmada; registrar dosis y controles hasta finalizar. Revisar semanalmente incidencias, peso y abastecimiento. En caso de intolerancia o sospecha de fracaso, reevaluar sin sustituir fármacos aislados.",
+      "fuentes": [
+        "CO",
+        "CO24",
+        "TX"
+      ],
+      "salidas": [
+        {
+          "condicion": "control",
+          "destino": "T21"
+        },
+        {
+          "condicion": "toxicidad o persistencia",
+          "destino": "T22"
+        }
+      ]
+    },
+    {
+      "id": "T35",
+      "titulo": "Seguimiento preventivo",
+      "texto": "Control mensual de adherencia, síntomas de TB activa, toxicidad e interacciones; si sospecha de activa, suspender decisión preventiva y estudiar. Registrar número de dosis completadas conforme a pauta validada.",
+      "fuentes": [
+        "CO",
+        "PREV",
+        "PD"
+      ],
+      "salidas": [
+        {
+          "condicion": "completado y sin enfermedad",
+          "destino": "T30"
+        },
+        {
+          "condicion": "síntomas nuevos",
+          "destino": "T05"
+        },
+        {
+          "condicion": "toxicidad o dudas",
+          "destino": "T28"
+        }
+      ]
+    }
+  ],
+  "tarjetas": [
+    {
+      "id": "C01",
+      "titulo": "Dosis diaria por kg ≥25 kg",
+      "pauta": "R 10 (8–12), H 5 (4–6), Z 25 (20–30), E 15 (15–20) mg/kg, VO; máximos R600/H300 mg/día según tabla 26.",
+      "restriccion": "No calcular por duplicado con dosis fija; discrepancia entre mg/kg y bandas, ajuste individual.",
+      "fuentes": [
+        "CO"
+      ]
+    },
+    {
+      "id": "C02",
+      "titulo": "Dosis diaria por kg <25 kg",
+      "pauta": "R15 (10–20), H10 (7–15), Z35 (30–40), E20 (15–25) mg/kg VO; máximos R600/H300 mg/día.",
+      "restriccion": "<4 kg sin banda, exactamente 25 kg tabla 26; no redondear a ojo ni triturar presentación no aprobada.",
+      "fuentes": [
+        "CO"
+      ]
+    },
+    {
+      "id": "C03",
+      "titulo": "Alternativas transitorias 2451",
+      "pauta": "Tabla 28, 48 dosis lunes a sábado: RH150/75 + E400 + Z400, tabletas por tres bandas respectivamente (2,2,2), (3,2,3), (4,3,4).",
+      "restriccion": "No aplicar fuera de condición de escasez sin confirmar instrucción actual del programa; no confundir E400 con E275.",
+      "fuentes": [
+        "CO24"
+      ]
+    },
+    {
+      "id": "C04",
+      "titulo": "Alternativa 3 transitoria",
+      "pauta": "RH150/75 + Z400, 2/3/4 de cada uno; omisión de E solo con sensibilidad R y H demostrada, o alternativa con quinolona cuando desconocida bajo programa. Art.1 documenta levofloxacina 500/750/1000 mg/día o moxifloxacina 400 mg/día.",
+      "restriccion": "No añadir quinolona por un resultado aislado ni omitir E por R sensible; preferencia y retiro según sensibilidad/disponibilidad, revisar QT/renal y programa.",
+      "fuentes": [
+        "CO24"
+      ]
+    },
+    {
+      "id": "C05",
+      "titulo": "Preventivo 6H / 3HP",
+      "pauta": "H diario según tabla 34. H semanal edad 2–11:25 mg/kg; texto >12:15 mg/kg; máximo900. Rifapentina semanal 300/450/600/750/900 mg por bandas 10–14/14,1–25/25,1–32/32,1–50/>50 kg. 12 dosis.",
+      "restriccion": "Edad exacta 12 y peso <10 no resueltos por tabla; no interpolar; 1HP, 3HR, 4R no se activan por guía OMS sin reconciliación nacional.",
+      "fuentes": [
+        "CO",
+        "PREV",
+        "PD"
+      ]
+    },
+    {
+      "id": "C06",
+      "titulo": "Esquemas cortos OMS",
+      "pauta": "Pediatría 3 meses–16 años con enfermedad no grave: 2HRZ(E)/2HR; adulto/adolescente ≥12 años seleccionado: 2HPMZ/2HPM (P rifapentina, M moxifloxacina).",
+      "restriccion": "OMS informe 2026 registra uso del esquema pediátrico en Colombia en 2025; no del HPMZ en listado de países. Falta documento operativo nacional específico; no igualar 48 dosis transitorias a 4 meses totales.",
+      "fuentes": [
+        "PED",
+        "PEDERR",
+        "ADULT4",
+        "PED4",
+        "REP",
+        "TX"
+      ]
+    },
+    {
+      "id": "C07",
+      "titulo": "Hepática y renal",
+      "pauta": "CO tabla 16, CrCl <30: Z/E tres veces por semana, R/H usual; tras hemodiálisis. En hepatopatía ajustar por especialista; OMS toxicidad hepática: ALT >3 con síntomas o >5 asintomática.",
+      "restriccion": "Exacto 30 no cubierto literalmente por columnas < y >; no aplicar tetraconjugado diario ni reiniciar sin plan. Confirmar concentraciones y régimen de reintroducción.",
+      "fuentes": [
+        "CO",
+        "REN",
+        "HEP"
+      ]
+    },
+    {
+      "id": "C08",
+      "titulo": "Coinfección VIH y embarazo",
+      "pauta": "Coordinar antirretrovirales con especialista; 227 capítulo 4.4.2: CD4 <50 dentro de 2 semanas, ≥50 entre 2–8; anexo 4 pide primeras dos semanas. OMS ≤2 semanas en sensible independientemente CD4; meningitis 4–8 semanas OMS frente a considerar después de 8 en 227.",
+      "restriccion": "No automatizar fecha de inicio; preservar tratamiento VIH y TB, interacción con rifamicinas; gestante con resistencia requiere equipo experto, evitar estreptomicina.",
+      "fuentes": [
+        "CO",
+        "VIH",
+        "VIHM",
+        "TX"
+      ]
+    }
+  ],
+  "hallazgos": [
+    {
+      "id": "H01",
+      "tema": "Vigencia transitoria",
+      "barrera": "2451/2024 sigue listada como transitoria hasta suministro suficiente; búsqueda de acto posterior no confirmó fecha de cese. No inferir por fecha o disponibilidad de una farmacia.",
+      "estado": "pendiente de validación",
+      "fuentes": [
+        "CO24"
+      ]
+    },
+    {
+      "id": "H02",
+      "tema": "Fase intensiva",
+      "barrera": "56 dosis de base vs 48 dosis de 2451; conservar ambas como documentos, no seleccionar por calendario automático.",
+      "estado": "pendiente de validación",
+      "fuentes": [
+        "CO",
+        "CO24"
+      ]
+    },
+    {
+      "id": "H03",
+      "tema": "Pediatría y peso",
+      "barrera": "Título tabla 28 >25 frente a texto tabla 26 ≥25 y tabla 28 inicia 25; tabla 29 llega a 24, sin <4 kg. Revisión fracciones y menores extremos.",
+      "estado": "pendiente de validación",
+      "fuentes": [
+        "CO"
+      ]
+    },
+    {
+      "id": "H04",
+      "tema": "Concentraciones",
+      "barrera": "RH150/75 no equivalente a RH150/150; 227 permite segunda en continuación 30–39 kg según nota. RHZ pediátrico no reemplaza RHZE adulto.",
+      "estado": "pendiente de validación",
+      "fuentes": [
+        "CO",
+        "CO24"
+      ]
+    },
+    {
+      "id": "H05",
+      "tema": "Escasez y E",
+      "barrera": "2451 restringe omisión de E con H y R sensibles demostradas, o alternativa específica con quinolona por patrón desconocido. No usar como pauta habitual.",
+      "estado": "pendiente de validación",
+      "fuentes": [
+        "CO24"
+      ]
+    },
+    {
+      "id": "H06",
+      "tema": "Dosis y bandas",
+      "barrera": "Tabla 28 a 25 kg: R300=12, H150=6, Z800=32, E550=22 mg/kg; Z/E exceden rango tabla 26. Reconciliar bandas, no recalcular silenciosamente.",
+      "estado": "pendiente de validación",
+      "fuentes": [
+        "CO"
+      ]
+    },
+    {
+      "id": "H07",
+      "tema": "Diagnóstico inicial",
+      "barrera": "CO baciloscopia inicial transitoria general vs OMS molecular inicial; asegurar derivación para molecular/cultivo, no resolver por disponibilidad solamente.",
+      "estado": "pendiente de validación",
+      "fuentes": [
+        "CO",
+        "DX"
+      ]
+    },
+    {
+      "id": "H08",
+      "tema": "Diagnóstico 2026",
+      "barrera": "OMS 2026 incorpora categorías de diagnóstico molecular periférico, hisopo lingual y muestras agrupadas con condiciones; falta verificar adopción/productos/algoritmos de laboratorio nacionales.",
+      "estado": "pendiente de validación",
+      "fuentes": [
+        "DX"
+      ]
+    },
+    {
+      "id": "H09",
+      "tema": "Resistencia",
+      "barrera": "R sensible no garantiza H sensible; prueba de sensibilidad y antecedentes cambian esquema. Molecular negativa no descarta.",
+      "estado": "pendiente de validación",
+      "fuentes": [
+        "CO",
+        "CO24",
+        "DX"
+      ]
+    },
+    {
+      "id": "H10",
+      "tema": "Vigilancia",
+      "barrera": "Protocolo localizado v6 2022; 2026 actualiza categoría diseminada y sensibilidad, alcohol/drogas/tabaco. Ficha pública 2019 no acredita esquema de campos vigente.",
+      "estado": "pendiente de validación",
+      "fuentes": [
+        "INS",
+        "INS26",
+        "F813"
+      ]
+    },
+    {
+      "id": "H11",
+      "tema": "Contacto",
+      "barrera": "Diferenciar infección de enfermedad; PPD/IGRA no diagnostican activa. No iniciar prevención ante enfermedad no excluida.",
+      "estado": "pendiente de validación",
+      "fuentes": [
+        "CO",
+        "PREV",
+        "DX"
+      ]
+    },
+    {
+      "id": "H12",
+      "tema": "Prevención resistente",
+      "barrera": "OMS 2024 levofloxacina seis meses, no confirmada pauta nacional operativa; verificar sensibilidad del índice y especialista.",
+      "estado": "pendiente de validación",
+      "fuentes": [
+        "PREVDR",
+        "CO"
+      ]
+    },
+    {
+      "id": "H13",
+      "tema": "Prevención corta",
+      "barrera": "Tabla 34 3HP inicialmente VIH; OMS más opciones. Verificar acceso nacional actual a rifapentina, edades 12 exacta y <10 kg, interacciones, embarazo y dosificación.",
+      "estado": "pendiente de validación",
+      "fuentes": [
+        "CO",
+        "PREV",
+        "PD"
+      ]
+    },
+    {
+      "id": "H14",
+      "tema": "Pediatría corta",
+      "barrera": "OMS informe mundial 2026 lista Colombia entre usuarios 2HRZ(E)/2HR en 2025; no atribuir ausencia de implementación. Falta norma/instrucción con elegibilidad y disponibilidad.",
+      "estado": "pendiente de validación",
+      "fuentes": [
+        "REP",
+        "PED",
+        "PEDERR"
+      ]
+    },
+    {
+      "id": "H15",
+      "tema": "Adulto corto",
+      "barrera": "OMS HPMZ/HPM ≥12 y manuales >40 vs ≥40 kg, CD4 >100 vs no <100; Colombia no figura en listado de uso de 2025. Resolver límites exactos con protocolo nacional, no inferir prohibición.",
+      "estado": "pendiente de validación",
+      "fuentes": [
+        "REP",
+        "ADULT4",
+        "PED4"
+      ]
+    },
+    {
+      "id": "H16",
+      "tema": "VIH y meningitis",
+      "barrera": "227 capítulo 4.4.2 difiere de anexo 4 y OMS sobre plazo ART y meningitis; resolver con guía VIH vigente y equipo experto antes de programar.",
+      "estado": "pendiente de validación",
+      "fuentes": [
+        "CO",
+        "VIH",
+        "VIHM"
+      ]
+    },
+    {
+      "id": "H17",
+      "tema": "Extrapulmonar",
+      "barrera": "Meníngea/ósea 227 12 meses, miliar descartar SNC; OMS permite determinadas variantes bajo especialistas. No asignar duración por nombre sin sitio.",
+      "estado": "pendiente de validación",
+      "fuentes": [
+        "CO",
+        "EXTRA",
+        "TX"
+      ]
+    },
+    {
+      "id": "H18",
+      "tema": "Función renal",
+      "barrera": "Tabla 16 columnas <30 y >30, exacto30 sin regla, evaluar depuración; H/R usual, Z/E modificación intervalo. Revisar monografías y diálisis, piridoxina.",
+      "estado": "pendiente de validación",
+      "fuentes": [
+        "CO",
+        "REN"
+      ]
+    },
+    {
+      "id": "H19",
+      "tema": "Hepatotoxicidad",
+      "barrera": "Revisar umbrales, manejo y reintroducción por fármaco; no resumir como suspender todos indefinidamente ni reintroducir en domicilio sin evaluación.",
+      "estado": "pendiente de validación",
+      "fuentes": [
+        "CO",
+        "HEP",
+        "REN"
+      ]
+    },
+    {
+      "id": "H20",
+      "tema": "Aislamiento",
+      "barrera": "227 ruptura aislamiento sensible después 15 días, resistente 30, además tres muestras negativas en días distintos, mejoría y supervisión. No liberar por fecha ni extrapolar a todo contacto.",
+      "estado": "pendiente de validación",
+      "fuentes": [
+        "CO"
+      ]
+    },
+    {
+      "id": "H21",
+      "tema": "Resistencia 2026",
+      "barrera": "OMS segunda edición tratamiento incluye pre-XDR no grave con BDLC y no en grave; falta reconciliar criterios, evidencia, fármacos y programa colombiano; no activar esquemas.",
+      "estado": "pendiente de validación",
+      "fuentes": [
+        "TX",
+        "DR"
+      ]
+    },
+    {
+      "id": "H22",
+      "tema": "Protección acceso",
+      "barrera": "Ley 2616/2026 garantiza acceso y atención sin barreras; no sustituye lineamiento posológico ni confirma stock.",
+      "estado": "pendiente de validación",
+      "fuentes": [
+        "LEY",
+        "CO"
+      ]
+    }
+  ],
+  "barreras": {
+    "H01": false,
+    "H02": false,
+    "H03": false,
+    "H04": false,
+    "H05": false,
+    "H06": false,
+    "H07": false,
+    "H08": false,
+    "H09": false,
+    "H10": false,
+    "H11": false,
+    "H12": false,
+    "H13": false,
+    "H14": false,
+    "H15": false,
+    "H16": false,
+    "H17": false,
+    "H18": false,
+    "H19": false,
+    "H20": false,
+    "H21": false,
+    "H22": false
+  },
+  "fuentes": {
+    "CO": {
+      "titulo": "Resolución 227/2020, capítulos 1, 3–5, 7, 9 y anexo 4 tablas 26–34; texto compilado",
+      "url": "https://normograma.supersalud.gov.co/compilacion/docs/resolucion_minsaludps_0227_2020.htm"
+    },
+    "CO24": {
+      "titulo": "Resolución 2451/2024, artículo 1, alternativas transitorias y parágrafo",
+      "url": "https://normograma.supersalud.gov.co/compilacion/docs/resolucion_minsaludps_2451_2024.htm"
+    },
+    "LEY": {
+      "titulo": "Ley 2616 de 2026, garantía de atención infantil, prevención, diagnóstico y tratamiento",
+      "url": "https://normograma.mintic.gov.co/mintic/compilacion/docs/ley_2616_2026.htm"
+    },
+    "INS": {
+      "titulo": "INS, protocolo 813 v6, 22-03-2022, tablas 2 y notificación, pp.12–17",
+      "url": "https://www.ins.gov.co/buscador-eventos/Lineamientos/Pro_Tuberculosis%202022.pdf"
+    },
+    "INS26": {
+      "titulo": "INS, actualizaciones de Sivigila 4.0 2026, evento 813, p.11",
+      "url": "https://portalsivigila.ins.gov.co/Publicaciones/Distribuci%C3%B3n%20de%20actualizaciones%20Sivigila_4.0_2026%20061026.pdf#page=11"
+    },
+    "F813": {
+      "titulo": "INS, ficha 813 versión pública localizada 2019; no usar como esquema de datos 2026",
+      "url": "https://www.ins.gov.co/buscador/Lineamientos/813_Tuberculosis_2019.pdf"
+    },
+    "DX": {
+      "titulo": "OMS módulo 3 diagnóstico, segunda edición 03-11-2026",
+      "url": "https://www.who.int/publications/i/item/9789240125421"
+    },
+    "TX": {
+      "titulo": "OMS módulo 4 tratamiento, segunda edición 25-09-2026",
+      "url": "https://www.who.int/publications/i/item/9789240125124"
+    },
+    "DR": {
+      "titulo": "OMS actualización 30-09-2026: pre-XDR y manejo paliativo",
+      "url": "https://www.who.int/news/item/30-09-2026-who-updates-guidelines-on-drug-resistant-tuberculosis-and-palliative-care"
+    },
+    "PREV": {
+      "titulo": "OMS módulo 1 prevención, segunda edición 09-09-2024",
+      "url": "https://www.who.int/publications/i/item/9789240096196"
+    },
+    "PD": {
+      "titulo": "OMS guía operacional prevención, dosificaciones y piridoxina",
+      "url": "https://tbksp.who.int/en/node/2067"
+    },
+    "PREVDR": {
+      "titulo": "OMS 2024 recomendación preventiva levofloxacina 6 meses contacto MDR/RR",
+      "url": "https://www.who.int/news/item/09-09-2024-who-releases-updated-guidelines-on-tuberculosis-preventive-treatment"
+    },
+    "PED": {
+      "titulo": "OMS regimen pediátrico corto, SHINE y criterios no grave",
+      "url": "https://tbksp.who.int/en/node/3022"
+    },
+    "PEDERR": {
+      "titulo": "OMS corrigendum módulo 5, recuadro 5.3",
+      "url": "https://cdn.who.int/media/docs/default-source/hq-tuberculosis/publications-2023/978-92-4-004683-2.pdf"
+    },
+    "ADULT4": {
+      "titulo": "OMS manual módulo 4, tratamiento HPMZ/HPM y elegibilidad",
+      "url": "https://tbksp.who.int/en/node/3021"
+    },
+    "PED4": {
+      "titulo": "OMS manual pediátrico, 4 meses HPMZ/HPM y límites",
+      "url": "https://hth-ksp.who.int/tb/operational-handbooks/children-and-adolescents/module-5-management-of-tuberculosis-in-children-and-adolescents/content?id=2129"
+    },
+    "REP": {
+      "titulo": "OMS informe mundial 2026, §2.3, datos al 25-08-2026, uso de esquemas cortos",
+      "url": "https://www.who.int/teams/global-programme-on-tuberculosis-and-lung-health/tb-reports/global-tuberculosis-report-2026/tb-diagnosis-and-treatment/2-3-tb-treatment-coverage-outcomes"
+    },
+    "EXTRA": {
+      "titulo": "OMS módulo 4, tratamiento extrapulmonar",
+      "url": "https://tbksp.who.int/en/node/3024"
+    },
+    "VIH": {
+      "titulo": "OMS módulo 6, tratamiento VIH/TB, inicio de antirretrovirales",
+      "url": "https://tbksp.who.int/en/node/2778"
+    },
+    "VIHM": {
+      "titulo": "OMS módulo 6 segunda edición, p.57, meningitis",
+      "url": "https://tbksp.who.int/sites/default/files/2025-10/9789240111967-eng.pdf#page=57"
+    },
+    "HEP": {
+      "titulo": "OMS manual pediátrico monitorización, umbrales hepatotoxicidad",
+      "url": "https://tbksp.who.int/en/node/2178"
+    },
+    "REN": {
+      "titulo": "OMS manual módulo 4, situaciones especiales",
+      "url": "https://tbksp.who.int/en/node/3025"
+    }
+  },
+  "umbrales_documentales": {
+    "codigo": 813,
+    "adulto_bandas": [
+      [
+        25,
+        39,
+        2
+      ],
+      [
+        40,
+        54,
+        3
+      ],
+      [
+        55,
+        null,
+        4
+      ]
+    ],
+    "adulto_rhze": [
+      150,
+      75,
+      400,
+      275
+    ],
+    "adulto_rh": [
+      150,
+      75
+    ],
+    "base_intensiva": 56,
+    "transitoria_intensiva": 48,
+    "continuacion": 112,
+    "ped_bandas": [
+      [
+        4,
+        7,
+        1,
+        1
+      ],
+      [
+        8,
+        11,
+        2,
+        2
+      ],
+      [
+        12,
+        15,
+        3,
+        3
+      ],
+      [
+        16,
+        20,
+        4,
+        4
+      ],
+      [
+        21,
+        24,
+        4,
+        5
+      ]
+    ],
+    "ped_rhz": [
+      75,
+      50,
+      150
+    ],
+    "ped_rh": [
+      75,
+      50
+    ],
+    "ped_e": 100,
+    "transitoria_alt2": [
+      [
+        2,
+        2,
+        2
+      ],
+      [
+        3,
+        2,
+        3
+      ],
+      [
+        4,
+        3,
+        4
+      ]
+    ],
+    "renal_lt": 30,
+    "aislamiento_sensible_d": 15,
+    "aislamiento_resistente_d": 30,
+    "muestras_negativas": 3,
+    "contacto_atencion_h": 48,
+    "contacto_sensible_m": [
+      0,
+      6,
+      12
+    ],
+    "contacto_resistente_durante_m": 3,
+    "contacto_resistente_despues_m": 6,
+    "contacto_resistente_despues_total_m": 24,
+    "control_mg_m": 2,
+    "control_enf_m": 1,
+    "prev_h_m": 6,
+    "prev_3hp_dosis": 12,
+    "meningea_meses": 12,
+    "art_oms_sem": 2,
+    "art_meningea_oms_sem": [
+      4,
+      8
+    ],
+    "activar_transitoria": false,
+    "activar_4_meses": false,
+    "activar_resistente": false,
+    "activar_prev_dr": false,
+    "alta_aislamiento_por_fecha": false
+  },
+  "referencias": {}
+}
